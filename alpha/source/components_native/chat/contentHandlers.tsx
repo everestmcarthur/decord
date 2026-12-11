@@ -1,18 +1,18 @@
-// Module ID: 12073
-// Function ID: 12074
+// Module ID: 12128
+// Function ID: 12129
 // Name: contentHandlers
-// Dependencies: [5, 12013, 9030, 7939, 5913, 12074, 11875, 5776, 7654, 5634, 12090, 2125, 11, 5028, 1113, 7661, 5915, 5632, 11092, 2]
+// Dependencies: [5, 12069, 9077, 7980, 5950, 12129, 11931, 5813, 7693, 5671, 12146, 2125, 11, 5066, 1113, 7700, 5952, 5669, 11141, 2]
 
-// Module 12073 (contentHandlers)
+// Module 12128 (contentHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import ToastUtils from "ToastUtils" /* 5915 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11092 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12013 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11141 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12069 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let obj = {
     let roleId;
     let roleName;
     let userId;
-    let obj = parsedUserId(11875);
+    let obj = parsedUserId(11931);
     const nativeSyntheticEventData = obj.getNativeSyntheticEventData(nativeEvent);
     ({ userId, channelId, roleName, parsedUserId } = nativeSyntheticEventData);
     ({ roleId, guildId } = nativeSyntheticEventData);
@@ -64,7 +64,7 @@ let obj = {
         if (null != guildId) {
           const obj3 = { guildId, roleId, channelId };
           const obj7 = ActionSheetActionCreatorsDefault;
-          obj7.openLazy(parsedUserId(2125)(12090, dependencyMap.paths), "RoleMembersActionSheet", obj3);
+          obj7.openLazy(parsedUserId(2125)(12146, dependencyMap.paths), "RoleMembersActionSheet", obj3);
         }
       }
       if ("@everyone" === roleName) {
@@ -72,13 +72,13 @@ let obj = {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj4 = { guildId, roleId: obj6.castGuildIdAsEveryoneGuildRoleId(guildId), channelId };
           ActionSheetActionCreatorsDefault;
-          const tmp12 = parsedUserId(2125)(12090, dependencyMap.paths);
+          const tmp12 = parsedUserId(2125)(12146, dependencyMap.paths);
           obj6 = SnowflakeUtilsDefault;
           openLazy(tmp12, "RoleMembersActionSheet", obj4);
         }
       }
       if (null == roleName) {
-        const DeveloperMode = tmp(5028).DeveloperMode;
+        const DeveloperMode = tmp(5066).DeveloperMode;
         if (DeveloperMode.getSetting()) {
           let obj9;
           if (null != parsedUserId) {
@@ -141,7 +141,7 @@ let closure_6 = _asyncToGenerator(async (arg0) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -160,7 +160,7 @@ let closure_6 = _asyncToGenerator(async (arg0) => {
             closure_1 = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c3) {
@@ -193,7 +193,7 @@ let closure_6 = _asyncToGenerator(async (arg0) => {
             obj2.openURL(closure_1);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp24) {
         c4 = 3;
@@ -221,7 +221,7 @@ let closure_5 = _asyncToGenerator(async (arg0) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ let closure_5 = _asyncToGenerator(async (arg0) => {
             url = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c4) {
@@ -277,7 +277,7 @@ let closure_5 = _asyncToGenerator(async (arg0) => {
             const result = openPlaintextFilePreview(obj);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp25) {
         c5 = 3;
@@ -303,7 +303,7 @@ let closure_4 = _asyncToGenerator(async (arg0) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -322,7 +322,7 @@ let closure_4 = _asyncToGenerator(async (arg0) => {
             urlString = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c3) {
@@ -353,7 +353,7 @@ let closure_4 = _asyncToGenerator(async (arg0) => {
             closure_130_1(closure_130_3[1])(obj);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp21) {
         c4 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 3079
-// Function ID: 3080
-// Dependencies: [1117, 3080, 1153, 2]
+// Module ID: 3085
+// Function ID: 3086
+// Dependencies: [1117, 3086, 1153, 2]
 
-// Module 3079
+// Module 3085
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
-import AssetRegistry from "AssetRegistry" /* 3080 */;
+import AssetRegistry from "AssetRegistry" /* 3086 */;
 import module_1153_mod from "module_1153" /* 1153 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 20880
-// Function ID: 20881
+// Module ID: 20959
+// Function ID: 20960
 // Name: NativeNotificationsManager
-// Dependencies: [5, 9040, 1071, 3, 7580, 1381, 13339, 13341, 8804, 1258, 2]
+// Dependencies: [5, 9087, 1071, 3, 7619, 1381, 13399, 13401, 8851, 1258, 2]
 
-// Module 20880 (NativeNotificationsManager)
+// Module 20959 (NativeNotificationsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import PushNotificationDefault from "PushNotification" /* 13339 */;
-import react_nativeDefault from "react-native" /* 13341 */;
+import PushNotificationDefault from "PushNotification" /* 13399 */;
+import react_nativeDefault from "react-native" /* 13401 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9040 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c10, c4, c5, c9, closure_0, closure_3, closure_7, map;
@@ -48,7 +48,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c8;
@@ -101,7 +101,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -228,7 +228,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
                   if (null == client_throttled) {
                     c8 = 0;
                     c10 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   } else {
                     const _Map = Map;
                     const self = this;
@@ -348,7 +348,7 @@ class NativeNotificationsManager extends AutomaticLifecycleManager {
               return obj13;
             }
             c10 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp77) {
           closure_7 = tmp77;

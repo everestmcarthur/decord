@@ -1,23 +1,23 @@
-// Module ID: 7375
-// Function ID: 7376
+// Module ID: 7414
+// Function ID: 7415
 // Name: AddPhone
-// Dependencies: [5, 32, 19, 17, 7284, 5046, 1389, 1071, 1082, 21, 5204, 575, 504, 6919, 7376, 5878, 5725, 1113, 7377, 7304, 5772, 7378, 2125, 5739, 5633, 7407, 2]
+// Dependencies: [5, 32, 19, 17, 7323, 5084, 1389, 1071, 1082, 21, 5242, 575, 504, 6958, 7415, 5915, 5762, 1113, 7416, 7343, 5809, 7417, 2125, 5776, 5670, 7446, 2]
 // Exports: default
 
-// Module 7375 (AddPhone)
+// Module 7414 (AddPhone)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5633 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PhoneStore from "PhoneStore" /* 7284 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5046 */;
+import PhoneStore from "PhoneStore" /* 7323 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5084 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ export default function AddPhone(reason) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -156,7 +156,7 @@ export default function AddPhone(reason) {
             c3 = 0;
             closure_129_12(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp38) {
           closure_2 = tmp38;

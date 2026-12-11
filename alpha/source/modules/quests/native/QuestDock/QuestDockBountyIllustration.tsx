@@ -1,20 +1,20 @@
-// Module ID: 17240
-// Function ID: 17241
+// Module ID: 17306
+// Function ID: 17307
 // Name: QuestDockBountyIllustration
-// Dependencies: [19, 17, 5205, 17138, 21, 5204, 504, 17241, 17135, 5921, 17242, 2]
+// Dependencies: [19, 17, 5243, 17204, 21, 5242, 504, 17307, 17201, 5958, 17308, 2]
 
-// Module 17240 (QuestDockBountyIllustration)
+// Module 17306 (QuestDockBountyIllustration)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import QuestDockHooks from "QuestDockHooks" /* 17135 */;
-import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17241 */;
-import _modDef17242 from "module_17242" /* 17242 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import QuestDockHooks from "QuestDockHooks" /* 17201 */;
+import useIsQuestDockContentVisibleDefault from "useIsQuestDockContentVisible" /* 17307 */;
+import _modDef17308 from "module_17308" /* 17308 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import QuestDockConstants from "QuestDockConstants" /* 17138 */;
-import createStyles from "createStyles" /* 5204 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import QuestDockConstants from "QuestDockConstants" /* 17204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let QUEST_DOCK_COLLAPSED_HEADER_PADDING_RIGHT;
@@ -35,7 +35,7 @@ const memoResult = react.memo(function QuestDockBountyIllustration() {
   let tmp3 = useIsQuestDockContentVisibleDefault();
   const obj2 = QuestDockHooks;
   const isQuestDockExpanded = obj2.useIsQuestDockExpanded();
-  const obj5 = { uri: _modDef17242 };
+  const obj5 = { uri: _modDef17308 };
   FastImageDefault;
   if (tmp3) {
     tmp3 = !isQuestDockExpanded;

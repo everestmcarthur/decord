@@ -1,10 +1,10 @@
-// Module ID: 6574
-// Function ID: 6575
+// Module ID: 6611
+// Function ID: 6612
 // Name: MobileImageEncodingLadderExperiment
 // Dependencies: [1453, 2]
 // Exports: getMobileImageEncodingLadderConfig
 
-// Module 6574 (MobileImageEncodingLadderExperiment)
+// Module 6611 (MobileImageEncodingLadderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

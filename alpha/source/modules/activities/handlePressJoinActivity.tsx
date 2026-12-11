@@ -1,22 +1,22 @@
-// Module ID: 14258
-// Function ID: 14259
+// Module ID: 14319
+// Function ID: 14320
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2148, 5053, 5075, 5136, 1389, 5409, 5052, 14255, 14194, 5632, 1113, 7628, 5867, 9908, 12208, 2]
+// Dependencies: [5, 2148, 5091, 5113, 5174, 1389, 5447, 5090, 14316, 14255, 5669, 1113, 7667, 5904, 9954, 12268, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 14258 (handlePressJoinActivity)
+// Module 14319 (handlePressJoinActivity)
 import intl11 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14194 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14255 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14255 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14316 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 let application, channelId, closure_1, closure_2, currentUser;
@@ -105,7 +105,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -156,7 +156,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -185,7 +185,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
                         return obj;
                       }
                       c0 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     } catch (tmp12) {
                       c0 = 3;
                       throw tmp12;
@@ -196,7 +196,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
               };
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === tmp4) {
@@ -258,7 +258,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp32) {
           c4 = 3;

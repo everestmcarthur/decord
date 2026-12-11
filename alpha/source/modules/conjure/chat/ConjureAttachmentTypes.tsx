@@ -1,11 +1,11 @@
-// Module ID: 19000
-// Function ID: 19001
+// Module ID: 19073
+// Function ID: 19074
 // Name: ConjureAttachmentTypes
-// Dependencies: [5884, 2]
+// Dependencies: [5921, 2]
 // Exports: conjureAttachmentLimit, formatConjureAttachmentLimit, isConjureAttachmentWithinLimit
 
-// Module 19000 (ConjureAttachmentTypes)
-import FileSizeUtils from "FileSizeUtils" /* 5884 */;
+// Module 19073 (ConjureAttachmentTypes)
+import FileSizeUtils from "FileSizeUtils" /* 5921 */;
 import size from "module_2" /* 2 */;
 
 const set = new Set(["image/png", "image/jpeg", "image/gif", "image/webp"]);

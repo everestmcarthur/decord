@@ -1,17 +1,17 @@
-// Module ID: 13103
-// Function ID: 13104
+// Module ID: 13163
+// Function ID: 13164
 // Name: AppLauncherBooleanOption
-// Dependencies: [32, 19, 21, 5204, 575, 5265, 8206, 6836, 2]
+// Dependencies: [32, 19, 21, 5242, 575, 5303, 8247, 6875, 2]
 // Exports: default
 
-// Module 13103 (AppLauncherBooleanOption)
+// Module 13163 (AppLauncherBooleanOption)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import react_native from "react-native" /* 5265 */;
-import _mod8206 from "module_8206" /* 8206 */;
+import react_native from "react-native" /* 5303 */;
+import _mod8247 from "module_8247" /* 8247 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -39,7 +39,7 @@ export default function AppLauncherBooleanOption(arg0) {
   const obj = react_native;
   const checkboxA11yNative = obj.useCheckboxA11yNative({ checked: first });
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
-  const FormRow = _mod8206.FormRow;
+  const FormRow = _mod8247.FormRow;
   return <FormRow start end style={tmp.container} hasError={hasError} label={option.displayName} accessibilityRole={accessibilityRole} accessibilityState={accessibilityState} trailing={null} trailingWrapperStyle={tmp.checkboxWrapper} onPress={function onPress() {
     closure_3(!first);
     closure_1_1(!first);

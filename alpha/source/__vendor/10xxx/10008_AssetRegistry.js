@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "937f702558598af89216deffe77af9d7", name: "CalendarPlusIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 104, height: 67, scales: [1], hash: "e803c89e1ed60645812f57cc69aa2632", name: "guild_identity_education_dark_placeholder", type: "png" });

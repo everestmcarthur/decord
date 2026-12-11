@@ -1,13 +1,13 @@
-// Module ID: 16548
-// Function ID: 16549
+// Module ID: 16616
+// Function ID: 16617
 // Name: UserProfileEditorV2WidgetsPage
-// Dependencies: [19, 1389, 8738, 21, 8833, 16500, 14915, 7810, 14923, 5264, 8742, 7313, 11455, 575, 15820, 14939, 16549, 16551, 14906, 504, 2]
+// Dependencies: [19, 1389, 8785, 21, 8880, 16560, 14975, 7849, 14983, 5302, 8789, 7352, 11505, 575, 15880, 14999, 16617, 16619, 14966, 504, 2]
 // Exports: default
 
-// Module 16548 (UserProfileEditorV2WidgetsPage)
+// Module 16616 (UserProfileEditorV2WidgetsPage)
 import get_initialized from "get initialized" /* 504 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7810 */;
-import Constants from "Constants" /* 8738 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7849 */;
+import Constants from "Constants" /* 8785 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;

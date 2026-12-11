@@ -1,15 +1,15 @@
-// Module ID: 16589
-// Function ID: 16590
+// Module ID: 16657
+// Function ID: 16658
 // Name: UserProfileTryItOutGetPremiumUpsell
-// Dependencies: [19, 1071, 21, 6016, 7627, 10201, 10078, 16580, 1113, 2]
+// Dependencies: [19, 1071, 21, 6053, 7666, 10245, 10122, 16648, 1113, 2]
 // Exports: default
 
-// Module 16589 (UserProfileTryItOutGetPremiumUpsell)
+// Module 16657 (UserProfileTryItOutGetPremiumUpsell)
 import Fragment from "Fragment" /* 21 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10078 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10201 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16580 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16648 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ export default function UserProfileTryItOutGetPremiumUpsell(onLayout) {
   let analyticsLocations;
   let tmp = analyticsLocations;
   onLayout = onLayout.onLayout;
-  let obj = analyticsLocations(6016);
+  let obj = analyticsLocations(6053);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const items = [analyticsLocations];

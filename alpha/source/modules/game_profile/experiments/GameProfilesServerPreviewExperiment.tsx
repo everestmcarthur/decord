@@ -1,10 +1,10 @@
-// Module ID: 15385
-// Function ID: 15386
+// Module ID: 15444
+// Function ID: 15445
 // Name: GameProfilesServerPreviewExperiment
 // Dependencies: [1453, 2]
 // Exports: useIsGameProfilesServerPreviewEnabled
 
-// Module 15385 (GameProfilesServerPreviewExperiment)
+// Module 15444 (GameProfilesServerPreviewExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

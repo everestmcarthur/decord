@@ -1,11 +1,11 @@
-// Module ID: 5539
-// Function ID: 5540
+// Module ID: 5577
+// Function ID: 5578
 // Name: getMediaPerformanceClass
-// Dependencies: [5161, 2]
+// Dependencies: [5199, 2]
 // Exports: default
 
-// Module 5539 (getMediaPerformanceClass)
-import DeviceUtils from "DeviceUtils" /* 5161 */;
+// Module 5577 (getMediaPerformanceClass)
+import DeviceUtils from "DeviceUtils" /* 5199 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/device/getMediaPerformanceClass.android.tsx");

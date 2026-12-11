@@ -1,16 +1,16 @@
-// Module ID: 7748
-// Function ID: 7749
+// Module ID: 7787
+// Function ID: 7788
 // Name: RPCServer
-// Dependencies: [5, 5883, 1071, 12, 7749, 7751, 7753, 1258, 38, 7754, 7756, 5047, 1088, 2]
+// Dependencies: [5, 5920, 1071, 12, 7788, 7790, 7792, 1258, 38, 7793, 7795, 5085, 1088, 2]
 
-// Module 7748 (RPCServer)
+// Module 7787 (RPCServer)
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5883 */;
-import transformUserDefault from "transformUser" /* 7749 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import validateScopeDefault from "validateScope" /* 7753 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7756 */;
+import Constants2 from "Constants" /* 5920 */;
+import transformUserDefault from "transformUser" /* 7788 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import validateScopeDefault from "validateScope" /* 7792 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7795 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ class RPCServer {
     this.onDisconnect(abortController, arg1);
   }
   handleRequest(socket, arg1) {
-    const f128073 = function() {
+    const f128508 = function() {
       return closure_0(...arguments);
     };
     let closure_2 = arg1;
@@ -148,7 +148,7 @@ class RPCServer {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -221,8 +221,8 @@ class RPCServer {
         }
       })();
     });
-    const then2 = then(f128073).then;
-    then(f128073);
+    const then2 = then(f128508).then;
+    then(f128508);
     let closure_0 = self((command) => {
       let closure_1;
       let c3 = 0;

@@ -1,28 +1,28 @@
-// Module ID: 8452
-// Function ID: 8453
+// Module ID: 8493
+// Function ID: 8494
 // Name: SystemMessageUtils
-// Dependencies: [32, 5147, 502, 5053, 5075, 5146, 1389, 1071, 1113, 11, 6811, 8453, 5820, 5821, 8454, 8456, 6509, 6133, 8457, 8458, 8385, 8414, 2]
+// Dependencies: [32, 5185, 502, 5091, 5113, 5184, 1389, 1071, 1113, 11, 6850, 8494, 5857, 5858, 8495, 8497, 6546, 6170, 8498, 8499, 8426, 8455, 2]
 
-// Module 8452 (SystemMessageUtils)
+// Module 8493 (SystemMessageUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl21 from "intl" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6133 */;
-import useMessageAuthor from "useMessageAuthor" /* 6509 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6811 */;
-import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8414 */;
-import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8453 */;
-import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8454 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8456 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8457 */;
-import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8458 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import useMessageAuthor from "useMessageAuthor" /* 6546 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 6850 */;
+import GuildSpaceSystemMessageUtils from "GuildSpaceSystemMessageUtils" /* 8455 */;
+import AutomodNotificationEmbedTypeKeys from "AutomodNotificationEmbedTypeKeys" /* 8494 */;
+import GuildRoleSubscriptionSystemMessageUtils from "GuildRoleSubscriptionSystemMessageUtils" /* 8495 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8497 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8498 */;
+import PrivateChannelIntegrationSystemMessageUtils from "PrivateChannelIntegrationSystemMessageUtils" /* 8499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import MessageRecord from "MessageRecord" /* 5147 */;
+import MessageRecord from "MessageRecord" /* 5185 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -129,14 +129,20 @@ let obj = {
       }
       return astToString20Result;
     } else if (unpackModuleId.CHANNEL_NAME_CHANGE === type) {
+      let prop1;
       const astToString19 = markup_MarkupParser.astToString;
       markup_MarkupParser;
       const intl16 = intl21.intl;
       const formatToParts2 = intl16.formatToParts;
-      const isForumPostResult = isForumPost.isForumPost();
-      const t = intl21.t;
+      if (isForumPost.isForumPost()) {
+        prop1 = tmp102(1113).t["qa0e/n"];
+      } else {
+        const isThreadResult = isForumPost.isThread();
+        const t = tmp102(1113).t;
+        prop1 = isThreadResult ? t.yREUp4 : t.XCPMEG;
+      }
       const obj7 = { username: name, usernameOnClick, channelName: mentions.content };
-      return astToString19(formatToParts2(isForumPostResult ? t["qa0e/n"] : t.XCPMEG, obj7));
+      return astToString19(formatToParts2(prop1, obj7));
     } else if (unpackModuleId.CHANNEL_ICON_CHANGE === type) {
       const astToString18 = markup_MarkupParser.astToString;
       markup_MarkupParser;
@@ -202,9 +208,9 @@ let obj = {
               const intl6 = intl21.intl;
               const formatToPlainString = intl6.formatToPlainString;
               const obj18 = { username: name, threadName: obj24.computeChannelName(isForumPost, UserStore, RelationshipStore) };
-              const prop1 = intl21.t["B8H+Cl"];
+              const prop2 = intl21.t["B8H+Cl"];
               obj24 = useChannelName;
-              return formatToPlainString(prop1, obj18);
+              return formatToPlainString(prop2, obj18);
             } else if (unpackModuleId.ROLE_SUBSCRIPTION_PURCHASE === type) {
               let astToString10Result = null;
               if (!(mentions instanceof MessageRecord)) {

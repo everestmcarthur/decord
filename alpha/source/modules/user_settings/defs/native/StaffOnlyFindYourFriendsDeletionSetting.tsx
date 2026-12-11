@@ -1,23 +1,23 @@
-// Module ID: 16818
-// Function ID: 16819
+// Module ID: 16880
+// Function ID: 16881
 // Name: StaffOnlyFindYourFriendsDeletionSetting
-// Dependencies: [5, 17, 8439, 21, 1260, 1265, 5119, 13640, 1340, 5916, 11818, 16819, 2]
+// Dependencies: [5, 17, 8480, 21, 1260, 1265, 5157, 13697, 1340, 5953, 11869, 16881, 2]
 
-// Module 16818 (StaffOnlyFindYourFriendsDeletionSetting)
+// Module 16880 (StaffOnlyFindYourFriendsDeletionSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _slicedToArray from "_slicedToArray" /* 5119 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16819 */;
+import _slicedToArray from "_slicedToArray" /* 5157 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16881 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c4, c5, closure_2;
 
-const f112464 = (isLoading) => isLoading.isLoading;
+const f112829 = (isLoading) => isLoading.isLoading;
 function setFindYourFriendsDeletionIsLoading(isLoading) {
   let state;
   _require = isLoading;
@@ -43,7 +43,7 @@ let obj = function _onFindYourFriendsDeletionPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -105,7 +105,7 @@ let obj = function _onFindYourFriendsDeletionPress() {
           closure_129_7(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp35) {
         closure_2 = tmp35;
         if (0 === c3) {
@@ -131,7 +131,7 @@ obj = {
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6(f112464, _slicedToArray.shallow);
+    return closure_6(f112829, _slicedToArray.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     return obj(...arguments);
@@ -139,7 +139,7 @@ obj = {
   usePredicate: useIsStaffOrDeveloperSettingPredicate.useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6(f112464, _slicedToArray.shallow)) {
+    if (closure_6(f112829, _slicedToArray.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

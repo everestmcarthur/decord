@@ -1,11 +1,11 @@
-// Module ID: 19141
-// Function ID: 19142
+// Module ID: 19217
+// Function ID: 19218
 // Name: conjureQueuedMessage
-// Dependencies: [7834, 2]
+// Dependencies: [7874, 2]
 // Exports: queuedMessageActionHandler, queuedUserMessages
 
-// Module 19141 (conjureQueuedMessage)
-import conjureChatConnection from "conjureChatConnection" /* 7834 */;
+// Module 19217 (conjureQueuedMessage)
+import conjureChatConnection from "conjureChatConnection" /* 7874 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");

@@ -1,10 +1,10 @@
-// Module ID: 19340
-// Function ID: 19341
+// Module ID: 19417
+// Function ID: 19418
 // Name: conjureThinkingTail
 // Dependencies: [2]
 // Exports: followsTail
 
-// Module 19340 (conjureThinkingTail)
+// Module 19417 (conjureThinkingTail)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/conjureThinkingTail.tsx");

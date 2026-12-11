@@ -1,14 +1,14 @@
-// Module ID: 13869
-// Function ID: 13870
+// Module ID: 13926
+// Function ID: 13927
 // Name: useSyncGiftOptionsToOrder
-// Dependencies: [32, 19, 5989, 3, 10430, 5999, 5016, 2]
+// Dependencies: [32, 19, 6026, 3, 10475, 6036, 5054, 2]
 // Exports: default
 
-// Module 13869 (useSyncGiftOptionsToOrder)
+// Module 13926 (useSyncGiftOptionsToOrder)
 import LoggerDefault from "Logger" /* 3 */;
-import BillingUtils from "BillingUtils" /* 5016 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 5989 */;
-import useGiftOptionsSyncDebounceDefault from "useGiftOptionsSyncDebounce" /* 10430 */;
+import BillingUtils from "BillingUtils" /* 5054 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6026 */;
+import useGiftOptionsSyncDebounceDefault from "useGiftOptionsSyncDebounce" /* 10475 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -56,7 +56,6 @@ export default function useSyncGiftOptionsToOrder(arg0, current) {
   const items = [arg0, current, first, resolveSyncs, tmp4, waitForPause];
   const effect1 = react.useEffect(() => {
     let id;
-    let logger;
     let obj5;
     const tmp = id;
     if (null != id) {

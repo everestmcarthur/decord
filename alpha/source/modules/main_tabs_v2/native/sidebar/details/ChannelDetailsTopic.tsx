@@ -1,21 +1,21 @@
-// Module ID: 19577
-// Function ID: 19578
+// Module ID: 19655
+// Function ID: 19656
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1389, 10632, 1071, 21, 5204, 1381, 19578, 1659, 5736, 6684, 6813, 6826, 5725, 1113, 5752, 504, 5259, 5812, 2]
+// Dependencies: [32, 19, 17, 1389, 10677, 1071, 21, 5242, 1381, 19656, 1659, 5773, 6723, 6852, 6865, 5762, 1113, 5789, 504, 5297, 5849, 2]
 
-// Module 19577 (ChannelDetailsTopic)
+// Module 19655 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5259 */;
-import ChannelUtils from "ChannelUtils" /* 5812 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6684 */;
-import MentionPillOffset from "MentionPillOffset" /* 6813 */;
+import UserUtilsDefault from "UserUtils" /* 5297 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6723 */;
+import MentionPillOffset from "MentionPillOffset" /* 6852 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10632 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10677 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -312,7 +312,7 @@ function PrivateChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5725).Text, obj2);
+    tmp4 = closure_11(tmp(5762).Text, obj2);
   }
   return tmp4;
 }
@@ -331,7 +331,7 @@ function GroupDMChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5725).Text, obj2);
+    tmp4 = closure_11(tmp(5762).Text, obj2);
   }
   return tmp4;
 }
@@ -345,7 +345,7 @@ let obj = { hidden: { flex: 1, flexGrow: 1, position: "absolute", opacity: 0 }, 
 createStyles = createStyles.createStyles;
 let obj2 = null;
 if (!PlatformUtils.isAndroid()) {
-  obj2 = { lineHeight: "guild" };
+  obj2 = { lineHeight: "fileFinishedImporting" };
 }
 obj3 = { paddingVertical: 5 };
 let merged = Object.assign(obj2);

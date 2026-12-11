@@ -1,8 +1,8 @@
-// Module ID: 11973
-// Function ID: 11974
+// Module ID: 12029
+// Function ID: 12030
 // Dependencies: [2]
 
-// Module 11973
+// Module 12029
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/plant-dying-2.png.js");

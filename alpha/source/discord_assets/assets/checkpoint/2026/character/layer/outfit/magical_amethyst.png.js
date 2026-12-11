@@ -1,8 +1,8 @@
-// Module ID: 6379
-// Function ID: 6380
+// Module ID: 6416
+// Function ID: 6417
 // Dependencies: [2]
 
-// Module 6379
+// Module 6416
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/magical_amethyst.png.js");

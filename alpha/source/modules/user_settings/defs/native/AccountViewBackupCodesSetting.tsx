@@ -1,16 +1,16 @@
-// Module ID: 16740
-// Function ID: 16741
+// Module ID: 16802
+// Function ID: 16803
 // Name: AccountViewBackupCodesSetting
-// Dependencies: [19, 8439, 1071, 16733, 1113, 1188, 16741, 11818, 16650, 16743, 2]
+// Dependencies: [19, 8480, 1071, 16795, 1113, 1188, 16803, 11869, 16712, 16805, 2]
 
-// Module 16740 (AccountViewBackupCodesSetting)
+// Module 16802 (AccountViewBackupCodesSetting)
 import intl5 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 16650 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 16733 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 16712 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 16795 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

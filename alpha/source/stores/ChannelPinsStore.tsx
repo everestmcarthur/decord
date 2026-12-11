@@ -1,20 +1,20 @@
-// Module ID: 12032
-// Function ID: 12033
+// Module ID: 12087
+// Function ID: 12088
 // Name: ChannelPinsStore
-// Dependencies: [2196, 5053, 5116, 5075, 6131, 5146, 1389, 6133, 12, 6525, 504, 572, 2]
+// Dependencies: [2196, 5091, 5154, 5113, 6168, 5184, 1389, 6170, 12, 6562, 504, 572, 2]
 
-// Module 12032 (ChannelPinsStore)
+// Module 12087 (ChannelPinsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6133 */;
-import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6525 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import handleExplicitMediaScanTimeoutForMessage from "handleExplicitMediaScanTimeoutForMessage" /* 6562 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import MessageStore from "MessageStore" /* 6131 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

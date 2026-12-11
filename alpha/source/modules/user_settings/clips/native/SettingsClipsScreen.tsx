@@ -1,14 +1,14 @@
-// Module ID: 16952
-// Function ID: 16953
+// Module ID: 17018
+// Function ID: 17019
 // Name: SettingsClipsScreen
-// Dependencies: [19, 8439, 21, 11818, 16655, 2]
+// Dependencies: [19, 8480, 21, 11869, 16717, 2]
 // Exports: default
 
-// Module 16952 (SettingsClipsScreen)
+// Module 17018 (SettingsClipsScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
-import SettingLayoutDefault from "SettingLayout" /* 16655 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingLayoutDefault from "SettingLayout" /* 16717 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

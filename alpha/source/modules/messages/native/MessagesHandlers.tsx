@@ -1,9 +1,9 @@
-// Module ID: 11871
-// Function ID: 11872
+// Module ID: 11927
+// Function ID: 11928
 // Name: MessagesHandlers
-// Dependencies: [109, 5, 32, 2171, 8393, 11837, 11516, 7629, 10856, 5835, 8593, 9650, 8392, 11636, 5138, 8585, 502, 5053, 11783, 5116, 5075, 5823, 7763, 6131, 5136, 5586, 5107, 5236, 7762, 8396, 1389, 8370, 1071, 11517, 5836, 1391, 7999, 1112, 7654, 11872, 11874, 2125, 11875, 11876, 12072, 12073, 8447, 9077, 7666, 1113, 9063, 10895, 12160, 5634, 12166, 8269, 12168, 11944, 5949, 5834, 11945, 11943, 11468, 11469, 11174, 1381, 8514, 7735, 11023, 8512, 12169, 9331, 5776, 11, 12171, 12172, 11921, 11923, 11635, 6144, 12015, 8436, 5636, 5637, 12040, 1099, 12024, 6588, 6056, 5584, 8377, 8433, 12177, 5587, 12178, 7890, 1407, 12181, 12191, 12192, 12199, 12200, 12201, 12202, 12235, 5913, 12236, 12238, 11822, 5824, 9101, 10674, 1631, 9694, 9680, 6074, 9686, 9700, 5826, 7942, 12253, 12267, 10502, 12270, 11524, 8960, 12271, 12273, 12274, 12319, 12321, 12323, 5847, 5828, 12328, 12336, 12341, 1258, 5867, 5896, 7957, 6037, 7683, 9942, 11946, 6842, 10236, 5772, 11787, 12342, 5987, 8227, 12343, 10425, 12344, 5732, 1266, 10611, 5916, 12346, 575, 9399, 12348, 5938, 12349, 6026, 6135, 2123, 5632, 8634, 12351, 12354, 12360, 12361, 8463, 12437, 7963, 8494, 8492, 12438, 12443, 12479, 12480, 5765, 7661, 5915, 12491, 12492, 5769, 8959, 12493, 12494, 8620, 7993, 5861, 12496, 12041, 8868, 8862, 12523, 12526, 12529, 8201, 8432, 10635, 11981, 12550, 12551, 12552, 8971, 12553, 12556, 12559, 12883, 12891, 12894, 2]
+// Dependencies: [109, 5, 32, 2171, 8434, 11893, 11566, 7668, 10904, 5872, 8640, 9696, 8433, 11686, 5176, 8632, 502, 5091, 11834, 5154, 5113, 5860, 7802, 6168, 5174, 5623, 5145, 5274, 7801, 8437, 1389, 8411, 1071, 11567, 5873, 1391, 8040, 1112, 7693, 11928, 11930, 2125, 11931, 11932, 12127, 12128, 8488, 9124, 7705, 1113, 9110, 10943, 12220, 5671, 12226, 8310, 12228, 12000, 5986, 5871, 12001, 11999, 11518, 11519, 11223, 1381, 8555, 7774, 11071, 8553, 12229, 9378, 5813, 11, 12231, 12232, 11977, 11979, 11685, 6181, 12071, 8477, 5673, 5674, 12095, 1099, 12080, 6625, 6093, 5621, 8418, 8474, 12237, 5624, 12238, 7931, 1407, 12241, 12251, 12252, 12259, 12260, 12261, 12262, 12295, 5950, 12296, 12298, 11873, 5861, 9148, 10719, 1631, 9740, 9726, 6111, 9732, 9746, 5863, 7983, 12313, 12327, 10547, 12330, 11574, 9007, 12331, 12333, 12334, 12379, 12381, 12383, 5884, 5865, 12388, 12396, 12401, 1258, 5904, 5933, 7998, 6074, 7722, 9988, 12002, 6881, 10280, 5809, 11838, 12402, 6024, 8268, 12403, 10470, 12404, 5769, 1266, 10656, 5953, 12406, 575, 9446, 12408, 5975, 12409, 6063, 6172, 2123, 5669, 8681, 12411, 12414, 12420, 12421, 8504, 12497, 8004, 8535, 8533, 12498, 12503, 12539, 12540, 5802, 7700, 5952, 12551, 12552, 5806, 9006, 12553, 12554, 8667, 8034, 5898, 12556, 12096, 8915, 8909, 12583, 12586, 12589, 8242, 8473, 10680, 12037, 12610, 12611, 12612, 9018, 12613, 12616, 12619, 12943, 12951, 12954, 2]
 
-// Module 11871 (MessagesHandlers)
+// Module 11927 (MessagesHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1099 */;
@@ -13,133 +13,133 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Server from "Server" /* 2123 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5824 */;
-import CodedLink from "CodedLink" /* 5826 */;
-import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5828 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5834 */;
-import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 5835 */;
-import Constants2 from "Constants" /* 5836 */;
-import conjureProjectLink from "conjureProjectLink" /* 5847 */;
-import AgeGateUtils from "AgeGateUtils" /* 5867 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5896 */;
-import LinkingDefault from "Linking" /* 5913 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 5987 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6026 */;
-import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6056 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6135 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6144 */;
-import canEditMessageDefault from "canEditMessage" /* 6588 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6842 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
-import GuildCapUpsellHooks from "GuildCapUpsellHooks" /* 7683 */;
-import ThreadHooks from "ThreadHooks" /* 7735 */;
-import InstantInviteActionCreators from "InstantInviteActionCreators" /* 7942 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7957 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7993 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7999 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8370 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8377 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8432 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8436 */;
-import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8463 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8492 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8494 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8512 */;
-import isCrosspostDefault from "isCrosspost" /* 8514 */;
-import InteractionUtils from "InteractionUtils" /* 8634 */;
-import openMediaModal from "openMediaModal" /* 8862 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8868 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 8971 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9077 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9942 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10236 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10425 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10502 */;
-import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10635 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11023 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11524 */;
-import SummaryActionCreatorsDefault from "SummaryActionCreators" /* 11635 */;
-import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11822 */;
-import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 11872 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11875 */;
-import ConversationNavigator from "ConversationNavigator" /* 11923 */;
-import handleAcceptEventInstantInviteDefault from "handleAcceptEventInstantInvite" /* 11945 */;
-import openPinnedMessagesDefault from "openPinnedMessages" /* 11981 */;
-import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12015 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12024 */;
-import replyToMessageDefault from "replyToMessage" /* 12040 */;
-import PollsActionCreatorsDefault from "PollsActionCreators" /* 12041 */;
-import contentHandlers2 from "contentHandlers" /* 12073 */;
-import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12160 */;
-import trackRepliedMessageClickedDefault from "trackRepliedMessageClicked" /* 12171 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12177 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12191 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12202 */;
-import trackApplicationOpenDefault from "trackApplicationOpen" /* 12235 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12253 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12267 */;
-import openUserProfileFromCodedLinkDefault from "openUserProfileFromCodedLink" /* 12270 */;
-import trackGameOrganizationInviteJoinClickedDefault from "trackGameOrganizationInviteJoinClicked" /* 12271 */;
-import openGameOrganizationJoinModalDefault from "openGameOrganizationJoinModal" /* 12274 */;
-import useGuildProfileCTA from "useGuildProfileCTA" /* 12321 */;
-import handleTapConjureProjectEmbedDefault from "handleTapConjureProjectEmbed" /* 12323 */;
-import ExperimentEmbedPlatformUtils from "ExperimentEmbedPlatformUtils" /* 12328 */;
-import ApplicationUtils from "ApplicationUtils" /* 12336 */;
-import socialLayerStorefrontEmbedTap2 from "socialLayerStorefrontEmbedTap" /* 12341 */;
-import PremiumGiftingIntentUtils from "PremiumGiftingIntentUtils" /* 12343 */;
-import system_message_GuildRoleSubscriptionSystemMessageUtils from "system_message/GuildRoleSubscriptionSystemMessageUtils" /* 12437 */;
-import showModerateUserActionSheetDefault from "showModerateUserActionSheet" /* 12443 */;
-import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12480 */;
-import VoiceMessageAnalytics from "VoiceMessageAnalytics" /* 12491 */;
-import MediaAnalytics from "MediaAnalytics" /* 12492 */;
-import MediaChannelActionCreatorsAll from "MediaChannelActionCreators" /* 12493 */;
-import jumpToReferencedMessageDefault from "jumpToReferencedMessage" /* 12550 */;
-import handleForwardBreadcrumbDefault from "handleForwardBreadcrumb" /* 12551 */;
-import getInlineForwardOptions from "getInlineForwardOptions" /* 12552 */;
-import openSoundmojiActionSheetDefault from "openSoundmojiActionSheet" /* 12553 */;
-import createAppMessageEmbed from "createAppMessageEmbed" /* 12883 */;
-import previewSharedClientTheme from "previewSharedClientTheme" /* 12891 */;
-import sharedClientThemeViewed from "sharedClientThemeViewed" /* 12894 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
+import CodedLink from "CodedLink" /* 5863 */;
+import ExperimentEmbedUtils from "ExperimentEmbedUtils" /* 5865 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 5871 */;
+import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 5872 */;
+import Constants2 from "Constants" /* 5873 */;
+import conjureProjectLink from "conjureProjectLink" /* 5884 */;
+import AgeGateUtils from "AgeGateUtils" /* 5904 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5933 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
+import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6093 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6181 */;
+import canEditMessageDefault from "canEditMessage" /* 6625 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6881 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import GuildCapUpsellHooks from "GuildCapUpsellHooks" /* 7722 */;
+import ThreadHooks from "ThreadHooks" /* 7774 */;
+import InstantInviteActionCreators from "InstantInviteActionCreators" /* 7983 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 7998 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8040 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8411 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8418 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8473 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8477 */;
+import WelcomeCTAUtils from "WelcomeCTAUtils" /* 8504 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8533 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8535 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8553 */;
+import isCrosspostDefault from "isCrosspost" /* 8555 */;
+import InteractionUtils from "InteractionUtils" /* 8681 */;
+import openMediaModal from "openMediaModal" /* 8909 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8915 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9018 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9124 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9988 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10280 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10547 */;
+import showChatGDMCustomizeActionSheetDefault from "showChatGDMCustomizeActionSheet" /* 10680 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11071 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11574 */;
+import SummaryActionCreatorsDefault from "SummaryActionCreators" /* 11685 */;
+import ActivitiesActionCreatorsDefault from "ActivitiesActionCreators" /* 11873 */;
+import isAlertOrActionSheetOpen from "isAlertOrActionSheetOpen" /* 11928 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 11931 */;
+import ConversationNavigator from "ConversationNavigator" /* 11979 */;
+import handleAcceptEventInstantInviteDefault from "handleAcceptEventInstantInvite" /* 12001 */;
+import openPinnedMessagesDefault from "openPinnedMessages" /* 12037 */;
+import showLongPressMessageActionSheet2 from "showLongPressMessageActionSheet" /* 12071 */;
+import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12080 */;
+import replyToMessageDefault from "replyToMessage" /* 12095 */;
+import PollsActionCreatorsDefault from "PollsActionCreators" /* 12096 */;
+import contentHandlers2 from "contentHandlers" /* 12128 */;
+import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12220 */;
+import trackRepliedMessageClickedDefault from "trackRepliedMessageClicked" /* 12231 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12237 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12251 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 12262 */;
+import trackApplicationOpenDefault from "trackApplicationOpen" /* 12295 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12313 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12327 */;
+import openUserProfileFromCodedLinkDefault from "openUserProfileFromCodedLink" /* 12330 */;
+import trackGameOrganizationInviteJoinClickedDefault from "trackGameOrganizationInviteJoinClicked" /* 12331 */;
+import openGameOrganizationJoinModalDefault from "openGameOrganizationJoinModal" /* 12334 */;
+import useGuildProfileCTA from "useGuildProfileCTA" /* 12381 */;
+import handleTapConjureProjectEmbedDefault from "handleTapConjureProjectEmbed" /* 12383 */;
+import ExperimentEmbedPlatformUtils from "ExperimentEmbedPlatformUtils" /* 12388 */;
+import ApplicationUtils from "ApplicationUtils" /* 12396 */;
+import socialLayerStorefrontEmbedTap2 from "socialLayerStorefrontEmbedTap" /* 12401 */;
+import PremiumGiftingIntentUtils from "PremiumGiftingIntentUtils" /* 12403 */;
+import system_message_GuildRoleSubscriptionSystemMessageUtils from "system_message/GuildRoleSubscriptionSystemMessageUtils" /* 12497 */;
+import showModerateUserActionSheetDefault from "showModerateUserActionSheet" /* 12503 */;
+import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12540 */;
+import VoiceMessageAnalytics from "VoiceMessageAnalytics" /* 12551 */;
+import MediaAnalytics from "MediaAnalytics" /* 12552 */;
+import MediaChannelActionCreatorsAll from "MediaChannelActionCreators" /* 12553 */;
+import jumpToReferencedMessageDefault from "jumpToReferencedMessage" /* 12610 */;
+import handleForwardBreadcrumbDefault from "handleForwardBreadcrumb" /* 12611 */;
+import getInlineForwardOptions from "getInlineForwardOptions" /* 12612 */;
+import openSoundmojiActionSheetDefault from "openSoundmojiActionSheet" /* 12613 */;
+import createAppMessageEmbed from "createAppMessageEmbed" /* 12943 */;
+import previewSharedClientTheme from "previewSharedClientTheme" /* 12951 */;
+import sharedClientThemeViewed from "sharedClientThemeViewed" /* 12954 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConversationStore from "ConversationStore" /* 8393 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11837 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11516 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7629 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10856 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8593 */;
-import QuestStore from "QuestStore" /* 9650 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8392 */;
-import SummaryStore from "SummaryStore" /* 11636 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5138 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8585 */;
+import ConversationStore from "ConversationStore" /* 8434 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11893 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11566 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7668 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10904 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8640 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8433 */;
+import SummaryStore from "SummaryStore" /* 11686 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8632 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GiftCodeStore from "GiftCodeStore" /* 11783 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import InviteStore from "InviteStore" /* 5823 */;
-import LocalActivityStore from "LocalActivityStore" /* 7763 */;
-import MessageStore from "MessageStore" /* 6131 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7762 */;
-import UploadStore from "UploadStore" /* 8396 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GiftCodeStore from "GiftCodeStore" /* 11834 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import InviteStore from "InviteStore" /* 5860 */;
+import LocalActivityStore from "LocalActivityStore" /* 7802 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import UploadStore from "UploadStore" /* 8437 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11567 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -172,14 +172,14 @@ let closure_60;
 let closure_62;
 let closure_63;
 let tmp;
-const HapticUtils = tmp(5636);
-const StageChannelActionCreators = tmp(7963);
-const DoubleTapToReactUtils = tmp(8433);
-const showStickerDetailActionSheet = tmp(11174);
-const messages_MessagesUtils = tmp(11468);
-const reactions_ReactionUtils = tmp(11469);
-const ContentInventoryActionCreators = tmp(12556);
-const onTapCheckpointCard = tmp(12559);
+const HapticUtils = tmp(5673);
+const StageChannelActionCreators = tmp(8004);
+const DoubleTapToReactUtils = tmp(8474);
+const showStickerDetailActionSheet = tmp(11223);
+const messages_MessagesUtils = tmp(11518);
+const reactions_ReactionUtils = tmp(11519);
+const ContentInventoryActionCreators = tmp(12616);
+const onTapCheckpointCard = tmp(12619);
 let closure_4 = ["messageId"];
 let closure_5 = ["messageId"];
 let closure_16 = GuildScheduledEventStore2.isGuildScheduledEventActive;
@@ -258,7 +258,7 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = MessageDataSnowflakeUtils;
         const data = obj.getNativeSyntheticEventData(nativeEvent).data;
-        const promise = asyncRequire(12072, dependencyMap.paths);
+        const promise = asyncRequire(12127, dependencyMap.paths);
         promise.then((handleMessagesLongPressChannel) => {
           obj = { data };
           const result = handleMessagesLongPressChannel.handleMessagesLongPressChannel(obj);
@@ -393,7 +393,7 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = MessageDataSnowflakeUtils;
         const nativeSyntheticEventData = obj.getNativeSyntheticEventData(nativeEvent);
-        const promise = asyncRequire(12168, dependencyMap.paths);
+        const promise = asyncRequire(12228, dependencyMap.paths);
         promise.then((handleMessagesTapGameMention) => {
           obj = { gameId: gameId.gameId };
           const result = handleMessagesTapGameMention.handleMessagesTapGameMention(obj);
@@ -510,7 +510,7 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         const obj2 = { messageId, channelId, emoji, isSelectedBurst: isBurst, location: obj3 };
         emoji = null;
-        const handleViewReactions = tmp(11469).handleViewReactions;
+        const handleViewReactions = tmp(11519).handleViewReactions;
         reactions_ReactionUtils;
         if (null != reaction) {
           emoji = reaction.emoji;
@@ -553,7 +553,7 @@ class MessagesHandlers {
           if (isCrosspostDefault(message)) {
             if (null != message.messageReference.guild_id) {
               const handleOpenProfile = obj3.handleOpenProfile;
-              const items1 = [tmp13(7654).USERNAME];
+              const items1 = [tmp13(7693).USERNAME];
               handleOpenProfile(nativeEvent, items1);
             }
           }
@@ -608,7 +608,7 @@ class MessagesHandlers {
           const tmpResult = PublicGuildsUtils;
           if (tmpResult.isPublicSystemMessage(message)) {
             const obj5 = ActionSheetActionCreatorsDefault;
-            obj5.openLazy(asyncRequire(12169, dependencyMap.paths), "PublicGuildAnnouncementProfile");
+            obj5.openLazy(asyncRequire(12229, dependencyMap.paths), "PublicGuildAnnouncementProfile");
           } else {
             let user1 = user;
             if (null == user) {
@@ -621,7 +621,7 @@ class MessagesHandlers {
                 const _HermesInternal2 = HermesInternal;
                 ActionSheetActionCreatorsDefault;
                 const obj2 = { guildId: guild_id };
-                const tmp22 = asyncRequire(9331, dependencyMap.paths);
+                const tmp22 = asyncRequire(9378, dependencyMap.paths);
                 openLazy2(tmp22, "GuildProfileActionSheet:" + guild_id, obj2);
               }
             }
@@ -645,7 +645,7 @@ class MessagesHandlers {
                           const _HermesInternal = HermesInternal;
                           ActionSheetActionCreatorsDefault;
                           const obj3 = { guildId: guild_id2 };
-                          const tmp18 = asyncRequire(9331, dependencyMap.paths);
+                          const tmp18 = asyncRequire(9378, dependencyMap.paths);
                           openLazy(tmp18, "GuildProfileActionSheet:" + guild_id2, obj3);
                         }
                       }
@@ -715,7 +715,7 @@ class MessagesHandlers {
         if (null != findSummaryResult) {
           const obj3 = { summary: findSummaryResult };
           const obj2 = ActionSheetActionCreatorsDefault;
-          obj2.openLazy(asyncRequire(12172, tmp2.paths), "SummaryActionSheet", obj3);
+          obj2.openLazy(asyncRequire(12232, tmp2.paths), "SummaryActionSheet", obj3);
         }
       }
     };
@@ -732,7 +732,7 @@ class MessagesHandlers {
           id = conversation.id;
         }
         if (id === conversationId) {
-          const ConversationsAnalytics = tmp(11921).ConversationsAnalytics;
+          const ConversationsAnalytics = tmp(11977).ConversationsAnalytics;
           const obj2 = { channelId, conversationId, isFocusMode: false };
           const result = ConversationsAnalytics.trackTopicsUnitClicked(obj2);
           const obj3 = { channelId, guildId: conversation.guildId, focusSelectedConversation: true };
@@ -904,7 +904,7 @@ class MessagesHandlers {
             const obj2 = { location: obj5 };
             obj5 = { section: constants6.CHANNEL_TEXT_AREA, object: constants2.BOOST_ANNOUNCEMENT_UPSELL };
             const obj4 = AppAnalyticsUtilsDefault;
-            obj4.trackWithMetadata(set.PREMIUM_GUILD_PROMOTION_OPENED, obj2);
+            obj4.trackWithMetadata(closure_41.PREMIUM_GUILD_PROMOTION_OPENED, obj2);
           }
         }
       }
@@ -1537,7 +1537,7 @@ class MessagesHandlers {
                               if (null != application1) {
                                 const obj6 = { application_id: application1.id };
                                 const obj18 = AppAnalyticsUtilsDefault;
-                                obj18.trackWithMetadata(set.APP_OAUTH2_LINK_EMBED_CTA_CLICKED, obj6);
+                                obj18.trackWithMetadata(closure_41.APP_OAUTH2_LINK_EMBED_CTA_CLICKED, obj6);
                                 const obj9 = { applicationId: null, customInstallUrl: null, installParams: null, integrationTypesConfig: null, source: "app_oauth2_link_embed" };
                                 ({ id: obj21.applicationId, customInstallUrl: obj21.customInstallUrl, installParams: obj21.installParams, integrationTypesConfig: obj21.integrationTypesConfig } = application1);
                                 const tmpResult16 = ApplicationUtils;
@@ -1602,7 +1602,7 @@ class MessagesHandlers {
                     const _HermesInternal2 = HermesInternal;
                     ActionSheetActionCreatorsDefault;
                     const obj12 = { guildId: invite.guild.id, context: useGuildProfileCTA.GuildProfileCTAContext.INVITE, inviteKey: tmp8.code };
-                    const tmp54 = asyncRequire(9331, tmp2.paths);
+                    const tmp54 = asyncRequire(9378, tmp2.paths);
                     const combined = "GuildProfileActionSheet:" + invite.guild.id;
                     openLazy(tmp54, combined, obj12);
                     str7 = "show profile";
@@ -1649,7 +1649,7 @@ class MessagesHandlers {
       if (null != channel) {
         obj = { author_id: message.author.id, link_guild_id: guildId, link_channel_id: channelId, link_channel_type: channel.type, guild_id: guildId1, channel_id: channelId1 };
         const obj8 = AnalyticsUtilsDefault;
-        obj8.track(set.CHANNEL_LINK_PREVIEW_JOINED, obj);
+        obj8.track(closure_41.CHANNEL_LINK_PREVIEW_JOINED, obj);
         const current = obj.getParams().chatInputRef.current;
         const tmp10 = importDefault;
         if (current != null) {
@@ -1663,7 +1663,7 @@ class MessagesHandlers {
               const tmp4Result4 = StageChannelModalActionCreators;
               tmp4Result4.connectAndOpen(channel);
             } else {
-              const tmp10Result = tmp10(6037);
+              const tmp10Result = tmp10(6074);
               const voiceChannel = tmp10Result.selectVoiceChannel(channelId);
               const tmp4Result5 = PrivateChannelCallUtils;
               tmp4Result5.openChannelCallModal(channel);
@@ -1783,12 +1783,12 @@ class MessagesHandlers {
               openBlockedPaymentsCountryActionSheetDefault();
             } else {
               const tmp12Result = AnalyticsUtilsDefault;
-              tmp12Result.track(set.OPEN_MODAL, { type: "gift_accept", location: null });
+              tmp12Result.track(closure_41.OPEN_MODAL, { type: "gift_accept", location: null });
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               const obj3 = { code: giftCode, customMessage: content, soundId: id, emojiName: name };
               content = undefined;
               ModalActionCreatorsDefault;
-              const tmp16 = asyncRequire(11787, tmp2.paths);
+              const tmp16 = asyncRequire(11838, tmp2.paths);
               if (null != messageData) {
                 content = messageData.message.content;
               }
@@ -1884,7 +1884,7 @@ class MessagesHandlers {
         const obj2 = { gift_intent_type: giftIntentType, affinity: dmProbability, location_stack: items };
         dmProbability = undefined;
         const track = AnalyticsUtilsDefault.track;
-        const GIFT_INTENT_ACTION_BUTTON_CLICKED = set.GIFT_INTENT_ACTION_BUTTON_CLICKED;
+        const GIFT_INTENT_ACTION_BUTTON_CLICKED = closure_41.GIFT_INTENT_ACTION_BUTTON_CLICKED;
         AnalyticsUtilsDefault;
         if (userAffinity != null) {
           dmProbability = userAffinity.dmProbability;
@@ -1913,10 +1913,10 @@ class MessagesHandlers {
       if (tmp2) {
         obj = AnalyticsUtilsDefault;
         const obj2 = { gift_intent_type: giftIntentCtaContext.giftIntentType, cta_type: "send_message", location_stack: items };
-        obj.track(set.GIFT_INTENT_CARD_SECONDARY_CTA_CLICKED, obj2);
+        obj.track(closure_41.GIFT_INTENT_CARD_SECONDARY_CTA_CLICKED, obj2);
         const obj4 = { channelId: giftIntentCtaContext.channel.id, giftIntentType: giftIntentCtaContext.giftIntentType };
         const obj3 = ModalActionCreatorsDefault;
-        obj3.pushLazy(asyncRequire(12344, dependencyMap.paths), obj4);
+        obj3.pushLazy(asyncRequire(12404, dependencyMap.paths), obj4);
       }
     };
     obj.handleGiftIntentCardViewed = function handleGiftIntentCardViewed(nativeEvent) {
@@ -2009,7 +2009,7 @@ class MessagesHandlers {
       if (!obj.isModalOrActionsheetObstructing()) {
         obj = ActionSheetActionCreatorsDefault;
         const obj2 = { applicationId: gameApplicationId, messageTimestamp: timestamp };
-        obj.openLazy(asyncRequire(12348, dependencyMap.paths), "MessageGameIconActionSheet", obj2);
+        obj.openLazy(asyncRequire(12408, dependencyMap.paths), "MessageGameIconActionSheet", obj2);
       }
     };
     obj.handleTapSuppressNotificationsIcon = function handleTapSuppressNotificationsIcon() {
@@ -2156,7 +2156,7 @@ class MessagesHandlers {
             const _HermesInternal2 = HermesInternal;
             ActionSheetActionCreatorsDefault;
             const obj3 = { selectionActionComponent: value };
-            const tmp22 = asyncRequire(12351, dependencyMap.paths);
+            const tmp22 = asyncRequire(12411, dependencyMap.paths);
             const combined = "StringSelectComponentActionSheet:" + messageId;
             const merged = Object.assign(obj2);
             openLazy2(tmp22, combined, obj3);
@@ -2169,7 +2169,7 @@ class MessagesHandlers {
                     const _HermesInternal3 = HermesInternal;
                     ActionSheetActionCreatorsDefault;
                     const obj4 = { selectionActionComponent: value };
-                    const tmp32 = asyncRequire(12360, dependencyMap.paths);
+                    const tmp32 = asyncRequire(12420, dependencyMap.paths);
                     const combined1 = "ChannelSelectComponentActionSheet:" + messageId;
                     const merged1 = Object.assign(obj2);
                     openLazy3(tmp32, combined1, obj4);
@@ -2181,7 +2181,7 @@ class MessagesHandlers {
             const _HermesInternal = HermesInternal;
             ActionSheetActionCreatorsDefault;
             const obj5 = { selectionActionComponent: value };
-            const tmp13 = asyncRequire(12354, dependencyMap.paths);
+            const tmp13 = asyncRequire(12414, dependencyMap.paths);
             const combined2 = "MentionableSelectComponentActionSheet:" + messageId;
             const merged2 = Object.assign(obj2);
             openLazy(tmp13, combined2, obj5);
@@ -2210,7 +2210,7 @@ class MessagesHandlers {
             ActionSheetActionCreatorsDefault;
             const obj2 = { component: value, containerProps: obj3 };
             obj3 = { message };
-            const tmp7 = asyncRequire(12361, tmp2.paths);
+            const tmp7 = asyncRequire(12421, tmp2.paths);
             const tmpResult4 = InteractionComponentUtils;
             openLazy(tmp7, tmpResult4.getOverflowMenuComponentActionSheetKey(messageId, value.id), obj2);
           }
@@ -2286,7 +2286,7 @@ class MessagesHandlers {
                     const obj4 = { guild, analyticsData: obj3 };
                     tmpResult6 = GuildAntiRaidUtils;
                     const obj8 = ActionSheetActionCreatorsDefault;
-                    obj8.openLazy(asyncRequire(12438, tmp2.paths), "GuildIncidentActionsActionSheet", obj4);
+                    obj8.openLazy(asyncRequire(12498, tmp2.paths), "GuildIncidentActionsActionSheet", obj4);
                   }
                 }
                 if (GuildMemberStore.isMember(guild.id, message.author.id)) {
@@ -2330,7 +2330,7 @@ class MessagesHandlers {
                 if (tmpResult6.isAutomodNotification(message)) {
                   const obj2 = { guildId: channel.guild_id, messageId };
                   const obj5 = ActionSheetActionCreatorsDefault;
-                  obj5.openLazy(asyncRequire(12479, tmp2.paths), "GuildRaidResolveActionSheet", obj2);
+                  obj5.openLazy(asyncRequire(12539, tmp2.paths), "GuildRaidResolveActionSheet", obj2);
                 }
               }
               const tmpResult7 = AutomodMessageUtils;
@@ -2499,7 +2499,7 @@ class MessagesHandlers {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -2562,7 +2562,7 @@ class MessagesHandlers {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp14) {
           if (0 === c3) {
             c1 = 3;
@@ -2888,7 +2888,7 @@ class MessagesHandlers {
       const message = obj.params.getMessage(nativeSyntheticEventData.messageId);
       if (null != message) {
         const obj2 = { message };
-        const handleTapAppMessageEmbed = tmp(12883).handleTapAppMessageEmbed;
+        const handleTapAppMessageEmbed = tmp(12943).handleTapAppMessageEmbed;
         createAppMessageEmbed;
         const merged = Object.assign(nativeSyntheticEventData);
         const result = handleTapAppMessageEmbed(obj2);
@@ -2900,7 +2900,7 @@ class MessagesHandlers {
       const message = obj.params.getMessage(nativeSyntheticEventData.messageId);
       if (null != message) {
         const obj2 = { message };
-        const handleTapPreviewSharedClientTheme = tmp(12891).handleTapPreviewSharedClientTheme;
+        const handleTapPreviewSharedClientTheme = tmp(12951).handleTapPreviewSharedClientTheme;
         previewSharedClientTheme;
         const merged = Object.assign(nativeSyntheticEventData);
         const result = handleTapPreviewSharedClientTheme(obj2);
@@ -2912,7 +2912,7 @@ class MessagesHandlers {
       const message = obj.params.getMessage(nativeSyntheticEventData.messageId);
       if (null != message) {
         const obj2 = { message };
-        const handleSharedClientThemeViewed = tmp(12894).handleSharedClientThemeViewed;
+        const handleSharedClientThemeViewed = tmp(12954).handleSharedClientThemeViewed;
         sharedClientThemeViewed;
         const merged = Object.assign(nativeSyntheticEventData);
         const result = handleSharedClientThemeViewed(obj2);

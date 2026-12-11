@@ -1,29 +1,38 @@
 // Module ID: 7181
 // Function ID: 7182
 // Name: react
-// Dependencies: [19, 6961]
-// Exports: useBottomSheetContentSizeSetter
+// Dependencies: [19]
+// Exports: useStableCallback
 
 // Module 7181 (react)
 import react from "react" /* 19 */;
-import _mod6961 from "module_6961" /* 6961 */;
 
-const useCallback = react.useCallback;
+let current;
 
-export function useBottomSheetContentSizeSetter() {
-  let items;
-  const obj = _mod6961;
-  const bottomSheetInternal = obj.useBottomSheetInternal();
-  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
-  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
-  const obj2 = {
-    setContentSize: useCallback((arg0) => {
-      const tmp = enableDynamicSizing;
-      if (tmp) {
-        const result = animatedContentHeight.set(arg0);
-      }
-    }, items)
-  };
-  items = [enableDynamicSizing, animatedContentHeight];
-  return obj2;
+let _window;
+let c2;
+let c3;
+let map;
+({ useCallback: _window, useEffect: map, useLayoutEffect: c2, useRef: c3 } = react);
+
+export function useStableCallback(arg0) {
+  const _window = arg0;
+  map = _false(undefined);
+  React2(() => {
+    ref.current = current;
+  });
+  const tmp2 = map(() => () => {
+    ref.current = undefined;
+  }, []);
+  return React(() => {
+    const items = [...arguments];
+    current = ref.current;
+    let applyResult;
+    if (current != null) {
+      const items1 = [];
+      HermesBuiltin.arraySpread(items1, items, 0);
+      applyResult = HermesBuiltin.apply(current, items1, tmp2);
+    }
+    return applyResult;
+  }, []);
 }

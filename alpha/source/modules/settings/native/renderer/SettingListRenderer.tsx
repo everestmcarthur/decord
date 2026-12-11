@@ -1,22 +1,22 @@
-// Module ID: 16656
-// Function ID: 16657
+// Module ID: 16718
+// Function ID: 16719
 // Name: SettingListRenderer
-// Dependencies: [19, 17, 16657, 16472, 11819, 21, 5204, 575, 6908, 5725, 16658, 1634, 16659, 16664, 7587, 16665, 16668, 16669, 2024, 2]
+// Dependencies: [19, 17, 16719, 16532, 11870, 21, 5242, 575, 6947, 5762, 16720, 1634, 16721, 16726, 7626, 16727, 16730, 16731, 2024, 2]
 
-// Module 16656 (SettingListRenderer)
+// Module 16718 (SettingListRenderer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import TableRowGroup from "TableRowGroup" /* 6908 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11819 */;
-import SettingRenderer from "SettingRenderer" /* 16658 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16659 */;
-import SettingsSearchEmptyStateDefault from "SettingsSearchEmptyState" /* 16668 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import TableRowGroup from "TableRowGroup" /* 6947 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11870 */;
+import SettingRenderer from "SettingRenderer" /* 16720 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16721 */;
+import SettingsSearchEmptyStateDefault from "SettingsSearchEmptyState" /* 16730 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16657 */;
-import SettingBlocklistStore from "SettingBlocklistStore" /* 16472 */;
-import createStyles from "createStyles" /* 5204 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16719 */;
+import SettingBlocklistStore from "SettingBlocklistStore" /* 16532 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -118,10 +118,10 @@ const memoResult = react.memo(function SettingsList(node) {
     return obj.toSettingListItems(node, field);
   }, items);
   const ref = react.useRef(null);
-  let obj = node(16664);
+  let obj = node(16726);
   obj.useAutoScrollToSearchResultSetting(ref, memo, node.scrollTarget);
   const obj4 = { paddingBottom: bottom + field(575).space.PX_16 };
-  const FlashList = node(7587).FlashList;
+  const FlashList = node(7626).FlashList;
   const merged = Object.assign(tmp.contentContainer);
   return <View style={tmp.container}>{null}</View>;
 });

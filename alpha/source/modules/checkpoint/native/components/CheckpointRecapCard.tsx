@@ -1,24 +1,24 @@
-// Module ID: 12858
-// Function ID: 12859
+// Module ID: 12918
+// Function ID: 12919
 // Name: CheckpointRecapCard
-// Dependencies: [19, 17, 21, 575, 12581, 12583, 12615, 6161, 6503, 1659, 12576, 12584, 2]
+// Dependencies: [19, 17, 21, 575, 12641, 12643, 12675, 6198, 6540, 1659, 12636, 12644, 2]
 // Exports: default
 
-// Module 12858 (CheckpointRecapCard)
+// Module 12918 (CheckpointRecapCard)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6503 */;
-import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12581 */;
-import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12583 */;
-import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12615 */;
+import CheckpointCharacterAccessibilityUtils from "CheckpointCharacterAccessibilityUtils" /* 6540 */;
+import useCheckpointCharacterImagesDefault from "useCheckpointCharacterImages" /* 12641 */;
+import useCheckpointCompositeRevealStyleDefault from "useCheckpointCompositeRevealStyle" /* 12643 */;
+import CheckpointStepHeaderRefContextDefault from "CheckpointStepHeaderRefContext" /* 12675 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const _modDef1659 = tmp(1659);
-const CheckpointCardFrameDefault = tmp(12576);
-const CheckpointShareCardYearDefault = tmp(12584);
+const CheckpointCardFrameDefault = tmp(12636);
+const CheckpointShareCardYearDefault = tmp(12644);
 let View = react_native.View;
 const jsx = Fragment.jsx;
 const rect = { size: 240, top: nativeDefault.space.PX_16, left: -20 };
@@ -48,10 +48,10 @@ export default function CheckpointRecapCard(character) {
     const _Math2 = Math;
     bound = Math.min(Math.max(maxHeight / 268, 0.75), maxScale);
   }
-  const obj2 = character(6161);
+  const obj2 = character(6198);
   const characterCardColorPalette = obj2.getCharacterCardColorPalette(character);
   const items = [character];
-  const obj3 = character(6161);
+  const obj3 = character(6198);
   const primaryBackgroundColor = obj3.getCardColors(characterCardColorPalette).primaryBackgroundColor;
   const memo = obj.useMemo(() => {
     let checkpointCharacterAccessibilityLabel = null;
@@ -62,7 +62,7 @@ export default function CheckpointRecapCard(character) {
     return checkpointCharacterAccessibilityLabel;
   }, items);
   View = _modDef1659.View;
-  ({ path: character(12584).YEAR_PATH, x: 200 - character(12584).YEAR_WIDTH, color: primaryBackgroundColor });
+  ({ path: character(12644).YEAR_PATH, x: 200 - character(12644).YEAR_WIDTH, color: primaryBackgroundColor });
   CheckpointCardFrameDefault;
   CheckpointShareCardYearDefault;
   const tmp13 = <View style={tmp4}>{null}</View>;

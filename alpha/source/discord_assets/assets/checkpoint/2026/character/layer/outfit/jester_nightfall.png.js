@@ -1,8 +1,8 @@
-// Module ID: 6343
-// Function ID: 6344
+// Module ID: 6380
+// Function ID: 6381
 // Dependencies: [2]
 
-// Module 6343
+// Module 6380
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/jester_nightfall.png.js");

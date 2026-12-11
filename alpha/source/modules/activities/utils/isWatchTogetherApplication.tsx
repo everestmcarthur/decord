@@ -1,10 +1,10 @@
-// Module ID: 14197
-// Function ID: 14198
+// Module ID: 14258
+// Function ID: 14259
 // Name: isWatchTogetherApplication
 // Dependencies: [2150, 2]
 // Exports: default
 
-// Module 14197 (isWatchTogetherApplication)
+// Module 14258 (isWatchTogetherApplication)
 import Constants from "Constants" /* 2150 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 15491
-// Function ID: 15492
+// Module ID: 15552
+// Function ID: 15553
 // Name: InputHost
-// Dependencies: [5, 1071, 15492, 3, 15490, 15493, 5417, 15494, 1258, 2]
+// Dependencies: [5, 1071, 15553, 3, 15551, 15554, 5455, 15555, 1258, 2]
 
-// Module 15491 (InputHost)
+// Module 15552 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import RTCConnection from "RTCConnection" /* 5417 */;
-import InputEvent from "InputEvent" /* 15490 */;
-import PtcAnalytics from "PtcAnalytics" /* 15492 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15494 */;
+import RTCConnection from "RTCConnection" /* 5455 */;
+import InputEvent from "InputEvent" /* 15551 */;
+import PtcAnalytics from "PtcAnalytics" /* 15553 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 15555 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c1, c2;
+let c1, c2, logger;
 
 const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/pass_the_controller/InputHost.tsx");
@@ -82,7 +82,7 @@ class InputHost {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -119,7 +119,7 @@ class InputHost {
           } else {
             pid.hook = value;
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp9) {
           c2 = 3;
@@ -209,7 +209,7 @@ class InputHost {
   }
   _handleDrop(arg0) {
     const self = this;
-    const logger = this.logger;
+    logger = this.logger;
     logger.log("Received drop for session " + arg0);
     if (arg0 === this.holderSessionId) {
       self.endControl("guest_drop");

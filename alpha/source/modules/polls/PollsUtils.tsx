@@ -1,23 +1,23 @@
-// Module ID: 8408
-// Function ID: 8409
+// Module ID: 8449
+// Function ID: 8450
 // Name: PollsUtils
-// Dependencies: [5053, 8409, 6131, 5136, 5146, 8412, 1071, 1271, 504, 8413, 1088, 2160, 6509, 1113, 8411, 12, 5820, 2]
+// Dependencies: [5091, 8450, 6168, 5174, 5184, 8453, 1071, 1271, 504, 8454, 1088, 2160, 6546, 1113, 8452, 12, 5857, 2]
 // Exports: createPollExpiryTimestamp, createPollServerDataFromCreateRequest, filterOutUUID, formatPollResultNotificationCenterText, generateEmptyPollAnswer, generateLocalCreationAnswerId, getPollAnswerVotesTooltipText, getPollReplyPreview, getPollResultsReplyPreview, getPollResultsReplyPreviewMobile, getTotalVotes, hasNonVoteReactions, isAnswerFilled, isIncompleteAnswer, isPollCreationEmpty, useCanPostPollsInChannel
 
-// Module 8408 (PollsUtils)
+// Module 8449 (PollsUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl7 from "intl" /* 1113 */;
 import v1 from "v1" /* 1271 */;
 import utils_StringUtils from "utils/StringUtils" /* 2160 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5820 */;
-import useMessageAuthor from "useMessageAuthor" /* 6509 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8413 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8409 */;
-import MessageStore from "MessageStore" /* 6131 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import PollsConstants from "PollsConstants" /* 8412 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import useMessageAuthor from "useMessageAuthor" /* 6546 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8454 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8450 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import PollsConstants from "PollsConstants" /* 8453 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -28,14 +28,14 @@ let c10;
 let c9;
 let metroImportAll;
 let unpackModuleId;
-const f95084 = (rawName) => "poll_question_text" === rawName.rawName;
+const f95398 = (rawName) => "poll_question_text" === rawName.rawName;
 function getSampleOfVoterUsernamesForAnswer(message, id) {
   let blockedOrIgnored;
   let channel;
   const channelId = message.getChannelId();
   let tmp2 = closure_9;
   const obj = { id, name: "", animated: false };
-  const reactions = MessageReactionsStore.getReactions(channelId, message.id, obj, closure_9, channel(8411).ReactionTypes.VOTE);
+  const reactions = MessageReactionsStore.getReactions(channelId, message.id, obj, closure_9, channel(8452).ReactionTypes.VOTE);
   channel = ChannelStore.getChannel(channelId);
   let guildId = null;
   if (null != channel) {
@@ -122,7 +122,7 @@ const result = size.fileFinishedImporting("modules/polls/PollsUtils.tsx");
 
 export function generateEmptyPollAnswer() {
   let obj2;
-  const obj = { text: "t", image: "formatToPlainString", localCreationAnswerId: obj2.v4() };
+  const obj = { text: "t", image: "format", localCreationAnswerId: obj2.v4() };
   obj2 = v1;
   return obj;
 }
@@ -277,7 +277,7 @@ export function getPollResultsReplyPreview(message) {
   if (first != null) {
     const fields = first.fields;
     if (fields != null) {
-      const found = fields.find(f95084);
+      const found = fields.find(f95398);
       if (found != null) {
         str = found.rawValue;
       }
@@ -304,7 +304,7 @@ export function getPollResultsReplyPreviewMobile(message5) {
     if (first != null) {
       const fields = first.fields;
       if (fields != null) {
-        const found = fields.find(f95084);
+        const found = fields.find(f95398);
         if (found != null) {
           str = found.rawValue;
         }

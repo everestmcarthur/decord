@@ -1,9 +1,9 @@
-// Module ID: 10781
-// Function ID: 10782
+// Module ID: 10827
+// Function ID: 10828
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10781 (ConjureWebSocket)
+// Module 10827 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -203,6 +203,20 @@ class ConjureWebSocket {
     const error = new Error("Not connected");
     throw error;
   }
+  sendCaptureCover(combined) {
+    const self = this;
+    if (null != this.socket) {
+      const _WebSocket = WebSocket;
+      if (self.socket.readyState === WebSocket.OPEN) {
+        const socket = self.socket;
+        const _JSON = JSON;
+        const obj = { type: "capture_cover", nonce: combined };
+        socket.send(JSON.stringify(obj));
+      }
+    }
+    const error = new Error("Not connected");
+    throw error;
+  }
   sendPublish(destination_id, arg1) {
     let obj = arg1;
     if (arg1 === undefined) {
@@ -226,7 +240,16 @@ class ConjureWebSocket {
           obj4 = {};
         }
         const merged1 = Object.assign(obj4);
-        send(stringify(obj2));
+        if (null != obj.removedAppChannelIds) {
+          let obj6;
+          if (obj.removedAppChannelIds.length > 0) {
+            obj6 = { removed_app_channel_ids: obj.removedAppChannelIds };
+            const obj5 = { removed_app_channel_ids: obj.removedAppChannelIds };
+          }
+          const merged2 = Object.assign(obj6);
+          send(stringify(obj2));
+        }
+        obj6 = {};
       }
     }
     const error = new Error("WebSocket not open");
@@ -483,6 +506,19 @@ class ConjureWebSocket {
         const socket = self.socket;
         const _JSON = JSON;
         socket.send(JSON.stringify({ type: "builder_opened" }));
+      }
+    }
+    const error = new Error("WebSocket not open");
+    throw error;
+  }
+  sendBuilderClosed() {
+    const self = this;
+    if (null != this.socket) {
+      const _WebSocket = WebSocket;
+      if (self.socket.readyState === WebSocket.OPEN) {
+        const socket = self.socket;
+        const _JSON = JSON;
+        socket.send(JSON.stringify({ type: "builder_closed" }));
       }
     }
     const error = new Error("WebSocket not open");

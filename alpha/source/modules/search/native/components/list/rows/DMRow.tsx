@@ -1,27 +1,27 @@
-// Module ID: 19478
-// Function ID: 19479
+// Module ID: 19556
+// Function ID: 19557
 // Name: DMRow
-// Dependencies: [5, 32, 19, 17, 5205, 5586, 5146, 1071, 21, 5204, 575, 5725, 5259, 10578, 504, 9249, 1188, 9184, 14096, 19463, 2]
+// Dependencies: [5, 32, 19, 17, 5243, 5623, 5184, 1071, 21, 5242, 575, 5762, 5297, 10623, 504, 9296, 1188, 9231, 14157, 19541, 2]
 
-// Module 19478 (DMRow)
+// Module 19556 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import UserUtils from "UserUtils" /* 5259 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9184 */;
-import BotTagDefault from "BotTag" /* 9249 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10578 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14096 */;
+import UserUtils from "UserUtils" /* 5297 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9231 */;
+import BotTagDefault from "BotTag" /* 9296 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10623 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14157 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const UserUtilsDefault = UserUtils;
@@ -117,7 +117,7 @@ const memoResult = react.memo(function DMRow(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -157,7 +157,7 @@ const memoResult = react.memo(function DMRow(user) {
           c3 = 0;
           closure_128_8(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp20) {
         closure_2 = tmp20;

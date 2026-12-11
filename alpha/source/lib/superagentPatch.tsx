@@ -1,21 +1,21 @@
-// Module ID: 20150
-// Function ID: 20151
+// Module ID: 20229
+// Function ID: 20230
 // Name: superagentPatch
-// Dependencies: [5, 5623, 1071, 1288, 20151, 1382, 1453, 572, 1287, 502, 1363, 2196, 1389, 1258, 1381, 20152, 1114, 20153, 20154, 20156, 7, 1244, 20159, 2125, 5959, 17760, 7977, 6599, 20170, 5789, 20171, 1482, 2]
+// Dependencies: [5, 5660, 1071, 1288, 20230, 1382, 1453, 572, 1287, 502, 1363, 2196, 1389, 1258, 1381, 20231, 1114, 20232, 20233, 20235, 7, 1244, 20238, 2125, 5996, 17826, 8018, 6636, 20249, 5826, 20250, 1482, 2]
 
-// Module 20150 (superagentPatch)
+// Module 20229 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import RequestDefault from "Request" /* 1288 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 7977 */;
-import IdGenerator from "IdGenerator" /* 20151 */;
-import getTimeZoneDefault from "getTimeZone" /* 20153 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 20156 */;
-import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20170 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8018 */;
+import IdGenerator from "IdGenerator" /* 20230 */;
+import getTimeZoneDefault from "getTimeZone" /* 20232 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 20235 */;
+import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20249 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5623 */;
+import ExperimentStore from "ExperimentStore" /* 5660 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import HTTPUtils_mod from "HTTPUtils" /* 1287 */;
@@ -164,7 +164,7 @@ let obj3 = {
       const trafficContextHeaderValue = tmpResult4.getTrafficContextHeaderValue();
       const tmp27 = null != trafficContextHeaderValue && "" !== trafficContextHeaderValue;
       if (tmp27) {
-        const result10 = promise.set(tmp(20154).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+        const result10 = promise.set(tmp(20233).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
       }
       if (_default2.isTracingRequests) {
         const currentUser = _default4.getCurrentUser();
@@ -302,7 +302,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(20159, dependencyMap.paths), asyncRequire(5959, dependencyMap.paths)];
+        const items = [asyncRequire(20238, dependencyMap.paths), asyncRequire(5996, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -357,7 +357,7 @@ let obj3 = {
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = asyncRequire(17760, dependencyMap.paths);
+          const promise4 = asyncRequire(17826, dependencyMap.paths);
           const nextPromise2 = promise4.then((openMFAModal) => {
             openMFAModal.openMFAModal(closure_0.body.mfa, closure_1, closure_2);
           });
@@ -375,7 +375,7 @@ let obj3 = {
       code1 = body4.code;
     }
     if (isLimitedAccessErrorCode(statusCode, code1)) {
-      const promise3 = asyncRequire(6599, dependencyMap.paths);
+      const promise3 = asyncRequire(6636, dependencyMap.paths);
       promise3.then((result) => {
         result.default();
       });
@@ -383,14 +383,14 @@ let obj3 = {
     } else {
       const body5 = statusCode.body;
       let code2;
-      const isLimitedAccessErrorCode2 = tmp7(20170).isLimitedAccessErrorCode;
+      const isLimitedAccessErrorCode2 = tmp7(20249).isLimitedAccessErrorCode;
       const statusCode2 = statusCode.statusCode;
       GuildLimitedAccessUtils;
       if (body5 != null) {
         code2 = body5.code;
       }
       if (isLimitedAccessErrorCode2(statusCode2, code2)) {
-        const promise2 = asyncRequire(5789, dependencyMap.paths);
+        const promise2 = asyncRequire(5826, dependencyMap.paths);
         promise2.then((result) => {
           const body = closure_0.body;
           let guild_id;
@@ -409,7 +409,7 @@ let obj3 = {
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            const promise = asyncRequire(20171, dependencyMap.paths);
+            const promise = asyncRequire(20250, dependencyMap.paths);
             promise.then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
@@ -451,7 +451,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     }
   } else {
     try {
@@ -491,7 +491,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         obj.report("Network", "Network detected online, retrying " + closure_0);
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "IconComponent", done: "IconComponent" };
     } catch (tmp13) {
       c4 = 3;
       throw tmp13;

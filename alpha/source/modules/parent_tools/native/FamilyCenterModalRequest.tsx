@@ -1,10 +1,10 @@
-// Module ID: 12530
-// Function ID: 12531
+// Module ID: 12590
+// Function ID: 12591
 // Name: FamilyCenterModalRequest
-// Dependencies: [5, 19, 17, 1389, 8301, 21, 5204, 575, 1506, 563, 8302, 12531, 12532, 8001, 8003, 1188, 1416, 1113, 2877, 5725, 5921, 12533, 12534, 12289, 6055, 5739, 5772, 12542, 12536, 38, 11894, 7874, 6662, 5865, 2123, 3599, 7993, 5861, 12546, 5851, 6845, 12089, 2]
+// Dependencies: [5, 19, 17, 1389, 8342, 21, 5242, 575, 1506, 563, 8343, 12591, 12592, 8042, 8044, 1188, 1416, 1113, 2881, 5762, 5958, 12593, 12594, 12349, 6092, 5776, 5809, 12602, 12596, 38, 11950, 7915, 6701, 5902, 2123, 3635, 8034, 5898, 12606, 5888, 6884, 12145, 2]
 // Exports: default
 
-// Module 12530 (FamilyCenterModalRequest)
+// Module 12590 (FamilyCenterModalRequest)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
@@ -13,26 +13,26 @@ import intl8 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useNavigation from "useNavigation" /* 1506 */;
 import Server from "Server" /* 2123 */;
-import _modDef2877 from "module_2877" /* 2877 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6662 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7874 */;
-import ModalScreen2 from "ModalScreen" /* 8001 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8302 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11894 */;
-import ModalFooter2 from "ModalFooter" /* 12289 */;
-import FamilyCenterModalRequestRouting from "FamilyCenterModalRequestRouting" /* 12531 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12536 */;
-import EnvelopeSpotIllustration from "EnvelopeSpotIllustration" /* 12542 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6701 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7915 */;
+import ModalScreen2 from "ModalScreen" /* 8042 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8343 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11950 */;
+import ModalFooter2 from "ModalFooter" /* 12349 */;
+import FamilyCenterModalRequestRouting from "FamilyCenterModalRequestRouting" /* 12591 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12596 */;
+import EnvelopeSpotIllustration from "EnvelopeSpotIllustration" /* 12602 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8301 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
-import NavigatorHeader_mod from "NavigatorHeader" /* 6845 */;
+import createStyles_mod from "createStyles" /* 5242 */;
+import NavigatorHeader_mod from "NavigatorHeader" /* 6884 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, navigation;
@@ -62,7 +62,7 @@ let size;
 let size1;
 let size2;
 let unpackModuleId;
-const f103918 = () => {
+const f104262 = () => {
   currentUser = currentUser.getCurrentUser();
   let prop;
   if (currentUser != null) {
@@ -272,22 +272,22 @@ class FamilyCenterModalRequestSuccess {
       const arr2 = ModalActionCreatorsDefault;
       let arr = arr2.pop();
     }
-    const ModalScreen = tmp2(8001).ModalScreen;
+    const ModalScreen = tmp2(8042).ModalScreen;
     const obj2 = { style: tmp.content, children: authStore2(View, obj3) };
     obj3 = { style: tmp.textWrapper, children: items1 };
     const obj4 = { style: tmp.illustration, children: unpackModuleId(EnvelopeSpotIllustration.EnvelopeSpotIllustration, { scale: 0.7 }) };
-    const ModalContent = tmp2(8003).ModalContent;
+    const ModalContent = tmp2(8044).ModalContent;
     items1 = [unpackModuleId(View, obj4), , ];
-    const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: intl.string(_modDef2877.EpwfZl) };
-    const Text = tmp2(5725).Text;
+    const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: intl.string(_modDef2881.EpwfZl) };
+    const Text = tmp2(5762).Text;
     intl = tmp2(1113).intl;
     items1[1] = unpackModuleId(Text, obj5);
     const obj6 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: format(dVtWId, { email }) };
-    const Text2 = tmp2(5725).Text;
+    const Text2 = tmp2(5762).Text;
     const intl2 = tmp2(1113).intl;
     format = intl2.format;
     email = undefined;
-    dVtWId = _modDef2877.dVtWId;
+    dVtWId = _modDef2881.dVtWId;
     if (stateFromStores != null) {
       email = stateFromStores.email;
     }
@@ -296,9 +296,9 @@ class FamilyCenterModalRequestSuccess {
     items1[2] = unpackModuleId(Text2, obj6);
     items2 = [unpackModuleId(ModalContent, obj8), ];
     const obj9 = { children: unpackModuleId(Button, obj10) };
-    const ModalFooter = tmp2(12289).ModalFooter;
+    const ModalFooter = tmp2(12349).ModalFooter;
     obj10 = { size: "lg", text: intl3.string(intl8.t.cpT0Cq), onPress: callback };
-    Button = tmp2(5739).Button;
+    Button = tmp2(5776).Button;
     intl3 = tmp2(1113).intl;
     items2[1] = unpackModuleId(ModalFooter, obj9);
     return authStore2(ModalScreen, obj7);
@@ -335,13 +335,13 @@ class FamilyCenterModalRequestError {
     const CHECK = constants2.CHECK;
     const headerResult = metroImportAll[failureCode].header(obj4);
     const descriptionResult = metroImportAll[failureCode].description(obj4);
-    const ModalScreen = tmp2(8001).ModalScreen;
+    const ModalScreen = tmp2(8042).ModalScreen;
     const obj5 = { style: items1, children: unpackModuleId(View, obj6) };
     items1 = [tmp.ring, boxShadowStyle];
     const items2 = [tmp.iconContainer, ];
     obj6 = { style: items2, children: tmp14Result };
     items2[1] = icon === CHECK ? tmp.positive : tmp.negative;
-    const ModalContent = tmp2(8003).ModalContent;
+    const ModalContent = tmp2(8044).ModalContent;
     const tmp12 = constants2;
     if (icon === tmp12.CHECK) {
       const obj7 = { source: AssetRegistryDefault2, color: "#FFF" };
@@ -361,9 +361,9 @@ class FamilyCenterModalRequestError {
     items3[2] = unpackModuleId(Text_Text.Text, obj12);
     items4 = [authStore2(ModalContent, obj10), ];
     const obj13 = { children: unpackModuleId(Button, obj14) };
-    const ModalFooter = tmp2(12289).ModalFooter;
+    const ModalFooter = tmp2(12349).ModalFooter;
     obj14 = { text: intl.string(intl8.t.cpT0Cq), onPress: callback };
-    Button = tmp2(5739).Button;
+    Button = tmp2(5776).Button;
     intl = tmp2(1113).intl;
     items4[1] = unpackModuleId(ModalFooter, obj13);
     return authStore2(ModalScreen, obj9);
@@ -395,7 +395,7 @@ function FamilyCenterPrereqLoading(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -439,7 +439,7 @@ function FamilyCenterPrereqLoading(arg0) {
                 const replaced1 = c2.replace(tmp.section, tmp.params);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp28) {
             c3 = 3;
@@ -504,8 +504,8 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   navigation = obj.useNavigation();
   let obj2 = navigation(563);
   const items = [UserStore];
-  const stateFromStores = obj2.useStateFromStores(items, f103918);
-  const tmp7 = stateFromStores(5865)(stateFromStores);
+  const stateFromStores = obj2.useStateFromStores(items, f104262);
+  const tmp7 = stateFromStores(5902)(stateFromStores);
   dependencyMap = tmp7;
   const items1 = [stateFromStores, tmp7, navigation];
   const effect = react.useEffect(() => {
@@ -515,22 +515,22 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
     }
   }, items1);
   const obj3 = navigation(1113);
-  const syncMessages = obj3.useSyncMessages(navigation(3599).messagesLoader);
+  const syncMessages = obj3.useSyncMessages(navigation(3635).messagesLoader);
   const callback = react.useCallback(() => {
     const obj = stateFromStores(closure_2[36]);
     const obj2 = { entryPoint: navigation(closure_2[37]).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION };
     const result = obj.showAgeVerificationGetStartedModal(obj2);
   }, []);
   const obj4 = { style: tmp.content, children: items2 };
-  const obj5 = { style: tmp.art, children: closure_11(navigation(12546).FamilyShieldSpotIllustration, {}) };
-  const ModalScreen = navigation(8001).ModalScreen;
+  const obj5 = { style: tmp.art, children: closure_11(navigation(12606).FamilyShieldSpotIllustration, {}) };
+  const ModalScreen = navigation(8042).ModalScreen;
   items2 = [closure_11(View, obj5), , ];
   const obj6 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: formatToPlainString(pQQMJ7, { username: str }) };
-  const Text = navigation(5725).Text;
+  const Text = navigation(5762).Text;
   const intl = navigation(1113).intl;
   formatToPlainString = intl.formatToPlainString;
   str = undefined;
-  pQQMJ7 = stateFromStores(2877).pQQMJ7;
+  pQQMJ7 = stateFromStores(2881).pQQMJ7;
   const tmp12 = View;
   if (teenIdentity != null) {
     str = teenIdentity.global_name;
@@ -547,17 +547,17 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
   }
   const obj7 = { children: items3 };
   items2[1] = closure_11(Text, obj6);
-  const obj8 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: intl2.format(stateFromStores(2877)["0o3yg8"], { link: "https://support.discord.com/hc/articles/14155060633623" }) };
-  const Text2 = tmp2(5725).Text;
+  const obj8 = { variant: "body-sm/medium", color: "text-muted", style: tmp.description, children: intl2.format(stateFromStores(2881)["0o3yg8"], { link: "https://support.discord.com/hc/articles/14155060633623" }) };
+  const Text2 = tmp2(5762).Text;
   intl2 = tmp2(1113).intl;
   items2[2] = closure_11(Text2, obj8);
   items3 = [closure_12(tmp12, obj4), ];
   const obj9 = { children: closure_12(ButtonGroup, obj10) };
-  const ModalFooter = tmp2(12289).ModalFooter;
+  const ModalFooter = tmp2(12349).ModalFooter;
   obj10 = { children: items4 };
-  ButtonGroup = tmp2(6055).ButtonGroup;
-  const obj11 = { variant: "primary", text: intl3.string(stateFromStores(3599)["cI+bc/"]), onPress: callback };
-  const Button = tmp2(5739).Button;
+  ButtonGroup = tmp2(6092).ButtonGroup;
+  const obj11 = { variant: "primary", text: intl3.string(stateFromStores(3635)["cI+bc/"]), onPress: callback };
+  const Button = tmp2(5776).Button;
   intl3 = tmp2(1113).intl;
   items4 = [closure_11(Button, obj11), ];
   const obj12 = {
@@ -568,7 +568,7 @@ function FamilyCenterConfirmAgeScreen(teenIdentity) {
       return arr.pop();
     }
   };
-  const Button2 = tmp2(5739).Button;
+  const Button2 = tmp2(5776).Button;
   intl4 = tmp2(1113).intl;
   items4[1] = closure_11(Button2, obj12);
   items3[1] = closure_11(ModalFooter, obj9);
@@ -625,7 +625,7 @@ function FamilyCenterPrereqInvalidCodeScreen() {
   let intl2;
   let intl3;
   let obj2;
-  const obj = { title: intl.string(_modDef2877.ewSb6o), description: intl2.string(_modDef2877.jcUN2F), primaryButton: obj2 };
+  const obj = { title: intl.string(_modDef2881.ewSb6o), description: intl2.string(_modDef2881.jcUN2F), primaryButton: obj2 };
   intl = intl8.intl;
   intl2 = intl8.intl;
   obj2 = { text: intl3.string(intl8.t.WAI6xu), onPress: ModalActionCreatorsDefault.pop };
@@ -643,8 +643,8 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   navigation = obj.useNavigation();
   let obj2 = navigation(563);
   const items = [UserStore];
-  const stateFromStores = obj2.useStateFromStores(items, f103918);
-  const tmp3 = stateFromStores(5865)(stateFromStores);
+  const stateFromStores = obj2.useStateFromStores(items, f104262);
+  const tmp3 = stateFromStores(5902)(stateFromStores);
   dependencyMap = tmp3;
   const items1 = [stateFromStores, tmp3, navigation];
   const effect = react.useEffect(() => {
@@ -653,7 +653,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
       const replaced = navigation.replace(FamilyCenterModalRequestRouting.FamilyCenterModalRequestSections.VERIFYING);
     }
   }, items1);
-  const obj3 = { title: intl.string(stateFromStores(2877).BQFHXW), description: intl2.format(stateFromStores(2877).WDjaKn, obj4), primaryButton: obj5 };
+  const obj3 = { title: intl.string(stateFromStores(2881).BQFHXW), description: intl2.format(stateFromStores(2881).WDjaKn, obj4), primaryButton: obj5 };
   const callback = react.useCallback(() => {
     const obj = stateFromStores(closure_2[36]);
     const obj2 = { entryPoint: navigation(closure_2[37]).AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION };
@@ -662,7 +662,7 @@ function FamilyCenterPrereqMustBeAdultScreen() {
   intl = navigation(1113).intl;
   intl2 = navigation(1113).intl;
   obj4 = { link: { onClick: callback } };
-  obj5 = { text: intl3.string(navigation(1113).t["NX+WJN"]), onPress: stateFromStores(5772).pop };
+  obj5 = { text: intl3.string(navigation(1113).t["NX+WJN"]), onPress: stateFromStores(5809).pop };
   intl3 = navigation(1113).intl;
   return closure_11(FamilyCenterPrereqScreen, obj3);
 }
@@ -826,8 +826,8 @@ export default function FamilyCenterRequestModal(userId) {
     obj12 = NavigatorHeader;
     return obj;
   }, items);
-  let obj = { initialRouteName: userId(12531).FamilyCenterModalRequestSections.PREREQ_LOADING, screens: memo, headerBackTitle: intl.string(userId(1113).t["13/7kX"]) };
-  const Modal = userId(12089).Modal;
+  let obj = { initialRouteName: userId(12591).FamilyCenterModalRequestSections.PREREQ_LOADING, screens: memo, headerBackTitle: intl.string(userId(1113).t["13/7kX"]) };
+  const Modal = userId(12145).Modal;
   intl = userId(1113).intl;
   return closure_11(Modal, obj);
 };

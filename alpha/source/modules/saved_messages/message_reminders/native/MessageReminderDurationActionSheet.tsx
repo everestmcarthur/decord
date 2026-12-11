@@ -1,22 +1,22 @@
-// Module ID: 11554
-// Function ID: 11555
+// Module ID: 11604
+// Function ID: 11605
 // Name: MessageReminderDurationActionSheet
-// Dependencies: [32, 19, 11541, 21, 5204, 575, 504, 1088, 11551, 7612, 1113, 6826, 6849, 11555, 6817, 5634, 5772, 10030, 2125, 2175, 7613, 6908, 6840, 2]
+// Dependencies: [32, 19, 11591, 21, 5242, 575, 504, 1088, 11601, 7651, 1113, 6865, 6888, 11605, 6856, 5671, 5809, 10076, 2125, 2175, 7652, 6947, 6879, 2]
 // Exports: default
 
-// Module 11554 (MessageReminderDurationActionSheet)
+// Module 11604 (MessageReminderDurationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import TableRow2 from "TableRow" /* 6817 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6849 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7612 */;
-import MessageRemindersTypes from "MessageRemindersTypes" /* 11555 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import TableRow2 from "TableRow" /* 6856 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6888 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
+import MessageRemindersTypes from "MessageRemindersTypes" /* 11605 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11541 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11591 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -63,12 +63,12 @@ export default function MessageReminderDurationActionSheet(createReminder) {
     };
   }, []);
   let dueAt;
-  const useDueInString = createReminder(11551).useDueInString;
-  createReminder(11551);
+  const useDueInString = createReminder(11601).useDueInString;
+  createReminder(11601);
   if (stateFromStores != null) {
     dueAt = stateFromStores.saveData.dueAt;
   }
-  const obj3 = { dueAt, now: tmp7, type: tmp2(11551).DueInStringTypes.SHORT };
+  const obj3 = { dueAt, now: tmp7, type: tmp2(11601).DueInStringTypes.SHORT };
   const dueInString = useDueInString(obj3);
   dueInText = dueInString.dueInText;
   isOverdue = dueInString.isOverdue;
@@ -85,7 +85,7 @@ export default function MessageReminderDurationActionSheet(createReminder) {
     tmpResult = null != onBack;
     if (tmpResult) {
       const obj2 = { accessibilityRole: "button", accessibilityLabel: intl2.string(intl3.t["13/7kX"]), onPress: tmp4, children: metroRequire(ArrowLargeLeftIcon.ArrowLargeLeftIcon, { size: "md" }) };
-      const PressableOpacity = tmp2(6826).PressableOpacity;
+      const PressableOpacity = tmp2(6865).PressableOpacity;
       intl2 = tmp2(1113).intl;
       tmpResult = tmp(PressableOpacity, obj2);
     }
@@ -144,13 +144,13 @@ export default function MessageReminderDurationActionSheet(createReminder) {
     return mapped;
   }, items2);
   const obj4 = { header: memo, bodyStyles: tmp.body, startExpanded: true, children: items3 };
-  const BottomSheet = tmp2(7613).BottomSheet;
-  items3 = [dueInText(tmp2(6908).TableRowGroup, { hasIcons: false, children: memo1 }), ];
+  const BottomSheet = tmp2(7652).BottomSheet;
+  items3 = [dueInText(tmp2(6947).TableRowGroup, { hasIcons: false, children: memo1 }), ];
   let tmp15Result = null != removeReminder;
   const tmp14 = isOverdue;
   if (tmp15Result) {
     const obj5 = {
-      icon: dueInText(tmp2(6840).CheckmarkLargeIcon, {}),
+      icon: dueInText(tmp2(6879).CheckmarkLargeIcon, {}),
       label: intl.string(tmp2(1113).t.yjGtdJ),
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
@@ -160,7 +160,7 @@ export default function MessageReminderDurationActionSheet(createReminder) {
       start: true,
       end: true
     };
-    let TableRow = tmp2(6817).TableRow;
+    let TableRow = tmp2(6856).TableRow;
     intl = tmp2(1113).intl;
     tmp15Result = tmp15(TableRow, obj5, "remove-reminder");
   }

@@ -1,20 +1,20 @@
-// Module ID: 18068
-// Function ID: 18069
+// Module ID: 18134
+// Function ID: 18135
 // Name: ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting
-// Dependencies: [8300, 8439, 16793, 8620, 16797, 1113, 16803, 1197, 11818, 2]
+// Dependencies: [8341, 8480, 16855, 8667, 16859, 1113, 16865, 1197, 11869, 2]
 // Exports: onObscuredContentNonFriendsDmOnPress, useObscuredContentNonFriendsDmSettingValue
 
-// Module 18068 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
+// Module 18134 (ParentalControlsExplicitMediaFiltersNonFriendsDMsSetting)
 import intl3 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16793 */;
-import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16797 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
+import FamilyCenterControlledSettingsUtils from "FamilyCenterControlledSettingsUtils" /* 16859 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ExplicitMediaRedactionUtils = tmp(8620);
+const ExplicitMediaRedactionUtils = tmp(8667);
 function useObscuredContentNonFriendsDmSettingValue() {
   const obj = useParentalControlSettings;
   const parentalControlledExplicitContentSettings = obj.useParentalControlledExplicitContentSettings();
@@ -34,7 +34,7 @@ function onObscuredContentNonFriendsDmOnPress() {
   let items;
   const selectedTeenId = FamilyCenterStore.getSelectedTeenId();
   if (null != selectedTeenId) {
-    let obj = selectedTeenId(16797);
+    let obj = selectedTeenId(16859);
     const explicitContentNonFriendDm = obj.getExplicitContentSettingOrDefault(selectedTeenId).explicitContentNonFriendDm;
     const intl = selectedTeenId(1113).intl;
     const stringResult = intl.string(selectedTeenId(1113).t.GYpoAq);
@@ -49,8 +49,8 @@ function onObscuredContentNonFriendsDmOnPress() {
         },
       currentValue: explicitContentNonFriendDm
     };
-    const handleSensitiveMediaFilterPress = selectedTeenId(16803).handleSensitiveMediaFilterPress;
-    selectedTeenId(16803);
+    const handleSensitiveMediaFilterPress = selectedTeenId(16865).handleSensitiveMediaFilterPress;
+    selectedTeenId(16865);
     intl2 = selectedTeenId(1113).intl;
     items = [selectedTeenId(1197).ExplicitContentRedaction.SHOW];
     let result = handleSensitiveMediaFilterPress(obj2);

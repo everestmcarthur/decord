@@ -1,20 +1,20 @@
-// Module ID: 14861
-// Function ID: 14862
+// Module ID: 14921
+// Function ID: 14922
 // Name: GuildTemplateEmbed
-// Dependencies: [17, 6029, 6030, 5836, 8399, 1113, 8373, 575, 5211, 12330, 12331, 14862, 2]
+// Dependencies: [17, 6066, 6067, 5873, 8440, 1113, 8414, 575, 5249, 12390, 12391, 14922, 2]
 // Exports: createGuildTemplateEmbed
 
-// Module 14861 (GuildTemplateEmbed)
+// Module 14921 (GuildTemplateEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
-import shared from "shared" /* 5211 */;
-import Constants from "Constants" /* 5836 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6030 */;
-import react_native2 from "react-native" /* 8373 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8399 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14862 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6029 */;
+import shared from "shared" /* 5249 */;
+import Constants from "Constants" /* 5873 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6067 */;
+import react_native2 from "react-native" /* 8414 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8440 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14922 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -57,9 +57,9 @@ export function createGuildTemplateEmbed(code, arg1) {
     resolveAssetSource = Image.resolveAssetSource;
     const obj3 = shared;
     if (obj3.isThemeDark(arg1)) {
-      tmpResult = tmp(12330);
+      tmpResult = tmp(12390);
     } else {
-      tmpResult = tmp(12331);
+      tmpResult = tmp(12391);
     }
     return obj;
   } else {

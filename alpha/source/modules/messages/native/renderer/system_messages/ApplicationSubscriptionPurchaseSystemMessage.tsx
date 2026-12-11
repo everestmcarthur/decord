@@ -1,14 +1,14 @@
-// Module ID: 8508
-// Function ID: 8509
+// Module ID: 8549
+// Function ID: 8550
 // Name: ApplicationSubscriptionPurchaseSystemMessage
-// Dependencies: [8425, 8457, 8427, 8429, 2]
+// Dependencies: [8466, 8498, 8468, 8470, 2]
 // Exports: createApplicationSubscriptionPurchaseSystemMessage
 
-// Module 8508 (ApplicationSubscriptionPurchaseSystemMessage)
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8425 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8427 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8429 */;
-import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8457 */;
+// Module 8549 (ApplicationSubscriptionPurchaseSystemMessage)
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
+import ApplicationSubscriptionSystemMessageUtils from "ApplicationSubscriptionSystemMessageUtils" /* 8498 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ApplicationSubscriptionPurchaseSystemMessage.tsx");

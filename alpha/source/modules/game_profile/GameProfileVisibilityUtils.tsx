@@ -1,12 +1,12 @@
-// Module ID: 9537
-// Function ID: 9538
+// Module ID: 9583
+// Function ID: 9584
 // Name: GameProfileVisibilityUtils
-// Dependencies: [9353, 6796, 2]
+// Dependencies: [9400, 6835, 2]
 // Exports: isGameDisplayable
 
-// Module 9537 (GameProfileVisibilityUtils)
-import useGameProfileObscured from "useGameProfileObscured" /* 6796 */;
-import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 9353 */;
+// Module 9583 (GameProfileVisibilityUtils)
+import useGameProfileObscured from "useGameProfileObscured" /* 6835 */;
+import useShouldOpenGameProfileModal from "useShouldOpenGameProfileModal" /* 9400 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/GameProfileVisibilityUtils.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 13262
-// Function ID: 13263
+// Module ID: 13322
+// Function ID: 13323
 // Name: SearchQueryStore
-// Dependencies: [5053, 5146, 1389, 9059, 9058, 1071, 5821, 1113, 13255, 13263, 2167, 504, 572, 2]
+// Dependencies: [5091, 5184, 1389, 9106, 9105, 1071, 5858, 1113, 13315, 13323, 2167, 504, 572, 2]
 
-// Module 13262 (SearchQueryStore)
+// Module 13322 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackingConstants from "TrackingConstants" /* 9058 */;
-import SearchUtils from "SearchUtils" /* 13255 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13263 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import TrackingConstants from "TrackingConstants" /* 9105 */;
+import SearchUtils from "SearchUtils" /* 13315 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13323 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
-import SearchConstants from "SearchConstants" /* 9059 */;
+import SearchConstants from "SearchConstants" /* 9106 */;
 import Constants from "Constants" /* 1071 */;
 import FunctionUtils from "FunctionUtils" /* 2167 */;
 import size from "module_2" /* 2 */;
@@ -193,7 +193,7 @@ class SearchQueryStateManager {
       let items1;
       let channelName;
       if (null != channel) {
-        const obj2 = obj(5821);
+        const obj2 = obj(5858);
         channelName = obj2.computeChannelName(channel, UserStore, RelationshipStore);
       }
       if (null == channelName) {
@@ -205,7 +205,7 @@ class SearchQueryStateManager {
         let str = ": ";
         stringResult = intl.string(obj(1113).t.WNpFHa);
         items1 = [obj3];
-        obj4 = obj(13255);
+        obj4 = obj(13315);
       }
       items = items1;
     }

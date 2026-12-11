@@ -1,17 +1,17 @@
-// Module ID: 16360
-// Function ID: 16361
+// Module ID: 16420
+// Function ID: 16421
 // Name: setActivity
-// Dependencies: [32, 109, 5, 2171, 5883, 1071, 16319, 5841, 16312, 7751, 572, 16355, 5587, 7890, 12190, 12192, 12, 1088, 7759, 1258, 2]
+// Dependencies: [32, 109, 5, 2171, 5920, 1071, 16379, 5878, 16371, 7790, 572, 16415, 5624, 7931, 12250, 12252, 12, 1088, 7798, 1258, 2]
 
-// Module 16360 (setActivity)
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
+// Module 16420 (setActivity)
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import Constants_mod from "Constants" /* 5883 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16319 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16379 */;
 import size from "module_2" /* 2 */;
 
 let c17, c18;
@@ -71,7 +71,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         while (true) {

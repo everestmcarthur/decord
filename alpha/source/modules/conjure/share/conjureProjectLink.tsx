@@ -1,10 +1,10 @@
-// Module ID: 5847
-// Function ID: 5848
+// Module ID: 5884
+// Function ID: 5885
 // Name: conjureProjectLink
 // Dependencies: [2]
 // Exports: conjureProjectLinkCode, conjureProjectLinkTicket, isConjureShareTicketExpired
 
-// Module 5847 (conjureProjectLink)
+// Module 5884 (conjureProjectLink)
 import size from "module_2" /* 2 */;
 
 function parseConjureProjectLink(uRL) {

@@ -1,23 +1,23 @@
-// Module ID: 19654
-// Function ID: 19655
+// Module ID: 19732
+// Function ID: 19733
 // Name: ChannelDetailsNavigator
-// Dependencies: [19, 17, 5053, 10632, 1071, 19470, 21, 10641, 563, 7735, 11447, 9037, 1113, 13780, 1258, 8230, 19655, 7329, 6851, 5380, 19714, 1381, 19715, 19716, 11926, 11927, 11939, 19717, 19718, 19550, 11924, 2]
+// Dependencies: [19, 17, 5091, 10677, 1071, 19548, 21, 10686, 563, 7774, 11497, 9084, 1113, 13837, 1258, 8271, 19733, 7368, 6890, 5418, 19792, 1381, 19793, 19794, 11982, 11983, 11995, 19795, 19796, 19628, 11980, 2]
 
-// Module 19654 (ChannelDetailsNavigator)
+// Module 19732 (ChannelDetailsNavigator)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HeaderShared from "HeaderShared" /* 9037 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10632 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11447 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13780 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19470 */;
-import ChannelSettingsModal from "ChannelSettingsModal" /* 19655 */;
+import HeaderShared from "HeaderShared" /* 9084 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10677 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11497 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13837 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19548 */;
+import ChannelSettingsModal from "ChannelSettingsModal" /* 19733 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10641 */;
+import NativeStackView from "NativeStackView" /* 10686 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -37,13 +37,13 @@ function ConnectedCreateThreadHeaderButton(channelId) {
 function CreateThreadHeaderButton(channel) {
   let intl;
   channel = channel.channel;
-  let obj = channel(7735);
+  let obj = channel(7774);
   [][0] = channel;
   const canStartThread = obj.useCanStartThread(channel);
   let tmp5 = null;
   if (canStartThread) {
     const obj2 = { accessibilityLabel: intl.string(channel(1113).t.rBIGBL), onPress: tmp4, source: AssetRegistryDefault };
-    const HeaderIconButton = tmp(9037).HeaderIconButton;
+    const HeaderIconButton = tmp(9084).HeaderIconButton;
     intl = tmp(1113).intl;
     tmp5 = closure_9(HeaderIconButton, obj2);
   }

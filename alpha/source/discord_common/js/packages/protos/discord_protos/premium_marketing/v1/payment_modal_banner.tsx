@@ -1,11 +1,11 @@
-// Module ID: 9597
-// Function ID: 9598
+// Module ID: 9643
+// Function ID: 9644
 // Name: payment_modal_banner
-// Dependencies: [32, 1198, 9590, 2]
+// Dependencies: [32, 1198, 9636, 2]
 
-// Module 9597 (payment_modal_banner)
+// Module 9643 (payment_modal_banner)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9590 */;
+import localized_string from "localized_string" /* 9636 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

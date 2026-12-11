@@ -1,14 +1,14 @@
-// Module ID: 14113
-// Function ID: 14114
+// Module ID: 14174
+// Function ID: 14175
 // Name: TopPattern
-// Dependencies: [19, 21, 9192, 14114, 14115, 14116, 5211, 5921, 2]
+// Dependencies: [19, 21, 9239, 14175, 14176, 14177, 5249, 5958, 2]
 // Exports: TopPattern, getTopPatternSource, useTopPatternSource
 
-// Module 14113 (TopPattern)
+// Module 14174 (TopPattern)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5211 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import _mod9192 from "module_9192" /* 9192 */;
+import shared from "shared" /* 5249 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import _mod9239 from "module_9239" /* 9239 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/TopPattern.tsx");
 
 export function getTopPatternSource(theme) {
-  const obj = _mod9192;
+  const obj = _mod9239;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useTopPatternSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9192;
+  const obj2 = _mod9239;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function TopPattern(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9192;
+  const obj2 = _mod9239;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

@@ -1,17 +1,17 @@
-// Module ID: 13521
-// Function ID: 13522
+// Module ID: 13581
+// Function ID: 13582
 // Name: GuildPowerupsSinglePerkCard
-// Dependencies: [19, 21, 13468, 13465, 13466, 13467, 13518, 13522, 2]
+// Dependencies: [19, 21, 13528, 13525, 13526, 13527, 13578, 13582, 2]
 // Exports: default
 
-// Module 13521 (GuildPowerupsSinglePerkCard)
+// Module 13581 (GuildPowerupsSinglePerkCard)
 import Fragment from "Fragment" /* 21 */;
-import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13465 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13466 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13467 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13468 */;
-import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13518 */;
-import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 13522 */;
+import usePowerupActiveStatusDefault from "usePowerupActiveStatus" /* 13525 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13526 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13527 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13528 */;
+import useGuildPowerupOnShowMoreDefault from "useGuildPowerupOnShowMore" /* 13578 */;
+import GuildPowerupsPerkCardDefault from "GuildPowerupsPerkCard" /* 13582 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

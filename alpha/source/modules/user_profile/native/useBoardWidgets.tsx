@@ -1,12 +1,12 @@
-// Module ID: 15037
-// Function ID: 15038
+// Module ID: 15096
+// Function ID: 15097
 // Name: useBoardWidgets
-// Dependencies: [19, 14915, 15038, 2]
+// Dependencies: [19, 14975, 15097, 2]
 // Exports: useBoardWidgets
 
-// Module 15037 (useBoardWidgets)
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14915 */;
-import BoardWidgetUtils from "BoardWidgetUtils" /* 15038 */;
+// Module 15096 (useBoardWidgets)
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 14975 */;
+import BoardWidgetUtils from "BoardWidgetUtils" /* 15097 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

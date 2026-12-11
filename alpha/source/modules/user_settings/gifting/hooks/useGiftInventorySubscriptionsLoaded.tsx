@@ -1,10 +1,10 @@
-// Module ID: 14157
-// Function ID: 14158
+// Module ID: 14218
+// Function ID: 14219
 // Name: useGiftInventorySubscriptionsLoaded
-// Dependencies: [5, 32, 19, 5956, 2]
+// Dependencies: [5, 32, 19, 5993, 2]
 // Exports: default
 
-// Module 14157 (useGiftInventorySubscriptionsLoaded)
+// Module 14218 (useGiftInventorySubscriptionsLoaded)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ export default function useGiftInventorySubscriptionsLoaded() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c2;
@@ -84,7 +84,7 @@ export default function useGiftInventorySubscriptionsLoaded() {
                 closure_0(succeeded);
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp15) {
             if (0 === c2) {

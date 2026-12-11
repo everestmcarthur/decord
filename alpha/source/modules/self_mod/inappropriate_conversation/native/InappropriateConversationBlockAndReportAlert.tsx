@@ -1,11 +1,11 @@
-// Module ID: 11703
-// Function ID: 11704
+// Module ID: 11753
+// Function ID: 11754
 // Name: InappropriateConversationBlockAndReportAlert
-// Dependencies: [19, 21, 11677, 11704, 1113, 2]
+// Dependencies: [19, 21, 11727, 11754, 1113, 2]
 
-// Module 11703 (InappropriateConversationBlockAndReportAlert)
+// Module 11753 (InappropriateConversationBlockAndReportAlert)
 import Fragment from "Fragment" /* 21 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11677 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11727 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

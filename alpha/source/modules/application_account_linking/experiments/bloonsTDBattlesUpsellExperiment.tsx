@@ -1,10 +1,10 @@
-// Module ID: 19846
-// Function ID: 19847
+// Module ID: 19924
+// Function ID: 19925
 // Name: bloonsTDBattlesUpsellExperiment
-// Dependencies: [1453, 19847, 2]
+// Dependencies: [1453, 19925, 2]
 
-// Module 19846 (bloonsTDBattlesUpsellExperiment)
-import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 19847 */;
+// Module 19924 (bloonsTDBattlesUpsellExperiment)
+import accountLinkUpsellExperimentConfig from "accountLinkUpsellExperimentConfig" /* 19925 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

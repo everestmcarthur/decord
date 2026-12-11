@@ -1,28 +1,28 @@
-// Module ID: 20891
-// Function ID: 20892
+// Module ID: 20970
+// Function ID: 20971
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1248, 2196, 502, 8903, 1381, 11583, 504, 9785, 1258, 20892, 1287, 7580, 2]
+// Dependencies: [5, 17, 1248, 2196, 502, 8950, 1381, 11633, 504, 9831, 1258, 20971, 1287, 7619, 2]
 
-// Module 20891 (NativeExperimentBridgeManager)
+// Module 20970 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9785 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20892 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9831 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 20971 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8903 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8950 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(11583);
+const YYTextReplacementExperiment = tmp(11633);
 function initializeExperiments() {
   return obj(...arguments);
 }
@@ -57,7 +57,7 @@ let headers = function _initializeExperiments() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ let headers = function _initializeExperiments() {
           c9 = true;
           closure_128_10();
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp9) {
         c2 = 3;

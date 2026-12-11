@@ -1,24 +1,24 @@
-// Module ID: 12041
-// Function ID: 12042
+// Module ID: 12096
+// Function ID: 12097
 // Name: PollsActionCreators
-// Dependencies: [5, 5137, 8392, 502, 5053, 8235, 6039, 6131, 8242, 11779, 1071, 38, 5632, 1113, 6597, 6601, 12042, 12044, 5584, 12, 504, 572, 8411, 12053, 5211, 12047, 6026, 9937, 5878, 2]
+// Dependencies: [5, 5175, 8433, 502, 5091, 8276, 6076, 6168, 8283, 11830, 1071, 38, 5669, 1113, 6634, 6638, 12097, 12099, 5621, 12, 504, 572, 8452, 12108, 5249, 12102, 6063, 9983, 5915, 2]
 
-// Module 12041 (PollsActionCreators)
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6597 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6601 */;
-import DraftStore from "DraftStore" /* 8235 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12042 */;
+// Module 12096 (PollsActionCreators)
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6638 */;
+import DraftStore from "DraftStore" /* 8276 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12097 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LurkingStore from "LurkingStore" /* 5137 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8392 */;
+import LurkingStore from "LurkingStore" /* 5175 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8433 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6039 */;
-import MessageStore from "MessageStore" /* 6131 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8242 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 11779 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
+import MessageStore from "MessageStore" /* 6168 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 11830 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -198,7 +198,7 @@ let obj = function _optimisticallySetAnswers() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -229,7 +229,7 @@ let obj = function _optimisticallySetAnswers() {
               value = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === tmp5) {
@@ -282,7 +282,7 @@ let obj = function _optimisticallySetAnswers() {
               return obj;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp8) {
           c5 = 3;
@@ -324,7 +324,7 @@ obj = function _handlePollSubmitVote() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -349,7 +349,7 @@ obj = function _handlePollSubmitVote() {
               items = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c8) {
@@ -482,7 +482,7 @@ obj = function _handlePollSubmitVote() {
               });
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp111) {
           if (0 === c7) {
@@ -511,7 +511,7 @@ obj = function _handleClearPollVote() {
       let intl2;
       messageId = 0;
       ({ channelId: c0, messageId: c1 } = channelId);
-      await "formatToPlainString";
+      await "format";
       const channel = closure_130_8.getChannel(channelId);
       if (null != channel) {
         if (closure_130_5.isLurking(channel.guild_id)) {
@@ -540,7 +540,7 @@ obj = function _handleClearPollVote() {
           return obj7;
         }
       }
-      await "JSON";
+      await "IconComponent";
       return value;
     })();
     iter.next();
@@ -614,7 +614,7 @@ obj = function _handlePollActionTapped() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -636,7 +636,7 @@ obj = function _handlePollActionTapped() {
               ({ channelId: c0, messageId: c1, type: c2 } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c3) {
@@ -690,7 +690,7 @@ obj = function _handlePollActionTapped() {
               return obj;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp32) {
           c4 = 3;
@@ -732,7 +732,7 @@ obj = function _createPoll() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -760,7 +760,7 @@ obj = function _createPoll() {
                 obj5 = undefined;
                 layout_type = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: null };
+                return { value: "format", done: null };
               }
             } else if (1 === layout_type) {
               if (arg0 === 1) {
@@ -865,7 +865,7 @@ obj = function _createPoll() {
                 duration = 0;
               }
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp33) {
             closure_3 = tmp33;
@@ -903,7 +903,7 @@ obj = function _endPollEarly() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -923,7 +923,7 @@ obj = function _endPollEarly() {
               ({ channelId: c0, messageId: c1 } = closure_0);
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -967,7 +967,7 @@ obj = function _endPollEarly() {
               return { value, done: true };
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp12) {
           c4 = 3;

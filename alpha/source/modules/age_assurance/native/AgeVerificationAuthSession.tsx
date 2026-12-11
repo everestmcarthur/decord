@@ -1,13 +1,13 @@
-// Module ID: 8019
-// Function ID: 8020
+// Module ID: 8060
+// Function ID: 8061
 // Name: AgeVerificationAuthSession
-// Dependencies: [5, 3, 560, 5947, 1381, 2]
+// Dependencies: [5, 3, 560, 5984, 1381, 2]
 // Exports: closeAgeVerificationAuthSession, getIsAgeVerificationAuthSessionAwaitingResult, getIsAgeVerificationAuthSessionOpen, openAgeVerificationAuthSession, useIsAgeVerificationAuthSessionOpen
 
-// Module 8019 (AgeVerificationAuthSession)
+// Module 8060 (AgeVerificationAuthSession)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_nativeDefault from "react-native" /* 5947 */;
+import react_nativeDefault from "react-native" /* 5984 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -58,7 +58,7 @@ let obj = function _openAgeVerificationAuthSession() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

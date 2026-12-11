@@ -1,12 +1,12 @@
-// Module ID: 12270
-// Function ID: 12271
+// Module ID: 12330
+// Function ID: 12331
 // Name: openUserProfileFromCodedLink
-// Dependencies: [1389, 11830, 5776, 2]
+// Dependencies: [1389, 11886, 5813, 2]
 // Exports: default
 
-// Module 12270 (openUserProfileFromCodedLink)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11830 */;
+// Module 12330 (openUserProfileFromCodedLink)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 11886 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

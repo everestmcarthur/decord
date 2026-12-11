@@ -1,23 +1,23 @@
-// Module ID: 19030
-// Function ID: 19031
+// Module ID: 19103
+// Function ID: 19104
 // Name: conjureStoredAttachments
-// Dependencies: [19, 19031, 19032, 572, 504, 2]
+// Dependencies: [19, 19104, 19105, 572, 504, 2]
 // Exports: fetchConjureStoredAttachments, useConjureStoredAttachment, useConjureStoredAttachments
 
-// Module 19030 (conjureStoredAttachments)
+// Module 19103 (conjureStoredAttachments)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19032 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 19105 */;
 import react from "react" /* 19 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19031 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19104 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f117957 = () => {
+const f118364 = () => {
 
 };
-const f117958 = () => set.delete(projectId);
+const f118365 = () => set.delete(projectId);
 let closure_5 = [];
 const set = new Set();
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureStoredAttachments.tsx");
@@ -37,8 +37,8 @@ export function fetchConjureStoredAttachments(projectId) {
       attachmentId(closure_2_2[3]);
       dispatch(obj);
     });
-    const catchPromise = nextPromise.catch(f117957);
-    catchPromise.finally(f117958);
+    const catchPromise = nextPromise.catch(f118364);
+    catchPromise.finally(f118365);
   }
 }
 export function useConjureStoredAttachments(projectId) {
@@ -82,8 +82,8 @@ export function useConjureStoredAttachment(context, attachmentId) {
           attachmentId(closure_2_2[3]);
           dispatch(obj);
         });
-        const catchPromise = nextPromise.catch(f117957);
-        catchPromise.finally(f117958);
+        const catchPromise = nextPromise.catch(f118364);
+        catchPromise.finally(f118365);
       }
     }
   }, items2);

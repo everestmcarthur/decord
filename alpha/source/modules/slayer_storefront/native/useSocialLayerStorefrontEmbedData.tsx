@@ -1,18 +1,18 @@
-// Module ID: 11845
-// Function ID: 11846
+// Module ID: 11901
+// Function ID: 11902
 // Name: useSocialLayerStorefrontEmbedData
-// Dependencies: [32, 5, 19, 6591, 7713, 11846, 5826, 5846, 11848, 11849, 504, 1257, 558, 7628, 11850, 11847, 2]
+// Dependencies: [32, 5, 19, 6628, 7752, 11902, 5863, 5883, 11904, 11905, 504, 1257, 558, 7667, 11906, 11903, 2]
 // Exports: collectSocialLayerStorefrontEmbedLinks, shouldRefreshSocialLayerStorefrontEmbed, useSocialLayerStorefrontEmbedData
 
-// Module 11845 (useSocialLayerStorefrontEmbedData)
+// Module 11901 (useSocialLayerStorefrontEmbedData)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import CodedLink from "CodedLink" /* 5826 */;
+import CodedLink from "CodedLink" /* 5863 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SKUStore from "SKUStore" /* 6591 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7713 */;
-import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 11846 */;
+import SKUStore from "SKUStore" /* 6628 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7752 */;
+import SocialLayerStorefrontEmbedStore from "SocialLayerStorefrontEmbedStore" /* 11902 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -255,11 +255,11 @@ export function useSocialLayerStorefrontEmbedData(stateFromStores) {
   const items7 = [tmp14];
   const tmp9Result = tmp9(tmp10[10]);
   const stateFromStoresArray = tmp9Result.useStateFromStoresArray(items6, () => {
-    const f130912 = (applicationId) => applicationId.applicationId;
+    const f131359 = (applicationId) => applicationId.applicationId;
     const mapped = closure_7.map((item) => stateFromStoresObject1.get(item));
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const items = [...new Set(found.map(f130912))];
-    new Set(found.map(f130912));
+    const items = [...new Set(found.map(f131359))];
+    new Set(found.map(f131359));
     return items;
   }, items7);
   const items8 = [stateFromStoresArray, stateFromStoresObject, stateFromStoresObject1];
@@ -314,7 +314,7 @@ export function useSocialLayerStorefrontEmbedData(stateFromStores) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c2;
@@ -351,7 +351,7 @@ export function useSocialLayerStorefrontEmbedData(stateFromStores) {
                 c2 = 0;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp7) {
             if (0 === c2) {

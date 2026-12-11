@@ -1,13 +1,13 @@
-// Module ID: 5389
-// Function ID: 5390
+// Module ID: 5427
+// Function ID: 5428
 // Name: conjureServerProject
-// Dependencies: [5387, 5390, 5391, 2]
+// Dependencies: [5425, 5428, 5429, 2]
 // Exports: conjureProjectRoute, conjureServerProjectGuildId, getConjureServerProjects
 
-// Module 5389 (conjureServerProject)
-import ConjureActivity from "ConjureActivity" /* 5390 */;
-import conjurePageRoutes from "conjurePageRoutes" /* 5391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
+// Module 5427 (conjureServerProject)
+import ConjureActivity from "ConjureActivity" /* 5428 */;
+import conjurePageRoutes from "conjurePageRoutes" /* 5429 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/server_workspace/conjureServerProject.tsx");

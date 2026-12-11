@@ -1,25 +1,25 @@
-// Module ID: 7761
-// Function ID: 7762
+// Module ID: 7800
+// Function ID: 7801
 // Name: ChannelMemberStore
-// Dependencies: [5623, 5785, 502, 5053, 5585, 5116, 5110, 5075, 5586, 7762, 1389, 1071, 1113, 5141, 1253, 12, 1083, 504, 572, 2]
+// Dependencies: [5660, 5822, 502, 5091, 5622, 5154, 5148, 5113, 5623, 7801, 1389, 1071, 1113, 5179, 1253, 12, 1083, 504, 572, 2]
 
-// Module 7761 (ChannelMemberStore)
+// Module 7800 (ChannelMemberStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import _modDef1253 from "module_1253" /* 1253 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
-import ExperimentStore from "ExperimentStore" /* 5623 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5785 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import ExperimentStore from "ExperimentStore" /* 5660 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5585 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildRoleStore from "GuildRoleStore" /* 5110 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7762 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -219,7 +219,7 @@ class MemberList {
             if (null != guild) {
               role = GuildRoleStore.getRole(guild.id, id);
             }
-            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "round" };
+            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "backgroundColor" };
             str = "";
             if (null != role) {
               str = role.name;
@@ -304,7 +304,7 @@ class MemberList {
             if (null != guild) {
               role = GuildRoleStore.getRole(guild.id, id);
             }
-            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "round" };
+            obj2 = { type: obj.GROUP, key: id, id, title: str, count, index: "backgroundColor" };
             str = "";
             if (null != role) {
               str = role.name;

@@ -1,14 +1,14 @@
-// Module ID: 19932
-// Function ID: 19933
+// Module ID: 20010
+// Function ID: 20011
 // Name: useFloatConjureAppsOffScreen
-// Dependencies: [19, 18891, 16400, 504, 5406, 2]
+// Dependencies: [19, 18963, 16460, 504, 5444, 2]
 // Exports: default
 
-// Module 19932 (useFloatConjureAppsOffScreen)
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5406 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16400 */;
+// Module 20010 (useFloatConjureAppsOffScreen)
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5444 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16460 */;
 import react from "react" /* 19 */;
-import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 18891 */;
+import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 18963 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -6,5 +6,7 @@
 // Module 7002 (react)
 import react from "react" /* 19 */;
 
+const context = react.createContext(null);
 
-export default react.createContext(false);
+export const BottomSheetContext = context;
+export const BottomSheetProvider = context.Provider;

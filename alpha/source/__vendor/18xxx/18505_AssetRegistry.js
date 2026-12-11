@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/waterwheels/discover/native/assets", width: 62, height: 62, scales: [2, 3], hash: "c621a199c95499adcb1829de46370771", name: "discover-steam-badge", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_role_subscriptions/native/images", width: 375, height: 120, scales: [2, 3], hash: "5ac140c0ecf6d86d0e8c0b66480112aa", name: "IAP_feature_education", type: "png" });

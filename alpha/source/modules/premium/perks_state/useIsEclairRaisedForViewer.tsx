@@ -1,41 +1,21 @@
-// Module ID: 10088
-// Function ID: 10089
+// Module ID: 10132
+// Function ID: 10133
 // Name: useIsEclairRaisedForViewer
-// Dependencies: [1389, 1391, 504, 9944, 2]
+// Dependencies: [9990, 2]
 // Exports: useIsEclairRaisedForViewer
 
-// Module 10088 (useIsEclairRaisedForViewer)
-import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 10132 (useIsEclairRaisedForViewer)
+import EclairExperiment2 from "EclairExperiment" /* 9990 */;
 import size from "module_2" /* 2 */;
 
-let currentUser;
-
-let tmp;
-const EclairExperiment2 = tmp(9944);
-const PremiumTypes = PremiumConstants.PremiumTypes;
 const result = size.fileFinishedImporting("modules/premium/perks_state/useIsEclairRaisedForViewer.tsx");
 
 export function useIsEclairRaisedForViewer(PremiumFeatureUpsell, showEclairUploadLimit) {
-  let TIER_2;
   let enabled = showEclairUploadLimit.showEclairUploadLimit;
-  const items = [UserStore];
-  const obj = get_initialized;
-  if (enabled) {
-    enabled = !obj.useStateFromStores(items, () => {
-      currentUser = currentUser.getCurrentUser();
-      let premiumType;
-      if (currentUser != null) {
-        premiumType = currentUser.premiumType;
-      }
-      return premiumType === TIER_2.TIER_2;
-    });
-  }
   const EclairExperiment = EclairExperiment2.EclairExperiment;
-  const obj2 = { location: PremiumFeatureUpsell };
+  const obj = { location: PremiumFeatureUpsell };
   if (enabled) {
-    enabled = EclairExperiment.useConfig(obj2, { autoTrackExposure: enabled }).enabled;
+    enabled = EclairExperiment.useConfig(obj, { autoTrackExposure: enabled }).enabled;
   }
   return enabled;
 }

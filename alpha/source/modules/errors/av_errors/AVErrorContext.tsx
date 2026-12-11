@@ -1,17 +1,17 @@
-// Module ID: 20906
-// Function ID: 20907
+// Module ID: 20985
+// Function ID: 20986
 // Name: AVErrorContext
-// Dependencies: [2137, 5413, 5107, 5781, 5436, 5786, 5572, 2]
+// Dependencies: [2137, 5451, 5145, 5818, 5474, 5823, 5609, 2]
 // Exports: getStreamErrorContext, getVoiceChannelErrorContext
 
-// Module 20906 (AVErrorContext)
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5436 */;
-import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5572 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5786 */;
+// Module 20985 (AVErrorContext)
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import sanitizeAudioDeviceHardwareIdDefault from "sanitizeAudioDeviceHardwareId" /* 5609 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5781 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import size from "module_2" /* 2 */;
 
 function getCommonErrorContext() {

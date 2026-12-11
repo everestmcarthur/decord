@@ -1,17 +1,17 @@
-// Module ID: 9792
-// Function ID: 9793
+// Module ID: 9838
+// Function ID: 9839
 // Name: QuestDecisionRoundtripTracker
-// Dependencies: [9684, 5550, 1071, 6076, 9667, 6033, 1258, 9706, 9793, 2]
+// Dependencies: [9730, 5588, 1071, 6113, 9713, 6070, 1258, 9752, 9839, 2]
 
-// Module 9792 (QuestDecisionRoundtripTracker)
+// Module 9838 (QuestDecisionRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import NetStats from "NetStats" /* 6033 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9667 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9706 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9684 */;
-import NetworkStore from "NetworkStore" /* 5550 */;
+import NetStats from "NetStats" /* 6070 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9713 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9752 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9730 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
 import size from "module_2" /* 2 */;
 
 function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {
@@ -58,7 +58,7 @@ function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {
     if (fetchedAt == null) {
       fetchedAt = null;
     }
-    tmp2Result = tmp2(9793);
+    tmp2Result = tmp2(9839);
     track(QUEST_DECISION_ROUNDTRIP, obj3);
   }
 }
@@ -199,7 +199,7 @@ class QuestDecisionRoundtripTracker {
             }
             const deliveredAdCreativeId = getDeliveredAdCreativeId(creative);
             let creative1;
-            const getDeliveredAdCreativeId2 = tmp12(9667).getDeliveredAdCreativeId;
+            const getDeliveredAdCreativeId2 = tmp12(9713).getDeliveredAdCreativeId;
             AdDecisionUtils;
             if (tmp6 != null) {
               creative1 = tmp6.creative;

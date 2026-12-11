@@ -1,18 +1,18 @@
-// Module ID: 19875
-// Function ID: 19876
+// Module ID: 19953
+// Function ID: 19954
 // Name: useLaunchPadAnimatedStyles
-// Dependencies: [11814, 1381, 5204, 18960, 12943, 1634, 1659, 5736, 2]
+// Dependencies: [11865, 1381, 5242, 19032, 13003, 1634, 1659, 5773, 2]
 // Exports: default
 
-// Module 19875 (useLaunchPadAnimatedStyles)
+// Module 19953 (useLaunchPadAnimatedStyles)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11814 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 12943 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 18960 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 11865 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13003 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19032 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, _undefined2;

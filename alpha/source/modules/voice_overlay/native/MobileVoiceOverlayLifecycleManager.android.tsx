@@ -1,31 +1,31 @@
-// Module ID: 16416
-// Function ID: 16417
+// Module ID: 16476
+// Function ID: 16477
 // Name: MobileVoiceOverlayLifecycleManager
-// Dependencies: [5053, 5134, 5075, 2137, 5136, 5413, 5146, 6044, 1389, 5409, 14387, 1071, 16417, 16418, 16419, 16420, 7874, 14620, 16421, 16422, 8226, 1113, 16423, 14408, 11009, 5821, 6067, 1258, 5584, 2127, 2]
+// Dependencies: [5091, 5172, 5113, 2137, 5174, 5451, 5184, 6081, 1389, 5447, 14448, 1071, 16477, 16478, 16479, 16480, 7915, 14681, 16481, 16482, 8267, 1113, 16483, 14469, 11057, 5858, 6104, 1258, 5621, 2127, 2]
 
-// Module 16416 (MobileVoiceOverlayLifecycleManager)
+// Module 16476 (MobileVoiceOverlayLifecycleManager)
 import intl12 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildChannelStore from "GuildChannelStore" /* 5134 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6067 */;
-import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11009 */;
-import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14408 */;
-import react_nativeDefault from "react-native" /* 16423 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
+import ForegroundServiceManagerDefault from "ForegroundServiceManager" /* 11057 */;
+import MobileVoiceOverlayActionCreatorsDefault from "MobileVoiceOverlayActionCreators" /* 14469 */;
+import react_nativeDefault from "react-native" /* 16483 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import SpeakingStore from "SpeakingStore" /* 6044 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
-import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14387 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import MobileVoiceOverlayStore from "MobileVoiceOverlayStore" /* 14448 */;
 import Constants from "Constants" /* 1071 */;
 import "AssetRegistry";
-import AssetRegistry from "AssetRegistry" /* 8226 */;
+import AssetRegistry from "AssetRegistry" /* 8267 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 

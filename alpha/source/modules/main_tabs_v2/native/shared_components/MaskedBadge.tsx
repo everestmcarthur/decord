@@ -1,16 +1,16 @@
-// Module ID: 9049
-// Function ID: 9050
+// Module ID: 9096
+// Function ID: 9097
 // Name: MaskedBadge
-// Dependencies: [19, 21, 5204, 575, 1188, 9050, 2]
+// Dependencies: [19, 21, 5242, 575, 1188, 9097, 2]
 // Exports: default
 
-// Module 9049 (MaskedBadge)
+// Module 9096 (MaskedBadge)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import shared_components_BadgeDefault from "shared_components/Badge" /* 9050 */;
+import shared_components_BadgeDefault from "shared_components/Badge" /* 9097 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

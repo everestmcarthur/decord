@@ -1,14 +1,14 @@
-// Module ID: 10754
-// Function ID: 10755
+// Module ID: 10799
+// Function ID: 10800
 // Name: useTrackFavoritesGuildUpsellModalOpened
-// Dependencies: [19, 1071, 7627, 7654, 1258, 2]
+// Dependencies: [19, 1071, 7666, 7693, 1258, 2]
 // Exports: default
 
-// Module 10754 (useTrackFavoritesGuildUpsellModalOpened)
+// Module 10799 (useTrackFavoritesGuildUpsellModalOpened)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7627 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7654 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

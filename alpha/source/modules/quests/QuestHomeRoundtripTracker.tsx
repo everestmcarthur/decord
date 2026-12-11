@@ -1,14 +1,14 @@
-// Module ID: 17216
-// Function ID: 17217
+// Module ID: 17282
+// Function ID: 17283
 // Name: QuestHomeRoundtripTracker
-// Dependencies: [1071, 1258, 5961, 5966, 9814, 2]
+// Dependencies: [1071, 1258, 5998, 6003, 9860, 2]
 
-// Module 17216 (QuestHomeRoundtripTracker)
+// Module 17282 (QuestHomeRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5961 */;
-import MetricEvents from "MetricEvents" /* 5966 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9814 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import MetricEvents from "MetricEvents" /* 6003 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9860 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -32,7 +32,7 @@ class QuestHomeRoundtripTracker {
     obj.track(AnalyticEvents.QUEST_HOME_ROUNDTRIP, obj2);
     if (Math.random() <= 0.1) {
       const obj3 = { name: MetricEvents.MetricEvents.QUEST_HOME_ROUNDTRIP, tags: items };
-      const distribution = tmp(5961).distribution;
+      const distribution = tmp(5998).distribution;
       MonitoringAgentDefault;
       const _HermesInternal = HermesInternal;
       items = ["includes_bounties:" + arg2, ];

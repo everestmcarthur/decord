@@ -1,15 +1,15 @@
-// Module ID: 11545
-// Function ID: 11546
+// Module ID: 11595
+// Function ID: 11596
 // Name: useBookmarksPagination
-// Dependencies: [19, 11541, 1071, 11544, 504, 11543, 11537, 2]
+// Dependencies: [19, 11591, 1071, 11594, 504, 11593, 11587, 2]
 // Exports: default
 
-// Module 11545 (useBookmarksPagination)
+// Module 11595 (useBookmarksPagination)
 import Constants from "Constants" /* 1071 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11537 */;
-import SavedMessagesActions from "SavedMessagesActions" /* 11544 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 11587 */;
+import SavedMessagesActions from "SavedMessagesActions" /* 11594 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11541 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 11591 */;
 import size from "module_2" /* 2 */;
 
 function loadMoreBookmarks() {

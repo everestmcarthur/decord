@@ -1,24 +1,24 @@
-// Module ID: 10027
-// Function ID: 10028
+// Module ID: 10073
+// Function ID: 10074
 // Name: ScheduledMessageEditContentModal
-// Dependencies: [5, 32, 19, 17, 5053, 21, 5204, 575, 1634, 9931, 504, 8597, 9991, 9990, 5772, 1113, 6852, 9037, 1381, 6845, 6826, 5725, 7415, 2]
+// Dependencies: [5, 32, 19, 17, 5091, 21, 5242, 575, 1634, 9977, 504, 8644, 10037, 10036, 5809, 1113, 6891, 9084, 1381, 6884, 6865, 5762, 7454, 2]
 // Exports: default
 
-// Module 10027 (ScheduledMessageEditContentModal)
+// Module 10073 (ScheduledMessageEditContentModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import Pressables from "Pressables" /* 6826 */;
-import MessageParserDefault from "MessageParser" /* 8597 */;
-import HeaderShared from "HeaderShared" /* 9037 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 9991 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Pressables from "Pressables" /* 6865 */;
+import MessageParserDefault from "MessageParser" /* 8644 */;
+import HeaderShared from "HeaderShared" /* 9084 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10037 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -84,7 +84,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
             arr.pop();
           }
           stateFromStores = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp8) {
         stateFromStores = 3;

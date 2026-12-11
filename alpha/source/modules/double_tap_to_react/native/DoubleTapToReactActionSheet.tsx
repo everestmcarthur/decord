@@ -1,10 +1,10 @@
-// Module ID: 13305
-// Function ID: 13306
+// Module ID: 13365
+// Function ID: 13366
 // Name: DoubleTapToReactActionSheet
-// Dependencies: [5, 32, 19, 17, 5205, 6081, 1071, 1392, 21, 5204, 1381, 575, 1659, 5751, 5734, 504, 5736, 5028, 5150, 8433, 1416, 7593, 1258, 7654, 11484, 1712, 5634, 7669, 5725, 1113, 13199, 13306, 5739, 2]
+// Dependencies: [5, 32, 19, 17, 5243, 6118, 1071, 1392, 21, 5242, 1381, 575, 1659, 5788, 5771, 504, 5773, 5066, 5188, 8474, 1416, 7632, 1258, 7693, 11534, 1712, 5671, 7708, 5762, 1113, 13259, 13366, 5776, 2]
 // Exports: default
 
-// Module 13305 (DoubleTapToReactActionSheet)
+// Module 13365 (DoubleTapToReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,21 +12,21 @@ import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import UserSettings from "UserSettings" /* 5028 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5150 */;
-import timing_timing from "timing/timing" /* 5751 */;
+import UserSettings from "UserSettings" /* 5066 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import timing_timing from "timing/timing" /* 5788 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import EmojiStore from "EmojiStore" /* 6081 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_0, set, set2, set3, set4;
+let _require, closure_0, set, set2, set3;
 
 let closure_12;
 let num2;
@@ -40,7 +40,7 @@ let obj7;
 let obj8;
 let tmp;
 let unpackModuleId;
-const DoubleTapToReactUtils = tmp(8433);
+const DoubleTapToReactUtils = tmp(8474);
 function EmojiConfetti(arg0) {
   let bottom;
   let emojiComponent;
@@ -109,7 +109,7 @@ function EmojiConfetti(arg0) {
     const withTimingResult3 = obj6.withTiming(0.3 * Math.random() + 0.5, { duration: 240 });
     const obj7 = timing_timing;
     set3(withSequence3(withTimingResult2, withTimingResult3, obj7.withTiming(0.5, { duration: 360 })));
-    set4 = tmp4.set;
+    const set4 = tmp4.set;
     const withSequence4 = _mod1659.withSequence;
     _mod1659;
     const obj8 = timing_timing;
@@ -395,7 +395,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -439,7 +439,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
           return obj.showDoubleTapEmojiUpdatedToast(obj2);
         }, 500);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp24) {
         c3 = 3;
         throw tmp24;
@@ -483,7 +483,7 @@ export default function DoubleTapToReactActionSheet(emoji) {
       DoubleTapToReactActionSheetTsx4.__workletHash = 601184467601;
       DoubleTapToReactActionSheetTsx4.__initData = tmp14;
       const withTiming2Result = withTiming2(1, { duration: 100 }, undefined, DoubleTapToReactActionSheetTsx4);
-      const tmp4Result = tmp4(5736);
+      const tmp4Result = tmp4(5773);
       const result1 = set(withSequence(withTimingResult, withTimingResult1, withTiming2Result, tmp4Result.withSpring(0, { stiffness: 2000, damping: 70, mass: 3 })));
     }
     if (null != ref.current) {

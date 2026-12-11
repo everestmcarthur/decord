@@ -1,37 +1,37 @@
-// Module ID: 9686
-// Function ID: 9687
+// Module ID: 9732
+// Function ID: 9733
 // Name: QuestActionCreators
-// Dependencies: [5, 9684, 9687, 6061, 5550, 6060, 9650, 9652, 6069, 1071, 3, 6072, 1287, 572, 5879, 1113, 9659, 1244, 5877, 1266, 9688, 9789, 6076, 9790, 9694, 7979, 7986, 9791, 9792, 6035, 9692, 5254, 6071, 9794, 9795, 9667, 9813, 1258, 9706, 9815, 9798, 1088, 9816, 9814, 9817, 2, 9819]
-// Exports: claimRewardModalReward, completeQuestPreview, dismissProgressTrackingFailureNotice, dismissQuestActivityModal, dismissQuestContent, enrollInQuest, fetchClaimedQuests, fetchEarnedQuestToDeliver, fetchQuest, fetchQuestHomeHero, fetchQuestHomeHeroPreview, fetchQuestPreview, fetchQuestRewardCode, fetchQuestToDeliver, fetchVideoTranscript, manualStopConsoleQuest, manuallyStartConsoleQuest, markAdContentSeen, markAdContentUnseen, markQuestDiscovered, overrideQuestForPlacement, questsVisibleMobileMessagesChanged, resetOptimisticProgress, resetQuestDismissibilityStatus, resetQuestPreviewStatus, resetQuestSeriesRewardPreviewStatus, resetRecentQuestCompletions, selectTaskPlatform, sendHeartbeat, setAutoEnroll, updateOptimisticProgress, updatePrevRestingQuestDockMode, updateQuestDockExpandedOnScreen, updateQuestDockVisibilityEligibility, updateVideoProgress
+// Dependencies: [5, 9730, 9733, 6098, 5588, 6097, 9696, 9698, 6106, 1071, 3, 6109, 1287, 572, 5916, 1113, 9705, 1244, 5914, 1266, 9734, 9835, 6113, 9836, 9740, 8020, 8027, 9837, 9838, 6072, 9738, 5292, 6108, 9840, 9841, 9713, 9859, 1258, 9752, 9861, 9844, 1088, 9862, 9860, 9863, 2, 9865]
+// Exports: checkInPlatformQuest, claimRewardModalReward, completeQuestPreview, dismissProgressTrackingFailureNotice, dismissQuestActivityModal, dismissQuestContent, enrollInQuest, fetchClaimedQuests, fetchEarnedQuestToDeliver, fetchQuest, fetchQuestHomeHero, fetchQuestHomeHeroPreview, fetchQuestPreview, fetchQuestRewardCode, fetchQuestToDeliver, fetchVideoTranscript, manualStopConsoleQuest, manuallyStartConsoleQuest, markAdContentSeen, markAdContentUnseen, markQuestDiscovered, overrideQuestForPlacement, questsVisibleMobileMessagesChanged, resetOptimisticProgress, resetQuestDismissibilityStatus, resetQuestPreviewStatus, resetQuestSeriesRewardPreviewStatus, resetRecentQuestCompletions, selectTaskPlatform, sendHeartbeat, setAutoEnroll, updateOptimisticProgress, updatePrevRestingQuestDockMode, updateQuestDockExpandedOnScreen, updateQuestDockVisibilityEligibility, updateVideoProgress
 
-// Module 9686 (QuestActionCreators)
+// Module 9732 (QuestActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5877 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6035 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9652 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9667 */;
-import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9687 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9688 */;
-import QuestDataUtils from "QuestDataUtils" /* 9694 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9789 */;
-import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9790 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9814 */;
-import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9815 */;
-import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9816 */;
-import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9819 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6072 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import VideoQuestUIStore2 from "VideoQuestUIStore" /* 9698 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9713 */;
+import SidebarVisibilityMethodStore from "SidebarVisibilityMethodStore" /* 9733 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9734 */;
+import QuestDataUtils from "QuestDataUtils" /* 9740 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9835 */;
+import VirtualCurrencyUtils from "VirtualCurrencyUtils" /* 9836 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 9860 */;
+import EarnedDecisionRoundtripTrackerDefault from "EarnedDecisionRoundtripTracker" /* 9861 */;
+import QuestHomeHeroSharedAdRefreshExperiment2 from "QuestHomeHeroSharedAdRefreshExperiment" /* 9862 */;
+import AdDeliveryActionCreators from "AdDeliveryActionCreators" /* 9865 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9684 */;
-import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6061 */;
-import NetworkStore from "NetworkStore" /* 5550 */;
-import SortedGuildStore from "SortedGuildStore" /* 6060 */;
-import QuestStore from "QuestStore" /* 9650 */;
-import QuestConstants from "QuestConstants" /* 6069 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9730 */;
+import ExpandedGuildFolderStore from "ExpandedGuildFolderStore" /* 6098 */;
+import NetworkStore from "NetworkStore" /* 5588 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ let obj = function _manuallyStartConsoleQuest() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -91,7 +91,7 @@ let obj = function _manuallyStartConsoleQuest() {
             message = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {
@@ -201,7 +201,7 @@ obj = function _manualStopConsoleQuest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -232,7 +232,7 @@ obj = function _manualStopConsoleQuest() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp8) {
         c1 = 3;
@@ -255,7 +255,7 @@ obj = function _resetRecentQuestCompletions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -285,7 +285,7 @@ obj = function _resetRecentQuestCompletions() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp7) {
         c0 = 3;
@@ -314,7 +314,7 @@ obj = function _fetchCurrentQuests() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let tmp26;
@@ -435,7 +435,7 @@ obj = function _fetchCurrentQuests() {
           c4 = 0;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp26) {
         if (0 === c4) {
           c6 = 3;
@@ -472,7 +472,7 @@ obj = function _sendHeartbeat() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let executable_fingerprint;
@@ -509,7 +509,7 @@ obj = function _sendHeartbeat() {
             body = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -570,7 +570,7 @@ obj = function _sendHeartbeat() {
             executable_fingerprint = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp32) {
         closure_4 = tmp32;
@@ -607,7 +607,7 @@ obj = function _enrollInQuest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -706,6 +706,28 @@ obj = function _enrollInQuest() {
   });
   return obj(...arguments);
 };
+obj = function _checkInPlatformQuest() {
+  obj = _asyncToGenerator(async (arg0) => {
+    let closure_1;
+    let closure_2;
+    let body = arg0;
+    let c3 = 0;
+    let c4 = 0;
+    return (async (arg0) => {
+      const HTTP = HTTPUtils.HTTP;
+      const post = HTTP.post;
+      const obj4 = { url: closure_2_16.QUESTS_IN_PLATFORM_CHECK(body), rejectWithError: true };
+      body = await post(obj4);
+      const obj7 = closure_130_0(closure_130_2[16]);
+      const tmp4 = obj7.questUserStatusFromServer(body.body.quest_user_status);
+      const obj9 = { type: "QUESTS_IN_PLATFORM_CHECK_SUCCESS", userStatus: tmp4 };
+      const obj8 = closure_130_1(closure_130_2[13]);
+      obj8.dispatch(obj9);
+      return tmp4;
+    })();
+  });
+  return obj(...arguments);
+};
 function claimQuestReward(id, defaultPlatform, QUEST_HOME_MOBILE) {
   function trackClaimQuestReward() {
     return obj(...arguments);
@@ -723,7 +745,7 @@ function claimQuestReward(id, defaultPlatform, QUEST_HOME_MOBILE) {
 obj = function _trackClaimQuestReward() {
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     function performClaimQuestReward() {
-      return closure_1_30(...arguments);
+      return closure_1_31(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -738,7 +760,7 @@ obj = function _trackClaimQuestReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -763,20 +785,20 @@ obj = function _trackClaimQuestReward() {
           }
         } else if (1 === c7) {
           c6 = 0;
-          closure_132_27.delete(closure_0);
+          closure_132_28.delete(closure_0);
           throw closure_5;
         } else if (arg0 === 1) {
           c8 = 3;
           throw value;
         } else if (arg0 === 2) {
           c6 = 0;
-          closure_132_27.delete(closure_0);
+          closure_132_28.delete(closure_0);
           c8 = 3;
           const obj5 = { value, done: true };
           return obj5;
         } else {
           c6 = 0;
-          closure_132_27.delete(closure_0);
+          closure_132_28.delete(closure_0);
           c8 = 3;
           obj = { value, done: true };
           return obj;
@@ -814,7 +836,7 @@ obj = function _performClaimQuestReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -925,7 +947,7 @@ obj = function _fetchQuestRewardCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -982,7 +1004,7 @@ obj = function _fetchQuestRewardCode() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp36) {
           closure_3 = tmp36;
           if (0 === c4) {
@@ -1016,7 +1038,7 @@ obj = function _dismissQuestContent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c6;
@@ -1133,7 +1155,7 @@ obj = function _dismissQuestContent() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp66) {
           body = tmp66;
           if (0 === c6) {
@@ -1173,7 +1195,7 @@ obj = function _completeQuestPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1196,7 +1218,7 @@ obj = function _completeQuestPreview() {
               body = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -1244,7 +1266,7 @@ obj = function _completeQuestPreview() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp29) {
           closure_4 = tmp29;
@@ -1279,7 +1301,7 @@ obj = function _resetQuestPreviewStatus() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1331,7 +1353,7 @@ obj = function _resetQuestPreviewStatus() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp28) {
           closure_3 = tmp28;
@@ -1361,7 +1383,7 @@ obj = function _resetQuestSeriesRewardPreviewStatus() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -1393,7 +1415,7 @@ obj = function _resetQuestSeriesRewardPreviewStatus() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp4) {
         c1 = 3;
@@ -1420,7 +1442,7 @@ obj = function _resetQuestDismissibilityStatus() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -1474,7 +1496,7 @@ obj = function _resetQuestDismissibilityStatus() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp28) {
           closure_3 = tmp28;
@@ -1504,7 +1526,7 @@ obj = function _fetchClaimedQuests() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -1565,7 +1587,7 @@ obj = function _fetchClaimedQuests() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp30) {
         closure_2 = tmp30;
         if (0 === c3) {
@@ -1611,7 +1633,7 @@ obj = function _fetchQuestToDeliver() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let tmp237;
@@ -1668,7 +1690,7 @@ obj = function _fetchQuestToDeliver() {
               ad_content_id = undefined;
               c9 = 1;
               c10 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c9) {
             if (arg0 === 1) {
@@ -1989,10 +2011,10 @@ obj = function _fetchQuestToDeliver() {
               }
               c8 = 0;
               c10 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
             c10 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp237) {
           if (0 === c8) {
@@ -2030,7 +2052,7 @@ obj = function _fetchEarnedQuestToDeliver() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -2178,7 +2200,7 @@ obj = function _fetchEarnedQuestToDeliver() {
             c7 = 0;
           }
           c9 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp31) {
           closure_6 = tmp31;
           if (0 === c7) {
@@ -2210,7 +2232,7 @@ obj = function _updateVideoProgress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -2251,7 +2273,7 @@ obj = function _updateVideoProgress() {
             return { value, done: true };
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp5) {
           c3 = 3;
@@ -2280,7 +2302,7 @@ obj = function _fetchVideoTranscript() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -2305,7 +2327,7 @@ obj = function _fetchVideoTranscript() {
               text = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c6) {
@@ -2355,7 +2377,7 @@ obj = function _fetchVideoTranscript() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp38) {
           closure_4 = tmp38;
@@ -2388,7 +2410,7 @@ obj = function _fetchQuest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -2452,7 +2474,7 @@ obj = function _fetchQuestPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -2509,7 +2531,7 @@ obj = function _fetchQuestPreview() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp36) {
           closure_3 = tmp36;
           if (0 === c4) {
@@ -2552,7 +2574,7 @@ obj = function _fetchQuestHomeHero() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -2592,14 +2614,14 @@ obj = function _fetchQuestHomeHero() {
                 if (QuestHomeHeroSharedAdRefreshExperiment.getConfig(obj4, { autoTrackExposure: false }).enabled) {
                   const obj14 = DiscordAppStateDefault;
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   const lastFetchedQuestHomeHero = obj22.getLastFetchedQuestHomeHero();
                   if (null != lastFetchedQuestHomeHero) {
                     const _Date2 = Date;
-                    if (Date.now() - lastFetchedQuestHomeHero <= closure_2_44) {
+                    if (Date.now() - lastFetchedQuestHomeHero <= closure_2_45) {
                       c7 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   }
                 }
@@ -2792,7 +2814,7 @@ obj = function _fetchQuestHomeHero() {
           c5 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp100) {
         closure_4 = tmp100;
         if (0 === c5) {
@@ -2831,7 +2853,7 @@ obj = function _fetchQuestHomeHeroPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c6;
@@ -2995,7 +3017,7 @@ obj = function _fetchQuestHomeHeroPreview() {
           dispatch2(obj10);
           c6 = 0;
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp69) {
         questHomeHero = tmp69;
@@ -3052,7 +3074,7 @@ obj = function _claimRewardModalReward() {
 obj = function _trackClaimQuestSeriesReward() {
   obj = _asyncToGenerator(async (arg0, value) => {
     function performClaimQuestSeriesReward() {
-      return closure_1_51(...arguments);
+      return closure_1_52(...arguments);
     }
     let closure_0 = arg0;
     let closure_1 = value;
@@ -3066,7 +3088,7 @@ obj = function _trackClaimQuestSeriesReward() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -3091,20 +3113,20 @@ obj = function _trackClaimQuestSeriesReward() {
           }
         } else if (1 === c6) {
           c5 = 0;
-          closure_131_47.delete(closure_0);
+          closure_131_48.delete(closure_0);
           throw closure_4;
         } else if (arg0 === 1) {
           c7 = 3;
           throw value;
         } else if (arg0 === 2) {
           c5 = 0;
-          closure_131_47.delete(closure_0);
+          closure_131_48.delete(closure_0);
           c7 = 3;
           const obj5 = { value, done: true };
           return obj5;
         } else {
           c5 = 0;
-          closure_131_47.delete(closure_0);
+          closure_131_48.delete(closure_0);
           c7 = 3;
           obj = { value, done: true };
           return obj;
@@ -3143,7 +3165,7 @@ obj = function _performClaimQuestSeriesReward() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let adMetadataSealed;
@@ -3271,7 +3293,7 @@ let items = [QuestTypes.QuestContent.QUEST_BAR, QuestTypes.QuestContent.QUEST_BA
 new Set(items);
 obj = { SUCCESS: "success", UNKNOWN_ERROR: "unknown_error", PREVIOUS_IN_FLIGHT_REQUEST: "previous_in_flight_request" };
 let map = new Map();
-let closure_44 = 5 * DurationsDefault.Millis.MINUTE;
+let closure_45 = 5 * DurationsDefault.Millis.MINUTE;
 map1 = new Map();
 let result = size.fileFinishedImporting("modules/quests/QuestActionCreators.tsx");
 
@@ -3290,6 +3312,9 @@ export function sendHeartbeat() {
 }
 export const QuestEnrollmentResultType = obj;
 export function enrollInQuest() {
+  return obj(...arguments);
+}
+export function checkInPlatformQuest() {
   return obj(...arguments);
 }
 export { claimQuestReward };

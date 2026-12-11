@@ -1,13 +1,13 @@
-// Module ID: 5111
-// Function ID: 5112
+// Module ID: 5149
+// Function ID: 5150
 // Name: GuildRoleRecord
-// Dependencies: [5068, 1083, 12, 2]
+// Dependencies: [5106, 1083, 12, 2]
 // Exports: hasAnyPermission, hasPermission, isEveryoneRole, isRoleEqual
 
-// Module 5111 (GuildRoleRecord)
+// Module 5149 (GuildRoleRecord)
 import _modDef12 from "module_12" /* 12 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
-import PlainRecord from "PlainRecord" /* 5068 */;
+import PlainRecord from "PlainRecord" /* 5106 */;
 import size from "module_2" /* 2 */;
 
 const TypeTag = PlainRecord.TypeTag;

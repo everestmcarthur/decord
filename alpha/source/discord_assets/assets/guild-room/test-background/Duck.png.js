@@ -1,8 +1,8 @@
-// Module ID: 11969
-// Function ID: 11970
+// Module ID: 12025
+// Function ID: 12026
 // Dependencies: [2]
 
-// Module 11969
+// Module 12025
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/guild-room/test-background/Duck.png.js");

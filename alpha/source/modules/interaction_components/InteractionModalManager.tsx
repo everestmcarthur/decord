@@ -1,17 +1,17 @@
-// Module ID: 20288
-// Function ID: 20289
+// Module ID: 20367
+// Function ID: 20368
 // Name: InteractionModalManager
-// Dependencies: [5, 2171, 8389, 1071, 6140, 20289, 2125, 1258, 5079, 1244, 20290, 16429, 5400, 20293, 7580, 2]
+// Dependencies: [5, 2171, 8430, 1071, 6177, 20368, 2125, 1258, 5117, 1244, 20369, 16489, 5438, 20372, 7619, 2]
 
-// Module 20288 (InteractionModalManager)
+// Module 20367 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16429 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20290 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16489 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20369 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import InteractionStore from "InteractionStore" /* 8389 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import InteractionStore from "InteractionStore" /* 8430 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, data, iFrameModal, interactionDebugContext;
@@ -78,7 +78,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ let obj = function _handleInteractionModalCreate() {
               obj.addBreadcrumb(obj8);
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp18) {
           c4 = 3;

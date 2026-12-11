@@ -1,18 +1,18 @@
-// Module ID: 20384
-// Function ID: 20385
+// Module ID: 20463
+// Function ID: 20464
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 13346, 502, 3, 17850, 17848, 20385, 17851, 20386, 7580, 2]
+// Dependencies: [5, 13406, 502, 3, 17916, 17914, 20464, 17917, 20465, 7619, 2]
 
-// Module 20384 (PhoenixRolloutManager)
+// Module 20463 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17848 */;
-import LaunchClient from "LaunchClient" /* 17850 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 17851 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20385 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 17914 */;
+import LaunchClient from "LaunchClient" /* 17916 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 17917 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20464 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13346 */;
+import MultiAccountStore from "MultiAccountStore" /* 13406 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 const PhoenixRolloutExperimentDefault = PhoenixRolloutExperiment;
@@ -35,7 +35,7 @@ let obj = function _withTimeout() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c5;
@@ -122,7 +122,7 @@ obj = function _refreshAfterFailure() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -164,7 +164,7 @@ obj = function _refreshAfterFailure() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp15) {
         closure_2 = tmp15;
@@ -223,7 +223,7 @@ obj = function _applyReevaluation() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -314,7 +314,7 @@ obj = function _applyPhoenixRollout() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -342,7 +342,7 @@ obj = function _applyPhoenixRollout() {
             closure_5 = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else {
           if (1 === c3) {
@@ -435,7 +435,7 @@ obj = function _applyPhoenixRollout() {
             return obj;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp57) {
         c4 = 3;
@@ -464,7 +464,7 @@ obj = function _applyAfter() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -526,7 +526,7 @@ obj = function _applyAfter() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp17) {
           closure_4 = tmp17;

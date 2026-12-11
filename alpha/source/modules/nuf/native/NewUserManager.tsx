@@ -1,24 +1,24 @@
-// Module ID: 20324
-// Function ID: 20325
+// Module ID: 20403
+// Function ID: 20404
 // Name: NewUserManager
-// Dependencies: [5, 7284, 7436, 1389, 5778, 13666, 1071, 13720, 20325, 13636, 13665, 1091, 10675, 572, 7580, 13643, 13753, 2]
+// Dependencies: [5, 7323, 7475, 1389, 5815, 13723, 1071, 13777, 20404, 13693, 13722, 1091, 10720, 572, 7619, 13700, 13810, 2]
 
-// Module 20324 (NewUserManager)
+// Module 20403 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10675 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13636 */;
-import NUFActionCreators from "NUFActionCreators" /* 13665 */;
-import NUFConstants from "NUFConstants" /* 13666 */;
-import HubConstants from "HubConstants" /* 13720 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20325 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10720 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13693 */;
+import NUFActionCreators from "NUFActionCreators" /* 13722 */;
+import NUFConstants from "NUFConstants" /* 13723 */;
+import HubConstants from "HubConstants" /* 13777 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20404 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PhoneStore from "PhoneStore" /* 7284 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7436 */;
+import PhoneStore from "PhoneStore" /* 7323 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
 import UserStore from "UserStore" /* 1389 */;
-import NewUserStore from "NewUserStore" /* 5778 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import NewUserStore from "NewUserStore" /* 5815 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -133,7 +133,7 @@ class NewUserManager extends AutomaticLifecycleManager {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -169,7 +169,7 @@ class NewUserManager extends AutomaticLifecycleManager {
               transitionToStep = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -254,7 +254,7 @@ class NewUserManager extends AutomaticLifecycleManager {
               closure_132_1.handleOnboardingStep(obj);
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp70) {
           c6 = 3;

@@ -1,45 +1,45 @@
-// Module ID: 17443
-// Function ID: 17444
+// Module ID: 17509
+// Function ID: 17510
 // Name: CustomTypingIndicatorEmojiSlots
-// Dependencies: [32, 19, 1392, 21, 17444, 17446, 17448, 17450, 17452, 17454, 17456, 17458, 17460, 17462, 17464, 17466, 17468, 17470, 17472, 17474, 17476, 17478, 17480, 17482, 17484, 17486, 5204, 12927, 7593, 1416, 1659, 5736, 5742, 575, 11481, 1411, 1113, 4347, 6819, 12, 5724, 2]
+// Dependencies: [32, 19, 1392, 21, 17510, 17512, 17514, 17516, 17518, 17520, 17522, 17524, 17526, 17528, 17530, 17532, 17534, 17536, 17538, 17540, 17542, 17544, 17546, 17548, 17550, 17552, 5242, 12987, 7632, 1416, 1659, 5773, 5779, 575, 11531, 1411, 1113, 4383, 6858, 12, 5761, 2]
 // Exports: default
 
-// Module 17443 (CustomTypingIndicatorEmojiSlots)
+// Module 17509 (CustomTypingIndicatorEmojiSlots)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import springPresets from "springPresets" /* 5742 */;
-import EmojiDefault from "Emoji" /* 7593 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11481 */;
-import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12927 */;
-import EmojiAngryFaceWithHornsIcon from "EmojiAngryFaceWithHornsIcon" /* 17444 */;
-import EmojiColdFaceIcon from "EmojiColdFaceIcon" /* 17446 */;
-import EmojiCowboyHatFaceIcon from "EmojiCowboyHatFaceIcon" /* 17448 */;
-import EmojiCryingFaceIcon from "EmojiCryingFaceIcon" /* 17450 */;
-import EmojiDisguisedFaceIcon from "EmojiDisguisedFaceIcon" /* 17452 */;
-import EmojiFaceVomitingIcon from "EmojiFaceVomitingIcon" /* 17454 */;
-import EmojiFaceWithMonocleIcon from "EmojiFaceWithMonocleIcon" /* 17456 */;
-import EmojiFaceWithSpiralEyesIcon from "EmojiFaceWithSpiralEyesIcon" /* 17458 */;
-import EmojiMeltingFaceIcon from "EmojiMeltingFaceIcon" /* 17460 */;
-import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17462 */;
-import EmojiNerdFaceIcon from "EmojiNerdFaceIcon" /* 17464 */;
-import EmojiPartyingFaceIcon from "EmojiPartyingFaceIcon" /* 17466 */;
-import EmojiSalutingFaceIcon from "EmojiSalutingFaceIcon" /* 17468 */;
-import EmojiSkullIcon from "EmojiSkullIcon" /* 17470 */;
-import EmojiSmilingFaceWithHornsIcon from "EmojiSmilingFaceWithHornsIcon" /* 17472 */;
-import EmojiSmilingFaceWithSunglassesIcon from "EmojiSmilingFaceWithSunglassesIcon" /* 17474 */;
-import EmojiSquintingFaceWithTongueIcon from "EmojiSquintingFaceWithTongueIcon" /* 17476 */;
-import EmojiUpsideDownFaceIcon from "EmojiUpsideDownFaceIcon" /* 17478 */;
-import EmojiWoozyFaceIcon from "EmojiWoozyFaceIcon" /* 17480 */;
-import EmojiZanyFaceIcon from "EmojiZanyFaceIcon" /* 17482 */;
-import EmojiRollingOnTheFloorLaughingIcon from "EmojiRollingOnTheFloorLaughingIcon" /* 17484 */;
-import EmojiSmilingFaceWithHeartsIcon from "EmojiSmilingFaceWithHeartsIcon" /* 17486 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import springPresets from "springPresets" /* 5779 */;
+import EmojiDefault from "Emoji" /* 7632 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11531 */;
+import useCanPlayAnimatedEmojiDefault from "useCanPlayAnimatedEmoji" /* 12987 */;
+import EmojiAngryFaceWithHornsIcon from "EmojiAngryFaceWithHornsIcon" /* 17510 */;
+import EmojiColdFaceIcon from "EmojiColdFaceIcon" /* 17512 */;
+import EmojiCowboyHatFaceIcon from "EmojiCowboyHatFaceIcon" /* 17514 */;
+import EmojiCryingFaceIcon from "EmojiCryingFaceIcon" /* 17516 */;
+import EmojiDisguisedFaceIcon from "EmojiDisguisedFaceIcon" /* 17518 */;
+import EmojiFaceVomitingIcon from "EmojiFaceVomitingIcon" /* 17520 */;
+import EmojiFaceWithMonocleIcon from "EmojiFaceWithMonocleIcon" /* 17522 */;
+import EmojiFaceWithSpiralEyesIcon from "EmojiFaceWithSpiralEyesIcon" /* 17524 */;
+import EmojiMeltingFaceIcon from "EmojiMeltingFaceIcon" /* 17526 */;
+import EmojiMoneyMouthFaceIcon from "EmojiMoneyMouthFaceIcon" /* 17528 */;
+import EmojiNerdFaceIcon from "EmojiNerdFaceIcon" /* 17530 */;
+import EmojiPartyingFaceIcon from "EmojiPartyingFaceIcon" /* 17532 */;
+import EmojiSalutingFaceIcon from "EmojiSalutingFaceIcon" /* 17534 */;
+import EmojiSkullIcon from "EmojiSkullIcon" /* 17536 */;
+import EmojiSmilingFaceWithHornsIcon from "EmojiSmilingFaceWithHornsIcon" /* 17538 */;
+import EmojiSmilingFaceWithSunglassesIcon from "EmojiSmilingFaceWithSunglassesIcon" /* 17540 */;
+import EmojiSquintingFaceWithTongueIcon from "EmojiSquintingFaceWithTongueIcon" /* 17542 */;
+import EmojiUpsideDownFaceIcon from "EmojiUpsideDownFaceIcon" /* 17544 */;
+import EmojiWoozyFaceIcon from "EmojiWoozyFaceIcon" /* 17546 */;
+import EmojiZanyFaceIcon from "EmojiZanyFaceIcon" /* 17548 */;
+import EmojiRollingOnTheFloorLaughingIcon from "EmojiRollingOnTheFloorLaughingIcon" /* 17550 */;
+import EmojiSmilingFaceWithHeartsIcon from "EmojiSmilingFaceWithHeartsIcon" /* 17552 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;
@@ -194,7 +194,7 @@ export default function CustomTypingIndicatorEmojiSlots(emojis) {
   let obj = emojis(1411);
   _slicedToArray = obj.getCustomTypingIndicatorEmojisKey(emojis);
   const obj3 = { length: emojis(1411).CUSTOM_TYPING_INDICATOR_EMOJI_COUNT };
-  const Stack = emojis(5724).Stack;
+  const Stack = emojis(5761).Stack;
   return <Stack direction="horizontal" spacing={8}>{from(obj3, (arg0, index) => {
     let tmp3;
     const obj = { index, emoji: tmp3, emojisKey, placeholderIcon: closure_2[index], onChange };

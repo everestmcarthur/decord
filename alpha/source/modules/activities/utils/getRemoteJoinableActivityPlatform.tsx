@@ -1,16 +1,16 @@
-// Module ID: 12189
-// Function ID: 12190
+// Module ID: 12249
+// Function ID: 12250
 // Name: getRemoteJoinableActivityPlatform
-// Dependencies: [7570, 5408, 1071, 1361, 7890, 1407, 12190, 2]
+// Dependencies: [7609, 5446, 1071, 1361, 7931, 1407, 12250, 2]
 // Exports: getRemoteJoinableActivityPlatform
 
-// Module 12189 (getRemoteJoinableActivityPlatform)
+// Module 12249 (getRemoteJoinableActivityPlatform)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import ActivityFlagUtils from "ActivityFlagUtils" /* 12190 */;
-import ConnectedAppsStore from "ConnectedAppsStore" /* 7570 */;
-import SessionsStore from "SessionsStore" /* 5408 */;
+import ActivityFlagUtils from "ActivityFlagUtils" /* 12250 */;
+import ConnectedAppsStore from "ConnectedAppsStore" /* 7609 */;
+import SessionsStore from "SessionsStore" /* 5446 */;
 import size from "module_2" /* 2 */;
 
 const ActivityFlags = Constants.ActivityFlags;
@@ -58,10 +58,10 @@ export function getRemoteJoinableActivityPlatform(presenceActivity) {
                 const platform = remoteApplicationActivity.platform;
                 const tmp9Result5 = utils_PlatformUtils;
                 if (tmp9Result5.isAndroid()) {
-                  platform === tmp9(7890).ActivityGamePlatforms.ANDROID;
+                  platform === tmp9(7931).ActivityGamePlatforms.ANDROID;
                 } else {
                   const tmp9Result6 = utils_PlatformUtils;
-                  tmp9Result6.isIOS() && platform === tmp9(7890).ActivityGamePlatforms.IOS;
+                  tmp9Result6.isIOS() && platform === tmp9(7931).ActivityGamePlatforms.IOS;
                 }
                 tmp4 = null;
               }

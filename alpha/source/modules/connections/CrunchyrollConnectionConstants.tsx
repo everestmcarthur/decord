@@ -1,10 +1,10 @@
-// Module ID: 7924
-// Function ID: 7925
+// Module ID: 7965
+// Function ID: 7966
 // Name: CrunchyrollConnectionConstants
-// Dependencies: [5841, 2]
+// Dependencies: [5878, 2]
 
-// Module 7924 (CrunchyrollConnectionConstants)
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
+// Module 7965 (CrunchyrollConnectionConstants)
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
 import size from "module_2" /* 2 */;
 
 const items = [OAuth2Scopes.OAuth2Scopes.ACTIVITIES_WRITE, OAuth2Scopes.OAuth2Scopes.EMAIL, OAuth2Scopes.OAuth2Scopes.IDENTIFY];

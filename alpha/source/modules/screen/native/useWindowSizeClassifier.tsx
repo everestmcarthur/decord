@@ -1,11 +1,11 @@
-// Module ID: 5383
-// Function ID: 5384
+// Module ID: 5421
+// Function ID: 5422
 // Name: useWindowSizeClassifier
-// Dependencies: [5384, 2]
+// Dependencies: [5422, 2]
 // Exports: default, getWindowSizeClassifier
 
-// Module 5383 (useWindowSizeClassifier)
-import useBaseAppContainerDimensions from "useBaseAppContainerDimensions" /* 5384 */;
+// Module 5421 (useWindowSizeClassifier)
+import useBaseAppContainerDimensions from "useBaseAppContainerDimensions" /* 5422 */;
 import size from "module_2" /* 2 */;
 
 const useBaseAppContainerDimensionsDefault = useBaseAppContainerDimensions;

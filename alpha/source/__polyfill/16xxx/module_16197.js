@@ -1,27 +1,25 @@
 // Module ID: 16197
 // Function ID: 16198
-// Dependencies: [16182, 16178, 16198]
+// Dependencies: [1160]
+// Exports: isMissingLocaleDataError
 
 // Module 16197
-import _mod16178 from "module_16178" /* 16178 */;
-import _mod16182 from "module_16182" /* 16182 */;
+import module_1160 from "module_1160" /* 1160 */;
 
-const prop = Object.getOwnPropertySymbols && !_mod16182(() => {
-  const SymbolResult = Symbol("symbol detection");
-  const obj = _mod16178;
-  const StringResult = obj.String(SymbolResult);
-  let tmp5 = !StringResult;
-  if (StringResult) {
-    const _Object = Object;
-    const _Symbol = Symbol;
-    tmp5 = !(Object(SymbolResult) instanceof Symbol);
+module_1160.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let applyResult = null !== Error;
+  const obj = Error;
+  if (applyResult) {
+    applyResult = obj(...arguments);
   }
-  if (!tmp5) {
-    const _Symbol2 = Symbol;
-    tmp5 = !Symbol.sham && tmp2(16198) && tmp2(16198) < 41;
-    const tmp6 = !Symbol.sham && tmp2(16198) && tmp2(16198) < 41;
+  if (!applyResult) {
+    applyResult = self;
   }
-  return tmp5;
-});
+  applyResult.type = "MISSING_LOCALE_DATA";
+  return applyResult;
+}, Error);
 
-export default prop;
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

@@ -1,19 +1,19 @@
-// Module ID: 16312
-// Function ID: 16313
+// Module ID: 16371
+// Function ID: 16372
 // Name: validateEmbeddedAppFrame
-// Dependencies: [15111, 1071, 7744, 5400, 7789, 14280, 2157, 7751, 7745, 2]
+// Dependencies: [15170, 1071, 7783, 5438, 7828, 14341, 2157, 7790, 7784, 2]
 // Exports: tryValidateEmbeddedAppFrame, validateEmbeddedAppFrameOnAnySurface
 
-// Module 16312 (validateEmbeddedAppFrame)
+// Module 16371 (validateEmbeddedAppFrame)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5400 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7744 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7745 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7789 */;
-import RPCHelpers from "RPCHelpers" /* 14280 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15111 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7783 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
+import RPCHelpers from "RPCHelpers" /* 14341 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15170 */;
 import size from "module_2" /* 2 */;
 
 function validateEmbeddedAppFrame(socket) {
@@ -105,8 +105,8 @@ const RPCErrors = Constants.RPCErrors;
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateEmbeddedAppFrame.tsx");
 
 export default validateEmbeddedAppFrame;
-export function validateEmbeddedAppFrameOnAnySurface(arg0) {
-  return validateFrame(arg0, true);
+export function validateEmbeddedAppFrameOnAnySurface(socket) {
+  return validateFrame(socket, true);
 }
 export function tryValidateEmbeddedAppFrame(socket) {
   try {

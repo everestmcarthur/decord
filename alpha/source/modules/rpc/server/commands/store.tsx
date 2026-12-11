@@ -1,16 +1,16 @@
-// Module ID: 16362
-// Function ID: 16363
+// Module ID: 16422
+// Function ID: 16423
 // Name: merged17
-// Dependencies: [5, 5883, 1071, 16363, 16364, 7751, 9508, 10258, 16365, 8356, 16319, 2]
+// Dependencies: [5, 5920, 1071, 16423, 16424, 7790, 10303, 10302, 16425, 8397, 16379, 2]
 
-// Module 16362 (merged17)
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8356 */;
-import validateTransportType from "validateTransportType" /* 16364 */;
+// Module 16422 (merged17)
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8397 */;
+import validateTransportType from "validateTransportType" /* 16424 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5883 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16319 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16379 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, subscription_plans;
@@ -69,7 +69,7 @@ let obj = function _getSubscriptionSkusViaListings() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -181,7 +181,7 @@ obj = function _getSkusHandler() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ obj = function _getSkusHandler() {
               closure_6 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

@@ -1,14 +1,14 @@
-// Module ID: 16873
-// Function ID: 16874
+// Module ID: 16937
+// Function ID: 16938
 // Name: useSelectedTeenUser
-// Dependencies: [1389, 8303, 8300, 12536, 563, 2]
+// Dependencies: [1389, 8344, 8341, 12596, 563, 2]
 // Exports: useHasLoadedSettingsForTeen, useSelectedTeenUser, useShouldLoadSettingsForSelectedTeenUser, useTeenUserForId
 
-// Module 16873 (useSelectedTeenUser)
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12536 */;
+// Module 16937 (useSelectedTeenUser)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12596 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8303 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8300 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8344 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,12 +59,12 @@ export function useShouldLoadSettingsForSelectedTeenUser() {
   }
   return tmp4;
 }
-export function useHasLoadedSettingsForTeen(id1) {
-  _require = id1;
+export function useHasLoadedSettingsForTeen(id2) {
+  _require = id2;
   const items = [FamilyCenterControlledSettingsStore];
   const obj = require("useStateFromStores");
   return obj.useStateFromStores(items, () => {
-    const hasSettingsForUserResult = null != id1 && FamilyCenterControlledSettingsStore.hasSettingsForUser(tmp);
+    const hasSettingsForUserResult = null != id2 && FamilyCenterControlledSettingsStore.hasSettingsForUser(tmp);
     return hasSettingsForUserResult;
   });
 }

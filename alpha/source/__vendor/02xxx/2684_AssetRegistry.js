@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/game_organizations", scales: [1], hash: "9ea99ae8a3ea129d89ceae2b296579ee", name: "GameOrganizations.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/clips", scales: [1], hash: "2ae8d5c567577a3f8d1ff01c24645f6e", name: "Clips.compiled.messages", type: "jsona" });

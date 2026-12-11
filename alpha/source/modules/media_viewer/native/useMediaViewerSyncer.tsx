@@ -1,15 +1,15 @@
-// Module ID: 8893
-// Function ID: 8894
+// Module ID: 8940
+// Function ID: 8941
 // Name: useMediaViewerSyncer
-// Dependencies: [32, 19, 8894, 1381, 8864, 1659, 8895, 1634, 1712, 8896, 8868, 5736, 5742, 8897, 2]
+// Dependencies: [32, 19, 8941, 1381, 8911, 1659, 8942, 1634, 1712, 8943, 8915, 5773, 5779, 8944, 2]
 // Exports: useMediaViewerSyncer
 
-// Module 8893 (useMediaViewerSyncer)
+// Module 8940 (useMediaViewerSyncer)
 import _mod1659 from "module_1659" /* 1659 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8868 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8915 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 8894 */;
+import Constants from "Constants" /* 8941 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import size_mod from "module_2" /* 2 */;
 

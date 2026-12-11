@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/home/images", width: 640, height: 360, scales: [1], hash: "4e5bae29363ccb3adb92755885f5263f", name: "conjure-home-spoilers-automod", type: "svg" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/preview/images", width: 1920, height: 1018, scales: [1], hash: "7411b537f8491be980e9ec41477a904b", name: "overlay-frame-bg", type: "webp" });

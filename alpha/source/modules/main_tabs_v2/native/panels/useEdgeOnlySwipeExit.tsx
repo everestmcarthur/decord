@@ -1,11 +1,11 @@
-// Module ID: 19117
-// Function ID: 19118
+// Module ID: 19190
+// Function ID: 19191
 // Name: useEdgeOnlySwipeExit
-// Dependencies: [19, 11651, 2]
+// Dependencies: [19, 11701, 2]
 // Exports: default
 
-// Module 19117 (useEdgeOnlySwipeExit)
-import MainTabsNavigatorPanelContext from "MainTabsNavigatorPanelContext" /* 11651 */;
+// Module 19190 (useEdgeOnlySwipeExit)
+import MainTabsNavigatorPanelContext from "MainTabsNavigatorPanelContext" /* 11701 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

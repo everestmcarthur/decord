@@ -1,14 +1,14 @@
-// Module ID: 17964
-// Function ID: 17965
+// Module ID: 18030
+// Function ID: 18031
 // Name: useFeedBlockSkuIds
-// Dependencies: [19, 5875, 1071, 504, 17965, 2]
+// Dependencies: [19, 5912, 1071, 504, 18031, 2]
 // Exports: default
 
-// Module 17964 (useFeedBlockSkuIds)
+// Module 18030 (useFeedBlockSkuIds)
 import Constants from "Constants" /* 1071 */;
-import ShopHomeSortType from "ShopHomeSortType" /* 17965 */;
+import ShopHomeSortType from "ShopHomeSortType" /* 18031 */;
 import react from "react" /* 19 */;
-import ConsentStore from "ConsentStore" /* 5875 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

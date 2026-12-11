@@ -1,13 +1,13 @@
-// Module ID: 6938
-// Function ID: 6939
+// Module ID: 6977
+// Function ID: 6978
 // Name: useTextField
-// Dependencies: [32, 19, 5211, 1113, 5718, 2]
+// Dependencies: [32, 19, 5249, 1113, 5755, 2]
 // Exports: useTextField
 
-// Module 6938 (useTextField)
+// Module 6977 (useTextField)
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5211 */;
-import react_native from "react-native" /* 5718 */;
+import shared from "shared" /* 5249 */;
+import react_native from "react-native" /* 5755 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,14 +1,14 @@
-// Module ID: 7609
-// Function ID: 7610
+// Module ID: 7648
+// Function ID: 7649
 // Name: FormCheckbox
-// Dependencies: [19, 21, 5204, 1188, 2]
+// Dependencies: [19, 21, 5242, 1188, 2]
 // Exports: default
 
-// Module 7609 (FormCheckbox)
+// Module 7648 (FormCheckbox)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

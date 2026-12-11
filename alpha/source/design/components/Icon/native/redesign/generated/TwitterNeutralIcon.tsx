@@ -1,14 +1,14 @@
-// Module ID: 13267
-// Function ID: 13268
+// Module ID: 13327
+// Function ID: 13328
 // Name: TwitterNeutralIcon
-// Dependencies: [19, 21, 575, 5920, 13268, 2]
+// Dependencies: [19, 21, 575, 5957, 13328, 2]
 // Exports: TwitterNeutralIcon
 
-// Module 13267 (TwitterNeutralIcon)
+// Module 13327 (TwitterNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5920 */;
-import AssetRegistry from "AssetRegistry" /* 13268 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 13328 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

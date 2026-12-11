@@ -1,18 +1,18 @@
-// Module ID: 13158
-// Function ID: 13159
+// Module ID: 13218
+// Function ID: 13219
 // Name: ChatInputActionButtonGiftOrThread
-// Dependencies: [19, 17, 12909, 21, 5204, 13159, 13152, 1113, 13150, 13161, 5716, 575, 5264, 2]
+// Dependencies: [19, 17, 12969, 21, 5242, 13219, 13212, 1113, 13210, 13221, 5753, 575, 5302, 2]
 
-// Module 13158 (ChatInputActionButtonGiftOrThread)
+// Module 13218 (ChatInputActionButtonGiftOrThread)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5716 */;
-import ChatInputConstants from "ChatInputConstants" /* 12909 */;
-import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13152 */;
-import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13159 */;
+import useToken from "useToken" /* 5753 */;
+import ChatInputConstants from "ChatInputConstants" /* 12969 */;
+import ChatInputActionButtonDefault from "ChatInputActionButton" /* 13212 */;
+import ChatInputActionButtonTransitionItemDefault from "ChatInputActionButtonTransitionItem" /* 13219 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, cleanup) {
@@ -33,7 +33,7 @@ function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, clea
       accessible,
       accessibilityLabel: intl.string(onPress(1113).t["4WNcpu"]),
       disabled: !canStartThreads,
-      IconComponent: onPress(13150).ThreadPlusIcon,
+      IconComponent: onPress(13210).ThreadPlusIcon,
       onPress(arg0) {
           return onPress(arg0, ChatInputActionType.THREAD);
         },
@@ -44,7 +44,7 @@ function renderChatInputActionButtonGiftAndThread(arg0, styleButton, state, clea
     tmpResult = tmp(tmp2Result, obj2);
   } else {
     const obj3 = { accessible, channel, onPress, style: styleButtonWrapper, styleButton };
-    tmpResult = tmp(tmp2(13161), obj3);
+    tmpResult = tmp(tmp2(13221), obj3);
   }
   return <tmp4 key={arg0} cleanup={arg3} state={arg2}>{tmpResult}</tmp4>;
 }

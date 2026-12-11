@@ -1,17 +1,17 @@
-// Module ID: 17172
-// Function ID: 17173
+// Module ID: 17238
+// Function ID: 17239
 // Name: QuestBottomSheetHooks
-// Dependencies: [5, 19, 6069, 17142, 17168, 5634, 9823, 17173, 9688, 9789, 6076, 9700, 6072, 2]
+// Dependencies: [5, 19, 6106, 17208, 17234, 5671, 9869, 17239, 9734, 9835, 6113, 9746, 6109, 2]
 // Exports: useMobileActivityPressHandler, useWatchTaskPressHandler
 
-// Module 17172 (QuestBottomSheetHooks)
-import QuestConstants from "QuestConstants" /* 6069 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9688 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9789 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17173 */;
+// Module 17238 (QuestBottomSheetHooks)
+import QuestConstants from "QuestConstants" /* 6106 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9734 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9835 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17239 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ export function useMobileActivityPressHandler(questId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ export function useMobileActivityPressHandler(questId) {
           }
           captureAdUserAction(obj6);
           launchMobileActivity = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp11) {
         launchMobileActivity = 3;

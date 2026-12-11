@@ -1,30 +1,30 @@
-// Module ID: 11854
-// Function ID: 11855
+// Module ID: 11910
+// Function ID: 11911
 // Name: conjureSharedProjectSurfaces
-// Dependencies: [5388, 4345, 1113, 2]
+// Dependencies: [5426, 4381, 1113, 2]
 // Exports: conjureSharedProjectPrimaryType, conjureSharedProjectTypeLabel, conjureSharedProjectTypes
 
-// Module 11854 (conjureSharedProjectSurfaces)
+// Module 11910 (conjureSharedProjectSurfaces)
 import intl2 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5388 */;
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-const f102320 = (item) => closure_1_2[item];
+const f102662 = (item) => closure_1_2[item];
 let closure_2 = { [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY]: "app", [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY]: "overlay", [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET]: "profile_widget", [ConjureProjectTypes.ConjureSupportedSurface.BOT]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD]: "automod" };
 let closure_3 = ["app", "overlay", "profile_widget", "bot", "automod"];
 let closure_4 = ["app", "bot", "profile_widget", "overlay", "automod"];
-const obj = { app: _modDef4345.BM4Ymz, overlay: _modDef4345["0mGHfU"], profile_widget: _modDef4345.Jipr29, bot: _modDef4345.EbvC13, automod: _modDef4345.tiMvei };
+const obj = { app: _modDef4381.BM4Ymz, overlay: _modDef4381["0mGHfU"], profile_widget: _modDef4381.Jipr29, bot: _modDef4381.EbvC13, automod: _modDef4381.tiMvei };
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectSurfaces.tsx");
 
 export function conjureSharedProjectTypes(supported_surfaces) {
-  set = new Set(supported_surfaces.map(f102320));
+  set = new Set(supported_surfaces.map(f102662));
   return closure_3.filter((item) => set.has(item));
 }
 export function conjureSharedProjectPrimaryType(arr) {
-  set = new Set(arr.map(f102320));
+  set = new Set(arr.map(f102662));
   let first = closure_4.filter((item) => set.has(item))[0];
   if (first == null) {
     first = null;

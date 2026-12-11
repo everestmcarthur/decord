@@ -1,29 +1,29 @@
-// Module ID: 9689
-// Function ID: 9690
+// Module ID: 9735
+// Function ID: 9736
 // Name: AnalyticsActions
-// Dependencies: [5, 9690, 1363, 9650, 1071, 6035, 9692, 9694, 9695, 9697, 9700, 6076, 5584, 1258, 9701, 9706, 1381, 1271, 9787, 6072, 2]
+// Dependencies: [5, 9736, 1363, 9696, 1071, 6072, 9738, 9740, 9741, 9743, 9746, 6113, 5621, 1258, 9747, 9752, 1381, 1271, 9833, 6109, 2]
 // Exports: createAppStoreOverlayCarouselScrollTracker, getAdSessionProperties, getAppStoreOverlayStoreAppIds, trackAdContentAppStoreOverlayEvent, trackAdContentClicked, trackAdContentQuestBarOrDockModeChange, trackAdContentRenderingFailure, trackAppStoreOverlayCarouselScroll, trackAppStoreOverlayEvent, trackBountyCarouselEmptyStateViewed, trackBountyVerticalScroll, trackQuestContentClicked, trackQuestContentQuestBarOrDockModeChange, trackQuestContentRenderingFailure, trackQuestEmbedFallbackViewed, trackQuestHomeCarouselScroll, trackQuestHomeOrbShopCarouselScroll, trackQuestHomeOrbShopCarouselViewed, trackQuestHomeSearchClosed, trackQuestHomeSearchEntered, trackQuestHomeSearchQuerySubmitted
 
-// Module 9689 (AnalyticsActions)
+// Module 9735 (AnalyticsActions)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5584 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9692 */;
-import QuestDataUtils from "QuestDataUtils" /* 9694 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9695 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9697 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9738 */;
+import QuestDataUtils from "QuestDataUtils" /* 9740 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9741 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9743 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9690 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9736 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import QuestStore from "QuestStore" /* 9650 */;
+import QuestStore from "QuestStore" /* 9696 */;
 import size from "module_2" /* 2 */;
 
 let _null, _null2, _null3, clickId, questContentCTA, questContentPosition;
 
 let tmp;
-const SessionHeartbeatScheduler = tmp(6035);
+const SessionHeartbeatScheduler = tmp(6072);
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
   let creative_type;
   obj = SessionAdGenerator;
@@ -85,7 +85,7 @@ function trackQuestEvent(sourceQuestContent) {
     obj = {};
     const id = value.id;
     tmp21Result = AnalyticsTypes;
-    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6076).AdCreativeType.QUEST, shouldExtendSession));
+    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6113).AdCreativeType.QUEST, shouldExtendSession));
     const merged1 = Object.assign(obj2);
     const merged2 = Object.assign(properties);
     const preview = value.preview;
@@ -218,7 +218,7 @@ let obj = function _getCommonClickEventProperties() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -246,7 +246,7 @@ let obj = function _getCommonClickEventProperties() {
             closure_7 = undefined;
             impression_id = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === impression_id) {
           if (arg0 === 1) {
@@ -337,7 +337,7 @@ obj = function _trackQuestContentClicked() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -367,7 +367,7 @@ obj = function _trackQuestContentClicked() {
               adTrafficMetadataSealed = undefined;
               c9 = 1;
               c10 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             let obj6;
@@ -429,7 +429,7 @@ obj = function _trackQuestContentClicked() {
               obj6.sourceQuestContent = sourceQuestContent;
               sourceQuestContent(obj6);
               c10 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           }
         } catch (tmp28) {
@@ -467,7 +467,7 @@ obj = function _trackAdContentClicked() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -493,7 +493,7 @@ obj = function _trackAdContentClicked() {
               ({ adContentId: c0, relatedQuestId: c1, adCreativeType: c2, questContent: c3, questContentCTA: c4, questContentPosition: c5, questContentRowIndex: c6, impressionId: c7, trackGuildAndChannelMetadata: c8, sourceQuestContent: c9 } = closure_0);
               questContentPosition = 1;
               questContentRowIndex = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             let obj5;
@@ -527,7 +527,7 @@ obj = function _trackAdContentClicked() {
               obj5.sourceQuestContent = sourceQuestContent;
               adCreativeType(obj5);
               questContentRowIndex = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           }
         } catch (tmp15) {

@@ -1,20 +1,20 @@
-// Module ID: 16746
-// Function ID: 16747
+// Module ID: 16808
+// Function ID: 16809
 // Name: PasskeyInitStep
-// Dependencies: [5, 32, 19, 17, 16648, 1071, 21, 5204, 575, 504, 16747, 5725, 1113, 6055, 8059, 5941, 16739, 5632, 1188, 16751, 5634, 16752, 2125, 10010, 6908, 6817, 16753, 1506, 5888, 7292, 7873, 8206, 2]
+// Dependencies: [5, 32, 19, 17, 16710, 1071, 21, 5242, 575, 504, 16809, 5762, 1113, 6092, 8100, 5978, 16801, 5669, 1188, 16813, 5671, 16814, 2125, 10044, 6947, 6856, 16815, 1506, 5925, 7331, 7914, 8247, 2]
 // Exports: default
 
-// Module 16746 (PasskeyInitStep)
+// Module 16808 (PasskeyInitStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5888 */;
+import WebAuthnActionCreators from "WebAuthnActionCreators" /* 5925 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 16648 */;
+import WebAuthnStore from "WebAuthnStore" /* 16710 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2, deleting, dependencyMap, setDeleting;
@@ -53,9 +53,9 @@ function CredentialList(navigation) {
     let tmp7 = View;
     let obj2 = { style: tmp3.upsellContainer, children: items1 };
     let tmp8 = closure_9;
-    items1 = [closure_9(tmp(16747).PasskeysSpotIllustration, { scale: 0.6 }), ];
+    items1 = [closure_9(tmp(16809).PasskeysSpotIllustration, { scale: 0.6 }), ];
     let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: intl2.string(tmp(1113).t.FSNwFW) };
-    const Text = tmp(5725).Text;
+    const Text = tmp(5762).Text;
     intl2 = tmp(1113).intl;
     items1[1] = closure_9(Text, obj3);
     return closure_10(View, obj2);
@@ -104,7 +104,7 @@ function CredentialList(navigation) {
                   let obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "IconComponent", done: "IconComponent" };
                 }
               } else {
                 try {
@@ -171,7 +171,7 @@ function CredentialList(navigation) {
                             const obj3 = { value, done: true };
                             return obj3;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "IconComponent", done: "IconComponent" };
                           }
                         } else {
                           let c3;
@@ -211,7 +211,7 @@ function CredentialList(navigation) {
                               c3 = 0;
                               setDeleting(false);
                               c4 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "IconComponent", done: "IconComponent" };
                             }
                           } catch (tmp21) {
                             closure_2 = tmp21;
@@ -232,7 +232,7 @@ function CredentialList(navigation) {
                       obj.openLazy(tmp(paths[22])(paths[21], paths.paths), "WEBAUTHN_DELETE_SHEET_KEY", obj8);
                     }
                     setDeleting = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } catch (tmp45) {
                   setDeleting = 3;
@@ -273,7 +273,7 @@ function CredentialList(navigation) {
           return tmp(TableRow, obj, label.id);
         })
     };
-    const TableRowGroup = tmp(6908).TableRowGroup;
+    const TableRowGroup = tmp(6947).TableRowGroup;
     intl = tmp(1113).intl;
     return closure_9(TableRowGroup, obj4);
   }

@@ -1,15 +1,15 @@
-// Module ID: 16779
-// Function ID: 16780
+// Module ID: 16841
+// Function ID: 16842
 // Name: RestrictedUserRowLabel
-// Dependencies: [19, 17, 21, 5716, 575, 1113, 5725, 2]
+// Dependencies: [19, 17, 21, 5753, 575, 1113, 5762, 2]
 // Exports: RestrictedUserRowLabel
 
-// Module 16779 (RestrictedUserRowLabel)
+// Module 16841 (RestrictedUserRowLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import useToken from "useToken" /* 5716 */;
-import Text_Text from "Text/Text" /* 5725 */;
+import useToken from "useToken" /* 5753 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

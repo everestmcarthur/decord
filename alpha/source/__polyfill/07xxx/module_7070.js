@@ -1,25 +1,56 @@
 // Module ID: 7070
 // Function ID: 7071
-// Dependencies: [7071, 7078, 7079, 7080, 7081, 7082, 7083, 7084, 7085]
+// Dependencies: [19, 7047, 7059, 7071, 7072, 7073, 7074, 7075]
+// Exports: useDetectorUpdater
 
 // Module 7070
-import _mod7071 from "module_7071" /* 7071 */;
-import _mod7078 from "module_7078" /* 7078 */;
-import _mod7079 from "module_7079" /* 7079 */;
-import _mod7080 from "module_7080" /* 7080 */;
-import _mod7081 from "module_7081" /* 7081 */;
-import _mod7082 from "module_7082" /* 7082 */;
-import _mod7083 from "module_7083" /* 7083 */;
-import _mod7084 from "module_7084" /* 7084 */;
-import _mod7085 from "module_7085" /* 7085 */;
+import react from "react" /* 19 */;
+import react_nativeDefault from "react-native" /* 7059 */;
+import assignRef from "assignRef" /* 7071 */;
+import needsToReattach from "needsToReattach" /* 7072 */;
+import dropHandlers from "dropHandlers" /* 7073 */;
+import attachHandlers from "attachHandlers" /* 7074 */;
+import _mod7075 from "module_7075" /* 7075 */;
 
+const require = globalThis.__r;
+let _require, dependencyMap;
 
-export const useTapGesture = _mod7071.useTapGesture;
-export const useFlingGesture = _mod7078.useFlingGesture;
-export const useLongPressGesture = _mod7079.useLongPressGesture;
-export const usePinchGesture = _mod7080.usePinchGesture;
-export const useRotationGesture = _mod7081.useRotationGesture;
-export const useHoverGesture = _mod7082.useHoverGesture;
-export const useManualGesture = _mod7083.useManualGesture;
-export const useNativeGesture = _mod7084.useNativeGesture;
-export const usePanGesture = _mod7085.usePanGesture;
+react.useCallback;
+
+export function useDetectorUpdater(current, current2, gesturesToAttach, gesture, webEventHandlers) {
+  let gestureConfig;
+  _require = current;
+  const preparedGesture = current2;
+  dependencyMap = gesturesToAttach;
+  const webEventHandlersRef = webEventHandlers;
+  let obj = require("ALLOWED_PROPS");
+  const forceRender = obj.useForceRender();
+  const items = [forceRender, gesture, gesturesToAttach, current2, current, webEventHandlers];
+  return gesture((arg0) => {
+    const tmp2 = react_nativeDefault;
+    const obj = assignRef;
+    const tmp2Result = tmp2(obj.resolveHostInstance(current.viewRef));
+    if (tmp2Result === current.previousViewTag) {
+      const tmp3Result = needsToReattach;
+      const tmp7 = preparedGesture;
+      const tmp8 = gesturesToAttach;
+      if (!tmp3Result.needsToReattach(preparedGesture, gesturesToAttach)) {
+        const tmp9 = arg0;
+        if (!tmp9) {
+          const tmp3Result4 = _mod7075;
+          tmp3Result4.updateHandlers(tmp7, gestureConfig, tmp8);
+        }
+      }
+    }
+    const tmp3Result5 = dropHandlers;
+    tmp3Result5.dropHandlers(preparedGesture);
+    const obj2 = { preparedGesture, gestureConfig, gesturesToAttach, webEventHandlersRef, viewTag: tmp2Result };
+    const tmp3Result6 = attachHandlers;
+    tmp3Result6.attachHandlers(obj2);
+    if (tmp2Result !== current.previousViewTag) {
+      current.previousViewTag = tmp2Result;
+      current.forceRebuildReanimatedEvent = true;
+      forceRender();
+    }
+  }, items);
+}

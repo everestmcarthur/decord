@@ -1,19 +1,19 @@
-// Module ID: 11994
-// Function ID: 11995
+// Module ID: 12050
+// Function ID: 12051
 // Name: RatingSelector
-// Dependencies: [19, 17, 11990, 21, 5204, 11995, 11996, 1113, 12000, 12001, 12005, 12006, 8208, 5921, 6826, 2]
+// Dependencies: [19, 17, 12046, 21, 5242, 12051, 12052, 1113, 12056, 12057, 12061, 12062, 8249, 5958, 6865, 2]
 // Exports: default
 
-// Module 11994 (RatingSelector)
+// Module 12050 (RatingSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11995 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12000 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 12005 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12051 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12056 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 12061 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 11990 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import Constants from "Constants" /* 12046 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let rating;
@@ -60,7 +60,7 @@ export default function RatingSelector(ratingOptions) {
   };
   obj3 = { selected: AssetRegistryDefault, normal: obj4.useFeedbackModalSadDesaturatedSource() };
   const BAD = constants.BAD;
-  obj4 = textLabels(11996);
+  obj4 = textLabels(12052);
   obj[BAD] = obj2;
   let obj5 = {
     source: obj6,
@@ -72,7 +72,7 @@ export default function RatingSelector(ratingOptions) {
   };
   obj6 = { selected: AssetRegistryDefault2, normal: obj7.useFeedbackModalNeutralDesaturatedSource() };
   const NEUTRAL = constants.NEUTRAL;
-  obj7 = textLabels(12001);
+  obj7 = textLabels(12057);
   obj[NEUTRAL] = obj5;
   const obj8 = {
     source: obj9,
@@ -85,7 +85,7 @@ export default function RatingSelector(ratingOptions) {
   const GOOD = constants.GOOD;
   obj9 = { selected: AssetRegistryDefault3, normal: obj10.useFeedbackModalHappyDesaturatedSource() };
   obj[GOOD] = obj8;
-  obj10 = textLabels(12006);
+  obj10 = textLabels(12062);
   const mapped = ratingOptions.map((item) => obj[item]);
   return <closure_3 style={tmp2.ratings}>{mapped.map((rating) => {
     let RowButton;

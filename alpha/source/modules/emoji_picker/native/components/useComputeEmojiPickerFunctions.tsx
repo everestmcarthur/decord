@@ -1,18 +1,18 @@
-// Module ID: 11054
-// Function ID: 11055
+// Module ID: 11103
+// Function ID: 11104
 // Name: useComputeEmojiPickerFunctions
-// Dependencies: [32, 19, 6084, 11051, 11055, 5150, 12, 11047, 2167, 2]
+// Dependencies: [32, 19, 6121, 11100, 11104, 5188, 12, 11095, 2167, 2]
 // Exports: default
 
-// Module 11054 (useComputeEmojiPickerFunctions)
+// Module 11103 (useComputeEmojiPickerFunctions)
 import FunctionUtils from "FunctionUtils" /* 2167 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5150 */;
-import EmojiPickerUtils from "EmojiPickerUtils" /* 11047 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11051 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11055 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
+import EmojiPickerUtils from "EmojiPickerUtils" /* 11095 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11100 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11104 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6084 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6121 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;

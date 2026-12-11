@@ -1,19 +1,19 @@
-// Module ID: 18637
-// Function ID: 18638
+// Module ID: 18704
+// Function ID: 18705
 // Name: usePrivateProfileCoachmarkProps
-// Dependencies: [19, 17, 1071, 5050, 21, 5204, 18638, 1197, 1113, 8298, 5028, 5036, 8227, 2]
+// Dependencies: [19, 17, 1071, 5088, 21, 5242, 18705, 1197, 1113, 8339, 5066, 5074, 8268, 2]
 // Exports: usePrivateProfileCoachmarkProps
 
-// Module 18637 (usePrivateProfileCoachmarkProps)
+// Module 18704 (usePrivateProfileCoachmarkProps)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5036 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5050 */;
-import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18638 */;
+import dismissible_content from "dismissible_content" /* 5074 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
+import PrivateProfileAbstractUI from "PrivateProfileAbstractUI" /* 18705 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 function PrivateProfileCoachmarkImage() {

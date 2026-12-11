@@ -1,12 +1,12 @@
-// Module ID: 12284
-// Function ID: 12285
+// Module ID: 12344
+// Function ID: 12345
 // Name: GameOrganizationJoinModalConstants
-// Dependencies: [11517, 5772, 2]
+// Dependencies: [11567, 5809, 2]
 // Exports: closeGameOrganizationJoinModal
 
-// Module 12284 (GameOrganizationJoinModalConstants)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11517 */;
+// Module 12344 (GameOrganizationJoinModalConstants)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11567 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = GameOrganizationInviteConstants.GAME_ORGANIZATION_JOIN_MODAL_KEY;

@@ -1,20 +1,20 @@
-// Module ID: 16861
-// Function ID: 16862
+// Module ID: 16925
+// Function ID: 16926
 // Name: ConnectGuardianCard
-// Dependencies: [19, 17, 1389, 8301, 21, 5204, 575, 563, 6014, 16857, 16858, 7661, 5915, 1113, 2877, 5724, 10707, 5725, 6575, 5739, 12816, 6055, 2]
+// Dependencies: [19, 17, 1389, 8342, 21, 5242, 575, 563, 6051, 16921, 16922, 7700, 5952, 1113, 2881, 5761, 10752, 5762, 6612, 5776, 12876, 6092, 2]
 // Exports: ConnectGuardianCard
 
-// Module 16861 (ConnectGuardianCard)
+// Module 16925 (ConnectGuardianCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5915 */;
-import ClipboardUtils from "ClipboardUtils" /* 7661 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8301 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16858 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16922 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;

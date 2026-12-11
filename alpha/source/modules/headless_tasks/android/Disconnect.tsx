@@ -1,12 +1,12 @@
-// Module ID: 21006
-// Function ID: 21007
+// Module ID: 21086
+// Function ID: 21087
 // Name: Disconnect
-// Dependencies: [5053, 21007, 9253, 2]
+// Dependencies: [5091, 21087, 9300, 2]
 
-// Module 21006 (Disconnect)
-import CallsUtils from "CallsUtils" /* 9253 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21007 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+// Module 21086 (Disconnect)
+import CallsUtils from "CallsUtils" /* 9300 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21087 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/headless_tasks/android/Disconnect.tsx");

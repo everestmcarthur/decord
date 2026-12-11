@@ -1,18 +1,18 @@
-// Module ID: 18197
-// Function ID: 18198
+// Module ID: 18263
+// Function ID: 18264
 // Name: getScreenAnalyticsName
-// Dependencies: [5053, 9779, 5060, 5380, 5379, 2]
+// Dependencies: [5091, 9825, 5098, 5418, 5417, 2]
 // Exports: default, getChannelScreenName
 
-// Module 18197 (getScreenAnalyticsName)
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 9779 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+// Module 18263 (getScreenAnalyticsName)
+import ChannelConstants from "ChannelConstants" /* 5098 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 9825 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const NavigationRouteUtils = tmp(5379);
+const NavigationRouteUtils = tmp(5417);
 const ACCEPT_INVITE_MODAL_KEY = AcceptInviteConstants.ACCEPT_INVITE_MODAL_KEY;
 const isStaticChannelRoute = ChannelConstants.isStaticChannelRoute;
 const result = size.fileFinishedImporting("modules/tti_analytics/native/getScreenAnalyticsName.tsx");

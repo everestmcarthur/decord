@@ -1,17 +1,17 @@
-// Module ID: 14184
-// Function ID: 14185
+// Module ID: 14245
+// Function ID: 14246
 // Name: GiftPurchaseButton
-// Dependencies: [5, 19, 17, 2185, 6003, 1391, 21, 5745, 5725, 504, 8568, 10211, 10080, 7627, 10443, 5633, 1113, 2180, 10425, 5740, 14185, 2]
+// Dependencies: [5, 19, 17, 2185, 6040, 1391, 21, 5782, 5762, 504, 8615, 10255, 10124, 7666, 10488, 5670, 1113, 2180, 10470, 5777, 14246, 2]
 // Exports: default
 
-// Module 14184 (GiftPurchaseButton)
+// Module 14245 (GiftPurchaseButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import IAPStore from "IAPStore" /* 6003 */;
+import IAPStore from "IAPStore" /* 6040 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -77,7 +77,7 @@ export default function GiftPurchaseButton(variant) {
     const obj10 = { recipientUserId: closure_129_2, premiumType, planInterval, analyticsLocation: closure_129_1, analyticsLocations: closure_129_4, order };
     const obj9 = order(recipientUserId[18]);
     obj9.openGiftModal(obj10);
-    yield "JSON";
+    yield "IconComponent";
     const obj6 = { title: intl.string(order(recipientUserId[16]).t.R0RpRX), body: intl2.string(order(recipientUserId[16]).t.CKsXk3) };
     const show = tmp(recipientUserId[15]).show;
     const tmp8 = tmp(recipientUserId[15]);

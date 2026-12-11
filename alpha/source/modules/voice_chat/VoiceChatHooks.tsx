@@ -1,12 +1,12 @@
-// Module ID: 9876
-// Function ID: 9877
+// Module ID: 9922
+// Function ID: 9923
 // Name: VoiceChatHooks
-// Dependencies: [502, 5409, 504, 2]
+// Dependencies: [502, 5447, 504, 2]
 // Exports: useIsConnectedToVoiceChannel, useIsConnectedToVoiceChannelForId
 
-// Module 9876 (VoiceChatHooks)
+// Module 9922 (VoiceChatHooks)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

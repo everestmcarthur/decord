@@ -1,17 +1,17 @@
-// Module ID: 17205
-// Function ID: 17206
+// Module ID: 17271
+// Function ID: 17272
 // Name: useVideoExternallyPaused
-// Dependencies: [5635, 10013, 5379, 9853, 504, 5647, 1381, 2]
+// Dependencies: [5672, 10047, 5417, 9899, 504, 5684, 1381, 2]
 // Exports: useVideoExternallyPaused
 
-// Module 17205 (useVideoExternallyPaused)
+// Module 17271 (useVideoExternallyPaused)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import useAlertStore from "useAlertStore" /* 5647 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9853 */;
-import ContextMenuState from "ContextMenuState" /* 10013 */;
-import ActionSheetStore from "ActionSheetStore" /* 5635 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import useAlertStore from "useAlertStore" /* 5684 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 9899 */;
+import ContextMenuState from "ContextMenuState" /* 10047 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/VideoQuestModal/hooks/useVideoExternallyPaused.tsx");

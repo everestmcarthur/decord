@@ -1,19 +1,19 @@
-// Module ID: 17629
-// Function ID: 17630
+// Module ID: 17695
+// Function ID: 17696
 // Name: UploadDebugLogsSetting
-// Dependencies: [5, 17, 1071, 21, 560, 1265, 1381, 10946, 5916, 1113, 5938, 11818, 2]
+// Dependencies: [5, 17, 1071, 21, 560, 1265, 1381, 10994, 5953, 1113, 5975, 11869, 2]
 
-// Module 17629 (UploadDebugLogsSetting)
+// Module 17695 (UploadDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import DebugUploadManager from "DebugUploadManager" /* 10946 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import DebugUploadManager from "DebugUploadManager" /* 10994 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_560 from "module_560" /* 560 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2;
@@ -47,7 +47,7 @@ let obj = function _handleUploadDebugLogSettingPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -111,7 +111,7 @@ let obj = function _handleUploadDebugLogSettingPress() {
           c3 = 0;
           onUploadDebugLogsRequestFinish();
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp26) {
         closure_2 = tmp26;

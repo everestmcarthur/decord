@@ -1,35 +1,35 @@
-// Module ID: 20889
-// Function ID: 20890
+// Module ID: 20968
+// Function ID: 20969
 // Name: QuestMobileEmbedVisibilityManager
-// Dependencies: [32, 5635, 5397, 9057, 7959, 5057, 5053, 5107, 11873, 2124, 9650, 14532, 1071, 9658, 7580, 1457, 5826, 6072, 6076, 14533, 10865, 5379, 1091, 1092, 5647, 9700, 5380, 2]
+// Dependencies: [32, 5672, 5435, 9104, 8000, 5095, 5091, 5145, 11929, 2124, 9696, 14593, 1071, 9704, 7619, 1457, 5863, 6109, 6113, 14594, 10913, 5417, 1091, 1092, 5684, 9746, 5418, 2]
 
-// Module 20889 (QuestMobileEmbedVisibilityManager)
+// Module 20968 (QuestMobileEmbedVisibilityManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import CodedLink from "CodedLink" /* 5826 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import getQuestLogger from "getQuestLogger" /* 9658 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
-import isChannelFocused from "isChannelFocused" /* 10865 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14532 */;
-import ContentImpressionTracker from "ContentImpressionTracker" /* 14533 */;
+import ChannelRecord from "ChannelRecord" /* 5095 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import CodedLink from "CodedLink" /* 5863 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import getQuestLogger from "getQuestLogger" /* 9704 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import isChannelFocused from "isChannelFocused" /* 10913 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14593 */;
+import ContentImpressionTracker from "ContentImpressionTracker" /* 14594 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ActionSheetStore from "ActionSheetStore" /* 5635 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9057 */;
-import VoicePanelStore from "VoicePanelStore" /* 7959 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import AlertStore from "AlertStore" /* 11873 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9104 */;
+import VoicePanelStore from "VoicePanelStore" /* 8000 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import AlertStore from "AlertStore" /* 11929 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import QuestStore from "QuestStore" /* 9650 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let map, questLogger, set;
@@ -37,7 +37,7 @@ let map, questLogger, set;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const useAlertStore2 = tmp(5647);
+const useAlertStore2 = tmp(5684);
 ({ useChannelDetailsStore: metroImportDefault, getIsChannelDetailsSearchActive: metroImportAll } = ChannelDetailsStore);
 const isTextChannel = ChannelRecord.isTextChannel;
 let closure_16 = ContentImpressionTrackerConstants.MIN_QUEST_CONTENT_VISIBILITY_PERCENTAGE;
@@ -277,7 +277,7 @@ class QuestMobileEmbedVisibilityManager extends AutomaticLifecycleManager {
             return false;
           } else {
             if (null == AlertStore.getAlert()) {
-              const useAlertStore = tmp3(5647).useAlertStore;
+              const useAlertStore = tmp3(5684).useAlertStore;
               if (useAlertStore.getState().alerts.length <= 0) {
                 const tmp14 = type === ChannelTypes.ChannelTypes.GUILD_VOICE && chatOpen;
                 let result = null != type && isTextChannel(type);

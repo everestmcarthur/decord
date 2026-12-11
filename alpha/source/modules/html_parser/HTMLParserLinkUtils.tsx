@@ -1,15 +1,15 @@
-// Module ID: 9452
-// Function ID: 9453
+// Module ID: 9499
+// Function ID: 9500
 // Name: HTMLParserLinkUtils
-// Dependencies: [109, 9426, 5848, 5822, 1382, 2074, 6692, 9451, 2]
+// Dependencies: [109, 9473, 5885, 5859, 1382, 2074, 6731, 9498, 2]
 // Exports: addTextLinks
 
-// Module 9452 (HTMLParserLinkUtils)
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5848 */;
-import MarkupLinkRule2 from "MarkupLinkRule" /* 6692 */;
-import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9451 */;
+// Module 9499 (HTMLParserLinkUtils)
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5885 */;
+import MarkupLinkRule2 from "MarkupLinkRule" /* 6731 */;
+import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9498 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import HTMLParserConstants from "HTMLParserConstants" /* 9426 */;
+import HTMLParserConstants from "HTMLParserConstants" /* 9473 */;
 import module_2074_mod from "module_2074" /* 2074 */;
 import size from "module_2" /* 2 */;
 

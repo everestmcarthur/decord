@@ -1,9 +1,9 @@
-// Module ID: 10002
-// Function ID: 10003
+// Module ID: 10055
+// Function ID: 10056
 // Name: MessageViewNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 10002 (MessageViewNativeComponent)
+// Module 10055 (MessageViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

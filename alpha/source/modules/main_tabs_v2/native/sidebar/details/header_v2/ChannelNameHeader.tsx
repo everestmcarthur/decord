@@ -1,28 +1,28 @@
-// Module ID: 19574
-// Function ID: 19575
+// Module ID: 19652
+// Function ID: 19653
 // Name: ChannelNameHeader
-// Dependencies: [19, 17, 5053, 5075, 5136, 5586, 1389, 1071, 21, 5204, 575, 504, 1188, 5821, 1506, 5765, 6826, 5725, 1113, 5812, 4281, 9998, 6715, 10417, 7627, 5776, 2]
+// Dependencies: [19, 17, 5091, 5113, 5174, 5623, 1389, 1071, 21, 5242, 575, 504, 1188, 5858, 1506, 5802, 6865, 5762, 1113, 5849, 4317, 10051, 6754, 10462, 7666, 5813, 2]
 
-// Module 19574 (ChannelNameHeader)
+// Module 19652 (ChannelNameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import _modDef4281 from "module_4281" /* 4281 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import ChannelUtils from "ChannelUtils" /* 5812 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6715 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 9998 */;
+import _modDef4317 from "module_4317" /* 4317 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10051 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,9 +127,9 @@ function ChannelSubtitle(channel) {
     let stringResult;
     if (channel.isGameInvitesChannel()) {
       const intl = tmp(1113).intl;
-      stringResult = intl.string(_modDef4281["D+2/QP"]);
+      stringResult = intl.string(_modDef4317["D+2/QP"]);
     } else {
-      const tmpResult = tmp(5812);
+      const tmpResult = tmp(5849);
       stringResult = tmpResult.channelTypeString(channel);
     }
     stateFromStores = stringResult;
@@ -139,7 +139,7 @@ function ChannelSubtitle(channel) {
     tmp6 = null;
     if ("" !== stateFromStores) {
       const obj2 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: stateFromStores };
-      tmp6 = closure_12(tmp(5725).Text, obj2);
+      tmp6 = closure_12(tmp(5762).Text, obj2);
     }
   }
   return tmp6;
@@ -255,7 +255,7 @@ function DMChannelNameHeader(channel) {
   let analyticsLocations;
   const containerStyle = channel.containerStyle;
   let tmp = closure_15();
-  analyticsLocations = analyticsLocations(7627)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7666)().analyticsLocations;
   const items = [channel, analyticsLocations];
   const callback = react.useCallback(() => {
     const recipientId = channel.getRecipientId();
@@ -267,7 +267,7 @@ function DMChannelNameHeader(channel) {
   }, items);
   let obj = { style: items1, onPress: callback, children: closure_12(ChannelNameHeaderContent, { channel }) };
   items1 = [tmp.container, containerStyle];
-  const PressableOpacity = channel(6826).PressableOpacity;
+  const PressableOpacity = channel(6865).PressableOpacity;
   return closure_12(PressableOpacity, obj);
 }
 function DefaultChannelNameHeader(arg0) {

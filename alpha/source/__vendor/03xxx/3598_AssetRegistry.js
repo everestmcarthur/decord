@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/age_assurance", scales: [1], hash: "8c0b2fc54db83536bbdcf0d01423946a", name: "AgeAssurance.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/checkpoint", scales: [1], hash: "30b18ab673e67fb2e9939532317cd2a9", name: "Checkpoint.compiled.messages", type: "jsona" });

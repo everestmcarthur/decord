@@ -1,19 +1,19 @@
-// Module ID: 19961
-// Function ID: 19962
+// Module ID: 20039
+// Function ID: 20040
 // Name: FramePanelController
-// Dependencies: [19, 2171, 5398, 5399, 5401, 21, 504, 16395, 9860, 19935, 19962, 2]
+// Dependencies: [19, 2171, 5436, 5437, 5439, 21, 504, 16455, 9906, 20013, 20040, 2]
 // Exports: default
 
-// Module 19961 (FramePanelController)
+// Module 20039 (FramePanelController)
 import Fragment from "Fragment" /* 21 */;
-import FramesConstants from "FramesConstants" /* 5399 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5401 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9860 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16395 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 19962 */;
+import FramesConstants from "FramesConstants" /* 5437 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5439 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9906 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16455 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20040 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FramesStore from "FramesStore" /* 5398 */;
+import FramesStore from "FramesStore" /* 5436 */;
 import size from "module_2" /* 2 */;
 
 const asLaunched = FramesConstants.asLaunched;
@@ -77,6 +77,6 @@ export default function FramePanelController(children) {
       }
     }
   }, items1);
-  const BaseActivityPanelController = mainFrameId(19935).BaseActivityPanelController;
+  const BaseActivityPanelController = mainFrameId(20013).BaseActivityPanelController;
   return <BaseActivityPanelController context={FramePanelStateContextDefault} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={null != mainFrameId} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={callback}>{children}</BaseActivityPanelController>;
 };

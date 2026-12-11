@@ -1,11 +1,11 @@
-// Module ID: 18228
-// Function ID: 18229
+// Module ID: 18294
+// Function ID: 18295
 // Name: usePrivateChannelWave
-// Dependencies: [5, 32, 19, 1071, 5209, 13182, 1099, 6026, 5916, 1113, 18229, 2]
+// Dependencies: [5, 32, 19, 1071, 5247, 13242, 1099, 6063, 5953, 1113, 18295, 2]
 // Exports: default
 
-// Module 18228 (usePrivateChannelWave)
-import MessageConstants from "MessageConstants" /* 5209 */;
+// Module 18294 (usePrivateChannelWave)
+import MessageConstants from "MessageConstants" /* 5247 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -43,7 +43,7 @@ export default function usePrivateChannelWave(id, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -102,7 +102,7 @@ export default function usePrivateChannelWave(id, arg1) {
           closure_129_2(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp39) {
         closure_2 = tmp39;
         if (0 === c3) {

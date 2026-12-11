@@ -1,26 +1,26 @@
-// Module ID: 19591
-// Function ID: 19592
+// Module ID: 19669
+// Function ID: 19670
 // Name: FriendsScreen
-// Dependencies: [19, 17, 9769, 5146, 21, 5204, 575, 1506, 7627, 7654, 1634, 504, 19592, 2024, 5776, 19593, 19596, 18802, 5932, 1113, 6817, 13282, 17160, 5739, 10558, 12157, 2]
+// Dependencies: [19, 17, 9815, 5184, 21, 5242, 575, 1506, 7666, 7693, 1634, 504, 19670, 2024, 5813, 19671, 19674, 18874, 5969, 1113, 6856, 13342, 17226, 5776, 10603, 12217, 2]
 // Exports: default
 
-// Module 19591 (FriendsScreen)
+// Module 19669 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
-import components_Button_Button from "components/Button/Button" /* 5739 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5776 */;
-import SendMessageIcon from "SendMessageIcon" /* 5932 */;
-import TableRow2 from "TableRow" /* 6817 */;
-import NoResultsDefault from "NoResults" /* 13282 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17160 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18802 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import SendMessageIcon from "SendMessageIcon" /* 5969 */;
+import TableRow2 from "TableRow" /* 6856 */;
+import NoResultsDefault from "NoResults" /* 13342 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17226 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18874 */;
 import react from "react" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9769 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9815 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

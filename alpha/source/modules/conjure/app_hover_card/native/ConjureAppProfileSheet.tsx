@@ -1,20 +1,20 @@
-// Module ID: 15081
-// Function ID: 15082
+// Module ID: 15140
+// Function ID: 15141
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 21, 5204, 575, 5634, 15080, 15082, 11854, 13832, 6662, 5724, 6780, 5725, 1113, 4345, 13834, 13839, 7669, 15083, 13858, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 5671, 15139, 15141, 11910, 13889, 6701, 5761, 6819, 5762, 1113, 4381, 13891, 13896, 7708, 15142, 13915, 2]
 // Exports: default
 
-// Module 15081 (ConjureAppProfileSheet)
+// Module 15140 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11854 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 13858 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15080 */;
-import useConjureProjectCreator from "useConjureProjectCreator" /* 15083 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11910 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 13915 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15139 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 15142 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -28,7 +28,7 @@ function Creator(arg0) {
   let guildId;
   let project;
   ({ project, guildId } = arg0);
-  const obj = useConjureProjectCreator;
+  const obj = useConjureProjectPeople;
   const creator = obj.useConjureProjectPeople(project).creator;
   let tmp2 = null;
   if (null != creator) {

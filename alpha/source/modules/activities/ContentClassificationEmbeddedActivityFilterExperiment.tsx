@@ -1,9 +1,9 @@
-// Module ID: 9884
-// Function ID: 9885
+// Module ID: 9930
+// Function ID: 9931
 // Name: ContentClassificationEmbeddedActivityFilterExperiment
 // Dependencies: [1453, 2]
 
-// Module 9884 (ContentClassificationEmbeddedActivityFilterExperiment)
+// Module 9930 (ContentClassificationEmbeddedActivityFilterExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

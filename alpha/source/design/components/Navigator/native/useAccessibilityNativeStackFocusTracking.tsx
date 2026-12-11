@@ -1,12 +1,12 @@
-// Module ID: 15466
-// Function ID: 15467
+// Module ID: 15525
+// Function ID: 15526
 // Name: useAccessibilityNativeStackFocusTracking
-// Dependencies: [19, 5650, 5648, 2]
+// Dependencies: [19, 5687, 5685, 2]
 // Exports: useAccessibilityNativeStackFocusTracking
 
-// Module 15466 (useAccessibilityNativeStackFocusTracking)
-import react_nativeDefault from "react-native" /* 5648 */;
-import react_nativeDefault2 from "react-native" /* 5650 */;
+// Module 15525 (useAccessibilityNativeStackFocusTracking)
+import react_nativeDefault from "react-native" /* 5685 */;
+import react_nativeDefault2 from "react-native" /* 5687 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

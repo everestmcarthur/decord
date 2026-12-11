@@ -1,30 +1,30 @@
-// Module ID: 16333
-// Function ID: 16334
+// Module ID: 16393
+// Function ID: 16394
 // Name: channels
-// Dependencies: [32, 5, 5057, 5053, 5075, 5136, 5413, 5107, 6044, 5409, 5883, 1071, 16311, 5400, 7751, 10794, 16315, 14280, 16319, 5841, 7754, 12, 7745, 5406, 6037, 5812, 1099, 7942, 2]
+// Dependencies: [32, 5, 5095, 5091, 5113, 5174, 5451, 5145, 6081, 5447, 5920, 1071, 16372, 5438, 7790, 10842, 16375, 14341, 16379, 5878, 7793, 12, 7784, 5444, 6074, 5849, 1099, 7983, 2]
 
-// Module 16333 (channels)
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5406 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7745 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import botScopedAccess from "botScopedAccess" /* 7754 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7942 */;
-import RPCHelpers from "RPCHelpers" /* 14280 */;
-import guildVoice from "guildVoice" /* 16315 */;
+// Module 16393 (channels)
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5444 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import botScopedAccess from "botScopedAccess" /* 7793 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7983 */;
+import RPCHelpers from "RPCHelpers" /* 14341 */;
+import guildVoice from "guildVoice" /* 16375 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 5057 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import SpeakingStore from "SpeakingStore" /* 6044 */;
-import VoiceStateStore from "VoiceStateStore" /* 5409 */;
-import Constants_mod from "Constants" /* 5883 */;
+import ChannelRecord from "ChannelRecord" /* 5095 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
+import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16319 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16379 */;
 import size from "module_2" /* 2 */;
 
 let c5, iframeId, speaking_available, state;
@@ -60,7 +60,7 @@ let obj = function _validateUserAllowsJoiningVoice() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -81,7 +81,7 @@ let obj = function _validateUserAllowsJoiningVoice() {
               state = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -118,7 +118,7 @@ let obj = function _validateUserAllowsJoiningVoice() {
               throw tmp11;
             } else {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           }
         } catch (tmp20) {
@@ -147,7 +147,7 @@ obj = function _getGuildVoiceSnapshot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -328,12 +328,12 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(16315);
+    obj = socket(16375);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
       const obj3 = { errorCode: constants3.INVALID_GUILD };
-      const tmp15 = new guild(7751)(obj3, "Invalid guild");
+      const tmp15 = new guild(7790)(obj3, "Invalid guild");
       throw tmp15;
     }
     const obj2 = guild(12);
@@ -349,7 +349,7 @@ let obj4 = {
           const self = this;
           const self2 = this;
           const obj4 = { errorCode: constants3.INVALID_GUILD };
-          const tmp3Result = tmp3(7751);
+          const tmp3Result = tmp3(7790);
           const tmp3Result1 = new tmp3Result(obj4, "Invalid guild id: " + guild_id);
           throw tmp3Result1;
         } else {
@@ -420,7 +420,7 @@ let obj6 = {
     socket = socket.socket;
     let tmp3;
     if (isPostMessageSocketDefault(socket)) {
-      tmp3 = tmp(5406)(socket.context.surface);
+      tmp3 = tmp(5444)(socket.context.surface);
     }
     const channel = ChannelStore.getChannel(tmp3);
     if (null == channel) {
@@ -450,7 +450,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f111546 = function(type) {
+    const f111903 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -666,8 +666,8 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f111546).then;
-        catchPromise.then(f111546);
+        const then = catchPromise.then(f111903).then;
+        catchPromise.then(f111903);
         let closure_0 = obj9(function*(arg0, value) {
           let closure_2;
           let closure_4;
@@ -697,7 +697,7 @@ let obj8 = {
           if (!tmp49) {
             obj9.return();
           }
-          yield "formatToPlainString";
+          yield "format";
           if (1 === c5) {
             if (arg0 === 1) {
               let c6 = 3;

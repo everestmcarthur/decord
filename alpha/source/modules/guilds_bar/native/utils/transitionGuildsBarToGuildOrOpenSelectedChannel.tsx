@@ -1,17 +1,17 @@
-// Module ID: 18513
-// Function ID: 18514
+// Module ID: 18580
+// Function ID: 18581
 // Name: transitionGuildsBarToGuildOrOpenSelectedChannel
-// Dependencies: [5107, 5236, 1071, 5380, 5379, 5765, 8960, 2]
+// Dependencies: [5145, 5274, 1071, 5418, 5417, 5802, 9007, 2]
 // Exports: default
 
-// Module 18513 (transitionGuildsBarToGuildOrOpenSelectedChannel)
+// Module 18580 (transitionGuildsBarToGuildOrOpenSelectedChannel)
 import Constants from "Constants" /* 1071 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5379 */;
-import RootNavigationRef from "RootNavigationRef" /* 5380 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import transitionToGuild from "transitionToGuild" /* 8960 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import transitionToGuild from "transitionToGuild" /* 9007 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 import size from "module_2" /* 2 */;
 
 const ME = Constants.ME;

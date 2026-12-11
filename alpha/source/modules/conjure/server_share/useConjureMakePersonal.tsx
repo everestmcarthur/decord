@@ -1,17 +1,17 @@
-// Module ID: 19336
-// Function ID: 19337
+// Module ID: 19411
+// Function ID: 19412
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 5387, 7786, 7774, 12467, 504, 19070, 10782, 1113, 4345, 10778, 2]
+// Dependencies: [5, 32, 19, 5425, 7825, 7813, 12527, 504, 19143, 10828, 1113, 4381, 10824, 2]
 // Exports: default
 
-// Module 19336 (useConjureMakePersonal)
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
-import conjureChangeRows from "conjureChangeRows" /* 19070 */;
+// Module 19411 (useConjureMakePersonal)
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
+import conjureChangeRows from "conjureChangeRows" /* 19143 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7786 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -131,7 +131,7 @@ export default function useConjureMakePersonal(id) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -216,7 +216,7 @@ export default function useConjureMakePersonal(id) {
   }
   result = null;
   if (null != target) {
-    const tmp6Result = tmp6(12467);
+    const tmp6Result = tmp6(12527);
     result = tmp6Result.conjureRemoveAppKeptChannels(target);
   }
   return obj4;

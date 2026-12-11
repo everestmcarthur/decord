@@ -1,16 +1,16 @@
-// Module ID: 19990
-// Function ID: 19991
+// Module ID: 20068
+// Function ID: 20069
 // Name: usePanelOpenState
-// Dependencies: [32, 19, 7959, 11621, 1071, 1659, 1712, 11647, 1108, 14513, 5241, 5254, 14506, 9861, 2]
+// Dependencies: [32, 19, 8000, 11671, 1071, 1659, 1712, 11697, 1108, 14574, 5279, 5292, 14567, 9907, 2]
 // Exports: default
 
-// Module 19990 (usePanelOpenState)
+// Module 20068 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
-import CallTransferDockedCall from "CallTransferDockedCall" /* 11647 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 11697 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 7959 */;
+import VoicePanelStore from "VoicePanelStore" /* 8000 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 15660
-// Function ID: 15661
+// Module ID: 15721
+// Function ID: 15722
 // Name: getPinotReadyAction
-// Dependencies: [11739, 2]
+// Dependencies: [11789, 2]
 // Exports: getPinotReadyAction
 
-// Module 15660 (getPinotReadyAction)
-import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11739 */;
+// Module 15721 (getPinotReadyAction)
+import PinotMemberSettingStore from "PinotMemberSettingStore" /* 11789 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/getPinotReadyAction.tsx");

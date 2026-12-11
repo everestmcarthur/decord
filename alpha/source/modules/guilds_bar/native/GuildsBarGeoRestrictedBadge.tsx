@@ -1,17 +1,17 @@
-// Module ID: 18614
-// Function ID: 18615
+// Module ID: 18681
+// Function ID: 18682
 // Name: GuildsBarGeoRestrictedBadge
-// Dependencies: [19, 17, 21, 5204, 575, 6066, 5921, 16945, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 6103, 5958, 17011, 2]
 
-// Module 18614 (GuildsBarGeoRestrictedBadge)
+// Module 18681 (GuildsBarGeoRestrictedBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import LegacyTokens from "LegacyTokens" /* 6066 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16945 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import LegacyTokens from "LegacyTokens" /* 6103 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17011 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

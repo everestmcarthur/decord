@@ -1,10 +1,10 @@
-// Module ID: 14328
-// Function ID: 14329
+// Module ID: 14389
+// Function ID: 14390
 // Name: FocusedControlsBottomControls
-// Dependencies: [32, 19, 17, 9872, 9873, 1071, 21, 1381, 5204, 575, 5809, 1188, 1634, 1659, 14329, 1091, 1113, 7618, 5751, 6984, 1712, 11141, 1500, 9904, 1108, 5264, 5711, 5211, 11607, 2]
+// Dependencies: [32, 19, 17, 9918, 9919, 1071, 21, 1381, 5242, 575, 5846, 1188, 1634, 1659, 14390, 1091, 1113, 7657, 5788, 7023, 1712, 11190, 1500, 9950, 1108, 5302, 5748, 5249, 11657, 2]
 // Exports: default
 
-// Module 14328 (FocusedControlsBottomControls)
+// Module 14389 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
@@ -12,18 +12,18 @@ import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
-import CallPTTButton from "CallPTTButton" /* 11607 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14329 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import CallPTTButton from "CallPTTButton" /* 11657 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14390 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelCallStore from "ChannelCallStore" /* 9872 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9873 */;
+import ChannelCallStore from "ChannelCallStore" /* 9918 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9919 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
-import TextStyles from "TextStyles" /* 5809 */;
+import createStyles_mod from "createStyles" /* 5242 */;
+import TextStyles from "TextStyles" /* 5846 */;
 import size_mod from "module_2" /* 2 */;
 
 const CallPTTButtonDefault = CallPTTButton;
@@ -46,7 +46,7 @@ let rect;
 let tmp2;
 let unpackModuleId;
 const _modDef1659 = tmp2(1659);
-const ActionSheetHeaderBar = tmp2(7618);
+const ActionSheetHeaderBar = tmp2(7657);
 function FocusedControlsExpanded(availableHeight) {
   let closure_3;
   let expandedControls;

@@ -1,14 +1,14 @@
-// Module ID: 11058
-// Function ID: 11059
+// Module ID: 11107
+// Function ID: 11108
 // Name: CreatorRevenueButton
-// Dependencies: [19, 21, 5204, 11059, 2]
+// Dependencies: [19, 21, 5242, 11108, 2]
 // Exports: CreatorRevenueButton
 
-// Module 11058 (CreatorRevenueButton)
+// Module 11107 (CreatorRevenueButton)
 import Fragment from "Fragment" /* 21 */;
-import ShinyButtonDefault from "ShinyButton" /* 11059 */;
+import ShinyButtonDefault from "ShinyButton" /* 11108 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

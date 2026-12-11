@@ -1,16 +1,16 @@
-// Module ID: 9515
-// Function ID: 9516
+// Module ID: 9561
+// Function ID: 9562
 // Name: CollectiblesShopPricePlaceholder
-// Dependencies: [19, 21, 5204, 575, 1659, 5751, 2]
+// Dependencies: [19, 21, 5242, 575, 1659, 5788, 2]
 // Exports: CollectiblesShopPricePlaceholder
 
-// Module 9515 (CollectiblesShopPricePlaceholder)
+// Module 9561 (CollectiblesShopPricePlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5751 */;
+import timing_timing from "timing/timing" /* 5788 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

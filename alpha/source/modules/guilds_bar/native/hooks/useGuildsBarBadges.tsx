@@ -1,25 +1,25 @@
-// Module ID: 18595
-// Function ID: 18596
+// Module ID: 18662
+// Function ID: 18663
 // Name: useGuildsBarBadges
-// Dependencies: [109, 19, 10856, 5237, 5116, 5075, 5136, 1389, 1071, 21, 5204, 504, 5238, 18596, 5716, 575, 1188, 18597, 18567, 18566, 2]
+// Dependencies: [109, 19, 10904, 5275, 5154, 5113, 5174, 1389, 1071, 21, 5242, 504, 5276, 18663, 5753, 575, 1188, 18664, 18634, 18633, 2]
 // Exports: default
 
-// Module 18595 (useGuildsBarBadges)
+// Module 18662 (useGuildsBarBadges)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5238 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18567 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18597 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5276 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18634 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18664 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10856 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5237 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10904 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

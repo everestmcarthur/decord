@@ -1,9 +1,9 @@
-// Module ID: 5149
-// Function ID: 5150
+// Module ID: 5187
+// Function ID: 5188
 // Name: NotificationConstants
 // Dependencies: [2]
 
-// Module 5149 (NotificationConstants)
+// Module 5187 (NotificationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/NotificationConstants.tsx");

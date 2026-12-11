@@ -1,11 +1,11 @@
-// Module ID: 5706
-// Function ID: 5707
+// Module ID: 5743
+// Function ID: 5744
 // Name: useAccessibilityViewIsModalToggle
-// Dependencies: [19, 5707, 2]
+// Dependencies: [19, 5744, 2]
 // Exports: default
 
-// Module 5706 (useAccessibilityViewIsModalToggle)
-import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5707 */;
+// Module 5743 (useAccessibilityViewIsModalToggle)
+import AccessibilityFocusLockManagerDefault from "AccessibilityFocusLockManager" /* 5744 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

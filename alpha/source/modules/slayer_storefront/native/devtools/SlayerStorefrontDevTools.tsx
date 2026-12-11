@@ -1,23 +1,23 @@
-// Module ID: 17824
-// Function ID: 17825
+// Module ID: 17890
+// Function ID: 17891
 // Name: SlayerStorefrontDevTools
-// Dependencies: [32, 5, 19, 17, 1389, 6591, 6003, 1071, 21, 5204, 575, 1287, 7313, 504, 10375, 1381, 10502, 10082, 5724, 6908, 6930, 6817, 2]
+// Dependencies: [32, 5, 19, 17, 1389, 6628, 6040, 1071, 21, 5242, 575, 1287, 7352, 504, 10420, 1381, 10547, 10126, 5761, 6947, 6969, 6856, 2]
 // Exports: default
 
-// Module 17824 (SlayerStorefrontDevTools)
+// Module 17890 (SlayerStorefrontDevTools)
 import nativeDefault from "native" /* 575 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10082 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10126 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6591 */;
-import IAPStore from "IAPStore" /* 6003 */;
+import SKUStore from "SKUStore" /* 6628 */;
+import IAPStore from "IAPStore" /* 6040 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, c8, c9;
@@ -44,7 +44,7 @@ let obj = function _describeStorefrontSkuFailure() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c7;
@@ -235,7 +235,7 @@ export default function SlayerStorefrontDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -296,7 +296,7 @@ export default function SlayerStorefrontDevTools() {
           closure_1(value);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp29) {
         c5 = 3;
         throw tmp29;

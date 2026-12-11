@@ -1,24 +1,24 @@
-// Module ID: 18222
-// Function ID: 18223
+// Module ID: 18288
+// Function ID: 18289
 // Name: MessagesItemChannelBase
-// Dependencies: [19, 17, 5586, 5396, 5146, 5107, 6063, 1389, 21, 5204, 575, 504, 18223, 10602, 1381, 7971, 5765, 10629, 6826, 9210, 1113, 8795, 18224, 9060, 8791, 18225, 8851, 18226, 5587, 2]
+// Dependencies: [19, 17, 5623, 5434, 5184, 5145, 6100, 1389, 21, 5242, 575, 504, 18289, 10647, 1381, 8012, 5802, 10674, 6865, 9257, 1113, 8842, 18290, 9107, 8838, 18291, 8898, 18292, 5624, 2]
 
-// Module 18222 (MessagesItemChannelBase)
+// Module 18288 (MessagesItemChannelBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import transitionToChannel from "transitionToChannel" /* 5765 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 7971 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10629 */;
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10674 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5586 */;
-import ReadStateStore from "ReadStateStore" /* 5396 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
+import ReadStateStore from "ReadStateStore" /* 5434 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_12;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function MessagesItemChannelBase(channel) {
       obj3 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
     } else {
-      obj3 = { status: "find", activities: "AnalyticEvents" };
+      obj3 = { status: "t", activities: "format" };
     }
     return obj3;
   });

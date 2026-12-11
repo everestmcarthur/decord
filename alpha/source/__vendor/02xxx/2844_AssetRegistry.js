@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_settings/discovery/web", scales: [1], hash: "4d9523f5d7179c62d3017a25ba8503b9", name: "GuildSettingsDiscoveryLandingPage.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zZXR0aW5ncy9kaXNjb3Zlcnkvd2Vi", scales: [1], hash: "8b8891940313716dd116d581c49b661e", name: "uk.messages.8b8891940313716dd116d581c49b661e.compiled.messages", type: "jsona" });

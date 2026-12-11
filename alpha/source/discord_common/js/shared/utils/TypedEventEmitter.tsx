@@ -1,9 +1,9 @@
-// Module ID: 5439
-// Function ID: 5440
+// Module ID: 5477
+// Function ID: 5478
 // Name: TypedEventEmitter
 // Dependencies: [568, 2]
 
-// Module 5439 (TypedEventEmitter)
+// Module 5477 (TypedEventEmitter)
 import _mod568 from "module_568" /* 568 */;
 import size from "module_2" /* 2 */;
 

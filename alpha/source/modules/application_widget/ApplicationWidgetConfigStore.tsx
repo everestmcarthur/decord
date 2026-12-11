@@ -1,9 +1,9 @@
-// Module ID: 10806
-// Function ID: 10807
+// Module ID: 10835
+// Function ID: 10836
 // Name: ApplicationWidgetConfigStore
 // Dependencies: [32, 504, 572, 2]
 
-// Module 10806 (ApplicationWidgetConfigStore)
+// Module 10835 (ApplicationWidgetConfigStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

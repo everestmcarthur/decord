@@ -1,23 +1,23 @@
-// Module ID: 14618
-// Function ID: 14619
+// Module ID: 14679
+// Function ID: 14680
 // Name: VoiceMemberEmbeddedActivity
-// Dependencies: [32, 19, 17, 5052, 5053, 1389, 1192, 7614, 21, 1188, 5204, 575, 7633, 1257, 504, 5125, 14255, 1500, 6720, 14258, 6826, 1113, 5921, 5725, 14305, 5740, 2]
+// Dependencies: [32, 19, 17, 5090, 5091, 1389, 1192, 7653, 21, 1188, 5242, 575, 7672, 1257, 504, 5163, 14316, 1500, 6759, 14319, 6865, 1113, 5958, 5762, 14366, 5777, 2]
 // Exports: calculateActivityRowHeight, default
 
-// Module 14618 (VoiceMemberEmbeddedActivity)
+// Module 14679 (VoiceMemberEmbeddedActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import FormConstants from "FormConstants" /* 1192 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7614 */;
-import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14258 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
+import handlePressJoinActivityDefault from "handlePressJoinActivity" /* 14319 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let applicationId;

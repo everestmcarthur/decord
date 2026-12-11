@@ -1,11 +1,11 @@
-// Module ID: 13290
-// Function ID: 13291
+// Module ID: 13350
+// Function ID: 13351
 // Name: SearchFetchManager
-// Dependencies: [13288, 13289, 2]
+// Dependencies: [13348, 13349, 2]
 
-// Module 13290 (SearchFetchManager)
-import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 13288 */;
-import SearchFetcher from "SearchFetcher" /* 13289 */;
+// Module 13350 (SearchFetchManager)
+import AbstractSearchFetchManager2 from "AbstractSearchFetchManager" /* 13348 */;
+import SearchFetcher from "SearchFetcher" /* 13349 */;
 import size from "module_2" /* 2 */;
 
 const AbstractSearchFetchManager = AbstractSearchFetchManager2.AbstractSearchFetchManager;

@@ -1,24 +1,24 @@
-// Module ID: 17256
-// Function ID: 17257
+// Module ID: 17322
+// Function ID: 17323
 // Name: QuestDockVideoBackground
-// Dependencies: [32, 19, 17, 5205, 6069, 17138, 1071, 21, 5204, 17139, 1659, 5736, 17142, 17229, 8870, 1500, 1634, 504, 17137, 671, 17257, 1381, 9680, 17258, 2029, 8901, 5921, 5752, 2]
+// Dependencies: [32, 19, 17, 5243, 6106, 17204, 1071, 21, 5242, 17205, 1659, 5773, 17208, 17295, 8917, 1500, 1634, 504, 17203, 671, 17323, 1381, 9726, 17324, 2029, 8948, 5958, 5789, 2]
 
-// Module 17256 (QuestDockVideoBackground)
+// Module 17322 (QuestDockVideoBackground)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import react_nativeDefault from "react-native" /* 2029 */;
-import spring_spring from "spring/spring" /* 5736 */;
-import QuestDockUtils from "QuestDockUtils" /* 17137 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17139 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import QuestDockUtils from "QuestDockUtils" /* 17203 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17205 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import QuestConstants from "QuestConstants" /* 6069 */;
-import QuestDockConstants from "QuestDockConstants" /* 17138 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
+import QuestDockConstants from "QuestDockConstants" /* 17204 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

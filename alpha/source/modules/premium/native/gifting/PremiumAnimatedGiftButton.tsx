@@ -1,16 +1,16 @@
-// Module ID: 13163
-// Function ID: 13164
+// Module ID: 13223
+// Function ID: 13224
 // Name: PremiumAnimatedGiftButton
-// Dependencies: [19, 5205, 21, 5204, 575, 5716, 504, 1381, 1659, 6826, 6605, 2]
+// Dependencies: [19, 5243, 21, 5242, 575, 5753, 504, 1381, 1659, 6865, 6642, 2]
 // Exports: PremiumAnimatedGiftButton
 
-// Module 13163 (PremiumAnimatedGiftButton)
+// Module 13223 (PremiumAnimatedGiftButton)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import createStyles from "createStyles" /* 5204 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,14 +86,14 @@ export function PremiumAnimatedGiftButton(arg0) {
     FadeOut = tmp(1659).FadeOut;
   }
   const items2 = [tmp7.containerRefresh, style, ];
-  const PressableOpacity = tmp(6826).PressableOpacity;
+  const PressableOpacity = tmp(6865).PressableOpacity;
   if (active) {
     active = !disabled;
   }
   if (active) {
     active = activeStyle;
   }
-  ({ style: items2, hitSlop: tmp14, accessibilityRole: "button", accessibilityState: obj7, children: jsx(tmp3(6605), obj8) });
+  ({ style: items2, hitSlop: tmp14, accessibilityRole: "button", accessibilityState: obj7, children: jsx(tmp3(6642), obj8) });
   items2[2] = active;
   tmp14 = undefined;
   if (bound > 0) {

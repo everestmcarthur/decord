@@ -1,13 +1,9 @@
 // Module ID: 7214
 // Function ID: 7215
-// Dependencies: [7212]
-// Exports: getInvertedTransformStyle
+// Dependencies: [7215]
 
 // Module 7214
-import PlatformConfig2 from "PlatformConfig" /* 7212 */;
+import _modDef7215 from "module_7215" /* 7215 */;
 
 
-export function getInvertedTransformStyle(horizontal) {
-  const PlatformConfig = PlatformConfig2.PlatformConfig;
-  return horizontal ? PlatformConfig.invertedTransformStyleHorizontal : PlatformConfig.invertedTransformStyle;
-}
+export default _modDef7215;

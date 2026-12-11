@@ -1,21 +1,21 @@
-// Module ID: 9767
-// Function ID: 9768
+// Module ID: 9813
+// Function ID: 9814
 // Name: NonGuildVersions
-// Dependencies: [5, 5236, 3, 9760, 12, 5082, 1088, 2]
+// Dependencies: [5, 5274, 3, 9806, 12, 5120, 1088, 2]
 
-// Module 9767 (NonGuildVersions)
+// Module 9813 (NonGuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5082 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5120 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
-import isCacheEnabled from "isCacheEnabled" /* 9760 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import isCacheEnabled from "isCacheEnabled" /* 9806 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, guildId;
 
-const f98328 = () => {
+const f98649 = () => {
   let obj = DatabaseDaosDefault;
   const databaseResult = obj.database();
   if (databaseResult != null) {
@@ -54,7 +54,7 @@ class NonGuildVersions {
     if (obj.isCacheEnabled()) {
       const addChangeListener = SelectedGuildStore.addChangeListener;
       let obj2 = _modDef12;
-      addChangeListener(obj2.throttle(f98328, 10 * DurationsDefault.Millis.SECOND));
+      addChangeListener(obj2.throttle(f98649, 10 * DurationsDefault.Millis.SECOND));
     }
     return obj3;
   }
@@ -70,7 +70,7 @@ class NonGuildVersions {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -171,7 +171,7 @@ obj.actions = {
 if (isCacheEnabled.isCacheEnabled()) {
   let addChangeListener = SelectedGuildStore.addChangeListener;
   const importDefaultResult1 = _modDef12;
-  addChangeListener(importDefaultResult1.throttle(f98328, 10 * DurationsDefault.Millis.SECOND));
+  addChangeListener(importDefaultResult1.throttle(f98649, 10 * DurationsDefault.Millis.SECOND));
 }
 let result = size.fileFinishedImporting("modules/app_database/modules/NonGuildVersions.tsx");
 

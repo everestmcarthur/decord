@@ -1,19 +1,19 @@
-// Module ID: 19681
-// Function ID: 19682
+// Module ID: 19759
+// Function ID: 19760
 // Name: AddModeratorsActionSheet
-// Dependencies: [5, 32, 19, 17, 5075, 7966, 21, 5204, 575, 504, 5821, 6041, 2123, 9154, 5915, 5634, 7613, 7612, 1113, 5739, 9196, 5061, 2]
+// Dependencies: [5, 32, 19, 17, 5113, 8007, 21, 5242, 575, 504, 5858, 6078, 2123, 9201, 5952, 5671, 7652, 7651, 1113, 5776, 9243, 5099, 2]
 // Exports: default
 
-// Module 19681 (AddModeratorsActionSheet)
+// Module 19759 (AddModeratorsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 7966 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8007 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import createStyles from "createStyles" /* 5204 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_0, closure_1, closure_2, id, row;
@@ -52,7 +52,7 @@ export default function AddModeratorsActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -116,7 +116,7 @@ export default function AddModeratorsActionSheet(channel) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp16) {
           closure_2 = tmp16;

@@ -1,22 +1,22 @@
-// Module ID: 20212
-// Function ID: 20213
+// Module ID: 20291
+// Function ID: 20292
 // Name: ChannelResyncManager
-// Dependencies: [5, 502, 5053, 6062, 5075, 5779, 1071, 5060, 3, 1088, 7580, 1258, 572, 9763, 1407, 2]
+// Dependencies: [5, 502, 5091, 6099, 5113, 5816, 1071, 5098, 3, 1088, 7619, 1258, 572, 9809, 1407, 2]
 
-// Module 20212 (ChannelResyncManager)
+// Module 20291 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9763 */;
+import ChannelConstants from "ChannelConstants" /* 5098 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6062 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c4, closure_18, mutableGuildChannelsForGuild, set, socket;
@@ -141,7 +141,7 @@ let obj = function _scheduleGuildResyncs() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -205,7 +205,6 @@ let obj = function _scheduleGuildResyncs() {
                 const _Math2 = Math;
                 let _setTimeout = setTimeout;
                 closure_2_15[id] = setTimeout(() => {
-                  let logger;
                   delete closure_2_15[id];
                   let str;
                   if (closure_2_14[id] != null) {
@@ -290,7 +289,7 @@ let obj = function _scheduleGuildResyncs() {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp8) {
         c4 = 3;
@@ -313,7 +312,7 @@ obj = function _getResyncGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

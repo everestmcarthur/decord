@@ -1,25 +1,25 @@
-// Module ID: 17249
-// Function ID: 17250
+// Module ID: 17315
+// Function ID: 17316
 // Name: QuestDockEnrolledBody
-// Dependencies: [5, 19, 17, 9650, 17136, 6069, 17138, 21, 5204, 575, 17142, 17139, 8870, 17132, 17173, 6072, 17169, 17168, 17171, 17170, 1634, 17137, 9697, 2]
+// Dependencies: [5, 19, 17, 9696, 17202, 6106, 17204, 21, 5242, 575, 17208, 17205, 8917, 17198, 17239, 6109, 17235, 17234, 17237, 17236, 1634, 17203, 9743, 2]
 
-// Module 17249 (QuestDockEnrolledBody)
+// Module 17315 (QuestDockEnrolledBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import QuestDockUtils from "QuestDockUtils" /* 17137 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 17168 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17169 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17171 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import QuestDockUtils from "QuestDockUtils" /* 17203 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 17234 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17235 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17237 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9650 */;
-import QuestDockStore from "QuestDockStore" /* 17136 */;
-import QuestConstants from "QuestConstants" /* 6069 */;
-import QuestDockConstants from "QuestDockConstants" /* 17138 */;
+import QuestStore from "QuestStore" /* 9696 */;
+import QuestDockStore from "QuestDockStore" /* 17202 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
+import QuestDockConstants from "QuestDockConstants" /* 17204 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -84,7 +84,7 @@ function EnrolledBodyWatchTask(quest) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -131,7 +131,7 @@ function EnrolledBodyWatchTask(quest) {
               c1(constants.COLLAPSED);
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp24) {
             c2 = 3;
             throw tmp24;
@@ -210,10 +210,10 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   let items2;
   let minExpandedContentHeight;
   let tmp5Result;
-  let obj = minExpandedContentHeight(17170);
+  let obj = minExpandedContentHeight(17236);
   const questDockQuest = obj.useQuestDockQuest();
   const tmp2 = closure_15();
-  minExpandedContentHeight = react.useContext(minExpandedContentHeight(17139).QuestDockGestureContext).minExpandedContentHeight;
+  minExpandedContentHeight = react.useContext(minExpandedContentHeight(17205).QuestDockGestureContext).minExpandedContentHeight;
   const items = [minExpandedContentHeight];
   const bottom = useSafeAreaInsetsDefault().bottom;
   const items1 = [minExpandedContentHeight];
@@ -234,7 +234,7 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   let obj2 = { style: items2, onLayout: callback, children: tmp5Result };
   items2 = [tmp2.wrapper, { paddingBottom: Math.max(bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM) }];
   ({ paddingBottom: Math.max(bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM) });
-  const obj4 = minExpandedContentHeight(9697);
+  const obj4 = minExpandedContentHeight(9743);
   const tmp6 = View;
   if (obj4.hasWatchVideoTasks(questDockQuest)) {
     const obj5 = { quest: questDockQuest };

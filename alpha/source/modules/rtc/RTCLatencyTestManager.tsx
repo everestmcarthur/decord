@@ -1,17 +1,17 @@
-// Module ID: 20394
-// Function ID: 20395
+// Module ID: 20473
+// Function ID: 20474
 // Name: RTCLatencyTestManager
-// Dependencies: [2137, 5509, 5415, 1088, 3, 7580, 20395, 1381, 2]
+// Dependencies: [2137, 5547, 5453, 1088, 3, 7619, 20474, 1381, 2]
 
-// Module 20394 (RTCLatencyTestManager)
+// Module 20473 (RTCLatencyTestManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Constants from "Constants" /* 5415 */;
-import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20395 */;
+import Constants from "Constants" /* 5453 */;
+import RTCLatencyTestActionCreators from "RTCLatencyTestActionCreators" /* 20474 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCRegionStore from "RTCRegionStore" /* 5509 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import RTCRegionStore from "RTCRegionStore" /* 5547 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let mediaEngine;
@@ -48,7 +48,6 @@ class RTCLatencyTestManager extends AutomaticLifecycleManager {
       }
     };
     applyArgumentsResult._fetchAndScheduleRefetch = function _fetchAndScheduleRefetch() {
-      let logger;
       let num = 1;
       if (MediaEngineStore.supports(Features.PORT_AWARE_LATENCY_TESTING)) {
         num = 2;

@@ -1,10 +1,10 @@
-// Module ID: 9058
-// Function ID: 9059
+// Module ID: 9105
+// Function ID: 9106
 // Name: TrackingConstants
-// Dependencies: [9059, 2]
+// Dependencies: [9106, 2]
 
-// Module 9058 (TrackingConstants)
-import SearchConstants from "SearchConstants" /* 9059 */;
+// Module 9105 (TrackingConstants)
+import SearchConstants from "SearchConstants" /* 9106 */;
 import size from "module_2" /* 2 */;
 
 let SearchHistoryItemTypes;

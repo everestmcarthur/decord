@@ -1,10 +1,10 @@
-// Module ID: 5525
-// Function ID: 5526
+// Module ID: 5563
+// Function ID: 5564
 // Name: DesktopGamePerfExperiment
 // Dependencies: [1453, 1381, 2]
 // Exports: getDesktopGamePerfExperimentConfig, getIsFullscreenPopupOcclusionEnabled, getIsNativeSystemCpuTimesEnabled, getIsNotificationIconCpuCanvasEnabled, getIsOverlayHiddenWavePausedEnabled, getIsOverlayOnlyAnimatesItselfEnabled, getIsRenderOverlayWhileMinimizedEnabled
 
-// Module 5525 (DesktopGamePerfExperiment)
+// Module 5563 (DesktopGamePerfExperiment)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;

@@ -1,20 +1,20 @@
-// Module ID: 14944
-// Function ID: 14945
+// Module ID: 15004
+// Function ID: 15005
 // Name: UserProfileAddTagActionSheet
-// Dependencies: [19, 502, 8738, 21, 5204, 575, 6906, 14908, 6909, 1113, 14907, 6908, 6816, 7313, 504, 14915, 7810, 5648, 14919, 8853, 7613, 7612, 6956, 5724, 2]
+// Dependencies: [19, 502, 8785, 21, 5242, 575, 6945, 14968, 6948, 1113, 14967, 6947, 6855, 7352, 504, 14975, 7849, 5685, 14979, 8900, 7652, 7651, 6995, 5761, 2]
 // Exports: default
 
-// Module 14944 (UserProfileAddTagActionSheet)
+// Module 15004 (UserProfileAddTagActionSheet)
 import nativeDefault from "native" /* 575 */;
-import TableRowGroup2 from "TableRowGroup" /* 6908 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7810 */;
-import Constants from "Constants" /* 8738 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14907 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14908 */;
+import TableRowGroup2 from "TableRowGroup" /* 6947 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7849 */;
+import Constants from "Constants" /* 8785 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14967 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 14968 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let widgetEdited;
@@ -51,9 +51,9 @@ function RadioTagSection(section) {
     },
     children: items
   };
-  const TableRadioGroup = section(6906).TableRadioGroup;
+  const TableRadioGroup = section(6945).TableRadioGroup;
   let obj2 = { label: intl.string(section(1113).t.PoWNfe), value: none };
-  let TableRadioRow = section(6909).TableRadioRow;
+  let TableRadioRow = section(6948).TableRadioRow;
   intl = section(1113).intl;
   items = [closure_6(TableRadioRow, obj2), ];
   const tags1 = section.tags;

@@ -1,9 +1,9 @@
-// Module ID: 7287
-// Function ID: 7288
+// Module ID: 7326
+// Function ID: 7327
 // Name: PasswordResetMethods
 // Dependencies: [2]
 
-// Module 7287 (PasswordResetMethods)
+// Module 7326 (PasswordResetMethods)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PasswordResetMethods.tsx");

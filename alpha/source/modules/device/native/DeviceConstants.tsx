@@ -1,9 +1,9 @@
-// Module ID: 11435
-// Function ID: 11436
+// Module ID: 11485
+// Function ID: 11486
 // Name: DeviceConstants
 // Dependencies: [2]
 
-// Module 11435 (DeviceConstants)
+// Module 11485 (DeviceConstants)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ VIDEO: "ALAssetTypeVideo", PHOTO: "ALAssetTypePhoto" });

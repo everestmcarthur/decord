@@ -1,279 +1,197 @@
 // Module ID: 7262
 // Function ID: 7263
-// Dependencies: [7240, 7197, 19, 7258, 7194, 7259, 7257]
-// Exports: useFlatListBenchmark
+// Dependencies: [7245, 7246, 7233]
 
 // Module 7262
-import autoScroll from "autoScroll" /* 7258 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 7240 */;
-import _slicedToArray from "_slicedToArray" /* 7197 */;
-import react from "react" /* 19 */;
+import ErrorMessages from "ErrorMessages" /* 7233 */;
+import _createClassDefault from "_createClass" /* 7246 */;
+import _classCallCheck from "_classCallCheck" /* 7245 */;
 
-let c2;
+let size;
 
-let closure_4;
-let hasOwnProperty;
-let metroImportDefault;
-let metroRequire;
-function runScrollBenchmark(arg0, arg1, arg2, arg3) {
-  return obj(...arguments);
+class ViewabilityHelper {
+  constructor(viewabilityConfig, viewableIndicesChanged) {
+    _classCallCheck(this, ViewabilityHelper);
+    this.possiblyViewableIndices = [];
+    this.hasInteracted = false;
+    this.viewableIndices = [];
+    this.lastReportedViewableIndices = [];
+    this.timers = new Set();
+    this.viewabilityConfig = viewabilityConfig;
+    this.viewableIndicesChanged = viewableIndicesChanged;
+    new Set();
+  }
 }
-let obj = function _runScrollBenchmark() {
-  obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
-    const ref = arg0;
-    let closure_1 = arg1;
-    let closure_2 = arg2;
-    let closure_3 = arg3;
-    let c6 = 0;
-    let c7 = 0;
-    return (async (arg0, value, arg2, arg3) => {
-      let tmp;
-      if (c7 === 2) {
-        c7 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          return { value, done: true };
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        try {
-          let num11;
-          let num12;
-          let scrollNow;
-          c7 = 2;
-          if (0 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              closure_5 = tmp4;
-              closure_4 = tmp;
-              closure_1 = closure_2;
-              closure_2 = closure_3;
-              let c3;
-              num11 = undefined;
-              num12 = undefined;
-              scrollNow = undefined;
-              if (ref.current) {
-                const props = tmp31.current.props;
-                let horizontal;
-                const _Boolean = Boolean;
-                if (props != null) {
-                  horizontal = props.horizontal;
-                }
-                const _BooleanResult = _Boolean(horizontal);
-                c3 = _BooleanResult;
-                num11 = 0;
-                if (_BooleanResult) {
-                  num11 = num12;
-                }
-                if (_BooleanResult) {
-                  num12 = 0;
-                }
-                scrollNow = function scrollNow(arg0, arg1) {
-                  const current = ref.current;
-                  if (current != null) {
-                    let tmp = arg1;
-                    const scrollToOffset = current.scrollToOffset;
-                    if (closure_1_3) {
-                      tmp = arg0;
-                    }
-                    obj = { offset: tmp, animated: false };
-                    scrollToOffset(obj);
-                  }
-                };
-                c6 = 1;
-                c7 = 1;
-                const obj5 = autoScroll;
-                const obj6 = { value: obj5.autoScroll(scrollNow, 0, 0, num11, num12, closure_3, closure_2), done: false };
-                return obj6;
-              }
-            }
-          } else if (1 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              return { value, done: true };
-            } else {
-              c6 = 2;
-              c7 = 1;
-              const obj2 = closure_133_0(closure_133_1[3]);
-              const obj8 = { value: obj2.autoScroll(scrollNow, num11, num12, 0, 0, closure_2, closure_1), done: false };
-              return obj8;
-            }
-          } else if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            obj = { value, done: true };
-            return obj;
-          }
-          c7 = 3;
-          return { value: "JSON", done: null };
-        } catch (tmp27) {
-          c7 = 3;
-          throw tmp27;
-        }
-      }
-    })();
-  });
-  return obj(...arguments);
+const entry = {
+  key: "dispose",
+  value: function dispose() {
+    const timers = this.timers;
+    const item = timers.forEach(clearTimeout);
+  }
 };
-({ useCallback: closure_4, useEffect: hasOwnProperty, useRef: metroRequire, useState: metroImportDefault } = react);
-
-export function useFlatListBenchmark(arg0, arg1, arg2) {
-  let isBenchmarkRunning;
-  let startBenchmark;
-  let closure_0 = arg0;
-  let closure_1 = arg1;
-  let closure_2 = arg2;
-  let tmp = isBenchmarkRunning(closure_7(false), 2);
-  isBenchmarkRunning = tmp[0];
-  let closure_4 = tmp[1];
-  let closure_5 = startBenchmark(null);
-  const items = [arg1, arg0, isBenchmarkRunning, , , ];
-  ({ repeatCount: arr[3], speedMultiplier: arr[4], targetOffset: arr[5] } = arg2);
-  startBenchmark = closure_4(function() {
-    function runBenchmark() {
-      return closure_0(...arguments);
-    }
-    const tmp = isBenchmarkRunning;
-    if (!tmp) {
-      const tmp3 = closure_1;
-      let self = this;
-      let self2 = this;
-      const cancellable = new closure_0(closure_1[3]).Cancellable();
-      closure_5.current = cancellable;
-      const tmp2 = closure_0;
-      if (cancellable.current) {
-        if (cancellable.current.props) {
-          let tmp8 = globalThis;
-          const data = tmp7.current.props.data;
-          let length;
-          const _Number = Number;
-          if (data != null) {
-            length = data.length;
+const items = [
+  entry,
+  {
+    key: "updateViewableItems",
+    value: function updateViewableItems(arg0, arg1, arg2, arg3, arg4, possiblyViewableIndices) {
+      const self = this;
+      let closure_1 = arg0;
+      let closure_2 = arg1;
+      let closure_3 = arg2;
+      let closure_4 = arg3;
+      let closure_5 = arg4;
+      if (undefined !== possiblyViewableIndices) {
+        self.possiblyViewableIndices = possiblyViewableIndices;
+      }
+      let viewabilityConfig = self.viewabilityConfig;
+      let prop;
+      if (viewabilityConfig != null) {
+        prop = viewabilityConfig.itemVisiblePercentThreshold;
+      }
+      if (null !== prop) {
+        let viewabilityConfig2 = self.viewabilityConfig;
+        let prop1;
+        if (viewabilityConfig2 != null) {
+          prop1 = viewabilityConfig2.itemVisiblePercentThreshold;
+        }
+        if (undefined !== prop1) {
+          const viewabilityConfig3 = self.viewabilityConfig;
+          let prop2;
+          if (viewabilityConfig3 != null) {
+            prop2 = viewabilityConfig3.viewAreaCoveragePercentThreshold;
           }
-          if (_Number(length) <= 0) {
-            const _Error = Error;
-            const self3 = this;
-            const self4 = this;
-            const error = new Error(tmp2(tmp3[4]).ErrorMessages.dataEmptyCannotRunBenchmark);
-            throw error;
+          if (null !== prop2) {
+            const viewabilityConfig4 = self.viewabilityConfig;
+            let prop3;
+            if (viewabilityConfig4 != null) {
+              prop3 = viewabilityConfig4.viewAreaCoveragePercentThreshold;
+            }
+            if (undefined !== prop3) {
+              const _Error = Error;
+              const self2 = this;
+              const self3 = this;
+              const error = new Error(ErrorMessages.ErrorMessages.multipleViewabilityThresholdTypesNotSupported);
+              throw error;
+            }
           }
         }
       }
-      closure_4(true);
-      closure_0 = closure_2(function*(arg0, value) {
-        if (c3 === 2) {
-          c3 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp3 === 3) {
-          if (arg0 === 1) {
-            throw value;
-          } else if (arg0 === 2) {
-            const obj2 = { value, done: true };
-            return obj2;
-          } else {
-            return { value: "JSON", done: null };
+      const viewabilityConfig5 = self.viewabilityConfig;
+      let waitForInteraction;
+      if (viewabilityConfig5 != null) {
+        waitForInteraction = viewabilityConfig5.waitForInteraction;
+      }
+      if (!waitForInteraction) {
+        const prop4 = self.possiblyViewableIndices;
+        const found = prop4.filter((item) => {
+          const viewabilityConfig = self.viewabilityConfig;
+          let prop;
+          const isItemViewable = self.isItemViewable;
+          const tmp = self;
+          const tmp2 = closure_1;
+          const tmp3 = closure_2;
+          const tmp4 = closure_3;
+          const tmp5 = closure_4;
+          if (viewabilityConfig != null) {
+            prop = viewabilityConfig.viewAreaCoveragePercentThreshold;
           }
+          const viewabilityConfig2 = tmp.viewabilityConfig;
+          let prop1;
+          if (viewabilityConfig2 != null) {
+            prop1 = viewabilityConfig2.itemVisiblePercentThreshold;
+          }
+          return isItemViewable(item, tmp2, tmp3, tmp4, tmp5, prop, prop1, closure_5);
+        });
+        self.viewableIndices = found;
+        const viewabilityConfig6 = self.viewabilityConfig;
+        let num;
+        if (viewabilityConfig6 != null) {
+          num = viewabilityConfig6.minimumViewTime;
+        }
+        if (num == null) {
+          num = 250;
+        }
+        if (num > 0) {
+          const _setTimeout = setTimeout;
+          const timerId = setTimeout(() => {
+            const timers = self.timers;
+            timers.delete(timerId);
+            const result = self.checkViewableIndicesChanges(found);
+          }, num);
+          let timers = self.timers;
+          timers.add(timerId);
         } else {
-          try {
-            c3 = 2;
-            if (0 === c2) {
-              if (arg0 === 1) {
-                c3 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c3 = 3;
-                const obj4 = { value, done: true };
-                return obj4;
-              } else {
-                let obj5;
-                const self = this;
-                const self2 = this;
-                const jSFPSMonitor = new cancellable(closure_3_1[5]).JSFPSMonitor();
-                jSFPSMonitor.startTracking();
-                closure_1 = 0;
-                let num8 = closure_2_2.repeatCount;
-                const tmp46 = closure_1;
-                if (!num8) {
-                  num8 = 1;
-                }
-                if (tmp46 >= num8) {
-                  obj5 = { js: jSFPSMonitor.stopAndGetData(), suggestions: [], interrupted: tmp.isCancelled() };
-                  if (!tmp.isCancelled()) {
-                    const obj3 = cancellable(closure_3_1[6]);
-                    obj5.formattedString = obj3.getFormattedString(obj5);
-                  }
-                  closure_2_1(obj5);
-                  closure_2_4(false);
-                  c3 = 3;
-                  return { value: "JSON", done: null };
-                }
-              }
-            } else if (arg0 === 1) {
-              c3 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 3;
-              obj = { value, done: true };
-              return obj;
-            } else {
-              closure_1 = closure_1 + 1;
-              let num4 = closure_2_2.repeatCount;
-              if (!num4) {
-                num4 = 1;
-              }
-            }
-            const targetOffset = closure_2_2.targetOffset;
-            let num10 = closure_2_2.speedMultiplier;
-            const tmp29 = runScrollBenchmark;
-            if (!num10) {
-              num10 = 1;
-            }
-            c2 = 1;
-            c3 = 1;
-            const obj6 = { value: tmp29(tmp, targetOffset, tmp, num10), done: false };
-            return obj6;
-          } catch (tmp38) {
-            c3 = 3;
-            throw tmp38;
-          }
+          let result = self.checkViewableIndicesChanges(found);
         }
-      });
-      runBenchmark();
-    }
-  }, items);
-  const tmp4 = closure_5(() => {
-    let ref;
-    if (!closure_2.startManually) {
-      let num = tmp.startDelayInMs;
-      const _setTimeout = setTimeout;
-      if (!num) {
-        num = 3000;
       }
-      closure_0 = _setTimeout(() => {
-        startBenchmark();
-      }, num);
-      return () => {
-        clearTimeout(closure_0);
-        if (ref.current) {
-          const current = ref.current;
-          current.cancel();
-        }
-      };
     }
-  }, []);
-  return { startBenchmark, isBenchmarkRunning };
-}
+  },
+  {
+    key: "checkViewableIndicesChanges",
+    value: function checkViewableIndicesChanges(found) {
+      const self = this;
+      found = found.filter((item) => {
+        const viewableIndices = self.viewableIndices;
+        return viewableIndices.includes(item);
+      });
+      const found1 = found.filter((item) => {
+        const lastReportedViewableIndices = self.lastReportedViewableIndices;
+        return !lastReportedViewableIndices.includes(item);
+      });
+      const prop = this.lastReportedViewableIndices;
+      const found2 = prop.filter((item) => !found.includes(item));
+      const tmp = found1.length > 0 || found2.length > 0;
+      if (tmp) {
+        self.lastReportedViewableIndices = found;
+        const result = self.viewableIndicesChanged(found, found1, found2);
+      }
+    }
+  },
+  {
+    key: "clearLastReportedViewableIndices",
+    value: function clearLastReportedViewableIndices() {
+      this.lastReportedViewableIndices = [];
+    }
+  },
+  {
+    key: "isItemViewable",
+    value: function isItemViewable(item, arg1, arg2, arg3, width, prop, prop1, fn) {
+      size = fn(item);
+      if (undefined === size) {
+        return false;
+      } else {
+        const diff = (arg1 ? size.x : size.y) - arg2;
+        const tmp3 = arg1 ? size.width : size.height;
+        if (arg1) {
+          width = width.width;
+        } else {
+          width = width.height - arg3;
+        }
+        const _Math = Math;
+        const _Math2 = Math;
+        const bound = Math.min(diff + tmp3, width);
+        const diff1 = bound - Math.max(diff, 0);
+        if (diff1 === tmp3) {
+          return true;
+        } else if (0 === diff1) {
+          return false;
+        } else {
+          let result;
+          const tmp13 = null != prop ? diff1 / width : diff1 / tmp3;
+          if (null != prop) {
+            result = 0.01 * prop;
+          } else {
+            let num2 = prop1;
+            if (prop1 == null) {
+              num2 = 0;
+            }
+            result = 0.01 * num2;
+          }
+          return tmp13 >= result;
+        }
+      }
+    }
+  }
+];
+
+export default _createClassDefault(ViewabilityHelper, items);

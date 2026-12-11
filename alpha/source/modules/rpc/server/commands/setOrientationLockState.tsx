@@ -1,15 +1,15 @@
-// Module ID: 16361
-// Function ID: 16362
+// Module ID: 16421
+// Function ID: 16422
 // Name: setOrientationLockState
-// Dependencies: [1082, 16319, 7745, 7751, 7744, 572, 2]
+// Dependencies: [1082, 16379, 7784, 7790, 7783, 572, 2]
 
-// Module 16361 (setOrientationLockState)
+// Module 16421 (setOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getSocketFrameDefault from "getSocketFrame" /* 7744 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7745 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
+import getSocketFrameDefault from "getSocketFrame" /* 7783 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
 import Constants from "Constants" /* 1082 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16319 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16379 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

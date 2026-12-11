@@ -1,22 +1,22 @@
-// Module ID: 11934
-// Function ID: 11935
+// Module ID: 11990
+// Function ID: 11991
 // Name: ConversationListItem
-// Dependencies: [19, 17, 8393, 5770, 1071, 21, 5204, 575, 1506, 504, 11917, 11926, 11921, 6819, 5725, 1113, 6885, 5752, 11935, 11936, 11937, 2]
+// Dependencies: [19, 17, 8434, 5807, 1071, 21, 5242, 575, 1506, 504, 11973, 11982, 11977, 6858, 5762, 1113, 6924, 5789, 11991, 11992, 11993, 2]
 
-// Module 11934 (ConversationListItem)
+// Module 11990 (ConversationListItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ConversationConstants from "ConversationConstants" /* 5770 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 11917 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11921 */;
-import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11926 */;
-import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11936 */;
-import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11937 */;
+import ConversationConstants from "ConversationConstants" /* 5807 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 11973 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 11977 */;
+import ConversationNavigatorUtils from "ConversationNavigatorUtils" /* 11982 */;
+import ConversationPreviewBlockedMessageDefault from "ConversationPreviewBlockedMessage" /* 11992 */;
+import ConversationPreviewMessageDefault from "ConversationPreviewMessage" /* 11993 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConversationStore from "ConversationStore" /* 8393 */;
+import ConversationStore from "ConversationStore" /* 8434 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

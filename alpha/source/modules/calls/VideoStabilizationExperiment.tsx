@@ -1,9 +1,9 @@
-// Module ID: 5536
-// Function ID: 5537
+// Module ID: 5574
+// Function ID: 5575
 // Name: VideoStabilizationExperiment
 // Dependencies: [1454, 2]
 
-// Module 5536 (VideoStabilizationExperiment)
+// Module 5574 (VideoStabilizationExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

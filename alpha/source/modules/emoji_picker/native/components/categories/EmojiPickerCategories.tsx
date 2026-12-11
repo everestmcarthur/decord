@@ -1,20 +1,20 @@
-// Module ID: 11110
-// Function ID: 11111
+// Module ID: 11159
+// Function ID: 11160
 // Name: EmojiPickerCategories
-// Dependencies: [19, 6084, 1071, 1229, 21, 5204, 575, 1659, 1712, 1258, 5636, 5637, 11111, 11125, 6984, 11126, 7386, 11127, 11128, 2]
+// Dependencies: [19, 6121, 1071, 1229, 21, 5242, 575, 1659, 1712, 1258, 5673, 5674, 11160, 11174, 7023, 11175, 7425, 11176, 11177, 2]
 
-// Module 11110 (EmojiPickerCategories)
+// Module 11159 (EmojiPickerCategories)
 import nativeDefault from "native" /* 575 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5637 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6084 */;
-import EmojiPickerCategoriesItemDefault from "EmojiPickerCategoriesItem" /* 11111 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6121 */;
+import EmojiPickerCategoriesItemDefault from "EmojiPickerCategoriesItem" /* 11160 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let set;

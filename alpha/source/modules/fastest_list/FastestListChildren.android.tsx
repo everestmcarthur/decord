@@ -1,15 +1,15 @@
-// Module ID: 7398
-// Function ID: 7399
+// Module ID: 7437
+// Function ID: 7438
 // Name: FastestListChildren
-// Dependencies: [32, 19, 17, 21, 5204, 7399, 558, 7400, 7401, 2]
+// Dependencies: [32, 19, 17, 21, 5242, 7438, 558, 7439, 7440, 2]
 
-// Module 7398 (FastestListChildren)
+// Module 7437 (FastestListChildren)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import getFastestListVisibleItemsDefault from "getFastestListVisibleItemsDefault" /* 7399 */;
+import getFastestListVisibleItemsDefault from "getFastestListVisibleItemsDefault" /* 7438 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,34 +1,34 @@
-// Module ID: 13048
-// Function ID: 13049
+// Module ID: 13108
+// Function ID: 13109
 // Name: AppDetailContent
-// Dependencies: [5, 19, 17, 9918, 1505, 1071, 6690, 21, 5204, 13049, 575, 12964, 6817, 12163, 13025, 8267, 12420, 1113, 1634, 11203, 2123, 13057, 12193, 8269, 12961, 1381, 13059, 5725, 13061, 13022, 13063, 13070, 1188, 13073, 13075, 5634, 5584, 12336, 2]
+// Dependencies: [5, 19, 17, 9964, 1505, 1071, 6729, 21, 5242, 13109, 575, 13024, 6856, 12223, 13085, 8308, 12480, 1113, 1634, 11253, 2123, 13117, 12253, 8310, 13021, 1381, 13119, 5762, 13121, 13082, 13123, 13130, 1188, 13133, 13135, 5671, 5621, 12396, 2]
 // Exports: default
 
-// Module 13048 (AppDetailContent)
+// Module 13108 (AppDetailContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5584 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6690 */;
-import TableRow2 from "TableRow" /* 6817 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8267 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8269 */;
-import AppLauncherContext from "AppLauncherContext" /* 12163 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12193 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 12961 */;
-import react2 from "react" /* 12964 */;
-import CommandRowButtonDefault from "CommandRowButton" /* 13025 */;
-import Header from "Header" /* 13049 */;
-import BillIcon from "BillIcon" /* 13059 */;
-import ShopIcon from "ShopIcon" /* 13061 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
+import TableRow2 from "TableRow" /* 6856 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8308 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
+import AppLauncherContext from "AppLauncherContext" /* 12223 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 12253 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13021 */;
+import react2 from "react" /* 13024 */;
+import CommandRowButtonDefault from "CommandRowButton" /* 13085 */;
+import Header from "Header" /* 13109 */;
+import BillIcon from "BillIcon" /* 13119 */;
+import ShopIcon from "ShopIcon" /* 13121 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9918 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9964 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, navigation;
@@ -92,7 +92,7 @@ class CommandRow {
     let onPressSend;
     ({ isFirstRow, isLastRow, onExecuteCommand, installOnDemand, icon } = command);
     let tmp = command;
-    let obj = command(12163);
+    let obj = command(12223);
     const entrypoint = obj.useAppLauncherContext().entrypoint;
     const tmp3 = onPressSend(true, true);
     hasOptions(context, true, true);
@@ -112,8 +112,8 @@ class CommandRow {
       sectionName
     };
     fn = undefined;
-    const useCommandRowSend = command(13025).useCommandRowSend;
-    const tmp5 = command(13025);
+    const useCommandRowSend = command(13085).useCommandRowSend;
+    const tmp5 = command(13085);
     if (installOnDemand) {
       let closure_0 = _asyncToGenerator(async (arg0, value) => {
         let obj5;
@@ -129,7 +129,7 @@ class CommandRow {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -170,7 +170,7 @@ class CommandRow {
                 closure_0();
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp12) {
             c3 = 3;
@@ -219,7 +219,7 @@ class CommandRow {
       onAccessibilityAction: callback,
       trailing: closure_13(CommandRowButtonDefault, { hasOptions, sending, onPressSend })
     };
-    const TableRow = tmp(6817).TableRow;
+    const TableRow = tmp(6856).TableRow;
     return closure_13(TableRow, obj3);
   }
 }
@@ -406,7 +406,7 @@ export default function AppDetailContent(context) {
       const obj2 = { style: closure_7.monetizationDisclosureStyle, children: items };
       items = [map1(BillIcon.BillIcon, { size: "sm", color: "icon-muted" }), ];
       const obj3 = { style: closure_7.monetizationDisclosureTextStyle, variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: intl.string(intl3.t["5khEk8"]) };
-      const Text = tmp(5725).Text;
+      const Text = tmp(5762).Text;
       intl = tmp(1113).intl;
       items[1] = map1(Text, obj3);
       tmp6 = gesture(View, obj2);
@@ -416,7 +416,7 @@ export default function AppDetailContent(context) {
       const obj4 = { style: closure_7.monetizationDisclosureStyle, children: items1 };
       items1 = [map1(ShopIcon.ShopIcon, { size: "sm", color: "icon-muted" }), ];
       const obj5 = { style: closure_7.monetizationDisclosureTextStyle, variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: intl2.string(intl3.t["8z5B2U"]) };
-      const Text2 = tmp(5725).Text;
+      const Text2 = tmp(5762).Text;
       intl2 = tmp(1113).intl;
       items1[1] = map1(Text2, obj5);
       tmp11 = gesture(View, obj4);

@@ -1,21 +1,21 @@
-// Module ID: 8051
-// Function ID: 8052
+// Module ID: 8092
+// Function ID: 8093
 // Name: AgeVerificationOtherWindowScreen
-// Dependencies: [19, 21, 5204, 1113, 3567, 8001, 8003, 5724, 7301, 575, 5725, 2]
+// Dependencies: [19, 21, 5242, 1113, 3603, 8042, 8044, 5761, 7340, 575, 5762, 2]
 // Exports: default
 
-// Module 8051 (AgeVerificationOtherWindowScreen)
+// Module 8092 (AgeVerificationOtherWindowScreen)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import _modDef3567 from "module_3567" /* 3567 */;
-import Stack_Stack from "Stack/Stack" /* 5724 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import MobilePhoneIcon2 from "MobilePhoneIcon" /* 7301 */;
-import ModalScreen2 from "ModalScreen" /* 8001 */;
-import ModalContent2 from "ModalContent" /* 8003 */;
+import _modDef3603 from "module_3603" /* 3603 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import MobilePhoneIcon2 from "MobilePhoneIcon" /* 7340 */;
+import ModalScreen2 from "ModalScreen" /* 8042 */;
+import ModalContent2 from "ModalContent" /* 8044 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -39,7 +39,7 @@ export default function AgeVerificationOtherWindowScreen(copy) {
   }
   if (title == null) {
     const intl = intl3.intl;
-    title = intl.string(_modDef3567.MLPgsX);
+    title = intl.string(_modDef3603.MLPgsX);
   }
   let description;
   if (copy != null) {
@@ -47,7 +47,7 @@ export default function AgeVerificationOtherWindowScreen(copy) {
   }
   if (description == null) {
     const intl2 = intl3.intl;
-    description = intl2.string(_modDef3567.VcZF1q);
+    description = intl2.string(_modDef3603.VcZF1q);
   }
   const obj = { children: _false(ModalContent, obj2) };
   const ModalScreen = ModalScreen2.ModalScreen;

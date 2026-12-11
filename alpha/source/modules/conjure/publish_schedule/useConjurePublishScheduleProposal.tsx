@@ -1,12 +1,12 @@
-// Module ID: 19332
-// Function ID: 19333
+// Module ID: 19407
+// Function ID: 19408
 // Name: useConjurePublishScheduleProposal
-// Dependencies: [5, 32, 19, 5387, 504, 15119, 15120, 1113, 4345, 19051, 2]
+// Dependencies: [5, 32, 19, 5425, 504, 15178, 15179, 1113, 4381, 19124, 2]
 // Exports: default
 
-// Module 19332 (useConjurePublishScheduleProposal)
-import _modDef4345 from "module_4345" /* 4345 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5387 */;
+// Module 19407 (useConjurePublishScheduleProposal)
+import _modDef4381 from "module_4381" /* 4381 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5425 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -56,7 +56,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -108,7 +108,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp35) {
         dependencyMap = tmp35;
@@ -126,13 +126,13 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
     let intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { time: tmpResult.formatPublishScheduleTime(trigger.next_run_at) };
-    const orZDqY = _modDef4345.orZDqY;
-    tmpResult = tmp(19051);
+    const orZDqY = _modDef4381.orZDqY;
+    tmpResult = tmp(19124);
     formatToPlainStringResult = formatToPlainString(orZDqY, obj2);
   }
   let obj3 = { summary: tmpResult2.publishScheduleSummary(trigger.trigger), firstPublish: formatToPlainStringResult, status: tmp5, error: first, onTurnOn: tmp11 };
   tmp11 = undefined;
-  tmpResult2 = tmp(19051);
+  tmpResult2 = tmp(19124);
   if (stateFromStores) {
     let tmp12 = arg2;
     if (tmp12) {

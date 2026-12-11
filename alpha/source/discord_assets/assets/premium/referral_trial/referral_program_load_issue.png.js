@@ -1,8 +1,8 @@
-// Module ID: 14019
-// Function ID: 14020
+// Module ID: 14076
+// Function ID: 14077
 // Dependencies: [2]
 
-// Module 14019
+// Module 14076
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/referral_trial/referral_program_load_issue.png.js");

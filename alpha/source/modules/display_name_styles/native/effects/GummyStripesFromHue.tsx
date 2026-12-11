@@ -1,15 +1,15 @@
-// Module ID: 17426
-// Function ID: 17427
+// Module ID: 17492
+// Function ID: 17493
 // Name: GummyStripesFromHue
-// Dependencies: [32, 19, 21, 5204, 1397, 1659, 12433, 2]
+// Dependencies: [32, 19, 21, 5242, 1397, 1659, 12493, 2]
 // Exports: default
 
-// Module 17426 (GummyStripesFromHue)
+// Module 17492 (GummyStripesFromHue)
 import _modDef1659 from "module_1659" /* 1659 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 12211
-// Function ID: 12212
+// Module ID: 12271
+// Function ID: 12272
 // Name: getShelfItemData
 // Dependencies: [2171, 2]
 // Exports: default
 
-// Module 12211 (getShelfItemData)
+// Module 12271 (getShelfItemData)
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 

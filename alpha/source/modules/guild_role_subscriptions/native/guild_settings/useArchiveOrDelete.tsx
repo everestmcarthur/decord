@@ -1,13 +1,13 @@
-// Module ID: 20812
-// Function ID: 20813
+// Module ID: 20891
+// Function ID: 20892
 // Name: useArchiveOrDelete
-// Dependencies: [5, 32, 19, 17283, 17297, 1113, 5633, 1188, 38, 5915, 2]
+// Dependencies: [5, 32, 19, 17349, 17363, 1113, 5670, 1188, 38, 5952, 2]
 // Exports: default
 
-// Module 20812 (useArchiveOrDelete)
+// Module 20891 (useArchiveOrDelete)
 import intl13 from "intl" /* 1113 */;
-import ToastUtilsAll from "ToastUtils" /* 5915 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17297 */;
+import ToastUtilsAll from "ToastUtils" /* 5952 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17363 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -52,7 +52,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ export default function useArchiveOrDelete(guildId, groupListingId, editStateId,
               closure_128_3.goBack();
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp30) {
           c2 = 3;

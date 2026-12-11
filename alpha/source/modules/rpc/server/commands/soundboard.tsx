@@ -1,16 +1,16 @@
-// Module ID: 16377
-// Function ID: 16378
+// Module ID: 16437
+// Function ID: 16438
 // Name: soundboard
-// Dependencies: [5, 5412, 1389, 5883, 1082, 5841, 11797, 6707, 14277, 14404, 14400, 7751, 14406, 7654, 2]
+// Dependencies: [5, 5450, 1389, 5920, 1082, 5878, 11848, 6746, 14338, 14465, 14461, 7790, 14467, 7693, 2]
 
-// Module 16377 (soundboard)
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11797 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14277 */;
+// Module 16437 (soundboard)
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11848 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14338 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SoundboardStore from "SoundboardStore" /* 5412 */;
+import SoundboardStore from "SoundboardStore" /* 5450 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants_mod from "Constants" /* 5883 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ let obj4 = {
                   playSound(tmp4, id, items);
                 }
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 const obj8 = { errorCode: constants.INVALID_PERMISSIONS };
                 const self3 = this;

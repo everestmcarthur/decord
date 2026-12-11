@@ -1,9 +1,9 @@
-// Module ID: 15508
-// Function ID: 15509
+// Module ID: 15569
+// Function ID: 15570
 // Name: ConnectionState
 // Dependencies: [2]
 
-// Module 15508 (ConnectionState)
+// Module 15569 (ConnectionState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/ConnectionState.tsx");

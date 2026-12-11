@@ -1,13 +1,13 @@
-// Module ID: 5336
-// Function ID: 5337
+// Module ID: 5374
+// Function ID: 5375
 // Name: CheckpointCardRive
-// Dependencies: [109, 19, 21, 5272, 5337, 5325, 2]
+// Dependencies: [109, 19, 21, 5310, 5375, 5363, 2]
 // Exports: CheckpointCardRive
 
-// Module 5336 (CheckpointCardRive)
+// Module 5374 (CheckpointCardRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5272 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5325 */;
+import BaseRive2 from "BaseRive" /* 5310 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5363 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

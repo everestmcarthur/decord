@@ -1,14 +1,14 @@
-// Module ID: 8862
-// Function ID: 8863
+// Module ID: 8909
+// Function ID: 8910
 // Name: openMediaModal
-// Dependencies: [32, 5, 5635, 1071, 1500, 8863, 2125, 8864, 8865, 38, 5634, 8890, 5772, 8891, 2]
+// Dependencies: [32, 5, 5672, 1071, 1500, 8910, 2125, 8911, 8912, 38, 5671, 8937, 5809, 8938, 2]
 // Exports: openMediaModal
 
-// Module 8862 (openMediaModal)
+// Module 8909 (openMediaModal)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5635 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj = function _openMediaModal() {
@@ -61,7 +61,7 @@ let obj = function _openMediaModal() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _openMediaModal() {
               let initVideoStateStore;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -167,7 +167,7 @@ let obj = function _openMediaModal() {
               closure_1_12();
             });
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp7) {
           c4 = 3;

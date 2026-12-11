@@ -1,12 +1,12 @@
-// Module ID: 19998
-// Function ID: 19999
+// Module ID: 20076
+// Function ID: 20077
 // Name: voicePanelLayoutTransition
-// Dependencies: [11621, 5736, 2]
+// Dependencies: [11671, 5773, 2]
 // Exports: default
 
-// Module 19998 (voicePanelLayoutTransition)
-import spring_spring from "spring/spring" /* 5736 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11621 */;
+// Module 20076 (voicePanelLayoutTransition)
+import spring_spring from "spring/spring" /* 5773 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp2;

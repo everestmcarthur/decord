@@ -1,13 +1,13 @@
-// Module ID: 8253
-// Function ID: 8254
+// Module ID: 8294
+// Function ID: 8295
 // Name: trackChannelOpenedClickstream
-// Dependencies: [5053, 1071, 5060, 8254, 2]
+// Dependencies: [5091, 1071, 5098, 8295, 2]
 // Exports: default
 
-// Module 8253 (trackChannelOpenedClickstream)
-import ChannelConstants from "ChannelConstants" /* 5060 */;
-import Clickstream from "Clickstream" /* 8254 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+// Module 8294 (trackChannelOpenedClickstream)
+import ChannelConstants from "ChannelConstants" /* 5098 */;
+import Clickstream from "Clickstream" /* 8295 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

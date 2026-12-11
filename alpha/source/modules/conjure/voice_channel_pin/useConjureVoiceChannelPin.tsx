@@ -1,22 +1,22 @@
-// Module ID: 19213
-// Function ID: 19214
+// Module ID: 19289
+// Function ID: 19290
 // Name: useConjureVoiceChannelPin
-// Dependencies: [5, 32, 19, 5053, 5134, 5136, 5146, 1389, 5387, 7833, 1071, 504, 5821, 10802, 2]
+// Dependencies: [5, 32, 19, 5091, 5172, 5174, 5184, 1389, 5425, 7873, 1071, 504, 5858, 10850, 2]
 // Exports: useConjureVoiceChannelPinForm, useConjureVoiceChannelPinOutcome
 
-// Module 19213 (useConjureVoiceChannelPin)
-import GuildChannelStore2 from "GuildChannelStore" /* 5134 */;
-import useChannelName from "useChannelName" /* 5821 */;
-import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10802 */;
+// Module 19289 (useConjureVoiceChannelPin)
+import GuildChannelStore2 from "GuildChannelStore" /* 5172 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import conjureVoiceChannelPin from "conjureVoiceChannelPin" /* 10850 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import RelationshipStore from "RelationshipStore" /* 5146 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5184 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5387 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7833 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7873 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -126,7 +126,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -174,7 +174,7 @@ export function useConjureVoiceChannelPinForm(projectId) {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp26) {
         c3 = 3;
         throw tmp26;

@@ -1,14 +1,14 @@
-// Module ID: 15293
-// Function ID: 15294
+// Module ID: 15352
+// Function ID: 15353
 // Name: ShareUtils
-// Dependencies: [5, 8235, 5209, 5916, 5938, 9935, 8258, 6533, 6531, 8597, 9921, 6026, 2]
+// Dependencies: [5, 8276, 5247, 5953, 5975, 9981, 8299, 6570, 6568, 8644, 9967, 6063, 2]
 // Exports: sendShareMessage, showInformationToast
 
-// Module 15293 (ShareUtils)
-import MessageConstants from "MessageConstants" /* 5209 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import DraftStore from "DraftStore" /* 8235 */;
+// Module 15352 (ShareUtils)
+import MessageConstants from "MessageConstants" /* 5247 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import DraftStore from "DraftStore" /* 8276 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ let obj = function _sendShareMessage() {
     let closure_0 = arg0;
     c2 = 0;
     ({ attachments: c0, channel: c1, comment: c2 } = closure_0);
-    await "formatToPlainString";
+    await "format";
     const id = user.id;
     const attachmentsToUpload = c0.map((uri) => {
       size = { uri: uri.uri, originalUri: uri.uri, mimeType: uri.mimeType, filename: uri.name, platform: closure_0(c2[7]).UploadPlatform.REACT_NATIVE, width: uri.width, height: uri.height, preTranscodeSourceSize: uri.originalSize };

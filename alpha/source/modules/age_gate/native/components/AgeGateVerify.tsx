@@ -1,19 +1,19 @@
-// Module ID: 20185
-// Function ID: 20186
+// Module ID: 20264
+// Function ID: 20265
 // Name: AgeGateVerify
-// Dependencies: [19, 21, 5204, 575, 11617, 5867, 5739, 7993, 5861, 7585, 5725, 6055, 2]
+// Dependencies: [19, 21, 5242, 575, 11667, 5904, 5776, 8034, 5898, 7624, 5762, 6092, 2]
 // Exports: default
 
-// Module 20185 (AgeGateVerify)
+// Module 20264 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5861 */;
-import AgeGateUtils from "AgeGateUtils" /* 5867 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 7993 */;
-import GatedContent from "GatedContent" /* 11617 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
+import AgeGateUtils from "AgeGateUtils" /* 5904 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import GatedContent from "GatedContent" /* 11667 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -47,7 +47,7 @@ export default function AgeGateVerify(onBack) {
   ({ verifyGateDescription, verifyTitle } = ageGateVerifyContent);
   if (null != verifyAgreementButtonText) {
     let str = "primary";
-    const Button = tmp2(5739).Button;
+    const Button = tmp2(5776).Button;
     const tmp6 = _false;
     if (true === verifyEmphasiseDisagree) {
       str = "secondary";
@@ -68,7 +68,7 @@ export default function AgeGateVerify(onBack) {
     tmp8Result = null;
     if (null != onBack) {
       let str3 = "secondary";
-      const Button2 = tmp2(5739).Button;
+      const Button2 = tmp2(5776).Button;
       const tmp8 = _false;
       if (true === verifyEmphasiseDisagree) {
         str3 = "primary";
@@ -78,7 +78,7 @@ export default function AgeGateVerify(onBack) {
     }
   }
   const obj4 = { top: true, style: tmp.container, children: items };
-  const SafeAreaPaddingView = tmp2(7585).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp2(7624).SafeAreaPaddingView;
   items = [, , ];
   const obj5 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: verifyTitle };
   items[0] = _false(Text_Text.Heading, obj5);
@@ -89,7 +89,7 @@ export default function AgeGateVerify(onBack) {
   const tmp9 = React3;
   if (tmp10Result) {
     const obj7 = { style: tmp.buttonWrapper, children: items2 };
-    const ButtonGroup = tmp2(6055).ButtonGroup;
+    const ButtonGroup = tmp2(6092).ButtonGroup;
     if (true === verifyEmphasiseDisagree) {
       const items1 = [tmp8Result, tmp6Result];
       items2 = items1;

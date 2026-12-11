@@ -1,28 +1,9 @@
 // Module ID: 7037
 // Function ID: 7038
-// Dependencies: [19, 7020, 7032]
-// Exports: useViewRefHandler
+// Dependencies: [7038]
 
 // Module 7037
-import react from "react" /* 19 */;
-import react_nativeDefault from "react-native" /* 7020 */;
-import assignRef from "assignRef" /* 7032 */;
+import _modDef7038 from "module_7038" /* 7038 */;
 
-const useCallback = react.useCallback;
 
-export function useViewRefHandler(current, detectorUpdater) {
-  const items = [current, detectorUpdater];
-  return useCallback((viewRef) => {
-    if (null !== viewRef) {
-      current.viewRef = viewRef;
-      if (-1 === current.previousViewTag) {
-        const tmp4 = react_nativeDefault;
-        const obj = assignRef;
-        current.previousViewTag = tmp4(obj.resolveHostInstance(current.viewRef));
-      }
-      if (!current.firstRender) {
-        detectorUpdater(true);
-      }
-    }
-  }, items);
-}
+export default _modDef7038;

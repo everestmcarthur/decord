@@ -1,9 +1,9 @@
-// Module ID: 5062
-// Function ID: 5063
+// Module ID: 5100
+// Function ID: 5101
 // Name: ThreadSortOrder
 // Dependencies: [2]
 
-// Module 5062 (ThreadSortOrder)
+// Module 5100 (ThreadSortOrder)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set([0, 1]) };

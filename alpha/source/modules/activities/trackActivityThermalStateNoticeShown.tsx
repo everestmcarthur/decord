@@ -1,16 +1,16 @@
-// Module ID: 19973
-// Function ID: 19974
+// Module ID: 20051
+// Function ID: 20052
 // Name: trackActivityThermalStateNoticeShown
-// Dependencies: [5053, 5413, 5052, 1071, 5125, 1258, 2]
+// Dependencies: [5091, 5451, 5090, 1071, 5163, 1258, 2]
 // Exports: trackActivityThermalStateNoticeShown
 
-// Module 19973 (trackActivityThermalStateNoticeShown)
+// Module 20051 (trackActivityThermalStateNoticeShown)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5125 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5163 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

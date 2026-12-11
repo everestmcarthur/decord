@@ -1,14 +1,14 @@
-// Module ID: 10858
-// Function ID: 10859
+// Module ID: 10906
+// Function ID: 10907
 // Name: RestrictedScheduleNotificationUtils
-// Dependencies: [12, 2877, 1113, 10859, 2]
+// Dependencies: [12, 2881, 1113, 10907, 2]
 // Exports: diffSchedules, getRestrictedScheduleNotificationSubtitle, getRestrictedScheduleNotificationTitle, restrictedScheduleNotificationKey, toScheduleSnapshot
 
-// Module 10858 (RestrictedScheduleNotificationUtils)
+// Module 10906 (RestrictedScheduleNotificationUtils)
 import _modDef12 from "module_12" /* 12 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef2877 from "module_2877" /* 2877 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10859 */;
+import _modDef2881 from "module_2881" /* 2881 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10907 */;
 import size from "module_2" /* 2 */;
 
 let _require, c0, c3, closure_5, dependencyMap, importDefault, set;
@@ -48,7 +48,7 @@ function isOnlyDayLoss(label, label2) {
 }
 let obj = { Created: "created", Enabled: "enabled", Disabled: "disabled", Updated: "updated", Removed: "removed", Multiple: "multiple" };
 let map = new Map();
-let obj2 = { [Created]: _modDef2877["5V7eBH"], [Enabled]: _modDef2877.iefrVg, [Disabled]: _modDef2877["k+s9cM"], [Updated]: _modDef2877.Nm6hZV, [Multiple]: _modDef2877.Nm6hZV, [Removed]: _modDef2877.jR6uOs };
+let obj2 = { [Created]: _modDef2881["5V7eBH"], [Enabled]: _modDef2881.iefrVg, [Disabled]: _modDef2881["k+s9cM"], [Updated]: _modDef2881.Nm6hZV, [Multiple]: _modDef2881.Nm6hZV, [Removed]: _modDef2881.jR6uOs };
 ({ Created, Enabled, Disabled, Updated, Multiple, Removed } = obj);
 let result = size.fileFinishedImporting("modules/parent_tools/RestrictedScheduleNotificationUtils.tsx");
 
@@ -233,7 +233,7 @@ export function getRestrictedScheduleNotificationSubtitle(rule) {
   }
   if (result == null) {
     const intl = intl2.intl;
-    result = intl.string(_modDef2877["8OlpoY"]);
+    result = intl.string(_modDef2881["8OlpoY"]);
   }
   return result;
 }

@@ -1,10 +1,10 @@
-// Module ID: 18518
-// Function ID: 18519
+// Module ID: 18585
+// Function ID: 18586
 // Name: useInterestRowVisibility
-// Dependencies: [32, 19, 7305, 2]
+// Dependencies: [32, 19, 7344, 2]
 // Exports: default
 
-// Module 18518 (useInterestRowVisibility)
+// Module 18585 (useInterestRowVisibility)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

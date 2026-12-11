@@ -1,12 +1,12 @@
-// Module ID: 12501
-// Function ID: 12502
+// Module ID: 12561
+// Function ID: 12562
 // Name: useSafetyHubAccountStanding
-// Dependencies: [8025, 504, 2]
+// Dependencies: [8066, 504, 2]
 // Exports: useSafetyHubAccountStanding
 
-// Module 12501 (useSafetyHubAccountStanding)
+// Module 12561 (useSafetyHubAccountStanding)
 import get_initialized from "get initialized" /* 504 */;
-import SafetyHubStore from "SafetyHubStore" /* 8025 */;
+import SafetyHubStore from "SafetyHubStore" /* 8066 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHubAccountStanding.tsx");

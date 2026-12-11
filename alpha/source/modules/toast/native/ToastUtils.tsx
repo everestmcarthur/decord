@@ -1,24 +1,24 @@
-// Module ID: 5915
-// Function ID: 5916
+// Module ID: 5952
+// Function ID: 5953
 // Name: ToastUtils
-// Dependencies: [1071, 5916, 1113, 5919, 5924, 5926, 5928, 5930, 5932, 5934, 5936, 1416, 5938, 5941, 1271, 5943, 2]
+// Dependencies: [1071, 5953, 1113, 5956, 5961, 5963, 5965, 5967, 5969, 5971, 5973, 1416, 5975, 5978, 1271, 5980, 2]
 // Exports: communityAdminOnly, communityRequirementSatisfied, memberOrRoleAddedToast, memberOrRoleRemovedToast, presentAddedFriendToast, presentCollectiblesPurchasesLoadFailed, presentCommandCopied, presentCopiedToClipboard, presentEmoji, presentError, presentFailedToast, presentFeedbackSent, presentFriendRequestAcceptedToast, presentFriendRequestIgnoredToast, presentGameFriendRequestAcceptedToast, presentGameFriendRequestIgnoredToast, presentGifSaved, presentGuildRoleSubscriptionTrialTierMonthCost, presentIdCopied, presentImageSaved, presentInviteSent, presentLinkCopied, presentMessageCopied, presentMessageIdCopied, presentMessageJumpLoadFailed, presentMessagesLoadFailed, presentNoiseCancellation, presentNoiseCancellationError, presentPinsLoadFailed, presentPostIdCopied, presentPrivateChannelOpenFailed, presentTimestamp, presentUserNoteSaveFailed, presentUserPronouns, presentUsernameCopied, presentVideoSaved, presentVoiceActivityDetectionError, roleCreateFailedToast, roleCreatedToast, roleIdCopied, roleTemplateAppliedToast, showMaxGroupMembers, showSafetySuccess, showTransferOwnershipSuccess, showVerificationSent, showVoiceRecordingFailed, transferOwnershipProtected, unverifiedVoiceGate
 
-// Module 5915 (ToastUtils)
+// Module 5952 (ToastUtils)
 import intl7 from "intl" /* 1113 */;
 import v1 from "v1" /* 1271 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5916 */;
-import FriendsIcon from "FriendsIcon" /* 5919 */;
-import UserPlatformIcon from "UserPlatformIcon" /* 5926 */;
-import UserMinusIcon from "UserMinusIcon" /* 5928 */;
-import LinkIcon from "LinkIcon" /* 5930 */;
-import SendMessageIcon from "SendMessageIcon" /* 5932 */;
-import CopyIcon from "CopyIcon" /* 5934 */;
-import DownloadIcon from "DownloadIcon" /* 5936 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5938 */;
-import TrashIcon from "TrashIcon" /* 5941 */;
-import ClockIcon from "ClockIcon" /* 5943 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import FriendsIcon from "FriendsIcon" /* 5956 */;
+import UserPlatformIcon from "UserPlatformIcon" /* 5963 */;
+import UserMinusIcon from "UserMinusIcon" /* 5965 */;
+import LinkIcon from "LinkIcon" /* 5967 */;
+import SendMessageIcon from "SendMessageIcon" /* 5969 */;
+import CopyIcon from "CopyIcon" /* 5971 */;
+import DownloadIcon from "DownloadIcon" /* 5973 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import TrashIcon from "TrashIcon" /* 5978 */;
+import ClockIcon from "ClockIcon" /* 5980 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ export function presentFriendRequestAcceptedToast(dependencyMap) {
     const obj = { username: dependencyMap.username };
     stringResult = intl.formatToPlainString(intl7.t.b3eoD4, obj);
   }
-  const obj2 = { text: stringResult, icon: tmp3(5924).UserPlusIcon, iconColor: "status-positive" };
+  const obj2 = { text: stringResult, icon: tmp3(5961).UserPlusIcon, iconColor: "status-positive" };
   open("TOAST_FRIEND_REQUEST_ACCEPTED", obj2);
 }
 export function presentGameFriendRequestAcceptedToast() {

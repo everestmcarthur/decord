@@ -1,18 +1,18 @@
-// Module ID: 14897
-// Function ID: 14898
+// Module ID: 14957
+// Function ID: 14958
 // Name: SafetyPolicyNoticeEmbed
-// Dependencies: [17, 1071, 7999, 1113, 8401, 8058, 14898, 14899, 2]
+// Dependencies: [17, 1071, 8040, 1113, 8442, 8099, 14958, 14959, 2]
 // Exports: createSafetyPolicyNoticeEmbed
 
-// Module 14897 (SafetyPolicyNoticeEmbed)
+// Module 14957 (SafetyPolicyNoticeEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 7999 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8058 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8401 */;
-import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 14898 */;
-import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 14899 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8040 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8099 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
+import SafetyWarningAgeUtils from "SafetyWarningAgeUtils" /* 14958 */;
+import SafetyWarningAgeTextExperiment from "SafetyWarningAgeTextExperiment" /* 14959 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;

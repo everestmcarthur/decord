@@ -1,18 +1,18 @@
-// Module ID: 17076
-// Function ID: 17077
+// Module ID: 17142
+// Function ID: 17143
 // Name: useBadBundleFilter
-// Dependencies: [19, 1389, 8321, 563, 2180, 8819, 8317, 8316, 2]
+// Dependencies: [19, 1389, 8362, 563, 2180, 8866, 8358, 8357, 2]
 // Exports: useBadBundleFilter
 
-// Module 17076 (useBadBundleFilter)
+// Module 17142 (useBadBundleFilter)
 import react from "react" /* 19 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8316 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8317 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8819 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8357 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8358 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 8866 */;
 import UserStore from "UserStore" /* 1389 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8321 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8362 */;
 import size from "module_2" /* 2 */;
 
 const useCallback = react.useCallback;

@@ -1,18 +1,18 @@
-// Module ID: 14660
-// Function ID: 14661
+// Module ID: 14721
+// Function ID: 14722
 // Name: GuildRoleSubscriptionsChannelHeader
-// Dependencies: [19, 17, 21, 5204, 575, 1188, 13786, 5725, 1113, 2]
+// Dependencies: [19, 17, 21, 5242, 575, 1188, 13843, 5762, 1113, 2]
 
-// Module 14660 (GuildRoleSubscriptionsChannelHeader)
+// Module 14721 (GuildRoleSubscriptionsChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13786 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13843 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

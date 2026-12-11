@@ -1,19 +1,19 @@
-// Module ID: 18773
-// Function ID: 18774
+// Module ID: 18845
+// Function ID: 18846
 // Name: useNotificationCenterItemsLoader
-// Dependencies: [5, 32, 19, 9041, 9043, 18772, 6064, 504, 18774, 7572, 8842, 2]
+// Dependencies: [5, 32, 19, 9088, 9090, 18844, 6101, 504, 18846, 7611, 8889, 2]
 // Exports: useNotificationCenterItemsLoader
 
-// Module 18773 (useNotificationCenterItemsLoader)
-import ReadStateConstants from "ReadStateConstants" /* 6064 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7572 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18774 */;
+// Module 18845 (useNotificationCenterItemsLoader)
+import ReadStateConstants from "ReadStateConstants" /* 6101 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7611 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18846 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9041 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9043 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18772 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9088 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9090 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18844 */;
 import size from "module_2" /* 2 */;
 
 let c2, with_mentions;
@@ -132,7 +132,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -197,7 +197,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
           _undefined(false);
         }
         with_mentions = 3;
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp22) {
         with_mentions = 3;
         throw tmp22;

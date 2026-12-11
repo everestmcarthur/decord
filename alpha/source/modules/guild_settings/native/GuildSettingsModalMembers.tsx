@@ -1,34 +1,34 @@
-// Module ID: 18942
-// Function ID: 18943
+// Module ID: 19014
+// Function ID: 19015
 // Name: GuildSettingsModalMembers
-// Dependencies: [32, 19, 17, 502, 5585, 5116, 5110, 5075, 5136, 1389, 9200, 1071, 21, 8979, 5204, 575, 1506, 10742, 5820, 5259, 1113, 10670, 1634, 504, 7729, 18943, 9153, 10011, 18944, 7873, 9242, 6597, 9199, 11, 5213, 12, 11409, 7381, 7587, 1188, 11497, 7370, 2]
+// Dependencies: [32, 19, 17, 502, 5622, 5154, 5148, 5113, 5174, 1389, 9247, 1071, 21, 9026, 5242, 575, 1506, 10787, 5857, 5297, 1113, 10715, 1634, 504, 7768, 19015, 9200, 10045, 19016, 7914, 9289, 6634, 9246, 11, 5251, 12, 11459, 7420, 7626, 1188, 11547, 7409, 2]
 
-// Module 18942 (GuildSettingsModalMembers)
+// Module 19014 (GuildSettingsModalMembers)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6597 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7729 */;
-import _mod8979 from "module_8979" /* 8979 */;
-import RolePillDefault from "RolePill" /* 10742 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6634 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7768 */;
+import _mod9026 from "module_9026" /* 9026 */;
+import RolePillDefault from "RolePill" /* 10787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5585 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildRoleStore from "GuildRoleStore" /* 5110 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9200 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
-const _modDef8979 = _mod8979;
+const _modDef9026 = _mod9026;
 let dependencyMap, navigation, viewableItems;
 
 let closure_15;
@@ -39,7 +39,7 @@ let obj3;
 const View = react_native.View;
 const GuildSettingsSections = Constants.GuildSettingsSections;
 ({ jsx: closure_15, jsxs: closure_16, Fragment: closure_17 } = Fragment);
-let items = [_mod8979.AutocompleterResultTypes.USER];
+let items = [_mod9026.AutocompleterResultTypes.USER];
 let createStyles = createStyles_mod;
 let obj = { containerInner: obj2, searchFieldContainer: obj3, roleList: { flexDirection: "row", flexWrap: "wrap", overflow: "hidden", paddingTop: 4 } };
 obj2 = { paddingHorizontal: nativeDefault.space.PX_12, flex: 1 };
@@ -73,11 +73,11 @@ let closure_20 = react.memo(function GuildSettingsModalMember(guild) {
     let formatToPlainStringResult;
     if (found.length > 0) {
       const user = UserStore.getUser(guildMember.userId);
-      const obj2 = guildMember(5820);
+      const obj2 = guildMember(5857);
       let str = obj2.getNickname(guild.id, undefined, user);
       const tmp9 = guildMember;
       if (str == null) {
-        const tmp9Result = tmp9(5259);
+        const tmp9Result = tmp9(5297);
         str = tmp9Result.getGlobalName(user);
       }
       if (str == null) {
@@ -111,7 +111,7 @@ let closure_20 = react.memo(function GuildSettingsModalMember(guild) {
       end
     };
     tmp12Result = null;
-    const tmp14 = guildMember(10670);
+    const tmp14 = guildMember(10715);
     if (mapped.length > 0) {
       const obj5 = { style: tmp.roleList, pointerEvents: "none", children: mapped };
       tmp12Result = tmp12(View, obj5);
@@ -129,8 +129,8 @@ const memoResult = react.memo(function GuildSettingsModalMembers(guildId) {
   let obj10;
   let obj12;
   let tmp35Result;
-  const f117567 = () => {
-    const tmp = new _modDef8979((arg0) => {
+  const f117951 = () => {
+    const tmp = new _modDef9026((arg0) => {
       closure_1_10(arg0);
       closure_1_14(false);
     }, items, 100);
@@ -201,9 +201,9 @@ const memoResult = react.memo(function GuildSettingsModalMembers(guildId) {
   const tmp16 = guildLoaded(sortedGuildRoles.useState(false), 2);
   first2 = tmp16[0];
   let closure_14 = tmp16[1];
-  const first3 = guildLoaded(sortedGuildRoles.useState(f117567), 2)[0];
+  const first3 = guildLoaded(sortedGuildRoles.useState(f117951), 2)[0];
   const items8 = [guildId, stateFromStoresArray, first, stateFromStores1, first1];
-  const tmp18 = guildLoaded(sortedGuildRoles.useState(f117567), 2);
+  const tmp18 = guildLoaded(sortedGuildRoles.useState(f117951), 2);
   const memo = sortedGuildRoles.useMemo(() => {
     function guildRoleIsFiltered(roles) {
       let tmp2 = null != stateFromStores1;
@@ -224,7 +224,7 @@ const memoResult = react.memo(function GuildSettingsModalMembers(guildId) {
       const nextResult = iter2.next();
       while (iter2 !== undefined) {
         let tmp21 = nextResult;
-        if (nextResult.type === _mod8979.AutocompleterResultTypes.USER) {
+        if (nextResult.type === _mod9026.AutocompleterResultTypes.USER) {
           let member = GuildMemberStore.getMember(guildId, tmp21.record.id);
           let tmp28 = member;
           let guildRoleIsFilteredResult = null == member;

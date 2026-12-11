@@ -1,12 +1,12 @@
-// Module ID: 19146
-// Function ID: 19147
+// Module ID: 19222
+// Function ID: 19223
 // Name: ConjureTimelineTree
-// Dependencies: [32, 4345, 1113, 2]
+// Dependencies: [32, 4381, 1113, 2]
 // Exports: currentStep, describeNode, endsWithStreamedMessage, latestTodos, streamedContent, streamedMessages, turnLifecycle, turnSegments
 
-// Module 19146 (ConjureTimelineTree)
+// Module 19222 (ConjureTimelineTree)
 import intl2 from "intl" /* 1113 */;
-import _modDef4345 from "module_4345" /* 4345 */;
+import _modDef4381 from "module_4381" /* 4381 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -599,7 +599,7 @@ function isTurnWorkFrame(task_id) {
   }
   return tmp;
 }
-let obj = { healthcheck_failed: _modDef4345.iwOTgo, preview_ready: _modDef4345.okkgSB, working: _modDef4345.t8skVB, error: _modDef4345.avt0ax, error_service_unavailable: _modDef4345.yreXyD, error_rate_limited: _modDef4345.d8lNBq, error_timeout: _modDef4345.t1R7Rt, error_usage_limit: _modDef4345["9zBM8L"], error_internal_error: _modDef4345.ZnbiGS };
+let obj = { healthcheck_failed: _modDef4381.iwOTgo, preview_ready: _modDef4381.okkgSB, working: _modDef4381.t8skVB, error: _modDef4381.avt0ax, error_service_unavailable: _modDef4381.yreXyD, error_rate_limited: _modDef4381.d8lNBq, error_timeout: _modDef4381.t1R7Rt, error_usage_limit: _modDef4381["9zBM8L"], error_internal_error: _modDef4381.ZnbiGS };
 const weakMap = new WeakMap();
 const weakMap1 = new WeakMap();
 let result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureTimelineTree.tsx");
@@ -624,7 +624,7 @@ export function describeNode(currentStepResult) {
   const intl = intl2.intl;
   const string = intl.string;
   if (t8skVB == null) {
-    t8skVB = _modDef4345.t8skVB;
+    t8skVB = _modDef4381.t8skVB;
   }
   return string(t8skVB);
 }

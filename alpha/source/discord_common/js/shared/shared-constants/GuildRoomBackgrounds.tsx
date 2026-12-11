@@ -1,9 +1,9 @@
-// Module ID: 11961
-// Function ID: 11962
+// Module ID: 12017
+// Function ID: 12018
 // Name: GuildRoomBackgrounds
 // Dependencies: [2]
 
-// Module 11961 (GuildRoomBackgrounds)
+// Module 12017 (GuildRoomBackgrounds)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildRoomBackgrounds.tsx");

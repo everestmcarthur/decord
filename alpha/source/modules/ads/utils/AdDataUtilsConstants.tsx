@@ -1,9 +1,9 @@
-// Module ID: 9703
-// Function ID: 9704
+// Module ID: 9749
+// Function ID: 9750
 // Name: AdDataUtilsConstants
 // Dependencies: [2]
 
-// Module 9703 (AdDataUtilsConstants)
+// Module 9749 (AdDataUtilsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/utils/AdDataUtilsConstants.tsx");

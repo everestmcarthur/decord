@@ -1,10 +1,10 @@
-// Module ID: 16985
-// Function ID: 16986
+// Module ID: 17051
+// Function ID: 17052
 // Name: LocalSvg
-// Dependencies: [5, 32, 19, 17, 21, 1149, 8062, 2]
+// Dependencies: [5, 32, 19, 17, 21, 1149, 8103, 2]
 // Exports: default
 
-// Module 16985 (LocalSvg)
+// Module 17051 (LocalSvg)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -43,7 +43,7 @@ export default function LocalSvg(asset) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -79,7 +79,7 @@ export default function LocalSvg(asset) {
                 tmp4(closure_0);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp15) {
             c3 = 3;
@@ -95,7 +95,7 @@ export default function LocalSvg(asset) {
       c0 = true;
     };
   }, items);
-  const SvgXml = asset(8062).SvgXml;
+  const SvgXml = asset(8103).SvgXml;
   const merged1 = Object.assign(merged);
   return <SvgXml xml={first} />;
 };

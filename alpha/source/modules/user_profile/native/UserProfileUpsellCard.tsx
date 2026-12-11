@@ -1,19 +1,19 @@
-// Module ID: 16545
-// Function ID: 16546
+// Module ID: 16613
+// Function ID: 16614
 // Name: UserProfileUpsellCard
-// Dependencies: [19, 17, 7679, 6006, 21, 5204, 575, 1188, 8712, 5725, 5752, 1091, 2]
+// Dependencies: [19, 17, 7718, 6043, 21, 5242, 575, 1188, 8759, 5762, 5789, 1091, 2]
 // Exports: default
 
-// Module 16545 (UserProfileUpsellCard)
+// Module 16613 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinearGradientDefault from "LinearGradient" /* 5752 */;
-import ColorConstants from "ColorConstants" /* 6006 */;
-import Constants from "Constants" /* 7679 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import ColorConstants from "ColorConstants" /* 6043 */;
+import Constants from "Constants" /* 7718 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ export default function UserProfileUpsellCard(headerText) {
   if (null != headerText) {
     const obj3 = { style: tmp.titleContainer, children: items3 };
     const obj4 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, size: "xs" };
-    const NitroWheelIcon = tmp3(8712).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(8759).NitroWheelIcon;
     items3 = [closure_6(NitroWheelIcon, obj4), ];
     const obj5 = { variant: "heading-xs/semibold", children: headerText };
     items3[1] = closure_6(require("Text/Text").Text, obj5);

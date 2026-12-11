@@ -1,8 +1,8 @@
-// Module ID: 10041
-// Function ID: 10042
+// Module ID: 10087
+// Function ID: 10088
 // Dependencies: [2]
 
-// Module 10041
+// Module 10087
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ProfileEffectsAbstractUI-3x.png.js");

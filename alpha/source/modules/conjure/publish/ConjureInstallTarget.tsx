@@ -1,11 +1,11 @@
-// Module ID: 10792
-// Function ID: 10793
+// Module ID: 10840
+// Function ID: 10841
 // Name: ConjureInstallTarget
-// Dependencies: [5, 7774, 2]
+// Dependencies: [5, 7813, 2]
 // Exports: conjureInstallGuildId, repairConjureGuildHints
 
-// Module 10792 (ConjureInstallTarget)
-import ConjureActionCreators from "ConjureActionCreators" /* 7774 */;
+// Module 10840 (ConjureInstallTarget)
+import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _repairConjureGuildHints() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -70,7 +70,7 @@ let obj = function _repairConjureGuildHints() {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp9) {
           c2 = 3;
           throw tmp9;

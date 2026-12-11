@@ -1,19 +1,19 @@
-// Module ID: 17117
-// Function ID: 17118
+// Module ID: 17183
+// Function ID: 17184
 // Name: OrbsArcadeGameGraphic
-// Dependencies: [32, 19, 17, 5205, 21, 5204, 575, 504, 9798, 8901, 5921, 2]
+// Dependencies: [32, 19, 17, 5243, 21, 5242, 575, 504, 9844, 8948, 5958, 2]
 // Exports: default, hasOrbsArcadeGameGraphic
 
-// Module 17117 (OrbsArcadeGameGraphic)
+// Module 17183 (OrbsArcadeGameGraphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import AssetUtils from "AssetUtils" /* 9798 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import AssetUtils from "AssetUtils" /* 9844 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
-import createStyles from "createStyles" /* 5204 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -79,7 +79,7 @@ export default function OrbsArcadeGameGraphic(game) {
           importantForAccessibility: "no-hide-descendants"
         };
         obj4 = { uri: sheetVideoAsset.url };
-        const VideoComponent = tmp2(8901).VideoComponent;
+        const VideoComponent = tmp2(8948).VideoComponent;
         tmp8Result = tmp8(VideoComponent, obj3);
       }
       obj2.children = tmp8Result;

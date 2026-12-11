@@ -1,12 +1,12 @@
-// Module ID: 18585
-// Function ID: 18586
+// Module ID: 18652
+// Function ID: 18653
 // Name: isHomeDrawerChannelInChannelList
-// Dependencies: [6063, 504, 9046, 2]
+// Dependencies: [6100, 504, 9093, 2]
 // Exports: useIsHomeDrawerChannelInChannelList
 
-// Module 18585 (isHomeDrawerChannelInChannelList)
+// Module 18652 (isHomeDrawerChannelInChannelList)
 import get_initialized from "get initialized" /* 504 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6063 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/home_drawer/native/isHomeDrawerChannelInChannelList.tsx");

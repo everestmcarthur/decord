@@ -1,12 +1,12 @@
-// Module ID: 19909
-// Function ID: 19910
+// Module ID: 19987
+// Function ID: 19988
 // Name: frames/getDefaultOrientationLockState
-// Dependencies: [14257, 572, 2]
+// Dependencies: [14318, 572, 2]
 // Exports: setOrientationLockState
 
-// Module 19909 (frames/getDefaultOrientationLockState)
+// Module 19987 (frames/getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import getDefaultOrientationLockState from "getDefaultOrientationLockState" /* 14257 */;
+import getDefaultOrientationLockState from "getDefaultOrientationLockState" /* 14318 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/native/getDefaultOrientationLockState.tsx");

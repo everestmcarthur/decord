@@ -1,19 +1,19 @@
-// Module ID: 13896
-// Function ID: 13897
+// Module ID: 13953
+// Function ID: 13954
 // Name: GiftingBadgeLevelUpProgress
-// Dependencies: [19, 17, 8854, 21, 5204, 575, 10452, 10453, 5725, 1113, 2973, 2]
+// Dependencies: [19, 17, 8901, 21, 5242, 575, 10497, 10498, 5762, 1113, 2977, 2]
 // Exports: default
 
-// Module 13896 (GiftingBadgeLevelUpProgress)
+// Module 13953 (GiftingBadgeLevelUpProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2973 from "module_2973" /* 2973 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8854 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10452 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10453 */;
+import _modDef2977 from "module_2977" /* 2977 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10497 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -84,8 +84,8 @@ export default function GiftingBadgeLevelUpProgress(style) {
   items1[2] = tmp14Result;
   items3 = [metroRequire(View, obj2), ];
   const obj8 = { style: tmp.labels, children: hasOwnProperty(Text, obj9) };
-  obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef2973.iIpfQe, { count: progress, threshold: tmp7 }) };
-  Text = tmp2(5725).Text;
+  obj9 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef2977.iIpfQe, { count: progress, threshold: tmp7 }) };
+  Text = tmp2(5762).Text;
   intl = tmp2(1113).intl;
   items3[1] = hasOwnProperty(View, obj8);
   return metroRequire(View, obj);

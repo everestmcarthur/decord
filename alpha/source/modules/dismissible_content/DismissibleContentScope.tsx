@@ -1,12 +1,12 @@
-// Module ID: 9671
-// Function ID: 9672
+// Module ID: 9717
+// Function ID: 9718
 // Name: DismissibleContentScope
-// Dependencies: [5043, 3, 2]
+// Dependencies: [5081, 3, 2]
 // Exports: getDismissibleContentKind, getDismissibleContentShowing, getDismissibleContentShowingKey, isGuildScopedDismissibleContent, isRecurringScopedDismissibleContent, scopeDismissibleContent, scopeDismissibleContentEntry
 
-// Module 9671 (DismissibleContentScope)
+// Module 9717 (DismissibleContentScope)
 import LoggerDefault from "Logger" /* 3 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5043 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5081 */;
 import size from "module_2" /* 2 */;
 
 function tagDismissibleContentKind(content) {

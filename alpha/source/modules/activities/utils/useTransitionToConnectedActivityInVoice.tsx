@@ -1,16 +1,16 @@
-// Module ID: 19971
-// Function ID: 19972
+// Module ID: 20049
+// Function ID: 20050
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5053, 5107, 1071, 5125, 11772, 12220, 9871, 1108, 2]
+// Dependencies: [5, 19, 5091, 5145, 1071, 5163, 11822, 12280, 9917, 1108, 2]
 // Exports: default
 
-// Module 19971 (useTransitionToConnectedActivityInVoice)
+// Module 20049 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5107 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
 import size from "module_2" /* 2 */;
 
 let channelId, guild_id;
@@ -43,7 +43,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             try {
@@ -62,7 +62,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                   guild_id = undefined;
                   c3 = 1;
                   c4 = 1;
-                  return { value: "formatToPlainString", done: null };
+                  return { value: "format", done: null };
                 }
               } else {
                 if (1 === c3) {
@@ -87,7 +87,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                       }
                     }
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else if (arg0 === 1) {
                   c4 = 3;

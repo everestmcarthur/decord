@@ -1,12 +1,12 @@
-// Module ID: 8278
-// Function ID: 8279
+// Module ID: 8319
+// Function ID: 8320
 // Name: showReportModal
-// Dependencies: [5, 1071, 8277, 8279, 5584, 8280, 8281, 8282, 5772, 8283, 2125, 2]
+// Dependencies: [5, 1071, 8318, 8320, 5621, 8321, 8322, 8323, 5809, 8324, 2125, 2]
 // Exports: hideReportModal, showReportModal
 
-// Module 8278 (showReportModal)
+// Module 8319 (showReportModal)
 import Constants from "Constants" /* 1071 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5772 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _showReportModal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _showReportModal() {
               alreadyReportedVoiceCallMenu = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "format", done: null };
             }
           } else {
             if (1 === c6) {
@@ -140,7 +140,7 @@ let obj = function _showReportModal() {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp61) {
           if (0 === c5) {

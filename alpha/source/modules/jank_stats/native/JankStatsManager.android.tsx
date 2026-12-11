@@ -1,14 +1,14 @@
-// Module ID: 20304
-// Function ID: 20305
+// Module ID: 20383
+// Function ID: 20384
 // Name: JankStatsManager
-// Dependencies: [1071, 7580, 20305, 1258, 9707, 2]
+// Dependencies: [1071, 7619, 20384, 1258, 9753, 2]
 
-// Module 20304 (JankStatsManager)
+// Module 20383 (JankStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9707 */;
-import react_nativeDefault from "react-native" /* 20305 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9753 */;
+import react_nativeDefault from "react-native" /* 20384 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7580 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c3;

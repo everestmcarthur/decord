@@ -1,11 +1,11 @@
-// Module ID: 9513
-// Function ID: 9514
+// Module ID: 9559
+// Function ID: 9560
 // Name: Stripe3DSChallenge
-// Dependencies: [5, 5971, 2]
+// Dependencies: [5, 6008, 2]
 // Exports: authenticateStripePaymentIntent
 
-// Module 9513 (Stripe3DSChallenge)
-import StripeUtils from "StripeUtils" /* 5971 */;
+// Module 9559 (Stripe3DSChallenge)
+import StripeUtils from "StripeUtils" /* 6008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _getLoadedStripe() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -105,7 +105,7 @@ obj = function _retrievePaymentIntent() {
   return obj(...arguments);
 };
 obj = function _confirmCardPayment() {
-  obj = _asyncToGenerator(async function(arg0, value, arg2) {
+  obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let closure_0 = arg0;
     let closure_1 = value;
     let closure_2 = arg2;
@@ -119,7 +119,7 @@ obj = function _confirmCardPayment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -151,20 +151,15 @@ obj = function _confirmCardPayment() {
         } else {
           error = value.error;
           if (null != error) {
-            const _Error = Error;
-            const _HermesInternal = HermesInternal;
-            const self = this;
-            const self2 = this;
-            error = new Error("Card authentication failed: " + error.message);
             throw error;
           } else {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
-      } catch (tmp16) {
+      } catch (tmp13) {
         c5 = 3;
-        throw tmp16;
+        throw tmp13;
       }
     }
   });
@@ -199,7 +194,7 @@ obj = function _authenticateStripePaymentIntent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -224,7 +219,7 @@ obj = function _authenticateStripePaymentIntent() {
             closure_4 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "format", done: null };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -291,7 +286,7 @@ obj = function _authenticateStripePaymentIntent() {
             }
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp30) {
         c5 = 3;

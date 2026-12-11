@@ -1,8 +1,8 @@
-// Module ID: 10365
-// Function ID: 10366
+// Module ID: 10410
+// Function ID: 10411
 // Dependencies: [2]
 
-// Module 10365
+// Module 10410
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/perks/xbox_game_pass.jpg.js");

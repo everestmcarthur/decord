@@ -1,11 +1,11 @@
-// Module ID: 20590
-// Function ID: 20591
+// Module ID: 20669
+// Function ID: 20670
 // Name: useGuildSettingsAppIntegration
-// Dependencies: [9200, 504, 2]
+// Dependencies: [9247, 504, 2]
 // Exports: default
 
-// Module 20590 (useGuildSettingsAppIntegration)
-import GuildSettingsStore from "GuildSettingsStore" /* 9200 */;
+// Module 20669 (useGuildSettingsAppIntegration)
+import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

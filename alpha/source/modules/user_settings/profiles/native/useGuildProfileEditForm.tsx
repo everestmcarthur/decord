@@ -1,20 +1,20 @@
-// Module ID: 16508
-// Function ID: 16509
+// Module ID: 16568
+// Function ID: 16569
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8664, 7808, 5116, 5075, 6060, 1389, 1071, 5229, 504, 12490, 5047, 10395, 16509, 10390, 5232, 7319, 16505, 6072, 16506, 5878, 1113, 8671, 2]
+// Dependencies: [109, 5, 19, 8711, 7847, 5154, 5113, 6097, 1389, 1071, 5267, 504, 12550, 5085, 10440, 16569, 10435, 5270, 7358, 16565, 6109, 16566, 5915, 1113, 8718, 2]
 // Exports: default
 
-// Module 16508 (useGuildProfileEditForm)
+// Module 16568 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5229 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8664 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5267 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8711 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7808 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
-import SortedGuildStore from "SortedGuildStore" /* 6060 */;
+import UserProfileStore from "UserProfileStore" /* 7847 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -142,7 +142,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

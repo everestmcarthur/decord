@@ -1,13 +1,13 @@
-// Module ID: 14480
-// Function ID: 14481
+// Module ID: 14541
+// Function ID: 14542
 // Name: useIsGuestOrLurker
-// Dependencies: [5116, 5075, 1071, 504, 2]
+// Dependencies: [5154, 5113, 1071, 504, 2]
 // Exports: default, isGuestOrLurkerInGuild
 
-// Module 14480 (useIsGuestOrLurker)
+// Module 14541 (useIsGuestOrLurker)
 import Constants from "Constants" /* 1071 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

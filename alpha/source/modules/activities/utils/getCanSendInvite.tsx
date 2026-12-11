@@ -1,13 +1,13 @@
-// Module ID: 14885
-// Function ID: 14886
+// Module ID: 14945
+// Function ID: 14946
 // Name: getCanSendInvite
-// Dependencies: [1071, 12182, 9323, 12184, 12185, 12186, 2]
+// Dependencies: [1071, 12242, 9370, 12244, 12245, 12246, 2]
 // Exports: getCanSendInvite
 
-// Module 14885 (getCanSendInvite)
-import isInviteActiveDefault from "isInviteActive" /* 12182 */;
-import _slicedToArray from "_slicedToArray" /* 12184 */;
-import hasPartySize from "hasPartySize" /* 12185 */;
+// Module 14945 (getCanSendInvite)
+import isInviteActiveDefault from "isInviteActive" /* 12242 */;
+import _slicedToArray from "_slicedToArray" /* 12244 */;
+import hasPartySize from "hasPartySize" /* 12245 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export function getCanSendInvite(applicationActivity, author, application1, id3)
       }
       if (type !== constants2.JOIN_REQUEST) {
         return false;
-      } else if (tmp11(9323)(applicationActivity, constants.JOIN)) {
+      } else if (tmp11(9370)(applicationActivity, constants.JOIN)) {
         const obj = _slicedToArray;
         const partySize = obj.getPartySize(applicationActivity);
         const obj2 = hasPartySize;
@@ -37,7 +37,7 @@ export function getCanSendInvite(applicationActivity, author, application1, id3)
         let isPartyFullResult = !hasPartySizeResult;
         const tmp5 = require;
         if (hasPartySizeResult) {
-          const tmp5Result = tmp5(12186);
+          const tmp5Result = tmp5(12246);
           isPartyFullResult = tmp5Result.isPartyFull(partySize);
         }
         return !isPartyFullResult;

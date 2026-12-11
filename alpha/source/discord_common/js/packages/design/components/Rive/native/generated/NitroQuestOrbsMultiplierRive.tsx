@@ -1,13 +1,13 @@
-// Module ID: 5354
-// Function ID: 5355
+// Module ID: 5392
+// Function ID: 5393
 // Name: NitroQuestOrbsMultiplierRive
-// Dependencies: [109, 19, 21, 5272, 5355, 5325, 2]
+// Dependencies: [109, 19, 21, 5310, 5393, 5363, 2]
 // Exports: NitroQuestOrbsMultiplierRive
 
-// Module 5354 (NitroQuestOrbsMultiplierRive)
+// Module 5392 (NitroQuestOrbsMultiplierRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5272 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5325 */;
+import BaseRive2 from "BaseRive" /* 5310 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5363 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

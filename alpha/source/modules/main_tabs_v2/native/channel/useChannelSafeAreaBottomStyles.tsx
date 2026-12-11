@@ -1,20 +1,20 @@
-// Module ID: 11658
-// Function ID: 11659
+// Module ID: 11708
+// Function ID: 11709
 // Name: useChannelSafeAreaBottomStyles
-// Dependencies: [19, 5779, 5137, 5053, 2137, 5413, 1071, 5060, 5204, 575, 11659, 6698, 5792, 563, 1632, 1381, 5716, 9053, 2]
+// Dependencies: [19, 5816, 5175, 5091, 2137, 5451, 1071, 5098, 5242, 575, 11709, 6737, 5829, 563, 1632, 1381, 5753, 9100, 2]
 // Exports: default
 
-// Module 11658 (useChannelSafeAreaBottomStyles)
+// Module 11708 (useChannelSafeAreaBottomStyles)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5060 */;
+import ChannelConstants from "ChannelConstants" /* 5098 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5779 */;
-import LurkingStore from "LurkingStore" /* 5137 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import LurkingStore from "LurkingStore" /* 5175 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5413 */;
-import createStyles from "createStyles" /* 5204 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

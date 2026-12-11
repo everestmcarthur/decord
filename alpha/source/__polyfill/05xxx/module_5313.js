@@ -1,71 +1,69 @@
 // Module ID: 5313
 // Function ID: 5314
-// Dependencies: [32, 19, 5295, 5308, 5303]
-// Exports: useRiveColor
+// Dependencies: [5314, 5319, 5320, 5321, 5322, 5323, 5324, 5315, 5325, 5326, 5327, 5328, 5329]
 
 // Module 5313
-import react from "react" /* 19 */;
-import react2 from "react" /* 5295 */;
-import _mod5308 from "module_5308" /* 5308 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import installedNitro1 from "installedNitro1" /* 5315 */;
+import _mod5319 from "module_5319" /* 5319 */;
+import _mod5320 from "module_5320" /* 5320 */;
+import _mod5321 from "module_5321" /* 5321 */;
+import _mod5322 from "module_5322" /* 5322 */;
+import _mod5323 from "module_5323" /* 5323 */;
+import _mod5324 from "module_5324" /* 5324 */;
+import _mod5325 from "module_5325" /* 5325 */;
+import _mod5326 from "module_5326" /* 5326 */;
+import _mod5327 from "module_5327" /* 5327 */;
+import react_native from "react-native" /* 5328 */;
+import _mod5329 from "module_5329" /* 5329 */;
+import installWorkletsSupport_mod from "installWorkletsSupport" /* 5314 */;
 
-let tmp;
-const RiveColor2 = tmp(5303);
-react.useCallback;
-const f34817 = (colorProperty, arg1) => colorProperty.colorProperty(arg1);
-
-export function useRiveColor(FillColor, instance) {
-  let closure_0;
-  let tmp10;
-  let tmp5;
-  let tmp6;
-  let tmp8;
-  const obj = react2;
-  const cResult = obj.c(8);
-  const obj2 = _mod5308;
-  const tmp4 = _slicedToArray(obj2.useRiveProperty(instance, FillColor, f34817), 3);
-  [tmp5, tmp6] = tmp4;
-  require = tmp6;
-  if (cResult[0] !== tmp5) {
-    let fromIntResult;
-    if (undefined !== tmp5) {
-      let RiveColor = RiveColor2.RiveColor;
-      fromIntResult = RiveColor.fromInt(tmp5);
-    }
-    cResult[0] = tmp5;
-    cResult[1] = fromIntResult;
-    tmp8 = fromIntResult;
-  } else {
-    tmp8 = cResult[1];
-  }
-  if (cResult[2] !== tmp6) {
-    const fn = function p(str) {
-      let fromHexStringResult = str;
-      if (typeof str === "string") {
-        const RiveColor = RiveColor2.RiveColor;
-        fromHexStringResult = RiveColor.fromHexString(str);
-      }
-      tmp6(fromHexStringResult.toInt());
-    };
-    cResult[2] = tmp6;
-    cResult[3] = fn;
-    tmp10 = fn;
-  } else {
-    tmp10 = cResult[3];
-  }
-  if (cResult[4] === tmp4[2]) {
-    if (cResult[5] === tmp10) {
-      let tmp11;
-      if (cResult[6] === tmp8) {
-        tmp11 = cResult[7];
-      }
-      return tmp11;
-    }
-  }
-  const obj3 = { value: tmp8, setValue: tmp10, error: tmp4[2] };
-  cResult[4] = tmp4[2];
-  cResult[5] = tmp10;
-  cResult[6] = tmp8;
-  cResult[7] = obj3;
-  tmp11 = obj3;
+let installWorkletsSupport = installWorkletsSupport_mod;
+installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
+for (const key10017 in _mod5319) {
+  exports[key10017] = _mod5319[key10017];
+  continue;
+}
+for (const key10021 in _mod5320) {
+  exports[key10021] = _mod5320[key10021];
+  continue;
+}
+for (const key10025 in _mod5321) {
+  exports[key10025] = _mod5321[key10025];
+  continue;
+}
+for (const key10029 in _mod5322) {
+  exports[key10029] = _mod5322[key10029];
+  continue;
+}
+for (const key10033 in _mod5323) {
+  exports[key10033] = _mod5323[key10033];
+  continue;
+}
+for (const key10037 in _mod5324) {
+  exports[key10037] = _mod5324[key10037];
+  continue;
+}
+for (const key10041 in installedNitro1) {
+  exports[key10041] = installedNitro1[key10041];
+  continue;
+}
+for (const key10045 in _mod5325) {
+  exports[key10045] = _mod5325[key10045];
+  continue;
+}
+for (const key10049 in _mod5326) {
+  exports[key10049] = _mod5326[key10049];
+  continue;
+}
+for (const key10053 in _mod5327) {
+  exports[key10053] = _mod5327[key10053];
+  continue;
+}
+for (const key10057 in react_native) {
+  exports[key10057] = react_native[key10057];
+  continue;
+}
+for (const key10061 in _mod5329) {
+  exports[key10061] = _mod5329[key10061];
+  continue;
 }

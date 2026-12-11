@@ -1,20 +1,20 @@
-// Module ID: 16834
-// Function ID: 16835
+// Module ID: 16896
+// Function ID: 16897
 // Name: UseDataToCustomizeDiscordSetting
-// Dependencies: [5875, 8439, 1071, 16793, 504, 5632, 1113, 5757, 16832, 16833, 11818, 2]
+// Dependencies: [5912, 8480, 1071, 16855, 504, 5669, 1113, 5794, 16894, 16895, 11869, 2]
 
-// Module 16834 (UseDataToCustomizeDiscordSetting)
+// Module 16896 (UseDataToCustomizeDiscordSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5632 */;
-import AlertDefault from "Alert" /* 5757 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16793 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 16832 */;
-import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 16833 */;
-import ConsentStore from "ConsentStore" /* 5875 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import AlertDefault from "Alert" /* 5794 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16855 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 16894 */;
+import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 16895 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,26 +1,26 @@
-// Module ID: 8205
-// Function ID: 8206
+// Module ID: 8246
+// Function ID: 8247
 // Name: StageSettingsActionSheet
-// Dependencies: [19, 17, 5397, 5053, 5136, 5058, 6040, 1071, 21, 5204, 575, 5634, 504, 5061, 6046, 7669, 8206, 1113, 1188, 8225, 7958, 8226, 8227, 8229, 8230, 8274, 8275, 8276, 2]
+// Dependencies: [19, 17, 5435, 5091, 5174, 5096, 6077, 1071, 21, 5242, 575, 5671, 504, 5099, 6083, 7708, 8247, 1113, 1188, 8266, 7999, 8267, 8268, 8270, 8271, 8315, 8316, 8317, 2]
 // Exports: default
 
-// Module 8205 (StageSettingsActionSheet)
+// Module 8246 (StageSettingsActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5061 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5634 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6040 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7958 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8230 */;
-import ReportModals from "ReportModals" /* 8276 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5099 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7999 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8271 */;
+import ReportModals from "ReportModals" /* 8317 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5397 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
-import StageInstanceStore from "StageInstanceStore" /* 5058 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5435 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
+import StageInstanceStore from "StageInstanceStore" /* 5096 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c10;

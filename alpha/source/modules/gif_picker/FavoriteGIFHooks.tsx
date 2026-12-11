@@ -1,13 +1,13 @@
-// Module ID: 11139
-// Function ID: 11140
+// Module ID: 11188
+// Function ID: 11189
 // Name: FavoriteGIFHooks
-// Dependencies: [32, 19, 11140, 12, 11136, 2]
+// Dependencies: [32, 19, 11189, 12, 11185, 2]
 // Exports: useFavoriteGIFCategories, useFavoriteGIFCategoryTiles, useFavoriteGIFs, useIsFavoriteGIF, useShouldShowTooltipOnFavorite, useSortedFavoriteGIFs
 
-// Module 11139 (FavoriteGIFHooks)
+// Module 11188 (FavoriteGIFHooks)
 import _modDef12 from "module_12" /* 12 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11136 */;
-import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11140 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11185 */;
+import FrecencyUserSettingsHooks from "FrecencyUserSettingsHooks" /* 11189 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -100,7 +100,7 @@ export function useFavoriteGIFCategories(flag) {
     flag = true;
   }
   let categories;
-  const obj = categories(11140);
+  const obj = categories(11189);
   const favoriteGifs = obj.useFrecencySettings(flag).favoriteGifs;
   categories = undefined;
   if (favoriteGifs != null) {

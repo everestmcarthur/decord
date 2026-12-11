@@ -1,12 +1,12 @@
-// Module ID: 9305
-// Function ID: 9306
+// Module ID: 9352
+// Function ID: 9353
 // Name: useReadableSecureFramesFingerprint
-// Dependencies: [19, 206, 9282, 2]
+// Dependencies: [19, 206, 9329, 2]
 // Exports: useReadableSecureFramesFingerprint
 
-// Module 9305 (useReadableSecureFramesFingerprint)
+// Module 9352 (useReadableSecureFramesFingerprint)
 import byteLengthDefault from "byteLength" /* 206 */;
-import _mod9282 from "module_9282" /* 9282 */;
+import _mod9329 from "module_9329" /* 9329 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ export function useReadableSecureFramesFingerprint(fingerprintBase64) {
       if ("" !== fingerprintBase64) {
         const obj = byteLengthDefault;
         const toByteArrayResult = obj.toByteArray(fingerprintBase64);
-        const obj2 = _mod9282;
+        const obj2 = _mod9329;
         const str5 = obj2.generateDisplayableCode(toByteArrayResult, desiredLength, chunkSize);
         const tmp12 = chunkSize;
         if (null == str5) {

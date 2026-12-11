@@ -1,8 +1,8 @@
-// Module ID: 6227
-// Function ID: 6228
+// Module ID: 6264
+// Function ID: 6265
 // Dependencies: [2]
 
-// Module 6227
+// Module 6264
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/shoes/platforms.png.js");

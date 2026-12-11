@@ -1,22 +1,22 @@
-// Module ID: 18619
-// Function ID: 18620
+// Module ID: 18686
+// Function ID: 18687
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5236, 1071, 1391, 21, 5204, 11141, 2125, 13669, 7683, 9942, 7654, 18563, 504, 18513, 1113, 18620, 13054, 575, 2]
+// Dependencies: [5, 19, 17, 5274, 1071, 1391, 21, 5242, 11190, 2125, 13726, 7722, 9988, 7693, 18630, 504, 18580, 1113, 18687, 13114, 575, 2]
 
-// Module 18619 (GuildsBarCreateJoinButton)
+// Module 18686 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 13054 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18563 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 13114 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18630 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5236 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ let obj = function _handleCreateJoinGuildPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let obj = function _handleCreateJoinGuildPress() {
             closure_1.openCreateGuildModal();
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp27) {
         c3 = 3;

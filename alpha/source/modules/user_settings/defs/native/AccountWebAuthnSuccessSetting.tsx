@@ -1,13 +1,13 @@
-// Module ID: 16767
-// Function ID: 16768
+// Module ID: 16829
+// Function ID: 16830
 // Name: AccountWebAuthnSuccessSetting
-// Dependencies: [8439, 1071, 11818, 1113, 16768, 2]
+// Dependencies: [8480, 1071, 11869, 1113, 16830, 2]
 
-// Module 16767 (AccountWebAuthnSuccessSetting)
+// Module 16829 (AccountWebAuthnSuccessSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,8 +1,8 @@
-// Module ID: 14008
-// Function ID: 14009
+// Module ID: 14065
+// Function ID: 14066
 // Dependencies: [2]
 
-// Module 14008
+// Module 14065
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/DiscountsMegaphonePinkSpotIllustration-2x.png.js");

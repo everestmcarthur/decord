@@ -1,12 +1,12 @@
-// Module ID: 17931
-// Function ID: 17932
+// Module ID: 17997
+// Function ID: 17998
 // Name: DesignSystemFormPrimitivesSetting
-// Dependencies: [8439, 1071, 11818, 17932, 2]
+// Dependencies: [8480, 1071, 11869, 17998, 2]
 
-// Module 17931 (DesignSystemFormPrimitivesSetting)
+// Module 17997 (DesignSystemFormPrimitivesSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8439 */;
-import SettingBuilders from "SettingBuilders" /* 11818 */;
+import SettingsConstants from "SettingsConstants" /* 8480 */;
+import SettingBuilders from "SettingBuilders" /* 11869 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

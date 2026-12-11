@@ -1,17 +1,17 @@
-// Module ID: 8813
-// Function ID: 8814
+// Module ID: 8860
+// Function ID: 8861
 // Name: FramePreviewOverrideFrame
-// Dependencies: [19, 17, 8811, 7679, 21, 5204, 5921, 2]
+// Dependencies: [19, 17, 8858, 7718, 21, 5242, 5958, 2]
 // Exports: default
 
-// Module 8813 (FramePreviewOverrideFrame)
+// Module 8860 (FramePreviewOverrideFrame)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import Constants from "Constants" /* 7679 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import Constants from "Constants" /* 7718 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8811 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8858 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;

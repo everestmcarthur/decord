@@ -1,9 +1,9 @@
-// Module ID: 6656
-// Function ID: 6657
+// Module ID: 6695
+// Function ID: 6696
 // Name: timingPresets
 // Dependencies: [2]
 
-// Module 6656 (timingPresets)
+// Module 6695 (timingPresets)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/animation/reanimated/timing/timingPresets.tsx");

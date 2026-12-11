@@ -1,22 +1,22 @@
-// Module ID: 13173
-// Function ID: 13174
+// Module ID: 13233
+// Function ID: 13234
 // Name: VoiceMessageUtils
-// Dependencies: [5, 2137, 12907, 12908, 1071, 3, 13174, 206, 12, 5436, 1258, 5636, 1381, 2]
+// Dependencies: [5, 2137, 12967, 12968, 1071, 3, 13234, 206, 12, 5474, 1258, 5673, 1381, 2]
 // Exports: emitVoiceMessageRecorded, endAudioRecording, generateBase64EncodedWaveform, startAudioRecording, triggerHaptic
 
-// Module 13173 (VoiceMessageUtils)
+// Module 13233 (VoiceMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import byteLengthDefault from "byteLength" /* 206 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5436 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
-import downsampleWaveformDefault from "downsampleWaveform" /* 13174 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5474 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import downsampleWaveformDefault from "downsampleWaveform" /* 13234 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12907 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 12908 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 12967 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 12968 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f104930 = (item) => Math.min(item, closure_1_13);
+const f105274 = (item) => Math.min(item, closure_1_13);
 let obj = function _startAudioRecording() {
   let constants;
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -52,7 +52,7 @@ let obj = function _startAudioRecording() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -110,7 +110,7 @@ let obj = function _startAudioRecording() {
             if (recordingId !== closure_0) {
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             } else {
               closure_130_9(constants.STARTED);
               recordingId = closure_130_10;
@@ -118,7 +118,7 @@ let obj = function _startAudioRecording() {
               closure_130_10(Date.now());
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           }
         }
@@ -160,7 +160,7 @@ function stopAndGetAudioRecording() {
   if (mapped.length > closure_16) {
     arr3 = downsampleWaveformDefault(mapped, tmp5);
   }
-  const mapped1 = arr3.map(f104930);
+  const mapped1 = arr3.map(f105274);
   const fromByteArray = byteLengthDefault.fromByteArray;
   byteLengthDefault;
   const uint8Array = new Uint8Array(mapped1);
@@ -187,7 +187,7 @@ obj = function _endAudioRecording() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -258,7 +258,7 @@ obj = function _stopAndCacheAudioRecording() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -292,7 +292,7 @@ obj = function _stopAndCacheAudioRecording() {
           closure_129_23();
           closure_129_7(closure_0);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp14) {
         c3 = 3;
@@ -329,7 +329,7 @@ export function generateBase64EncodedWaveform(arg0) {
   if (arg0.length > authStore3) {
     arr = downsampleWaveformDefault(arg0, tmp);
   }
-  const mapped = arr.map(f104930);
+  const mapped = arr.map(f105274);
   const fromByteArray = byteLengthDefault.fromByteArray;
   byteLengthDefault;
   const uint8Array = new Uint8Array(mapped);

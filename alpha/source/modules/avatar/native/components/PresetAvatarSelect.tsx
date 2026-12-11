@@ -1,28 +1,28 @@
-// Module ID: 20328
-// Function ID: 20329
+// Module ID: 20407
+// Function ID: 20408
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 20329, 20330, 20331, 20332, 20333, 20334, 20335, 20336, 1149, 1113, 5204, 575, 5725, 6826, 5921, 2]
+// Dependencies: [19, 17, 21, 20408, 20409, 20410, 20411, 20412, 20413, 20414, 20415, 1149, 1113, 5242, 575, 5762, 6865, 5958, 2]
 // Exports: default, getDefaultAvatar
 
-// Module 20328 (PresetAvatarSelect)
+// Module 20407 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import react_nativeDefault from "react-native" /* 1149 */;
-import Text_Text from "Text/Text" /* 5725 */;
-import FastImageDefault from "FastImage" /* 5921 */;
-import Pressables from "Pressables" /* 6826 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20329 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 20330 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 20331 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 20332 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 20333 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 20334 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 20335 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 20336 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import Pressables from "Pressables" /* 6865 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20408 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 20409 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 20410 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 20411 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 20412 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 20413 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 20414 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 20415 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5204 */;
+import createStyles_mod from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;

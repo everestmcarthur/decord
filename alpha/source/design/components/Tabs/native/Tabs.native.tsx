@@ -1,18 +1,18 @@
-// Module ID: 13573
-// Function ID: 13574
+// Module ID: 13630
+// Function ID: 13631
 // Name: Tabs
-// Dependencies: [19, 17, 2196, 21, 1659, 5204, 575, 5736, 9901, 1712, 13574, 6984, 1381, 2]
+// Dependencies: [19, 17, 2196, 21, 1659, 5242, 575, 5773, 9947, 1712, 13631, 7023, 1381, 2]
 // Exports: Tabs
 
-// Module 13573 (Tabs)
+// Module 13630 (Tabs)
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 6984 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1659 from "module_1659" /* 1659 */;
-import createStyles from "createStyles" /* 5204 */;
+import createStyles from "createStyles" /* 5242 */;
 import size_mod from "module_2" /* 2 */;
 
 let count;

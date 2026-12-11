@@ -1,17 +1,17 @@
-// Module ID: 17488
-// Function ID: 17489
+// Module ID: 17554
+// Function ID: 17555
 // Name: FloatingApplyButton
-// Dependencies: [19, 5205, 1630, 21, 504, 1634, 1659, 575, 5736, 5636, 5739, 2]
+// Dependencies: [19, 5243, 1630, 21, 504, 1634, 1659, 575, 5773, 5673, 5776, 2]
 // Exports: default
 
-// Module 17488 (FloatingApplyButton)
+// Module 17554 (FloatingApplyButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import HapticUtils from "HapticUtils" /* 5636 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5205 */;
+import AccessibilityStore from "AccessibilityStore" /* 5243 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = MediaKeyboardConstants.MEDIA_PICKER_SEND_BUTTON_SPRING;
@@ -64,7 +64,7 @@ export default function FloatingApplyButton(renderButton) {
   onPress(1659);
   items3[2] = nativeDefault;
   items3[3] = stateFromStores;
-  items3[4] = onPress(5736).withSpring;
+  items3[4] = onPress(5773).withSpring;
   items3[5] = closure_5;
   c0 = undefined;
   let c1;
@@ -126,7 +126,7 @@ export default function FloatingApplyButton(renderButton) {
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading };
-    renderButtonResult = tmp17(tmp(5739).Button, obj6);
+    renderButtonResult = tmp17(tmp(5776).Button, obj6);
   }
   return <View style={animatedStyle}>{null}</View>;
 };

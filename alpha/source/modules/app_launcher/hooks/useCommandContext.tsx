@@ -1,12 +1,12 @@
-// Module ID: 12421
-// Function ID: 12422
+// Module ID: 12481
+// Function ID: 12482
 // Name: useCommandContext
-// Dependencies: [19, 5075, 2]
+// Dependencies: [19, 5113, 2]
 // Exports: getCommandContext, useCommandContext
 
-// Module 12421 (useCommandContext)
+// Module 12481 (useCommandContext)
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;
@@ -15,7 +15,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/hooks/useCommand
 export function getCommandContext(type) {
   let obj;
   if ("contextless" === type.type) {
-    obj = { channel: "find", guild: "AnalyticEvents" };
+    obj = { channel: "t", guild: "format" };
   } else {
     obj = { channel: type.channel, guild: GuildStore.getGuild(type.channel.guild_id) };
   }
@@ -27,7 +27,7 @@ export function useCommandContext(context) {
   return react.useMemo(() => {
     let obj;
     if ("contextless" === context.type) {
-      obj = { channel: "find", guild: "AnalyticEvents" };
+      obj = { channel: "t", guild: "format" };
     } else {
       obj = { channel: context.channel, guild: GuildStore.getGuild(context.channel.guild_id) };
     }

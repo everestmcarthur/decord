@@ -1,12 +1,12 @@
-// Module ID: 16843
-// Function ID: 16844
+// Module ID: 16905
+// Function ID: 16906
 // Name: useParentalConsentWarning
-// Dependencies: [16844, 504, 2]
+// Dependencies: [16906, 504, 2]
 // Exports: useParentalConsentWarning
 
-// Module 16843 (useParentalConsentWarning)
+// Module 16905 (useParentalConsentWarning)
 import get_initialized from "get initialized" /* 504 */;
-import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16844 */;
+import ParentalConsentWarningStore from "ParentalConsentWarningStore" /* 16906 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/useParentalConsentWarning.tsx");

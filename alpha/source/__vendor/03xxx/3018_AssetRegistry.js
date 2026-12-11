@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3dlYg==", scales: [1], hash: "f0f888796dea5c02d55d1524bdc2b8b8", name: "da.messages.f0f888796dea5c02d55d1524bdc2b8b8.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/file_upload", scales: [1], hash: "c0bcd3e3801cacf535c784008b4305a3", name: "Heron.compiled.messages", type: "jsona" });

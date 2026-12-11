@@ -1,20 +1,20 @@
-// Module ID: 20138
-// Function ID: 20139
+// Module ID: 20217
+// Function ID: 20218
 // Name: MediaPlaybackPanelController
-// Dependencies: [32, 19, 5205, 5052, 7959, 16431, 5401, 11622, 21, 1659, 1634, 19925, 16430, 504, 20139, 2]
+// Dependencies: [32, 19, 5243, 5090, 8000, 16491, 5439, 11672, 21, 1659, 1634, 20003, 16490, 504, 20218, 2]
 // Exports: default
 
-// Module 20138 (MediaPlaybackPanelController)
+// Module 20217 (MediaPlaybackPanelController)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5401 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11622 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16430 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16431 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5439 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11672 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16490 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16491 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore_mod from "AccessibilityStore" /* 5205 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5052 */;
-import VoicePanelStore from "VoicePanelStore" /* 7959 */;
+import AccessibilityStore_mod from "AccessibilityStore" /* 5243 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import VoicePanelStore from "VoicePanelStore" /* 8000 */;
 import size from "module_2" /* 2 */;
 
 let set;

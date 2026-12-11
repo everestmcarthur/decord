@@ -1,19 +1,19 @@
-// Module ID: 7754
-// Function ID: 7755
+// Module ID: 7793
+// Function ID: 7794
 // Name: botScopedAccess
-// Dependencies: [5053, 5136, 1071, 5841, 7753, 5141, 1083, 7745, 7751, 7755, 2]
+// Dependencies: [5091, 5174, 1071, 5878, 7792, 5179, 1083, 7784, 7790, 7794, 2]
 // Exports: botCanViewChannel, canBotScopeReadMessages, isBotScopeOnly, validateBotScopeHasChannelAccess, validateBotScopeHasGuildAccess
 
-// Module 7754 (botScopedAccess)
+// Module 7793 (botScopedAccess)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5141 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5841 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7745 */;
-import RPCErrorDefault from "RPCError" /* 7751 */;
-import validateScopeDefault from "validateScope" /* 7753 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7755 */;
-import ChannelStore from "ChannelStore" /* 5053 */;
-import PermissionStore from "PermissionStore" /* 5136 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
+import RPCErrorDefault from "RPCError" /* 7790 */;
+import validateScopeDefault from "validateScope" /* 7792 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7794 */;
+import ChannelStore from "ChannelStore" /* 5091 */;
+import PermissionStore from "PermissionStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

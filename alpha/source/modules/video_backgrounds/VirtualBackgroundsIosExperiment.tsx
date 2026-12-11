@@ -1,9 +1,9 @@
-// Module ID: 5602
-// Function ID: 5603
+// Module ID: 5639
+// Function ID: 5640
 // Name: VirtualBackgroundsIosExperiment
 // Dependencies: [1453, 2]
 
-// Module 5602 (VirtualBackgroundsIosExperiment)
+// Module 5639 (VirtualBackgroundsIosExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

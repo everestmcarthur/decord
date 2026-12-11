@@ -1,38 +1,38 @@
-// Module ID: 17199
-// Function ID: 17200
+// Module ID: 17265
+// Function ID: 17266
 // Name: QuestContextMenu
-// Dependencies: [109, 19, 9650, 1071, 21, 8059, 7868, 1113, 1659, 9683, 504, 6072, 9823, 9808, 9695, 1381, 5949, 9680, 9825, 9700, 5213, 17157, 6076, 9686, 12427, 17128, 5934, 9697, 7661, 6840, 9688, 9789, 10011, 2]
+// Dependencies: [109, 19, 9696, 1071, 21, 8100, 7909, 1113, 1659, 9729, 504, 6109, 9869, 9854, 9741, 1381, 5986, 9726, 9871, 9746, 5251, 17223, 6113, 9732, 12487, 17194, 5971, 9743, 7700, 6879, 9734, 9835, 10045, 2]
 
-// Module 17199 (QuestContextMenu)
+// Module 17265 (QuestContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5213 */;
-import CopyIcon from "CopyIcon" /* 5934 */;
-import parseURLDefault from "parseURL" /* 5949 */;
-import QuestTypes from "QuestTypes" /* 6072 */;
-import AdCreativeType from "AdCreativeType" /* 6076 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7868 */;
-import IconButton2 from "IconButton" /* 8059 */;
-import QuestUtils from "QuestUtils" /* 9680 */;
-import QuestActionCreators from "QuestActionCreators" /* 9686 */;
-import captureAdUserAction from "captureAdUserAction" /* 9688 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9697 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9700 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9789 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9808 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9825 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12427 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17128 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17157 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
+import CopyIcon from "CopyIcon" /* 5971 */;
+import parseURLDefault from "parseURL" /* 5986 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7909 */;
+import IconButton2 from "IconButton" /* 8100 */;
+import QuestUtils from "QuestUtils" /* 9726 */;
+import QuestActionCreators from "QuestActionCreators" /* 9732 */;
+import captureAdUserAction from "captureAdUserAction" /* 9734 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9743 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9835 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9854 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9871 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12487 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17194 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17223 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9650 */;
+import QuestStore from "QuestStore" /* 9696 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CheckmarkLargeIcon2 = tmp(6840);
+const CheckmarkLargeIcon2 = tmp(6879);
 function renderDefaultButton(ref) {
   ref = ref.ref;
   const tmp = _objectWithoutProperties(ref, closure_3);

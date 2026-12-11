@@ -1,16 +1,16 @@
-// Module ID: 8669
-// Function ID: 8670
+// Module ID: 8716
+// Function ID: 8717
 // Name: GuildTagUtils
-// Dependencies: [5116, 5075, 1389, 8397, 1071, 504, 5142, 2]
+// Dependencies: [5154, 5113, 1389, 8438, 1071, 504, 5180, 2]
 // Exports: getGuildTagBadgeUrl, getUserPrimaryGuild, guildHasTag, guildSupportsTags, shouldDisplayGuildTag, useShouldDisplayGuildTag, useUserPrimaryGuild
 
-// Module 8669 (GuildTagUtils)
+// Module 8716 (GuildTagUtils)
 import Constants from "Constants" /* 1071 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5142 */;
-import GuildMemberStore from "GuildMemberStore" /* 5116 */;
-import GuildStore from "GuildStore" /* 5075 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5180 */;
+import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import GuildStore from "GuildStore" /* 5113 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildTagConstants from "GuildTagConstants" /* 8397 */;
+import GuildTagConstants from "GuildTagConstants" /* 8438 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
