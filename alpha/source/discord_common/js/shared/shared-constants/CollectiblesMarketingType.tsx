@@ -1,9 +1,9 @@
-// Module ID: 8369
-// Function ID: 8370
+// Module ID: 8373
+// Function ID: 8374
 // Name: CollectiblesMarketingType
 // Dependencies: [2]
 
-// Module 8369 (CollectiblesMarketingType)
+// Module 8373 (CollectiblesMarketingType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesMarketingType.tsx");

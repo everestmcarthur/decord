@@ -1,10 +1,10 @@
-// Module ID: 19158
-// Function ID: 19159
+// Module ID: 19179
+// Function ID: 19180
 // Name: ConjureRestorePanelOp
 // Dependencies: [2]
 // Exports: restorePanelEnvironments
 
-// Module 19158 (ConjureRestorePanelOp)
+// Module 19179 (ConjureRestorePanelOp)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/history/ConjureRestorePanelOp.tsx");

@@ -1,10 +1,10 @@
 // Module ID: 6693
 // Function ID: 6694
 // Name: AuthBackgroundArt
-// Dependencies: [19, 17, 21, 6694, 1659, 5788, 6695, 6696, 6699, 6700, 2]
+// Dependencies: [19, 17, 21, 6694, 1659, 5787, 6695, 6696, 6699, 6700, 2]
 
 // Module 6693 (AuthBackgroundArt)
-import timing_timing from "timing/timing" /* 5788 */;
+import timing_timing from "timing/timing" /* 5787 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,14 +1,14 @@
-// Module ID: 18838
-// Function ID: 18839
+// Module ID: 18859
+// Function ID: 18860
 // Name: NotificationCenterActionButton
-// Dependencies: [19, 21, 8100, 7909, 5671, 18839, 2125, 1113, 2]
+// Dependencies: [19, 21, 8104, 7913, 5670, 18860, 2125, 1113, 2]
 // Exports: default
 
-// Module 18838 (NotificationCenterActionButton)
+// Module 18859 (NotificationCenterActionButton)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7909 */;
-import IconButton2 from "IconButton" /* 8100 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7913 */;
+import IconButton2 from "IconButton" /* 8104 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

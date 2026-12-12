@@ -1,9 +1,9 @@
-// Module ID: 10702
-// Function ID: 10703
+// Module ID: 10709
+// Function ID: 10710
 // Name: GroupDMInviteManagementScreen
-// Dependencies: [5, 32, 19, 17, 7985, 8272, 1071, 21, 5242, 575, 5771, 1287, 12, 10703, 7408, 1188, 10789, 10790, 1113, 7626, 6884, 1266, 7368, 2]
+// Dependencies: [5, 32, 19, 17, 7989, 8276, 1071, 21, 5244, 575, 5770, 1287, 12, 10710, 7408, 1188, 10796, 10797, 1113, 7626, 6884, 1266, 7368, 2]
 
-// Module 10702 (GroupDMInviteManagementScreen)
+// Module 10709 (GroupDMInviteManagementScreen)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,10 +14,10 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InviteRecord from "InviteRecord" /* 7985 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8272 */;
+import InviteRecord from "InviteRecord" /* 7989 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8276 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, inviter;
@@ -40,7 +40,7 @@ function GroupDMInviteManagement(channelId) {
   const tmp = closure_11();
   [first, dependencyMap] = react.useState([]);
   [first1, closure_3] = react.useState(true);
-  first(5771)(() => {
+  first(5770)(() => {
     function fetchInvites() {
       return obj(...arguments);
     }
@@ -58,7 +58,7 @@ function GroupDMInviteManagement(channelId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -102,7 +102,7 @@ function GroupDMInviteManagement(channelId) {
               c2(closure_0);
               c3(false);
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp12) {
             c3 = 3;
@@ -141,7 +141,7 @@ function GroupDMInviteManagement(channelId) {
     const EmptyState = channelId(1188).EmptyState;
     const intl = channelId(1113).intl;
     const intl2 = channelId(1113).intl;
-    tmp13 = <EmptyState lightSource={tmp5(10789)} darkSource={tmp5(10790)} title={intl.string(channelId(1113).t["+nLJkZ"])} body={intl2.string(channelId(1113).t.F53CAc)} />;
+    tmp13 = <EmptyState lightSource={tmp5(10796)} darkSource={tmp5(10797)} title={intl.string(channelId(1113).t["+nLJkZ"])} body={intl2.string(channelId(1113).t.F53CAc)} />;
   } else {
     const tmp12 = channelId;
     tmp13 = jsx(channelId(7626).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });

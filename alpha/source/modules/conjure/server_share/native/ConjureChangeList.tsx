@@ -1,29 +1,29 @@
-// Module ID: 19412
-// Function ID: 19413
+// Module ID: 19433
+// Function ID: 19434
 // Name: ConjureChangeList
-// Dependencies: [19, 17, 21, 12125, 6830, 17742, 8079, 7919, 10873, 6813, 12418, 10875, 10791, 10742, 5242, 575, 5761, 5762, 1113, 4381, 2]
+// Dependencies: [19, 17, 21, 12130, 6830, 17761, 8083, 7923, 10876, 6813, 12423, 10878, 10798, 10749, 5244, 575, 5760, 5761, 1113, 4381, 2]
 // Exports: default
 
-// Module 19412 (ConjureChangeList)
+// Module 19433 (ConjureChangeList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Stack_Stack from "Stack/Stack" /* 5760 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import GroupIcon from "GroupIcon" /* 6813 */;
 import AppsIcon from "AppsIcon" /* 6830 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import IdCardIcon from "IdCardIcon" /* 8079 */;
-import SettingsIcon from "SettingsIcon" /* 10742 */;
-import ServerIcon from "ServerIcon" /* 10791 */;
-import ShieldIcon from "ShieldIcon" /* 10873 */;
-import MagicWandIcon from "MagicWandIcon" /* 10875 */;
-import RobotIcon from "RobotIcon" /* 12125 */;
-import UserIcon from "UserIcon" /* 12418 */;
-import BeakerIcon from "BeakerIcon" /* 17742 */;
+import GameControllerIcon from "GameControllerIcon" /* 7923 */;
+import IdCardIcon from "IdCardIcon" /* 8083 */;
+import SettingsIcon from "SettingsIcon" /* 10749 */;
+import ServerIcon from "ServerIcon" /* 10798 */;
+import ShieldIcon from "ShieldIcon" /* 10876 */;
+import MagicWandIcon from "MagicWandIcon" /* 10878 */;
+import RobotIcon from "RobotIcon" /* 12130 */;
+import UserIcon from "UserIcon" /* 12423 */;
+import BeakerIcon from "BeakerIcon" /* 17761 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

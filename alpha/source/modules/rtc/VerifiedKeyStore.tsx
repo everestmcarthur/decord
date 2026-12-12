@@ -1,13 +1,13 @@
-// Module ID: 9328
-// Function ID: 9329
+// Module ID: 9332
+// Function ID: 9333
 // Name: VerifiedKeyStore
-// Dependencies: [9329, 504, 11, 572, 2]
+// Dependencies: [9333, 504, 11, 572, 2]
 
-// Module 9328 (VerifiedKeyStore)
+// Module 9332 (VerifiedKeyStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _mod9329 from "module_9329" /* 9329 */;
+import _mod9333 from "module_9333" /* 9333 */;
 import size from "module_2" /* 2 */;
 
 let users = {};
@@ -26,7 +26,7 @@ class VerifiedKeyStore extends PersistedStore {
     return { users };
   }
   getKeyTrustedAt(arg0, uint8Array) {
-    const obj = _mod9329;
+    const obj = _mod9333;
     let tmp2;
     if (users[arg0] != null) {
       tmp2 = tmp[obj.serializeKey(obj, uint8Array)];
@@ -58,7 +58,7 @@ let obj = {
     }
     users[userId] = obj;
     const uint8Array = new Uint8Array(key);
-    const obj2 = _mod9329;
+    const obj2 = _mod9333;
     const serializeKeyResult = obj2.serializeKey(uint8Array);
     obj[serializeKeyResult] = Date.now();
   },

@@ -1,18 +1,24 @@
 // Module ID: 16264
 // Function ID: 16265
-// Dependencies: []
+// Dependencies: [16248, 16249, 16265]
 
 // Module 16264
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
+import _mod16248 from "module_16248" /* 16248 */;
+import _mod16249 from "module_16249" /* 16249 */;
+import _mod16265 from "module_16265" /* 16265 */;
+
+const prop = _mod16248["__core-js_shared__"] || _mod16249("__core-js_shared__", {});
+let versions = prop.versions;
+if (!versions) {
+  const items = [];
+  prop.versions = items;
+  versions = items;
 }
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
-  }
-  module.exports = fn;
+const push = versions.push;
+let str2 = "global";
+if (_mod16265) {
+  str2 = "pure";
 }
-fn = (fn) => typeof fn === "function";
+push({ version: "3.41.0", mode: str2, copyright: "\u00A9 2014-2025 Denis Pushkarev (zloirock.ru)", license: "https://github.com/zloirock/core-js/blob/v3.41.0/LICENSE", source: "https://github.com/zloirock/core-js" });
+
+export default prop;

@@ -1,9 +1,9 @@
-// Module ID: 5672
-// Function ID: 5673
+// Module ID: 5671
+// Function ID: 5672
 // Name: ActionSheetStore
 // Dependencies: [504, 572, 2]
 
-// Module 5672 (ActionSheetStore)
+// Module 5671 (ActionSheetStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

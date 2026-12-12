@@ -1,8 +1,8 @@
-// Module ID: 13797
-// Function ID: 13798
+// Module ID: 13803
+// Function ID: 13804
 // Dependencies: [2]
 
-// Module 13797
+// Module 13803
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/InkQuillSpotIllustration-3x.png.js");

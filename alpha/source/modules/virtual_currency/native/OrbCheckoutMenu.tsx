@@ -1,16 +1,16 @@
-// Module ID: 17868
-// Function ID: 17869
+// Module ID: 17887
+// Function ID: 17888
 // Name: OrbCheckoutMenu
-// Dependencies: [32, 19, 21, 5242, 5809, 14846, 2125, 5953, 6858, 5762, 6969, 5776, 2]
+// Dependencies: [32, 19, 21, 5244, 5808, 14854, 2125, 5952, 6858, 5761, 6969, 5775, 2]
 // Exports: default
 
-// Module 17868 (OrbCheckoutMenu)
+// Module 17887 (OrbCheckoutMenu)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -37,13 +37,13 @@ export default function OrbCheckoutMenu() {
             obj.open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
           }
       };
-      obj.pushLazy(asyncRequire(14846, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(14854, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: items1 };
   const Card = value(6858).Card;
   let obj2 = { style: tmp.title, variant: "body-md/semibold", children: "Redeem SKU for Orbs" };
-  items1 = [closure_5(value(5762).Text, obj2), , , ];
+  items1 = [closure_5(value(5761).Text, obj2), , , ];
   const obj3 = {
     containerStyle: tmp.textInput,
     label: "SKU ID",
@@ -55,8 +55,8 @@ export default function OrbCheckoutMenu() {
   };
   items1[1] = closure_5(value(6969).TextInput, obj3);
   const obj4 = { style: tmp.title, variant: "body-md/semibold", children: "Checkout will open with the orb price of the product, if it exists" };
-  items1[2] = closure_5(value(5762).Text, obj4);
+  items1[2] = closure_5(value(5761).Text, obj4);
   const obj5 = { text: "Open Orbs Checkout", variant: "primary", onPress: callback, disabled: null == value };
-  items1[3] = closure_5(value(5776).Button, obj5);
+  items1[3] = closure_5(value(5775).Button, obj5);
   return closure_6(Card, obj);
 };

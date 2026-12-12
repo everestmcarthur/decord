@@ -1,12 +1,12 @@
-// Module ID: 10639
-// Function ID: 10640
+// Module ID: 10646
+// Function ID: 10647
 // Name: isListeningOnSpotify
-// Dependencies: [1071, 7778, 5624, 7477, 2]
+// Dependencies: [1071, 7778, 5623, 7477, 2]
 // Exports: default
 
-// Module 10639 (isListeningOnSpotify)
+// Module 10646 (isListeningOnSpotify)
 import Constants from "Constants" /* 1071 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
+import ActivityTypes from "ActivityTypes" /* 5623 */;
 import PlatformsDefault from "Platforms" /* 7477 */;
 import SpotifyConstants from "SpotifyConstants" /* 7778 */;
 import size from "module_2" /* 2 */;

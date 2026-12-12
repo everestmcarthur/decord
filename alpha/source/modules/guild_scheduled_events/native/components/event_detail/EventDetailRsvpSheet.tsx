@@ -1,28 +1,28 @@
-// Module ID: 9290
-// Function ID: 9291
+// Module ID: 9294
+// Function ID: 9295
 // Name: EventDetailRsvpSheet
-// Dependencies: [19, 17, 5623, 1389, 1082, 21, 5242, 575, 5846, 9291, 9294, 5762, 1113, 8247, 5958, 7666, 504, 1188, 9295, 5297, 5813, 9298, 6995, 6701, 7626, 2]
+// Dependencies: [19, 17, 5622, 1389, 1082, 21, 5244, 575, 5845, 9295, 9298, 5761, 1113, 8251, 5957, 7666, 504, 1188, 9299, 5299, 5812, 9302, 6995, 6701, 7626, 2]
 // Exports: default
 
-// Module 9290 (EventDetailRsvpSheet)
+// Module 9294 (EventDetailRsvpSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import BottomSheetModal from "BottomSheetModal" /* 6995 */;
-import _mod8247 from "module_8247" /* 8247 */;
-import StageSparkleDefault from "StageSparkle" /* 9291 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9294 */;
-import EventDetailTypes from "EventDetailTypes" /* 9298 */;
+import _mod8251 from "module_8251" /* 8251 */;
+import StageSparkleDefault from "StageSparkle" /* 9295 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9298 */;
+import EventDetailTypes from "EventDetailTypes" /* 9302 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import PresenceStore from "PresenceStore" /* 5622 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
-import TextStyles from "TextStyles" /* 5846 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import TextStyles from "TextStyles" /* 5845 */;
 import size_mod from "module_2" /* 2 */;
 
 let item;
@@ -76,7 +76,7 @@ function RemainingUsersRow(remainingUsersGroup) {
   const tmp = closure_9();
   const obj = { DEPRECATED_style: tmp.userListRow, leading: metroImportDefault(View, obj2), label: intl.formatToPlainString(intl2.t.BdQTfR, obj4) };
   obj2 = { style: tmp.remainingUsersIconContainer, children: metroImportDefault(tmp2, obj3) };
-  const FormRow = _mod8247.FormRow;
+  const FormRow = _mod8251.FormRow;
   obj3 = { source: AssetRegistryDefault, style: tmp.remainingUsersIcon };
   tmp2 = FastImageDefault;
   intl = intl2.intl;
@@ -141,7 +141,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
     }
   };
   tmp7Result = null;
-  const FormRow = eventUser(8247).FormRow;
+  const FormRow = eventUser(8251).FormRow;
   if (null != stateFromStores) {
     const obj4 = { user: stateFromStores, guildId, isMobileOnline, isVROnline, status, size: eventUser(1188).AvatarSizes.REFRESH_MEDIUM_32, autoStatusCutout: true };
     const Avatar = tmp4(1188).Avatar;
@@ -150,12 +150,12 @@ const memoResult = react.memo(function UserRow(eventUser) {
   const member = eventUser.member;
   obj6 = { user: stateFromStores, nick, usernameStyle: null, nicknameStyle: null };
   nick = undefined;
-  tmp2Result = analyticsLocations(9295);
+  tmp2Result = analyticsLocations(9299);
   if (member != null) {
     nick = member.nick;
   }
   if (nick == null) {
-    const tmp2Result2 = analyticsLocations(5297);
+    const tmp2Result2 = analyticsLocations(5299);
     nick = tmp2Result2.getName(eventUser.user);
   }
   ({ userName: obj5.usernameStyle, userName: obj5.nicknameStyle } = tmp);
@@ -278,7 +278,7 @@ export default function EventDetailRsvpSheet(arg0) {
     }
     tmp8 = closure_7(StaticMessageContainer, obj6);
   } else {
-    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8247).FormDivider, keyExtractor };
+    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8251).FormDivider, keyExtractor };
     items4 = [tmp.userList, ];
     class StaticMessageContainer {
       constructor(children) {

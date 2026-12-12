@@ -1,13 +1,13 @@
 // Module ID: 6888
 // Function ID: 6889
 // Name: ArrowLargeLeftIcon
-// Dependencies: [19, 21, 575, 5957, 6889, 2]
+// Dependencies: [19, 21, 575, 5956, 6889, 2]
 // Exports: ArrowLargeLeftIcon
 
 // Module 6888 (ArrowLargeLeftIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
 import AssetRegistry from "AssetRegistry" /* 6889 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

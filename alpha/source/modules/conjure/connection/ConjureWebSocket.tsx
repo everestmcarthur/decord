@@ -1,9 +1,9 @@
-// Module ID: 10827
-// Function ID: 10828
+// Module ID: 10834
+// Function ID: 10835
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10827 (ConjureWebSocket)
+// Module 10834 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -17,12 +17,10 @@ class ConjureWebSocket {
     let closure_2;
     let closure_3;
     let closure_4;
-    let obj3;
     let str2;
-    let templateId;
     let url;
     const self = this;
-    ({ url, templateId, builder } = ticket);
+    ({ url, builder } = ticket);
     ticket = ticket.ticket;
     if (builder === undefined) {
       builder = false;
@@ -31,17 +29,10 @@ class ConjureWebSocket {
     let webSocket;
     self.close();
     const obj = { ticket, debug: "on_demand", builder: str2 };
+    str2 = "0";
     const str = url.replace(/^https:/i, "wss:");
     const replaced = str.replace(/^http:/i, "ws:");
     const _URLSearchParams = URLSearchParams;
-    if (null != templateId) {
-      obj3 = { template: templateId };
-      const obj2 = { template: templateId };
-    } else {
-      obj3 = {};
-    }
-    const merged = Object.assign(obj3);
-    str2 = "0";
     if (builder) {
       str2 = "1";
     }
@@ -113,7 +104,7 @@ class ConjureWebSocket {
       if (self.socket.readyState === WebSocket.OPEN) {
         const socket = self.socket;
         const _JSON = JSON;
-        const obj2 = { type: "user_message", content, nonce, attachment_ids, template_id: tmp, remix: tmp2, copy: tmp3, clarification_answers: tmp4, link_embeds: tmp5 };
+        const obj2 = { type: "user_message", content, nonce, attachment_ids, remix: tmp, copy: tmp2, clarification_answers: tmp3, link_embeds: tmp4 };
         socket.send(JSON.stringify(obj2));
       }
     }
@@ -351,20 +342,6 @@ class ConjureWebSocket {
         const socket = self.socket;
         const _JSON = JSON;
         const obj = { type: "set_overlay_background_blur", enabled };
-        socket.send(JSON.stringify(obj));
-      }
-    }
-    const error = new Error("WebSocket not open");
-    throw error;
-  }
-  sendPrepareTemplate(template_id) {
-    const self = this;
-    if (null != this.socket) {
-      const _WebSocket = WebSocket;
-      if (self.socket.readyState === WebSocket.OPEN) {
-        const socket = self.socket;
-        const _JSON = JSON;
-        const obj = { type: "prepare_template", template_id };
         socket.send(JSON.stringify(obj));
       }
     }

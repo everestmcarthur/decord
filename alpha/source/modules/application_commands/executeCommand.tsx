@@ -1,27 +1,27 @@
-// Module ID: 11246
-// Function ID: 11247
+// Module ID: 11249
+// Function ID: 11250
 // Name: executeCommand
-// Dependencies: [5, 6118, 11247, 2196, 5113, 5434, 8283, 1389, 8302, 1071, 5247, 8310, 572, 8273, 8308, 2123, 11248, 11250, 38, 11251, 5621, 7611, 8300, 9981, 5188, 1257, 10819, 8682, 6177, 6565, 8681, 11253, 7857, 11256, 6063, 6605, 6576, 6571, 1113, 11064, 2]
+// Dependencies: [5, 6117, 11250, 2196, 5115, 5432, 8287, 1389, 8306, 1071, 5249, 8314, 572, 8277, 8312, 2123, 11251, 11253, 38, 11254, 5620, 7611, 8304, 9987, 5190, 1257, 10826, 8686, 6176, 6564, 8685, 11256, 7861, 11259, 6062, 6605, 6576, 6570, 1113, 11067, 2]
 // Exports: default, retryCommandMessage
 
-// Module 11246 (executeCommand)
-import MessageConstants from "MessageConstants" /* 5247 */;
-import MessageQueue from "MessageQueue" /* 6565 */;
-import UploadUtils from "UploadUtils" /* 6571 */;
+// Module 11249 (executeCommand)
+import MessageConstants from "MessageConstants" /* 5249 */;
+import MessageQueue from "MessageQueue" /* 6564 */;
+import UploadUtils from "UploadUtils" /* 6570 */;
 import FileUtils from "FileUtils" /* 6576 */;
 import UploadLimits from "UploadLimits" /* 6605 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8682 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11253 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8686 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11256 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11247 */;
+import EmojiStore from "EmojiStore" /* 6117 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11250 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8287 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8302 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8306 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ let obj = function _executeCommand() {
           let obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {
@@ -142,7 +142,7 @@ let obj = function _executeCommand() {
               let closure_36;
               c15 = 1;
               c16 = 1;
-              return { value: "format", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === tmp4) {
@@ -707,7 +707,7 @@ let obj = function _executeCommand() {
               }
             }
             c16 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         }
       }
@@ -733,7 +733,7 @@ obj = function _retryCommandMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -773,7 +773,7 @@ obj = function _retryCommandMessage() {
             closure_4(obj5);
           }
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp12) {
           c6 = 3;
           throw tmp12;
@@ -808,12 +808,12 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce, attachments, maxSizeCallback, analytics_location: tmp2, sectionName: tmp3, source: tmp4 };
     nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      const obj2 = onMessageSuccess(10819);
+      const obj2 = onMessageSuccess(10826);
       nonce = obj2.createNonce();
     }
     const obj4 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: obj5 };
     ({ messageId: obj3.messageId, onCreate: obj3.onCreate, onSuccess: obj3.onSuccess, onFailure: obj3.onFailure } = interactionLifecycleOptions);
-    obj5 = { interactionType: onMessageSuccess(6177).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
+    obj5 = { interactionType: onMessageSuccess(6176).InteractionTypes.APPLICATION_COMMAND, applicationId, channelId: id };
     const addQueued = InteractionActionCreatorsAll.addQueued;
     const nonce2 = message.nonce;
     InteractionActionCreatorsAll;
@@ -851,9 +851,9 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
         });
       }
     }
-    const obj8 = { type: tmp11(6565).MessageDataType.COMMAND, message };
-    let enqueue = message(6565).enqueue;
-    message(6565);
+    const obj8 = { type: tmp11(6564).MessageDataType.COMMAND, message };
+    let enqueue = message(6564).enqueue;
+    message(6564);
     enqueue(obj8, (ok) => {
       let applicationId;
       let channelId;
@@ -897,7 +897,7 @@ obj = function _displayInteractionLifecycleInChat() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1071,7 +1071,7 @@ obj = function _getMaxAndTotalFileSize() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         while (true) {

@@ -1,14 +1,14 @@
-// Module ID: 13411
-// Function ID: 13412
+// Module ID: 13417
+// Function ID: 13418
 // Name: NotificationUtils
-// Dependencies: [5, 13398, 1071, 13405, 1258, 13399, 6595, 10930, 2]
+// Dependencies: [5, 13404, 1071, 13411, 1258, 13405, 6595, 10933, 2]
 
-// Module 13411 (NotificationUtils)
+// Module 13417 (NotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SoundUtils from "SoundUtils" /* 10930 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13398 */;
-import PushNotificationDefault from "PushNotification" /* 13399 */;
+import SoundUtils from "SoundUtils" /* 10933 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13404 */;
+import PushNotificationDefault from "PushNotification" /* 13405 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ let obj = {
             return obj;
           } else {
             c0 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp3) {
           c0 = 3;

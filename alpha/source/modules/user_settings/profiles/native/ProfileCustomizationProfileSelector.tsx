@@ -1,19 +1,19 @@
-// Module ID: 16576
-// Function ID: 16577
+// Module ID: 16586
+// Function ID: 16587
 // Name: ProfileCustomizationProfileSelector
-// Dependencies: [19, 17, 16577, 21, 5242, 575, 6947, 6856, 1113, 6707, 10561, 12938, 5687, 5671, 16578, 2125, 2]
+// Dependencies: [19, 17, 16587, 21, 5244, 575, 6947, 6856, 1113, 6707, 10568, 12943, 5686, 5670, 16588, 2125, 2]
 // Exports: default
 
-// Module 16576 (ProfileCustomizationProfileSelector)
+// Module 16586 (ProfileCustomizationProfileSelector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import react_nativeDefault from "react-native" /* 5687 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import react_nativeDefault from "react-native" /* 5686 */;
 import GuildIconDefault from "GuildIcon" /* 6707 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16577 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 16587 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let id;
@@ -85,12 +85,12 @@ export default function ProfileCustomizationProfileSelector(guild) {
     tmp8 = importDefault;
   } else {
     const obj4 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp3(10561).ClydeIcon;
+    const ClydeIcon = tmp3(10568).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj4);
     tmp8 = importDefault;
   }
   obj5 = { size: "sm", color: tmp8(575).colors.ICON_SUBTLE };
-  ChevronSmallDownIcon = tmp3(12938).ChevronSmallDownIcon;
+  ChevronSmallDownIcon = tmp3(12943).ChevronSmallDownIcon;
   const intl2 = tmp3(1113).intl;
   formatToPlainString = intl2.formatToPlainString;
   name1 = undefined;

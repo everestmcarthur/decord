@@ -1,16 +1,16 @@
-// Module ID: 20677
-// Function ID: 20678
+// Module ID: 20700
+// Function ID: 20701
 // Name: GuildSettingsModalIntegrationSectionTitle
-// Dependencies: [19, 21, 5242, 575, 5761, 5762, 2]
+// Dependencies: [19, 21, 5244, 575, 5760, 5761, 2]
 // Exports: default
 
-// Module 20677 (GuildSettingsModalIntegrationSectionTitle)
+// Module 20700 (GuildSettingsModalIntegrationSectionTitle)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Stack_Stack from "Stack/Stack" /* 5760 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,14 +1,14 @@
-// Module ID: 8751
-// Function ID: 8752
+// Module ID: 8755
+// Function ID: 8756
 // Name: useTooltip
-// Dependencies: [32, 5, 19, 21, 3, 1271, 7661, 8752, 1500, 8757, 2]
+// Dependencies: [32, 5, 19, 21, 3, 1271, 7661, 8756, 1500, 8761, 2]
 // Exports: useTooltip, useTooltipHelper
 
-// Module 8751 (useTooltip)
+// Module 8755 (useTooltip)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import AnimatedTooltip2 from "AnimatedTooltip" /* 8752 */;
+import AnimatedTooltip2 from "AnimatedTooltip" /* 8756 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -79,7 +79,7 @@ export function useTooltip(ref, memo) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -130,7 +130,7 @@ export function useTooltip(ref, memo) {
                   c4 = 0;
                 }
                 ref2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp18) {
               closure_3 = tmp18;
@@ -205,7 +205,7 @@ export function useTooltipHelper(ref, targetRef, callback) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -256,7 +256,7 @@ export function useTooltipHelper(ref, targetRef, callback) {
                   c4 = 0;
                 }
                 ref2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp18) {
               closure_3 = tmp18;

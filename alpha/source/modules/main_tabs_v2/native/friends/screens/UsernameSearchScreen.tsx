@@ -1,16 +1,16 @@
-// Module ID: 19691
-// Function ID: 19692
+// Module ID: 19716
+// Function ID: 19717
 // Name: UsernameSearchScreen
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 1258, 7352, 5745, 9100, 1381, 6702, 10613, 15301, 1113, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1258, 7352, 5744, 9104, 1381, 6702, 10620, 15310, 1113, 2]
 // Exports: default
 
-// Module 19691 (UsernameSearchScreen)
+// Module 19716 (UsernameSearchScreen)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -73,7 +73,7 @@ export default function UsernameSearchScreen(navigation) {
       }
     }
   }), items);
-  let obj = navigation(9100);
+  let obj = navigation(9104);
   const clientThemesOverride = obj.useClientThemesOverride();
   let obj2 = navigation(1381);
   let prop = null;
@@ -91,12 +91,12 @@ export default function UsernameSearchScreen(navigation) {
   items1 = [tmp.content, clientThemesOverride];
   items2 = [, ];
   tmp3Result = ref(6702);
-  items2[0] = closure_8(ref(10613), { absolute: true });
+  items2[0] = closure_8(ref(10620), { absolute: true });
   const obj5 = { alwaysBounceVertical: false, keyboardShouldPersistTaps: "handled", contentContainerStyle: items3, children: closure_8(tmp3Result2, obj7) };
   items3 = [tmp.container, prop, { paddingBottom: insets.bottom + tmp3(575).space.PX_16 }];
   obj7 = { style: tmp.inputContainer, autoFocusInput: false, headerText: intl.string(navigation(1113).t.YEOwDM), headerTextStyle: tmp.headerText, ref };
   ({ paddingBottom: insets.bottom + ref(575).space.PX_16 });
-  tmp3Result2 = ref(15301);
+  tmp3Result2 = ref(15310);
   intl = tmp7(1113).intl;
   items2[1] = closure_8(closure_4, obj5);
   return closure_8(closure_5, obj3);

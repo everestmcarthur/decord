@@ -1,16 +1,16 @@
-// Module ID: 9270
-// Function ID: 9271
+// Module ID: 9274
+// Function ID: 9275
 // Name: GuildScheduledEventHeaderUtils
-// Dependencies: [5872, 5097, 9141, 575, 9271, 1113, 8266, 9272, 2]
+// Dependencies: [5871, 5099, 9145, 575, 9275, 1113, 8270, 9276, 2]
 // Exports: getGuildScheduledEventHeaderProps
 
-// Module 9270 (GuildScheduledEventHeaderUtils)
+// Module 9274 (GuildScheduledEventHeaderUtils)
 import nativeDefault from "native" /* 575 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
-import ScheduleUtils from "ScheduleUtils" /* 9141 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9271 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9272 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import ScheduleUtils from "ScheduleUtils" /* 9145 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9275 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9276 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5871 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -52,7 +52,7 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     const intl4 = tmp(1113).intl;
     let stringResult = intl4.string(tmp(1113).t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = tmp8(8266);
+      tmp8Result = tmp8(8270);
     }
     let entity_type;
     if (event != null) {
@@ -66,11 +66,11 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     stringResult1 = stringResult;
     tmp8Result3 = tmp8Result;
   } else if (tmp7) {
-    tmp8Result3 = tmp8(9272);
+    tmp8Result3 = tmp8(9276);
     stringResult1 = startDateTimeString;
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else if (currentOrPastEvent) {
-    tmp8Result3 = tmp8(9272);
+    tmp8Result3 = tmp8(9276);
     const intl3 = tmp(1113).intl;
     stringResult1 = intl3.string(tmp(1113).t.WINqKV);
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;

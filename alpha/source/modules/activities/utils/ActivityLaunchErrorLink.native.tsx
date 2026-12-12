@@ -1,12 +1,12 @@
-// Module ID: 9914
-// Function ID: 9915
+// Module ID: 9920
+// Function ID: 9921
 // Name: ActivityLaunchErrorLink
-// Dependencies: [19, 21, 9915, 2]
+// Dependencies: [19, 21, 9921, 2]
 // Exports: default
 
-// Module 9914 (ActivityLaunchErrorLink)
+// Module 9920 (ActivityLaunchErrorLink)
 import Fragment from "Fragment" /* 21 */;
-import IntlLink from "IntlLink" /* 9915 */;
+import IntlLink from "IntlLink" /* 9921 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

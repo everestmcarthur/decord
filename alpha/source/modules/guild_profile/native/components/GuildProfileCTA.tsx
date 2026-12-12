@@ -1,23 +1,23 @@
-// Module ID: 14654
-// Function ID: 14655
+// Module ID: 14660
+// Function ID: 14661
 // Name: GuildProfileCTA
-// Dependencies: [19, 5860, 1071, 1081, 21, 12381, 10437, 5671, 9007, 7983, 12002, 14655, 5277, 6640, 6662, 6684, 9006, 6638, 5776, 1113, 2]
+// Dependencies: [19, 5859, 1071, 1081, 21, 12386, 10443, 5670, 9011, 7987, 12007, 14661, 5279, 6640, 6662, 6684, 9010, 6638, 5775, 1113, 2]
 // Exports: default
 
-// Module 14654 (GuildProfileCTA)
+// Module 14660 (GuildProfileCTA)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5277 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6638 */;
 import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6640 */;
 import GuildProfileTypes from "GuildProfileTypes" /* 6662 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9006 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
-import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12002 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9010 */;
+import transitionToGuild from "transitionToGuild" /* 9011 */;
+import handleNSFWGuildInvite from "handleNSFWGuildInvite" /* 12007 */;
 import react_mod from "react" /* 19 */;
-import InviteStore from "InviteStore" /* 5860 */;
+import InviteStore from "InviteStore" /* 5859 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
@@ -68,7 +68,7 @@ export default function GuildProfileCTA(profile) {
       const tmp3 = importDefault;
       if (!obj4.handleNSFWGuildInvite(InviteStore.getInvite(validInviteKey), obj)) {
         let obj2 = { inviteKey: validInviteKey, context: { location: "guild_profile" } };
-        const tmp3Result = tmp3(7983);
+        const tmp3Result = tmp3(7987);
         let result = tmp3Result.acceptInviteAndTransitionToInviteChannel(obj2);
       }
     }

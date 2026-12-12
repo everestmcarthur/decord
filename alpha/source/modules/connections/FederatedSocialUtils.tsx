@@ -1,10 +1,10 @@
-// Module ID: 7974
-// Function ID: 7975
+// Module ID: 7978
+// Function ID: 7979
 // Name: FederatedSocialUtils
 // Dependencies: [1071, 2]
 // Exports: getExampleHandle, validateHandle
 
-// Module 7974 (FederatedSocialUtils)
+// Module 7978 (FederatedSocialUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 14592
-// Function ID: 14593
+// Module ID: 14598
+// Function ID: 14599
 // Name: QuestContentImpressionTracker
-// Dependencies: [32, 19, 2124, 14593, 1071, 21, 7626, 5902, 504, 9869, 14594, 6113, 2]
+// Dependencies: [32, 19, 2124, 14599, 1071, 21, 7626, 5901, 504, 9875, 14600, 6112, 2]
 // Exports: BillableAdPlacementImpressionTrackerNative, QuestContentImpressionTrackerNative
 
-// Module 14592 (QuestContentImpressionTracker)
+// Module 14598 (QuestContentImpressionTracker)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14593 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14599 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;
@@ -29,8 +29,8 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
   let tmp3 = obj.useStateFromStores(items, () => state.getState()) === AppStates.ACTIVE;
   const tmp5 = visibilityRef;
   const ref = react.useRef(null);
-  let tmp6 = visibilityRef(5902)(tmp3);
-  const obj2 = adContentIds2(9869);
+  let tmp6 = visibilityRef(5901)(tmp3);
+  const obj2 = adContentIds2(9875);
   const adContentImpressionTrackerProps = obj2.useAdContentImpressionTrackerProps(skipRemountKey);
   const adContentIds = adContentImpressionTrackerProps.adContentIds;
   const obj3 = { adContentIds };
@@ -163,7 +163,7 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
     overrideVisibility = first;
   }
   const obj6 = { focused: tmp3, focusedChanged: tmp3 !== tmp6, reference: ref, isFocused: tmp3 };
-  const obj5 = { visible: overrideVisibility, visibleChanged: overrideVisibility !== tmp5(5902)(overrideVisibility) };
+  const obj5 = { visible: overrideVisibility, visibleChanged: overrideVisibility !== tmp5(5901)(overrideVisibility) };
   const merged1 = Object.assign(skipRemountKey);
   const merged2 = Object.assign(obj5);
   let tmp16;
@@ -171,12 +171,12 @@ function AdContentImpressionTrackerBaseNative(skipRemountKey) {
     tmp16 = key;
   }
   const obj7 = { key: tmp16, adContentIds };
-  const QuestContentImpressionTracker = tmp(14594).QuestContentImpressionTracker;
+  const QuestContentImpressionTracker = tmp(14600).QuestContentImpressionTracker;
   const tmp18 = "questOrQuests" in skipRemountKey;
   const merged3 = Object.assign(obj6);
   const tmp17 = createElement;
   if (tmp18) {
-    obj7.adCreativeType = tmp(6113).AdCreativeType.QUEST;
+    obj7.adCreativeType = tmp(6112).AdCreativeType.QUEST;
     tmp20 = obj7;
   } else {
     obj7.adCreativeType = skipRemountKey.adCreativeType;

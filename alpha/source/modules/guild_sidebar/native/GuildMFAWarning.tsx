@@ -1,23 +1,23 @@
-// Module ID: 18450
-// Function ID: 18451
+// Module ID: 18471
+// Function ID: 18472
 // Name: GuildMFAWarning
-// Dependencies: [5, 19, 1071, 21, 5242, 575, 5800, 2195, 2125, 5950, 6865, 5958, 18451, 5762, 1113, 1188, 2]
+// Dependencies: [5, 19, 1071, 21, 5244, 575, 5799, 2195, 2125, 5949, 6865, 5957, 18472, 5761, 1113, 1188, 2]
 // Exports: default, getScaledGuildMFAWarningHeight
 
-// Module 18450 (GuildMFAWarning)
+// Module 18471 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5799 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import Pressables from "Pressables" /* 6865 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18451 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18472 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ let obj = function _handlePress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _handlePress() {
           obj = closure_129_1(closure_129_2[9]);
           obj.openURL(articleURL.getArticleURL(closure_129_4.SETTING_UP_TWO_FACTOR));
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = 3;

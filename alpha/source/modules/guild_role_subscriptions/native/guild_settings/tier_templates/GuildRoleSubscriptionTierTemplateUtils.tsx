@@ -1,10 +1,10 @@
-// Module ID: 20938
-// Function ID: 20939
+// Module ID: 20961
+// Function ID: 20962
 // Name: GuildRoleSubscriptionTierTemplateUtils
 // Dependencies: [1092, 6802, 6822, 6820, 6810, 6809, 6817, 2]
 // Exports: getPrivateChannelIconComponent
 
-// Module 20938 (GuildRoleSubscriptionTierTemplateUtils)
+// Module 20961 (GuildRoleSubscriptionTierTemplateUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import TextLockIcon from "TextLockIcon" /* 6802 */;
 import ImageLockIcon from "ImageLockIcon" /* 6809 */;

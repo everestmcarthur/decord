@@ -1,13 +1,13 @@
-// Module ID: 11820
-// Function ID: 11821
+// Module ID: 11825
+// Function ID: 11826
 // Name: useShowChannelOptInNotice
-// Dependencies: [6100, 1071, 5098, 9093, 504, 7763, 2]
+// Dependencies: [6099, 1071, 5100, 9097, 504, 7763, 2]
 // Exports: default
 
-// Module 11820 (useShowChannelOptInNotice)
+// Module 11825 (useShowChannelOptInNotice)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

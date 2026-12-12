@@ -1,9 +1,9 @@
-// Module ID: 9553
-// Function ID: 9554
+// Module ID: 9557
+// Function ID: 9558
 // Name: VirtualCurrencyStore
 // Dependencies: [504, 572, 2]
 
-// Module 9553 (VirtualCurrencyStore)
+// Module 9557 (VirtualCurrencyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

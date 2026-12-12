@@ -1,18 +1,18 @@
-// Module ID: 13924
-// Function ID: 13925
+// Module ID: 13930
+// Function ID: 13931
 // Name: SocialLayerStorefrontGiftProductDetails
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 7672, 10551, 1416, 8863, 5958, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 7672, 10558, 1416, 8867, 5957, 5761, 2]
 // Exports: default
 
-// Module 13924 (SocialLayerStorefrontGiftProductDetails)
+// Module 13930 (SocialLayerStorefrontGiftProductDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8863 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 8867 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -22,7 +22,7 @@ let obj3;
 let obj4;
 let size;
 let tmp9;
-const FastImageDefault = tmp9(5958);
+const FastImageDefault = tmp9(5957);
 const View = react_native.View;
 const constants = Constants.PriceSetAssignmentPurchaseTypes;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -46,7 +46,7 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
   let tmp = closure_8();
   let obj = getOrFetchApplication(7672);
   getOrFetchApplication = obj.useGetOrFetchApplication(sku.applicationId);
-  const obj2 = getOrFetchApplication(10551);
+  const obj2 = getOrFetchApplication(10558);
   let obj3 = { sku, priceSetAssignmentPurchaseType: constants.GIFT };
   const userPrice = obj2.useFormattedSKUPrice(obj3).userPrice;
   const items = [getOrFetchApplication];
@@ -74,17 +74,17 @@ export default function SocialLayerStorefrontGiftProductDetails(sku) {
     }
     items2 = [tmp8Result, ];
     const obj8 = { variant: "body-sm/medium", color: "text-muted", children: getOrFetchApplication.name };
-    items2[1] = closure_6(getOrFetchApplication(5762).Text, obj8);
+    items2[1] = closure_6(getOrFetchApplication(5761).Text, obj8);
     tmp6Result = tmp6(tmp7, obj6);
   }
   items3 = [tmp6Result, ];
   const obj9 = { variant: "body-md/semibold", children: sku.name };
-  items3[1] = closure_6(getOrFetchApplication(5762).Text, obj9);
+  items3[1] = closure_6(getOrFetchApplication(5761).Text, obj9);
   items1[1] = closure_7(View, obj5);
   let tmp8Result2 = null != userPrice;
   if (tmp8Result2) {
     const obj10 = { variant: "body-md/semibold", children: userPrice };
-    tmp8Result2 = tmp8(tmp2(5762).Text, obj10);
+    tmp8Result2 = tmp8(tmp2(5761).Text, obj10);
   }
   items1[2] = tmp8Result2;
   return closure_7(View, obj4);

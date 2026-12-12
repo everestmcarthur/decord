@@ -1,18 +1,18 @@
-// Module ID: 13705
-// Function ID: 13706
+// Module ID: 13711
+// Function ID: 13712
 // Name: NewUserPermissionsOnboarding
-// Dependencies: [19, 17, 21, 5242, 6942, 575, 5762, 5776, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 6942, 575, 5761, 5775, 1113, 2]
 // Exports: default
 
-// Module 13705 (NewUserPermissionsOnboarding)
+// Module 13711 (NewUserPermissionsOnboarding)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import NavigatorConstants from "NavigatorConstants" /* 6942 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -112,13 +112,13 @@ export default function NewUserPermissionsOnboarding(arg0) {
   items5[1] = tmp12;
   const obj9 = { style: items5, children: React3(Button, obj10) };
   obj10 = { variant: "primary", size: "md", text: intl.string(intl3.t["2nYlT2"]), onPress: onAllow, loading, grow: true };
-  Button = tmp10(5776).Button;
+  Button = tmp10(5775).Button;
   intl = tmp10(1113).intl;
   items4[3] = React3(React2, obj9);
   if (showSkip) {
     const obj11 = { style: tmp.buttonWrapper, children: React3(Button2, obj12) };
     obj12 = { variant: "secondary", text: intl2.string(intl3.t["5Wxrcd"]), onPress: onDontAllow, grow: true };
-    Button2 = tmp10(5776).Button;
+    Button2 = tmp10(5775).Button;
     intl2 = tmp10(1113).intl;
     showSkip = tmp4(tmp5, obj11);
   }

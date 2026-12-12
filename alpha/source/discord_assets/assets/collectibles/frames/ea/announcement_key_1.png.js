@@ -1,8 +1,8 @@
-// Module ID: 19899
-// Function ID: 19900
+// Module ID: 19924
+// Function ID: 19925
 // Dependencies: [2]
 
-// Module 19899
+// Module 19924
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/collectibles/frames/ea/announcement_key_1.png.js");

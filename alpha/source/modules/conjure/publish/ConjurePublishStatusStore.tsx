@@ -1,14 +1,14 @@
-// Module ID: 7825
-// Function ID: 7826
+// Module ID: 7826
+// Function ID: 7827
 // Name: ConjurePublishStatusStore
-// Dependencies: [5425, 504, 558, 7826, 572, 2]
+// Dependencies: [5423, 504, 558, 7827, 572, 2]
 
-// Module 7825 (ConjurePublishStatusStore)
+// Module 7826 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7826 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7827 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();
@@ -17,8 +17,9 @@ const map1 = new Map();
 const map2 = new Map();
 const map3 = new Map();
 const map4 = new Map();
+const map5 = new Map();
 const set1 = new Set();
-let closure_10 = [];
+let closure_11 = [];
 const Store = get_initializedDefault.Store;
 class ConjurePublishStatusStore extends Store {
   initialize() {
@@ -49,6 +50,13 @@ class ConjurePublishStatusStore extends Store {
     return value;
   }
   getSafetyRecheck(projectId) {
+    let value = map5.get(projectId);
+    if (value == null) {
+      value = null;
+    }
+    return value;
+  }
+  getPublishAdds(projectId) {
     let value = map4.get(projectId);
     if (value == null) {
       value = null;
@@ -67,8 +75,9 @@ class ConjurePublishStatusStore extends Store {
   }
 }
 const prototype = ConjurePublishStatusStore.prototype;
-let closure_11 = [];
 let closure_12 = [];
+let closure_13 = [];
+let closure_14 = [];
 let obj = {
   LOGOUT: function handleLogout() {
     const obj = map;
@@ -78,8 +87,10 @@ let obj = {
           if (0 === map2.size) {
             if (0 === map3.size) {
               if (0 === map4.size) {
-                if (0 === set1.size) {
-                  return false;
+                if (0 === map5.size) {
+                  if (0 === set1.size) {
+                    return false;
+                  }
                 }
               }
             }
@@ -93,6 +104,7 @@ let obj = {
     map2.clear();
     map3.clear();
     map4.clear();
+    map5.clear();
     set1.clear();
   },
   CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess() {
@@ -147,11 +159,11 @@ let obj = {
     let surface;
     ({ projectId, publishState, surface, previewAppChannels, newAppChannels } = previewDevicePermissions);
     if (newAppChannels === undefined) {
-      newAppChannels = closure_12;
+      newAppChannels = closure_13;
     }
     previewDevicePermissions = previewDevicePermissions.previewDevicePermissions;
     if (previewDevicePermissions === undefined) {
-      previewDevicePermissions = closure_11;
+      previewDevicePermissions = closure_12;
     }
     let publishedRevision = previewDevicePermissions.publishedRevision;
     if (publishedRevision === undefined) {
@@ -177,16 +189,25 @@ let obj = {
     if (views === undefined) {
       views = null;
     }
+    let pendingChangesSummary = previewDevicePermissions.pendingChangesSummary;
+    if (pendingChangesSummary === undefined) {
+      pendingChangesSummary = closure_14;
+    }
+    let flag3 = previewDevicePermissions.pendingChangesSummaryLoading;
+    if (flag3 === undefined) {
+      flag3 = false;
+    }
     const deleteResult = !flag && map1.delete(projectId);
     const deleteResult1 = !flag && map2.delete(projectId);
+    const deleteResult2 = !flag && !set.has(projectId) && map4.delete(projectId);
     const value = map.get(projectId);
-    let deleteResult2 = flag;
+    let deleteResult3 = flag;
     const obj = map;
-    if (!deleteResult2) {
-      deleteResult2 = null != value && value.publishedRevision !== publishedRevision;
+    if (!deleteResult3) {
+      deleteResult3 = null != value && value.publishedRevision !== publishedRevision;
     }
-    if (deleteResult2) {
-      deleteResult2 = map3.delete(projectId);
+    if (deleteResult3) {
+      deleteResult3 = map3.delete(projectId);
     }
     if (null == patchNotesSent) {
       let patchNotesSent1;
@@ -194,7 +215,7 @@ let obj = {
         patchNotesSent1 = value.patchNotesSent;
       }
       if (patchNotesSent1 == null) {
-        patchNotesSent1 = closure_10;
+        patchNotesSent1 = closure_11;
       }
       patchNotesSent = patchNotesSent1;
     } else {
@@ -203,53 +224,69 @@ let obj = {
         patchNotesSent2 = value.patchNotesSent;
       }
       if (patchNotesSent2 == null) {
-        patchNotesSent2 = closure_10;
+        patchNotesSent2 = closure_11;
       }
       patchNotesSent2.length === patchNotesSent.length && patchNotesSent2.every((publishedRevision, index) => publishedRevision.publishedRevision === patchNotesSent[index].publishedRevision && publishedRevision.messageId === tmp[index].messageId);
     }
     if (!deleteResult) {
       if (!deleteResult1) {
         if (!deleteResult2) {
-          let publishState1;
-          if (value != null) {
-            publishState1 = value.publishState;
-          }
-          if (publishState1 === publishState) {
-            if (value.surface === surface) {
-              const obj2 = shallowEqual;
-              if (obj2.areArraysShallowEqual(value.previewAppChannels, previewAppChannels)) {
-                let newAppChannels2 = value.newAppChannels;
-                const areArraysShallowEqual = shallowEqual.areArraysShallowEqual;
-                shallowEqual;
-                if (newAppChannels2 == null) {
-                  newAppChannels2 = closure_12;
-                }
-                if (areArraysShallowEqual(newAppChannels2, newAppChannels)) {
-                  let previewDevicePermissions2 = value.previewDevicePermissions;
-                  const areArraysShallowEqual2 = shallowEqual.areArraysShallowEqual;
+          if (!deleteResult3) {
+            let publishState1;
+            if (value != null) {
+              publishState1 = value.publishState;
+            }
+            if (publishState1 === publishState) {
+              if (value.surface === surface) {
+                const obj2 = shallowEqual;
+                if (obj2.areArraysShallowEqual(value.previewAppChannels, previewAppChannels)) {
+                  let newAppChannels2 = value.newAppChannels;
+                  const areArraysShallowEqual = shallowEqual.areArraysShallowEqual;
                   shallowEqual;
-                  if (previewDevicePermissions2 == null) {
-                    previewDevicePermissions2 = closure_11;
+                  if (newAppChannels2 == null) {
+                    newAppChannels2 = closure_13;
                   }
-                  if (areArraysShallowEqual2(previewDevicePermissions2, previewDevicePermissions)) {
-                    if (value.publishedRevision === publishedRevision) {
-                      if (value.publishedAt === publishedAt) {
-                        if (value.publishing === flag) {
-                          if (value.patchNotesSent === patchNotesSent) {
-                            if (value.newUiUnpublished === newUiUnpublished) {
-                              let flag3 = value.safetyHold;
-                              if (flag3 == null) {
-                                flag3 = false;
-                              }
-                              if (flag3 === flag2) {
-                                let views1 = value.views;
-                                const sameConjureViewsStatus = conjureViewsStatus.sameConjureViewsStatus;
-                                conjureViewsStatus;
-                                if (views1 == null) {
-                                  views1 = null;
+                  if (areArraysShallowEqual(newAppChannels2, newAppChannels)) {
+                    let previewDevicePermissions2 = value.previewDevicePermissions;
+                    const areArraysShallowEqual2 = shallowEqual.areArraysShallowEqual;
+                    shallowEqual;
+                    if (previewDevicePermissions2 == null) {
+                      previewDevicePermissions2 = closure_12;
+                    }
+                    if (areArraysShallowEqual2(previewDevicePermissions2, previewDevicePermissions)) {
+                      if (value.publishedRevision === publishedRevision) {
+                        if (value.publishedAt === publishedAt) {
+                          if (value.publishing === flag) {
+                            if (value.patchNotesSent === patchNotesSent) {
+                              if (value.newUiUnpublished === newUiUnpublished) {
+                                let flag4 = value.safetyHold;
+                                if (flag4 == null) {
+                                  flag4 = false;
                                 }
-                                if (sameConjureViewsStatus(views1, views)) {
-                                  return false;
+                                if (flag4 === flag2) {
+                                  let views1 = value.views;
+                                  const sameConjureViewsStatus = conjureViewsStatus.sameConjureViewsStatus;
+                                  conjureViewsStatus;
+                                  if (views1 == null) {
+                                    views1 = null;
+                                  }
+                                  if (sameConjureViewsStatus(views1, views)) {
+                                    let pendingChangesSummary2 = value.pendingChangesSummary;
+                                    const areArraysShallowEqual3 = shallowEqual.areArraysShallowEqual;
+                                    shallowEqual;
+                                    if (pendingChangesSummary2 == null) {
+                                      pendingChangesSummary2 = closure_14;
+                                    }
+                                    if (areArraysShallowEqual3(pendingChangesSummary2, pendingChangesSummary)) {
+                                      let flag5 = value.pendingChangesSummaryLoading;
+                                      if (flag5 == null) {
+                                        flag5 = false;
+                                      }
+                                      if (flag5 === flag3) {
+                                        return false;
+                                      }
+                                    }
+                                  }
                                 }
                               }
                             }
@@ -265,12 +302,19 @@ let obj = {
         }
       }
     }
-    const result = obj.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, views });
+    const result = obj.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, views, pendingChangesSummary, pendingChangesSummaryLoading: flag3 });
   },
-  CONJURE_PROJECT_PUBLISH_START: function handleProjectPublishStart(projectId) {
-    projectId = projectId.projectId;
+  CONJURE_PROJECT_PUBLISH_START: function handleProjectPublishStart(arg0) {
+    let adds;
+    let projectId;
+    ({ projectId, adds } = arg0);
     set.add(projectId);
     map3.delete(projectId);
+    if (null == adds) {
+      map4.delete(projectId);
+    } else {
+      const result = map4.set(projectId, adds);
+    }
   },
   CONJURE_PROJECT_PUBLISH_SETTLE: function handleProjectPublishSettle(projectId) {
     projectId = projectId.projectId;
@@ -280,9 +324,16 @@ let obj = {
     if (value != null) {
       publishing = value.publishing;
     }
-    const deleteResult1 = true !== publishing && map2.delete(projectId);
+    let deleteResult2 = true !== publishing;
+    const deleteResult1 = deleteResult2 && map2.delete(projectId);
+    if (deleteResult2) {
+      deleteResult2 = map4.delete(projectId);
+    }
     if (!deleteResult) {
       deleteResult = deleteResult1;
+    }
+    if (!deleteResult) {
+      deleteResult = deleteResult2;
     }
     return deleteResult;
   },
@@ -318,9 +369,9 @@ let obj = {
     let recheck;
     ({ projectId, recheck } = arg0);
     if (null == recheck) {
-      return map4.delete(projectId);
+      return map5.delete(projectId);
     } else {
-      const result = map4.set(projectId, recheck);
+      const result = map5.set(projectId, recheck);
     }
   },
   CONJURE_PROJECT_PUBLISH_PROGRESS: function handleProjectPublishProgress(arg0) {
@@ -366,7 +417,7 @@ let obj = {
       const merged = Object.assign(value);
       let patchNotesSent = value.patchNotesSent;
       if (patchNotesSent == null) {
-        patchNotesSent = closure_10;
+        patchNotesSent = closure_11;
       }
       items = [];
       items[HermesBuiltin.arraySpread(items, patchNotesSent.filter((publishedRevision) => publishedRevision.publishedRevision !== publishedRevision.publishedRevision), 0)] = sent;
@@ -381,6 +432,7 @@ let obj = {
     map2.delete(projectId);
     map3.delete(projectId);
     map4.delete(projectId);
+    map5.delete(projectId);
     set1.delete(projectId);
   }
 };

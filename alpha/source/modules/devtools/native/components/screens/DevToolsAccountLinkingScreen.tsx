@@ -1,10 +1,10 @@
-// Module ID: 17898
-// Function ID: 17899
+// Module ID: 17917
+// Function ID: 17918
 // Name: DevToolsAccountLinkingScreen
-// Dependencies: [32, 19, 17, 2171, 7608, 5113, 5274, 21, 5242, 575, 504, 7674, 1634, 7672, 7669, 6947, 6856, 5762, 6969, 5776, 5958, 2]
+// Dependencies: [32, 19, 17, 2171, 7608, 5115, 5276, 21, 5244, 575, 504, 7674, 1634, 7672, 7669, 6947, 6856, 5761, 6969, 5775, 5957, 2]
 // Exports: default
 
-// Module 17898 (DevToolsAccountLinkingScreen)
+// Module 17917 (DevToolsAccountLinkingScreen)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -12,10 +12,10 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -29,7 +29,7 @@ let obj4;
 let size;
 let tmp2;
 let unpackModuleId;
-const FastImageDefault = tmp2(5958);
+const FastImageDefault = tmp2(5957);
 const useStartAuthorizeDefault = tmp2(7669);
 const useGetOrFetchApplicationsDefault = tmp2(7672);
 ({ ScrollView: hasOwnProperty, View: metroRequire } = react_native);
@@ -202,7 +202,7 @@ export default function DevToolsAccountLinkingScreen() {
   const TableRowGroup3 = tmp8(6947).TableRowGroup;
   const TableRow4 = tmp8(6856).TableRow;
   let str4 = "text-feedback-critical";
-  const Text = tmp8(5762).Text;
+  const Text = tmp8(5761).Text;
   if (debug.hasConnectionEntrypointUrl) {
     str4 = "text-feedback-positive";
   }
@@ -216,7 +216,7 @@ export default function DevToolsAccountLinkingScreen() {
   items8[0] = closure_11(TableRow4, obj12);
   const TableRow5 = tmp8(6856).TableRow;
   let str6 = "text-muted";
-  const Text2 = tmp8(5762).Text;
+  const Text2 = tmp8(5761).Text;
   if (hasAlreadyLinked) {
     str6 = "text-feedback-positive";
   }
@@ -239,9 +239,9 @@ export default function DevToolsAccountLinkingScreen() {
     variant: "primary",
     text: "Start Authorization"
   };
-  items9[0] = closure_11(value(5776).Button, obj17);
+  items9[0] = closure_11(value(5775).Button, obj17);
   const obj18 = { disabled: !tmp15, onPress: callback, variant: "critical-primary", text: "Deauthorize" };
-  items9[1] = closure_11(value(5776).Button, obj18);
+  items9[1] = closure_11(value(5775).Button, obj18);
   items6[3] = closure_12(closure_6, obj16);
   let prop;
   const tmp22 = closure_6;

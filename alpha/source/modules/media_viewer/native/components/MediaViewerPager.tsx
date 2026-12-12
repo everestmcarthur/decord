@@ -1,14 +1,14 @@
-// Module ID: 14796
-// Function ID: 14797
+// Module ID: 14804
+// Function ID: 14805
 // Name: MediaViewerPager
-// Dependencies: [32, 19, 21, 8915, 8914, 12075, 14790, 1659, 14788, 5827, 7023, 8910, 1381, 14792, 14797, 14798, 2]
+// Dependencies: [32, 19, 21, 8919, 8918, 12080, 14798, 1659, 14796, 5826, 7023, 8914, 1381, 14800, 14805, 14806, 2]
 
-// Module 14796 (MediaViewerPager)
+// Module 14804 (MediaViewerPager)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8910 */;
-import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14792 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8914 */;
+import MediaViewerItemPresenterDefault from "MediaViewerItemPresenter" /* 14800 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

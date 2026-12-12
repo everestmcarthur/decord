@@ -1,7 +1,7 @@
 // Module ID: 7669
 // Function ID: 7670
 // Name: useStartAuthorize
-// Dependencies: [5, 19, 7670, 1071, 7671, 7673, 5950, 1258, 7675, 2]
+// Dependencies: [5, 19, 7670, 1071, 7671, 7673, 5949, 1258, 7675, 2]
 // Exports: default
 
 // Module 7669 (useStartAuthorize)
@@ -70,7 +70,7 @@ export default function useStartAuthorize(getOfficialApplicationId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;

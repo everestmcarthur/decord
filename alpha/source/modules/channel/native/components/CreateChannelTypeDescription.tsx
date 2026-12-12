@@ -1,16 +1,16 @@
-// Module ID: 9215
-// Function ID: 9216
+// Module ID: 9219
+// Function ID: 9220
 // Name: CreateChannelTypeDescription
-// Dependencies: [19, 17, 9216, 1071, 21, 9217, 6663, 5762, 1113, 2]
+// Dependencies: [19, 17, 9220, 1071, 21, 9221, 6663, 5761, 1113, 2]
 // Exports: default
 
-// Module 9215 (CreateChannelTypeDescription)
+// Module 9219 (CreateChannelTypeDescription)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import GuildProfileStore from "GuildProfileStore" /* 9216 */;
-import useGuildProfile from "useGuildProfile" /* 9217 */;
+import GuildProfileStore from "GuildProfileStore" /* 9220 */;
+import useGuildProfile from "useGuildProfile" /* 9221 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -48,7 +48,7 @@ export default function CreateChannelTypeDescription(guildId) {
   let tmp9 = null;
   if (tmp6) {
     ({ variant: "body-sm/normal", color: "text-subtle", children: intl.string(intl2.t["2Ab4Id"]) });
-    const Text = tmp(5762).Text;
+    const Text = tmp(5761).Text;
     intl = tmp(1113).intl;
     tmp9 = <View>{null}</View>;
   }

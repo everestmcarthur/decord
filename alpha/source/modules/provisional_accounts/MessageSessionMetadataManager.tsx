@@ -1,9 +1,9 @@
-// Module ID: 20359
-// Function ID: 20360
+// Module ID: 20384
+// Function ID: 20385
 // Name: MessageSessionMetadataManager
 // Dependencies: [1071, 7619, 1258, 2]
 
-// Module 20359 (MessageSessionMetadataManager)
+// Module 20384 (MessageSessionMetadataManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;

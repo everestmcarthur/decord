@@ -1,9 +1,9 @@
-// Module ID: 15442
-// Function ID: 15443
+// Module ID: 15451
+// Function ID: 15452
 // Name: GuildActionSheetTypes
 // Dependencies: [2]
 
-// Module 15442 (GuildActionSheetTypes)
+// Module 15451 (GuildActionSheetTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_action_sheet/native/GuildActionSheetTypes.tsx");

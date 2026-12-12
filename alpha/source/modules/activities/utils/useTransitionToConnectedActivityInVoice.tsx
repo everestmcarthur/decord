@@ -1,16 +1,16 @@
-// Module ID: 20049
-// Function ID: 20050
+// Module ID: 20074
+// Function ID: 20075
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5091, 5145, 1071, 5163, 11822, 12280, 9917, 1108, 2]
+// Dependencies: [5, 19, 5093, 5147, 1071, 5165, 11827, 12285, 9923, 1108, 2]
 // Exports: default
 
-// Module 20049 (useTransitionToConnectedActivityInVoice)
+// Module 20074 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 
 let channelId, guild_id;
@@ -43,7 +43,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -62,7 +62,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                   guild_id = undefined;
                   c3 = 1;
                   c4 = 1;
-                  return { value: "format", done: null };
+                  return { value: "formatToPlainString", done: true };
                 }
               } else {
                 if (1 === c3) {
@@ -87,7 +87,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                       }
                     }
                     c4 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } else if (arg0 === 1) {
                   c4 = 3;

@@ -1,8 +1,8 @@
-// Module ID: 17059
-// Function ID: 17060
+// Module ID: 17071
+// Function ID: 17072
 // Dependencies: [2]
 
-// Module 17059
+// Module 17071
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ControllerSpotIllustration-2x.png.js");

@@ -1,13 +1,13 @@
-// Module ID: 12937
-// Function ID: 12938
+// Module ID: 12942
+// Function ID: 12943
 // Name: FinalizeTraitActionSheet
-// Dependencies: [21, 7708, 7651, 1113, 3599, 6945, 5671, 6541, 6948, 2]
+// Dependencies: [21, 7708, 7651, 1113, 3599, 6945, 5670, 6540, 6948, 2]
 // Exports: default
 
-// Module 12937 (FinalizeTraitActionSheet)
+// Module 12942 (FinalizeTraitActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -40,6 +40,6 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
   });
   const TableRadioGroup = onSelectOption(6945).TableRadioGroup;
   intl2 = onSelectOption(1113).intl;
-  prop = onSelectOption(6541).FINALIZE_MORE_OPTIONS;
+  prop = onSelectOption(6540).FINALIZE_MORE_OPTIONS;
   return <ActionSheet startExpanded header={null}>{null}</ActionSheet>;
 };

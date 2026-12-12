@@ -1,27 +1,27 @@
-// Module ID: 17128
-// Function ID: 17129
+// Module ID: 17140
+// Function ID: 17141
 // Name: QuestHomeEmptyStateImage
-// Dependencies: [19, 21, 17129, 17130, 5958, 6956, 2]
+// Dependencies: [19, 21, 17141, 17142, 5957, 6956, 2]
 // Exports: QuestHomeEmptyStateImage
 
-// Module 17128 (QuestHomeEmptyStateImage)
+// Module 17140 (QuestHomeEmptyStateImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import react_native from "react-native" /* 6956 */;
-import _modDef17129 from "module_17129" /* 17129 */;
-import _modDef17130 from "module_17130" /* 17130 */;
+import _modDef17141 from "module_17141" /* 17141 */;
+import _modDef17142 from "module_17142" /* 17142 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17129 };
+let obj2 = { uri: _modDef17141 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef17129 };
-({ uri: _modDef17129 });
-obj[3] = { uri: _modDef17130 };
+obj[2] = { uri: _modDef17141 };
+({ uri: _modDef17141 });
+obj[3] = { uri: _modDef17142 };
 let closure_5 = { width: 375, height: 229 };
-({ uri: _modDef17130 });
+({ uri: _modDef17142 });
 const result = size.fileFinishedImporting("modules/quests/native/QuestHomeEmptyStateImage.tsx");
 
 export function QuestHomeEmptyStateImage(arg0) {

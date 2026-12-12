@@ -1,7 +1,7 @@
 // Module ID: 502
 // Function ID: 503
 // Name: AuthenticationStore
-// Dependencies: [503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1258, 16130, 572, 16131, 7328, 5916, 1256, 16132, 1244, 13408, 504, 11890, 2125, 16133, 9823, 2123, 2]
+// Dependencies: [503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1258, 16140, 572, 16141, 7328, 5915, 1256, 16142, 1244, 13414, 504, 11895, 2125, 16143, 9828, 2123, 2]
 
 // Module 502 (AuthenticationStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -15,13 +15,13 @@ import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import Server from "Server" /* 2123 */;
-import APIErrorDefault from "APIError" /* 5916 */;
+import APIErrorDefault from "APIError" /* 5915 */;
 import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7328 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9823 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13408 */;
-import fetchExperiments2 from "fetchExperiments" /* 16130 */;
-import awaitExperiments from "awaitExperiments" /* 16131 */;
-import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 16132 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9828 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13414 */;
+import fetchExperiments2 from "fetchExperiments" /* 16140 */;
+import awaitExperiments from "awaitExperiments" /* 16141 */;
+import TrackingConsentUtilsDefault from "TrackingConsentUtils" /* 16142 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import Constants from "Constants" /* 1071 */;
@@ -39,7 +39,7 @@ let c10;
 let closure_12;
 let metroImportAll;
 let unpackModuleId;
-const f81392 = (body) => {
+const f81517 = (body) => {
   let assignments;
   let guild_experiments;
   body = body.body;
@@ -65,12 +65,12 @@ const f81392 = (body) => {
   const obj6 = awaitExperiments;
   obj6.onExperimentsLoaded();
 };
-const f81393 = () => {
+const f81518 = () => {
   c34 = null;
   const obj = Dispatcher;
   obj.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
 };
-const f81394 = () => {
+const f81519 = () => {
   const obj = router_utils;
   obj.transitionTo(constants.REGISTER);
 };
@@ -133,7 +133,7 @@ function fetchFingerprint(arg0) {
           fetchExperiments2;
           tmpResult4 = router_utils;
           const experiments = fetchExperiments(obj3);
-          nextPromise = experiments.then(f81392, f81393);
+          nextPromise = experiments.then(f81517, f81518);
           closure_34 = nextPromise;
         }
         return nextPromise;
@@ -475,7 +475,7 @@ let obj = {
         c27 = true;
         handleLogout();
         const obj4 = Dispatcher;
-        obj4.wait(f81394);
+        obj4.wait(f81519);
       } else {
         const obj3 = { user_id: Storage2.get(user_id_cache) };
         const track = AnalyticsUtilsDefault.track;
@@ -784,7 +784,7 @@ let obj = {
     const fetchExperiments = tmp5.fetchExperiments;
     obj5 = router_utils;
     const experiments = fetchExperiments(obj3);
-    closure_34 = experiments.then(f81392, f81393);
+    closure_34 = experiments.then(f81517, f81518);
   },
   CURRENT_USER_UPDATE: function handleUserUpdate(user) {
     user = user.user;
@@ -799,7 +799,7 @@ let obj = {
     c27 = true;
     handleLogout();
     const obj = Dispatcher;
-    obj.wait(f81394);
+    obj.wait(f81519);
   },
   CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
     c35 = null;

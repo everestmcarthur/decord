@@ -1,12 +1,12 @@
-// Module ID: 17730
-// Function ID: 17731
+// Module ID: 17749
+// Function ID: 17750
 // Name: CacheActionsStorageDiagnostics
-// Dependencies: [5, 32, 19, 21, 5953, 5975, 17728, 1113, 5761, 5762, 5776, 2]
+// Dependencies: [5, 32, 19, 21, 5952, 5974, 17747, 1113, 5760, 5761, 5775, 2]
 // Exports: default
 
-// Module 17730 (CacheActionsStorageDiagnostics)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+// Module 17749 (CacheActionsStorageDiagnostics)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5974 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -49,7 +49,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -124,7 +124,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
             closure_129_0(false);
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp41) {
           ref = tmp41;
           if (0 === c3) {
@@ -144,9 +144,9 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
   [tmp2, c1] = tmp;
   dependencyMap = react.useRef(false);
   obj = { children: items };
-  const Stack = onBusyChange(5761).Stack;
+  const Stack = onBusyChange(5760).Stack;
   let obj2 = { variant: "body-sm/normal", color: "text-subtle", children: intl.string(onBusyChange(1113).t.Fzi4HX) };
-  const Text = onBusyChange(5762).Text;
+  const Text = onBusyChange(5761).Text;
   intl = onBusyChange(1113).intl;
   items = [closure_6(Text, obj2), ];
   let obj3 = {
@@ -158,7 +158,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
       return obj(...arguments);
     }
   };
-  const Button = onBusyChange(5776).Button;
+  const Button = onBusyChange(5775).Button;
   intl2 = onBusyChange(1113).intl;
   items[1] = closure_6(Button, obj3);
   return closure_7(Stack, obj);

@@ -1,28 +1,28 @@
-// Module ID: 12513
-// Function ID: 12514
+// Module ID: 12518
+// Function ID: 12519
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5156, 1071, 21, 1113, 5242, 575, 7352, 11505, 5771, 1258, 12514, 5953, 5857, 5762, 6945, 6948, 7454, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5158, 1071, 21, 1113, 5244, 575, 7352, 11514, 5770, 1258, 12519, 5952, 5856, 5761, 6945, 6948, 7454, 5775, 2]
 
-// Module 12513 (GuildDisableCommunication)
+// Module 12518 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useMountEffectDefault from "useMountEffect" /* 5771 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useMountEffectDefault from "useMountEffect" /* 5770 */;
+import components_Button_Button from "components/Button/Button" /* 5775 */;
 import TableRadioGroup2 from "TableRadioGroup" /* 6945 */;
 import TableRadioRow2 from "TableRadioRow" /* 6948 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
 import TextArea2 from "TextArea" /* 7454 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11505 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11514 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5156 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5158 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -179,7 +179,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
             open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
             closure_129_2();
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c3 = 3;

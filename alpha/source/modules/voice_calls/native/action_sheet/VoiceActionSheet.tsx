@@ -1,21 +1,21 @@
-// Module ID: 9125
-// Function ID: 9126
+// Module ID: 9129
+// Function ID: 9130
 // Name: VoiceActionSheet
-// Dependencies: [19, 17, 5452, 21, 5242, 7666, 7693, 504, 5417, 9124, 9126, 9127, 7708, 9134, 9137, 14675, 5748, 14678, 2]
+// Dependencies: [19, 17, 5450, 21, 5244, 7666, 7693, 504, 5415, 9128, 9130, 9131, 7708, 9138, 9141, 14681, 5747, 14684, 2]
 // Exports: default
 
-// Module 9125 (VoiceActionSheet)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+// Module 9129 (VoiceActionSheet)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9124 */;
-import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9126 */;
-import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9127 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9128 */;
+import VoiceActionSheetManagerDefault from "VoiceActionSheetManager" /* 9130 */;
+import NUFChannelsManagerDefault from "NUFChannelsManager" /* 9131 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5452 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -24,11 +24,11 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const VisualEffectViewDefault = tmp2(5748);
-const NUFVoiceChannelsTemplateDefault = tmp2(9134);
-const GuildEventVoiceBannerDefault = tmp2(9137);
-const VoiceEmptyStateDefault = tmp2(14675);
-const VoiceMemberListDefault = tmp2(14678);
+const VisualEffectViewDefault = tmp2(5747);
+const NUFVoiceChannelsTemplateDefault = tmp2(9138);
+const GuildEventVoiceBannerDefault = tmp2(9141);
+const VoiceEmptyStateDefault = tmp2(14681);
+const VoiceMemberListDefault = tmp2(14684);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let createStyles = createStyles_mod;

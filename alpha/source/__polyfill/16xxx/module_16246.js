@@ -1,16 +1,11 @@
 // Module ID: 16246
 // Function ID: 16247
-// Dependencies: [16242]
+// Dependencies: [16247, 16312]
 
 // Module 16246
-import _mod16242 from "module_16242" /* 16242 */;
+import _mod16312 from "module_16312" /* 16312 */;
+import module_16247 from "module_16247" /* 16247 */;
 
-
-export default !_mod16242(() => {
-  const fn = () => {
-
-  };
-  const bindResult = fn.bind();
-  const hasOwnPropertyResult = typeof bindResult !== "function" || bindResult.hasOwnProperty("prototype");
-  return hasOwnPropertyResult;
-});
+const obj = { target: "Object", stat: true, arity: 2, forced: Object.assign !== _mod16312 };
+const obj2 = { assign: _mod16312 };
+module_16247(obj, obj2);

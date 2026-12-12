@@ -1,13 +1,13 @@
-// Module ID: 15138
-// Function ID: 15139
+// Module ID: 15146
+// Function ID: 15147
 // Name: openConjureProjectLinkSheet
-// Dependencies: [5274, 5809, 15139, 2]
+// Dependencies: [5276, 5808, 15147, 2]
 // Exports: default
 
-// Module 15138 (openConjureProjectLinkSheet)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 15139 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+// Module 15146 (openConjureProjectLinkSheet)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import openConjureAppProfileSheetDefault from "openConjureAppProfileSheet" /* 15147 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/openConjureProjectLinkSheet.tsx");

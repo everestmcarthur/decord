@@ -1,9 +1,16 @@
 // Module ID: 16027
 // Function ID: 16028
-// Dependencies: [16025]
+// Dependencies: [16020]
 
 // Module 16027
-import _mod16025 from "module_16025" /* 16025 */;
+import _mod16020 from "module_16020" /* 16020 */;
 
 
-export default (arg0, arg1) => _mod16025(arg0, arg1, true);
+export default (arg0, arg1) => {
+  const tmp = _mod16020(arg0, arg1);
+  let version = null;
+  if (tmp) {
+    version = tmp.version;
+  }
+  return version;
+};

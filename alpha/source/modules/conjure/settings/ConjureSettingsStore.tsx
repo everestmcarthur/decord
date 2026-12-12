@@ -1,9 +1,9 @@
-// Module ID: 7871
-// Function ID: 7872
+// Module ID: 7875
+// Function ID: 7876
 // Name: ConjureSettingsStore
 // Dependencies: [504, 572, 2]
 
-// Module 7871 (ConjureSettingsStore)
+// Module 7875 (ConjureSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

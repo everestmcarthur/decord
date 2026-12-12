@@ -1,13 +1,13 @@
-// Module ID: 13549
-// Function ID: 13550
+// Module ID: 13555
+// Function ID: 13556
 // Name: GuildBoostPurchasingUtils
-// Dependencies: [5, 2185, 1071, 1391, 5670, 1113, 1258, 5993, 10348, 10141, 8615, 10337, 2180, 2]
+// Dependencies: [5, 2185, 1071, 1391, 5669, 1113, 1258, 5992, 10354, 10147, 8619, 10343, 2180, 2]
 // Exports: launchGuildBoostFlowOrAlert
 
-// Module 13549 (GuildBoostPurchasingUtils)
+// Module 13555 (GuildBoostPurchasingUtils)
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5669 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Constants from "Constants" /* 1071 */;
@@ -57,7 +57,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -89,7 +89,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
               allowYearlyBundles = undefined;
               onPaymentDismiss = 1;
               c6 = 1;
-              return { value: "format", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === onPaymentDismiss) {
@@ -143,7 +143,7 @@ let obj = function _launchGuildBoostFlowOrAlert() {
                   closure_131_11(intl.string(closure_131_0(closure_131_2[5]).t.npfhh0), analyticsLocation);
                 }
                 c6 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               } else {
                 let obj2 = closure_131_0(closure_131_2[7]);
                 onPaymentDismiss = 2;

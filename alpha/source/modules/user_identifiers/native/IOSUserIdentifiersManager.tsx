@@ -1,9 +1,9 @@
-// Module ID: 20373
-// Function ID: 20374
+// Module ID: 20398
+// Function ID: 20399
 // Name: IOSUserIdentifiersManager
-// Dependencies: [5, 17, 1389, 1071, 7619, 1381, 20374, 1287, 1244, 1258, 2]
+// Dependencies: [5, 17, 1389, 1071, 7619, 1381, 20399, 1287, 1244, 1258, 2]
 
-// Module 20373 (IOSUserIdentifiersManager)
+// Module 20398 (IOSUserIdentifiersManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
@@ -45,7 +45,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -89,7 +89,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
             return obj;
           }
           _self = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           _self = 3;
           throw tmp8;
@@ -171,7 +171,7 @@ class IOSUserIdentifiersManager extends AutomaticLifecycleManager {
         c3 = 0;
         closure_129_0.trackSync("synced", null, verified);
       }
-      await "IconComponent";
+      await "JSON";
       let closure_3 = tmp38;
       closure_129_0.trackSync(getNativeReason(closure_3), closure_3);
     })();

@@ -1,13 +1,13 @@
-// Module ID: 9212
-// Function ID: 9213
+// Module ID: 9216
+// Function ID: 9217
 // Name: AppChannelApplicationActionSheet
-// Dependencies: [19, 21, 9209, 5671, 7708, 7651, 1113, 6945, 6948, 9213, 9211, 2]
+// Dependencies: [19, 21, 9213, 5670, 7708, 7651, 1113, 6945, 6948, 9217, 9215, 2]
 // Exports: default
 
-// Module 9212 (AppChannelApplicationActionSheet)
+// Module 9216 (AppChannelApplicationActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9213 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9217 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ export default function AppChannelApplicationActionSheet(arg0) {
   let selectedApplicationId;
   ({ selectedApplicationId, onChange } = arg0);
   ({ guildId, channelId } = arg0);
-  let obj = onChange(9209);
+  let obj = onChange(9213);
   const options = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId).options;
   const items = [onChange];
   const callback = react.useCallback((arg0) => {

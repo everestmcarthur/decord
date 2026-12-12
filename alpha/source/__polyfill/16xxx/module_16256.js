@@ -1,18 +1,16 @@
 // Module ID: 16256
 // Function ID: 16257
-// Dependencies: [16257]
+// Dependencies: [16252]
 
 // Module 16256
-import prop_mod from "module_16257" /* 16257 */;
+import _mod16252 from "module_16252" /* 16252 */;
 
-let prop = prop_mod;
-if (prop) {
-  const _Symbol = Symbol;
-  prop = !Symbol.sham;
-}
-if (prop) {
-  const _Symbol2 = Symbol;
-  prop = typeof Symbol.iterator === "symbol";
-}
 
-export default prop;
+export default !_mod16252(() => {
+  const fn = () => {
+
+  };
+  const bindResult = fn.bind();
+  const hasOwnPropertyResult = typeof bindResult !== "function" || bindResult.hasOwnProperty("prototype");
+  return hasOwnPropertyResult;
+});

@@ -1,29 +1,29 @@
-// Module ID: 20738
-// Function ID: 20739
+// Module ID: 20761
+// Function ID: 20762
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 7691, 21, 5242, 575, 6050, 11949, 1188, 1416, 5249, 6856, 1113, 6865, 6940, 7711, 20739, 1381, 5762, 7477, 6947, 2]
+// Dependencies: [32, 19, 17, 1071, 7691, 21, 5244, 575, 6049, 11954, 1188, 1416, 5251, 6856, 1113, 6865, 6940, 7711, 20762, 1381, 5761, 7477, 6947, 2]
 // Exports: default
 
-// Module 20738 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20761 (GuildSettingsRoleEditConnectionConfiguration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useThemeDefault from "useTheme" /* 6050 */;
+import shared from "shared" /* 5251 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useThemeDefault from "useTheme" /* 6049 */;
 import XSmallIcon from "XSmallIcon" /* 6940 */;
 import TableRowGroup3 from "TableRowGroup" /* 6947 */;
 import PlatformsDefault from "Platforms" /* 7477 */;
-import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 11949 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20739 */;
+import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 11954 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7691 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, map;
@@ -244,7 +244,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   let tmp2 = metadataField;
   let tmp3 = dependencyMap;
-  let obj = metadataField(20739);
+  let obj = metadataField(20762);
   const realizedOperatorForResult = obj.realizedOperatorFor(operator);
   c7 = realizedOperatorForResult;
   value = undefined;
@@ -253,7 +253,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  const tmp2Result = tmp2(20739);
+  const tmp2Result = tmp2(20762);
   const str = tmp2Result.displayedValueFor(value, realizedOperatorForResult);
   str1 = str.toString();
   [value, tmp10] = react.useState(str1);
@@ -320,7 +320,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     items[1] = numericalInputDisabled;
     items1 = [onInputValueChange(closure_5, obj5, "_numericalInputContainer"), ];
     const obj7 = { variant: "body-md/semibold", style: tmp.appNumericalInputText, children: fieldText };
-    items1[1] = onInputValueChange(tmp2(5762).Text, obj7);
+    items1[1] = onInputValueChange(tmp2(5761).Text, obj7);
     tmp19Result = tmp19(tmp20, obj4);
   }
   const obj8 = {

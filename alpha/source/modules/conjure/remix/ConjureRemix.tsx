@@ -1,17 +1,17 @@
-// Module ID: 10817
-// Function ID: 10818
+// Module ID: 10824
+// Function ID: 10825
 // Name: ConjureRemix
-// Dependencies: [5, 5113, 7858, 5426, 7736, 572, 1113, 4381, 10818, 7822, 10819, 7813, 7820, 2]
+// Dependencies: [5, 5115, 7862, 5424, 7736, 572, 1113, 4381, 10825, 7823, 10826, 7813, 7821, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 10817 (ConjureRemix)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+// Module 10824 (ConjureRemix)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7820 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7822 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7821 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7823 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7862 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -157,7 +157,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     tmp4 = tmp7;
   }
   closure_12 = tmp4;
-  const tmpResult3 = tmp(10819);
+  const tmpResult3 = tmp(10826);
   nonce = tmpResult3.createNonce();
   let result = map.set(nonce, (projectId, ws_ticket) => {
     map.delete(nonce);
@@ -304,7 +304,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;
@@ -331,7 +331,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
               value = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "format", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

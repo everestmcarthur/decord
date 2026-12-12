@@ -1,18 +1,18 @@
-// Module ID: 8416
-// Function ID: 8417
+// Module ID: 8420
+// Function ID: 8421
 // Name: GuildAutomodMessageStore
-// Dependencies: [5091, 6168, 1071, 6565, 8417, 6170, 8418, 11, 504, 572, 2]
+// Dependencies: [5093, 6167, 1071, 6564, 8421, 6169, 8422, 11, 504, 572, 2]
 
-// Module 8416 (GuildAutomodMessageStore)
+// Module 8420 (GuildAutomodMessageStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import MessageQueue from "MessageQueue" /* 6565 */;
-import AutomodErrorUtils from "AutomodErrorUtils" /* 8417 */;
-import AutomodMessageUtils from "AutomodMessageUtils" /* 8418 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6169 */;
+import MessageQueue from "MessageQueue" /* 6564 */;
+import AutomodErrorUtils from "AutomodErrorUtils" /* 8421 */;
+import AutomodMessageUtils from "AutomodMessageUtils" /* 8422 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import MessageStore from "MessageStore" /* 6167 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -149,7 +149,7 @@ let obj = {
       let result = obj2.isAutomodMessageRecord(messageRecord);
       const tmp = require;
       if (result) {
-        const tmpResult = tmp(8418);
+        const tmpResult = tmp(8422);
         let flag = tmpResult.isAutomodNotification(messageRecord);
         if (flag) {
           lastIncidentAlertMessage[guildId] = messageRecord.id;
@@ -166,7 +166,7 @@ let obj = {
     message = message.message;
     let flag = null != message;
     if (flag) {
-      const obj = { id: message.id, messageData: "format", isBlockedEdit: null, errorMessage: tmp };
+      const obj = { id: message.id, messageData: "formatToPlainString", isBlockedEdit: null, errorMessage: tmp };
       automodFailedMessages[message.id] = obj;
       closure_9 = closure_9 + 1;
       flag = true;

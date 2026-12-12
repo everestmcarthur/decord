@@ -1,19 +1,19 @@
-// Module ID: 20685
-// Function ID: 20686
+// Module ID: 20708
+// Function ID: 20709
 // Name: AddCommandPermissionsSheet
-// Dependencies: [19, 17, 5113, 21, 5242, 575, 20680, 6855, 8310, 504, 7352, 20686, 7652, 7651, 5776, 1113, 5671, 7420, 5762, 7626, 8309, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 20703, 6855, 8314, 504, 7352, 20709, 7652, 7651, 5775, 1113, 5670, 7420, 5761, 7626, 8313, 2]
 // Exports: default
 
-// Module 20685 (AddCommandPermissionsSheet)
+// Module 20708 (AddCommandPermissionsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20680 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
+import useCommandPermissionEntryDisplay from "useCommandPermissionEntryDisplay" /* 20703 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -142,7 +142,7 @@ export default function AddCommandPermissionsSheet(guildId) {
   const items1 = [guildId];
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId), items1);
   const insets = stateFromStores(7352)({ isKeyboardAwareOnAndroid: false }).insets;
-  const tmp6 = stateFromStores(20686)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
+  const tmp6 = stateFromStores(20709)({ editPermissions, guildId, hasMemberSearch, overwrittenKeys, search, selectedPermissionCount });
   ({ filteredResults, onSelect: c2, isSelected } = tmp6);
   ({ submit: c4, maximumPermissionsSelected } = tmp6);
   const tmp5 = stateFromStores;
@@ -164,7 +164,7 @@ export default function AddCommandPermissionsSheet(guildId) {
           obj.hideActionSheet();
         }
     };
-    Button = tmp2(5776).Button;
+    Button = tmp2(5775).Button;
     intl2 = tmp2(1113).intl;
     str = "primary";
     if (0 === tmp8) {
@@ -178,7 +178,7 @@ export default function AddCommandPermissionsSheet(guildId) {
     let tmp12Result = null;
     if (maximumPermissionsSelected) {
       const obj8 = { variant: "body-sm/medium", color: "text-muted", children: intl.string(tmp2(1113).t["XTwtW/"]) };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       intl = tmp2(1113).intl;
       tmp12Result = tmp12(Text, obj8);
     }

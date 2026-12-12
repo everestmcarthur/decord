@@ -1,13 +1,13 @@
-// Module ID: 16844
-// Function ID: 16845
+// Module ID: 16854
+// Function ID: 16855
 // Name: IgnoredUserRow
-// Dependencies: [5, 19, 1389, 21, 8015, 7666, 1113, 5813, 6856, 1188, 16841, 5776, 504, 7857, 2]
+// Dependencies: [5, 19, 1389, 21, 8019, 7666, 1113, 5812, 6856, 1188, 16851, 5775, 504, 7861, 2]
 // Exports: default
 
-// Module 16844 (IgnoredUserRow)
+// Module 16854 (IgnoredUserRow)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8015 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8019 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -47,7 +47,7 @@ function IgnoredUserRow(userRecord) {
       obj.unignoreUser(id, "ignored-users-list-mobile");
     }
   });
-  const Button = tmp2(5776).Button;
+  const Button = tmp2(5775).Button;
   intl2 = tmp2(1113).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }
@@ -77,7 +77,7 @@ export default function ConnectedIgnoredUserRow(userId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -102,7 +102,7 @@ export default function ConnectedIgnoredUserRow(userId) {
             } else if (1 === tmp3) {
               c2 = 0;
               c0 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             } else if (arg0 === 1) {
               c0 = 3;
               throw value;
@@ -114,7 +114,7 @@ export default function ConnectedIgnoredUserRow(userId) {
             } else {
               c2 = 0;
               c0 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp7) {
             if (0 === c2) {

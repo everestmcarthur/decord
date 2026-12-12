@@ -1,10 +1,10 @@
-// Module ID: 5831
-// Function ID: 5832
+// Module ID: 5830
+// Function ID: 5831
 // Name: ZustandStore
-// Dependencies: [1260, 5832, 1265, 2]
+// Dependencies: [1260, 5831, 1265, 2]
 // Exports: createZustandStore
 
-// Module 5831 (ZustandStore)
+// Module 5830 (ZustandStore)
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

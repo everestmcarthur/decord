@@ -1,36 +1,36 @@
-// Module ID: 18835
-// Function ID: 18836
+// Module ID: 18856
+// Function ID: 18857
 // Name: Notifications
-// Dependencies: [19, 17, 10433, 5088, 21, 5242, 575, 5418, 7325, 18836, 7624, 6865, 1113, 16574, 5762, 18837, 11587, 18838, 11981, 7666, 7693, 9753, 6890, 7660, 18842, 18843, 13822, 12217, 5413, 1634, 18270, 10613, 5302, 2]
+// Dependencies: [19, 17, 10439, 5090, 21, 5244, 575, 5416, 7325, 18857, 7624, 6865, 1113, 16584, 5761, 18858, 11592, 18859, 11986, 7666, 7693, 9758, 6890, 7660, 18863, 18864, 13828, 12222, 5411, 1634, 18289, 10620, 5304, 2]
 // Exports: ThemedNotificationsModal
 
-// Module 18835 (Notifications)
+// Module 18856 (Notifications)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import native from "native" /* 5302 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5413 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import native from "native" /* 5304 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6890 */;
 import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
 import LayerScope2 from "LayerScope" /* 7660 */;
 import useAnalyticsLocations from "useAnalyticsLocations" /* 7666 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import MainTabsConstants from "MainTabsConstants" /* 10433 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10613 */;
-import useAppFrameDefault from "useAppFrame" /* 11981 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12217 */;
-import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13822 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18270 */;
-import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18836 */;
-import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18837 */;
-import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18838 */;
-import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18842 */;
-import NotificationCenterForYou from "NotificationCenterForYou" /* 18843 */;
+import MainTabsConstants from "MainTabsConstants" /* 10439 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10620 */;
+import useAppFrameDefault from "useAppFrame" /* 11986 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12222 */;
+import VoicePanelDockScrimDefault from "VoicePanelDockScrim" /* 13828 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18289 */;
+import useForLaterCoachmarkDefault from "useForLaterCoachmark" /* 18857 */;
+import ForLaterOpenActionButtonDefault from "ForLaterOpenActionButton" /* 18858 */;
+import NotificationCenterActionButtonDefault from "NotificationCenterActionButton" /* 18859 */;
+import NotificationCenterPermissionNudgeDefault from "NotificationCenterPermissionNudge" /* 18863 */;
+import NotificationCenterForYou from "NotificationCenterForYou" /* 18864 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -207,7 +207,7 @@ let closure_11 = react.memo(function HeaderInner(nestedInLaunchPad) {
     intl = tmp11(1113).intl;
     items1 = [closure_7(PressableOpacity, obj3), , ];
     const obj4 = { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", style: tmp.headerText, maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: intl2.string(require("intl").t.HcoRu0) };
-    const Text = tmp11(5762).Text;
+    const Text = tmp11(5761).Text;
     intl2 = tmp11(1113).intl;
     items1[1] = closure_7(Text, obj4);
     const obj5 = { style: tmp.actionButtons, children: items2 };

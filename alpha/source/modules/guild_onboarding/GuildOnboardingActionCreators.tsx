@@ -1,21 +1,21 @@
 // Module ID: 7473
 // Function ID: 7474
 // Name: GuildOnboardingActionCreators
-// Dependencies: [5, 32, 5147, 5091, 5154, 1389, 7468, 1071, 5160, 6101, 1287, 572, 1244, 6664, 12, 7474, 1257, 7610, 1258, 5621, 7611, 11, 1407, 7614, 7621, 2]
+// Dependencies: [5, 32, 5149, 5093, 5156, 1389, 7468, 1071, 5162, 6100, 1287, 572, 1244, 6664, 12, 7474, 1257, 7610, 1258, 5620, 7611, 11, 1407, 7614, 7621, 2]
 
 // Module 7473 (GuildOnboardingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5160 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
+import ReadStateConstants from "ReadStateConstants" /* 6100 */;
 import ImpersonateActionCreators from "ImpersonateActionCreators" /* 6664 */;
 import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7614 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ImpersonateStore from "ImpersonateStore" /* 5147 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
+import ImpersonateStore from "ImpersonateStore" /* 5149 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 import Constants from "Constants" /* 1071 */;
@@ -214,7 +214,7 @@ let obj = {
     const track = AnalyticsUtilsDefault.track;
     const GUILD_ONBOARDING_STEP_COMPLETED = constants.GUILD_ONBOARDING_STEP_COMPLETED;
     AnalyticsUtilsDefault;
-    const tmp2Result14 = items1(5621);
+    const tmp2Result14 = items1(5620);
     const merged = Object.assign(tmp2Result14.collectGuildAnalyticsMetadata(guildId));
     num2 = 0;
     if (null != tmp) {
@@ -300,7 +300,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -345,7 +345,7 @@ let obj = {
             return obj;
           }
           c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp13) {
           c1 = 3;
           throw tmp13;

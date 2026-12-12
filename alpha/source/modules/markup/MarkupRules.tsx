@@ -1,13 +1,13 @@
 // Module ID: 6728
 // Function ID: 6729
 // Name: MarkupRules
-// Dependencies: [32, 717, 5091, 5148, 5113, 1389, 1071, 6729, 6730, 6731, 1113, 6733, 5151, 5857, 5297, 6734, 2074, 6735, 6736, 6739, 5188, 6741, 6749, 6750, 6751, 6752, 6727, 6753, 12, 6849, 2]
+// Dependencies: [32, 717, 5093, 5150, 5115, 1389, 1071, 6729, 6730, 6731, 1113, 6733, 5153, 5856, 5299, 6734, 2074, 6735, 6736, 6739, 5190, 6741, 6749, 6750, 6751, 6752, 6727, 6753, 12, 6849, 2]
 // Exports: hydrateCommandMention
 
 // Module 6728 (MarkupRules)
 import intl2 from "intl" /* 1113 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5188 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6730 */;
 import MarkupLinkRule from "MarkupLinkRule" /* 6731 */;
@@ -25,9 +25,9 @@ import PlatformMarkupRulesDefault from "PlatformMarkupRules" /* 6753 */;
 import MarkupRulesUtils from "MarkupRulesUtils" /* 6849 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import module_2074_mod from "module_2074" /* 2074 */;
@@ -146,7 +146,7 @@ const parse6 = function parse(arg0, arg1, returnMentionIds) {
     const items = [];
     const arr = _toArray(arg0[1].split(" "));
     HermesBuiltin.arraySpread(items, arr.slice(1), 0);
-    const mapped = items.map(f92175);
+    const mapped = items.map(f92327);
     const _HermesInternal = HermesInternal;
     obj2 = { type: "commandMention", channelId: returnMentionIds.channelId, commandId: arg0[2], commandName: arg0[1], commandKey: "" + arg0[2] + mapped.join(""), content: items1 };
     const _HermesInternal2 = HermesInternal;
@@ -246,7 +246,7 @@ const parse14 = function parse(arg0, arg1, guildId) {
   const tmp = _slicedToArray(arg0, 3);
   return hydrateStaticRouteLink(tmp[1], tmp[2], guildId);
 };
-const f92175 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
+const f92327 = (item) => "" + SUB_COMMAND_KEY_SEPARATOR + item;
 function parseLink(arg0) {
   let items;
   let obj3;
@@ -256,7 +256,7 @@ function parseLink(arg0) {
     obj3 = { type: "text", content: arg0[1] };
     const obj2 = { type: "text", content: arg0[1] };
   } else {
-    obj3 = { type: "link", content: items, target: punycodeLinkResult.target, title: "code" };
+    obj3 = { type: "link", content: items, target: punycodeLinkResult.target, title: "color" };
     items = [{ type: "text", content: punycodeLinkResult.displayTarget }];
     const obj4 = { type: "text", content: punycodeLinkResult.displayTarget };
   }
@@ -303,7 +303,7 @@ function hydrateRoleMention(roleId, guildId) {
     }
     let hasEnhancedRoleColorsForRole = getHasEnhancedRoleColorsForRole(id, role);
     if (hasEnhancedRoleColorsForRole) {
-      const tmp19Result = tmp19(5151);
+      const tmp19Result = tmp19(5153);
       hasEnhancedRoleColorsForRole = !tmp19Result.getIsDefaultErc(role);
     }
     const obj2 = { type: "mention", channelId: guildId.channelId, guildId: id1, roleId, roleColor: role.color, roleColors: tmp11, roleName: "@" + role.name, color: null, colorString: null, content: items };
@@ -359,7 +359,7 @@ function hydrateUserMention(everyoneOrHere, channelId) {
       let nickname = obj2.getNickname(channel.getGuildId(), channelId.channelId, str);
       const tmp4 = importDefault;
       if (nickname == null) {
-        const tmp4Result = tmp4(5297);
+        const tmp4Result = tmp4(5299);
         nickname = tmp4Result.getName(str);
       }
       str1 = nickname;
@@ -779,7 +779,7 @@ export function hydrateCommandMention(name, commandId, channelId) {
   let items1;
   const items = [..._toArray(name.split(" ")).slice(1)];
   _toArray(name.split(" "));
-  const mapped = items.map(f92175);
+  const mapped = items.map(f92327);
   const obj = { type: "commandMention", channelId: channelId.channelId, commandId, commandName: name, commandKey: "" + commandId + mapped.join(""), content: items1 };
   items1 = [{ type: "text", content: "" + name }];
   ({ type: "text", content: "" + name });

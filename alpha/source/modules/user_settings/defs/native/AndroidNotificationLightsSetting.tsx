@@ -1,18 +1,18 @@
-// Module ID: 17650
-// Function ID: 17651
+// Module ID: 17669
+// Function ID: 17670
 // Name: AndroidNotificationLightsSetting
-// Dependencies: [17630, 8480, 1381, 17632, 1113, 11869, 16359, 3279, 17636, 2]
+// Dependencies: [17649, 8484, 1381, 17651, 1113, 11874, 16369, 3279, 17655, 2]
 
-// Module 17650 (AndroidNotificationLightsSetting)
+// Module 17669 (AndroidNotificationLightsSetting)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16359 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17632 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17636 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17630 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8484 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16369 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17651 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17655 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17649 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11874 */;
 import size from "module_2" /* 2 */;
 
 let c3;

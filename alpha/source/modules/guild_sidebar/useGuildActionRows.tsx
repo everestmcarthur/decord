@@ -1,17 +1,17 @@
-// Module ID: 18520
-// Function ID: 18521
+// Module ID: 18541
+// Function ID: 18542
 // Name: useGuildActionRows
-// Dependencies: [32, 7764, 9796, 1071, 13355, 7762, 7738, 7760, 7750, 7763, 563, 7736, 7766, 13256, 7768, 10652, 11935, 9093, 13519, 18475, 7772, 7771, 18521, 9714, 5074, 2]
+// Dependencies: [32, 7764, 9801, 1071, 13361, 7762, 7738, 7760, 7750, 7763, 563, 7736, 7766, 13261, 7768, 10659, 11940, 9097, 13525, 18496, 7772, 7771, 18542, 9719, 5076, 2]
 // Exports: default
 
-// Module 18520 (useGuildActionRows)
+// Module 18541 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
 import useIsNewMemberDefault from "useIsNewMember" /* 7766 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9796 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11935 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13355 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13519 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18475 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9801 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11940 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13361 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13525 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
 import size from "module_2" /* 2 */;
@@ -76,7 +76,7 @@ export default function useGuildActionRows(id) {
     if (isGameServerTabAlwaysOnEnabled) {
       let items2;
       if (!hasItem3) {
-        items2 = [tmp3(5074).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        items2 = [tmp3(5076).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       const first = _slicedToArray(tmp27(items2, { bypassAutoDismiss: true }), 1)[0];

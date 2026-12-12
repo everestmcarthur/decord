@@ -1,9 +1,9 @@
-// Module ID: 6108
-// Function ID: 6109
+// Module ID: 6107
+// Function ID: 6108
 // Name: Quests
 // Dependencies: [2]
 
-// Module 6108 (Quests)
+// Module 6107 (Quests)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/Quests.tsx");

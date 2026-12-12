@@ -1,14 +1,14 @@
-// Module ID: 12425
-// Function ID: 12426
+// Module ID: 12430
+// Function ID: 12431
 // Name: StringSelectActionComponent
-// Dependencies: [19, 21, 6172, 8678, 38, 2123, 12426, 5671, 12411, 2125, 2]
+// Dependencies: [19, 21, 6171, 8682, 38, 2123, 12431, 5670, 12416, 2125, 2]
 // Exports: default
 
-// Module 12425 (StringSelectActionComponent)
+// Module 12430 (StringSelectActionComponent)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6171 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -89,7 +89,7 @@ export default function StringSelectActionComponent(type) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { selectionActionComponent, labelComponent, channelId: componentStateContext.channelId, containerId: customId, onSubmit: executeStateUpdate, allowEmpty: obj2.canSelectBeEmpty(selectionActionComponent, "modal") };
-      const tmp2 = asyncRequire(12411, dependencyMap.paths);
+      const tmp2 = asyncRequire(12416, dependencyMap.paths);
       const combined = "StringSelectComponentActionSheet:" + customId;
       obj2 = InteractionComponentUtils;
       openLazy(tmp2, combined, obj);

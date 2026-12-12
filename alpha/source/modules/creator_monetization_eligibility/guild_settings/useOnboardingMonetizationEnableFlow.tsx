@@ -1,11 +1,11 @@
-// Module ID: 20863
-// Function ID: 20864
+// Module ID: 20886
+// Function ID: 20887
 // Name: useOnboardingMonetizationEnableFlow
-// Dependencies: [19, 5109, 1389, 1071, 7749, 563, 20864, 20865, 20866, 7741, 1113, 2195, 20867, 2]
+// Dependencies: [19, 5111, 1389, 1071, 7749, 563, 20887, 20888, 20889, 7741, 1113, 2195, 20890, 2]
 // Exports: default
 
-// Module 20863 (useOnboardingMonetizationEnableFlow)
-import GuildRecord from "GuildRecord" /* 5109 */;
+// Module 20886 (useOnboardingMonetizationEnableFlow)
+import GuildRecord from "GuildRecord" /* 5111 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -57,23 +57,23 @@ export default function useOnboardingMonetizationEnableFlow(features) {
     return tmp3;
   });
   let id;
-  const tmp10 = refresh(20864);
+  const tmp10 = refresh(20887);
   if (features != null) {
     id = features.id;
   }
   ({ submittedRequest, error, loading, createEnableRequest } = tmp10(id));
   let id1;
   tmp10(id);
-  const tmp9Result = refresh(20865);
+  const tmp9Result = refresh(20888);
   if (features != null) {
     id1 = features.id;
   }
   const tmp9ResultResult = tmp9Result(id1);
   refresh = tmp9ResultResult.refresh;
   ({ eligibility, loading: loading2, error: error2 } = tmp9ResultResult);
-  ({ isApplicationRejected, requestCooldownDuration } = refresh(20866)(eligibility));
+  ({ isApplicationRejected, requestCooldownDuration } = refresh(20889)(eligibility));
   let hasItem2;
-  refresh(20866)(eligibility);
+  refresh(20889)(eligibility);
   if (features != null) {
     const features3 = features.features;
     hasItem2 = features3.has(constants.CREATOR_MONETIZABLE_RESTRICTED);
@@ -129,7 +129,7 @@ export default function useOnboardingMonetizationEnableFlow(features) {
       isExpeditedOnboardingGuild = false === hasItem;
     }
     let formatResult1;
-    const tmpResult4 = tmp(20867);
+    const tmpResult4 = tmp(20890);
     const creatorMonetizationAcceptTermsCheckboxText = tmpResult4.getCreatorMonetizationAcceptTermsCheckboxText();
     if (isApplicationRejected) {
       if (true === canApply) {

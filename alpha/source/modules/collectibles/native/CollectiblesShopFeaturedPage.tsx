@@ -1,19 +1,19 @@
-// Module ID: 18038
-// Function ID: 18039
+// Module ID: 18057
+// Function ID: 18058
 // Name: CollectiblesShopFeaturedPage
-// Dependencies: [19, 17, 1073, 21, 5242, 1188, 11547, 1113, 18039, 2]
+// Dependencies: [19, 17, 1073, 21, 5244, 1188, 11552, 1113, 18058, 2]
 // Exports: default
 
-// Module 18038 (CollectiblesShopFeaturedPage)
+// Module 18057 (CollectiblesShopFeaturedPage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import NoResults from "NoResults" /* 11547 */;
-import ShopBlockItemDefault from "ShopBlockItem" /* 18039 */;
+import NoResults from "NoResults" /* 11552 */;
+import ShopBlockItemDefault from "ShopBlockItem" /* 18058 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,27 +1,27 @@
-// Module ID: 17724
-// Function ID: 17725
+// Module ID: 17743
+// Function ID: 17744
 // Name: UserSettingsStartupTimings
-// Dependencies: [5, 32, 19, 17, 1363, 1071, 21, 5242, 575, 5762, 9826, 1634, 10999, 504, 9, 9753, 9009, 7626, 5761, 6947, 6855, 1364, 6856, 12876, 2]
+// Dependencies: [5, 32, 19, 17, 1363, 1071, 21, 5244, 575, 5761, 9831, 1634, 11002, 504, 9, 9758, 9013, 7626, 5760, 6947, 6855, 1364, 6856, 12881, 2]
 // Exports: default
 
-// Module 17724 (UserSettingsStartupTimings)
+// Module 17743 (UserSettingsStartupTimings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Stack_Stack from "Stack/Stack" /* 5760 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import TableCheckboxRow from "TableCheckboxRow" /* 6855 */;
 import TableRow4 from "TableRow" /* 6856 */;
 import TableRowGroup6 from "TableRowGroup" /* 6947 */;
-import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 10999 */;
-import ShareIcon from "ShareIcon" /* 12876 */;
+import serializeAppStartLogsDefault from "serializeAppStartLogs" /* 11002 */;
+import ShareIcon from "ShareIcon" /* 12881 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
-import react_native2 from "react-native" /* 9826 */;
+import createStyles_mod from "createStyles" /* 5244 */;
+import react_native2 from "react-native" /* 9831 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -109,7 +109,7 @@ export default function UserSettingsStartupTimings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -147,7 +147,7 @@ export default function UserSettingsStartupTimings() {
           const obj = tmp(c2[16]);
           obj.showShareActionSheet(obj7, "Startup Timing");
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         c3 = 3;

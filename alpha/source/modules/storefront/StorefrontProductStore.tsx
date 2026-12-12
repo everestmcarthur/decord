@@ -1,12 +1,12 @@
-// Module ID: 9574
-// Function ID: 9575
+// Module ID: 9578
+// Function ID: 9579
 // Name: StorefrontProductStore
-// Dependencies: [9575, 504, 572, 2]
+// Dependencies: [9579, 504, 572, 2]
 
-// Module 9574 (StorefrontProductStore)
+// Module 9578 (StorefrontProductStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GenericIAPStore from "GenericIAPStore" /* 9575 */;
+import GenericIAPStore from "GenericIAPStore" /* 9579 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3, id, set;

@@ -1,10 +1,10 @@
-// Module ID: 11689
-// Function ID: 11690
+// Module ID: 11694
+// Function ID: 11695
 // Name: Summary
 // Dependencies: [2]
 // Exports: createSummaryFromServer
 
-// Module 11689 (Summary)
+// Module 11694 (Summary)
 import size from "module_2" /* 2 */;
 
 let set;

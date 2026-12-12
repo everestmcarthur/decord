@@ -1,14 +1,14 @@
 // Module ID: 6856
 // Function ID: 6857
 // Name: TableRow
-// Dependencies: [19, 17, 21, 5242, 575, 6857, 5753, 6858, 6853, 6868, 6869, 6871, 5783, 1381, 6872, 6874, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 6857, 5752, 6858, 6853, 6868, 6869, 6871, 5782, 1381, 6872, 6874, 5761, 2]
 
 // Module 6856 (TableRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useToken from "useToken" /* 5753 */;
-import useFontScale from "useFontScale" /* 5783 */;
+import useToken from "useToken" /* 5752 */;
+import useFontScale from "useFontScale" /* 5782 */;
 import TableRowDivider from "TableRowDivider" /* 6853 */;
 import react2 from "react" /* 6857 */;
 import TableRowIcon from "TableRowIcon" /* 6868 */;
@@ -17,7 +17,7 @@ import TableRowTrailingText from "TableRowTrailingText" /* 6871 */;
 import TableRowBadge from "TableRowBadge" /* 6874 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -156,7 +156,7 @@ class TableRowInner {
     if (!react.isValidElement(label)) {
       const obj9 = { variant: token, color: str2, lineClamp: labelLineClamp, includeFontPadding: true, children: label };
       str2 = "text-feedback-critical";
-      const Text = tmp4(5762).Text;
+      const Text = tmp4(5761).Text;
       const tmp20 = hasOwnProperty;
       if ("danger" !== variant) {
         str2 = token1;
@@ -169,7 +169,7 @@ class TableRowInner {
       let tmp23Result = subLabel;
       if (!react.isValidElement(subLabel)) {
         let str4 = "text-subtle";
-        const Text2 = tmp4(5762).Text;
+        const Text2 = tmp4(5761).Text;
         const tmp23 = hasOwnProperty;
         if ("danger" === variant) {
           str4 = "text-feedback-critical";

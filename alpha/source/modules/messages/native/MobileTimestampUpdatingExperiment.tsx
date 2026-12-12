@@ -1,10 +1,10 @@
-// Module ID: 11925
-// Function ID: 11926
+// Module ID: 11930
+// Function ID: 11931
 // Name: MobileTimestampUpdatingExperiment
 // Dependencies: [1453, 2]
 // Exports: useIsMobileTimestampUpdatingEnabled
 
-// Module 11925 (MobileTimestampUpdatingExperiment)
+// Module 11930 (MobileTimestampUpdatingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

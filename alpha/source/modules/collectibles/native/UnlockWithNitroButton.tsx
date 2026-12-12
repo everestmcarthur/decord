@@ -1,27 +1,27 @@
-// Module ID: 14859
-// Function ID: 14860
+// Module ID: 14867
+// Function ID: 14868
 // Name: UnlockWithNitroButton
-// Dependencies: [19, 6040, 8362, 1073, 21, 504, 8615, 14860, 1113, 5777, 5762, 8759, 2]
+// Dependencies: [19, 6039, 8366, 1073, 21, 504, 8619, 14868, 1113, 5776, 5761, 8763, 2]
 // Exports: UnlockWithNitroButton
 
-// Module 14859 (UnlockWithNitroButton)
+// Module 14867 (UnlockWithNitroButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import ProductIds from "ProductIds" /* 8615 */;
-import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 14860 */;
+import ProductIds from "ProductIds" /* 8619 */;
+import useOpenNitroSubscribeActionSheetDefault from "useOpenNitroSubscribeActionSheet" /* 14868 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 6040 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8362 */;
+import IAPStore from "IAPStore" /* 6039 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8366 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
 let tmp;
 const intl2 = tmp(1113);
-const Text_Text = tmp(5762);
-const BaseTextButton2 = tmp(5777);
-const NitroWheelIcon = tmp(8759);
+const Text_Text = tmp(5761);
+const BaseTextButton2 = tmp(5776);
+const NitroWheelIcon = tmp(8763);
 const ShopCtaEnum = CollectiblesShopConstants.ShopCtaEnum;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/collectibles/native/UnlockWithNitroButton.tsx");

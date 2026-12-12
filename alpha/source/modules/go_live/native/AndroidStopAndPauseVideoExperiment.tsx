@@ -1,9 +1,9 @@
-// Module ID: 15538
-// Function ID: 15539
+// Module ID: 15547
+// Function ID: 15548
 // Name: AndroidStopAndPauseVideoExperiment
 // Dependencies: [1453, 2]
 
-// Module 15538 (AndroidStopAndPauseVideoExperiment)
+// Module 15547 (AndroidStopAndPauseVideoExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

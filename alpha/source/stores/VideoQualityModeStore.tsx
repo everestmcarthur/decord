@@ -1,9 +1,9 @@
-// Module ID: 15998
-// Function ID: 15999
+// Module ID: 16008
+// Function ID: 16009
 // Name: VideoQualityModeStore
 // Dependencies: [1071, 504, 572, 2]
 
-// Module 15998 (VideoQualityModeStore)
+// Module 16008 (VideoQualityModeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

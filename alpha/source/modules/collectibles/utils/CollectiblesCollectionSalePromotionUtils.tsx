@@ -1,12 +1,12 @@
-// Module ID: 8776
-// Function ID: 8777
+// Module ID: 8780
+// Function ID: 8781
 // Name: CollectiblesCollectionSalePromotionUtils
-// Dependencies: [8736, 7757, 8768, 2]
+// Dependencies: [8740, 7757, 8772, 2]
 // Exports: getCollectionSalePromotionForCollectiblesProduct
 
-// Module 8776 (CollectiblesCollectionSalePromotionUtils)
+// Module 8780 (CollectiblesCollectionSalePromotionUtils)
 import StorefrontTypes from "StorefrontTypes" /* 7757 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8736 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8740 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = StorefrontPromotionRecord.getCollectiblesCollectionSale;
@@ -23,7 +23,7 @@ export function getCollectionSalePromotionForCollectiblesProduct(skuId, rewardSt
     const tmp4 = require;
     if (rewardStatus.rewardStatus === StorefrontTypes.StorefrontPromotionRewardEligibilityStatus.EARNED) {
       tmp3 = null;
-      const tmp4Result = tmp4(8768);
+      const tmp4Result = tmp4(8772);
       if (tmp4Result.isStorefrontPromotionActive(rewardStatus, timestamp)) {
         const skuIds = rewardStatus.skuIds;
         let hasItem;

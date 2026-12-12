@@ -1,13 +1,13 @@
-// Module ID: 18696
-// Function ID: 18697
+// Module ID: 18717
+// Function ID: 18718
 // Name: HomeDrawerTTIFirstContentfulPaint
-// Dependencies: [19, 21, 9753, 12217, 2]
+// Dependencies: [19, 21, 9758, 12222, 2]
 // Exports: default
 
-// Module 18696 (HomeDrawerTTIFirstContentfulPaint)
+// Module 18717 (HomeDrawerTTIFirstContentfulPaint)
 import Fragment from "Fragment" /* 21 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9753 */;
-import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12217 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9758 */;
+import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12222 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

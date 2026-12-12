@@ -1,17 +1,17 @@
-// Module ID: 7874
-// Function ID: 7875
+// Module ID: 7878
+// Function ID: 7879
 // Name: conjureChatConnection
-// Dependencies: [572, 7810, 1113, 4381, 7875, 7821, 7813, 2]
+// Dependencies: [572, 7810, 1113, 4381, 7879, 7822, 7813, 2]
 // Exports: appendTurnStep, sendFailedStep, sendQueuedMessageAction
 
-// Module 7874 (conjureChatConnection)
+// Module 7878 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import conjureAgentReaction from "conjureAgentReaction" /* 7810 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7821 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7875 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7822 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7879 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -87,6 +87,12 @@ let obj = {
     const obj2 = { type: "CONJURE_TURN_NOTIFICATION", projectId, body: body.summary, nonce: body.nonce };
     obj.dispatch(obj2);
   },
+  turn_released(turnId, projectId) {
+    projectId = projectId.projectId;
+    const obj = DispatcherDefault;
+    const obj2 = { type: "CONJURE_CHAT_TURN_RELEASED", projectId, turnId: turnId.turn_id };
+    obj.dispatch(obj2);
+  },
   provisional_todo(turnId, projectId) {
     projectId = projectId.projectId;
     const obj = DispatcherDefault;
@@ -131,7 +137,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7875).trackConjureErrored;
+      const trackConjureErrored = tmp11(7879).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -232,7 +238,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7875).trackConjureErrored;
+      const trackConjureErrored = tmp11(7879).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);

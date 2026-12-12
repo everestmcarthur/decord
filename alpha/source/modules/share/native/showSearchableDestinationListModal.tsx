@@ -1,13 +1,13 @@
-// Module ID: 9020
-// Function ID: 9021
+// Module ID: 9024
+// Function ID: 9025
 // Name: showSearchableDestinationListModal
-// Dependencies: [5827, 5809, 1381, 7325, 2]
+// Dependencies: [5826, 5808, 1381, 7325, 2]
 // Exports: default
 
-// Module 9020 (showSearchableDestinationListModal)
+// Module 9024 (showSearchableDestinationListModal)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import ChatInputUtils from "ChatInputUtils" /* 5826 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

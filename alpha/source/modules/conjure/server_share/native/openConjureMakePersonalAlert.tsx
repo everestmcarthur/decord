@@ -1,11 +1,11 @@
-// Module ID: 19410
-// Function ID: 19411
+// Module ID: 19431
+// Function ID: 19432
 // Name: openConjureMakePersonalAlert
-// Dependencies: [5, 19, 21, 19411, 5671, 5953, 5688, 1113, 4381, 5761, 19412, 5762, 5684, 2]
+// Dependencies: [5, 19, 21, 19432, 5670, 5952, 5687, 1113, 4381, 5760, 19433, 5761, 5683, 2]
 // Exports: default
 
-// Module 19410 (openConjureMakePersonalAlert)
-import useAlertStore from "useAlertStore" /* 5684 */;
+// Module 19431 (openConjureMakePersonalAlert)
+import useAlertStore from "useAlertStore" /* 5683 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -45,7 +45,7 @@ function ConjureMakePersonalAlert(project) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ function ConjureMakePersonalAlert(project) {
               const obj2 = tmp4(c2[5]);
               obj2.open("CONJURE_MADE_PERSONAL", obj7);
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           }
         } catch (tmp16) {
@@ -100,7 +100,7 @@ function ConjureMakePersonalAlert(project) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(19411)(project.project);
+  const tmp3 = obj(19432)(project.project);
   _require = tmp3;
   ({ keptChannels, error } = tmp3);
   const tmp4 = closure_4;
@@ -109,21 +109,21 @@ function ConjureMakePersonalAlert(project) {
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   Stack = require("Stack/Stack").Stack;
-  items = [closure_4(obj(19412), { rows }), , ];
+  items = [closure_4(obj(19433), { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     let obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = tmp4(tmp5(5762).Text, obj2);
+    tmp4Result = tmp4(tmp5(5761).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = tmp4(tmp5(5762).Text, obj3);
+    tmp4Result2 = tmp4(tmp5(5761).Text, obj3);
   }
   items[2] = tmp4Result2;
   let str = "primary";
-  const AlertActionButton = tmp5(5688).AlertActionButton;
+  const AlertActionButton = tmp5(5687).AlertActionButton;
   tmp9 = closure_6;
   if (destructive) {
     str = "destructive";
@@ -139,7 +139,7 @@ function ConjureMakePersonalAlert(project) {
   intl2 = tmp5(1113).intl;
   items1 = [tmp4(AlertActionButton, obj5), ];
   let obj6 = { variant: "secondary", text: intl3.string(tmp5(1113).t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5688).AlertActionButton;
+  const AlertActionButton2 = tmp5(5687).AlertActionButton;
   intl3 = tmp5(1113).intl;
   items1[1] = tmp4(AlertActionButton2, obj6);
   return tmp4(AlertModal, obj);

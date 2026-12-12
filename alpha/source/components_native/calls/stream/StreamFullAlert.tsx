@@ -1,14 +1,14 @@
-// Module ID: 21006
-// Function ID: 21007
+// Module ID: 21030
+// Function ID: 21031
 // Name: StreamFullAlert
-// Dependencies: [19, 21, 5648, 1113, 5794, 5762, 2]
+// Dependencies: [19, 21, 5647, 1113, 5793, 5761, 2]
 // Exports: default
 
-// Module 21006 (StreamFullAlert)
+// Module 21030 (StreamFullAlert)
 import intl4 from "intl" /* 1113 */;
-import AVError from "AVError" /* 5648 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AlertDefault from "Alert" /* 5794 */;
+import AVError from "AVError" /* 5647 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import AlertDefault from "Alert" /* 5793 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ export default function StreamFullAlert(arg0) {
   const merged = Object.assign(arg0);
   intl2 = tmp(1113).intl;
   const obj3 = { variant: "body-md/normal", style: closure_5.body, children: intl3.string(intl4.t.VVZDBL) };
-  const Text = tmp(5762).Text;
+  const Text = tmp(5761).Text;
   intl3 = tmp(1113).intl;
   items = [_false(Text, obj3), ];
   const obj4 = { variant: "body-md/normal", selectable: true, color: "text-muted", style: closure_5.body, children: formatToPlainStringResult };

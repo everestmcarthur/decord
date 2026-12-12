@@ -1,21 +1,21 @@
-// Module ID: 21009
-// Function ID: 21010
+// Module ID: 21033
+// Function ID: 21034
 // Name: NativeIntentsManager
-// Dependencies: [32, 5091, 5113, 5174, 5184, 5145, 1389, 1071, 21010, 21011, 5858, 14913, 1416, 1257, 5297, 7619, 2]
+// Dependencies: [32, 5093, 5115, 5176, 5186, 5147, 1389, 1071, 21034, 21035, 5857, 14921, 1416, 1257, 5299, 7619, 2]
 
-// Module 21009 (NativeIntentsManager)
+// Module 21033 (NativeIntentsManager)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import getChannelIcon from "getChannelIcon" /* 14913 */;
-import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21010 */;
-import IntentsBindingsDefault from "IntentsBindings" /* 21011 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import useChannelName from "useChannelName" /* 5857 */;
+import getChannelIcon from "getChannelIcon" /* 14921 */;
+import NativeIntentsExperimentDefault from "NativeIntentsExperiment" /* 21034 */;
+import IntentsBindingsDefault from "IntentsBindings" /* 21035 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;

@@ -1,9 +1,9 @@
-// Module ID: 17771
-// Function ID: 17772
+// Module ID: 17790
+// Function ID: 17791
 // Name: GeneratedTestUsersModels
 // Dependencies: [1409, 2]
 
-// Module 17771 (GeneratedTestUsersModels)
+// Module 17790 (GeneratedTestUsersModels)
 import Record from "Record" /* 1409 */;
 import size from "module_2" /* 2 */;
 

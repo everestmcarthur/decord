@@ -1,32 +1,32 @@
-// Module ID: 19783
-// Function ID: 19784
+// Module ID: 19808
+// Function ID: 19809
 // Name: IntegrationsSettingsEditWebhook
-// Dependencies: [19, 5172, 5174, 5184, 1389, 1071, 21, 5242, 575, 5302, 1381, 9098, 6884, 9084, 1113, 19776, 11640, 1287, 7700, 5670, 5794, 5762, 8247, 5761, 19784, 1416, 6969, 6947, 6856, 5858, 1188, 6754, 1506, 7409, 2]
+// Dependencies: [19, 5174, 5176, 5186, 1389, 1071, 21, 5244, 575, 5304, 1381, 9102, 6884, 9088, 1113, 19801, 11645, 1287, 7700, 5669, 5793, 5761, 8251, 5760, 19809, 1416, 6969, 6947, 6856, 5857, 1188, 6754, 1506, 7409, 2]
 // Exports: default
 
-// Module 19783 (IntegrationsSettingsEditWebhook)
+// Module 19808 (IntegrationsSettingsEditWebhook)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import native from "native" /* 5302 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import AlertDefault from "Alert" /* 5794 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import native from "native" /* 5304 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5669 */;
+import AlertDefault from "Alert" /* 5793 */;
 import NavScrim from "NavScrim" /* 7409 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import HeaderShared from "HeaderShared" /* 9084 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9098 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11640 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19776 */;
+import HeaderShared from "HeaderShared" /* 9088 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9102 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11645 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19801 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -41,7 +41,7 @@ let obj2;
 let obj3;
 let tmp8;
 let unpackModuleId;
-const IconLabelBlockDefault = tmp8(19784);
+const IconLabelBlockDefault = tmp8(19809);
 let closure_3 = GuildChannelStore.GUILD_SELECTABLE_CHANNELS_KEY;
 ({ Endpoints: metroImportDefault, NON_USER_BOT_DISCRIMINATOR: metroImportAll, Permissions: c9, WebhookTypes: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);
@@ -282,7 +282,7 @@ class EditWebhook extends PureComponent {
     ({ name, channel, errors } = state);
     const webhookType = props.webhookType;
     ({ avatar, copied } = state);
-    const Text = webhookId(5762).Text;
+    const Text = webhookId(5761).Text;
     const intl = webhookId(1113).intl;
     const string = intl.string;
     const t = webhookId(1113).t;
@@ -294,9 +294,9 @@ class EditWebhook extends PureComponent {
     let obj = { style: tmp.form, contentContainerStyle: items, children: tmp7(Stack, obj2) };
     items = [{ paddingTop: 16 }, self.props.contentContainerStyle];
     const tmp2Result = closure_11(Text, { variant: "body-sm/medium", color: "text-link", children: stringResult });
-    const Form = tmp3(8247).Form;
+    const Form = tmp3(8251).Form;
     obj2 = { spacing: nativeDefault.space.PX_24, style: { paddingHorizontal: tmp.row.padding }, children: items1 };
-    Stack = tmp3(5761).Stack;
+    Stack = tmp3(5760).Stack;
     let tmp2Result3 = null;
     tmp7 = closure_12;
     if (webhookType !== constants.CHANNEL_FOLLOWER) {
@@ -333,7 +333,7 @@ class EditWebhook extends PureComponent {
     intl4 = tmp3(1113).intl;
     obj7 = { label: tmp3Result.computeChannelName(channel, UserStore, RelationshipStore), arrow: true, onPress: self.handleChannelChange, icon: closure_11(Icon, obj8) };
     TableRow = tmp3(6856).TableRow;
-    tmp3Result = webhookId(5858);
+    tmp3Result = webhookId(5857);
     obj8 = { size: webhookId(1188).Icon.Sizes.CUSTOM, source: tmp3Result3.getChannelIcon(channel), style: tmp.channelIcon };
     Icon = tmp3(1188).Icon;
     tmp3Result3 = webhookId(6754);

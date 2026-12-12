@@ -1,15 +1,15 @@
-// Module ID: 12239
-// Function ID: 12240
+// Module ID: 12244
+// Function ID: 12245
 // Name: SpotifyUtils
-// Dependencies: [5, 2145, 7780, 7777, 7778, 1071, 1088, 7477, 7779, 12240, 2]
+// Dependencies: [5, 2145, 7780, 7777, 7778, 1071, 1088, 7477, 7779, 12245, 2]
 // Exports: ensureSpotifyPlayable, ensureSpotifyPremium, getSpotifyMetadataFromActivity, isSpotifyPlayable, isSpotifyPremium
 
-// Module 12239 (SpotifyUtils)
+// Module 12244 (SpotifyUtils)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformsDefault from "Platforms" /* 7477 */;
 import SpotifyActionCreators from "SpotifyActionCreators" /* 7779 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12240 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7780 */;
@@ -52,7 +52,7 @@ let value = function _getSpotifyMetadataFromActivity() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

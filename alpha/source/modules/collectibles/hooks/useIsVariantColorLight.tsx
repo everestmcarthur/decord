@@ -1,10 +1,10 @@
-// Module ID: 9565
-// Function ID: 9566
+// Module ID: 9569
+// Function ID: 9570
 // Name: useIsVariantColorLight
 // Dependencies: [19, 1089, 2]
 // Exports: default
 
-// Module 9565 (useIsVariantColorLight)
+// Module 9569 (useIsVariantColorLight)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

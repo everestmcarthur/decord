@@ -1,14 +1,14 @@
-// Module ID: 9523
-// Function ID: 9524
+// Module ID: 9527
+// Function ID: 9528
 // Name: ReactionIcon
-// Dependencies: [19, 21, 575, 5957, 9524, 2]
+// Dependencies: [19, 21, 575, 5956, 9528, 2]
 // Exports: ReactionIcon
 
-// Module 9523 (ReactionIcon)
+// Module 9527 (ReactionIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 9524 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
+import AssetRegistry from "AssetRegistry" /* 9528 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

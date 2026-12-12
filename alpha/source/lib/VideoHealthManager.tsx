@@ -1,15 +1,15 @@
-// Module ID: 5652
-// Function ID: 5653
+// Module ID: 5651
+// Function ID: 5652
 // Name: VideoHealthManager
-// Dependencies: [1071, 3, 5653, 5654, 5457, 1088, 2]
+// Dependencies: [1071, 3, 5652, 5653, 5455, 1088, 2]
 
-// Module 5652 (VideoHealthManager)
+// Module 5651 (VideoHealthManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import TimeUtils from "TimeUtils" /* 5457 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
-import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5654 */;
+import TimeUtils from "TimeUtils" /* 5455 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5652 */;
+import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5653 */;
 import size from "module_2" /* 2 */;
 
 let logger;

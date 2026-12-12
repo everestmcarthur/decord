@@ -1,23 +1,23 @@
-// Module ID: 20447
-// Function ID: 20448
+// Module ID: 20472
+// Function ID: 20473
 // Name: NotifSettingsProtoManager
-// Dependencies: [15602, 16355, 18165, 15616, 18173, 16360, 572, 7619, 1453, 2]
+// Dependencies: [15611, 16365, 18184, 15625, 18192, 16370, 572, 7619, 1453, 2]
 
-// Module 20447 (NotifSettingsProtoManager)
+// Module 20472 (NotifSettingsProtoManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15616 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16355 */;
-import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16360 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18165 */;
-import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18173 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15602 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 15625 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16365 */;
+import NotificationSettingsExperiments from "NotificationSettingsExperiments" /* 16370 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18184 */;
+import NotifSettingsActionCreators from "NotifSettingsActionCreators" /* 18192 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15611 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 
-const f122217 = () => {
+const f122442 = () => {
   c3 = undefined;
   const obj = closure_1_0(closure_1_2[2]);
   const effectiveNotifSettings = obj.fetchEffectiveNotifSettings();
@@ -37,7 +37,7 @@ function handleRemoteSettingsUpdate() {
         const _clearTimeout = clearTimeout;
         clearTimeout(timeout);
         const _setTimeout = setTimeout;
-        timeout = setTimeout(f122217, 250);
+        timeout = setTimeout(f122442, 250);
       }
     }
   }
@@ -55,7 +55,7 @@ function handleConnectionRestored() {
     const _clearTimeout = clearTimeout;
     clearTimeout(timeout);
     const _setTimeout = setTimeout;
-    timeout = setTimeout(f122217, 250);
+    timeout = setTimeout(f122442, 250);
   }
 }
 function handleAppStateUpdate(state) {
@@ -67,14 +67,14 @@ function handleAppStateUpdate(state) {
   }
 }
 function handleAssignmentChange() {
-  const f122219 = (item) => null != item;
+  const f122444 = (item) => null != item;
   let obj = DeclarativeNotificationSettingsRedesignExperiment;
   const result = obj.isDeclarativeNotificationSettingsRedesignEnabled("effectiveNotifSettingsAssignment");
   require = result;
   const mapped = NOTIF_SETTINGS.map((experiment) => experiment.experiment);
-  let items = [...new Set(mapped.filter(f122219))];
+  let items = [...new Set(mapped.filter(f122444))];
   const items1 = [result];
-  new Set(mapped.filter(f122219));
+  new Set(mapped.filter(f122444));
   const sorted = items.sort();
   HermesBuiltin.arraySpread(items1, sorted.map((item) => {
     const items = [item, ];
@@ -113,7 +113,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f122217, 250);
+            timeout = setTimeout(f122442, 250);
           }
         }
       },
@@ -132,7 +132,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
             const _clearTimeout = clearTimeout;
             clearTimeout(timeout);
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f122217, 250);
+            timeout = setTimeout(f122442, 250);
           }
         }
       },
@@ -154,7 +154,7 @@ class NotifSettingsProtoManager extends AutomaticLifecycleManager {
               const _clearTimeout = clearTimeout;
               clearTimeout(timeout);
               const _setTimeout = setTimeout;
-              timeout = setTimeout(f122217, 250);
+              timeout = setTimeout(f122442, 250);
             }
           }
         }

@@ -1,17 +1,17 @@
-// Module ID: 19025
-// Function ID: 19026
+// Module ID: 19046
+// Function ID: 19047
 // Name: JoinRequestOtherApplications
-// Dependencies: [19, 17, 21, 5242, 575, 5277, 7682, 6979, 19026, 5762, 1113, 19022, 5063, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5279, 7682, 6979, 19047, 5761, 1113, 19043, 5065, 2]
 
-// Module 19025 (JoinRequestOtherApplications)
+// Module 19046 (JoinRequestOtherApplications)
 import nativeDefault from "native" /* 575 */;
-import DateUtils from "DateUtils" /* 5063 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5277 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import DateUtils from "DateUtils" /* 5065 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,7 +63,7 @@ const memoResult = react.memo(function JoinRequestOtherApplications(arg0) {
   if (0 !== otherGuildJoinRequestsForUser.length) {
     let obj2 = { children: items };
     let obj3 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.label, children: intl.string(tmp2(1113).t["hxa+G3"]) };
-    let Text = tmp2(5762).Text;
+    let Text = tmp2(5761).Text;
     intl = tmp2(1113).intl;
     items = [closure_6(Text, obj3), ];
     let obj4 = {

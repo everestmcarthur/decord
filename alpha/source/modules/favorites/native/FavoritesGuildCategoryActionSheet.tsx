@@ -1,15 +1,15 @@
-// Module ID: 18367
-// Function ID: 18368
+// Module ID: 18386
+// Function ID: 18387
 // Name: FavoritesGuildCategoryActionSheet
-// Dependencies: [19, 5094, 21, 5858, 13855, 5066, 7708, 7651, 7710, 10067, 1113, 10742, 18368, 11465, 7700, 5952, 504, 2]
+// Dependencies: [19, 5096, 21, 5857, 13861, 5068, 7708, 7651, 7710, 10073, 1113, 10749, 18387, 11468, 7700, 5951, 504, 2]
 // Exports: default
 
-// Module 18367 (FavoritesGuildCategoryActionSheet)
-import ToastUtils from "ToastUtils" /* 5952 */;
+// Module 18386 (FavoritesGuildCategoryActionSheet)
+import ToastUtils from "ToastUtils" /* 5951 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18368 */;
+import openFavoritesGuildCategorySettingsModalDefault from "openFavoritesGuildCategorySettingsModal" /* 18387 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5094 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -36,10 +36,10 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   let obj9;
   category = category.category;
   const onClose = category.onClose;
-  const tmp2 = onClose(5858)(category, true);
-  const tmp3 = onClose(13855)(category);
+  const tmp2 = onClose(5857)(category, true);
+  const tmp3 = onClose(13861)(category);
   dependencyMap = tmp3;
-  const DeveloperMode = category(5066).DeveloperMode;
+  const DeveloperMode = category(5068).DeveloperMode;
   const setting = DeveloperMode.useSetting();
   let obj = { header: closure_5(category(7651).BottomSheetTitleHeader, { title: tmp2 }), children: items };
   const ActionSheet = category(7708).ActionSheet;
@@ -57,7 +57,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
         }
     };
     ActionSheetRow = tmp4(7710).ActionSheetRow;
-    obj4 = { IconComponent: category(10067).PlusLargeIcon };
+    obj4 = { IconComponent: category(10073).PlusLargeIcon };
     Icon = tmp4(7710).ActionSheetRow.Icon;
     tmp7Result = tmp7(Group, obj2);
   }
@@ -74,7 +74,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
   };
   ActionSheetRow2 = tmp4(7710).ActionSheetRow;
   intl = tmp4(1113).intl;
-  obj7 = { IconComponent: category(10742).SettingsIcon };
+  obj7 = { IconComponent: category(10749).SettingsIcon };
   Icon2 = tmp4(7710).ActionSheetRow.Icon;
   items[1] = closure_5(Group2, obj5);
   let tmp7Result2 = null;
@@ -94,7 +94,7 @@ function FavoritesGuildCategoryActionSheetConnected(category) {
     };
     ActionSheetRow3 = tmp4(7710).ActionSheetRow;
     intl2 = tmp4(1113).intl;
-    obj10 = { IconComponent: category(11465).IdIcon };
+    obj10 = { IconComponent: category(11468).IdIcon };
     Icon3 = tmp4(7710).ActionSheetRow.Icon;
     tmp7Result2 = tmp7(Group3, obj8);
   }

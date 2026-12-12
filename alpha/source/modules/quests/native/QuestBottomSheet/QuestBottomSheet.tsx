@@ -1,27 +1,28 @@
-// Module ID: 17234
-// Function ID: 17235
+// Module ID: 17246
+// Function ID: 17247
 // Name: QuestBottomSheet
-// Dependencies: [32, 19, 17, 9696, 6106, 21, 5242, 575, 9704, 9732, 5953, 1113, 9729, 9871, 6109, 17198, 504, 14592, 9743, 7652, 17235, 17237, 9869, 9746, 9734, 9835, 6113, 17273, 17275, 17276, 9741, 8098, 5762, 2]
+// Dependencies: [32, 19, 17, 9701, 6105, 21, 5244, 575, 9709, 9737, 5952, 1113, 9734, 9877, 6108, 17210, 504, 14598, 9748, 17247, 7652, 17289, 17251, 9875, 9751, 9739, 9841, 6112, 17291, 17293, 17294, 9746, 8102, 5761, 2]
 // Exports: default
 
-// Module 17234 (QuestBottomSheet)
+// Module 17246 (QuestBottomSheet)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9729 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9741 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9743 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
-import QuestHooks from "QuestHooks" /* 17198 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17235 */;
-import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17273 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9734 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9746 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9748 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9751 */;
+import QuestHooks from "QuestHooks" /* 17210 */;
+import QuestJoinServerSheetDefault from "QuestJoinServerSheet" /* 17247 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17289 */;
+import QuestBottomSheetProgressCard from "QuestBottomSheetProgressCard" /* 17291 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import QuestStore from "QuestStore" /* 9696 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
+import QuestStore from "QuestStore" /* 9701 */;
+import QuestConstants from "QuestConstants" /* 6105 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +38,7 @@ let obj4;
 let obj5;
 let tmp11;
 let unpackModuleId;
-const QuestBottomSheetFooterDefault = tmp11(17237);
+const QuestBottomSheetFooterDefault = tmp11(17251);
 function QuestBottomSheet(initialStep) {
   let BottomSheet;
   let closure_0;
@@ -122,14 +123,14 @@ function useEnrolledQuestContentProps(quest) {
   let tmp = quest;
   let tmp2 = dependencyMap;
   const initialStep = quest.initialStep;
-  let obj = quest(9869);
+  let obj = quest(9875);
   dependencyMap = obj.useGetQuestImpressionId();
-  let obj2 = quest(9729);
+  let obj2 = quest(9734);
   const questTaskDetails = obj2.useQuestTaskDetails(quest);
-  let obj3 = quest(9729);
+  let obj3 = quest(9734);
   const isQuestProgressing = obj3.useIsQuestProgressing(quest);
   let tmp5 = _slicedToArray;
-  const obj4 = quest(9729);
+  const obj4 = quest(9734);
   [first, , _slicedToArray] = obj4.useTaskPlatformScreen(quest, questTaskDetails);
   let xboxAndPlaystationAccounts;
   let first1;
@@ -152,12 +153,12 @@ function useEnrolledQuestContentProps(quest) {
   }
   const userStatus = quest.userStatus;
   let completedAt;
-  const obj5 = quest(17198);
+  const obj5 = quest(17210);
   const hasWatchVideoOnMobileTasks = obj5.useHasWatchVideoOnMobileTasks(quest.config);
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
-  const tmpResult = tmp(9729);
+  const tmpResult = tmp(9734);
   xboxAndPlaystationAccounts = tmpResult.useConnectedAccounts().xboxAndPlaystationAccounts;
   let items = [quest, xboxAndPlaystationAccounts];
   const memo = react.useMemo(() => {
@@ -168,11 +169,11 @@ function useEnrolledQuestContentProps(quest) {
       return null != xboxAndPlaystationAccounts.find((type) => type.type === closure_0);
     });
   }, items);
-  const tmpResult7 = tmp(9729);
+  const tmpResult7 = tmp(9734);
   const questTaskDetails1 = tmpResult7.useQuestTaskDetails(quest);
-  const tmpResult8 = tmp(9729);
+  const tmpResult8 = tmp(9734);
   isQuestProgressing1 = tmpResult8.useIsQuestProgressing(quest);
-  const tmpResult9 = tmp(9729);
+  const tmpResult9 = tmp(9734);
   const tmp5Result = tmp5(tmpResult9.useTaskPlatformScreen(quest, questTaskDetails1), 3);
   first1 = tmp5Result[0];
   _slicedToArray = tmp15;
@@ -183,7 +184,7 @@ function useEnrolledQuestContentProps(quest) {
     tmp17 = !tmp10;
   }
   if (tmp17) {
-    tmp17 = first1 === tmp(6109).TaskPlatformScreen.CONSOLE;
+    tmp17 = first1 === tmp(6108).TaskPlatformScreen.CONSOLE;
   }
   if (!tmp17) {
     tmp17 = initialStep === obj.CONSOLE_CONNECT;
@@ -194,7 +195,7 @@ function useEnrolledQuestContentProps(quest) {
   if (!isQuestProgressing1) {
     isQuestProgressing1 = questTaskDetails1.progressSeconds > 0;
   }
-  const tmp22 = 0 !== memo.length || null != completedAt || first1 !== tmp(6109).TaskPlatformScreen.CONSOLE || first2;
+  const tmp22 = 0 !== memo.length || null != completedAt || first1 !== tmp(6108).TaskPlatformScreen.CONSOLE || first2;
   if (!tmp22) {
     tmp5Result5[1](true);
   }
@@ -246,9 +247,9 @@ function useEnrolledQuestContentProps(quest) {
     items[2] = obj3;
     return items;
   }, items3);
-  const tmpResult10 = tmp(17198);
+  const tmpResult10 = tmp(17210);
   hasWatchVideoOnMobileTasks1 = tmpResult10.useHasWatchVideoOnMobileTasks(quest.config);
-  const tmpResult11 = tmp(17198);
+  const tmpResult11 = tmp(17210);
   isMobileActivityQuest = tmpResult11.useMobileActivityQuest(quest).isMobileActivityQuest;
   const items4 = [tmp5Result[1], memo3, memo1, memo2, hasWatchVideoOnMobileTasks1, isMobileActivityQuest];
   const memo4 = obj7.useMemo(() => {
@@ -287,7 +288,7 @@ function useEnrolledQuestContentProps(quest) {
   [tmp33, tmp34] = tmp5(items5, 2);
   tmp5(items5, 2);
   const obj8 = { quest, location: constants.QUEST_HOME_MOBILE };
-  const tmpResult12 = tmp(9704);
+  const tmpResult12 = tmp(9709);
   const questLogger = tmpResult12.getQuestLogger(obj8);
   const tmp5Result7 = tmp5(useState([]), 2);
   dependencyMap = tmp38;
@@ -326,7 +327,7 @@ function useEnrolledQuestContentProps(quest) {
     defibrillator: obj9,
     step: tmp33,
     stepActions: tmp34,
-    showMicrophone: null == completedAt1 && !isQuestProgressing && first === tmp(6109).TaskPlatformScreen.CONSOLE && !hasWatchVideoOnMobileTasks,
+    showMicrophone: null == completedAt1 && !isQuestProgressing && first === tmp(6108).TaskPlatformScreen.CONSOLE && !hasWatchVideoOnMobileTasks,
     handleTaskSelect(arg0) {
       let DESELECT_PLATFORM;
       let tmp4;
@@ -340,8 +341,8 @@ function useEnrolledQuestContentProps(quest) {
         DESELECT_PLATFORM = AnalyticsTypes.QuestContentCTA.DESELECT_PLATFORM;
         tmp4 = require;
       }
-      const tmp4Result = tmp4(9734);
-      const obj = { type: tmp4(9835).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6113).AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: DESELECT_PLATFORM, surfaceId: tmp4(6109).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent: importDefault, impressionId: closure_2() };
+      const tmp4Result = tmp4(9739);
+      const obj = { type: tmp4(9841).AdUserActionType.CLICK_INTERNAL, adCreativeType: tmp4(6112).AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: DESELECT_PLATFORM, surfaceId: tmp4(6108).QuestContent.QUEST_BOTTOM_SHEET, sourceQuestContent: importDefault, impressionId: closure_2() };
       tmp4Result.captureAdUserAction(obj);
       closure_3(arg0);
     }
@@ -392,13 +393,13 @@ class QuestBottomSheetContent {
     if (tmp7) {
       let tmp9 = sourceQuestContent;
       let obj2 = { onTaskSelect: handleTaskSelect };
-      tmp7 = closure_10(sourceQuestContent(tmp[28]), obj2);
+      tmp7 = closure_10(sourceQuestContent(tmp[29]), obj2);
     }
     const children = [tmp7, , ];
     let tmp10 = step === tmp6.CONSOLE_CONNECT;
     if (tmp10) {
       let obj3 = { quest, step, sourceQuestContent };
-      tmp10 = closure_10(sourceQuestContent(tmp[29]), obj3);
+      tmp10 = closure_10(sourceQuestContent(tmp[30]), obj3);
     }
     children[1] = tmp10;
     let tmp4Result = step === tmp6.TASK_STATUS;
@@ -454,13 +455,13 @@ function MicrophoneUnit(arg0) {
     let str = "text-feedback-warning";
     const obj2 = { style: tmp2.microphoneUnit, children: items2 };
     const obj3 = { style: tmp2.microphoneUnitHeader, children: items1 };
-    const WarningIcon = tmp3(8098).WarningIcon;
+    const WarningIcon = tmp3(8102).WarningIcon;
     if (num > 0) {
       str = "text-feedback-critical";
     }
     const obj4 = { color: str };
     items1 = [authStore(WarningIcon, obj4), ];
-    const Text = tmp3(5762).Text;
+    const Text = tmp3(5761).Text;
     const intl2 = tmp3(1113).intl;
     if (num > 0) {
       const obj5 = { gameTitle: quest.config.messages.gameTitle };
@@ -516,15 +517,23 @@ export default function QuestBottomSheetConnected(questContentPosition) {
   const stateFromStores = obj.useStateFromStores(items, () => QuestStore.getQuest(require));
   let tmp4 = null;
   if (null != stateFromStores) {
-    const obj2 = {
+    let obj2 = {
       overrideVisibility: true,
       questOrQuests: stateFromStores,
-      questContent: require("QuestTypes").QuestContent.QUEST_BOTTOM_SHEET,
+      questContent: tmp(tmp2[14]).QuestContent.QUEST_BOTTOM_SHEET,
       questContentPosition,
       sourceQuestContent,
       children() {
-          const obj = { quest: stateFromStores, initialStep: importDefault, sourceQuestContent };
-          return authStore(QuestBottomSheet, obj);
+          let tmp3Result;
+          const obj = QuestTaskUtils;
+          if (obj.hasAchievementInPlatformTask(stateFromStores)) {
+            const obj2 = { quest: stateFromStores, sourceQuestContent };
+            tmp3Result = tmp3(QuestJoinServerSheetDefault, obj2);
+          } else {
+            const obj3 = { quest: stateFromStores, initialStep: importDefault, sourceQuestContent };
+            tmp3Result = tmp3(QuestBottomSheet, obj3);
+          }
+          return tmp3Result;
         }
     };
     const QuestContentImpressionTrackerNative = tmp(tmp2[17]).QuestContentImpressionTrackerNative;

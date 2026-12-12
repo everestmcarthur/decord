@@ -1,17 +1,17 @@
-// Module ID: 17023
-// Function ID: 17024
+// Module ID: 17035
+// Function ID: 17036
 // Name: ScanQrCodeSetting
-// Dependencies: [5, 6581, 12, 1631, 6588, 5809, 15317, 2125, 11869, 1113, 16926, 2]
+// Dependencies: [5, 6581, 12, 1631, 6588, 5808, 15326, 2125, 11874, 1113, 16936, 2]
 
-// Module 17023 (ScanQrCodeSetting)
+// Module 17035 (ScanQrCodeSetting)
 import intl2 from "intl" /* 1113 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6581 */;
 import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6588 */;
-import QrCodeIcon from "QrCodeIcon" /* 16926 */;
+import QrCodeIcon from "QrCodeIcon" /* 16936 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_12 from "module_12" /* 12 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingBuilders from "SettingBuilders" /* 11874 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3;
@@ -29,7 +29,7 @@ const debounceResult = module_12.debounce(_asyncToGenerator(async (arg0, value) 
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "IconComponent", done: "IconComponent" };
+      return { value: "JSON", done: null };
     }
   } else {
     let c2;
@@ -78,7 +78,7 @@ const debounceResult = module_12.debounce(_asyncToGenerator(async (arg0, value) 
           c2 = 0;
         }
         c3 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } catch (tmp18) {
       if (0 === c2) {

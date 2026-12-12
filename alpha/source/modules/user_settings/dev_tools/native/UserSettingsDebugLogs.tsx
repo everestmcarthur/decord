@@ -1,23 +1,23 @@
-// Module ID: 17721
-// Function ID: 17722
+// Module ID: 17740
+// Function ID: 17741
 // Name: UserSettingsDebugLogs
-// Dependencies: [32, 19, 17, 1071, 21, 5242, 575, 6990, 1634, 5953, 510, 7, 5762, 7420, 17064, 1113, 17722, 5671, 17723, 7626, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 6990, 1634, 5952, 510, 7, 5761, 7420, 17076, 1113, 17741, 5670, 17742, 7626, 2]
 // Exports: default
 
-// Module 17721 (UserSettingsDebugLogs)
+// Module 17740 (UserSettingsDebugLogs)
 import LogAggregator from "LogAggregator" /* 7 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
 import InputTypes from "InputTypes" /* 6990 */;
-import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 17722 */;
+import UserSettingsDebugLogsActionSheet from "UserSettingsDebugLogsActionSheet" /* 17741 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -173,9 +173,9 @@ export default function UserSettingsDebugLogs() {
     items[2] = str;
     items1 = [metroImportDefault(Text, obj2), ];
     const obj3 = { style: closure_0.code, variant: "body-sm/normal", children: items2 };
-    const Text2 = tmp4(5762).Text;
+    const Text2 = tmp4(5761).Text;
     const obj4 = { style: closure_0.code, variant: "body-sm/normal", color: "text-brand", children: "[" + item.category + "]: " };
-    const Text3 = tmp4(5762).Text;
+    const Text3 = tmp4(5761).Text;
     items2 = [metroImportAll(Text3, obj4), item.message];
     items1[1] = metroImportDefault(Text2, obj3);
     return metroImportDefault(tmp2, obj, index);

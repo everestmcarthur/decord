@@ -1,10 +1,10 @@
-// Module ID: 12952
-// Function ID: 12953
+// Module ID: 12957
+// Function ID: 12958
 // Name: SharedCustomThemeActionSheet
-// Dependencies: [32, 19, 17, 2185, 1071, 1391, 21, 5242, 575, 1258, 12953, 5301, 7652, 7651, 1113, 3183, 5762, 5630, 5776, 504, 2180, 6024, 7693, 1188, 1241, 2]
+// Dependencies: [32, 19, 17, 2185, 1071, 1391, 21, 5244, 575, 1258, 12958, 5303, 7652, 7651, 1113, 3183, 5761, 5629, 5775, 504, 2180, 6023, 7693, 1188, 1241, 2]
 // Exports: default
 
-// Module 12952 (SharedCustomThemeActionSheet)
+// Module 12957 (SharedCustomThemeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,17 +13,17 @@ import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5301 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5630 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5303 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5629 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6023 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12953 */;
+import CustomThemeMobileActionCreators from "CustomThemeMobileActionCreators" /* 12958 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import "react";
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,7 +71,7 @@ function PrimaryActionButton(onPressApply) {
     tmp6 = closure_12(ShinyButton, obj3);
   } else {
     const obj4 = { text: intl.string(require("intl").t["1Qm822"]), onPress: onPressApply, variant: "primary" };
-    const Button = tmp2(5776).Button;
+    const Button = tmp2(5775).Button;
     intl = tmp2(1113).intl;
     tmp6 = closure_12(Button, obj4);
   }
@@ -99,7 +99,7 @@ export default function _default(message) {
   let items4;
   let items5;
   let obj8;
-  const f104546 = (item) => "#" + item;
+  const f104713 = (item) => "#" + item;
   const sharedClientTheme = message.message.sharedClientTheme;
   let tmp = closure_14();
   let tmp2 = closure_7(null);
@@ -108,7 +108,7 @@ export default function _default(message) {
   let tmp4;
   const useState = first1.useState;
   if (undefined !== sharedClientTheme) {
-    let obj4 = { colors: colors.map(f104546), gradientColorStops: [], gradientAngle: null, baseMix: null };
+    let obj4 = { colors: colors.map(f104713), gradientColorStops: [], gradientAngle: null, baseMix: null };
     colors = sharedClientTheme.colors;
     ({ gradient_angle: obj2.gradientAngle, base_mix: obj2.baseMix } = sharedClientTheme);
     tmp4 = obj4;
@@ -133,7 +133,7 @@ export default function _default(message) {
     let tmp4;
     const tmp = closure_3;
     if (undefined !== sharedClientTheme) {
-      const obj = { colors: colors.map(f104546), gradientColorStops: [], gradientAngle: null, baseMix: null };
+      const obj = { colors: colors.map(f104713), gradientColorStops: [], gradientAngle: null, baseMix: null };
       colors = tmp2.colors;
       ({ gradient_angle: obj.gradientAngle, base_mix: obj.baseMix } = sharedClientTheme);
       tmp4 = obj;

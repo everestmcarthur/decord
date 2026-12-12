@@ -1,7 +1,7 @@
 // Module ID: 7475
 // Function ID: 7476
 // Name: ConnectedAccountsStore
-// Dependencies: [7476, 1071, 7477, 5105, 7606, 7607, 504, 572, 2]
+// Dependencies: [7476, 1071, 7477, 5107, 7606, 7607, 504, 572, 2]
 
 // Module 7475 (ConnectedAccountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 
 let closure_6, closure_7, integrations;
 
-const f93352 = (type) => {
+const f93504 = (type) => {
   const hasItem = set.has(type.type);
   let isSupportedResult = !hasItem;
   if (isSupportedResult) {
@@ -24,7 +24,7 @@ const f93352 = (type) => {
   }
   return isSupportedResult;
 };
-const f93353 = (type) => set.has(type.type);
+const f93505 = (type) => set.has(type.type);
 const items = [Constants.PlatformTypes.CONTACTS];
 const set = new Set(items);
 let c5 = true;
@@ -82,8 +82,8 @@ let obj = {
       const tmp = new ConnectedAccountRecord(item);
       return tmp;
     });
-    closure_6 = mapped.filter(f93352);
-    closure_7 = mapped.filter(f93353);
+    closure_6 = mapped.filter(f93504);
+    closure_7 = mapped.filter(f93505);
     c5 = false;
   },
   USER_CONNECTIONS_UPDATE: function handleConnectionsUpdate(local) {
@@ -109,8 +109,8 @@ let obj = {
           const tmp2 = new ConnectedAccountRecord(obj);
           return tmp2;
         });
-        closure_6 = mapped.filter(f93352);
-        closure_7 = mapped.filter(f93353);
+        closure_6 = mapped.filter(f93504);
+        closure_7 = mapped.filter(f93505);
         c5 = false;
       }
     }

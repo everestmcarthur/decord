@@ -1,14 +1,14 @@
-// Module ID: 16592
-// Function ID: 16593
+// Module ID: 16602
+// Function ID: 16603
 // Name: UserProfileEditableTileBannerImageButton
-// Dependencies: [19, 8711, 7847, 21, 8804, 504, 16586, 7666, 7693, 16538, 8717, 16593, 2]
+// Dependencies: [19, 8715, 7851, 21, 8808, 504, 16596, 7666, 7693, 16548, 8721, 16603, 2]
 // Exports: default
 
-// Module 16592 (UserProfileEditableTileBannerImageButton)
+// Module 16602 (UserProfileEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8715 */;
+import UserProfileStore from "UserProfileStore" /* 7851 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -26,7 +26,7 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
   const id = user.id;
   const tmp3 = guildId(7666);
   const analyticsLocations = tmp3(guildId(7693).EDIT_BANNER).analyticsLocations;
-  let obj = guildId(8804)(id, guildId);
+  let obj = guildId(8808)(id, guildId);
   const items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [guildId, id];
   const obj2 = id(504);
@@ -63,12 +63,12 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     tmp7 = flag;
   }
   if (null === pendingBanner) {
-    const tmp4Result = id(16586);
+    const tmp4Result = id(16596);
     const bannerAccessibleValue = tmp4Result.getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = { user, guildId, analyticsLocations, showRemoveBanner: tmp4Result2.showRemoveBanner(pendingBanner, currentProfileBanner) };
-    const tmpResult = tmp(16538);
-    tmp4Result2 = id(8717);
+    const tmpResult = tmp(16548);
+    tmp4Result2 = id(8721);
     tmpResult(obj3);
-    return jsx(tmp(16593), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
+    return jsx(tmp(16603), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
   }
 };

@@ -1,21 +1,21 @@
-// Module ID: 19570
-// Function ID: 19571
+// Module ID: 19588
+// Function ID: 19589
 // Name: renderChannelContent
-// Dependencies: [19, 17, 5799, 6101, 21, 5242, 1381, 19567, 6786, 19571, 5762, 6819, 8098, 18375, 2]
+// Dependencies: [19, 17, 5798, 6100, 21, 5244, 1381, 19585, 6786, 19589, 5761, 6819, 8102, 18394, 2]
 // Exports: default
 
-// Module 19570 (renderChannelContent)
+// Module 19588 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5798 */;
+import ReadStateConstants from "ReadStateConstants" /* 6100 */;
 import LockIcon from "LockIcon" /* 6819 */;
-import WarningIcon from "WarningIcon" /* 8098 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19567 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19571 */;
+import WarningIcon from "WarningIcon" /* 8102 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19585 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19589 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -115,7 +115,7 @@ function ChannelContent(arg0) {
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
       const obj12 = { locked: needSubscriptionToAccess, isInMainTabsExperiment: true };
-      isSubscriptionGated = tmp9(tmp2(18375), obj12);
+      isSubscriptionGated = tmp9(tmp2(18394), obj12);
     }
     items3[2] = isSubscriptionGated;
     tmp11Result = tmp11(tmp10, obj8);

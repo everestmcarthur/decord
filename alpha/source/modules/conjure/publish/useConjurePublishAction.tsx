@@ -1,30 +1,30 @@
-// Module ID: 10839
-// Function ID: 10840
+// Module ID: 10845
+// Function ID: 10846
 // Name: useConjurePublishAction
-// Dependencies: [5, 19, 2171, 7847, 5091, 5172, 5148, 5113, 5174, 5425, 7825, 1071, 5426, 7736, 7846, 10840, 7667, 7889, 7813, 10841, 1113, 4381, 10857, 10858, 10851, 572, 7857, 10847, 2125, 10865, 7875, 10849, 504, 10856, 10866, 2]
+// Dependencies: [5, 19, 2171, 7851, 5093, 5174, 5150, 5115, 5176, 5423, 7826, 1071, 5424, 7736, 7850, 10846, 7667, 7893, 7813, 10847, 1113, 4381, 10860, 10861, 10857, 572, 7861, 10853, 2125, 10868, 7879, 10855, 504, 10835, 10869, 2]
 // Exports: default, isConjureLiveNameOutdated, isConjureProjectPublishing, publishGuildId
 
-// Module 10839 (useConjurePublishAction)
+// Module 10845 (useConjurePublishAction)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7667 */;
 import ConjureUtils from "ConjureUtils" /* 7736 */;
-import conjureAppInServer from "conjureAppInServer" /* 7846 */;
-import UserActionCreators from "UserActionCreators" /* 7857 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10856 */;
-import conjurePublishAction2 from "conjurePublishAction" /* 10865 */;
+import conjureAppInServer from "conjureAppInServer" /* 7850 */;
+import UserActionCreators from "UserActionCreators" /* 7861 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10835 */;
+import conjurePublishAction2 from "conjurePublishAction" /* 10868 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5425 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
+import UserProfileStore from "UserProfileStore" /* 7851 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5423 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7826 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ let _require;
 
 let closure_12;
 let map1;
-const f100074 = () => {
+const f100241 = () => {
 
 };
 function approvalPending(projectId) {
@@ -51,15 +51,15 @@ function approvalPending(projectId) {
 function readPublishSubject(id, arg1) {
   let canResult;
   let canResult1;
-  let flag2;
+  let flag;
   let name;
   let obj4;
   let obj5;
   let obj6;
-  let tmp13;
-  let tmp20Result;
-  let tmp20Result3;
-  let tmp8;
+  let tmp16Result;
+  let tmp16Result3;
+  let tmp25;
+  let tmp9;
   const project = ConjureProjectStore.getProject(id);
   if (null == project) {
     return null;
@@ -81,17 +81,8 @@ function readPublishSubject(id, arg1) {
     if (null != tmp2) {
       guild = GuildStore.getGuild(tmp2);
     }
-    const obj3 = { project, guildId: tmp2, appChannelId: findConjureChannelIdResult, ownerInstallMissing: tmp8, input: obj4 };
-    tmp8 = "user" === project.install_scope && map1(project);
-    if (tmp8) {
-      const integrationStatus = obj.getIntegrationStatus(id);
-      let prop;
-      if (integrationStatus != null) {
-        prop = integrationStatus.owner_authorization_revoked;
-      }
-      tmp8 = true === prop;
-    }
-    obj4 = { installScope: project.install_scope, status: ConjurePublishStatusStore.getPublishStatus(id), integrationStatus: ConjureProjectStore.getIntegrationStatus(id), guildName: name, appChannelName: tmp13, appChannelPending: obj5.isAppChannelPending(id), canManageGuild: canResult, allowableBotPermissions: obj6.conjureAllowableBotPermissions(project, guild, ConjureProjectStore.getIntegrationStatus(id)), canManageChannels: canResult1, usesAppChannels: tmp20Result.projectUsesAppChannels(project), botInGuild: tmp20Result3.readConjureBotInGuild(project, tmp2), liveNameOutdated: flag2 };
+    const obj3 = { project, guildId: tmp2, appChannelId: findConjureChannelIdResult, input: obj4 };
+    obj4 = { installScope: project.install_scope, status: ConjurePublishStatusStore.getPublishStatus(id), integrationStatus: ConjureProjectStore.getIntegrationStatus(id), guildName: name, appChannelName: tmp9, appChannelPending: obj5.isAppChannelPending(id), canManageGuild: canResult, allowableBotPermissions: obj6.conjureAllowableBotPermissions(project, guild, ConjureProjectStore.getIntegrationStatus(id)), canManageChannels: canResult1, usesAppChannels: tmp16Result.projectUsesAppChannels(project), botInGuild: tmp16Result3.readConjureBotInGuild(project, tmp2), liveNameOutdated: flag, ownerInstallMissing: tmp25 };
     name = undefined;
     obj5 = ConjurePublishStatusStore;
     if (guild != null) {
@@ -100,7 +91,7 @@ function readPublishSubject(id, arg1) {
     if (name == null) {
       name = null;
     }
-    tmp13 = null;
+    tmp9 = null;
     if (null != findConjureChannelIdResult) {
       const channel = ChannelStore.getChannel(findConjureChannelIdResult);
       let name1;
@@ -110,7 +101,7 @@ function readPublishSubject(id, arg1) {
       if (name1 == null) {
         name1 = null;
       }
-      tmp13 = name1;
+      tmp9 = name1;
     }
     canResult = null;
     if (null != guild) {
@@ -121,17 +112,26 @@ function readPublishSubject(id, arg1) {
     if (null != guild) {
       canResult1 = PermissionStore.can(Permissions.MANAGE_CHANNELS, guild);
     }
-    tmp20Result = ConjureProjectTypes;
-    flag2 = false;
-    tmp20Result3 = conjureAppInServer;
-    const tmp20Result4 = ConjureProjectTypes;
-    if (tmp20Result4.usesPreviewApp(project)) {
+    tmp16Result = ConjureProjectTypes;
+    flag = false;
+    tmp16Result3 = conjureAppInServer;
+    const tmp16Result4 = ConjureProjectTypes;
+    if (tmp16Result4.usesPreviewApp(project)) {
       const application = ApplicationStore.getApplication(project.application_id);
       let name2;
       if (application != null) {
         name2 = application.name;
       }
-      flag2 = null != name2 && name2 !== project.name;
+      flag = null != name2 && name2 !== project.name;
+    }
+    tmp25 = "user" === project.install_scope && map1(project);
+    if (tmp25) {
+      const integrationStatus = obj.getIntegrationStatus(id);
+      let prop;
+      if (integrationStatus != null) {
+        prop = integrationStatus.owner_authorization_revoked;
+      }
+      tmp25 = true === prop;
     }
     return obj3;
   }
@@ -141,6 +141,8 @@ function requestConjureInstallConsent() {
 }
 let obj = function _requestConjureInstallConsent() {
   obj = _asyncToGenerator(async function(arg0, value) {
+    let application;
+    let obj17;
     let closure_0 = arg0;
     let closure_1 = value;
     if (c7 === 2) {
@@ -153,7 +155,7 @@ let obj = function _requestConjureInstallConsent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -165,7 +167,6 @@ let obj = function _requestConjureInstallConsent() {
         let promise;
         let fail;
         let prop;
-        let application;
         c7 = 2;
         if (0 === c6) {
           if (arg0 === 1) {
@@ -176,31 +177,32 @@ let obj = function _requestConjureInstallConsent() {
             const obj4 = { value, done: true };
             return obj4;
           } else {
+            let closure_3 = tmp4;
             project = undefined;
             guildId = undefined;
             length = undefined;
             closure_6 = undefined;
             close = undefined;
             promise = undefined;
-            fail = function fail(arg0) {
-              closure_1_4.push(arg0);
+            fail = function fail(error) {
+              closure_4.push(error);
             };
             project = project.getProject(closure_0);
             prop = undefined;
-            const tmp51 = closure_1;
+            const tmp58 = closure_1;
             if (project != null) {
               prop = project.preview_application_id;
             }
             if (null != project) {
               if (null != prop) {
-                const obj13 = require("ConjureInstallTarget");
-                guildId = obj13.conjureInstallGuildId(project, tmp51);
-                length = [];
-                const obj14 = require("ApplicationActionCreators");
-                application = obj14.fetchApplication(prop);
-                c6 = 1;
+                const obj16 = require("ConjureInstallTarget");
+                const result = obj16.conjureInstallGuildId(project, tmp58);
+                guildId = result;
+                c5 = 1;
+                c6 = 3;
                 c7 = 1;
-                const obj5 = { value: application.catch(fail), done: false };
+                const obj5 = { value: obj17.claimConjureInstallGuild(project, result), done: false };
+                obj17 = require("ConjureInstallTarget");
                 return obj5;
               }
             }
@@ -208,6 +210,10 @@ let obj = function _requestConjureInstallConsent() {
             return { value: "failed", done: true };
           }
         } else if (1 === c6) {
+          c5 = 0;
+          c7 = 3;
+          return { value: "failed", done: true };
+        } else if (2 === c6) {
           if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -224,81 +230,96 @@ let obj = function _requestConjureInstallConsent() {
             promise = new Promise((arg0) => {
               let closure_1_7 = arg0;
             });
-            c5 = 1;
+            c5 = 2;
             const obj7 = { applicationId: prop, application, guildId, onClose: close };
             const openConjureAppInstallModal = closure_132_1(closure_132_2[17]).openConjureAppInstallModal;
-            const tmp45 = closure_132_1(closure_132_2[17]);
-            const application1 = closure_132_5.getApplication(prop);
-            application = application1;
-            if (application1 == null) {
-              application = null;
-            }
-            c6 = 4;
+            const tmp52 = closure_132_1(closure_132_2[17]);
+            application = closure_132_5.getApplication(prop) ?? null;
+            c6 = 6;
             c7 = 1;
             const obj9 = { value: openConjureAppInstallModal(obj7), done: false };
             return obj9;
           }
-        } else if (2 === c6) {
-          c5 = 0;
-          c7 = 3;
-          return { value: "failed", done: true };
         } else if (3 === c6) {
           if (arg0 === 1) {
             c7 = 3;
             throw value;
           } else if (arg0 === 2) {
+            c5 = 0;
             c7 = 3;
             const obj10 = { value, done: true };
             return obj10;
           } else {
-            const obj8 = closure_132_0(closure_132_2[18]);
-            const project1 = obj8.getProject(closure_0);
-            c6 = 6;
+            c5 = 0;
+            length = [];
+            const obj11 = closure_132_0(closure_132_2[16]);
+            const application1 = obj11.fetchApplication(prop);
+            c6 = 2;
             c7 = 1;
-            const obj11 = { value: project1.catch(fail), done: false };
-            return obj11;
+            const obj12 = { value: application1.catch(fail), done: false };
+            return obj12;
           }
         } else if (4 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 0;
-            c7 = 3;
-            const obj12 = { value, done: true };
-            return obj12;
-          } else {
-            c6 = 5;
-            c7 = 1;
-            const obj15 = { value: promise, done: false };
-            return obj15;
-          }
+          c5 = 0;
+          c7 = 3;
+          return { value: "failed", done: true };
         } else if (5 === c6) {
           if (arg0 === 1) {
             c7 = 3;
             throw value;
           } else if (arg0 === 2) {
+            c7 = 3;
+            const obj13 = { value, done: true };
+            return obj13;
+          } else {
+            const obj8 = closure_132_0(closure_132_2[18]);
+            const project1 = obj8.getProject(closure_0);
+            c6 = 8;
+            c7 = 1;
+            const obj14 = { value: project1.catch(fail), done: false };
+            return obj14;
+          }
+        } else if (6 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
             c5 = 0;
             c7 = 3;
-            const obj16 = { value, done: true };
-            return obj16;
+            const obj15 = { value, done: true };
+            return obj15;
+          } else {
+            c6 = 7;
+            c7 = 1;
+            const obj18 = { value: promise, done: false };
+            return obj18;
+          }
+        } else if (7 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            c7 = 3;
+            const obj19 = { value, done: true };
+            return obj19;
           } else {
             closure_6 = value;
             c5 = 0;
             const obj3 = closure_132_0(closure_132_2[15]);
-            const result = obj3.repairConjureGuildHints(project, guildId);
-            c6 = 3;
+            const result1 = obj3.repairConjureGuildHints(project, guildId);
+            c6 = 5;
             c7 = 1;
-            const obj17 = { value: result.catch(fail), done: false };
-            return obj17;
+            const obj20 = { value: result1.catch(fail), done: false };
+            return obj20;
           }
         } else if (arg0 === 1) {
           c7 = 3;
           throw value;
         } else if (arg0 === 2) {
           c7 = 3;
-          const obj18 = { value, done: true };
-          return obj18;
+          const obj21 = { value, done: true };
+          return obj21;
         } else {
           let str = "cancelled";
           if (closure_6) {
@@ -312,12 +333,14 @@ let obj = function _requestConjureInstallConsent() {
           obj = { value: str, done: true };
           return obj;
         }
-      } catch (tmp31) {
+      } catch (tmp38) {
         if (0 === c5) {
           c7 = 3;
-          throw tmp31;
+          throw tmp38;
+        } else if (1 === tmp39) {
+          c6 = 1;
         } else {
-          c6 = 2;
+          c6 = 4;
         }
       }
     }
@@ -325,34 +348,33 @@ let obj = function _requestConjureInstallConsent() {
   return obj(...arguments);
 };
 obj = function _startPublish() {
-  obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
+  obj = _asyncToGenerator(async (arg0, value, arg2, arg3) => {
+    let c5;
+    let c6;
+    let obj10;
+    let tmp;
     let closure_0 = arg0;
-    const isUpdate = arg1;
+    let closure_1 = value;
     let closure_2 = arg2;
     let closure_3 = arg3;
-    let c8 = 0;
-    let c9 = 0;
-    let c7 = 0;
-    return (async (arg0, value, arg2, arg3) => {
-      let c5;
-      let c6;
-      let obj9;
-      let projectId;
-      let tmp;
-      if (c9 === 2) {
-        c9 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+    if (c9 === 2) {
+      c9 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else {
+      const flag = true;
+      if (tmp3 === 3) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
+        let c7;
         try {
+          let closure_4;
           let selected_destination_id;
           let closure_8;
           let closure_9;
@@ -365,9 +387,10 @@ obj = function _startPublish() {
               throw value;
             } else if (arg0 === 2) {
               c9 = 3;
-              return { value, done: true };
+              const obj4 = { value, done: true };
+              return obj4;
             } else {
-              closure_5 = tmp;
+              let closure_5 = tmp;
               closure_4 = tmp4;
               closure_2 = closure_3;
               selected_destination_id = undefined;
@@ -382,8 +405,8 @@ obj = function _startPublish() {
               c7 = 2;
               c8 = 3;
               c9 = 1;
-              const obj5 = { value: obj9.requestPublishOptions(id), done: false };
-              obj9 = require("conjurePublishConnection");
+              const obj5 = { value: obj10.requestPublishOptions(id), done: false };
+              obj10 = require("conjurePublishConnection");
               return obj5;
             }
           } else if (1 === tmp4) {
@@ -392,7 +415,7 @@ obj = function _startPublish() {
             throw closure_6;
           } else if (2 === tmp4) {
             c7 = 1;
-            message = closure_6;
+            let message = closure_6;
             let _Error = Error;
             const showError2 = tmp.showError;
             if (message instanceof Error) {
@@ -405,7 +428,8 @@ obj = function _startPublish() {
             c7 = 0;
             closure_133_26.delete(id);
             c9 = 3;
-            return { value: undefined, done: true };
+            const obj6 = { value: undefined, done: true };
+            return obj6;
           } else {
             if (3 === tmp4) {
               if (arg0 === 1) {
@@ -415,13 +439,15 @@ obj = function _startPublish() {
                 c7 = 0;
                 closure_133_26.delete(id);
                 c9 = 3;
-                return { value, done: true };
+                const obj7 = { value, done: true };
+                return obj7;
               } else {
                 closure_8 = value;
                 if (1 === closure_8.destinations.length) {
                   const tmp8 = closure_4;
                   selected_destination_id = closure_8.selected_destination_id;
                 } else {
+                  let tmp6 = tmp;
                   let tmp7 = closure_8;
                   c8 = 4;
                   c9 = 1;
@@ -465,7 +491,7 @@ obj = function _startPublish() {
                     tmp26 = null == closure_0.appChannelId;
                   }
                   if (tmp26) {
-                    tmp26 = !isUpdate.isUpdate;
+                    tmp26 = !closure_1.isUpdate;
                   }
                   closure_9 = tmp26;
                   const tmp32 = closure_9;
@@ -473,7 +499,8 @@ obj = function _startPublish() {
                     closure_133_23(id, true);
                   }
                   const obj3 = closure_133_0(closure_133_2[19]);
-                  const publishProjectResult = obj3.publishProject(id, selected_destination_id, closure_2);
+                  const obj9 = { adds: closure_1.adds };
+                  const publishProjectResult = obj3.publishProject(id, selected_destination_id, closure_2, obj9);
                   let nextPromise = publishProjectResult.then(function(ok) {
                     if (true === ok.ok) {
                       return ok;
@@ -489,28 +516,31 @@ obj = function _startPublish() {
                       const _Error = Error;
                       const self = this;
                       const self2 = this;
-                      const error = new Error(isUpdate(tmp8[22])(ok));
+                      const error = new Error(closure_1(tmp8[22])(ok));
                       throw error;
                     }
                   });
                   nextPromise.then((result) => {
                     const channel_skipped = result;
-                    let tmp = closure_1_0;
+                    let tmp = closure_5;
                     const showConfirmation = closure_5.showConfirmation;
                     const intl = closure_1_0(closure_1_2[20]).intl;
-                    showConfirmation(intl.string(isUpdate(closure_1_2[21]).S6Px3n));
-                    obj = closure_1_0(closure_1_2[23]);
-                    const conjurePublishEval = obj.requestConjurePublishEval(projectId);
-                    const tmp4 = projectId;
+                    const string = intl.string;
+                    const adds = closure_1.adds;
+                    const tmp4 = closure_1_1(closure_1_2[21]);
+                    showConfirmation(string(adds ? tmp4.HskzlW : tmp4.S6Px3n));
+                    const tmp2Result = closure_1_0(closure_1_2[23]);
+                    const conjurePublishEval = tmp2Result.requestConjurePublishEval(projectId);
+                    const tmp6 = projectId;
                     if (null != channel_skipped.guildId) {
-                      const fetchProfile = tmp(tmp2[26]).fetchProfile;
-                      tmp(closure_1_2[26]);
-                      const tmpResult3 = tmp(closure_1_2[14]);
-                      const profile = fetchProfile(tmpResult3.conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
-                      profile.catch(f100074);
+                      const fetchProfile = tmp2(tmp3[26]).fetchProfile;
+                      closure_1_0(closure_1_2[26]);
+                      const tmp2Result5 = closure_1_0(closure_1_2[14]);
+                      const profile = fetchProfile(tmp2Result5.conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
+                      profile.catch(f100241);
                     }
-                    const tmpResult4 = tmp(closure_1_2[24]);
-                    result = tmpResult4.refreshPublishedProject(tmp4, { isPreview: false });
+                    const tmp2Result6 = closure_1_0(closure_1_2[24]);
+                    result = tmp2Result6.refreshPublishedProject(tmp6, { isPreview: false });
                     const catchPromise1 = result.catch(() => {
 
                     });
@@ -524,7 +554,7 @@ obj = function _startPublish() {
                       return tmp;
                     });
                     const cleanupPromise = nextPromise.finally(() => {
-                      obj = isUpdate(closure_2_2[25]);
+                      obj = closure_2_1(closure_2_2[25]);
                       const obj2 = { type: "CONJURE_PROJECT_APP_CHANNEL_PENDING", projectId, pending: false };
                       obj.dispatch(obj2);
                     });
@@ -532,7 +562,7 @@ obj = function _startPublish() {
 
                     });
                   }, (message) => {
-                    obj = isUpdate(closure_2[25]);
+                    obj = closure_1(closure_2[25]);
                     const obj2 = { type: "CONJURE_PROJECT_APP_CHANNEL_PENDING", projectId, pending: false };
                     obj.dispatch(obj2);
                     const tmp = projectId;
@@ -542,7 +572,7 @@ obj = function _startPublish() {
                       const intl = closure_0(tmp3[20]).intl;
                       message = intl.string(tmp2(tmp3[21]).gMWZeG);
                     }
-                    const tmp2Result = isUpdate(closure_2[25]);
+                    const tmp2Result = closure_1(closure_2[25]);
                     tmp2Result.dispatch({ type: "CONJURE_PROJECT_PUBLISH_FAILED", projectId: tmp, message });
                     closure_1_5.showError(message);
                   });
@@ -550,24 +580,24 @@ obj = function _startPublish() {
               }
               const showError = tmp.showError;
               let intl = closure_133_0(closure_133_2[20]).intl;
-              showError(intl.string(closure_133_1(closure_133_2[21])["TD/ze/"]));
+              const showErrorResult = showError(intl.string(closure_133_1(closure_133_2[21])["TD/ze/"]));
             }
             c9 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
-        } catch (tmp83) {
-          closure_6 = tmp83;
+        } catch (tmp86) {
+          closure_6 = tmp86;
           if (0 === c7) {
             c9 = 3;
-            throw tmp83;
-          } else if (1 === tmp85) {
+            throw tmp86;
+          } else if (1 === tmp88) {
             c8 = 1;
           } else {
             c8 = 2;
           }
         }
       }
-    })();
+    }
   });
   return obj(...arguments);
 };
@@ -593,7 +623,7 @@ obj = function _waitForAppChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -692,7 +722,7 @@ obj = function _runConjurePublishAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -725,7 +755,7 @@ obj = function _runConjurePublishAction() {
               closure_9 = undefined;
               c9 = 1;
               c10 = 1;
-              return { value: "format", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             if (1 === c9) {
@@ -750,7 +780,7 @@ obj = function _runConjurePublishAction() {
                     }
                     let ownerInstallMissing;
                     if (tmp != null) {
-                      ownerInstallMissing = tmp.ownerInstallMissing;
+                      ownerInstallMissing = tmp.input.ownerInstallMissing;
                     }
                     if (true === ownerInstallMissing) {
                       closure_134_26.add(closure_0);
@@ -764,7 +794,7 @@ obj = function _runConjurePublishAction() {
                   }
                 }
                 c10 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else if (2 === c9) {
               c8 = 0;
@@ -922,7 +952,7 @@ obj = function _continuePublish() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c8;
@@ -949,15 +979,15 @@ obj = function _continuePublish() {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === tmp53.intent) {
                 const requestConsent = platform.requestConsent;
-                let f142034 = requestConsent;
+                let f142280 = requestConsent;
                 if (requestConsent == null) {
-                  f142034 = (arg0) => closure_2_20(arg0, closure_1_4);
+                  f142280 = (arg0) => closure_2_20(arg0, closure_1_4);
                 }
                 set.add(closure_0);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f142034(closure_0), done: false };
+                const obj4 = { value: f142280(closure_0), done: false };
                 return obj4;
               } else {
                 closure_7 = closure_134_19(closure_0, c4);
@@ -987,7 +1017,7 @@ obj = function _continuePublish() {
             return obj6;
           } else {
             c10 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else if (3 === c9) {
           if (arg0 === 1) {
@@ -1012,7 +1042,7 @@ obj = function _continuePublish() {
           return obj;
         }
         c10 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp45) {
         closure_7 = tmp45;
         if (0 === c8) {
@@ -1049,9 +1079,9 @@ export default function useConjurePublishAction(arg0, arg1) {
   let guildName;
   let installScope;
   let integrationStatus;
-  let memo;
   let ownerInstallMissing;
   let project;
+  let publishAdds;
   let publishing;
   let status;
   let tmp25;
@@ -1061,7 +1091,7 @@ export default function useConjurePublishAction(arg0, arg1) {
   context = arg1;
   obj = guildId;
   if (arg1 == null) {
-    context = guildId.useContext(memo);
+    context = guildId.useContext(ownerInstallMissing);
   }
   let guildId1;
   if (context != null) {
@@ -1076,14 +1106,15 @@ export default function useConjurePublishAction(arg0, arg1) {
   const items1 = [arg0, guildId1];
   const stateFromStoresObject = obj2.useStateFromStoresObject(items, () => {
     let appChannelId;
-    let flag3;
     let flag4;
     let flag5;
-    let ownerInstallMissing;
+    let flag6;
+    let flag7;
     let prop;
+    let publishAdds;
     let publishApprovalUrl;
     let publishFailure;
-    let tmp11;
+    let tmp10;
     let tmp2 = null;
     if (null != closure_0) {
       tmp2 = null;
@@ -1091,11 +1122,7 @@ export default function useConjurePublishAction(arg0, arg1) {
         tmp2 = readPublishSubject(tmp, tmp3);
       }
     }
-    obj = { viewerCanPublish: null != tmp2 && authStore2(tmp2.project), ownerInstallMissing: true === ownerInstallMissing, project, guildId, appChannelId, publishing: tmp11, failure: publishFailure, approvalUrl: publishApprovalUrl, installScope, status, integrationStatus, guildName, appChannelName, appChannelPending: flag3, canManageGuild, allowableBotPermissions: prop, canManageChannels, usesAppChannels: flag4, botInGuild, liveNameOutdated: flag5 };
-    ownerInstallMissing = undefined;
-    if (tmp2 != null) {
-      ownerInstallMissing = tmp2.ownerInstallMissing;
-    }
+    obj = { viewerCanPublish: null != tmp2 && authStore2(tmp2.project), project, guildId, appChannelId, publishing: tmp10, publishAdds, failure: publishFailure, approvalUrl: publishApprovalUrl, installScope, status, integrationStatus, guildName, appChannelName, appChannelPending: flag4, canManageGuild, allowableBotPermissions: prop, canManageChannels, usesAppChannels: flag5, botInGuild, liveNameOutdated: flag6, ownerInstallMissing: flag7 };
     project = undefined;
     if (tmp2 != null) {
       project = tmp2.project;
@@ -1117,8 +1144,8 @@ export default function useConjurePublishAction(arg0, arg1) {
     if (appChannelId == null) {
       appChannelId = null;
     }
-    tmp11 = null != tmp;
-    if (tmp11) {
+    tmp10 = null != tmp;
+    if (tmp10) {
       let flag = false;
       const obj2 = ConjurePublishStatusStore;
       if (null != ConjurePublishStatusStore.getPublishApprovalUrl(closure_0)) {
@@ -1128,10 +1155,10 @@ export default function useConjurePublishAction(arg0, arg1) {
           stage = publishProgress.stage;
         }
         flag = null == stage || "preparing" === stage || "approval" === stage;
-        const tmp14 = null == stage || "preparing" === stage || "approval" === stage;
+        const tmp13 = null == stage || "preparing" === stage || "approval" === stage;
       }
-      let tmp15 = !flag;
-      if (tmp15) {
+      let tmp14 = !flag;
+      if (tmp14) {
         let isProjectPublishingResult = ConjurePublishStatusStore.isProjectPublishing(tmp);
         const obj3 = ConjurePublishStatusStore;
         if (!isProjectPublishingResult) {
@@ -1142,9 +1169,13 @@ export default function useConjurePublishAction(arg0, arg1) {
           }
           isProjectPublishingResult = true === publishing;
         }
-        tmp15 = isProjectPublishingResult;
+        tmp14 = isProjectPublishingResult;
       }
-      tmp11 = tmp15;
+      tmp10 = tmp14;
+    }
+    publishAdds = null;
+    if (null != closure_0) {
+      publishAdds = ConjurePublishStatusStore.getPublishAdds(tmp);
     }
     publishFailure = null;
     if (null != closure_0) {
@@ -1152,7 +1183,7 @@ export default function useConjurePublishAction(arg0, arg1) {
     }
     publishApprovalUrl = null;
     if (null != closure_0) {
-      let flag2 = false;
+      let flag3 = false;
       const obj4 = ConjurePublishStatusStore;
       if (null != ConjurePublishStatusStore.getPublishApprovalUrl(closure_0)) {
         const publishProgress1 = obj4.getPublishProgress(tmp);
@@ -1160,11 +1191,11 @@ export default function useConjurePublishAction(arg0, arg1) {
         if (publishProgress1 != null) {
           stage1 = publishProgress1.stage;
         }
-        flag2 = null == stage1 || "preparing" === stage1 || "approval" === stage1;
-        const tmp24 = null == stage1 || "preparing" === stage1 || "approval" === stage1;
+        flag3 = null == stage1 || "preparing" === stage1 || "approval" === stage1;
+        const tmp25 = null == stage1 || "preparing" === stage1 || "approval" === stage1;
       }
       publishApprovalUrl = null;
-      if (flag2) {
+      if (flag3) {
         publishApprovalUrl = ConjurePublishStatusStore.getPublishApprovalUrl(tmp);
       }
     }
@@ -1203,12 +1234,12 @@ export default function useConjurePublishAction(arg0, arg1) {
     if (appChannelName == null) {
       appChannelName = null;
     }
-    flag3 = undefined;
+    flag4 = undefined;
     if (tmp2 != null) {
-      flag3 = tmp2.input.appChannelPending;
+      flag4 = tmp2.input.appChannelPending;
     }
-    if (flag3 == null) {
-      flag3 = false;
+    if (flag4 == null) {
+      flag4 = false;
     }
     canManageGuild = undefined;
     if (tmp2 != null) {
@@ -1231,12 +1262,12 @@ export default function useConjurePublishAction(arg0, arg1) {
     if (canManageChannels == null) {
       canManageChannels = null;
     }
-    flag4 = undefined;
+    flag5 = undefined;
     if (tmp2 != null) {
-      flag4 = tmp2.input.usesAppChannels;
+      flag5 = tmp2.input.usesAppChannels;
     }
-    if (flag4 == null) {
-      flag4 = false;
+    if (flag5 == null) {
+      flag5 = false;
     }
     botInGuild = undefined;
     if (tmp2 != null) {
@@ -1245,16 +1276,23 @@ export default function useConjurePublishAction(arg0, arg1) {
     if (botInGuild == null) {
       botInGuild = null;
     }
-    flag5 = undefined;
+    flag6 = undefined;
     if (tmp2 != null) {
-      flag5 = tmp2.input.liveNameOutdated;
+      flag6 = tmp2.input.liveNameOutdated;
     }
-    if (flag5 == null) {
-      flag5 = false;
+    if (flag6 == null) {
+      flag6 = false;
+    }
+    flag7 = undefined;
+    if (tmp2 != null) {
+      flag7 = tmp2.input.ownerInstallMissing;
+    }
+    if (flag7 == null) {
+      flag7 = false;
     }
     return obj;
   }, items1);
-  ({ publishing, approvalUrl, project } = stateFromStoresObject);
+  ({ publishing, publishAdds, approvalUrl, project } = stateFromStoresObject);
   guildId = stateFromStoresObject.guildId;
   installScope = stateFromStoresObject.installScope;
   status = stateFromStoresObject.status;
@@ -1268,13 +1306,14 @@ export default function useConjurePublishAction(arg0, arg1) {
   usesAppChannels = stateFromStoresObject.usesAppChannels;
   botInGuild = stateFromStoresObject.botInGuild;
   const liveNameOutdated = stateFromStoresObject.liveNameOutdated;
-  const items2 = [project, installScope, status, integrationStatus, guildName, appChannelName, appChannelPending, canManageGuild, allowableBotPermissions, canManageChannels, usesAppChannels, botInGuild, liveNameOutdated];
-  ({ viewerCanPublish, ownerInstallMissing, failure, appChannelId } = stateFromStoresObject);
-  memo = obj.useMemo(() => {
+  ownerInstallMissing = stateFromStoresObject.ownerInstallMissing;
+  const items2 = [project, installScope, status, integrationStatus, guildName, appChannelName, appChannelPending, canManageGuild, allowableBotPermissions, canManageChannels, usesAppChannels, botInGuild, liveNameOutdated, ownerInstallMissing];
+  ({ viewerCanPublish, failure, appChannelId } = stateFromStoresObject);
+  const memo = obj.useMemo(() => {
     let tmp = null;
     if (null != project) {
-      tmp = { installScope, status, integrationStatus, guildName, appChannelName, appChannelPending, canManageGuild, allowableBotPermissions, canManageChannels, usesAppChannels, botInGuild, liveNameOutdated };
-      obj = { installScope, status, integrationStatus, guildName, appChannelName, appChannelPending, canManageGuild, allowableBotPermissions, canManageChannels, usesAppChannels, botInGuild, liveNameOutdated };
+      tmp = { installScope, status, integrationStatus, guildName, appChannelName, appChannelPending, canManageGuild, allowableBotPermissions, canManageChannels, usesAppChannels, botInGuild, liveNameOutdated, ownerInstallMissing };
+      obj = { installScope, status, integrationStatus, guildName, appChannelName, appChannelPending, canManageGuild, allowableBotPermissions, canManageChannels, usesAppChannels, botInGuild, liveNameOutdated, ownerInstallMissing };
     }
     return tmp;
   }, items2);
@@ -1301,7 +1340,7 @@ export default function useConjurePublishAction(arg0, arg1) {
     }
     tmp9 = "bot" === surface;
   }
-  let closure_19 = tmp9;
+  let closure_20 = tmp9;
   let id;
   const useEffect = obj.useEffect;
   if (project != null) {
@@ -1315,7 +1354,7 @@ export default function useConjurePublishAction(arg0, arg1) {
       isConjureLiveResult = null != guildId;
     }
     if (isConjureLiveResult) {
-      isConjureLiveResult = closure_19;
+      isConjureLiveResult = closure_20;
     }
     if (isConjureLiveResult) {
       isConjureLiveResult = null != publishState;
@@ -1329,7 +1368,7 @@ export default function useConjurePublishAction(arg0, arg1) {
       UserActionCreators;
       const obj2 = conjureAppInServer;
       const profile = fetchProfile(obj2.conjureProductionBotUserId(tmp), { withMutualGuilds: true });
-      profile.catch(f100074);
+      profile.catch(f100241);
     }
   }, items3);
   let application_id;
@@ -1370,12 +1409,12 @@ export default function useConjurePublishAction(arg0, arg1) {
   if (publishing) {
     tmp19 = arg0;
   }
-  let stringResult = tmp18(tmp19);
+  let tmp26Result = tmp18(tmp19);
   const items6 = [arg0, context];
   if (null != context) {
     if (null != memo) {
       if (null != memo1) {
-        let obj3 = { canPublish: viewerCanPublish, publishing, awaitingApproval: null != approvalUrl, ownerInstallMissing };
+        let obj3 = { canPublish: viewerCanPublish, publishing, awaitingApproval: null != approvalUrl };
         const tmp3Result2 = tmp3(guildId1[29]);
         const result = tmp3Result2.conjurePublishButtonState(memo, obj3);
         if ("hidden" === result) {
@@ -1388,18 +1427,25 @@ export default function useConjurePublishAction(arg0, arg1) {
             const intl = tmp3(tmp4[20]).intl;
             label = intl.string(tmp17(tmp4[21]).qru9M5);
           }
-          let obj4 = { state: result, status: memo.status, guildId, appChannelId, failure: tmp25, showsProgress: null != stringResult, label, disabled: publishing, run: tmp21 };
+          let obj4 = { state: result, status: memo.status, guildId, appChannelId, failure: tmp25, showsProgress: null != tmp26Result, label, disabled: publishing, run: tmp21 };
           const merged = Object.assign(memo1);
           tmp25 = null;
           if (!publishing) {
             tmp25 = failure;
           }
           if (publishing) {
-            if (stringResult == null) {
+            if (tmp26Result == null) {
               const intl2 = tmp3(tmp4[20]).intl;
-              stringResult = intl2.string(tmp17(tmp4[21]).Rhx0rn);
+              if (publishAdds == null) {
+                let ygxMYI;
+                if (!memo1.adds) {
+                  ygxMYI = tmp17(tmp4[21]).Rhx0rn;
+                }
+                tmp26Result = tmp26(ygxMYI);
+              }
+              ygxMYI = tmp17(tmp4[21]).ygxMYI;
             }
-            label = stringResult;
+            label = tmp26Result;
           }
           if (!publishing) {
             let flag = true;

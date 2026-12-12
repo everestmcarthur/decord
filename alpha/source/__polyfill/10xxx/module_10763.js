@@ -1,9 +1,7 @@
 // Module ID: 10763
 // Function ID: 10764
-// Dependencies: [10764]
+// Dependencies: []
 
 // Module 10763
-import _mod10764 from "module_10764" /* 10764 */;
 
-
-export default _mod10764();
+export default { MODE_NUMBER: 1, MODE_ALPHA_NUM: 2, MODE_8BIT_BYTE: 4, MODE_KANJI: 8 };

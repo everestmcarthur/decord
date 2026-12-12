@@ -1,41 +1,42 @@
 // Module ID: 16282
 // Function ID: 16283
-// Dependencies: [16245, 16243, 16261, 16283, 16284]
+// Dependencies: [16274, 16273, 16281]
 
 // Module 16282
-import _mod16243 from "module_16243" /* 16243 */;
-import _mod16245 from "module_16245" /* 16245 */;
-import _mod16261 from "module_16261" /* 16261 */;
-import _mod16283 from "module_16283" /* 16283 */;
+import _mod16273 from "module_16273" /* 16273 */;
+import _mod16274 from "module_16274" /* 16274 */;
+import _mod16281 from "module_16281" /* 16281 */;
 
-let closure_2 = _mod16245([].push);
 
 export default (arg0, arg1) => {
-  let num;
-  const tmp = _mod16243(arg0);
-  const items = [];
-  for (const key10010 in tmp) {
-    let tmp12 = require;
-    let tmp14 = _mod16261;
-    let tmp14Result = tmp14(_mod16283, key10010);
-    let tmp2 = !tmp14Result && tmp12(16261)(tmp, key10010);
-    if (!tmp2) {
-      continue;
-    } else {
-      let tmp4 = closure_2(items, key10010);
-      continue;
-    }
-    continue;
-  }
-  for (let num = 0; arg1.length > num; num = num + 1) {
-    let tmp5 = require;
-    let tmp7 = arg1[num];
-    if (_mod16261(tmp, tmp7)) {
-      let tmp5Result = tmp5(16284);
-      if (!(~tmp5Result.indexOf(items, tmp7))) {
-        let tmp10 = closure_2(items, tmp7);
+  if ("string" === arg1) {
+    const toString = arg0.toString;
+    if (_mod16274(toString)) {
+      const tmpResult = _mod16273;
+      const tmp4 = _mod16281(toString, arg0);
+      if (!tmpResult(tmp4)) {
+        return tmp4;
       }
     }
   }
-  return items;
+  const valueOf = arg0.valueOf;
+  if (_mod16274(valueOf)) {
+    const tmp5Result = _mod16273;
+    const tmp8 = _mod16281(valueOf, arg0);
+    if (!tmp5Result(tmp8)) {
+      return tmp8;
+    }
+  }
+  if ("string" !== arg1) {
+    const toString2 = arg0.toString;
+    if (_mod16274(toString2)) {
+      const tmp5Result2 = _mod16273;
+      const tmp10 = _mod16281(toString2, arg0);
+      if (!tmp5Result2(tmp10)) {
+        return tmp10;
+      }
+    }
+  }
+  const tmp11 = new TypeError("Can't convert object to primitive value");
+  throw tmp11;
 };

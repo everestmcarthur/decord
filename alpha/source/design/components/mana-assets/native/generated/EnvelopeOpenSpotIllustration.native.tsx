@@ -1,7 +1,7 @@
 // Module ID: 6959
 // Function ID: 6960
 // Name: EnvelopeOpenSpotIllustration
-// Dependencies: [19, 21, 6960, 6961, 6962, 6956, 5958, 2]
+// Dependencies: [19, 21, 6960, 6961, 6962, 6956, 5957, 2]
 // Exports: EnvelopeOpenSpotIllustration
 
 // Module 6959 (EnvelopeOpenSpotIllustration)

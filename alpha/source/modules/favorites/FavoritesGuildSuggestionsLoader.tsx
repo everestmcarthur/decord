@@ -1,13 +1,13 @@
-// Module ID: 18610
-// Function ID: 18611
+// Module ID: 18631
+// Function ID: 18632
 // Name: FavoritesGuildSuggestionsLoader
-// Dependencies: [19, 18453, 21, 18611, 2]
+// Dependencies: [19, 18474, 21, 18632, 2]
 
-// Module 18610 (FavoritesGuildSuggestionsLoader)
+// Module 18631 (FavoritesGuildSuggestionsLoader)
 import Fragment from "Fragment" /* 21 */;
-import useFavoritesGuildSuggestionCandidatesDefault from "useFavoritesGuildSuggestionCandidates" /* 18611 */;
+import useFavoritesGuildSuggestionCandidatesDefault from "useFavoritesGuildSuggestionCandidates" /* 18632 */;
 import react_mod from "react" /* 19 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18453 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18474 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

@@ -1,16 +1,16 @@
 // Module ID: 6731
 // Function ID: 6732
 // Name: MarkupLinkRule
-// Dependencies: [32, 1457, 5885, 5796, 1257, 5859, 1382, 6732, 2074, 12, 2]
+// Dependencies: [32, 1457, 5884, 5795, 1257, 5858, 1382, 6732, 2074, 12, 2]
 
 // Module 6731 (MarkupLinkRule)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import _modDef2074 from "module_2074" /* 2074 */;
-import MarkupTypes from "MarkupTypes" /* 5796 */;
-import findCodedLinks from "findCodedLinks" /* 5859 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5885 */;
+import MarkupTypes from "MarkupTypes" /* 5795 */;
+import findCodedLinks from "findCodedLinks" /* 5858 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5884 */;
 import _modDef6732 from "module_6732" /* 6732 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
@@ -66,28 +66,28 @@ function getRawText(content) {
     let type = nextResult.type;
     let tmp3 = require;
     if (MarkupTypes.AST_KEY.TEXT !== type) {
-      if (tmp3(5796).AST_KEY.INLINE_CODE !== type) {
-        if (tmp3(5796).AST_KEY.CUSTOM_EMOJI === type) {
+      if (tmp3(5795).AST_KEY.INLINE_CODE !== type) {
+        if (tmp3(5795).AST_KEY.CUSTOM_EMOJI === type) {
           str = `${tmp2.name}`;
-        } else if (tmp3(5796).AST_KEY.EMOJI === type) {
+        } else if (tmp3(5795).AST_KEY.EMOJI === type) {
           str = `${tmp2.name}${tmp2.surrogate}`;
-        } else if (tmp3(5796).AST_KEY.LINE_BREAK === type) {
+        } else if (tmp3(5795).AST_KEY.LINE_BREAK === type) {
           str = `${tmp2.name}${tmp2.surrogate}
   `;
         } else {
-          if (tmp3(5796).AST_KEY.STRONG !== type) {
-            if (tmp3(5796).AST_KEY.ITALICS !== type) {
-              if (tmp3(5796).AST_KEY.UNDERLINE !== type) {
-                if (tmp3(5796).AST_KEY.STRIKETHROUGH !== type) {
-                  if (tmp3(5796).AST_KEY.SPOILER !== type) {
-                    if (tmp3(5796).AST_KEY.TIMESTAMP === type) {
+          if (tmp3(5795).AST_KEY.STRONG !== type) {
+            if (tmp3(5795).AST_KEY.ITALICS !== type) {
+              if (tmp3(5795).AST_KEY.UNDERLINE !== type) {
+                if (tmp3(5795).AST_KEY.STRIKETHROUGH !== type) {
+                  if (tmp3(5795).AST_KEY.SPOILER !== type) {
+                    if (tmp3(5795).AST_KEY.TIMESTAMP === type) {
                       str = `${tmp2.name}${tmp2.surrogate}
   <timestamp>`;
                     } else {
-                      if (tmp3(5796).AST_KEY.BLOCK_QUOTE !== type) {
-                        if (tmp3(5796).AST_KEY.LIST !== type) {
-                          if (tmp3(5796).AST_KEY.HEADING !== type) {
-                            if (tmp3(5796).AST_KEY.SUBTEXT !== type) {
+                      if (tmp3(5795).AST_KEY.BLOCK_QUOTE !== type) {
+                        if (tmp3(5795).AST_KEY.LIST !== type) {
+                          if (tmp3(5795).AST_KEY.HEADING !== type) {
+                            if (tmp3(5795).AST_KEY.SUBTEXT !== type) {
                               let tmp3Result = tmp3(1257);
                               let assertNeverResult = tmp3Result.assertNever(tmp2.type);
                             }

@@ -1,32 +1,32 @@
-// Module ID: 12922
-// Function ID: 12923
+// Module ID: 12927
+// Function ID: 12928
 // Name: CheckpointCustomizationStat
-// Dependencies: [19, 17, 12622, 6173, 21, 5242, 575, 6541, 12647, 1113, 3599, 6795, 3567, 10791, 12639, 7919, 9273, 504, 12887, 6544, 12896, 12856, 12857, 2]
+// Dependencies: [19, 17, 12627, 6172, 21, 5244, 575, 6540, 12652, 1113, 3599, 6795, 3567, 10798, 12644, 7923, 9277, 504, 12892, 6543, 12901, 12861, 12862, 2]
 // Exports: default
 
-// Module 12922 (CheckpointCustomizationStat)
+// Module 12927 (CheckpointCustomizationStat)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3567 from "module_3567" /* 3567 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6544 */;
+import CheckpointConstants from "CheckpointConstants" /* 6172 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6540 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6543 */;
 import ChatIcon from "ChatIcon" /* 6795 */;
-import GameControllerIcon from "GameControllerIcon" /* 7919 */;
-import CalendarIcon from "CalendarIcon" /* 9273 */;
-import ServerIcon from "ServerIcon" /* 10791 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12639 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12647 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12856 */;
-import CheckpointTextDefault from "CheckpointText" /* 12857 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12887 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12896 */;
+import GameControllerIcon from "GameControllerIcon" /* 7923 */;
+import CalendarIcon from "CalendarIcon" /* 9277 */;
+import ServerIcon from "ServerIcon" /* 10798 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12644 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12652 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12861 */;
+import CheckpointTextDefault from "CheckpointText" /* 12862 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12892 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12901 */;
 import react from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
+import CheckpointStore from "CheckpointStore" /* 12627 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

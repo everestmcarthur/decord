@@ -1,20 +1,20 @@
-// Module ID: 16403
-// Function ID: 16404
+// Module ID: 16413
+// Function ID: 16414
 // Name: guilds
-// Dependencies: [5109, 5154, 5148, 5113, 5920, 1071, 16379, 5878, 7793, 7790, 14341, 2]
+// Dependencies: [5111, 5156, 5150, 5115, 5919, 1071, 16389, 5877, 7793, 7790, 14347, 2]
 
-// Module 16403 (guilds)
-import GuildRecord from "GuildRecord" /* 5109 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
-import Constants2 from "Constants" /* 5920 */;
+// Module 16413 (guilds)
+import GuildRecord from "GuildRecord" /* 5111 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5877 */;
+import Constants2 from "Constants" /* 5919 */;
 import RPCErrorDefault from "RPCError" /* 7790 */;
 import botScopedAccess from "botScopedAccess" /* 7793 */;
-import RPCHelpers from "RPCHelpers" /* 14341 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import RPCHelpers from "RPCHelpers" /* 14347 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16379 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16389 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

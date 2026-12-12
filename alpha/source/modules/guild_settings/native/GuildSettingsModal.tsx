@@ -1,20 +1,20 @@
-// Module ID: 20519
-// Function ID: 20520
+// Module ID: 20544
+// Function ID: 20545
 // Name: GuildSettingsModal
-// Dependencies: [32, 19, 5113, 9247, 1071, 21, 18400, 9246, 1266, 1113, 6884, 20520, 20531, 20540, 20541, 20560, 20579, 20584, 20599, 20613, 20625, 20638, 20653, 20655, 19774, 19783, 20663, 20667, 20668, 20699, 20700, 20701, 19785, 18401, 20702, 20703, 20723, 20744, 20748, 20751, 20754, 12507, 12521, 12528, 20755, 20760, 20761, 20786, 20808, 20874, 20875, 20889, 20926, 20929, 20930, 20933, 20941, 20942, 1634, 6718, 504, 7368, 2]
+// Dependencies: [32, 19, 5115, 9251, 1071, 21, 18419, 9250, 1266, 1113, 6884, 20545, 20556, 20565, 20566, 20585, 20604, 20609, 20622, 20636, 20648, 20661, 20676, 20678, 19799, 19808, 20686, 20690, 20691, 20722, 20723, 20724, 19810, 18420, 20725, 20726, 20746, 20767, 20771, 20774, 20777, 12512, 12526, 12533, 20778, 20783, 20784, 20809, 20831, 20897, 20898, 20912, 20949, 20952, 20953, 20956, 20964, 20965, 1634, 6718, 504, 7368, 2]
 // Exports: default
 
-// Module 20519 (GuildSettingsModal)
+// Module 20544 (GuildSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import intl46 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18400 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9250 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18419 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9251 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

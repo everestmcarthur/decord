@@ -1,17 +1,17 @@
-// Module ID: 11918
-// Function ID: 11919
+// Module ID: 11923
+// Function ID: 11924
 // Name: MediaModalOverlayAltTextSheet
-// Dependencies: [19, 21, 5242, 575, 11919, 9959, 7652, 7651, 1113, 5762, 2]
+// Dependencies: [19, 21, 5244, 575, 11924, 9965, 7652, 7651, 1113, 5761, 2]
 // Exports: default
 
-// Module 11918 (MediaModalOverlayAltTextSheet)
+// Module 11923 (MediaModalOverlayAltTextSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 9959 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11919 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 9965 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11924 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

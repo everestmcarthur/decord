@@ -1,10 +1,10 @@
-// Module ID: 9033
-// Function ID: 9034
+// Module ID: 9037
+// Function ID: 9038
 // Name: GameAutocompleteActionCreators
 // Dependencies: [5, 6832, 1071, 6833, 572, 1287, 2]
 // Exports: fetchGameAutocomplete
 
-// Module 9033 (GameAutocompleteActionCreators)
+// Module 9037 (GameAutocompleteActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6833 */;
@@ -31,7 +31,7 @@ let obj = function _fetchGameAutocomplete() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _fetchGameAutocomplete() {
             c7 = 0;
           }
           c9 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp28) {
           closure_6 = tmp28;
           if (0 === c7) {

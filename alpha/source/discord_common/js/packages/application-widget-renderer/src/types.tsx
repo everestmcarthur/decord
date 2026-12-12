@@ -1,9 +1,9 @@
-// Module ID: 15072
-// Function ID: 15073
+// Module ID: 15080
+// Function ID: 15081
 // Name: types
 // Dependencies: [2]
 
-// Module 15072 (types)
+// Module 15080 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/application-widget-renderer/src/types.tsx");

@@ -1,23 +1,23 @@
-// Module ID: 19771
-// Function ID: 19772
+// Module ID: 19796
+// Function ID: 19797
 // Name: ChannelSettingsIntegrationsOverview
-// Dependencies: [19, 5095, 5091, 1071, 21, 1506, 7672, 6947, 1113, 6856, 9211, 5242, 575, 504, 8247, 5761, 19648, 19772, 2]
+// Dependencies: [19, 5097, 5093, 1071, 21, 1506, 7672, 6947, 1113, 6856, 9215, 5244, 575, 504, 8251, 5760, 19673, 19797, 2]
 // Exports: default
 
-// Module 19771 (ChannelSettingsIntegrationsOverview)
+// Module 19796 (ChannelSettingsIntegrationsOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9211 */;
-import WebhookIcon from "WebhookIcon" /* 19648 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19772 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9215 */;
+import WebhookIcon from "WebhookIcon" /* 19673 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 19797 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -91,10 +91,10 @@ export default function ConnectedChannelSettingsIntegrationsOverview(arg0) {
   let tmp6Result = null;
   if (null != stateFromStores) {
     const obj3 = { style: tmp4.screenContainer, children: closure_7(Stack, obj4) };
-    const Form = tmp(8247).Form;
+    const Form = tmp(8251).Form;
     obj4 = { style: obj5, spacing: nativeDefault.space.PX_24, children: items2 };
     obj5 = { paddingHorizontal: nativeDefault.space.PX_12 };
-    Stack = tmp(5761).Stack;
+    Stack = tmp(5760).Stack;
     if (canManageWebhooks) {
       const TableRowGroup = tmp(6947).TableRowGroup;
       const obj6 = {

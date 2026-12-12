@@ -1,10 +1,10 @@
-// Module ID: 8645
-// Function ID: 8646
+// Module ID: 8649
+// Function ID: 8650
 // Name: AutocompleteBoundaryUtils
 // Dependencies: [6730, 1071, 2]
 // Exports: boundAutocompleteWord
 
-// Module 8645 (AutocompleteBoundaryUtils)
+// Module 8649 (AutocompleteBoundaryUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6730 */;
 import size from "module_2" /* 2 */;

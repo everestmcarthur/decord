@@ -1,18 +1,18 @@
-// Module ID: 19187
-// Function ID: 19188
+// Module ID: 19208
+// Function ID: 19209
 // Name: ConjurePublishStatusBadge
-// Dependencies: [19, 17, 21, 5242, 19186, 575, 5753, 1659, 5788, 13605, 2]
+// Dependencies: [19, 17, 21, 5244, 19207, 575, 5752, 1659, 5787, 13611, 2]
 // Exports: conjurePublishBadgeSize, default
 
-// Module 19187 (ConjurePublishStatusBadge)
+// Module 19208 (ConjurePublishStatusBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19186 */;
+import timing_timing from "timing/timing" /* 5787 */;
+import ConjureHeaderIconButton from "ConjureHeaderIconButton" /* 19207 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -23,7 +23,7 @@ function ConjurePublishSpinner() {
   let tmp7;
   let tmp8;
   const tmp = closure_6();
-  let obj = sharedValue(5753);
+  let obj = sharedValue(5752);
   const token = obj.useToken(nativeDefault.colors.BACKGROUND_BRAND);
   let obj2 = sharedValue(1659);
   sharedValue = obj2.useSharedValue(0);

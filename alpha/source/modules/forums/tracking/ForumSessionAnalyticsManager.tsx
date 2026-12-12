@@ -1,9 +1,9 @@
-// Module ID: 8284
-// Function ID: 8285
+// Module ID: 8288
+// Function ID: 8289
 // Name: ForumSessionAnalyticsManager
 // Dependencies: [1271, 2]
 
-// Module 8284 (ForumSessionAnalyticsManager)
+// Module 8288 (ForumSessionAnalyticsManager)
 import v1 from "v1" /* 1271 */;
 import size from "module_2" /* 2 */;
 

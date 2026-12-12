@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal/box", scales: [1], hash: "d39cc96091eed83286d751e1626388c0", name: "box-loop", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/chest", scales: [1], hash: "1544f0c7c52bc2fc38b95f623748782c", name: "chest-idle", type: "lottiejson" });

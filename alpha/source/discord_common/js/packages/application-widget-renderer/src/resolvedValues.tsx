@@ -1,12 +1,12 @@
-// Module ID: 15035
-// Function ID: 15036
+// Module ID: 15043
+// Function ID: 15044
 // Name: resolvedValues
-// Dependencies: [15036, 15037, 2]
+// Dependencies: [15044, 15045, 2]
 // Exports: bindResolveFieldValue
 
-// Module 15035 (resolvedValues)
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15036 */;
-import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 15037 */;
+// Module 15043 (resolvedValues)
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 15044 */;
+import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 15045 */;
 import size_mod from "module_2" /* 2 */;
 
 function resolveFieldValue(image, items, applicationAssets) {

@@ -1,19 +1,19 @@
-// Module ID: 10954
-// Function ID: 10955
+// Module ID: 10957
+// Function ID: 10958
 // Name: MarkupReactGameMentionRule
-// Dependencies: [19, 17, 5799, 21, 575, 5242, 5762, 5800, 6831, 10955, 5783, 2158, 1113, 6852, 5761, 2159, 8217, 5958, 9403, 9408, 9374, 2]
+// Dependencies: [19, 17, 5798, 21, 575, 5244, 5761, 5799, 6831, 10958, 5782, 2158, 1113, 6852, 5760, 2159, 8221, 5957, 9407, 9412, 9378, 2]
 // Exports: createFetchingGameMentionRule
 
-// Module 10954 (MarkupReactGameMentionRule)
+// Module 10957 (MarkupReactGameMentionRule)
 import nativeDefault from "native" /* 575 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
-import useGame from "useGame" /* 9374 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9403 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5798 */;
+import useGame from "useGame" /* 9378 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9407 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9412 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -42,10 +42,10 @@ class MarkupGameMention {
     const muted = state.muted;
     let obj = state(6831);
     const gameMentionData = obj.useGameMentionData(gameId);
-    let obj2 = state(10955);
+    let obj2 = state(10958);
     const previewMentionLayout = obj2.usePreviewMentionLayout();
     let variant;
-    const obj3 = state(5783);
+    const obj3 = state(5782);
     const fontScale = obj3.useFontScale();
     if (previewMentionLayout != null) {
       variant = previewMentionLayout.variant;
@@ -57,7 +57,7 @@ class MarkupGameMention {
     if (previewMentionLayout != null) {
       prop = previewMentionLayout.maxFontSizeMultiplier;
     }
-    const fontSize = tmp(5762).TextStyleSheet[variant].fontSize;
+    const fontSize = tmp(5761).TextStyleSheet[variant].fontSize;
     let num = Infinity;
     if (null != prop) {
       num = Infinity;
@@ -65,7 +65,7 @@ class MarkupGameMention {
         num = prop;
       }
     }
-    const tmpResult = state(5800);
+    const tmpResult = state(5799);
     const minResult = min(tmpResult.scaleLineHeight(fontSize, fontScale), fontSize * num);
     let value;
     if (previewMentionLayout != null) {
@@ -103,7 +103,7 @@ class MarkupGameMention {
     let result1;
     if (null != mentionPillOffsetY) {
       const result = mentionPillOffsetY * minResult;
-      result1 = result / tmp(5762).TextStyleSheet[variant].fontSize;
+      result1 = result / tmp(5761).TextStyleSheet[variant].fontSize;
     }
     if (null != result1) {
       const items = [tmp11.inlineRoot, ];
@@ -115,7 +115,7 @@ class MarkupGameMention {
     } else {
       inlineRoot = tmp11.inlineRoot;
     }
-    const Stack = tmp(5761).Stack;
+    const Stack = tmp(5760).Stack;
     const tmp20 = closure_7;
     if (null != value) {
       const items2 = [tmp11.pill, ];
@@ -129,18 +129,18 @@ class MarkupGameMention {
     const tmpResult2 = state(2159);
     if (tmpResult2.isNullOrEmpty(tmp13Result)) {
       const obj8 = { size: "custom", color: str, style: tmp11.icon, accessible: false };
-      tmp21Result = tmp21(tmp(8217).UnknownGameIcon, obj8);
+      tmp21Result = tmp21(tmp(8221).UnknownGameIcon, obj8);
       tmp23 = tmp21;
     } else {
       const obj9 = { source: obj10, resizeMode: "contain", style: tmp11.icon, accessible: false };
       obj10 = { uri: tmp13Result };
-      tmp21Result = tmp21(tmp12(5958), obj9);
+      tmp21Result = tmp21(tmp12(5957), obj9);
       tmp23 = tmp21;
     }
     items3 = [tmp21Result, ];
     const obj11 = { variant, color: str, lineClamp: 1, ellipsizeMode: str2, maxFontSizeMultiplier: prop, style: tmp11.name, children: gameName };
     str2 = "tail";
-    const Text = tmp(5762).Text;
+    const Text = tmp(5761).Text;
     if (null != value) {
       str2 = "clip";
     }

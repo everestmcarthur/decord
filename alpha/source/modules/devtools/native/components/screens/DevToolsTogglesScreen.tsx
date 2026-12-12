@@ -1,21 +1,21 @@
-// Module ID: 17884
-// Function ID: 17885
+// Module ID: 17903
+// Function ID: 17904
 // Name: DevToolsTogglesScreen
-// Dependencies: [32, 19, 17, 6887, 5765, 21, 6631, 5242, 575, 6856, 5953, 7712, 504, 6947, 17860, 7352, 15516, 5761, 17885, 7420, 2]
+// Dependencies: [32, 19, 17, 6887, 5764, 21, 6631, 5244, 575, 6856, 5952, 7712, 504, 6947, 17879, 7352, 15525, 5760, 17904, 7420, 2]
 // Exports: default
 
-// Module 17884 (DevToolsTogglesScreen)
+// Module 17903 (DevToolsTogglesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DevSettingsStore2 from "DevSettingsStore" /* 5765 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import DevSettingsStore2 from "DevSettingsStore" /* 5764 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6631 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import DesignTogglesStore from "DesignTogglesStore" /* 6887 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const DevSettingsStore = DevSettingsStore2;
@@ -128,7 +128,7 @@ export default function DevToolsTogglesScreen() {
   let tmp2 = dependencyMap;
   const insets = useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: true }).insets;
   [query, tmp5] = react.useState("");
-  let obj = query(15516);
+  let obj = query(15525);
   const manaTextMigrationHighlightRestartNotice = obj.useManaTextMigrationHighlightRestartNotice();
   let obj2 = query(504);
   const items = [DesignTogglesStore];
@@ -160,7 +160,7 @@ export default function DevToolsTogglesScreen() {
   const obj3 = { style: tmp.wrap, contentContainerStyle: items2, children: tmp10(Stack, obj9) };
   items2 = [tmp.container, { paddingBottom: nativeDefault.space.PX_16 + insets.bottom }];
   ({ paddingBottom: nativeDefault.space.PX_16 + insets.bottom });
-  Stack = query(5761).Stack;
+  Stack = query(5760).Stack;
   const obj5 = { title: "Actions", hasIcons: false, children: items3 };
   const TableRowGroup = query(6947).TableRowGroup;
   items3 = [, ];

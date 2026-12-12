@@ -1,17 +1,17 @@
-// Module ID: 15108
-// Function ID: 15109
+// Module ID: 15116
+// Function ID: 15117
 // Name: InAppReportsLeaveVoiceCallElement
-// Dependencies: [32, 19, 5145, 1071, 21, 5858, 504, 6856, 1113, 5762, 9112, 6074, 5621, 2]
+// Dependencies: [32, 19, 5147, 1071, 21, 5857, 504, 6856, 1113, 5761, 9116, 6073, 5620, 2]
 // Exports: default
 
-// Module 15108 (InAppReportsLeaveVoiceCallElement)
+// Module 15116 (InAppReportsLeaveVoiceCallElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5620 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6073 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -32,7 +32,7 @@ export default function LeaveVoiceCallElement(channel) {
   dependencyMap = undefined;
   _slicedToArray = undefined;
   let tmp = dependencyMap;
-  const tmp2 = reportId(5858)(channel);
+  const tmp2 = reportId(5857)(channel);
   [tmp4, c2] = _slicedToArray(react.useState(false), 2);
   const tmp3 = _slicedToArray(react.useState(false), 2);
   let obj = channel(504);
@@ -44,7 +44,7 @@ export default function LeaveVoiceCallElement(channel) {
   const TableRow = tmp5(6856).TableRow;
   const intl = tmp5(1113).intl;
   const obj3 = { variant: "body-xs/medium", color: "text-subtle", children: intl2.formatToPlainString(tmp5(1113).t["TUtm8/"], { channelName: tmp2 }) };
-  const Text = tmp5(5762).Text;
+  const Text = tmp5(5761).Text;
   intl2 = tmp5(1113).intl;
   return <TableRow label={intl.string(channel(1113).t["UHz/AS"])} subLabel={null} icon={null} variant="danger" disabled={tmp4} onPress={function leaveCall() {
     const tmp = closure_3 || SelectedChannelStore.getVoiceChannelId() !== channel.id;

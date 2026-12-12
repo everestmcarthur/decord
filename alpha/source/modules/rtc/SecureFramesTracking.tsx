@@ -1,15 +1,15 @@
-// Module ID: 9347
-// Function ID: 9348
+// Module ID: 9351
+// Function ID: 9352
 // Name: SecureFramesTracking
-// Dependencies: [5091, 1071, 5621, 8900, 1258, 2]
+// Dependencies: [5093, 1071, 5620, 8904, 1258, 2]
 // Exports: trackE2EECallVerificationCopied, trackE2EECallVerificationShareClicked, trackE2EEPublicKeyMismatch, trackE2EESettingsDeviceDelete, trackE2EESettingsUserDelete, trackE2EEStreamVerificationCopied, trackE2EEStreamVerificationShareClicked, trackE2EEUserVerificationCopied, trackE2EEUserVerificationFailed, trackE2EEUserVerificationShareClicked, trackE2EEUserVerificationViewed, trackE2EEUserVerified, trackRTCPanelViewed
 
-// Module 9347 (SecureFramesTracking)
+// Module 9351 (SecureFramesTracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8900 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5620 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8904 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

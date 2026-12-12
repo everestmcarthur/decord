@@ -1,9 +1,9 @@
-// Module ID: 5892
-// Function ID: 5893
+// Module ID: 5891
+// Function ID: 5892
 // Name: CountryCodes
 // Dependencies: [2]
 
-// Module 5892 (CountryCodes)
+// Module 5891 (CountryCodes)
 import size from "module_2" /* 2 */;
 
 let obj2;

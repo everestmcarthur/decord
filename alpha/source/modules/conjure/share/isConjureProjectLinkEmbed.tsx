@@ -1,12 +1,12 @@
-// Module ID: 8673
-// Function ID: 8674
+// Module ID: 8677
+// Function ID: 8678
 // Name: isConjureProjectLinkEmbed
-// Dependencies: [1071, 5884, 2]
+// Dependencies: [1071, 5883, 2]
 // Exports: default
 
-// Module 8673 (isConjureProjectLinkEmbed)
+// Module 8677 (isConjureProjectLinkEmbed)
 import Constants from "Constants" /* 1071 */;
-import conjureProjectLink from "conjureProjectLink" /* 5884 */;
+import conjureProjectLink from "conjureProjectLink" /* 5883 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedTypes = Constants.MessageEmbedTypes;

@@ -1,45 +1,45 @@
-// Module ID: 10616
-// Function ID: 10617
+// Module ID: 10623
+// Function ID: 10624
 // Name: UserRow
-// Dependencies: [5, 19, 17, 5243, 2171, 9817, 5091, 5623, 5184, 9023, 1071, 21, 1361, 5242, 575, 8012, 38, 10617, 6636, 5952, 10618, 10619, 8015, 9818, 504, 1188, 5762, 5297, 10623, 7666, 9932, 1113, 10644, 10645, 6879, 5776, 2160, 9110, 6795, 5813, 2125, 10647, 10648, 10137, 6733, 8467, 6547, 9366, 10462, 9296, 10650, 9377, 10651, 6855, 10670, 6856, 2]
+// Dependencies: [5, 19, 17, 5245, 2171, 9822, 5093, 5622, 5186, 9027, 1071, 21, 1361, 5244, 575, 8016, 38, 10624, 6636, 5951, 10625, 10626, 8019, 9823, 504, 1188, 5761, 5299, 10630, 7666, 9938, 1113, 10651, 10652, 6879, 5775, 2160, 9114, 6795, 5812, 2125, 10654, 10655, 10143, 6733, 8471, 6546, 9370, 10469, 9300, 10657, 9381, 10658, 6855, 10677, 6856, 2]
 
-// Module 10616 (UserRow)
+// Module 10623 (UserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import utils_StringUtils from "utils/StringUtils" /* 2160 */;
-import UserUtils from "UserUtils" /* 5297 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import UserUtils from "UserUtils" /* 5299 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import components_Button_Button from "components/Button/Button" /* 5775 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import ChatIcon from "ChatIcon" /* 6795 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6879 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8015 */;
-import UserRowConstants from "UserRowConstants" /* 9023 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9110 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9818 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10137 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10618 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10619 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10623 */;
-import ActionButtonDefault from "ActionButton" /* 10644 */;
-import XLargeIcon from "XLargeIcon" /* 10645 */;
-import CrownIcon2 from "CrownIcon" /* 10648 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8016 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8019 */;
+import UserRowConstants from "UserRowConstants" /* 9027 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9114 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9823 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10143 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10625 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10626 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10630 */;
+import ActionButtonDefault from "ActionButton" /* 10651 */;
+import XLargeIcon from "XLargeIcon" /* 10652 */;
+import CrownIcon2 from "CrownIcon" /* 10655 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9817 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9822 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import PresenceStore from "PresenceStore" /* 5622 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const UserUtilsDefault = UserUtils;
@@ -75,7 +75,7 @@ let obj = function _handleCall() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let tmp44;
@@ -160,7 +160,7 @@ let obj = function _handleCall() {
               v0 = 0;
             }
             c6 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp44) {
           if (0 === v0) {
@@ -225,7 +225,7 @@ function UserRowSubLabel(arg0) {
     tmp9 = tmp14Result;
   } else {
     const obj8 = { lineClamp: 1, variant: "body-xs/medium", color: "text-muted", children: tmp2Result.getUserTag(user) };
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5761).Text;
     tmp2Result = UserUtils;
     tmp9 = closure_16(Text, obj8);
   }
@@ -237,7 +237,7 @@ const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = Fragment);
 obj = undefined;
 if (PlatformUtils.isIOS()) {
-  obj = { lineHeight: "fileFinishedImporting" };
+  obj = { lineHeight: "fill" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = createStyles_mod;
@@ -554,7 +554,7 @@ const memoResult = react.memo(function UserRow(type) {
           onPress() {
                 let obj3;
                 const current = closure_1_26.current;
-                const obj2 = { userId: current.id, context: obj3, type: "IconComponent", fromFriendSuggestion: null };
+                const obj2 = { userId: current.id, context: obj3, type: "JSON", fromFriendSuggestion: null };
                 obj3 = { location: status };
                 obj = user(NONE[22]);
                 obj.addRelationship(obj2);
@@ -661,7 +661,7 @@ const memoResult = react.memo(function UserRow(type) {
       if (roleStyle.DECLINE !== actionName) {
         if (roleStyle.CANCEL !== actionName) {
           if (roleStyle.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: obj7, type: "IconComponent", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: obj7, type: "JSON", fromFriendSuggestion: null };
             obj7 = { location: Friends_v2 };
             const obj2 = RelationshipActionCreatorsDefault;
             obj2.addRelationship(obj4);
@@ -692,7 +692,7 @@ const memoResult = react.memo(function UserRow(type) {
     let localUser;
     let sourceAnalyticsLocations;
     if (null == onLongPress) {
-      const promise = asyncRequire(5813, dependencyMap.paths);
+      const promise = asyncRequire(5812, dependencyMap.paths);
       promise.then((result) => {
         obj = { userId: localUser.id, localUser, sourceAnalyticsLocations };
         return result.default(obj);

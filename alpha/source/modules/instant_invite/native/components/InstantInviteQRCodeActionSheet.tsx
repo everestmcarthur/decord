@@ -1,21 +1,21 @@
-// Module ID: 10751
-// Function ID: 10752
+// Module ID: 10758
+// Function ID: 10759
 // Name: InstantInviteQRCodeActionSheet
-// Dependencies: [19, 17, 5113, 1389, 1071, 21, 5242, 575, 6707, 504, 1113, 572, 5952, 7708, 7651, 10752, 5762, 2]
+// Dependencies: [19, 17, 5115, 1389, 1071, 21, 5244, 575, 6707, 504, 1113, 572, 5951, 7708, 7651, 10759, 5761, 2]
 // Exports: default
 
-// Module 10751 (InstantInviteQRCodeActionSheet)
+// Module 10758 (InstantInviteQRCodeActionSheet)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6707 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10752 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10759 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -93,7 +93,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
         tmp13 = closure_9(tmp16, obj4);
       }
     }
-    presentFriendRequestAcceptedToast = tmp6(5952).presentFriendRequestAcceptedToast;
+    presentFriendRequestAcceptedToast = tmp6(5951).presentFriendRequestAcceptedToast;
     const items1 = [presentFriendRequestAcceptedToast];
     const effect = react.useEffect(() => {
       function handleRelationshipAdd(relationship) {
@@ -132,7 +132,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
     let tmp19Result2 = null != tmp12;
     if (tmp19Result2) {
       const obj13 = { variant: "body-md/normal", children: tmp12.visible };
-      tmp19Result2 = tmp19(tmp6(5762).Text, obj13);
+      tmp19Result2 = tmp19(tmp6(5761).Text, obj13);
     }
     items3[1] = tmp19Result2;
     return closure_9(ActionSheet, obj5);

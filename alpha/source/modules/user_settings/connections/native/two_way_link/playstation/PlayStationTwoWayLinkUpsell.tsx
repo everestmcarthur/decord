@@ -1,21 +1,21 @@
-// Module ID: 16995
-// Function ID: 16996
+// Module ID: 17007
+// Function ID: 17008
 // Name: PlayStationTwoWayLinkUpsell
-// Dependencies: [19, 1071, 21, 5242, 2195, 16993, 1113, 5958, 16996, 5074, 7946, 2]
+// Dependencies: [19, 1071, 21, 5244, 2195, 17005, 1113, 5957, 17008, 5076, 7950, 2]
 // Exports: PlayStationTwoWayLinkUpsell
 
-// Module 16995 (PlayStationTwoWayLinkUpsell)
+// Module 17007 (PlayStationTwoWayLinkUpsell)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import dismissible_content from "dismissible_content" /* 5074 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7946 */;
-import OneWayToTwoWayLinkUpsell2 from "OneWayToTwoWayLinkUpsell" /* 16993 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16996 */;
+import dismissible_content from "dismissible_content" /* 5076 */;
+import FastImageDefault from "FastImage" /* 5957 */;
+import PlayStationLinkModalActionCreatorsDefault from "PlayStationLinkModalActionCreators" /* 7950 */;
+import OneWayToTwoWayLinkUpsell2 from "OneWayToTwoWayLinkUpsell" /* 17005 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17008 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

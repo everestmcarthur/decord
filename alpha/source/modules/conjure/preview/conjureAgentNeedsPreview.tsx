@@ -1,11 +1,11 @@
-// Module ID: 19039
-// Function ID: 19040
+// Module ID: 19060
+// Function ID: 19061
 // Name: conjureAgentNeedsPreview
-// Dependencies: [7806, 15167, 504, 2]
+// Dependencies: [7806, 15175, 504, 2]
 // Exports: conjureAgentNeedsPreview, useConjureAgentNeedsPreview
 
-// Module 19039 (conjureAgentNeedsPreview)
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15167 */;
+// Module 19060 (conjureAgentNeedsPreview)
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15175 */;
 import ConjureChatStore from "ConjureChatStore" /* 7806 */;
 import size from "module_2" /* 2 */;
 

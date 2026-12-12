@@ -1,24 +1,24 @@
-// Module ID: 18619
-// Function ID: 18620
+// Module ID: 18640
+// Function ID: 18641
 // Name: GuildsBar
-// Dependencies: [19, 21, 5242, 1381, 5559, 18620, 18628, 18431, 11915, 7023, 6710, 7442, 18695, 2]
+// Dependencies: [19, 21, 5244, 1381, 5558, 18641, 18649, 18452, 11920, 7023, 6710, 7442, 18716, 2]
 
-// Module 18619 (GuildsBar)
+// Module 18640 (GuildsBar)
 import NativeViewDefault from "NativeView" /* 6710 */;
 import FastListDefault from "FastList" /* 7442 */;
-import StartupProfilerDefault from "StartupProfiler" /* 11915 */;
-import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18431 */;
-import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18620 */;
-import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18628 */;
+import StartupProfilerDefault from "StartupProfiler" /* 11920 */;
+import registerSidebarVisibilityMethods from "registerSidebarVisibilityMethods" /* 18452 */;
+import useGuildsBarGestureDefault from "useGuildsBarGesture" /* 18641 */;
+import useGuildsBarPropsDefault from "useGuildsBarProps" /* 18649 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const GuildsBarDragPreviewDefault = tmp2(18695);
+const GuildsBarDragPreviewDefault = tmp2(18716);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles({ wrapper: { position: "relative", overflow: "visible", flex: 1 } });
 const memoResult = react.memo(function GuildsBar(enableHome) {
@@ -100,7 +100,7 @@ const memoResult = react.memo(function GuildsBar(enableHome) {
       }
     }
   }, items1);
-  let obj = { profile: fastListRef(11915).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
+  let obj = { profile: fastListRef(11920).Profiles.Guilds, children: closure_4(GestureDetector, obj2) };
   const tmp10 = StartupProfilerDefault;
   obj2 = { gesture, children: tmp11(tmp12, obj3) };
   GestureDetector = fastListRef(7023).GestureDetector;

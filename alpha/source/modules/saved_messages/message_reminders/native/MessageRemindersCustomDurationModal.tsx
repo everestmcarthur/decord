@@ -1,22 +1,22 @@
-// Module ID: 10076
-// Function ID: 10077
+// Module ID: 10082
+// Function ID: 10083
 // Name: MessageRemindersCustomDurationModal
-// Dependencies: [32, 19, 17, 21, 5242, 575, 1634, 5251, 2024, 5671, 9180, 2125, 1113, 6891, 9084, 1381, 6884, 7914, 6947, 6856, 5762, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 1634, 5253, 2024, 5670, 9184, 2125, 1113, 6891, 9088, 1381, 6884, 7918, 6947, 6856, 5761, 2]
 
-// Module 10076 (MessageRemindersCustomDurationModal)
+// Module 10082 (MessageRemindersCustomDurationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5251 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
-import HeaderShared from "HeaderShared" /* 9084 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7918 */;
+import HeaderShared from "HeaderShared" /* 9088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -77,7 +77,7 @@ const memoResult = react.memo(function MessageRemindersCustomDurationScreen(onCl
     const result = obj.dismissGlobalKeyboard();
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(9180, dependencyMap.paths);
+    const tmp4 = asyncRequire(9184, dependencyMap.paths);
     const intl = intl5.intl;
     const string = intl.string;
     const t = intl5.t;
@@ -180,7 +180,7 @@ const memoResult = react.memo(function MessageRemindersCustomDurationScreen(onCl
   let tmp10Result = null != error;
   if (tmp10Result) {
     const obj11 = { style: tmp.error, variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp10Result = tmp10(tmp11(5762).Text, obj11);
+    tmp10Result = tmp10(tmp11(5761).Text, obj11);
   }
   items3[1] = tmp10Result;
   items2[1] = error(first, { children: items3 });

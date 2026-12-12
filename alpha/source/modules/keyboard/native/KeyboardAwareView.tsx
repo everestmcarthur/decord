@@ -1,7 +1,7 @@
 // Module ID: 6702
 // Function ID: 6703
 // Name: KeyboardAwareView
-// Dependencies: [32, 19, 17, 1502, 21, 2027, 5829, 1632, 6703, 6704, 1659, 2]
+// Dependencies: [32, 19, 17, 1502, 21, 2027, 5828, 1632, 6703, 6704, 1659, 2]
 
 // Module 6702 (KeyboardAwareView)
 import react_native from "react-native" /* 17 */;
@@ -40,7 +40,7 @@ const memoResult = react.memo(function KeyboardAwareView(keyboardHeightOffset) {
   const obj2 = num(2027);
   let systemKeyboardHeight = obj2.getSystemKeyboardHeight();
   if (0 === systemKeyboardHeight) {
-    const tmpResult = tmp(5829);
+    const tmpResult = tmp(5828);
     let keyboardType = tmpResult.getKeyboardType();
     let num2 = 0;
     if (keyboardType !== tmp(1632).KeyboardTypes.SYSTEM) {

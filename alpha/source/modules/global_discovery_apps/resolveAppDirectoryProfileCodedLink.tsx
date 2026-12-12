@@ -1,10 +1,10 @@
-// Module ID: 20392
-// Function ID: 20393
+// Module ID: 20417
+// Function ID: 20418
 // Name: resolveAppDirectoryProfileCodedLink
-// Dependencies: [5, 2171, 7667, 13043, 2]
+// Dependencies: [5, 2171, 7667, 13048, 2]
 // Exports: default
 
-// Module 20392 (resolveAppDirectoryProfileCodedLink)
+// Module 20417 (resolveAppDirectoryProfileCodedLink)
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7667 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
@@ -26,7 +26,7 @@ let obj = function _resolveAppDirectoryProfileCodedLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ let obj = function _resolveAppDirectoryProfileCodedLink() {
             const embedApplication = obj.getEmbedApplication(closure_0);
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp19) {
         c4 = 3;

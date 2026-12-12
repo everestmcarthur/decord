@@ -1,19 +1,19 @@
-// Module ID: 17333
-// Function ID: 17334
+// Module ID: 17351
+// Function ID: 17352
 // Name: QuestDockBountyBackground
-// Dependencies: [19, 17, 17202, 6106, 17204, 21, 5242, 563, 17323, 17325, 17236, 17094, 9843, 9844, 5753, 575, 671, 17322, 2]
+// Dependencies: [19, 17, 17214, 6105, 17216, 21, 5244, 563, 17341, 17343, 17250, 17106, 9849, 9850, 5752, 575, 671, 17340, 2]
 
-// Module 17333 (QuestDockBountyBackground)
+// Module 17351 (QuestDockBountyBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import AssetUtils from "AssetUtils" /* 9844 */;
-import QuestDockConstants from "QuestDockConstants" /* 17204 */;
+import QuestConstants from "QuestConstants" /* 6105 */;
+import AssetUtils from "AssetUtils" /* 9850 */;
+import QuestDockConstants from "QuestDockConstants" /* 17216 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17202 */;
-import createStyles from "createStyles" /* 5242 */;
+import QuestDockStore from "QuestDockStore" /* 17214 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,8 +26,8 @@ function QuestDockBackgroundSmokeArt() {
   const tmp = closure_9();
   const obj = width(563);
   const stateFromStores = obj.useStateFromStores(items, () => QuestDockStore.prevRestingQuestDockMode);
-  const tmp7 = height(17323)(QuestDockMode.EXPANDED);
-  const obj2 = width(17325);
+  const tmp7 = height(17341)(QuestDockMode.EXPANDED);
+  const obj2 = width(17343);
   size = obj2.useSmokeArtSize();
   const tmp2 = width;
   width = size.width;
@@ -38,8 +38,8 @@ function QuestDockBackgroundSmokeArt() {
   const tmp6 = QuestDockMode;
   if (tmp7) {
     const items2 = [tmp.smokeArtWrapper, tmp8];
-    ({ surface: tmp2(17325).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== tmp6.EXPANDED });
-    tmp5(17325);
+    ({ surface: tmp2(17343).QuestDockBountySmokeSurface.EXPANDED, paused: stateFromStores !== tmp6.EXPANDED });
+    tmp5(17343);
     tmp9 = <View style={items2}>{null}</View>;
   }
   return tmp9;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function QuestDockBountyBackground(previewImageUrl
     const mixResult = obj.mix(token, nativeDefault.unsafe_rawColors.BLACK, 0.77, "rgb");
     return mixResult.hex();
   }, items1);
-  token(17322);
+  token(17340);
   return <tmp6 imageUrl={previewImageUrl} videoUrl={pickBountyPreviewUrlResult} videoMimetype={memo} collapsedMediaMode={require("QuestDockVideoBackground").QuestDockBackgroundCollapsedMediaMode.HIDDEN} gradientBaseColor={memo1} backdropColor={memo1} expandedHeight={expandedHeight} foregroundContent={null} />;
 });
 let size = size_mod;

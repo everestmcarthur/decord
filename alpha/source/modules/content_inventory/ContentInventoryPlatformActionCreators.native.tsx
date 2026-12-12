@@ -1,11 +1,11 @@
-// Module ID: 12618
-// Function ID: 12619
+// Module ID: 12623
+// Function ID: 12624
 // Name: ContentInventoryPlatformActionCreators
-// Dependencies: [5813, 2]
+// Dependencies: [5812, 2]
 // Exports: showUserProfile
 
-// Module 12618 (ContentInventoryPlatformActionCreators)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+// Module 12623 (ContentInventoryPlatformActionCreators)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/content_inventory/ContentInventoryPlatformActionCreators.native.tsx");

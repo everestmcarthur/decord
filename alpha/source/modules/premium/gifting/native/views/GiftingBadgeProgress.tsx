@@ -1,19 +1,19 @@
-// Module ID: 13951
-// Function ID: 13952
+// Module ID: 13957
+// Function ID: 13958
 // Name: GiftingBadgeProgress
-// Dependencies: [19, 17, 8901, 21, 5242, 575, 10497, 10498, 5762, 1113, 2977, 2]
+// Dependencies: [19, 17, 8905, 21, 5244, 575, 10504, 10505, 5761, 1113, 2977, 2]
 // Exports: default
 
-// Module 13951 (GiftingBadgeProgress)
+// Module 13957 (GiftingBadgeProgress)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2977 from "module_2977" /* 2977 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10497 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10498 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8905 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10504 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10505 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -87,14 +87,14 @@ export default function GiftingBadgeProgress(currentTier) {
   const obj5 = { style: tmp.content, children: items1 };
   if (tmp14) {
     const obj6 = { variant: "body-md/semibold", children: title };
-    tmp14 = hasOwnProperty(tmp2(5762).Text, obj6);
+    tmp14 = hasOwnProperty(tmp2(5761).Text, obj6);
   }
   items1 = [tmp14, hasOwnProperty(GiftingBadgeProgressBar, { percent: num2 }), ];
   const obj7 = { style: tmp.labels, children: tmp16Result };
   tmp16Result = null != nextTier;
   if (tmp16Result) {
     const obj8 = { variant: "body-xs/normal", color: "text-muted", children: intl.format(_modDef2977.iIpfQe, obj9) };
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5761).Text;
     intl = tmp2(1113).intl;
     obj9 = { count: progress, threshold: tmp6 };
     tmp16Result = tmp16(Text, obj8);

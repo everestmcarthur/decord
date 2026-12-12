@@ -1,17 +1,17 @@
-// Module ID: 19284
-// Function ID: 19285
+// Module ID: 19305
+// Function ID: 19306
 // Name: ConjureAgentReaction
-// Dependencies: [19, 17, 21, 5242, 575, 5066, 1416, 7810, 7632, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5068, 1416, 7810, 7632, 2]
 // Exports: default
 
-// Module 19284 (ConjureAgentReaction)
+// Module 19305 (ConjureAgentReaction)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

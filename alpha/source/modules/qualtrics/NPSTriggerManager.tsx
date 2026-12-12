@@ -1,15 +1,15 @@
-// Module ID: 20443
-// Function ID: 20444
+// Module ID: 20468
+// Function ID: 20469
 // Name: qualtrics/NPSTriggerManager
-// Dependencies: [5815, 8276, 5145, 8021, 7619, 8020, 8027, 2]
+// Dependencies: [5814, 8280, 5147, 8025, 7619, 8024, 8031, 2]
 
-// Module 20443 (qualtrics/NPSTriggerManager)
-import QualtricsActionCreators from "QualtricsActionCreators" /* 8020 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 8027 */;
-import DraftStore2 from "DraftStore" /* 8276 */;
-import NewUserStore from "NewUserStore" /* 5815 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
-import SurveyStore from "SurveyStore" /* 8021 */;
+// Module 20468 (qualtrics/NPSTriggerManager)
+import QualtricsActionCreators from "QualtricsActionCreators" /* 8024 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 8031 */;
+import DraftStore2 from "DraftStore" /* 8280 */;
+import NewUserStore from "NewUserStore" /* 5814 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import SurveyStore from "SurveyStore" /* 8025 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 

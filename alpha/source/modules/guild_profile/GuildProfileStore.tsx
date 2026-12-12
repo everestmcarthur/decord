@@ -1,9 +1,9 @@
-// Module ID: 9216
-// Function ID: 9217
+// Module ID: 9220
+// Function ID: 9221
 // Name: GuildProfileStore
 // Dependencies: [1071, 559, 6660, 504, 572, 2]
 
-// Module 9216 (GuildProfileStore)
+// Module 9220 (GuildProfileStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

@@ -1,21 +1,21 @@
-// Module ID: 11860
-// Function ID: 11861
+// Module ID: 11865
+// Function ID: 11866
 // Name: GiftCodeRedeemError
-// Dependencies: [19, 17, 21, 5242, 575, 1507, 7624, 5958, 11861, 11862, 5762, 1113, 5776, 5809, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1507, 7624, 5957, 11866, 11867, 5761, 1113, 5775, 5808, 2]
 // Exports: default
 
-// Module 11860 (GiftCodeRedeemError)
+// Module 11865 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import Link from "Link" /* 1507 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -48,13 +48,13 @@ export default function GiftCodeRedeemError(message) {
   const tmp6 = React3;
   const tmp9 = FastImageDefault;
   if (theme.dark) {
-    tmp8Result = tmp8(11861);
+    tmp8Result = tmp8(11866);
   } else {
-    tmp8Result = tmp8(11862);
+    tmp8Result = tmp8(11867);
   }
   items = [hasOwnProperty(tmp9, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.formatToMarkdownString(intl3.t.JUvC0s, {}) };
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5761).Text;
   intl = tmp2(1113).intl;
   items[1] = hasOwnProperty(Text, obj4);
   const obj5 = { variant: "body-lg/medium", style: tmp.message, children: message };
@@ -69,7 +69,7 @@ export default function GiftCodeRedeemError(message) {
       return arr.pop();
     }
   };
-  Button = tmp2(5776).Button;
+  Button = tmp2(5775).Button;
   intl2 = tmp2(1113).intl;
   items1[1] = hasOwnProperty(_false, obj6);
   return metroRequire(SafeAreaPaddingView, obj2);

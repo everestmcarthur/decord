@@ -1,10 +1,10 @@
-// Module ID: 8538
-// Function ID: 8539
+// Module ID: 8542
+// Function ID: 8543
 // Name: getRoleIcon
 // Dependencies: [7698, 1113, 2]
 // Exports: getRoleIcon
 
-// Module 8538 (getRoleIcon)
+// Module 8542 (getRoleIcon)
 import intl2 from "intl" /* 1113 */;
 import useRoleIconProps from "useRoleIconProps" /* 7698 */;
 import size_mod from "module_2" /* 2 */;

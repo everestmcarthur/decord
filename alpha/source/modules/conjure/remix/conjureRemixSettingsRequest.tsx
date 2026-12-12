@@ -1,10 +1,10 @@
-// Module ID: 19226
-// Function ID: 19227
+// Module ID: 19247
+// Function ID: 19248
 // Name: conjureRemixSettingsRequest
 // Dependencies: [1113, 4381, 2]
 // Exports: conjureRemixSettingsRequest
 
-// Module 19226 (conjureRemixSettingsRequest)
+// Module 19247 (conjureRemixSettingsRequest)
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import size from "module_2" /* 2 */;

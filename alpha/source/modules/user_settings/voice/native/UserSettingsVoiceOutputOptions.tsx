@@ -1,21 +1,21 @@
-// Module ID: 14455
-// Function ID: 14456
+// Module ID: 14461
+// Function ID: 14462
 // Name: UserSettingsVoiceOutputOptions
-// Dependencies: [19, 17, 5822, 502, 2137, 5453, 21, 5242, 504, 38, 5602, 14447, 1113, 6856, 14456, 2]
+// Dependencies: [19, 17, 5821, 502, 2137, 5451, 21, 5244, 504, 38, 5601, 14453, 1113, 6856, 14462, 2]
 // Exports: default
 
-// Module 14455 (UserSettingsVoiceOutputOptions)
+// Module 14461 (UserSettingsVoiceOutputOptions)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
-import Constants from "Constants" /* 5453 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14456 */;
+import Constants from "Constants" /* 5451 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5601 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14462 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5821 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let lastActiveStream;
@@ -78,7 +78,7 @@ export default function UserSettingsVoiceOutputOptions() {
     obj.setLocalVolume(stateFromStores1.ownerId, arg0, MediaEngineContextTypes.STREAM);
   }, items3);
   const obj4 = { title: intl.string(stateFromStores1(1113).t.UXxPGB), hasIcons: false, children: items4 };
-  const UserSettingsTableRowGroup = stateFromStores1(14447).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = stateFromStores1(14453).UserSettingsTableRowGroup;
   intl = stateFromStores1(1113).intl;
   const obj5 = { label: intl2.string(stateFromStores1(1113).t.xPHVBs), subLabel: closure_9(View, obj6) };
   const TableRow = stateFromStores1(6856).TableRow;

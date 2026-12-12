@@ -1,26 +1,26 @@
-// Module ID: 20840
-// Function ID: 20841
+// Module ID: 20863
+// Function ID: 20864
 // Name: AvatarLokyExample
-// Dependencies: [19, 21, 20841, 20842, 20843, 6956, 5958, 2]
+// Dependencies: [19, 21, 20864, 20865, 20866, 6956, 5957, 2]
 // Exports: AvatarLokyExample
 
-// Module 20840 (AvatarLokyExample)
+// Module 20863 (AvatarLokyExample)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6956 */;
-import _modDef20841 from "module_20841" /* 20841 */;
-import _modDef20842 from "module_20842" /* 20842 */;
-import _modDef20843 from "module_20843" /* 20843 */;
+import _modDef20864 from "module_20864" /* 20864 */;
+import _modDef20865 from "module_20865" /* 20865 */;
+import _modDef20866 from "module_20866" /* 20866 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20841 };
+let obj2 = { uri: _modDef20864 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20842 };
+let obj3 = { uri: _modDef20865 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20843 };
-({ uri: _modDef20843 });
+obj[3] = { uri: _modDef20866 };
+({ uri: _modDef20866 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AvatarLokyExample.native.tsx");
 

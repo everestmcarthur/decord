@@ -1,12 +1,12 @@
-// Module ID: 8572
-// Function ID: 8573
+// Module ID: 8576
+// Function ID: 8577
 // Name: LinearSyntaxHighlightingExperiment
-// Dependencies: [1453, 5998, 6003, 2]
+// Dependencies: [1453, 5997, 6002, 2]
 // Exports: measureHighlight, usesLinearHighlighter
 
-// Module 8572 (LinearSyntaxHighlightingExperiment)
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
+// Module 8576 (LinearSyntaxHighlightingExperiment)
+import MonitoringAgentDefault from "MonitoringAgent" /* 5997 */;
+import MetricEvents from "MetricEvents" /* 6002 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ export function measureHighlight(v2, message, fn) {
     distribution(obj, Math.round(1000 * (performance.now() - nowResult)));
     const tmp8 = require;
     if (null == tmp4) {
-      const obj2 = { name: tmp8(6003).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
-      const increment = tmp5(5998).increment;
+      const obj2 = { name: tmp8(6002).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
+      const increment = tmp5(5997).increment;
       MonitoringAgentDefault;
       increment(obj2);
     }
@@ -47,8 +47,8 @@ export function measureHighlight(v2, message, fn) {
     distribution2(obj3, Math.round(1000 * (performance.now() - nowResult)));
     const tmp18 = require;
     if (null == tmp) {
-      const obj4 = { name: tmp18(6003).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
-      const increment2 = tmp15(5998).increment;
+      const obj4 = { name: tmp18(6002).MetricEvents.SYNTAX_HIGHLIGHTING_PLAINTEXT, tags: items };
+      const increment2 = tmp15(5997).increment;
       MonitoringAgentDefault;
       increment2(obj4);
     }

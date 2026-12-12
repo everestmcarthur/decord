@@ -1,23 +1,23 @@
-// Module ID: 15786
-// Function ID: 15787
+// Module ID: 15795
+// Function ID: 15796
 // Name: UserProfileActivityBadges
-// Dependencies: [19, 17, 21, 5242, 15093, 9369, 5625, 6830, 5624, 10630, 10635, 7919, 15787, 15788, 575, 15789, 8700, 6813, 5762, 12233, 2]
+// Dependencies: [19, 17, 21, 5244, 15101, 9373, 5624, 6830, 5623, 10637, 10642, 7923, 15796, 15797, 575, 15798, 8704, 6813, 5761, 12238, 2]
 // Exports: EpisodeBadge, PartyBadge, TimestampBadge
 
-// Module 15786 (UserProfileActivityBadges)
+// Module 15795 (UserProfileActivityBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import utils from "utils" /* 8700 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9369 */;
-import useTimestampTickedNow from "useTimestampTickedNow" /* 15787 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15788 */;
-import Badges from "Badges" /* 15789 */;
+import ActivityTypes from "ActivityTypes" /* 5623 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5624 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import utils from "utils" /* 8704 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9373 */;
+import useTimestampTickedNow from "useTimestampTickedNow" /* 15796 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 15797 */;
+import Badges from "Badges" /* 15798 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -63,17 +63,17 @@ export function TimestampBadge(activity) {
         flag2 = false;
       }
       if (flag2) {
-        AppsIcon = tmp2(15093).HourglassIcon;
+        AppsIcon = tmp2(15101).HourglassIcon;
       } else {
         if (!isEmbeddedActivityDefault(activity)) {
           const tmp2Result = conjurePresenceActivity;
           if (!tmp2Result.isConjurePresenceActivity(activity)) {
             if (activity.type === ActivityTypes.ActivityTypes.WATCHING) {
-              AppsIcon = tmp2(10630).TvIcon;
+              AppsIcon = tmp2(10637).TvIcon;
             } else if (activity.type === ActivityTypes.ActivityTypes.LISTENING) {
-              AppsIcon = tmp2(10635).MusicIcon;
+              AppsIcon = tmp2(10642).MusicIcon;
             } else {
-              AppsIcon = tmp2(7919).GameControllerIcon;
+              AppsIcon = tmp2(7923).GameControllerIcon;
             }
           }
         }
@@ -129,7 +129,7 @@ export function EpisodeBadge(activity) {
   if (null != episodeBadgeText) {
     const obj = { style: tmp.container, children: items };
     const obj2 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-    const TopicsIcon = tmp2(12233).TopicsIcon;
+    const TopicsIcon = tmp2(12238).TopicsIcon;
     items = [React3(TopicsIcon, obj2), ];
     const obj3 = { variant: "body-sm/medium", color: "text-muted", children: episodeBadgeText };
     items[1] = React3(Text_Text.Text, obj3);

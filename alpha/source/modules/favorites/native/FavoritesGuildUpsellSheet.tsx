@@ -1,18 +1,18 @@
-// Module ID: 10798
-// Function ID: 10799
+// Module ID: 10805
+// Function ID: 10806
 // Name: FavoritesGuildUpsellSheet
-// Dependencies: [19, 5104, 1071, 21, 10796, 10799, 5671, 10797, 10800, 1113, 3961, 10803, 6092, 5776, 10245, 10122, 10807, 1099, 2]
+// Dependencies: [19, 5106, 1071, 21, 10803, 10806, 5670, 10804, 10807, 1113, 3961, 10810, 6091, 5775, 10251, 10128, 10814, 1099, 2]
 // Exports: default
 
-// Module 10798 (FavoritesGuildUpsellSheet)
+// Module 10805 (FavoritesGuildUpsellSheet)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import _modDef3961 from "module_3961" /* 3961 */;
-import FavoritesConstants from "FavoritesConstants" /* 5104 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10122 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10245 */;
-import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10799 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10807 */;
+import FavoritesConstants from "FavoritesConstants" /* 5106 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10128 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10251 */;
+import useTrackFavoritesGuildUpsellModalOpenedDefault from "useTrackFavoritesGuildUpsellModalOpened" /* 10806 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10814 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,20 +40,20 @@ export default function FavoritesGuildUpsellSheet(limit) {
   let FREE_FAVORITE_LIMIT = limit.limit;
   if (FREE_FAVORITE_LIMIT === undefined) {
     let tmp2 = dependencyMap;
-    FREE_FAVORITE_LIMIT = analyticsLocations(10796).FREE_FAVORITE_LIMIT;
+    FREE_FAVORITE_LIMIT = analyticsLocations(10803).FREE_FAVORITE_LIMIT;
   }
   analyticsLocations = useTrackFavoritesGuildUpsellModalOpenedDefault().analyticsLocations;
   importDefault = react.useCallback(() => {
     const obj = closure_1(dependencyMap[6]);
     obj.hideActionSheet(analyticsLocations(dependencyMap[7]).FAVORITES_UPSELL_SHEET_KEY);
   }, []);
-  let obj = { title: intl.string(_modDef3961.hINqUs), description: intl2.formatToPlainString(_modDef3961.D7S0Zo, obj2), illustration: closure_6(analyticsLocations(10803).FavoritesSpotIllustration, {}), actions: closure_7(ButtonGroup, obj3) };
-  const PromoSheet = analyticsLocations(10800).PromoSheet;
+  let obj = { title: intl.string(_modDef3961.hINqUs), description: intl2.formatToPlainString(_modDef3961.D7S0Zo, obj2), illustration: closure_6(analyticsLocations(10810).FavoritesSpotIllustration, {}), actions: closure_7(ButtonGroup, obj3) };
+  const PromoSheet = analyticsLocations(10807).PromoSheet;
   intl = analyticsLocations(1113).intl;
   intl2 = analyticsLocations(1113).intl;
   obj2 = { count: FREE_FAVORITE_LIMIT, maxCount: MAX_FAVORITE_CHANNELS };
   obj3 = { children: items };
-  ButtonGroup = analyticsLocations(6092).ButtonGroup;
+  ButtonGroup = analyticsLocations(6091).ButtonGroup;
   const obj4 = {
     size: "lg",
     variant: "primary",
@@ -65,7 +65,7 @@ export default function FavoritesGuildUpsellSheet(limit) {
       tmp2(obj);
     }
   };
-  const Button = analyticsLocations(5776).Button;
+  const Button = analyticsLocations(5775).Button;
   intl3 = analyticsLocations(1113).intl;
   items = [closure_6(Button, obj4), ];
   const obj5 = {
@@ -80,7 +80,7 @@ export default function FavoritesGuildUpsellSheet(limit) {
       obj2.transitionToGuild(FAVORITES);
     }
   };
-  const Button2 = analyticsLocations(5776).Button;
+  const Button2 = analyticsLocations(5775).Button;
   intl4 = analyticsLocations(1113).intl;
   items[1] = closure_6(Button2, obj5);
   return closure_6(PromoSheet, obj);

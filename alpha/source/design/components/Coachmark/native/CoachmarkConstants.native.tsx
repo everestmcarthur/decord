@@ -1,9 +1,9 @@
-// Module ID: 15524
-// Function ID: 15525
+// Module ID: 15533
+// Function ID: 15534
 // Name: CoachmarkConstants
 // Dependencies: [2]
 
-// Module 15524 (CoachmarkConstants)
+// Module 15533 (CoachmarkConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Coachmark/native/CoachmarkConstants.native.tsx");

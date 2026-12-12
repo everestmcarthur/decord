@@ -1,15 +1,15 @@
-// Module ID: 10950
-// Function ID: 10951
+// Module ID: 10953
+// Function ID: 10954
 // Name: Compact
-// Dependencies: [575, 1188, 6707, 7676, 10949, 2]
+// Dependencies: [575, 1188, 6707, 7676, 10952, 2]
 // Exports: getCompactStyles
 
-// Module 10950 (Compact)
+// Module 10953 (Compact)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GuildIcon from "GuildIcon" /* 6707 */;
 import GameIcon from "GameIcon" /* 7676 */;
-import deepmergeDefault from "deepmerge" /* 10949 */;
+import deepmergeDefault from "deepmerge" /* 10952 */;
 import size from "module_2" /* 2 */;
 
 let items;

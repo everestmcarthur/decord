@@ -1,9 +1,9 @@
-// Module ID: 14492
-// Function ID: 14493
+// Module ID: 14498
+// Function ID: 14499
 // Name: ConsoleHandoffType
 // Dependencies: [2]
 
-// Module 14492 (ConsoleHandoffType)
+// Module 14498 (ConsoleHandoffType)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["CREATE_NEW_CALL", "TRANSFER_EXISTING_CALL"]) };

@@ -1,14 +1,14 @@
-// Module ID: 9707
-// Function ID: 9708
+// Module ID: 9712
+// Function ID: 9713
 // Name: Task
-// Dependencies: [9708, 6114, 9709, 9710, 2]
+// Dependencies: [9713, 6113, 9714, 9715, 2]
 // Exports: questTaskConfigFromServer, questTaskConfigV2FromServer
 
-// Module 9707 (Task)
-import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6114 */;
-import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9708 */;
-import v2_Video from "v2/Video" /* 9709 */;
-import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9710 */;
+// Module 9712 (Task)
+import FirstPartyQuestTaskTypes from "FirstPartyQuestTaskTypes" /* 6113 */;
+import QuestTaskConfigTypes from "QuestTaskConfigTypes" /* 9713 */;
+import v2_Video from "v2/Video" /* 9714 */;
+import QuestTaskJoinOperator from "QuestTaskJoinOperator" /* 9715 */;
 import size from "module_2" /* 2 */;
 
 function _firstPartyTasksFromServer(tasks) {

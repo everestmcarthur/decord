@@ -1,20 +1,20 @@
-// Module ID: 18395
-// Function ID: 18396
+// Module ID: 18414
+// Function ID: 18415
 // Name: FavoritesGuildCleanupModal
-// Dependencies: [19, 17, 5104, 21, 5242, 575, 5809, 1634, 18396, 5761, 6945, 1113, 3961, 6948, 5762, 5776, 6884, 12145, 2]
+// Dependencies: [19, 17, 5106, 21, 5244, 575, 5808, 1634, 18415, 5760, 6945, 1113, 3961, 6948, 5761, 5775, 6884, 12150, 2]
 // Exports: default
 
-// Module 18395 (FavoritesGuildCleanupModal)
+// Module 18414 (FavoritesGuildCleanupModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3961 from "module_3961" /* 3961 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import TableRadioRow7 from "TableRadioRow" /* 6948 */;
-import Modal from "Modal" /* 12145 */;
+import Modal from "Modal" /* 12150 */;
 import react from "react" /* 19 */;
-import FavoritesConstants from "FavoritesConstants" /* 5104 */;
+import FavoritesConstants from "FavoritesConstants" /* 5106 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ function CleanupScreen() {
   let tmp = loading;
   const tmp2 = dependencyMap;
   const tmp3 = closure_14(loading(1634)().bottom);
-  const tmp4 = loading(18396)(closeCleanup);
+  const tmp4 = loading(18415)(closeCleanup);
   _require = tmp4;
   loading = tmp4.loading;
   let obj = { style: tmp3.container, spacing: 0, children: items4 };
@@ -148,16 +148,16 @@ function CleanupScreen() {
   const tmp8 = ScrollView;
   if (tmp4.error) {
     const obj14 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl13.string(tmp(3961).toOYQw) };
-    const Text = tmp6(5762).Text;
+    const Text = tmp6(5761).Text;
     intl13 = tmp6(1113).intl;
     tmp7Result = tmp7(Text, obj14);
   }
   items1[3] = tmp7Result;
   items4 = [closure_12(tmp8, obj2), ];
   const obj15 = { style: tmp3.actions, spacing: tmp(575).space.PX_8, children: closure_12(Button, obj29) };
-  const Stack3 = tmp6(5761).Stack;
+  const Stack3 = tmp6(5760).Stack;
   obj29 = { text: intl14.string(require("intl").t["R3BPH+"]), disabled: loading || !tmp4.canSave, loading, onPress: tmp4.save };
-  Button = tmp6(5776).Button;
+  Button = tmp6(5775).Button;
   intl14 = tmp6(1113).intl;
   items4[1] = closure_12(Stack3, obj15);
   return closure_13(Stack, obj);

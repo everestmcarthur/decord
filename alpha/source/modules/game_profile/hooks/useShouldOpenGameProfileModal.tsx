@@ -1,15 +1,15 @@
-// Module ID: 9400
-// Function ID: 9401
+// Module ID: 9404
+// Function ID: 9405
 // Name: useShouldOpenGameProfileModal
-// Dependencies: [19, 2146, 1071, 1258, 1407, 9401, 6836, 9402, 38, 2]
+// Dependencies: [19, 2146, 1071, 1258, 1407, 9405, 6836, 9406, 38, 2]
 // Exports: default, gameIdIsAcceptable, gameIsAcceptable, isGameDisabled, trackEntryPoint
 
-// Module 9400 (useShouldOpenGameProfileModal)
+// Module 9404 (useShouldOpenGameProfileModal)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import GameFlags from "GameFlags" /* 9401 */;
+import GameFlags from "GameFlags" /* 9405 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;

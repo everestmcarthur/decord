@@ -1,14 +1,14 @@
-// Module ID: 15690
-// Function ID: 15691
+// Module ID: 15699
+// Function ID: 15700
 // Name: handleBlockedOrIgnoredUserVoiceChannelJoin
-// Dependencies: [5091, 5451, 15691, 15692, 2]
+// Dependencies: [5093, 5449, 15700, 15701, 2]
 // Exports: default
 
-// Module 15690 (handleBlockedOrIgnoredUserVoiceChannelJoin)
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15691 */;
-import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15692 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
+// Module 15699 (handleBlockedOrIgnoredUserVoiceChannelJoin)
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 15700 */;
+import showVoiceChannelBlockedUserWarning from "showVoiceChannelBlockedUserWarning" /* 15701 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = SharedSpacesWarningStore.userBlockedWarningInCooldown;

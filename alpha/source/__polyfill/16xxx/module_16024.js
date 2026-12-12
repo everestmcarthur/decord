@@ -1,19 +1,26 @@
 // Module ID: 16024
 // Function ID: 16025
-// Dependencies: [16010]
+// Dependencies: []
 
 // Module 16024
-import _mod16010 from "module_16010" /* 16010 */;
-
-
-export default (arg0, arg1) => {
-  const tmp = _mod16010(arg0, arg1);
-  let prerelease = null;
-  if (tmp) {
-    prerelease = null;
-    if (tmp.prerelease.length) {
-      prerelease = tmp.prerelease;
+if (typeof process === "object") {
+  const _process3 = process;
+  if (process.env) {
+    const _process = process;
+    if (process.env.NODE_DEBUG) {
+      let fn;
+      const _process2 = process;
+      const obj = /\bsemver\b/i;
+      if (obj.test(process.env.NODE_DEBUG)) {
+        fn = () => {
+          const items = ["SEMVER", ...HermesBuiltin.copyRestArgs()];
+          return console.error.apply(items);
+        };
+      }
+      module.exports = fn;
     }
   }
-  return prerelease;
+}
+fn = () => {
+
 };

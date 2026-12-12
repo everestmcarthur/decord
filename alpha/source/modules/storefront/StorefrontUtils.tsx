@@ -1,7 +1,7 @@
 // Module ID: 7755
 // Function ID: 7756
 // Name: StorefrontUtils
-// Dependencies: [19, 2196, 1389, 7756, 1071, 1391, 12, 7757, 1361, 1407, 504, 7758, 6030, 2180, 7759, 2]
+// Dependencies: [19, 2196, 1389, 7756, 1071, 1391, 12, 7757, 1361, 1407, 504, 7758, 6029, 2180, 7759, 2]
 // Exports: getPromoCodeFromClaimResponse, isSlayerSkuAvailableOnThisPlatform, transformPriceSetAssignmentToStorefrontPurchaseType, transformStorefrontPricesServer, useFormatSKUPrice, useFormattedSKUPrice, useSKUOrbPrice
 
 // Module 7755 (StorefrontUtils)
@@ -10,7 +10,7 @@ import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import PriceUtils from "PriceUtils" /* 6030 */;
+import PriceUtils from "PriceUtils" /* 6029 */;
 import StorefrontTypes from "StorefrontTypes" /* 7757 */;
 import SlayerStorefrontPriceUtils from "SlayerStorefrontPriceUtils" /* 7758 */;
 import OrbCheckoutUtils from "OrbCheckoutUtils" /* 7759 */;
@@ -29,7 +29,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let unpackModuleId;
-const f93727 = () => locale.locale;
+const f93879 = () => locale.locale;
 function useSKUPrice(sku) {
   sku = sku.sku;
   let DEFAULT = sku.priceSetAssignmentPurchaseType;
@@ -96,7 +96,7 @@ function useSKUPrice(sku) {
         return { userPrice: found, pricesForPurchaseType: tmp12, purchaseType: SELF_PURCHASE, storeHasPrice: true };
       }
     }
-    return { userPrice: "isArray", pricesForPurchaseType: "code", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
+    return { userPrice: "isArray", pricesForPurchaseType: "backgroundColor", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
   }, items1);
   userPrice = memo.userPrice;
   pricesForPurchaseType = memo.pricesForPurchaseType;
@@ -279,12 +279,12 @@ export function transformStorefrontPricesServer(storefront_pricing) {
       let obj = _modDef12;
       return obj.mapValues(arg0, (user_price) => {
         let obj2;
-        const f93719 = (currency) => ({ currency: currency.currency, amount: currency.amount });
+        const f93871 = (currency) => ({ currency: currency.currency, amount: currency.amount });
         let obj = {
-          userPrice: user_price.map(f93719),
+          userPrice: user_price.map(f93871),
           prices: obj2.mapValues(user_price.prices, (arg0) => {
             const obj = closure_1_1(closure_1_2[6]);
-            return obj.mapValues(arg0, (arr) => arr.map(f93719));
+            return obj.mapValues(arg0, (arr) => arr.map(f93871));
           })
         };
         user_price = user_price.user_price;
@@ -359,7 +359,7 @@ export function useFormattedSKUPrice(priceSetAssignmentPurchaseType) {
   _require = tmp2;
   const items = [LocaleStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f93727);
+  const stateFromStores = obj.useStateFromStores(items, f93879);
   const items1 = [tmp2, stateFromStores];
   return react.useMemo(() => formatSKUPrice(closure_0, stateFromStores), items1);
 }
@@ -368,7 +368,7 @@ export function useFormatSKUPrice(arg0) {
   _require = arg0;
   const items = [LocaleStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f93727);
+  const stateFromStores = obj.useStateFromStores(items, f93879);
   const items1 = [arg0, stateFromStores];
   return react.useMemo(() => formatSKUPrice(closure_0, stateFromStores), items1);
 }
@@ -439,7 +439,7 @@ export function useSKUOrbPrice(sku) {
         return { userPrice: found, pricesForPurchaseType: tmp12, purchaseType: SELF_PURCHASE, storeHasPrice: true };
       }
     }
-    return { userPrice: "isArray", pricesForPurchaseType: "code", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
+    return { userPrice: "isArray", pricesForPurchaseType: "backgroundColor", purchaseType: SELF_PURCHASE, storeHasPrice: null != stateFromStores };
   }, items1);
   let userPrice = memo.userPrice;
   storeHasPrice = memo.storeHasPrice;

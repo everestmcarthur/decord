@@ -1,12 +1,12 @@
 // Module ID: 6948
 // Function ID: 6949
 // Name: TableRadioRow
-// Dependencies: [19, 21, 6945, 5303, 6856, 6874, 6949, 2]
+// Dependencies: [19, 21, 6945, 5305, 6856, 6874, 6949, 2]
 // Exports: TableRadioRow
 
 // Module 6948 (TableRadioRow)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 5303 */;
+import react_native from "react-native" /* 5305 */;
 import TableRowBadge from "TableRowBadge" /* 6874 */;
 import TableRadioGroup from "TableRadioGroup" /* 6945 */;
 import FormRadio from "FormRadio" /* 6949 */;

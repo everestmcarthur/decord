@@ -1,14 +1,14 @@
-// Module ID: 10832
-// Function ID: 10833
+// Module ID: 10840
+// Function ID: 10841
 // Name: ConjureServerPickerSheet
-// Dependencies: [32, 19, 17, 21, 5242, 575, 7708, 7651, 7420, 1113, 4381, 6995, 5762, 6945, 5671, 6948, 6707, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7708, 7651, 7420, 1113, 4381, 6995, 5761, 6945, 5670, 6948, 6707, 2]
 // Exports: default
 
-// Module 10832 (ConjureServerPickerSheet)
+// Module 10840 (ConjureServerPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import GuildIcon from "GuildIcon" /* 6707 */;
 import TableRadioRow2 from "TableRadioRow" /* 6948 */;
 import SearchBar2 from "SearchBar" /* 7420 */;
@@ -17,7 +17,7 @@ import ActionSheet2 from "ActionSheet" /* 7708 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let name;
@@ -102,7 +102,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     if (null == tmp6) {
       const obj4 = { style: tmp2.empty, children: closure_6(Text, obj5) };
       obj5 = { variant: "body-md/normal", color: "text-muted", children: intl3.string(intl4.t.V6nAfF) };
-      Text = tmp8(5762).Text;
+      Text = tmp8(5761).Text;
       intl3 = tmp8(1113).intl;
       tmp10Result = tmp10(View, obj4);
     }

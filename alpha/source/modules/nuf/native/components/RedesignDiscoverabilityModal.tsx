@@ -1,9 +1,9 @@
-// Module ID: 20434
-// Function ID: 20435
+// Module ID: 20459
+// Function ID: 20460
 // Name: RedesignDiscoverabilityModal
-// Dependencies: [19, 17, 13694, 1389, 1071, 21, 5242, 575, 6942, 1506, 504, 13701, 1091, 20435, 13722, 13715, 1266, 13714, 7368, 1113, 2]
+// Dependencies: [19, 17, 13700, 1389, 1071, 21, 5244, 575, 6942, 1506, 504, 13707, 1091, 20460, 13728, 13721, 1266, 13720, 7368, 1113, 2]
 
-// Module 20434 (RedesignDiscoverabilityModal)
+// Module 20459 (RedesignDiscoverabilityModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -11,12 +11,12 @@ import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import NavigatorConstants from "NavigatorConstants" /* 6942 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13694 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13701 */;
-import NUFActionCreators from "NUFActionCreators" /* 13722 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 13700 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13707 */;
+import NUFActionCreators from "NUFActionCreators" /* 13728 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -87,7 +87,7 @@ function DiscoverabilityNameScene(onComplete) {
     const result = obj.startContactSyncForDiscoverability(arg0);
     onComplete();
   }, items1);
-  allowPhone(13715);
+  allowPhone(13721);
   if (name == null) {
     name = "";
   }

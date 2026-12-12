@@ -1,17 +1,17 @@
-// Module ID: 9170
-// Function ID: 9171
+// Module ID: 9174
+// Function ID: 9175
 // Name: FloatingActionButton
-// Dependencies: [19, 21, 5242, 575, 5781, 1659, 5773, 6861, 2]
+// Dependencies: [19, 21, 5244, 575, 5780, 1659, 5772, 6861, 2]
 // Exports: FloatingActionButton
 
-// Module 9170 (FloatingActionButton)
+// Module 9174 (FloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import ButtonConstants from "ButtonConstants" /* 5781 */;
+import spring_spring from "spring/spring" /* 5772 */;
+import ButtonConstants from "ButtonConstants" /* 5780 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

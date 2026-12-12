@@ -1,27 +1,27 @@
-// Module ID: 19066
-// Function ID: 19067
+// Module ID: 19087
+// Function ID: 19088
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9585, 6825, 6830, 5426, 12125, 18760, 19067, 10873, 13894, 5242, 575, 5953, 6829, 19069, 12485, 1113, 4381, 19070, 19072, 6969, 7454, 5958, 5762, 19076, 19051, 19077, 6872, 2]
+// Dependencies: [19, 17, 21, 9589, 6825, 6830, 5424, 12130, 18781, 19088, 10876, 13900, 5244, 575, 5952, 6829, 19090, 12490, 1113, 4381, 19091, 19093, 6969, 7454, 5957, 5761, 19097, 19072, 19098, 6872, 2]
 // Exports: default
 
-// Module 19066 (ConjurePublishReviewDetails)
+// Module 19087 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5426 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6825 */;
 import AppsLockIcon2 from "AppsLockIcon" /* 6829 */;
 import AppsIcon from "AppsIcon" /* 6830 */;
-import ScreenIcon from "ScreenIcon" /* 9585 */;
-import ShieldIcon from "ShieldIcon" /* 10873 */;
-import RobotIcon from "RobotIcon" /* 12125 */;
-import WindowTopIcon from "WindowTopIcon" /* 13894 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18760 */;
-import BadgeIcon from "BadgeIcon" /* 19067 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19069 */;
+import ScreenIcon from "ScreenIcon" /* 9589 */;
+import ShieldIcon from "ShieldIcon" /* 10876 */;
+import RobotIcon from "RobotIcon" /* 12130 */;
+import WindowTopIcon from "WindowTopIcon" /* 13900 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18781 */;
+import BadgeIcon from "BadgeIcon" /* 19088 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19090 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

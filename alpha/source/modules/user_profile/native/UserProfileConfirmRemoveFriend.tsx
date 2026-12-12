@@ -1,12 +1,12 @@
-// Module ID: 13641
-// Function ID: 13642
+// Module ID: 13647
+// Function ID: 13648
 // Name: UserProfileConfirmRemoveFriend
-// Dependencies: [19, 21, 5688, 1113, 5688, 2]
+// Dependencies: [19, 21, 5687, 1113, 5687, 2]
 // Exports: default
 
-// Module 13641 (UserProfileConfirmRemoveFriend)
+// Module 13647 (UserProfileConfirmRemoveFriend)
 import intl5 from "intl" /* 1113 */;
-import AlertModal2 from "AlertModal" /* 5688 */;
+import AlertModal2 from "AlertModal" /* 5687 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

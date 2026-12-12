@@ -1,22 +1,22 @@
-// Module ID: 12109
-// Function ID: 12110
+// Module ID: 12114
+// Function ID: 12115
 // Name: AppInteractionInfoActionSheet
-// Dependencies: [19, 1408, 5113, 1389, 21, 5242, 575, 7651, 1113, 6865, 6888, 7891, 504, 7857, 6856, 6707, 1188, 5813, 7652, 6947, 2]
+// Dependencies: [19, 1408, 5115, 1389, 21, 5244, 575, 7651, 1113, 6865, 6888, 7895, 504, 7861, 6856, 6707, 1188, 5812, 7652, 6947, 2]
 // Exports: default
 
-// Module 12109 (AppInteractionInfoActionSheet)
+// Module 12114 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6888 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
-import UserActionCreators from "UserActionCreators" /* 7857 */;
+import UserActionCreators from "UserActionCreators" /* 7861 */;
 import react_mod from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -80,13 +80,13 @@ export default function AppInteractionInfoActionSheet(message) {
   }, items);
   if (interactionMetadata != null) {
     const tmp4 = message;
-    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 7891).ApplicationIntegrationType.USER_INSTALL];
+    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 7895).ApplicationIntegrationType.USER_INSTALL];
   }
   dependencyMap = tmp3;
   const interactionMetadata2 = message.interactionMetadata;
   let tmp6;
   if (interactionMetadata2 != null) {
-    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 7891).ApplicationIntegrationType.GUILD_INSTALL];
+    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 7895).ApplicationIntegrationType.GUILD_INSTALL];
   }
   react = tmp6;
   const interactionMetadata3 = message.interactionMetadata;

@@ -1,16 +1,16 @@
-// Module ID: 10744
-// Function ID: 10745
+// Module ID: 10751
+// Function ID: 10752
 // Name: InstantInviteShareApps
-// Dependencies: [32, 19, 17, 10745, 21, 5242, 575, 5783, 7023, 10779, 8100, 9263, 2]
+// Dependencies: [32, 19, 17, 10752, 21, 5244, 575, 5782, 7023, 10786, 8104, 9267, 2]
 
-// Module 10744 (InstantInviteShareApps)
+// Module 10751 (InstantInviteShareApps)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InstantInviteConstants from "components/InstantInviteConstants" /* 10745 */;
-import createStyles from "createStyles" /* 5242 */;
+import InstantInviteConstants from "components/InstantInviteConstants" /* 10752 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, gesture, type;
@@ -34,7 +34,7 @@ const memoResult = react.memo(function InstantInviteShareApps(onItemPressed) {
   dependencyMap = undefined;
   const contentContainerStyle = onItemPressed.contentContainerStyle;
   let tmp = closure_10();
-  const obj = onItemPressed(5783);
+  const obj = onItemPressed(5782);
   let closure_1 = obj.useFontScale();
   const tmp2 = _slicedToArray(react.useState(closure_8), 2);
   [arr, c2] = tmp2;

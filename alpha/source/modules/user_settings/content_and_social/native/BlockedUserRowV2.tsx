@@ -1,13 +1,13 @@
-// Module ID: 16840
-// Function ID: 16841
+// Module ID: 16850
+// Function ID: 16851
 // Name: BlockedUserRowV2
-// Dependencies: [19, 1389, 21, 8015, 7666, 1113, 5813, 6856, 1188, 16841, 5776, 504, 2]
+// Dependencies: [19, 1389, 21, 8019, 7666, 1113, 5812, 6856, 1188, 16851, 5775, 504, 2]
 // Exports: default
 
-// Module 16840 (BlockedUserRowV2)
+// Module 16850 (BlockedUserRowV2)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8015 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8019 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -44,7 +44,7 @@ function BlockedUserRow(userRecord) {
       obj.unblockUser(id, { location: "blocked-users-list-mobile-v2" });
     }
   });
-  const Button = tmp2(5776).Button;
+  const Button = tmp2(5775).Button;
   intl2 = tmp2(1113).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }

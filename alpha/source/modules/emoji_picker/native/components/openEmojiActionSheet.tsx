@@ -1,13 +1,13 @@
-// Module ID: 11140
-// Function ID: 11141
+// Module ID: 11143
+// Function ID: 11144
 // Name: openEmojiActionSheet
-// Dependencies: [1392, 1416, 11141, 2]
+// Dependencies: [1392, 1416, 11144, 2]
 // Exports: openEmojiActionSheet
 
-// Module 11140 (openEmojiActionSheet)
+// Module 11143 (openEmojiActionSheet)
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11141 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11144 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;

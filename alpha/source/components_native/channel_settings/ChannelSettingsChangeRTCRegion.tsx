@@ -1,24 +1,24 @@
-// Module ID: 19787
-// Function ID: 19788
+// Module ID: 19812
+// Function ID: 19813
 // Name: ChannelSettingsChangeRTCRegion
-// Dependencies: [717, 19, 5091, 19735, 21, 5242, 575, 5302, 1113, 8271, 6948, 6945, 8247, 504, 38, 2]
+// Dependencies: [717, 19, 5093, 19760, 21, 5244, 575, 5304, 1113, 8275, 6948, 6945, 8251, 504, 38, 2]
 // Exports: default
 
-// Module 19787 (ChannelSettingsChangeRTCRegion)
+// Module 19812 (ChannelSettingsChangeRTCRegion)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import native from "native" /* 5302 */;
+import native from "native" /* 5304 */;
 import TableRadioGroup from "TableRadioGroup" /* 6945 */;
 import TableRadioRow from "TableRadioRow" /* 6948 */;
-import _mod8247 from "module_8247" /* 8247 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8271 */;
+import _mod8251 from "module_8251" /* 8251 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8275 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RegionStore from "RegionStore" /* 19735 */;
-import createStyles from "createStyles" /* 5242 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RegionStore from "RegionStore" /* 19760 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -73,7 +73,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
       c0 = null;
       tmp = null;
     }
-    let obj = self(8271);
+    let obj = self(8275);
     obj.updateChannel({ rtcRegion: tmp });
     self.setState({ submitting: true }, () => {
       const obj = ChannelSettingsActionCreatorsDefault;
@@ -99,7 +99,7 @@ class ChannelSettingsChangeRTCRegion extends PureComponent {
     });
   }
   render() {
-    const Form = _mod8247.Form;
+    const Form = _mod8251.Form;
     return <Form style={closure_8(this.context).form}>{this.renderRegions()}</Form>;
   }
 }

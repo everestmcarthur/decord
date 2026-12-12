@@ -1,21 +1,21 @@
-// Module ID: 19356
-// Function ID: 19357
+// Module ID: 19377
+// Function ID: 19378
 // Name: ConjureTodoList
-// Dependencies: [19, 17, 21, 5242, 575, 1113, 4381, 19239, 19262, 5762, 6875, 19221, 19357, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 4381, 19260, 19283, 5761, 6875, 19242, 19378, 2]
 // Exports: default
 
-// Module 19356 (ConjureTodoList)
+// Module 19377 (ConjureTodoList)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ConjureTodoState from "ConjureTodoState" /* 19221 */;
-import ConjureTodoAgents from "ConjureTodoAgents" /* 19239 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19262 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ConjureTodoState from "ConjureTodoState" /* 19242 */;
+import ConjureTodoAgents from "ConjureTodoAgents" /* 19260 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19283 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -70,7 +70,7 @@ function TodoAgents(agents) {
     const tmp11 = closure_5;
     if (overflow > 0) {
       let obj3 = { variant: "body-xs/medium", color: "text-muted", accessibilityLabel: intl.formatToPlainString(items(4381).SPGdDc, obj4), children: "+" + overflow };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       intl = tmp2(1113).intl;
       const _HermesInternal = HermesInternal;
       obj4 = { count: overflow };
@@ -193,7 +193,7 @@ export default function ConjureTodoList(announceProgress) {
   const onToggleExpanded = announceProgress.onToggleExpanded;
   let tmp = closure_8();
   dependencyMap = tmp;
-  let obj = agents(19221);
+  let obj = agents(19242);
   ({ completed, total } = obj.todoProgress(todos));
   let items = [agents];
   obj.todoProgress(todos);
@@ -215,10 +215,10 @@ export default function ConjureTodoList(announceProgress) {
   const intl2 = tmp2(1113).intl;
   let obj2 = { title: intl3.string(flag2(4381).RtzECX), meta: closure_6(ConjureNativeCollapsibleMeta, { accessibilityLiveRegion: str, accessibilityLabel: formatToPlainStringResult1, children: formatToPlainStringResult }), showHeader: total > 0, superseded: flag3, expanded: flag4, onToggleExpanded, children: tmp10(closure_5, obj3) };
   formatToPlainStringResult1 = intl2.formatToPlainString(flag2(4381)["7tzwKB"], { completed, total });
-  let tmp9 = flag2(19357);
+  let tmp9 = flag2(19378);
   intl3 = tmp2(1113).intl;
   str = "none";
-  ConjureNativeCollapsibleMeta = tmp2(19357).ConjureNativeCollapsibleMeta;
+  ConjureNativeCollapsibleMeta = tmp2(19378).ConjureNativeCollapsibleMeta;
   if (flag) {
     str = "none";
     if (!flag3) {
@@ -270,7 +270,7 @@ export default function ConjureTodoList(announceProgress) {
       let obj4 = { style: tmp.row, children: items2 };
       items2 = [closure_6(TodoMarker, { status: "pending" }), ];
       const obj5 = { variant: "body-sm/normal", color: "text-muted", style: tmp.text, children: provisional };
-      items2[1] = closure_6(agents(5762).Text, obj5);
+      items2[1] = closure_6(agents(5761).Text, obj5);
       tmp10Result = tmp10(tmp11, obj4);
     }
   }

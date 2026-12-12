@@ -1,10 +1,10 @@
-// Module ID: 15785
-// Function ID: 15786
+// Module ID: 15794
+// Function ID: 15795
 // Name: UserProfileActivityCardBadges
-// Dependencies: [19, 17, 21, 5624, 15786, 2]
+// Dependencies: [19, 17, 21, 5623, 15795, 2]
 // Exports: default
 
-// Module 15785 (UserProfileActivityCardBadges)
+// Module 15794 (UserProfileActivityCardBadges)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
@@ -18,14 +18,14 @@ export default function UserProfileActivityCardBadges(activity) {
   let items3;
   activity = activity.activity;
   const style = activity.style;
-  if (activity.type === activity(5624).ActivityTypes.PLAYING) {
-    const items = [activity(15786).PartyBadge, activity(15786).TimestampBadge];
+  if (activity.type === activity(5623).ActivityTypes.PLAYING) {
+    const items = [activity(15795).PartyBadge, activity(15795).TimestampBadge];
     items3 = items;
-  } else if (activity.type === activity(5624).ActivityTypes.LISTENING) {
-    const items1 = [activity(15786).TimestampBadge];
+  } else if (activity.type === activity(5623).ActivityTypes.LISTENING) {
+    const items1 = [activity(15795).TimestampBadge];
     items3 = items1;
-  } else if (activity.type === activity(5624).ActivityTypes.WATCHING) {
-    const items2 = [activity(15786).TimestampBadge, activity(15786).EpisodeBadge];
+  } else if (activity.type === activity(5623).ActivityTypes.WATCHING) {
+    const items2 = [activity(15795).TimestampBadge, activity(15795).EpisodeBadge];
     items3 = items2;
   } else {
     items3 = [];

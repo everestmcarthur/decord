@@ -1,23 +1,23 @@
-// Module ID: 9314
-// Function ID: 9315
+// Module ID: 9318
+// Function ID: 9319
 // Name: VoiceStateIcons
-// Dependencies: [19, 17, 21, 5242, 575, 9312, 9315, 9317, 9319, 9321, 1257, 1188, 8103, 9323, 9324, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 9316, 9319, 9321, 9323, 9325, 1257, 1188, 8107, 9327, 9328, 2]
 
-// Module 9314 (VoiceStateIcons)
+// Module 9318 (VoiceStateIcons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import inlineStyles from "inlineStyles" /* 8103 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9312 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9317 */;
-import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9319 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9321 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9323 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9324 */;
+import inlineStyles from "inlineStyles" /* 8107 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9316 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9321 */;
+import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9323 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9325 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9327 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9328 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;
@@ -58,7 +58,7 @@ function VideoDisabledSvgIcon(size) {
 const StyleSheet = react_native.StyleSheet;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { redTint: obj2, defaultTint: obj3, noTint: { tintColor: "fileFinishedImporting" } };
+let obj = { redTint: obj2, defaultTint: obj3, noTint: { tintColor: "fill" } };
 obj2 = { tintColor: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
 createStyles = createStyles.createStyles;
 obj3 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT };
@@ -75,7 +75,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   if (VoiceStateIconUtils.MuteDeafenIconState.DEAFENED_SERVER === state) {
     const items = [style, ];
     let redTint = null;
-    const HeadphonesDenyIcon = tmp2(9315).HeadphonesDenyIcon;
+    const HeadphonesDenyIcon = tmp2(9319).HeadphonesDenyIcon;
     const tmp10 = React3;
     if (!alwaysWhite) {
       redTint = tmp.redTint;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   } else if (VoiceStateIconUtils.MuteDeafenIconState.MUTED_SERVER === state) {
     const items1 = [style, ];
     let redTint1 = null;
-    const MicrophoneDenyIcon = tmp2(9319).MicrophoneDenyIcon;
+    const MicrophoneDenyIcon = tmp2(9323).MicrophoneDenyIcon;
     const tmp7 = React3;
     if (!alwaysWhite) {
       redTint1 = tmp.redTint;

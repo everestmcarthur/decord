@@ -1,31 +1,31 @@
-// Module ID: 16413
-// Function ID: 16414
+// Module ID: 16423
+// Function ID: 16424
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5091, 1389, 5090, 9023, 5247, 21, 5242, 575, 504, 9024, 13111, 16412, 7672, 1257, 16414, 6063, 8644, 5953, 1113, 7700, 5952, 1500, 1381, 9083, 7914, 5967, 10613, 13860, 13870, 2]
+// Dependencies: [5, 32, 19, 17, 5093, 1389, 5092, 9027, 5249, 21, 5244, 575, 504, 9028, 13116, 16422, 7672, 1257, 16424, 6062, 8648, 5952, 1113, 7700, 5951, 1500, 1381, 9087, 7918, 5966, 10620, 13866, 13876, 2]
 // Exports: default
 
-// Module 16413 (ActivityShareLinkModal)
+// Module 16423 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import MessageConstants from "MessageConstants" /* 5247 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import LinkIcon from "LinkIcon" /* 5967 */;
+import MessageConstants from "MessageConstants" /* 5249 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
+import LinkIcon from "LinkIcon" /* 5966 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
-import UserRowConstants from "UserRowConstants" /* 9023 */;
-import formatResults from "formatResults" /* 9024 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13111 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16412 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7918 */;
+import UserRowConstants from "UserRowConstants" /* 9027 */;
+import formatResults from "formatResults" /* 9028 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13116 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16422 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, channel, closure_0;
@@ -132,7 +132,7 @@ export default function ActivityShareLinkModal(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ export default function ActivityShareLinkModal(applicationId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   }
                 } else {
                   try {
@@ -221,7 +221,7 @@ export default function ActivityShareLinkModal(applicationId) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "IconComponent", done: "IconComponent" };
+                    return { value: "JSON", done: null };
                   } catch (tmp12) {
                     c1 = 3;
                     throw tmp12;
@@ -243,7 +243,7 @@ export default function ActivityShareLinkModal(applicationId) {
             const result = obj8.closeActivityShareLinkModal();
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp10) {
           c3 = 3;
           throw tmp10;

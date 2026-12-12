@@ -1,29 +1,29 @@
-// Module ID: 17985
-// Function ID: 17986
+// Module ID: 18004
+// Function ID: 18005
 // Name: UserSettingsDesignSystemNavigator
-// Dependencies: [32, 19, 17, 21, 5242, 575, 8044, 5762, 8042, 6947, 6856, 6891, 12349, 15528, 6092, 5776, 7368, 6884, 5809, 17986, 7914, 5761, 6945, 6948, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 8048, 5761, 8046, 6947, 6856, 6891, 12354, 15537, 6091, 5775, 7368, 6884, 5808, 18005, 7918, 5760, 6945, 6948, 2]
 // Exports: default
 
-// Module 17985 (UserSettingsDesignSystemNavigator)
+// Module 18004 (UserSettingsDesignSystemNavigator)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import ButtonGroup2 from "ButtonGroup" /* 6092 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import components_Button_Button from "components/Button/Button" /* 5775 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import ButtonGroup2 from "ButtonGroup" /* 6091 */;
 import TableRow from "TableRow" /* 6856 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 6884 */;
 import _mod6891 from "module_6891" /* 6891 */;
 import TableRowGroup2 from "TableRowGroup" /* 6947 */;
 import Navigator from "Navigator" /* 7368 */;
-import ModalScreen2 from "ModalScreen" /* 8042 */;
-import ModalContent2 from "ModalContent" /* 8044 */;
-import ModalFooter2 from "ModalFooter" /* 12349 */;
-import ModalDisclaimer from "ModalDisclaimer" /* 15528 */;
+import ModalScreen2 from "ModalScreen" /* 8046 */;
+import ModalContent2 from "ModalContent" /* 8048 */;
+import ModalFooter2 from "ModalFooter" /* 12354 */;
+import ModalDisclaimer from "ModalDisclaimer" /* 15537 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let screen;
@@ -58,7 +58,7 @@ function HomeScreen(navigation) {
   let obj = { children: closure_7(DemoScreen, obj2) };
   obj2 = { title: "Header variants", description: "Each row opens a screen with a different header setup.", children: closure_7(closure_6, obj3) };
   obj3 = { style: closure_9().fullWidth, children: closure_7(TableRowGroup, obj4) };
-  const ModalScreen = navigation(8042).ModalScreen;
+  const ModalScreen = navigation(8046).ModalScreen;
   obj4 = {
     hasIcons: false,
     children: items.map((screen) => {
@@ -343,7 +343,7 @@ export default function UserSettingsDesignSystemNavigator() {
   [first1, tmp7] = react.useState("center");
   let obj = { children: closure_8(Stack, obj2) };
   obj2 = { spacing: first1(575).space.PX_16, style: tmp.container, children: items };
-  Stack = value(5761).Stack;
+  Stack = value(5760).Stack;
   const obj3 = {
     title: "Gradient",
     value,
@@ -374,6 +374,6 @@ export default function UserSettingsDesignSystemNavigator() {
     },
     text: "Show Navigator"
   };
-  items[2] = closure_7(value(5776).Button, obj5);
+  items[2] = closure_7(value(5775).Button, obj5);
   return closure_7(closure_5, obj);
 };

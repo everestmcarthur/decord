@@ -1,17 +1,17 @@
-// Module ID: 13152
-// Function ID: 13153
+// Module ID: 13157
+// Function ID: 13158
 // Name: AppLauncherCommandOptionActionSheet
-// Dependencies: [19, 17, 1505, 21, 5242, 575, 7652, 7651, 7709, 5671, 2]
+// Dependencies: [19, 17, 1505, 21, 5244, 575, 7652, 7651, 7709, 5670, 2]
 // Exports: AppLauncherCommandOptionActionSheet
 
-// Module 13152 (AppLauncherCommandOptionActionSheet)
+// Module 13157 (AppLauncherCommandOptionActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

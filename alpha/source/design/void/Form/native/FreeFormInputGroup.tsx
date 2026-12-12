@@ -1,7 +1,7 @@
 // Module ID: 6968
 // Function ID: 6969
 // Name: FreeFormInputGroup
-// Dependencies: [19, 17, 21, 5242, 1381, 6946, 6969, 1188, 7318, 7319, 7321, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 1381, 6946, 6969, 1188, 7318, 7319, 7321, 5761, 2]
 // Exports: default
 
 // Module 6968 (FreeFormInputGroup)
@@ -13,7 +13,7 @@ import FreeFormLabelDefault from "FreeFormLabel" /* 7318 */;
 import FreeFormTextInputDefault from "FreeFormTextInput" /* 7319 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -103,7 +103,7 @@ export default (textStyle) => {
     let tmp17Result2 = null;
     if (null != hint) {
       const obj8 = { style: tmp2.hint, variant: "body-xs/medium", color: "text-muted", children: hint };
-      tmp17Result2 = tmp17(tmp8(5762).Text, obj8);
+      tmp17Result2 = tmp17(tmp8(5761).Text, obj8);
     }
     items[3] = tmp17Result2;
     return tmp12(tmp13, obj4);

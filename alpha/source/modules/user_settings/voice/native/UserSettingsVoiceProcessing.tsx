@@ -1,24 +1,24 @@
-// Module ID: 14470
-// Function ID: 14471
+// Module ID: 14476
+// Function ID: 14477
 // Name: UserSettingsVoiceProcessing
-// Dependencies: [19, 17, 2137, 21, 5242, 575, 504, 14471, 14472, 5602, 6945, 1113, 6948, 5762, 14475, 14447, 7711, 2]
+// Dependencies: [19, 17, 2137, 21, 5244, 575, 504, 14477, 14478, 5601, 6945, 1113, 6948, 5761, 14481, 14453, 7711, 2]
 // Exports: default
 
-// Module 14470 (UserSettingsVoiceProcessing)
+// Module 14476 (UserSettingsVoiceProcessing)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5601 */;
 import TableSwitchRow4 from "TableSwitchRow" /* 7711 */;
-import UserSettingsVoice from "UserSettingsVoice" /* 14447 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14471 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14472 */;
-import KrispLogoDefault from "KrispLogo" /* 14475 */;
+import UserSettingsVoice from "UserSettingsVoice" /* 14453 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14477 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 14478 */;
+import KrispLogoDefault from "KrispLogo" /* 14481 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -80,7 +80,7 @@ class VoiceProcessingOptions {
       items1[2] = hasOwnProperty(TableRadioRow3, obj8);
       items2 = [metroRequire(TableRadioGroup, obj5), ];
       const obj9 = { style: tmp.optionsDescriptionContainer, children: items3 };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       const intl7 = tmp2(1113).intl;
       if (noiseCancellationDeferredToSystem) {
         const obj10 = {
@@ -101,7 +101,7 @@ class VoiceProcessingOptions {
       tmp9Result = tmp9(tmp10, obj4);
     } else {
       const obj13 = { hasIcons: false, children: hasOwnProperty(TableSwitchRow, obj14) };
-      const UserSettingsTableRowGroup = tmp2(14447).UserSettingsTableRowGroup;
+      const UserSettingsTableRowGroup = tmp2(14453).UserSettingsTableRowGroup;
       obj14 = {
         label: intl.string(intl8.t.t8Qhib),
         subLabel: intl2.string(intl8.t.najZCV),

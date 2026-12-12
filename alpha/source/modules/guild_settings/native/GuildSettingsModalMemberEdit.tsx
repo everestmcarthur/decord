@@ -1,40 +1,40 @@
-// Module ID: 12507
-// Function ID: 12508
+// Module ID: 12512
+// Function ID: 12513
 // Name: GuildSettingsModalMemberEdit
-// Dependencies: [19, 17, 5109, 5149, 5154, 5148, 5113, 5174, 1389, 12508, 1071, 21, 5242, 575, 5179, 12, 6855, 12509, 6856, 1113, 6947, 5302, 7914, 6884, 5297, 5762, 9296, 5161, 8247, 5761, 1188, 6969, 12510, 12511, 5952, 12516, 1506, 504, 38, 12506, 12474, 7409, 12521, 12528, 6718, 7368, 2]
+// Dependencies: [19, 17, 5111, 5151, 5156, 5150, 5115, 5176, 1389, 12513, 1071, 21, 5244, 575, 5181, 12, 6855, 12514, 6856, 1113, 6947, 5304, 7918, 6884, 5299, 5761, 9300, 5163, 8251, 5760, 1188, 6969, 12515, 12516, 5951, 12521, 1506, 504, 38, 12511, 12479, 7409, 12526, 12533, 6718, 7368, 2]
 // Exports: default
 
-// Module 12507 (GuildSettingsModalMemberEdit)
+// Module 12512 (GuildSettingsModalMemberEdit)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5149 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5161 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5179 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import native2 from "native" /* 5302 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5151 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5163 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import native2 from "native" /* 5304 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 6884 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
-import BotTagDefault from "BotTag" /* 9296 */;
-import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12506 */;
-import GuildSettingsModalMembersActionCreatorsDefault from "GuildSettingsModalMembersActionCreators" /* 12510 */;
-import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12511 */;
-import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12516 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7918 */;
+import BotTagDefault from "BotTag" /* 9300 */;
+import useCanToggleCommunicationDisableOnUser from "useCanToggleCommunicationDisableOnUser" /* 12511 */;
+import GuildSettingsModalMembersActionCreatorsDefault from "GuildSettingsModalMembersActionCreators" /* 12515 */;
+import GuildDisableCommunicationActionCreators from "GuildDisableCommunicationActionCreators" /* 12516 */;
+import TransferOwnershipModalActionCreatorsDefault from "TransferOwnershipModalActionCreators" /* 12521 */;
 import react from "react" /* 19 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalMembersStore from "GuildSettingsModalMembersStore" /* 12508 */;
+import GuildSettingsModalMembersStore from "GuildSettingsModalMembersStore" /* 12513 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, navigation;
@@ -492,9 +492,9 @@ class GuildSettingsModalMemberEdit extends PureComponent2 {
       }
       const obj12 = { style: tmp.form, contentContainerStyle: items1, children: closure_19(Stack, obj13) };
       items1 = [tmp.formContent, self.props.contentContainerStyle];
-      const Form = tmp21(8247).Form;
+      const Form = tmp21(8251).Form;
       obj13 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: items2 };
-      Stack = tmp21(5761).Stack;
+      Stack = tmp21(5760).Stack;
       const obj14 = { hasIcons: true, children: closure_18(TableRow3, obj15) };
       const TableRowGroup3 = tmp21(6947).TableRowGroup;
       obj15 = { icon: closure_18(native.Avatar, obj18), label: tmp18Result };

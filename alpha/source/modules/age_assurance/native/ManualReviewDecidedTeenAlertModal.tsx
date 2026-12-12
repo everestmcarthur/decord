@@ -1,16 +1,16 @@
-// Module ID: 8239
-// Function ID: 8240
+// Module ID: 8243
+// Function ID: 8244
 // Name: ManualReviewDecidedTeenAlertModal
-// Dependencies: [19, 5897, 21, 5762, 8034, 2195, 1113, 3699, 5688, 5688, 1266, 2]
+// Dependencies: [19, 5896, 21, 5761, 8038, 2195, 1113, 3699, 5687, 5687, 1266, 2]
 // Exports: default
 
-// Module 8239 (ManualReviewDecidedTeenAlertModal)
+// Module 8243 (ManualReviewDecidedTeenAlertModal)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef3699 from "module_3699" /* 3699 */;
-import AlertModal2 from "AlertModal" /* 5688 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
+import AlertModal2 from "AlertModal" /* 5687 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5896 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

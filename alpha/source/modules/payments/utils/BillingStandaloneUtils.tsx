@@ -1,10 +1,10 @@
-// Module ID: 10350
-// Function ID: 10351
+// Module ID: 10356
+// Function ID: 10357
 // Name: BillingStandaloneUtils
 // Dependencies: [1071, 1382, 1271, 1287, 2]
 // Exports: goToBillingStandalonePageWithHandoff, goToStandalonePremiumCheckoutWeb
 
-// Module 10350 (BillingStandaloneUtils)
+// Module 10356 (BillingStandaloneUtils)
 import v1 from "v1" /* 1271 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;

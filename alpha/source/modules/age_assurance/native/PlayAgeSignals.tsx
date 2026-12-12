@@ -1,11 +1,11 @@
-// Module ID: 8223
-// Function ID: 8224
+// Module ID: 8227
+// Function ID: 8228
 // Name: PlayAgeSignals
-// Dependencies: [5, 8224, 8225, 2]
+// Dependencies: [5, 8228, 8229, 2]
 // Exports: getAgeSignals
 
-// Module 8223 (PlayAgeSignals)
-import react_nativeDefault from "react-native" /* 8224 */;
+// Module 8227 (PlayAgeSignals)
+import react_nativeDefault from "react-native" /* 8228 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ let obj = function _getAgeSignals() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

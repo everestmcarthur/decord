@@ -1,9 +1,9 @@
-// Module ID: 8660
-// Function ID: 8661
+// Module ID: 8664
+// Function ID: 8665
 // Name: redactRestrictedContent
 // Dependencies: [2]
 
-// Module 8660 (redactRestrictedContent)
+// Module 8664 (redactRestrictedContent)
 import size from "module_2" /* 2 */;
 
 function nodeToText(content) {

@@ -1,10 +1,10 @@
-// Module ID: 14824
-// Function ID: 14825
+// Module ID: 14832
+// Function ID: 14833
 // Name: UserProfileAboutMeCard
-// Dependencies: [19, 17, 2196, 5154, 5113, 7718, 1071, 1505, 21, 5242, 5753, 575, 5762, 8899, 1113, 14825, 504, 7690, 11, 10561, 6707, 14826, 1188, 7975, 7666, 14827, 5671, 5418, 1099, 7407, 5827, 1632, 5813, 14828, 5776, 7717, 2]
+// Dependencies: [19, 17, 2196, 5156, 5115, 7718, 1071, 1505, 21, 5244, 5752, 575, 5761, 8903, 1113, 14833, 504, 7690, 11, 10568, 6707, 14834, 1188, 7979, 7666, 14835, 5670, 5416, 1099, 7407, 5826, 1632, 5812, 14836, 5775, 7717, 2]
 // Exports: default
 
-// Module 14824 (UserProfileAboutMeCard)
+// Module 14832 (UserProfileAboutMeCard)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,22 +12,22 @@ import Constants2 from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import useToken from "useToken" /* 5752 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ChatInputUtils from "ChatInputUtils" /* 5826 */;
 import UserProfileCardDefault from "UserProfileCard" /* 7717 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7975 */;
-import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8899 */;
-import BioTextDefault from "BioText" /* 14825 */;
-import useFriendsSinceDate from "useFriendsSinceDate" /* 14826 */;
-import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 14828 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7979 */;
+import UserProfileAnalyticsContext from "UserProfileAnalyticsContext" /* 8903 */;
+import BioTextDefault from "BioText" /* 14833 */;
+import useFriendsSinceDate from "useFriendsSinceDate" /* 14834 */;
+import UserProfileAboutMeCardCommandDefault from "UserProfileAboutMeCardCommand" /* 14836 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 7718 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let children;
@@ -193,7 +193,7 @@ function MemberJoinDates(userId) {
   const items3 = [closure_11(Heading, obj5), ];
   const obj6 = { style: items4, children: items5 };
   items4 = [tmp.memberJoinDates, { columnGap }];
-  const obj7 = { themeType, icon: closure_11(userId(10561).ClydeIcon, { size: "xs" }), accessibilityLabel: intl2.formatToPlainString(userId(1113).t["9t7w53"], { date: createdAtDate }), children: createdAtDate };
+  const obj7 = { themeType, icon: closure_11(userId(10568).ClydeIcon, { size: "xs" }), accessibilityLabel: intl2.formatToPlainString(userId(1113).t["9t7w53"], { date: createdAtDate }), children: createdAtDate };
   intl2 = tmp4(1113).intl;
   items5 = [closure_11(TextWithIcon, obj7), ];
   let tmp15Result = null != stateFromStores1 && null != createdAtDate2;
@@ -201,7 +201,7 @@ function MemberJoinDates(userId) {
   if (tmp15Result) {
     const obj8 = { children: items6 };
     const obj9 = { variant: textVariant, color: "text-default", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children };
-    items6 = [closure_11(tmp4(5762).Text, obj9), ];
+    items6 = [closure_11(tmp4(5761).Text, obj9), ];
     const obj10 = { themeType, icon: closure_11(tmp10Result, obj11), accessibilityLabel: intl3.formatToPlainString(userId(1113).t.FdLNDK, obj12), children: createdAtDate2 };
     obj11 = { guild: stateFromStores1, size: userId(6707).GuildIconSizes.XXSMALL };
     tmp10Result = GuildIconDefault;

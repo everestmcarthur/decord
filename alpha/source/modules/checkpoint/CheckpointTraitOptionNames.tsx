@@ -1,18 +1,18 @@
-// Module ID: 6542
-// Function ID: 6543
+// Module ID: 6541
+// Function ID: 6542
 // Name: CheckpointTraitOptionNames
-// Dependencies: [6281, 3599, 6219, 6422, 6453, 6252, 6482, 6511, 6221, 2]
+// Dependencies: [6280, 3599, 6218, 6421, 6452, 6251, 6481, 6510, 6220, 2]
 
-// Module 6542 (CheckpointTraitOptionNames)
+// Module 6541 (CheckpointTraitOptionNames)
 import _modDef3599 from "module_3599" /* 3599 */;
-import CheckpointTrait from "CheckpointTrait" /* 6219 */;
-import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6221 */;
-import CheckpointCharacterShoes from "CheckpointCharacterShoes" /* 6252 */;
-import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6281 */;
-import CheckpointCharacterFace from "CheckpointCharacterFace" /* 6422 */;
-import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6453 */;
-import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6482 */;
-import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6511 */;
+import CheckpointTrait from "CheckpointTrait" /* 6218 */;
+import CheckpointCharacterBase from "CheckpointCharacterBase" /* 6220 */;
+import CheckpointCharacterShoes from "CheckpointCharacterShoes" /* 6251 */;
+import CheckpointCharacterOutfit from "CheckpointCharacterOutfit" /* 6280 */;
+import CheckpointCharacterFace from "CheckpointCharacterFace" /* 6421 */;
+import CheckpointCharacterHat from "CheckpointCharacterHat" /* 6452 */;
+import CheckpointCharacterWearable from "CheckpointCharacterWearable" /* 6481 */;
+import CheckpointCharacterAura from "CheckpointCharacterAura" /* 6510 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

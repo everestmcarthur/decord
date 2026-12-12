@@ -1,17 +1,17 @@
-// Module ID: 18564
-// Function ID: 18565
+// Module ID: 18585
+// Function ID: 18586
 // Name: DiscoverServerCounts
-// Dependencies: [19, 17, 21, 5242, 575, 1113, 5762, 2689, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 5761, 2689, 2]
 // Exports: default
 
-// Module 18564 (DiscoverServerCounts)
+// Module 18585 (DiscoverServerCounts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef2689 from "module_2689" /* 2689 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -136,7 +136,7 @@ export default function DiscoverServerCounts(arg0) {
       ({ dot: arr2[0], onlineDot: arr2[1] } = tmp);
       items2 = [hasOwnProperty(View, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.countText, children: formatToPlainStringResult1 };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       const tmp23 = hasOwnProperty;
       if (null != tmp12) {
         const intl3 = tmp2(1113).intl;
@@ -155,7 +155,7 @@ export default function DiscoverServerCounts(arg0) {
       ({ dot: arr5[0], memberDot: arr5[1] } = tmp);
       items5 = [hasOwnProperty(View, obj9), ];
       const obj10 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.countText, children: formatToPlainStringResult };
-      const Text2 = tmp2(5762).Text;
+      const Text2 = tmp2(5761).Text;
       const tmp26 = hasOwnProperty;
       if (null != tmp7) {
         const intl4 = tmp2(1113).intl;

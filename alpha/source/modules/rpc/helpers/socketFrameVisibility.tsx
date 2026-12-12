@@ -1,13 +1,13 @@
-// Module ID: 16397
-// Function ID: 16398
+// Module ID: 16407
+// Function ID: 16408
 // Name: socketFrameVisibility
-// Dependencies: [5436, 1071, 7784, 7790, 2]
+// Dependencies: [5434, 1071, 7784, 7790, 2]
 // Exports: isEmbeddedAppFrameVisible, isSocketFrameVisible, validateSocketFrameVisible
 
-// Module 16397 (socketFrameVisibility)
+// Module 16407 (socketFrameVisibility)
 import Constants from "Constants" /* 1071 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
-import FramesStore from "FramesStore" /* 5436 */;
+import FramesStore from "FramesStore" /* 5434 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

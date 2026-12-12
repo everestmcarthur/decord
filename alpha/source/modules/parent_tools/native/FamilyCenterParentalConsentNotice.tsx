@@ -1,16 +1,16 @@
-// Module ID: 16916
-// Function ID: 16917
+// Module ID: 16926
+// Function ID: 16927
 // Name: FamilyCenterParentalConsentNotice
-// Dependencies: [19, 21, 5242, 575, 16904, 16905, 5950, 5762, 16917, 1113, 2881, 2]
+// Dependencies: [19, 21, 5244, 575, 16914, 16915, 5949, 5761, 16927, 1113, 2881, 2]
 // Exports: default
 
-// Module 16916 (FamilyCenterParentalConsentNotice)
+// Module 16926 (FamilyCenterParentalConsentNotice)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 16917 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 16927 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

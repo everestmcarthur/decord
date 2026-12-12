@@ -1,15 +1,15 @@
-// Module ID: 19502
-// Function ID: 19503
+// Module ID: 19523
+// Function ID: 19524
 // Name: ConjureDebugGit
-// Dependencies: [32, 19, 7859, 19487, 504, 7878, 572, 2]
+// Dependencies: [32, 19, 7863, 19508, 504, 7882, 572, 2]
 // Exports: gitInfoRows, gitInfoStatus, restartAgentStatusLine, useConjureDebugGitInfo, useConjureRestartAgent
 
-// Module 19502 (ConjureDebugGit)
-import conjureDebugConnection from "conjureDebugConnection" /* 7878 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19487 */;
+// Module 19523 (ConjureDebugGit)
+import conjureDebugConnection from "conjureDebugConnection" /* 7882 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19508 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7859 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7863 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -270,7 +270,7 @@ export function gitInfoRows(info) {
           const tmp36 = require;
           if (objects.garbage > 0) {
             const _HermesInternal7 = HermesInternal;
-            const tmp36Result = tmp36(19487);
+            const tmp36Result = tmp36(19508);
             combined1 = "" + tmp36Result.formatCount(objects.garbage) + " garbage files";
           }
           push5(obj14);

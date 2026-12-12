@@ -1,21 +1,21 @@
-// Module ID: 19746
-// Function ID: 19747
+// Module ID: 19771
+// Function ID: 19772
 // Name: useVoiceChannelAppOptions
-// Dependencies: [32, 19, 5425, 1416, 7736, 2157, 5438, 7813, 504, 7672, 7667, 19747, 2]
+// Dependencies: [32, 19, 5423, 1416, 7736, 2157, 5436, 7813, 504, 7672, 7667, 19772, 2]
 // Exports: useVoiceChannelAppSettingOptions, voiceChannelAppIdsToFetch, voiceChannelAppRows
 
-// Module 19746 (useVoiceChannelAppOptions)
+// Module 19771 (useVoiceChannelAppOptions)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ConjureUtils from "ConjureUtils" /* 7736 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, map, name, set;
 
-const f120322 = (application_id) => application_id.application_id;
+const f120547 = (application_id) => application_id.application_id;
 function voiceChannelAppCandidates(arg0, arg1, arg2) {
   map = new Map();
   const items = [...arg1];
@@ -52,7 +52,7 @@ export function voiceChannelAppIdsToFetch(arr, arg1) {
     const obj = closure_2_0(stateFromStoresArray1[5]);
     return !obj.supportsEmbeddedSurface(tmp, closure_2_0(stateFromStoresArray1[6]).EmbeddedSurfaceType.VOICE_CHANNEL);
   });
-  return found.map(f120322);
+  return found.map(f120547);
 }
 export function useVoiceChannelAppSettingOptions(guildId, application_id) {
   let closure_129_6;
@@ -100,7 +100,7 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
       const obj = closure_2_0(stateFromStoresArray1[5]);
       return !obj.supportsEmbeddedSurface(tmp, closure_2_0(stateFromStoresArray1[6]).EmbeddedSurfaceType.VOICE_CHANNEL);
     });
-    return found.map(f120322);
+    return found.map(f120547);
   }, items6);
   const items7 = [memo2];
   const effect1 = getOrFetchApplication.useEffect(() => {
@@ -153,8 +153,8 @@ export function useVoiceChannelAppSettingOptions(guildId, application_id) {
   }
   let obj5 = { hasRows: memo3.length > 0, loadFailed: tmp20, fetchPhase: str };
   tmp20 = "error" === stateFromStores;
-  const voiceChannelAppListState = tmp2(19747).voiceChannelAppListState;
-  tmp2(19747);
+  const voiceChannelAppListState = tmp2(19772).voiceChannelAppListState;
+  tmp2(19772);
   if (!tmp20) {
     tmp20 = first;
   }

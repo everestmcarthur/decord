@@ -1,20 +1,20 @@
-// Module ID: 11665
-// Function ID: 11666
+// Module ID: 11670
+// Function ID: 11671
 // Name: AdminRestrictedServerUtils
-// Dependencies: [5109, 5174, 5907, 1071, 8034, 5898, 5931, 504, 5930, 1113, 3635, 5908, 8339, 2]
+// Dependencies: [5111, 5176, 5906, 1071, 8038, 5897, 5930, 504, 5929, 1113, 3635, 5907, 8343, 2]
 // Exports: useAdminRestrictedServerGate, useIsAgeRestrictedServerSettingVisible, useRestrictedServerSettingNotice
 
-// Module 11665 (AdminRestrictedServerUtils)
+// Module 11670 (AdminRestrictedServerUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef3635 from "module_3635" /* 3635 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5908 */;
-import AgeGroup from "AgeGroup" /* 5931 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import useUserIsTeen from "useUserIsTeen" /* 8339 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5907 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5897 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5907 */;
+import AgeGroup from "AgeGroup" /* 5930 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8038 */;
+import useUserIsTeen from "useUserIsTeen" /* 8343 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5906 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,15 +56,15 @@ export function useAdminRestrictedServerGate(stateFromStores, arg1) {
   [][0] = PermissionStore;
   if (flag) {
     const obj2 = { guild: stateFromStores, ageGroup, isAdmin: tmp5 };
-    const tmpResult = tmp(5930);
+    const tmpResult = tmp(5929);
     const adminRestrictedServerGateAgeGroup = tmpResult.getAdminRestrictedServerGateAgeGroup(obj2);
     let tmp8 = null;
     if (null != adminRestrictedServerGateAgeGroup) {
-      const obj3 = { title: intl.string(_modDef3635["Zu/c2d"]), description: string(F1bZkG), agreement: intl3.string(tmp(1113).t.FDSSia), disagreement: intl4.string(_modDef3635.UThTzx), modalType: tmp(5898).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED, onAgree: handleConfirmAgeForRestrictedServer, onDisagree: handleOpenRestrictedServerTicket };
+      const obj3 = { title: intl.string(_modDef3635["Zu/c2d"]), description: string(F1bZkG), agreement: intl3.string(tmp(1113).t.FDSSia), disagreement: intl4.string(_modDef3635.UThTzx), modalType: tmp(5897).NsfwSpaceWarningModalType.GUILD_ADMIN_AGE_RESTRICTED, onAgree: handleConfirmAgeForRestrictedServer, onDisagree: handleOpenRestrictedServerTicket };
       intl = tmp(1113).intl;
       const intl2 = tmp(1113).intl;
       string = intl2.string;
-      if (adminRestrictedServerGateAgeGroup === tmp(5931).AgeGroup.TEEN) {
+      if (adminRestrictedServerGateAgeGroup === tmp(5930).AgeGroup.TEEN) {
         F1bZkG = tmp9(3635).JtvMPB;
       } else {
         F1bZkG = tmp9(3635).F1bZkG;

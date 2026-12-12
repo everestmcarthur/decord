@@ -1,21 +1,21 @@
-// Module ID: 19079
-// Function ID: 19080
+// Module ID: 19100
+// Function ID: 19101
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7858, 7868, 5425, 21, 4381, 5242, 575, 5671, 8872, 504, 19080, 19092, 19119, 19121, 5776, 1113, 7708, 7651, 19097, 7709, 5762, 7624, 5761, 19122, 19125, 19132, 19133, 6701, 9281, 13630, 9282, 2]
+// Dependencies: [5, 32, 19, 17, 7862, 7872, 5423, 21, 4381, 5244, 575, 5670, 8876, 504, 19101, 19113, 19140, 19142, 5775, 1113, 7708, 7651, 19118, 7709, 5761, 7624, 5760, 19143, 19146, 19153, 19154, 6701, 9285, 13636, 9286, 2]
 
-// Module 19079 (ConjureSettingsSheet)
+// Module 19100 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7868 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5425 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7862 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7872 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5423 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -214,7 +214,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -307,7 +307,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

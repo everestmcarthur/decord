@@ -1,19 +1,19 @@
-// Module ID: 20786
-// Function ID: 20787
+// Module ID: 20809
+// Function ID: 20810
 // Name: GuildSettingsModalAnalytics
-// Dependencies: [5, 19, 17, 2196, 1071, 21, 5242, 575, 504, 20787, 1258, 9607, 9611, 5761, 5762, 1113, 8097, 5776, 20806, 7409, 2]
+// Dependencies: [5, 19, 17, 2196, 1071, 21, 5244, 575, 504, 20810, 1258, 9611, 9615, 5760, 5761, 1113, 8101, 5775, 20829, 7409, 2]
 // Exports: default
 
-// Module 20786 (GuildSettingsModalAnalytics)
+// Module 20809 (GuildSettingsModalAnalytics)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsAnalyticsCardDefault from "GuildSettingsAnalyticsCard" /* 20806 */;
+import GuildSettingsAnalyticsCardDefault from "GuildSettingsAnalyticsCard" /* 20829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c1;
@@ -59,7 +59,7 @@ export default function GuildSettingsModalAnalytics(guildId) {
   let obj = guildId(504);
   const items = [LocaleStore];
   const stateFromStores = obj.useStateFromStores(items, () => locale.locale);
-  let obj2 = guildId(20787);
+  let obj2 = guildId(20810);
   const guildAnalyticsOverview = obj2.useGuildAnalyticsOverview(guildId);
   ({ analytics, notice } = guildAnalyticsOverview);
   const items1 = [guildId];
@@ -78,7 +78,7 @@ export default function GuildSettingsModalAnalytics(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -112,7 +112,7 @@ export default function GuildSettingsModalAnalytics(guildId) {
           return obj;
         } else {
           guildId = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp4) {
         guildId = 3;
@@ -121,9 +121,9 @@ export default function GuildSettingsModalAnalytics(guildId) {
     }
   }), items1);
   obj4 = { spacing: nativeDefault.space.PX_16, children: items3 };
-  Stack = guildId(5761).Stack;
+  Stack = guildId(5760).Stack;
   let obj5 = { variant: "body-sm/medium", color: "text-default", children: str.trim() };
-  const Text = guildId(5762).Text;
+  const Text = guildId(5761).Text;
   const intl = guildId(1113).intl;
   str = intl.string(guildId(1113).t.NIZ60a);
   items3 = [closure_9(Text, obj5), , , , ];
@@ -133,46 +133,46 @@ export default function GuildSettingsModalAnalytics(guildId) {
   if (null != notice) {
     const obj7 = { type: null, message: null, role: null };
     ({ type: obj6.type, message: obj6.message, role: obj6.role } = notice);
-    tmp9Result = tmp9(tmp2(8097).InlineNotice, obj7);
+    tmp9Result = tmp9(tmp2(8101).InlineNotice, obj7);
   }
   items3[1] = tmp9Result;
   const obj8 = { variant: "body-sm/medium", color: "text-muted", children: intl2.string(tmp2(1113).t.A5vswv) };
-  const Text2 = tmp2(5762).Text;
+  const Text2 = tmp2(5761).Text;
   intl2 = tmp2(1113).intl;
   items3[2] = closure_9(Text2, obj8);
   const obj9 = { text: intl3.string(tmp2(1113).t.Uskgxx), onPress: callback };
-  const Button = tmp2(5776).Button;
+  const Button = tmp2(5775).Button;
   intl3 = tmp2(1113).intl;
   items3[3] = closure_9(Button, obj9);
   let tmp7Result = null;
   if (null != analytics) {
     const obj10 = { spacing: nativeDefault.space.PX_8, children: items4 };
-    const Stack2 = tmp2(5761).Stack;
+    const Stack2 = tmp2(5760).Stack;
     const obj11 = { metricKey: "visitors", title: intl4.string(tmp2(1113).t.i0NorT), description: intl5.string(tmp2(1113).t.KiRbLJ) };
     const tmp11Result = GuildSettingsAnalyticsCardDefault;
     intl4 = tmp2(1113).intl;
     intl5 = tmp2(1113).intl;
-    const tmp2Result = tmp2(20787);
+    const tmp2Result = tmp2(20810);
     const merged = Object.assign(tmp2Result.getGuildAnalyticsCardProps(analytics.visitors, analytics.visitorsChange, stateFromStores));
     items4 = [tmp9(tmp11Result, obj11), , , ];
     const obj12 = { metricKey: "communicators", title: intl6.string(tmp2(1113).t.DDAHdQ), description: intl7.string(tmp2(1113).t.HxWUkU) };
     const tmp11Result4 = GuildSettingsAnalyticsCardDefault;
     intl6 = tmp2(1113).intl;
     intl7 = tmp2(1113).intl;
-    const tmp2Result4 = tmp2(20787);
+    const tmp2Result4 = tmp2(20810);
     const merged1 = Object.assign(tmp2Result4.getGuildAnalyticsCardProps(analytics.communicators, analytics.communicatorsChange, stateFromStores));
     items4[1] = closure_9(tmp11Result4, obj12);
     const obj13 = { metricKey: "new_members", title: intl8.string(tmp2(1113).t.hYeOqC) };
     const tmp11Result5 = GuildSettingsAnalyticsCardDefault;
     intl8 = tmp2(1113).intl;
-    const tmp2Result5 = tmp2(20787);
+    const tmp2Result5 = tmp2(20810);
     const merged2 = Object.assign(tmp2Result5.getGuildAnalyticsCardProps(analytics.newMembers, analytics.newMembersChange, stateFromStores));
     items4[2] = closure_9(tmp11Result5, obj13);
     const obj14 = { metricKey: "new_member_retention", title: intl9.string(tmp2(1113).t.jj7OPw), description: intl10.string(tmp2(1113).t.MQCslz) };
     const tmp11Result6 = GuildSettingsAnalyticsCardDefault;
     intl9 = tmp2(1113).intl;
     intl10 = tmp2(1113).intl;
-    const tmp2Result6 = tmp2(20787);
+    const tmp2Result6 = tmp2(20810);
     const merged3 = Object.assign(tmp2Result6.getGuildAnalyticsCardProps(analytics.pctRetained, analytics.pctRetainedChange, stateFromStores, true));
     items4[3] = closure_9(tmp11Result6, obj14);
     tmp7Result = tmp7(Stack2, obj10);

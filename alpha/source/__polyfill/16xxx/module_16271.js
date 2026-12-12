@@ -1,17 +1,14 @@
 // Module ID: 16271
 // Function ID: 16272
-// Dependencies: [16246]
+// Dependencies: [16255, 16272]
 
 // Module 16271
-import _mod16246 from "module_16246" /* 16246 */;
+import _mod16255 from "module_16255" /* 16255 */;
+import _mod16272 from "module_16272" /* 16272 */;
 
-let fn;
-if (_mod16246) {
-  fn = call.bind(call);
-} else {
-  fn = function() {
-    return call(...arguments);
-  };
-}
+let closure_2 = _mod16255({}.hasOwnProperty);
+const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
+  return closure_2(_mod16272(arg0), arg1);
+});
 
-export default fn;
+export default tmp;

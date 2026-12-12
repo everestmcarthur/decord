@@ -1,36 +1,36 @@
-// Module ID: 14915
-// Function ID: 14916
+// Module ID: 14923
+// Function ID: 14924
 // Name: GuildScheduledEventEmbed
-// Dependencies: [5, 32, 17, 5872, 5109, 5091, 5113, 5184, 1389, 12944, 5097, 5873, 6723, 8440, 8442, 9260, 9144, 9141, 9270, 1113, 8445, 10746, 8414, 575, 14916, 9155, 5858, 9256, 9269, 14917, 9153, 5105, 9156, 9157, 2]
+// Dependencies: [5, 32, 17, 5871, 5111, 5093, 5115, 5186, 1389, 12949, 5099, 5872, 6723, 8444, 8446, 9264, 9148, 9145, 9274, 1113, 8449, 10753, 8418, 575, 14924, 9159, 5857, 9260, 9273, 14925, 9157, 5107, 9160, 9161, 2]
 // Exports: createGuildScheduledEventInviteEmbed, createGuildScheduledEventLinkEmbed
 
-// Module 14915 (GuildScheduledEventEmbed)
+// Module 14923 (GuildScheduledEventEmbed)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import Constants from "Constants" /* 5873 */;
-import react_native2 from "react-native" /* 8414 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8440 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
-import ScheduleUtils from "ScheduleUtils" /* 9141 */;
-import useEventSchedule from "useEventSchedule" /* 9144 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9153 */;
-import EntityUtils from "EntityUtils" /* 9155 */;
-import GuildEventUtils from "GuildEventUtils" /* 9256 */;
-import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9260 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9269 */;
-import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9270 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12944 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14917 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import useChannelName from "useChannelName" /* 5857 */;
+import Constants from "Constants" /* 5872 */;
+import react_native2 from "react-native" /* 8418 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8444 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8446 */;
+import ScheduleUtils from "ScheduleUtils" /* 9145 */;
+import useEventSchedule from "useEventSchedule" /* 9148 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9157 */;
+import EntityUtils from "EntityUtils" /* 9159 */;
+import GuildEventUtils from "GuildEventUtils" /* 9260 */;
+import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9264 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9273 */;
+import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9274 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12949 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14925 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5872 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5871 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import MarkupUtils from "MarkupUtils" /* 6723 */;
 import size from "module_2" /* 2 */;
@@ -113,9 +113,9 @@ function createGuildScheduledEventEmbed(type) {
   const intl = tmp7(1113).intl;
   const stringResult = intl.string(intl5.t.DlcqlU);
   const tmp7Result12 = renderer_EmbedUtils;
-  const assetUriForEmbed1 = tmp7Result12.getAssetUriForEmbed(tmp(8445));
+  const assetUriForEmbed1 = tmp7Result12.getAssetUriForEmbed(tmp(8449));
   const tmp7Result13 = renderer_EmbedUtils;
-  const assetUriForEmbed2 = tmp7Result13.getAssetUriForEmbed(tmp(10746));
+  const assetUriForEmbed2 = tmp7Result13.getAssetUriForEmbed(tmp(10753));
   if (null != guild) {
     if (tmp9) {
       let stringResult1;
@@ -135,7 +135,7 @@ function createGuildScheduledEventEmbed(type) {
     } else if (result1) {
       acceptLabelActiveBackgroundColor = colors.backgroundColor;
       const tmp7Result14 = renderer_EmbedUtils;
-      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(14916));
+      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(14924));
       acceptLabelGreenColor = colors.acceptLabelDisabledTextColor;
       tmp22 = assetUriForEmbed2;
       stringResult2 = stringResult;
@@ -314,7 +314,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
   let obj = GuildScheduledEventStore;
   const guildScheduledEvent = GuildScheduledEventStore.getGuildScheduledEvent(tmp3);
   if (nextRecurrenceIdInEvent == null) {
-    let obj2 = first(9141);
+    let obj2 = first(9145);
     nextRecurrenceIdInEvent = obj2.getNextRecurrenceIdInEvent(guildScheduledEvent);
   }
   if (null != guildScheduledEvent) {
@@ -341,7 +341,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
       return tmp13(obj3);
     }
   }
-  let obj4 = first(9156);
+  let obj4 = first(9160);
   const guardGuildEventFetchResult = obj4.guardGuildEventFetch(first, tmp3, _asyncToGenerator(async function(arg0, value) {
     if (c3 === 2) {
       c3 = 3;
@@ -353,7 +353,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

@@ -1,10 +1,10 @@
-// Module ID: 9454
-// Function ID: 9455
+// Module ID: 9458
+// Function ID: 9459
 // Name: GameProfileHorizontalScrollView
 // Dependencies: [19, 17, 21, 7023, 2]
 // Exports: default
 
-// Module 9454 (GameProfileHorizontalScrollView)
+// Module 9458 (GameProfileHorizontalScrollView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;

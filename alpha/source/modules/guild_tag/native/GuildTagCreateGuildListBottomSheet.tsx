@@ -1,19 +1,19 @@
-// Module ID: 14653
-// Function ID: 14654
+// Module ID: 14659
+// Function ID: 14660
 // Name: GuildTagCreateGuildListBottomSheet
-// Dependencies: [19, 5622, 21, 504, 6856, 1113, 6707, 5671, 13489, 8439, 7708, 7651, 6947, 2]
+// Dependencies: [19, 5621, 21, 504, 6856, 1113, 6707, 5670, 13495, 8443, 7708, 7651, 6947, 2]
 // Exports: default
 
-// Module 14653 (GuildTagCreateGuildListBottomSheet)
+// Module 14659 (GuildTagCreateGuildListBottomSheet)
 import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import TableRowGroup2 from "TableRowGroup" /* 6947 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
 import ActionSheet2 from "ActionSheet" /* 7708 */;
-import Powerups from "Powerups" /* 8439 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13489 */;
+import Powerups from "Powerups" /* 8443 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13495 */;
 import react from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5621 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

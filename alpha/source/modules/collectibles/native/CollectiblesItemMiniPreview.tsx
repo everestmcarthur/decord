@@ -1,27 +1,27 @@
-// Module ID: 8874
-// Function ID: 8875
+// Module ID: 8878
+// Function ID: 8879
 // Name: CollectiblesItemMiniPreview
-// Dependencies: [19, 17, 8351, 2116, 8352, 8353, 8858, 8823, 21, 575, 5242, 8834, 8846, 5958, 8861, 8826, 2115, 8842, 2]
+// Dependencies: [19, 17, 8355, 2116, 8356, 8357, 8862, 8827, 21, 575, 5244, 8838, 8850, 5957, 8865, 8830, 2115, 8846, 2]
 
-// Module 8874 (CollectiblesItemMiniPreview)
+// Module 8878 (CollectiblesItemMiniPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils from "utils" /* 2115 */;
 import NameplateRecord from "NameplateRecord" /* 2116 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8351 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8352 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8353 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8823 */;
-import ProfileEffectDefault from "ProfileEffect" /* 8826 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8834 */;
-import NameplateDefault from "Nameplate" /* 8842 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8846 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8858 */;
-import _modDef8861 from "module_8861" /* 8861 */;
+import FastImageDefault from "FastImage" /* 5957 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8355 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8356 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8357 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8827 */;
+import ProfileEffectDefault from "ProfileEffect" /* 8830 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8838 */;
+import NameplateDefault from "Nameplate" /* 8846 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8850 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 8862 */;
+import _modDef8865 from "module_8865" /* 8865 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function CollectiblesItemMiniPreview(arg0) {
     const obj7 = { style: items, children: authStore(View, obj8) };
     obj8 = { style: tmp.profileEffect, accessible: false, importantForAccessibility: "no", children: items1 };
     const obj9 = { source: obj10, style: tmp.sampleProfile, resizeMode: "cover" };
-    obj10 = { uri: _modDef8861 };
+    obj10 = { uri: _modDef8865 };
     const tmp17 = FastImageDefault;
     items1 = [React4(tmp17, obj9), ];
     const obj11 = { skuId: item.skuId, bannerAdjustment: 0, useThumbnail: true };

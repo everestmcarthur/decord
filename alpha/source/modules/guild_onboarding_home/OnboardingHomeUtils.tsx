@@ -1,19 +1,19 @@
 // Module ID: 7763
 // Function ID: 7764
 // Name: OnboardingHomeUtils
-// Dependencies: [5147, 5091, 5113, 7764, 1071, 5098, 7765, 7766, 563, 5116, 7767, 7474, 2]
+// Dependencies: [5149, 5093, 5115, 7764, 1071, 5100, 7765, 7766, 563, 5118, 7767, 7474, 2]
 // Exports: canSeeOnboardingHome, useCanSeeOnboardingHome
 
 // Module 7763 (OnboardingHomeUtils)
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7474 */;
 import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7765 */;
 import useIsNewMemberDefault from "useIsNewMember" /* 7766 */;
 import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7767 */;
-import ImpersonateStore from "ImpersonateStore" /* 5147 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ImpersonateStore from "ImpersonateStore" /* 5149 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

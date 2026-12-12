@@ -1,11 +1,11 @@
-// Module ID: 8732
-// Function ID: 8733
+// Module ID: 8736
+// Function ID: 8737
 // Name: useMaybeFetchPromotionsForApplication
-// Dependencies: [19, 8733, 2]
+// Dependencies: [19, 8737, 2]
 // Exports: default
 
-// Module 8732 (useMaybeFetchPromotionsForApplication)
-import StorefrontActionCreators from "StorefrontActionCreators" /* 8733 */;
+// Module 8736 (useMaybeFetchPromotionsForApplication)
+import StorefrontActionCreators from "StorefrontActionCreators" /* 8737 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

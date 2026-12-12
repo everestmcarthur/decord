@@ -1,18 +1,18 @@
-// Module ID: 15143
-// Function ID: 15144
+// Module ID: 15151
+// Function ID: 15152
 // Name: BlockedDomainModalActionCreators
-// Dependencies: [5671, 15144, 2125, 2]
+// Dependencies: [5670, 15152, 2125, 2]
 
-// Module 15143 (BlockedDomainModalActionCreators)
+// Module 15151 (BlockedDomainModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
   show(url) {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { url };
-    obj.openLazy(asyncRequire(15144, dependencyMap.paths), "blocked-domain", obj2);
+    obj.openLazy(asyncRequire(15152, dependencyMap.paths), "blocked-domain", obj2);
   }
 };
 const result = size.fileFinishedImporting("modules/blocked_domains/BlockedDomainModalActionCreators.native.tsx");

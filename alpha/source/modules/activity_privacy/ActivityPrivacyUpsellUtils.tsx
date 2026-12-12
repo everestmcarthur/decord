@@ -1,18 +1,18 @@
-// Module ID: 16890
-// Function ID: 16891
+// Module ID: 16900
+// Function ID: 16901
 // Name: ActivityPrivacyUpsellUtils
-// Dependencies: [6167, 5622, 5113, 6097, 1197, 7364, 1113, 5066, 2]
+// Dependencies: [6166, 5621, 5115, 6096, 1197, 7364, 1113, 5068, 2]
 // Exports: applyBulkGuildRestrictionChange, computeProfileToActivityUpsell, getActivityRestrictionSettingName, getPermissiveness, getProfileToActivityUpsellStrings, getUpsellStrings, profileVisibilityToActivityRestriction, sortGuildIdsByFrecency
 
-// Module 16890 (ActivityPrivacyUpsellUtils)
+// Module 16900 (ActivityPrivacyUpsellUtils)
 import intl5 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
-import FrecencyStore from "FrecencyStore" /* 6167 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import FrecencyStore from "FrecencyStore" /* 6166 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5621 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SortedGuildStore from "SortedGuildStore" /* 6096 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -356,7 +356,7 @@ export function applyBulkGuildRestrictionChange(direction, affectedGuildIds) {
     const self2 = this;
     const self3 = this;
     const set1 = new Set(items);
-    const ActivityRestrictedGuilds2 = tmp(5066).ActivityRestrictedGuilds;
+    const ActivityRestrictedGuilds2 = tmp(5068).ActivityRestrictedGuilds;
     const items1 = [];
     const updateSetting = ActivityRestrictedGuilds2.updateSetting;
     HermesBuiltin.arraySpread(items1, set1, 0);
@@ -365,7 +365,7 @@ export function applyBulkGuildRestrictionChange(direction, affectedGuildIds) {
     const items2 = [];
     HermesBuiltin.arraySpread(items2, sanitizedActivityRestrictedGuilds, 0);
     const found = items2.filter((item) => !set.has(item));
-    const ActivityRestrictedGuilds = tmp(5066).ActivityRestrictedGuilds;
+    const ActivityRestrictedGuilds = tmp(5068).ActivityRestrictedGuilds;
     ActivityRestrictedGuilds.updateSetting(found);
   }
 }

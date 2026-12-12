@@ -1,14 +1,14 @@
-// Module ID: 15252
-// Function ID: 15253
+// Module ID: 15260
+// Function ID: 15261
 // Name: GuildSubscriptionRemoval
-// Dependencies: [19, 21, 9239, 15253, 15254, 15255, 5249, 5958, 2]
+// Dependencies: [19, 21, 9243, 15261, 15262, 15263, 5251, 5957, 2]
 // Exports: GuildSubscriptionRemoval, getGuildSubscriptionRemovalSource, useGuildSubscriptionRemovalSource
 
-// Module 15252 (GuildSubscriptionRemoval)
+// Module 15260 (GuildSubscriptionRemoval)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5249 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import _mod9239 from "module_9239" /* 9239 */;
+import shared from "shared" /* 5251 */;
+import FastImageDefault from "FastImage" /* 5957 */;
+import _mod9243 from "module_9243" /* 9243 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/GuildSubscriptionRemoval.tsx");
 
 export function getGuildSubscriptionRemovalSource(theme) {
-  const obj = _mod9239;
+  const obj = _mod9243;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useGuildSubscriptionRemovalSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9239;
+  const obj2 = _mod9243;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function GuildSubscriptionRemoval(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9239;
+  const obj2 = _mod9243;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

@@ -1,19 +1,19 @@
-// Module ID: 6541
-// Function ID: 6542
+// Module ID: 6540
+// Function ID: 6541
 // Name: CheckpointCustomizationUtils
-// Dependencies: [6173, 3599, 1113, 6218, 6542, 6219, 6543, 6174, 6220, 6217, 2]
+// Dependencies: [6172, 3599, 1113, 6217, 6541, 6218, 6542, 6173, 6219, 6216, 2]
 // Exports: getAssetAccessibilityLabel, getChamferedRectPoints, getCheckpointRouteBlockedTrait, getCustomizationOptionForCharacterStage, getCustomizationOptionName, getIsTraitRarityVisible, getNitroLockedMessage, getOutfitName, getTraitOptionShapePoints, isNoneOption, makeTraitRaritySorter, withLastColorwayThumbnails
 
-// Module 6541 (CheckpointCustomizationUtils)
+// Module 6540 (CheckpointCustomizationUtils)
 import intl7 from "intl" /* 1113 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6174 */;
-import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6217 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6218 */;
-import CheckpointTrait from "CheckpointTrait" /* 6219 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6220 */;
-import CheckpointNavigation from "CheckpointNavigation" /* 6543 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6173 */;
+import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6216 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6217 */;
+import CheckpointTrait from "CheckpointTrait" /* 6218 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6219 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6542 */;
+import CheckpointConstants from "CheckpointConstants" /* 6172 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let WEARABLE;
 let WEARABLE2;
 let c3;
 let closure_4;
-const f91791 = (item) => {
+const f91931 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -155,7 +155,7 @@ export function getOutfitName(optionId) {
   const outfitDefaultOptionId = obj.getOutfitDefaultOptionId(optionId);
   let tmp4;
   if (null != outfitDefaultOptionId) {
-    tmp4 = tmp(6542).CHECKPOINT_TRAIT_TO_OPTION_NAMES[tmp(undefined, 6219).CheckpointTrait.OUTFIT][outfitDefaultOptionId];
+    tmp4 = tmp(6541).CHECKPOINT_TRAIT_TO_OPTION_NAMES[tmp(undefined, 6218).CheckpointTrait.OUTFIT][outfitDefaultOptionId];
   }
   let stringResult;
   if (null != tmp4) {
@@ -302,7 +302,7 @@ export function getChamferedRectPoints(width, height, arg2) {
   items1[3] = items4;
   const items5 = [num, height - num];
   items1[4] = items5;
-  const mapped = items1.map(f91791);
+  const mapped = items1.map(f91931);
   return mapped.join(" ");
 }
 export const TRAIT_OPTION_STROKE_WIDTH = 2;
@@ -318,6 +318,6 @@ export function getTraitOptionShapePoints(width, height) {
   items1[3] = items4;
   const items5 = [1, height - 1];
   items1[4] = items5;
-  const mapped = items1.map(f91791);
+  const mapped = items1.map(f91931);
   return mapped.join(" ");
 }

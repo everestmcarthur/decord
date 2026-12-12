@@ -1,27 +1,27 @@
-// Module ID: 17966
-// Function ID: 17967
+// Module ID: 17985
+// Function ID: 17986
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 13837, 7463, 8472, 11955, 5981, 17967, 17968, 11950, 5242, 575, 12, 10045, 5776, 6858, 5762, 2]
+// Dependencies: [19, 17, 21, 13843, 7463, 8476, 11960, 5980, 17986, 17987, 11955, 5244, 575, 12, 10051, 5775, 6858, 5761, 2]
 // Exports: default
 
-// Module 17966 (UserSettingsDesignSystemContextMenu)
+// Module 17985 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5981 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import components_Button_Button from "components/Button/Button" /* 5775 */;
+import AssetRegistryDefault from "AssetRegistry" /* 5980 */;
 import Card_Card from "Card/Card" /* 6858 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7463 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8472 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11950 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11955 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13837 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 17967 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 17968 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8476 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11955 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 11960 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13843 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 17986 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 17987 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

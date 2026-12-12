@@ -1,10 +1,10 @@
-// Module ID: 9931
-// Function ID: 9932
+// Module ID: 9937
+// Function ID: 9938
 // Name: ContentClassificationReference
 // Dependencies: [6836, 2]
 // Exports: isAgeRestrictedClassificationReference
 
-// Module 9931 (ContentClassificationReference)
+// Module 9937 (ContentClassificationReference)
 import utils from "utils" /* 6836 */;
 import size from "module_2" /* 2 */;
 

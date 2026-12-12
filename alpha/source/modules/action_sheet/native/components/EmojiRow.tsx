@@ -1,25 +1,25 @@
-// Module ID: 12111
-// Function ID: 12112
+// Module ID: 12116
+// Function ID: 12117
 // Name: EmojiRow
-// Dependencies: [19, 17, 7653, 21, 5242, 5671, 5673, 8451, 5186, 6063, 11533, 5753, 575, 12112, 12113, 11519, 12114, 7693, 2]
+// Dependencies: [19, 17, 7653, 21, 5244, 5670, 5672, 8455, 5188, 6062, 11538, 5752, 575, 12117, 12118, 11524, 12119, 7693, 2]
 // Exports: default
 
-// Module 12111 (EmojiRow)
+// Module 12116 (EmojiRow)
 import react_native from "react-native" /* 17 */;
-import ReactionUtils from "ReactionUtils" /* 5186 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import useToken from "useToken" /* 5753 */;
+import ReactionUtils from "ReactionUtils" /* 5188 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import HapticUtils from "HapticUtils" /* 5672 */;
+import useToken from "useToken" /* 5752 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8451 */;
-import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11519 */;
-import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11533 */;
-import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12112 */;
-import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 12113 */;
-import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 12114 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8455 */;
+import reactions_ReactionUtils from "reactions/ReactionUtils" /* 11524 */;
+import DoubleTapReminderToast from "DoubleTapReminderToast" /* 11538 */;
+import useEmojisForReactionRow from "useEmojisForReactionRow" /* 12117 */;
+import EmojiReactionRowButton2 from "EmojiReactionRowButton" /* 12118 */;
+import DoubleTapEmojiEditNudge2 from "DoubleTapEmojiEditNudge" /* 12119 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -27,7 +27,7 @@ let dependencyMap;
 let hasOwnProperty;
 let metroRequire;
 let tmp3;
-const MessageActionCreatorsDefault = tmp3(6063);
+const MessageActionCreatorsDefault = tmp3(6062);
 const View = react_native.View;
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

@@ -1,21 +1,21 @@
-// Module ID: 12220
-// Function ID: 12221
+// Module ID: 12225
+// Function ID: 12226
 // Name: MarkupReactCommandRule
-// Dependencies: [19, 5091, 1505, 6729, 6730, 21, 8310, 5418, 5671, 1632, 5670, 1113, 1188, 12221, 5952, 7700, 5066, 11465, 7705, 12223, 5762, 5827, 12226, 6849, 2]
+// Dependencies: [19, 5093, 1505, 6729, 6730, 21, 8314, 5416, 5670, 1632, 5669, 1113, 1188, 12226, 5951, 7700, 5068, 11468, 7705, 12228, 5761, 5826, 12231, 6849, 2]
 // Exports: default
 
-// Module 12220 (MarkupReactCommandRule)
+// Module 12225 (MarkupReactCommandRule)
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6730 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12226 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12231 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import size from "module_2" /* 2 */;
 
@@ -175,9 +175,9 @@ export default function MarkupReactCommandRule(node) {
   let style;
   node = node.node;
   ({ output, state, style } = node);
-  let closure_1 = null != react.useContext(node(12223).AppLauncherContext);
+  let closure_1 = null != react.useContext(node(12228).AppLauncherContext);
   dependencyMap = closure_6();
-  const Text = node(5762).Text;
+  const Text = node(5761).Text;
   let obj2 = node(6849);
   const items = ["/", obj2.smartOutput(node, output, state)];
   return <Text style={style} variant="body-md/semibold" onPress={function onPress() {

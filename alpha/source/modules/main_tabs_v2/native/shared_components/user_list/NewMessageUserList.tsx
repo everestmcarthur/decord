@@ -1,25 +1,25 @@
-// Module ID: 13341
-// Function ID: 13342
+// Module ID: 13347
+// Function ID: 13348
 // Name: NewMessageUserList
-// Dependencies: [32, 19, 17, 5091, 5184, 1389, 9023, 21, 5242, 575, 6631, 5297, 5858, 12, 10604, 1113, 5762, 10608, 10610, 13342, 13343, 2]
+// Dependencies: [32, 19, 17, 5093, 5186, 1389, 9027, 21, 5244, 575, 6631, 5299, 5857, 12, 10611, 1113, 5761, 10615, 10617, 13348, 13349, 2]
 // Exports: default, useSearchGDMNames
 
-// Module 13341 (NewMessageUserList)
+// Module 13347 (NewMessageUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelName from "useChannelName" /* 5858 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useChannelName from "useChannelName" /* 5857 */;
 import fuzzysearchDefault from "fuzzysearch" /* 6631 */;
-import UserRowConstants from "UserRowConstants" /* 9023 */;
+import UserRowConstants from "UserRowConstants" /* 9027 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let title;
@@ -42,7 +42,7 @@ function matchGroupDMRecipients(trimmed1, recipients) {
         obj.return();
         return 1;
       } else {
-        let tmp19Result = tmp19(5297);
+        let tmp19Result = tmp19(5299);
         let globalName = tmp19Result.getGlobalName(tmp4);
         let toLocaleLowerCaseResult1;
         if (globalName != null) {

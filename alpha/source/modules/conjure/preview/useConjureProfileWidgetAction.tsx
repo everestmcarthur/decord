@@ -1,17 +1,17 @@
-// Module ID: 19202
-// Function ID: 19203
+// Module ID: 19223
+// Function ID: 19224
 // Name: useConjureProfileWidgetAction
-// Dependencies: [19, 7847, 502, 7817, 5425, 13888, 504, 5426, 5361, 7857, 7851, 2]
+// Dependencies: [19, 7851, 502, 7818, 5423, 13894, 504, 5424, 5363, 7861, 7855, 2]
 // Exports: default
 
-// Module 19202 (useConjureProfileWidgetAction)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5361 */;
-import UserActionCreators from "UserActionCreators" /* 7857 */;
+// Module 19223 (useConjureProfileWidgetAction)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
+import UserActionCreators from "UserActionCreators" /* 7861 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
+import UserProfileStore from "UserProfileStore" /* 7851 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7817 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7818 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ export default function useConjureProfileWidgetAction(install_scope, arg1) {
   let stateFromStores;
   _require = install_scope;
   let tmp = dependencyMap;
-  let tmp2 = stateFromStores(13888)(install_scope);
+  let tmp2 = stateFromStores(13894)(install_scope);
   let obj = require("get initialized");
   const items = [AuthenticationStore];
   stateFromStores = obj.useStateFromStores(items, () => id.getId());
@@ -39,7 +39,7 @@ export default function useConjureProfileWidgetAction(install_scope, arg1) {
     const supported_surfaces = install_scope.supported_surfaces;
     let hasItem;
     if (supported_surfaces != null) {
-      hasItem = supported_surfaces.includes(tmp3(5426).ConjureSupportedSurface.PROFILE_WIDGET);
+      hasItem = supported_surfaces.includes(tmp3(5424).ConjureSupportedSurface.PROFILE_WIDGET);
     }
     tmp7 = true === hasItem;
   }

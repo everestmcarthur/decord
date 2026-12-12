@@ -1,22 +1,22 @@
-// Module ID: 11192
-// Function ID: 11193
+// Module ID: 11195
+// Function ID: 11196
 // Name: GIFPickerHeader
-// Dependencies: [32, 19, 17, 1071, 21, 5242, 575, 11187, 6990, 1659, 5788, 6695, 8100, 7422, 1113, 7420, 11183, 6865, 11193, 5762, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 11190, 6990, 1659, 5787, 6695, 8104, 7422, 1113, 7420, 11186, 6865, 11196, 5761, 2]
 
-// Module 11192 (GIFPickerHeader)
+// Module 11195 (GIFPickerHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import timing_timing from "timing/timing" /* 5787 */;
 import InputTypes from "InputTypes" /* 6990 */;
-import GifProvider from "GifProvider" /* 11183 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11187 */;
+import GifProvider from "GifProvider" /* 11186 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11190 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -218,7 +218,7 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
     intl5 = tmp2(1113).intl;
     const _HermesInternal = HermesInternal;
     const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    const ChevronLargeLeftIcon = tmp2(11193).ChevronLargeLeftIcon;
+    const ChevronLargeLeftIcon = tmp2(11196).ChevronLargeLeftIcon;
     items = [metroImportDefault(ChevronLargeLeftIcon, obj7), ];
     const obj8 = { variant: "body-sm/semibold", color: "text-default", maxFontSizeMultiplier: 2, children: stringResult };
     items[1] = metroImportDefault(Text_Text.Text, obj8);

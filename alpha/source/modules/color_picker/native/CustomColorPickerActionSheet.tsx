@@ -1,22 +1,22 @@
-// Module ID: 12491
-// Function ID: 12492
+// Module ID: 12496
+// Function ID: 12497
 // Name: CustomColorPickerActionSheet
-// Dependencies: [32, 19, 17, 21, 5242, 575, 12492, 1089, 1659, 12493, 5239, 671, 5671, 7652, 7651, 1113, 5776, 6969, 12, 12494, 1712, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 12497, 1089, 1659, 12498, 5241, 671, 5670, 7652, 7651, 1113, 5775, 6969, 12, 12499, 1712, 2]
 // Exports: default
 
-// Module 12491 (CustomColorPickerActionSheet)
+// Module 12496 (CustomColorPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import ColorUtils from "ColorUtils" /* 5239 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ColorPickerUtils from "ColorPickerUtils" /* 12493 */;
+import ColorUtils from "ColorUtils" /* 5241 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ColorPickerUtils from "ColorPickerUtils" /* 12498 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -174,7 +174,7 @@ export default function CustomColorPickerActionSheet(arg0) {
   BottomSheetTitleHeader = tmp2(7651).BottomSheetTitleHeader;
   intl = tmp2(1113).intl;
   obj9 = { variant: actionButtonVariant, size: "sm", text: intl2.string(onSelect(1113).t.XqMe3N), onPress: callback1 };
-  Button = tmp2(5776).Button;
+  Button = tmp2(5775).Button;
   intl2 = tmp2(1113).intl;
   obj10 = { style: tmp.container, children: items3 };
   const obj11 = {
@@ -239,6 +239,6 @@ export default function CustomColorPickerActionSheet(arg0) {
       obj.scheduleOnRN(updateInputHexValueFromHsv, obj2);
     }
   };
-  items3[2] = sharedValue2(tmp16(12494), obj13);
+  items3[2] = sharedValue2(tmp16(12499), obj13);
   return sharedValue2(BottomSheet, obj5);
 };

@@ -1,14 +1,14 @@
-// Module ID: 14751
-// Function ID: 14752
+// Module ID: 14759
+// Function ID: 14760
 // Name: ExperimentalCheckpointIcon
-// Dependencies: [19, 21, 575, 5957, 14752, 2]
+// Dependencies: [19, 21, 575, 5956, 14760, 2]
 // Exports: ExperimentalCheckpointIcon
 
-// Module 14751 (ExperimentalCheckpointIcon)
+// Module 14759 (ExperimentalCheckpointIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 14752 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
+import AssetRegistry from "AssetRegistry" /* 14760 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

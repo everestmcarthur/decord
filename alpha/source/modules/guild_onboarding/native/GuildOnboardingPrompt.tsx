@@ -1,7 +1,7 @@
 // Module ID: 7625
 // Function ID: 7626
 // Name: GuildOnboardingPrompt
-// Dependencies: [32, 19, 17, 6118, 6688, 5113, 7468, 7465, 1392, 21, 5242, 6942, 575, 1506, 504, 1634, 5753, 671, 7624, 7626, 6722, 5762, 1113, 5776, 6659, 5789, 1091, 7474, 7627, 7628, 7632, 1416, 5671, 7637, 2125, 6865, 5958, 7662, 2]
+// Dependencies: [32, 19, 17, 6117, 6688, 5115, 7468, 7465, 1392, 21, 5244, 6942, 575, 1506, 504, 1634, 5752, 671, 7624, 7626, 6722, 5761, 1113, 5775, 6659, 5788, 1091, 7474, 7627, 7628, 7632, 1416, 5670, 7637, 2125, 6865, 5957, 7662, 2]
 // Exports: DropdownPrompt, MultipleChoicePrompt, RulesPrompt
 
 // Module 7625 (GuildOnboardingPrompt)
@@ -9,8 +9,8 @@ import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6659 */;
 import TermsFieldListDefault from "TermsFieldList" /* 6722 */;
 import NavigatorConstants from "NavigatorConstants" /* 6942 */;
@@ -20,12 +20,12 @@ import EmojiDefault from "Emoji" /* 7632 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
+import EmojiStore from "EmojiStore" /* 6117 */;
 import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6688 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function PromptHeader(currentPrompt) {
     const obj5 = { style: tmp.requiredSeparator };
     items1 = [map1(hasOwnProperty, obj5), ];
     const obj6 = { variant: "body-sm/medium", color: "text-brand", children: intl2.string(intl3.t.Ur8Vrt) };
-    const Text2 = tmp6(5762).Text;
+    const Text2 = tmp6(5761).Text;
     intl2 = tmp6(1113).intl;
     items1[1] = map1(Text2, obj6);
     tmp2Result = tmp2(tmp3, obj4);
@@ -266,7 +266,7 @@ function DropdownOption(option) {
   }
   items1 = [closure_13(closure_5, obj3), ];
   const obj7 = { variant: "body-md/semibold", children: option.title };
-  items1[1] = closure_13(tmp2(5762).Text, obj7);
+  items1[1] = closure_13(tmp2(5761).Text, obj7);
   return tmp5(closure_5, obj2);
 }
 let _slicedToArray = _slicedToArray_mod;

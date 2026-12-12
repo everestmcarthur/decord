@@ -1,31 +1,31 @@
-// Module ID: 10991
-// Function ID: 10992
+// Module ID: 10994
+// Function ID: 10995
 // Name: BugReporterModal
-// Dependencies: [5, 32, 19, 17, 1389, 10990, 21, 5242, 575, 671, 1088, 5809, 1506, 504, 1113, 6884, 6570, 6569, 5953, 10992, 559, 10993, 7914, 11003, 6948, 5958, 1416, 1381, 6582, 11004, 1648, 7455, 5761, 8097, 5762, 6858, 11016, 6865, 1188, 7915, 5776, 6969, 6947, 6856, 5671, 11031, 2125, 6945, 7454, 1364, 11032, 10984, 7368, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 10993, 21, 5244, 575, 671, 1088, 5808, 1506, 504, 1113, 6884, 6569, 6568, 5952, 10995, 559, 10996, 7918, 11006, 6948, 5957, 1416, 1381, 6582, 11007, 1648, 7455, 5760, 8101, 5761, 6858, 11019, 6865, 1188, 7919, 5775, 6969, 6947, 6856, 5670, 11034, 2125, 6945, 7454, 1364, 11035, 10987, 7368, 2]
 // Exports: default
 
-// Module 10991 (BugReporterModal)
+// Module 10994 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl15 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import UploadDefault from "Upload" /* 6569 */;
-import UploadPlatform from "UploadPlatform" /* 6570 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import FastImageDefault from "FastImage" /* 5957 */;
+import UploadDefault from "Upload" /* 6568 */;
+import UploadPlatform from "UploadPlatform" /* 6569 */;
 import NavigatorHeader from "NavigatorHeader" /* 6884 */;
 import TableRadioRow2 from "TableRadioRow" /* 6948 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7918 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import BugReportStore from "BugReportStore" /* 10990 */;
+import BugReportStore from "BugReportStore" /* 10993 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import module_671 from "module_671" /* 671 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -93,7 +93,7 @@ class BugCreateScreen {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -216,7 +216,7 @@ class BugCreateScreen {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -261,7 +261,7 @@ class BugCreateScreen {
                 });
               }
               c3 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp16) {
             c3 = 3;
@@ -385,7 +385,7 @@ class BugCreateScreen {
                 let obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -424,7 +424,7 @@ class BugCreateScreen {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "IconComponent", done: "IconComponent" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           try {
@@ -617,7 +617,7 @@ class BugCreateScreen {
                   clearTimeout(timeout);
                 }
                 priority = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               } catch (tmp65) {
                 closure_2 = tmp65;
                 if (0 === name) {
@@ -679,7 +679,7 @@ class BugCreateScreen {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -713,7 +713,7 @@ class BugCreateScreen {
                 closure_0 = value;
                 closure_1_18(closure_0);
                 c3 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp12) {
               c3 = 3;
@@ -747,7 +747,7 @@ class BugCreateScreen {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c2;
@@ -792,7 +792,7 @@ class BugCreateScreen {
                   c2 = 0;
                 }
                 c4 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp13) {
               if (0 === c2) {
@@ -828,19 +828,19 @@ class BugCreateScreen {
     const KeyboardAwareScrollView = screenshotUri(1648).KeyboardAwareScrollView;
     obj4 = { spacing: 24, style: tmp.container, children: items6 };
     let tmp40Result = null;
-    Stack = screenshotUri(5761).Stack;
+    Stack = screenshotUri(5760).Stack;
     if (tmp35) {
       let obj5 = { type: "critical", title: intl.string(tmp25(1113).t.cTVCIK), message: intl2.string(tmp25(1113).t.x18RUs), role: "status" };
-      const InlineNotice = tmp25(8097).InlineNotice;
+      const InlineNotice = tmp25(8101).InlineNotice;
       intl = tmp25(1113).intl;
       intl2 = tmp25(1113).intl;
       tmp40Result = tmp40(InlineNotice, obj5);
     }
     items6 = [tmp40Result, , , , , , , ];
     let obj6 = { spacing: 8, children: items7 };
-    const Stack2 = tmp25(5761).Stack;
+    const Stack2 = tmp25(5760).Stack;
     let obj7 = { variant: "body-sm/semibold", color: "text-subtle", children: intl3.string(tmp25(1113).t.tM969v) };
-    let Text = tmp25(5762).Text;
+    let Text = tmp25(5761).Text;
     intl3 = tmp25(1113).intl;
     items7 = [tmp40(Text, obj7), ];
     let obj8 = { children: items8 };
@@ -886,7 +886,7 @@ class BugCreateScreen {
         return obj(...arguments);
       }
     };
-    const Button = tmp25(5776).Button;
+    const Button = tmp25(5775).Button;
     intl4 = tmp25(1113).intl;
     items8[1] = tmp40(Button, obj10);
     items7[1] = tmp38(Card, obj8);
@@ -905,7 +905,7 @@ class BugCreateScreen {
         onPress() {
             obj = ActionSheetActionCreatorsDefault;
             const obj2 = { features: null != first7 ? first7.features : [], feature: first8, setFeature };
-            return obj.openLazy(asyncRequire(11031, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
+            return obj.openLazy(asyncRequire(11034, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
           },
         label: name,
         arrow: true
@@ -949,7 +949,7 @@ class BugCreateScreen {
     if (num == null) {
       num = -1;
     }
-    const tmp25Result = tmp25(10993);
+    const tmp25Result = tmp25(10996);
     priorities = tmp25Result.getPriorities();
     items6[4] = tmp40(TableRadioGroup, obj14);
     const obj15 = { label: intl10.string(tmp25(1113).t["1SplH2"]), placeholder: intl11.string(tmp25(1113).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };
@@ -983,7 +983,7 @@ class BugCreateScreen {
         open("BUG_REPORT_HAS_BEEN_TURNED_OFF_TEXT", obj3);
       }
     };
-    Button2 = tmp25(5776).Button;
+    Button2 = tmp25(5775).Button;
     intl14 = tmp25(1113).intl;
     items6[7] = tmp40(first2, obj17);
     const children = [tmp40(KeyboardAwareScrollView, obj3), ];

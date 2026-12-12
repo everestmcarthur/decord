@@ -1,29 +1,29 @@
-// Module ID: 18272
-// Function ID: 18273
+// Module ID: 18291
+// Function ID: 18292
 // Name: MainChannels
-// Dependencies: [32, 19, 17, 18273, 1071, 18262, 21, 18275, 6709, 5242, 575, 11981, 5420, 1634, 18276, 18277, 18278, 18360, 7660, 18617, 1659, 18279, 18259, 18264, 18261, 18697, 15975, 11915, 2]
+// Dependencies: [32, 19, 17, 18292, 1071, 18281, 21, 18294, 6709, 5244, 575, 11986, 5418, 1634, 18295, 18296, 18297, 18379, 7660, 18638, 1659, 18298, 18278, 18283, 18280, 18718, 15985, 11920, 2]
 
-// Module 18272 (MainChannels)
+// Module 18291 (MainChannels)
 import nativeDefault from "native" /* 575 */;
-import StartupProfiler from "StartupProfiler" /* 11915 */;
-import useAppFrameDefault from "useAppFrame" /* 11981 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15975 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18259 */;
-import getJankScreenName from "getJankScreenName" /* 18261 */;
-import JankScreenConstants from "JankScreenConstants" /* 18262 */;
-import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 18264 */;
-import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 18275 */;
-import messages_MessagesDefault from "messages/Messages" /* 18278 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18279 */;
-import RedesignChannelListDefault from "RedesignChannelList" /* 18360 */;
-import HomePanelContent from "HomePanelContent" /* 18617 */;
+import StartupProfiler from "StartupProfiler" /* 11920 */;
+import useAppFrameDefault from "useAppFrame" /* 11986 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15985 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18278 */;
+import getJankScreenName from "getJankScreenName" /* 18280 */;
+import JankScreenConstants from "JankScreenConstants" /* 18281 */;
+import JankSlidingSurfaceReporterDefault from "JankSlidingSurfaceReporter" /* 18283 */;
+import useGuildsRouteGuildId from "useGuildsRouteGuildId" /* 18294 */;
+import messages_MessagesDefault from "messages/Messages" /* 18297 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18298 */;
+import RedesignChannelListDefault from "RedesignChannelList" /* 18379 */;
+import HomePanelContent from "HomePanelContent" /* 18638 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18273 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18292 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const StartupProfilerDefault = StartupProfiler;
@@ -61,7 +61,7 @@ function LeftPanelContent(panelStyles) {
   if (null != first && first !== React4) {
     tmp12 = first;
   }
-  isChatBesideChannelList = tmp(5420)().isChatBesideChannelList;
+  isChatBesideChannelList = tmp(5418)().isChatBesideChannelList;
   top = tmp(1634)().top;
   const items1 = [tmp3, top];
   const memo = obj2.useMemo(() => {
@@ -75,9 +75,9 @@ function LeftPanelContent(panelStyles) {
     const items = [closure_0.side, isChatBesideChannelList && closure_0.sideTablet];
     return items;
   }, items2);
-  const sum = metroImportAll + tmp(18276)();
+  const sum = metroImportAll + tmp(18295)();
   let num = 0;
-  const NativeFreezeScreens = tmp4(18277).NativeFreezeScreens;
+  const NativeFreezeScreens = tmp4(18296).NativeFreezeScreens;
   if (null != first && first !== React4) {
     num = 1;
   }
@@ -142,7 +142,7 @@ function LeftPanelHomeDrawerContainer() {
   }
   items = [tmp7, ];
   const obj5 = { gesture, children: unpackModuleId(LeftPanelContent, { panelStyles }) };
-  const NonCollapsableGestureDetector = tmp(18697).NonCollapsableGestureDetector;
+  const NonCollapsableGestureDetector = tmp(18718).NonCollapsableGestureDetector;
   items[1] = unpackModuleId(NonCollapsableGestureDetector, obj5);
   return tmp6(Provider, obj2);
 }

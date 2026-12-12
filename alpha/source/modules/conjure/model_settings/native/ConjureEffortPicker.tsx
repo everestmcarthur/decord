@@ -1,18 +1,18 @@
-// Module ID: 19135
-// Function ID: 19136
+// Module ID: 19156
+// Function ID: 19157
 // Name: ConjureEffortPicker
-// Dependencies: [32, 19, 17, 21, 1113, 4381, 19136, 5761, 575, 6945, 19138, 6948, 6947, 6856, 19137, 7711, 7708, 7651, 2]
+// Dependencies: [32, 19, 17, 21, 1113, 4381, 19157, 5760, 575, 6945, 19159, 6948, 6947, 6856, 19158, 7711, 7708, 7651, 2]
 // Exports: ConjureEffortPickerSheet
 
-// Module 19135 (ConjureEffortPicker)
+// Module 19156 (ConjureEffortPicker)
 import react_native from "react-native" /* 17 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import TableRadioRow2 from "TableRadioRow" /* 6948 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
 import ActionSheet2 from "ActionSheet" /* 7708 */;
-import ConjureEffortTiers from "ConjureEffortTiers" /* 19136 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19137 */;
+import ConjureEffortTiers from "ConjureEffortTiers" /* 19157 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 19158 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -60,12 +60,12 @@ class ConjureEffortPicker {
     const stringResult1 = intl2.string(disabled(4381)["59TDiR"]);
     const intl3 = settings(1113).intl;
     const stringResult2 = intl3.string(disabled(4381).fpdVCO);
-    let obj = settings(19136);
+    let obj = settings(19157);
     const conjureCanPickModelResult = obj.conjureCanPickModel(choices);
-    let obj2 = settings(19136);
+    let obj2 = settings(19157);
     const conjureTierModelResult = obj2.conjureTierModel(settings, tiers, settings.tier);
     let obj3 = { direction: "vertical", spacing: disabled(575).space.PX_16, children: items };
-    const Stack = settings(5761).Stack;
+    const Stack = settings(5760).Stack;
     const obj4 = {
       hasIcons: false,
       value: settings.tier,
@@ -114,7 +114,7 @@ class ConjureEffortPicker {
     if (!hideTitle) {
       tmp14 = stringResult;
     }
-    CONJURE_MODEL_TIERS = tmp4(19138).CONJURE_MODEL_TIERS;
+    CONJURE_MODEL_TIERS = tmp4(19159).CONJURE_MODEL_TIERS;
     items = [closure_6(TableRadioGroup, obj4), , ];
     let tmp13Result = null;
     if (conjureCanPickModelResult) {
@@ -188,7 +188,7 @@ class ConjureEffortPicker {
         thinking = choices.thinking;
         items1[1] = closure_6(TableRadioGroup3, obj9);
         let tmp13Result4 = null;
-        const tmp4Result = settings(19136);
+        const tmp4Result = settings(19157);
         if (tmp4Result.conjureCeilingSupportsFast(settings, tiers, choices.main)) {
           const obj10 = { hasIcons: false, children: closure_6(TableSwitchRow, obj11) };
           const TableRowGroup2 = tmp4(6947).TableRowGroup;

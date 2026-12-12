@@ -1,18 +1,18 @@
 // Module ID: 6963
 // Function ID: 6964
 // Name: ConfirmEmailChangeStart
-// Dependencies: [5, 32, 19, 17, 1389, 21, 5242, 1506, 504, 6964, 1091, 5916, 5953, 1113, 5958, 6965, 5762, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 21, 5244, 1506, 504, 6964, 1091, 5915, 5952, 1113, 5957, 6965, 5761, 5775, 2]
 // Exports: default
 
 // Module 6963 (ConfirmEmailChangeStart)
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,10 +56,10 @@ export default function ConfirmEmailChangeStart() {
     obj5 = { style: tmp.container, children: items1 };
     let obj6 = { style: tmp.image, source: navigation(6965) };
     const formatResult = intl.format(require("intl").t.oMFSgi, obj3);
-    const tmp14 = navigation(5958);
+    const tmp14 = navigation(5957);
     items1 = [closure_9(tmp14, obj6), , , ];
     let obj7 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(tmp2(1113).t.dQ71Wa) };
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5761).Text;
     intl2 = tmp2(1113).intl;
     items1[1] = closure_9(Text, obj7);
     items1[2] = formatResult.map((children, index) => {
@@ -68,7 +68,7 @@ export default function ConfirmEmailChangeStart() {
     });
     let obj8 = { style: tmp.button, children: closure_9(Button, obj9) };
     obj9 = { text: intl3.string(require("intl").t.rXV81H), onPress: tmp8, loading: first, grow: true };
-    Button = tmp2(5776).Button;
+    Button = tmp2(5775).Button;
     intl3 = tmp2(1113).intl;
     items1[3] = closure_9(closure_6, obj8);
     return closure_9(closure_7, obj4);

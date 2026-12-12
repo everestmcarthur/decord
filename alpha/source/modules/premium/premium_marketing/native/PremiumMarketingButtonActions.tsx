@@ -1,21 +1,23 @@
-// Module ID: 10418
-// Function ID: 10419
+// Module ID: 10424
+// Function ID: 10425
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9629, 1391, 1071, 9638, 10419, 6024, 8615, 10422, 10470, 7693, 8345, 8268, 2]
+// Dependencies: [9633, 1391, 1071, 9642, 10425, 6023, 8619, 10428, 10477, 7693, 8349, 8272, 13995, 10445, 2]
 // Exports: getButtonActionHandler
 
-// Module 10418 (PremiumMarketingButtonActions)
+// Module 10424 (PremiumMarketingButtonActions)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6023 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8345 */;
-import ProductIds from "ProductIds" /* 8615 */;
-import cta_button from "cta_button" /* 9638 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10419 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10422 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import openUserSettings from "openUserSettings" /* 8272 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8349 */;
+import ProductIds from "ProductIds" /* 8619 */;
+import cta_button from "cta_button" /* 9642 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10425 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10428 */;
+import openProfileSettings from "openProfileSettings" /* 10445 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10477 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 13995 */;
+import PromotionsStore from "PromotionsStore" /* 9633 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -94,6 +96,16 @@ export function getButtonActionHandler(giftModalDestination) {
               const obj2 = CollectiblesActionCreators;
               obj2.openCollectiblesShop(obj);
             }
+          };
+        } else if (cta_button.ButtonAction.OPEN_BADGE_DIRECTORY === buttonAction) {
+          return () => {
+            const obj = openBadgeDirectoryScreen;
+            return obj.openBadgeDirectoryScreen();
+          };
+        } else if (cta_button.ButtonAction.OPEN_EDIT_PROFILE === buttonAction) {
+          return () => {
+            const obj = openProfileSettings;
+            return obj.openProfileSettings({ isWYSIWYGEnabled: false });
           };
         } else {
           const OPEN_MARKETING_PAGE = cta_button.ButtonAction.OPEN_MARKETING_PAGE;

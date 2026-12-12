@@ -1,16 +1,16 @@
-// Module ID: 17928
-// Function ID: 17929
+// Module ID: 17947
+// Function ID: 17948
 // Name: InternalBuildUpdateSetting
-// Dependencies: [16335, 21, 15359, 504, 2175, 16881, 5973, 13910, 11869, 2]
+// Dependencies: [16345, 21, 15368, 504, 2175, 16891, 5972, 13916, 11874, 2]
 
-// Module 17928 (InternalBuildUpdateSetting)
+// Module 17947 (InternalBuildUpdateSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15359 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16881 */;
-import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16335 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import MobileNativeUpdateUtilsAll from "MobileNativeUpdateUtils" /* 15368 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16891 */;
+import MobileNativeUpdateStore from "MobileNativeUpdateStore" /* 16345 */;
+import SettingBuilders from "SettingBuilders" /* 11874 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -25,9 +25,9 @@ let obj = {
     const obj = get_initialized;
     const tmp3 = jsx;
     if (obj.useStateFromStores(items, () => null !== MobileNativeUpdateStore.latestFetchedBuild().newBuild)) {
-      RefreshIcon = tmp(5973).DownloadIcon;
+      RefreshIcon = tmp(5972).DownloadIcon;
     } else {
-      RefreshIcon = tmp(13910).RefreshIcon;
+      RefreshIcon = tmp(13916).RefreshIcon;
     }
     return tmp3(RefreshIcon, {});
   },

@@ -1,14 +1,14 @@
-// Module ID: 20235
-// Function ID: 20236
+// Module ID: 20260
+// Function ID: 20261
 // Name: trackHttpRequest
-// Dependencies: [1071, 20236, 20237, 1258, 2]
+// Dependencies: [1071, 20261, 20262, 1258, 2]
 // Exports: default
 
-// Module 20235 (trackHttpRequest)
+// Module 20260 (trackHttpRequest)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HttpRequestSampleExperiment from "HttpRequestSampleExperiment" /* 20236 */;
-import trackZoomedInHttpRequestDefault from "trackZoomedInHttpRequest" /* 20237 */;
+import HttpRequestSampleExperiment from "HttpRequestSampleExperiment" /* 20261 */;
+import trackZoomedInHttpRequestDefault from "trackZoomedInHttpRequest" /* 20262 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

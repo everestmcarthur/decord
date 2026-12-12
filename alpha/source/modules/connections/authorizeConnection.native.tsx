@@ -1,13 +1,13 @@
-// Module ID: 7910
-// Function ID: 7911
+// Module ID: 7914
+// Function ID: 7915
 // Name: authorizeConnection
-// Dependencies: [7691, 1071, 572, 5671, 7911, 7946, 7957, 5809, 7971, 2125, 7477, 7973, 7975, 5950, 7689, 2]
+// Dependencies: [7691, 1071, 572, 5670, 7915, 7950, 7961, 5808, 7975, 2125, 7477, 7977, 7979, 5949, 7689, 2]
 // Exports: default
 
-// Module 7910 (authorizeConnection)
+// Module 7914 (authorizeConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import LinkingDefault from "Linking" /* 5950 */;
+import LinkingDefault from "Linking" /* 5949 */;
 import Constants2 from "Constants" /* 7691 */;
 import size from "module_2" /* 2 */;
 
@@ -38,10 +38,10 @@ export default function authorizeConnection(overrideUrl) {
     _location = "mobile";
   }
   if (platformType === tmp.XBOX) {
-    const obj15 = overrideUrl(5671);
+    const obj15 = overrideUrl(5670);
     obj15.hideActionSheet();
     const items = [_location];
-    const obj16 = overrideUrl(7911);
+    const obj16 = overrideUrl(7915);
     obj16.showModal(items);
     const tmp23 = overrideUrl;
     if (null != onClose) {
@@ -53,10 +53,10 @@ export default function authorizeConnection(overrideUrl) {
     if (platformType !== tmp.PLAYSTATION) {
       if (platformType !== tmp.PLAYSTATION_STAGING) {
         if (platformType === tmp.CRUNCHYROLL) {
-          const obj11 = overrideUrl(5671);
+          const obj11 = overrideUrl(5670);
           obj11.hideActionSheet();
           const items1 = [_location];
-          const obj12 = overrideUrl(7957);
+          const obj12 = overrideUrl(7961);
           obj12.showModal(items1);
           const tmp15 = overrideUrl;
           if (null != onClose) {
@@ -65,12 +65,12 @@ export default function authorizeConnection(overrideUrl) {
             const subscription1 = tmp15Result.subscribe("MODAL_POP", handleModalClose4);
           }
         } else if (platformType === tmp.DOMAIN) {
-          const obj8 = overrideUrl(5671);
+          const obj8 = overrideUrl(5670);
           obj8.hideActionSheet();
           let obj = { locationStack: items2 };
           items2 = [_location];
-          const obj9 = overrideUrl(5809);
-          obj9.pushLazy(onClose(2125)(7971, dependencyMap.paths), obj);
+          const obj9 = overrideUrl(5808);
+          obj9.pushLazy(onClose(2125)(7975, dependencyMap.paths), obj);
           const tmp10 = overrideUrl;
           if (null != onClose) {
             const handleModalClose3 = handleModalClose6;
@@ -86,11 +86,11 @@ export default function authorizeConnection(overrideUrl) {
             isFederated = value.isFederated;
           }
           if (true === isFederated) {
-            const tmp28Result = overrideUrl(5671);
+            const tmp28Result = overrideUrl(5670);
             tmp28Result.hideActionSheet();
             const obj2 = { platformType, location: _location, successRedirect };
-            const tmp28Result4 = overrideUrl(5809);
-            tmp28Result4.pushLazy(onClose(2125)(7973, tmp29.paths), obj2);
+            const tmp28Result4 = overrideUrl(5808);
+            tmp28Result4.pushLazy(onClose(2125)(7977, tmp29.paths), obj2);
             if (null != onClose) {
               const handleModalClose2 = handleModalClose6;
               const tmp28Result5 = overrideUrl(572);
@@ -107,7 +107,7 @@ export default function authorizeConnection(overrideUrl) {
                                   obj.openURL(overrideUrl);
                                 }
                 };
-                const obj3 = onClose(7975);
+                const obj3 = onClose(7979);
                 obj3.handleClick(obj4);
               }
             }
@@ -125,10 +125,10 @@ export default function authorizeConnection(overrideUrl) {
         }
       }
     }
-    const obj13 = overrideUrl(5671);
+    const obj13 = overrideUrl(5670);
     obj13.hideActionSheet();
     const items3 = [_location];
-    const obj14 = overrideUrl(7946);
+    const obj14 = overrideUrl(7950);
     obj14.showModal(items3, platformType);
     const tmp19 = overrideUrl;
     if (null != onClose) {

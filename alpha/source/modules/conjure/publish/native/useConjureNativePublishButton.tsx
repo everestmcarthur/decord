@@ -1,16 +1,16 @@
-// Module ID: 19043
-// Function ID: 19044
+// Module ID: 19064
+// Function ID: 19065
 // Name: useConjureNativePublishButton
-// Dependencies: [5425, 10848, 19044, 19046, 5953, 504, 7667, 19047, 2]
+// Dependencies: [5423, 10854, 19065, 19067, 5952, 504, 7667, 19068, 2]
 // Exports: default
 
-// Module 19043 (useConjureNativePublishButton)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10848 */;
-import ConjureSafetyHoldSheetDefault from "ConjureSafetyHoldSheet" /* 19044 */;
-import ConjurePublishDestinationSheetDefault from "ConjurePublishDestinationSheet" /* 19046 */;
-import useConjurePublishButtonDefault from "useConjurePublishButton" /* 19047 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+// Module 19064 (useConjureNativePublishButton)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
+import ConjurePublishBlockedSheetDefault from "ConjurePublishBlockedSheet" /* 10854 */;
+import ConjureSafetyHoldSheetDefault from "ConjureSafetyHoldSheet" /* 19065 */;
+import ConjurePublishDestinationSheetDefault from "ConjurePublishDestinationSheet" /* 19067 */;
+import useConjurePublishButtonDefault from "useConjurePublishButton" /* 19068 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,9 +25,9 @@ let obj = {
     const obj2 = { text, variant: "critical" };
     return obj.open("CONJURE_PUBLISH_FAILED", obj2);
   },
-  showConfirmation(intl) {
+  showConfirmation(text) {
     obj = ToastActionCreatorsDefault;
-    const obj2 = { text: intl, variant: "success" };
+    const obj2 = { text, variant: "success" };
     return obj.open("CONJURE_PUBLISH_SUCCEEDED", obj2);
   }
 };

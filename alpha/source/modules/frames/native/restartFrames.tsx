@@ -1,13 +1,13 @@
-// Module ID: 14706
-// Function ID: 14707
+// Module ID: 14712
+// Function ID: 14713
 // Name: restartFrames
-// Dependencies: [5436, 5437, 9906, 2]
+// Dependencies: [5434, 5435, 9912, 2]
 // Exports: restartAppFrames
 
-// Module 14706 (restartFrames)
-import FramesConstants from "FramesConstants" /* 5437 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9906 */;
-import FramesStore from "FramesStore" /* 5436 */;
+// Module 14712 (restartFrames)
+import FramesConstants from "FramesConstants" /* 5435 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9912 */;
+import FramesStore from "FramesStore" /* 5434 */;
 import size from "module_2" /* 2 */;
 
 function restartFrame(frame) {

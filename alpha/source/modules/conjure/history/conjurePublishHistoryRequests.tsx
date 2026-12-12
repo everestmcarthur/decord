@@ -1,11 +1,11 @@
-// Module ID: 19162
-// Function ID: 19163
+// Module ID: 19183
+// Function ID: 19184
 // Name: conjurePublishHistoryRequests
-// Dependencies: [5, 15176, 2]
+// Dependencies: [5, 15184, 2]
 // Exports: fetchPublishHistory, fetchPublishHistoryNotes
 
-// Module 19162 (conjurePublishHistoryRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15176 */;
+// Module 19183 (conjurePublishHistoryRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15184 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ obj = function _fetchPublishHistoryNotes() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

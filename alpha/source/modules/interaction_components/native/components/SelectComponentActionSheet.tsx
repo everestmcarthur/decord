@@ -1,21 +1,21 @@
-// Module ID: 12412
-// Function ID: 12413
+// Module ID: 12417
+// Function ID: 12418
 // Name: SelectComponentActionSheet
-// Dependencies: [19, 17, 5091, 5145, 7653, 21, 5242, 575, 7651, 1113, 5776, 9233, 5303, 6856, 6875, 9297, 7352, 5251, 1634, 1500, 6942, 504, 5671, 7652, 7626, 2]
+// Dependencies: [19, 17, 5093, 5147, 7653, 21, 5244, 575, 7651, 1113, 5775, 9237, 5305, 6856, 6875, 9301, 7352, 5253, 1634, 1500, 6942, 504, 5670, 7652, 7626, 2]
 // Exports: default
 
-// Module 12412 (SelectComponentActionSheet)
+// Module 12417 (SelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import react_native2 from "react-native" /* 5303 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import react_native2 from "react-native" /* 5305 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -89,7 +89,7 @@ function SelectionHeader(renderIcon) {
   tmp5Result = undefined;
   if (tmp2) {
     let str = "primary";
-    const Button = tmp6(5776).Button;
+    const Button = tmp6(5775).Button;
     if (selectButtonDisabled) {
       str = "secondary";
     }
@@ -129,7 +129,7 @@ function SelectionHeader(renderIcon) {
             }
       };
       tmp5Result3 = undefined;
-      const tmp13 = selectedOptions(9233);
+      const tmp13 = selectedOptions(9237);
       if (tmp2) {
         if (0 !== memo.length) {
           tmp5Result3 = tmp5(onQueryChange, {});
@@ -243,7 +243,7 @@ function SelectionOptionItem(item) {
   } else {
     tmp8Result2 = null;
     if (true === selected) {
-      tmp8Result2 = tmp8(tmp2(9297).CheckmarkSmallBoldIcon, { color: "text-brand" });
+      tmp8Result2 = tmp8(tmp2(9301).CheckmarkSmallBoldIcon, { color: "text-brand" });
     }
   }
   items1[1] = tmp8Result2;

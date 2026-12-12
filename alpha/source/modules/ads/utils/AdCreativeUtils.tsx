@@ -1,11 +1,11 @@
-// Module ID: 17212
-// Function ID: 17213
+// Module ID: 17224
+// Function ID: 17225
 // Name: AdCreativeUtils
-// Dependencies: [6113, 2]
+// Dependencies: [6112, 2]
 // Exports: getCreativeAnalyticsParams, getQuestDockAdCreativeId, getQuestDockQuest
 
-// Module 17212 (AdCreativeUtils)
-import AdCreativeType from "AdCreativeType" /* 6113 */;
+// Module 17224 (AdCreativeUtils)
+import AdCreativeType from "AdCreativeType" /* 6112 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/utils/AdCreativeUtils.tsx");
@@ -30,14 +30,14 @@ export function getQuestDockQuest(type) {
   }
   return quest;
 }
-export function getQuestDockAdCreativeId(type) {
-  type = type.type;
+export function getQuestDockAdCreativeId(questDockCreative) {
+  const type = questDockCreative.type;
   if (AdCreativeType.AdCreativeType.QUEST === type) {
-    return type.quest.id;
+    return questDockCreative.quest.id;
   } else if (AdCreativeType.AdCreativeType.BOUNTY === type) {
-    return type.bounty.id;
+    return questDockCreative.bounty.id;
   } else if (AdCreativeType.AdCreativeType.PLAYABLE === type) {
-    return type.playable.id;
+    return questDockCreative.playable.id;
   } else if (AdCreativeType.AdCreativeType.NO_FILL === type) {
     return null;
   }

@@ -1,16 +1,16 @@
-// Module ID: 20573
-// Function ID: 20574
+// Module ID: 20598
+// Function ID: 20599
 // Name: TimeoutDurationActionSheet
-// Dependencies: [19, 12541, 5156, 21, 20552, 7708, 7651, 5762, 1113, 6945, 5671, 6948, 2]
+// Dependencies: [19, 12546, 5158, 21, 20577, 7708, 7651, 5761, 1113, 6945, 5670, 6948, 2]
 // Exports: default
 
-// Module 20573 (TimeoutDurationActionSheet)
+// Module 20598 (TimeoutDurationActionSheet)
 import intl3 from "intl" /* 1113 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5156 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5158 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import TableRadioRow2 from "TableRadioRow" /* 6948 */;
-import Constants from "Constants" /* 12541 */;
-import getActionInfo from "getActionInfo" /* 20552 */;
+import Constants from "Constants" /* 12546 */;
+import getActionInfo from "getActionInfo" /* 20577 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -51,7 +51,7 @@ export default function TimeoutDurationActionSheet(triggerType) {
   }
   const obj2 = { startExpanded: true, header: closure_5(BottomSheetTitleHeader, { title: str }), children: items };
   const obj3 = { variant: "body-md/normal", children: intl.string(intl3.t.DWGBAh) };
-  const Text = tmp(5762).Text;
+  const Text = tmp(5761).Text;
   intl = tmp(1113).intl;
   items = [tmp6(Text, obj3), ];
   let headerText;

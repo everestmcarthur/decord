@@ -1,23 +1,23 @@
-// Module ID: 19558
-// Function ID: 19559
+// Module ID: 19576
+// Function ID: 19577
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 5091, 5434, 1389, 9106, 21, 5242, 575, 13336, 6865, 6940, 19547, 13329, 19541, 5762, 7421, 563, 19557, 7857, 8012, 19556, 19559, 19572, 1113, 2]
+// Dependencies: [5, 19, 17, 5093, 5432, 1389, 9110, 21, 5244, 575, 13342, 6865, 6940, 19562, 13334, 19574, 5761, 7421, 563, 19575, 7861, 8016, 19573, 19577, 19590, 1113, 2]
 
-// Module 19558 (SearchHistoryRow)
+// Module 19576 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import UserActionCreators from "UserActionCreators" /* 7857 */;
-import SearchConstants from "SearchConstants" /* 9106 */;
-import TrackingDefault from "Tracking" /* 13329 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13336 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import UserActionCreators from "UserActionCreators" /* 7861 */;
+import SearchConstants from "SearchConstants" /* 9110 */;
+import TrackingDefault from "Tracking" /* 13334 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13342 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let channelId, dependencyMap;
@@ -46,7 +46,7 @@ function SearchHistoryTextRow(searchContext) {
   const searchHistoryItem = searchContext.searchHistoryItem;
   const tmp = closure_12();
   dependencyMap = tmp;
-  let obj = searchContext(19547);
+  let obj = searchContext(19562);
   const onPressSearchHistoryText = obj.useOnPressSearchHistoryText({ searchContext });
   const items = [onPressSearchHistoryText, searchContext, , , ];
   ({ tags: arr[2], text: arr[3], type: arr[4] } = searchHistoryItem);
@@ -59,7 +59,7 @@ function SearchHistoryTextRow(searchContext) {
   let obj2 = { style: tmp.textContainer, children: items1 };
   const tags = searchHistoryItem.tags;
   let mapped;
-  const SearchListRow = searchContext(19541).SearchListRow;
+  const SearchListRow = searchContext(19574).SearchListRow;
   const tmp7 = closure_11;
   if (tags != null) {
     mapped = tags.map((children) => {
@@ -72,7 +72,7 @@ function SearchHistoryTextRow(searchContext) {
   items1 = [mapped, ];
   const obj3 = { label: tmp7(View, obj2), onPress: callback, trailing: closure_10(SearchHistoryRemoveIcon, { searchContext, searchHistoryItem }), iconContainerStyle: tmp.textIconContainer, icon: closure_10(View, obj5) };
   const obj4 = { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.text, children: searchHistoryItem.text };
-  items1[1] = closure_10(searchContext(5762).Text, obj4);
+  items1[1] = closure_10(searchContext(5761).Text, obj4);
   obj5 = { style: tmp.iconContainer, children: closure_10(searchContext(7421).MagnifyingGlassIcon, { size: "sm", color: "interactive-text-default" }) };
   return closure_10(SearchListRow, obj3);
 }
@@ -153,7 +153,7 @@ function SearchHistoryDMRow(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ function SearchHistoryDMRow(searchContext) {
             const result = obj6.trackSearchHistoryClicked(obj7);
             tmp4(searchContext, channelId);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c4 = 3;

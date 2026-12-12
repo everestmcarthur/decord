@@ -1,14 +1,14 @@
-// Module ID: 14039
-// Function ID: 14040
+// Module ID: 14019
+// Function ID: 14020
 // Name: trackBadgeDirectoryAction
-// Dependencies: [1389, 8901, 1071, 1258, 2]
+// Dependencies: [1389, 8905, 1071, 1258, 2]
 // Exports: trackOwnBadgeDirectoryOpened
 
-// Module 14039 (trackBadgeDirectoryAction)
+// Module 14019 (trackBadgeDirectoryAction)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8905 */;
 import size from "module_2" /* 2 */;
 
 function trackBadgeDirectoryAction(arg0) {

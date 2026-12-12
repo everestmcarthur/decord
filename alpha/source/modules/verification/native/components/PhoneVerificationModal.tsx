@@ -1,7 +1,7 @@
 // Module ID: 7412
 // Function ID: 7413
 // Name: PhoneVerificationModal
-// Dependencies: [5, 19, 1071, 7413, 21, 6884, 7414, 7415, 5809, 1266, 7447, 7362, 7368, 1113, 2]
+// Dependencies: [5, 19, 1071, 7413, 21, 6884, 7414, 7415, 5808, 1266, 7447, 7362, 7368, 1113, 2]
 // Exports: default
 
 // Module 7412 (PhoneVerificationModal)
@@ -154,7 +154,7 @@ export default function PhoneVerificationModal(onClose) {
               } else if (arg0 === 2) {
                 return { value, done: true };
               } else {
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {

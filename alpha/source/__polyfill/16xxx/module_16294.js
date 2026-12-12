@@ -1,17 +1,55 @@
 // Module ID: 16294
 // Function ID: 16295
-// Dependencies: [16241, 16292, 16275]
+// Dependencies: [16253, 16295, 16299]
 
 // Module 16294
-import _mod16241 from "module_16241" /* 16241 */;
-import _mod16275 from "module_16275" /* 16275 */;
-import defineProperty2 from "defineProperty2" /* 16292 */;
+import _mod16253 from "module_16253" /* 16253 */;
+import _mod16295 from "module_16295" /* 16295 */;
 
+let tmp;
+const _mod16299 = tmp(16299);
+const f111808 = (arg0, arg1, arg2) => {
+  const tmp3 = _mod16253(arg0);
+  const tmp4 = _mod16295(tmp3);
+  if (0 === tmp4) {
+    return !c0 && -1;
+  } else {
+    let sum = _mod16299(arg2, tmp4);
+    const tmp16 = c0;
+    if (tmp16) {
+      if (arg1 != arg1) {
+        if (tmp4 > sum) {
+          while (tmp3[+sum] == tmp3[+sum]) {
+            sum = tmp7 + 1;
+          }
+          return true;
+        }
+      }
+      return !c0 && -1;
+    }
+    let sum1 = sum;
+    if (tmp4 > sum) {
+      let num;
+      while (true) {
+        num = c0;
+        if (c0) {
+          if (tmp3[sum1] === arg1) {
+            break;
+          }
+        }
+        sum1 = sum1 + 1;
+      }
+      if (!num) {
+        num = sum1;
+      }
+      if (!num) {
+        num = 0;
+      }
+      return num;
+    }
+  }
+};
+let c0 = false;
+const obj = { includes: f111808, indexOf: f111808 };
 
-export default _mod16241 ? ((arg0, arg1, arg2) => {
-  const obj = defineProperty2;
-  return obj.f(arg0, arg1, _mod16275(1, arg2));
-}) : ((arg0, arg1, arg2) => {
-  arg0[arg1] = arg2;
-  return arg0;
-});
+export default obj;

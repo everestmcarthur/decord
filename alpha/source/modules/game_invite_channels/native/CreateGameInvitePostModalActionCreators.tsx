@@ -1,12 +1,12 @@
-// Module ID: 13834
-// Function ID: 13835
+// Module ID: 13840
+// Function ID: 13841
 // Name: CreateGameInvitePostModalActionCreators
-// Dependencies: [5809, 13835, 2125, 2]
+// Dependencies: [5808, 13841, 2125, 2]
 // Exports: closeCreateGameInvitePostModal, openCreateGameInvitePostModal
 
-// Module 13834 (CreateGameInvitePostModalActionCreators)
+// Module 13840 (CreateGameInvitePostModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "create-game-invite-post";
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/game_invite_channels/native/C
 
 export function openCreateGameInvitePostModal(merged) {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(13835, dependencyMap.paths), merged, c3);
+  obj.pushLazy(asyncRequire(13841, dependencyMap.paths), merged, c3);
 }
 export function closeCreateGameInvitePostModal() {
   const obj = ModalActionCreatorsDefault;

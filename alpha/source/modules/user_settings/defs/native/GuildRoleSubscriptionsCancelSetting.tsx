@@ -1,13 +1,13 @@
-// Module ID: 17360
-// Function ID: 17361
+// Module ID: 17378
+// Function ID: 17379
 // Name: GuildRoleSubscriptionsCancelSetting
-// Dependencies: [8480, 1071, 11869, 1113, 17361, 2]
+// Dependencies: [8484, 1071, 11874, 1113, 17379, 2]
 
-// Module 17360 (GuildRoleSubscriptionsCancelSetting)
+// Module 17378 (GuildRoleSubscriptionsCancelSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8484 */;
+import SettingBuilders from "SettingBuilders" /* 11874 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

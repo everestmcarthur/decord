@@ -1,19 +1,19 @@
-// Module ID: 17272
-// Function ID: 17273
+// Module ID: 17286
+// Function ID: 17287
 // Name: VideoQuestModalContentCompleted
-// Dependencies: [19, 17, 21, 5242, 575, 17246, 17241, 9844, 17270, 17237, 10423, 9729, 1659, 5773, 9741, 9009, 9854, 14599, 17205, 8917, 8872, 7624, 5761, 5762, 1113, 17262, 17263, 5776, 17232, 6865, 10986, 6109, 5958, 12876, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 17260, 17255, 9850, 17284, 17251, 10429, 9734, 1659, 5772, 9746, 9013, 9860, 14605, 17217, 8921, 8876, 7624, 5760, 5761, 1113, 17276, 17277, 5775, 17244, 6865, 10989, 6108, 5957, 12881, 2]
 
-// Module 17272 (VideoQuestModalContentCompleted)
+// Module 17286 (VideoQuestModalContentCompleted)
 import nativeDefault from "native" /* 575 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import showShareActionSheet2 from "showShareActionSheet" /* 9009 */;
-import AssetUtils from "AssetUtils" /* 9844 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9854 */;
-import QuestProgressIndicator from "QuestProgressIndicator" /* 17246 */;
+import QuestTypes from "QuestTypes" /* 6108 */;
+import showShareActionSheet2 from "showShareActionSheet" /* 9013 */;
+import AssetUtils from "AssetUtils" /* 9850 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9860 */;
+import QuestProgressIndicator from "QuestProgressIndicator" /* 17260 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

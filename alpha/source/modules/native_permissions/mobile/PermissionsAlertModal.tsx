@@ -1,12 +1,12 @@
 // Module ID: 6598
 // Function ID: 6599
 // Name: PermissionsAlertModal
-// Dependencies: [19, 21, 5688, 5688, 1113, 2]
+// Dependencies: [19, 21, 5687, 5687, 1113, 2]
 // Exports: default
 
 // Module 6598 (PermissionsAlertModal)
 import intl3 from "intl" /* 1113 */;
-import AlertModal2 from "AlertModal" /* 5688 */;
+import AlertModal2 from "AlertModal" /* 5687 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

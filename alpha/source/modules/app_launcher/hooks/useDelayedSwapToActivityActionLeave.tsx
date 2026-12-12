@@ -1,10 +1,10 @@
-// Module ID: 13126
-// Function ID: 13127
+// Module ID: 13131
+// Function ID: 13132
 // Name: useDelayedSwapToActivityActionLeave
-// Dependencies: [32, 19, 13027, 2]
+// Dependencies: [32, 19, 13032, 2]
 // Exports: useDelayedSwapToActivityActionLeave
 
-// Module 13126 (useDelayedSwapToActivityActionLeave)
+// Module 13131 (useDelayedSwapToActivityActionLeave)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

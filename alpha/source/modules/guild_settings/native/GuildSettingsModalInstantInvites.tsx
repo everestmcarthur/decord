@@ -1,32 +1,32 @@
-// Module ID: 20748
-// Function ID: 20749
+// Module ID: 20771
+// Function ID: 20772
 // Name: GuildSettingsModalInstantInvites
-// Dependencies: [32, 19, 17, 10904, 7985, 5091, 5113, 9247, 1071, 21, 5242, 575, 1113, 2195, 6855, 5762, 6868, 15241, 13354, 504, 12, 8535, 8533, 5671, 12498, 2125, 5953, 10703, 7408, 1188, 20749, 7626, 7409, 2]
+// Dependencies: [32, 19, 17, 10907, 7989, 5093, 5115, 9251, 1071, 21, 5244, 575, 1113, 2195, 6855, 5761, 6868, 15249, 13360, 504, 12, 8539, 8537, 5670, 12503, 2125, 5952, 10710, 7408, 1188, 20772, 7626, 7409, 2]
 // Exports: default
 
-// Module 20748 (GuildSettingsModalInstantInvites)
+// Module 20771 (GuildSettingsModalInstantInvites)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8533 */;
-import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8535 */;
-import InstantInvite from "InstantInvite" /* 10703 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15241 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8537 */;
+import GuildAntiRaidTypes from "GuildAntiRaidTypes" /* 8539 */;
+import InstantInvite from "InstantInvite" /* 10710 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15249 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10904 */;
-import InviteRecord from "InviteRecord" /* 7985 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10907 */;
+import InviteRecord from "InviteRecord" /* 7989 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9251 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let channel;
@@ -186,7 +186,7 @@ function GuildSettingsModalInstantInvites(invites) {
         obj2 = GuildAntiRaidUtils;
         const obj4 = { guild, analyticsData: obj };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(12498, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
+        obj3.openLazy(asyncRequire(12503, dependencyMap.paths), "GuildIncidentActionsActionSheet", obj4);
         closure_7(false);
       } catch (tmp16) {
         closure_7(false);

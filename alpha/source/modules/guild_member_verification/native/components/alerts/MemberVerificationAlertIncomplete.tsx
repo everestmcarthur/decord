@@ -1,7 +1,7 @@
 // Module ID: 7461
 // Function ID: 7462
 // Name: MemberVerificationAlertIncomplete
-// Dependencies: [19, 5275, 21, 563, 6684, 6640, 1113, 6650, 7462, 5776, 2]
+// Dependencies: [19, 5277, 21, 563, 6684, 6640, 1113, 6650, 7462, 5775, 2]
 // Exports: default
 
 // Module 7461 (MemberVerificationAlertIncomplete)
@@ -9,7 +9,7 @@ import intl5 from "intl" /* 1113 */;
 import MemberVerificationAlertActionCreators from "MemberVerificationAlertActionCreators" /* 6640 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6684 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -71,11 +71,11 @@ export default function MemberVerificationAlertIncomplete(guildId) {
   const merged1 = Object.assign(merged);
   obj4 = { children: items4 };
   const obj5 = { variant: "secondary", text: intl3.string(guildId(1113).t.h3aGmv), onPress: callback };
-  const Button = tmp2(5776).Button;
+  const Button = tmp2(5775).Button;
   intl3 = tmp2(1113).intl;
   items4 = [closure_5(Button, obj5), ];
   const obj6 = { text: intl4.string(guildId(1113).t.OQFlFD), variant: "destructive", onPress: callback1 };
-  const Button2 = tmp2(5776).Button;
+  const Button2 = tmp2(5775).Button;
   intl4 = tmp2(1113).intl;
   items4[1] = closure_5(Button2, obj6);
   return closure_5(tmp9, obj3);

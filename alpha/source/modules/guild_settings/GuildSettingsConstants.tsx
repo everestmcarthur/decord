@@ -1,10 +1,10 @@
-// Module ID: 20705
-// Function ID: 20706
+// Module ID: 20728
+// Function ID: 20729
 // Name: GuildSettingsConstants
 // Dependencies: [1113, 2]
 // Exports: getSettingsErrorMessage
 
-// Module 20705 (GuildSettingsConstants)
+// Module 20728 (GuildSettingsConstants)
 import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 

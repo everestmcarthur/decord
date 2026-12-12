@@ -1,12 +1,12 @@
-// Module ID: 13928
-// Function ID: 13929
+// Module ID: 13934
+// Function ID: 13935
 // Name: openGiftModal
-// Dependencies: [5809, 13929, 2125, 2]
+// Dependencies: [5808, 13935, 2125, 2]
 // Exports: closeShopGiftModal, openShopGiftModal
 
-// Module 13928 (openGiftModal)
+// Module 13934 (openGiftModal)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "Shop Gift Modal";
@@ -23,7 +23,7 @@ export function openShopGiftModal(arg0) {
   ({ navigationParams, skuId, analyticsLocations, lockedRecipientUser, onGiftModalDismiss, giftingOrigin } = arg0);
   const obj = ModalActionCreatorsDefault;
   const obj2 = { skuId, analyticsLocations, lockedRecipientUser, onGiftModalDismiss, giftingOrigin };
-  obj.pushLazy(asyncRequire(13929, dependencyMap.paths), obj2, c3, navigationParams);
+  obj.pushLazy(asyncRequire(13935, dependencyMap.paths), obj2, c3, navigationParams);
 }
 export function closeShopGiftModal() {
   const obj = ModalActionCreatorsDefault;

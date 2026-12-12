@@ -1,21 +1,21 @@
-// Module ID: 15898
-// Function ID: 15899
+// Module ID: 15907
+// Function ID: 15908
 // Name: ConjureCustomWidgetAddOption
-// Dependencies: [19, 17, 21, 5242, 575, 15891, 9724, 5671, 15893, 8249, 10875, 1113, 4381, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 15900, 9729, 5670, 15902, 8253, 10878, 1113, 4381, 2]
 // Exports: default
 
-// Module 15898 (ConjureCustomWidgetAddOption)
+// Module 15907 (ConjureCustomWidgetAddOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9724 */;
-import MagicWandIcon from "MagicWandIcon" /* 10875 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 15891 */;
-import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 15893 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9729 */;
+import MagicWandIcon from "MagicWandIcon" /* 10878 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 15900 */;
+import ConjureCustomWidgetSheet from "ConjureCustomWidgetSheet" /* 15902 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -38,9 +38,9 @@ export default function ConjureCustomWidgetAddOption() {
   let tmp7 = null;
   if (isConjureMobileEnabled) {
     ({ icon: null, label: intl.string(_modDef4381["5WHmVU"]), subLabel: intl2.string(_modDef4381.yI85oV), onPress: tmp6 });
-    const RowButton = tmp2(8249).RowButton;
+    const RowButton = tmp2(8253).RowButton;
     ({ IconComponent: MagicWandIcon.MagicWandIcon, variant: "default" });
-    const Icon = tmp2(8249).RowButton.Icon;
+    const Icon = tmp2(8253).RowButton.Icon;
     intl = tmp2(1113).intl;
     intl2 = tmp2(1113).intl;
     tmp7 = <View style={tmp.container}>{null}</View>;

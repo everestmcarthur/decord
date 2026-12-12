@@ -1,22 +1,22 @@
-// Module ID: 20190
-// Function ID: 20191
+// Module ID: 20215
+// Function ID: 20216
 // Name: VoicePanelScreenshareButton
-// Dependencies: [19, 5091, 21, 1631, 13540, 18758, 5242, 20175, 18752, 20191, 20176, 1113, 6710, 11670, 504, 2]
+// Dependencies: [19, 5093, 21, 1631, 13546, 18779, 5244, 20200, 18773, 20216, 20201, 1113, 6710, 11675, 504, 2]
 // Exports: default
 
-// Module 20190 (VoicePanelScreenshareButton)
+// Module 20215 (VoicePanelScreenshareButton)
 import Fragment from "Fragment" /* 21 */;
 import NativeViewDefault from "NativeView" /* 6710 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13540 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18752 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18758 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20175 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20176 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11675 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13546 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18773 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18779 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20200 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20201 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 function ScreenshareButtonInner(arg0) {
@@ -46,7 +46,7 @@ function ScreenshareButtonInner(arg0) {
     color = voicePanelButtonStyles.iconFillSelected.color;
   }
   if (videoBlocked) {
-    let MobilePhoneDenyIcon = tmp2(20191).MobilePhoneDenyIcon;
+    let MobilePhoneDenyIcon = tmp2(20216).MobilePhoneDenyIcon;
   } else {
     MobilePhoneDenyIcon = MobilePhoneShareIcon;
   }

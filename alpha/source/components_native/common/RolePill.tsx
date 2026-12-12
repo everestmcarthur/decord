@@ -1,18 +1,18 @@
-// Module ID: 10787
-// Function ID: 10788
+// Module ID: 10794
+// Function ID: 10795
 // Name: RolePill
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 5066, 7698, 7700, 5952, 6865, 7714, 7716, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 5068, 7698, 7700, 5951, 6865, 7714, 7716, 5761, 2]
 // Exports: default
 
-// Module 10787 (RolePill)
+// Module 10794 (RolePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -49,7 +49,7 @@ export default function RolePill(role) {
   role = role.role;
   ({ guildId, color } = role);
   const disableInteraction = role.disableInteraction;
-  const DeveloperMode = role(5066).DeveloperMode;
+  const DeveloperMode = role(5068).DeveloperMode;
   const setting = DeveloperMode.useSetting();
   let obj = role(7698);
   let obj2 = { guildId, roleId: role.id, size: 12 };
@@ -120,6 +120,6 @@ export default function RolePill(role) {
     tmp10Result2 = tmp10(tmp13, obj9);
   }
   items1[1] = tmp10Result2;
-  items1[2] = closure_6(role(5762).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
+  items1[2] = closure_6(role(5761).Text, { variant: "body-xs/semibold", color: "interactive-text-active", children: name });
   return closure_6(PressableHighlight, obj3);
 };

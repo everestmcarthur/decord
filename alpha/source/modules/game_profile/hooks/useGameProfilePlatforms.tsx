@@ -1,12 +1,12 @@
-// Module ID: 9592
-// Function ID: 9593
+// Module ID: 9596
+// Function ID: 9597
 // Name: useGameProfilePlatforms
-// Dependencies: [19, 8810, 1113, 2]
+// Dependencies: [19, 8814, 1113, 2]
 // Exports: default, getGameProfilePlatformText
 
-// Module 9592 (useGameProfilePlatforms)
+// Module 9596 (useGameProfilePlatforms)
 import intl7 from "intl" /* 1113 */;
-import PlatformType from "PlatformType" /* 8810 */;
+import PlatformType from "PlatformType" /* 8814 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -19,11 +19,11 @@ export default function useGameProfilePlatforms(platforms) {
   items = [platforms.platforms];
   return react.useMemo(() => {
     set = new Set(platforms.platforms);
-    let hasItem = set.has(PlatformType.PlatformType.MACOS) || set.has(tmp(8810).PlatformType.LINUX);
+    let hasItem = set.has(PlatformType.PlatformType.MACOS) || set.has(tmp(8814).PlatformType.LINUX);
     if (hasItem) {
       set.add(PlatformType.PlatformType.DESKTOP);
     }
-    const hasItem1 = set.has(tmp(8810).PlatformType.IOS) || set.has(tmp(8810).PlatformType.ANDROID);
+    const hasItem1 = set.has(tmp(8814).PlatformType.IOS) || set.has(tmp(8814).PlatformType.ANDROID);
     return items.filter((item) => {
       let hasItem;
       if ("mobile" === item) {

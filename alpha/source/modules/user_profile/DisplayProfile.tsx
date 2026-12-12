@@ -1,12 +1,12 @@
-// Module ID: 8805
-// Function ID: 8806
+// Module ID: 8809
+// Function ID: 8810
 // Name: DisplayProfile
-// Dependencies: [1391, 7849, 2180, 1416, 8717, 2]
+// Dependencies: [1391, 7853, 2180, 1416, 8721, 2]
 
-// Module 8805 (DisplayProfile)
+// Module 8809 (DisplayProfile)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8717 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8721 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

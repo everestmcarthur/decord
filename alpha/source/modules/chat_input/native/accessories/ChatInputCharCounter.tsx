@@ -1,20 +1,20 @@
-// Module ID: 13429
-// Function ID: 13430
+// Module ID: 13435
+// Function ID: 13436
 // Name: ChatInputCharCounter
-// Dependencies: [32, 19, 1389, 1071, 1391, 21, 5242, 575, 504, 2180, 9977, 9988, 5953, 1113, 6865, 5762, 8759, 2]
+// Dependencies: [32, 19, 1389, 1071, 1391, 21, 5244, 575, 504, 2180, 9983, 9994, 5952, 1113, 6865, 5761, 8763, 2]
 
-// Module 13429 (ChatInputCharCounter)
+// Module 13435 (ChatInputCharCounter)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9988 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 9994 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -58,7 +58,7 @@ class ChatCounter {
       const obj = stateFromStores(maxLength[9]);
       return obj.canUseIncreasedMessageLength(currentUser.getCurrentUser());
     });
-    const tmp5 = stateFromStores(9977)();
+    const tmp5 = stateFromStores(9983)();
     dependencyMap = tmp5;
     [tmp7, c3] = _slicedToArray(react.useState(0), 2);
     const diff = tmp7 - tmp5;
@@ -105,13 +105,13 @@ class ChatCounter {
       let obj3 = { color: "text-feedback-critical", lineClamp: 1, variant: "footnote/semibold", children: "-" + diff };
       const tmp19 = globalThis;
       const _HermesInternal = HermesInternal;
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       items3 = [closure_9(Text, obj3), ];
       let tmp18Result = null;
       const tmp17 = closure_10;
       const tmp18 = closure_9;
       if (!stateFromStores) {
-        tmp18Result = tmp18(tmp2(8759).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp18Result = tmp18(tmp2(8763).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items3[1] = tmp18Result;
       tmp14Result = tmp17(PressableOpacity3, obj2);
@@ -120,19 +120,19 @@ class ChatCounter {
       items4 = [tmp.container, style];
       const PressableOpacity2 = tmp2(6865).PressableOpacity;
       let obj5 = { color: "text-default", lineClamp: 1, variant: "footnote/semibold", children: -diff };
-      items5 = [closure_9(tmp2(5762).Text, obj5), ];
+      items5 = [closure_9(tmp2(5761).Text, obj5), ];
       let tmp15Result = null;
       const tmp14 = closure_10;
       const tmp15 = closure_9;
       if (tmp7 > closure_6) {
-        tmp15Result = tmp15(tmp2(8759).NitroWheelIcon, { size: "xs", color: "icon-muted" });
+        tmp15Result = tmp15(tmp2(8763).NitroWheelIcon, { size: "xs", color: "icon-muted" });
       }
       items5[1] = tmp15Result;
       tmp14Result = tmp14(PressableOpacity2, obj4);
     } else {
       tmp14Result = null;
       if (tmp7 > closure_6) {
-        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(8759).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
+        let obj6 = { onPress: callback, style: items6, children: closure_9(tmp2(8763).NitroWheelIcon, { size: "xs", color: "icon-muted" }) };
         items6 = [tmp.container, style];
         const PressableOpacity = tmp2(6865).PressableOpacity;
         tmp14Result = closure_9(PressableOpacity, obj6);

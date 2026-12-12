@@ -1,11 +1,11 @@
-// Module ID: 10550
-// Function ID: 10551
+// Module ID: 10557
+// Function ID: 10558
 // Name: carouselMediaItems
-// Dependencies: [5992, 7750, 2]
+// Dependencies: [5991, 7750, 2]
 // Exports: convertCarouselItemsToMediaItems, getThumbnailSrc
 
-// Module 10550 (carouselMediaItems)
-import StoreUtils from "StoreUtils" /* 5992 */;
+// Module 10557 (carouselMediaItems)
+import StoreUtils from "StoreUtils" /* 5991 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/slayer_storefront/utils/carouselMediaItems.tsx");
@@ -58,13 +58,13 @@ export function convertCarouselItemsToMediaItems(carouselItems, applicationId, s
             let str4 = "webp";
             assetURL = undefined;
             if (null != tmp4.thumbnailAssetId) {
-              let tmp26Result = tmp26(5992);
+              let tmp26Result = tmp26(5991);
               let str5 = "webp";
               assetURL = tmp26Result.getAssetURL(applicationId, tmp4.thumbnailAssetId, 112, "webp");
             }
             assetURL1 = undefined;
             if (null != tmp4.backgroundAssetId) {
-              let tmp26Result2 = tmp26(5992);
+              let tmp26Result2 = tmp26(5991);
               assetURL1 = tmp26Result2.getAssetURL(applicationId, tmp4.backgroundAssetId, heroWidth, tmp26(7750).LARGE_ASSET_FORMAT);
             }
             let arr2 = push(obj3);
@@ -75,13 +75,13 @@ export function convertCarouselItemsToMediaItems(carouselItems, applicationId, s
             let str = "webp";
             assetURL2 = undefined;
             if (null != tmp4.thumbnailAssetId) {
-              let tmp8Result = tmp8(5992);
+              let tmp8Result = tmp8(5991);
               let str2 = "webp";
               assetURL2 = tmp8Result.getAssetURL(applicationId, tmp4.thumbnailAssetId, 112, "webp");
             }
             assetURL3 = undefined;
             if (null != tmp4.backgroundAssetId) {
-              let tmp8Result2 = tmp8(5992);
+              let tmp8Result2 = tmp8(5991);
               assetURL3 = tmp8Result2.getAssetURL(applicationId, tmp4.backgroundAssetId, heroWidth, tmp8(7750).LARGE_ASSET_FORMAT);
             }
             let arr3 = push(obj);

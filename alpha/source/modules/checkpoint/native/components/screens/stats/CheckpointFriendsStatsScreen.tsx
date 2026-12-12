@@ -1,21 +1,21 @@
-// Module ID: 12909
-// Function ID: 12910
+// Module ID: 12914
+// Function ID: 12915
 // Name: CheckpointFriendsStatsScreen
-// Dependencies: [32, 19, 17, 5243, 12622, 6173, 12633, 21, 575, 5242, 12865, 504, 12910, 12911, 12855, 5297, 6543, 12912, 1659, 1500, 12914, 12857, 1113, 3599, 12674, 12915, 3567, 12916, 2]
+// Dependencies: [32, 19, 17, 5245, 12627, 6172, 12638, 21, 575, 5244, 12870, 504, 12915, 12916, 12860, 5299, 6542, 12917, 1659, 1500, 12919, 12862, 1113, 3599, 12679, 12920, 3567, 12921, 2]
 // Exports: default
 
-// Module 12909 (CheckpointFriendsStatsScreen)
+// Module 12914 (CheckpointFriendsStatsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12865 */;
+import CheckpointConstants from "CheckpointConstants" /* 6172 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12870 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12633 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import CheckpointStore from "CheckpointStore" /* 12627 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 12638 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let enter, exit;
@@ -326,7 +326,7 @@ export default function CheckpointFriendsStatsScreen(arg0) {
       }
       tmp36Result7 = tmp36Result6;
     } else {
-      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "fileBytes" };
+      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "fileFinishedImporting" };
       user3 = undefined;
       const tmp23Result16 = width(height[20]);
       if (stateFromStores1 != null) {

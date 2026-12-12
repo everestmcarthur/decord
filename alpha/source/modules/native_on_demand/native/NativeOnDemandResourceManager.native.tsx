@@ -1,12 +1,12 @@
-// Module ID: 20402
-// Function ID: 20403
+// Module ID: 20427
+// Function ID: 20428
 // Name: NativeOnDemandResourceManager
-// Dependencies: [5, 2137, 2124, 1071, 7619, 1150, 510, 5602, 2]
+// Dependencies: [5, 2137, 2124, 1071, 7619, 1150, 510, 5601, 2]
 
-// Module 20402 (NativeOnDemandResourceManager)
+// Module 20427 (NativeOnDemandResourceManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5601 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
@@ -52,7 +52,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
           const obj7 = { value, done: true };
           return obj7;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
             closure_129_0.restoreAutoThreshold();
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp32) {
           c3 = 3;
           throw tmp32;

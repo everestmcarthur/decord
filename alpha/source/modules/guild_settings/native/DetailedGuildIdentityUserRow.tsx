@@ -1,20 +1,20 @@
-// Module ID: 10715
-// Function ID: 10716
+// Module ID: 10722
+// Function ID: 10723
 // Name: DetailedGuildIdentityUserRow
-// Dependencies: [19, 17, 1389, 21, 5242, 575, 5857, 5297, 9295, 1188, 504, 8247, 6856, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 5856, 5299, 9299, 1188, 504, 8251, 6856, 2]
 
-// Module 10715 (DetailedGuildIdentityUserRow)
+// Module 10722 (DetailedGuildIdentityUserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import DiscordTagDefault from "DiscordTag" /* 9295 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
+import DiscordTagDefault from "DiscordTag" /* 9299 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function DetailedGuildIdentityUser(contentHeight) 
     let tmp8Result = null;
     const obj3 = { style: tmp.mainIdentity, children: items1 };
     if (hasAvatarForGuildResult) {
-      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "t" };
+      const obj4 = { size: native.AvatarSizes.SIZE_16, style: tmp.primaryAvatar, user, guildId: "formatToPlainString" };
       const Avatar = native.Avatar;
       tmp8Result = tmp8(Avatar, obj4);
     }
@@ -98,7 +98,7 @@ const memoResult1 = react.memo(function DetailedGuildIdentityUserRow(arrow) {
     let tmp4Result;
     if (deprecatedFormRow) {
       const obj2 = { accessibilityLabel, disabled, leading, label: closure_5(closure_8, obj4), onPress, subLabel, trailing, accessibilityRole, accessibilityState };
-      const FormRow = tmp(8247).FormRow;
+      const FormRow = tmp(8251).FormRow;
       if (leading == null) {
         const obj3 = { source: stateFromStores.getAvatarSource(guildId), size: native.AvatarSizes.SMALL };
         const Avatar2 = tmp(1188).Avatar;

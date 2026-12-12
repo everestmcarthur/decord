@@ -1,11 +1,11 @@
-// Module ID: 14620
-// Function ID: 14621
+// Module ID: 14626
+// Function ID: 14627
 // Name: conjureProjectGroups
-// Dependencies: [5427, 2]
+// Dependencies: [5425, 2]
 // Exports: groupConjureProjects
 
-// Module 14620 (conjureProjectGroups)
-import conjureServerProject from "conjureServerProject" /* 5427 */;
+// Module 14626 (conjureProjectGroups)
+import conjureServerProject from "conjureServerProject" /* 5425 */;
 import size from "module_2" /* 2 */;
 
 let map1;

@@ -1,10 +1,10 @@
-// Module ID: 20706
-// Function ID: 20707
+// Module ID: 20729
+// Function ID: 20730
 // Name: GuildSettingsRolesManager
 // Dependencies: [560, 1265, 2]
 // Exports: setRoleJustCreated
 
-// Module 20706 (GuildSettingsRolesManager)
+// Module 20729 (GuildSettingsRolesManager)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

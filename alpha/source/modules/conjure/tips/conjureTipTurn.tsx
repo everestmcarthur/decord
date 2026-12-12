@@ -1,10 +1,10 @@
-// Module ID: 19253
-// Function ID: 19254
+// Module ID: 19274
+// Function ID: 19275
 // Name: conjureTipTurn
 // Dependencies: [7807, 2]
 // Exports: countSettledTurns, entryActivityAt, hasBlockingAsk, hasOpenAsk, hasRunningTurn, newestSettledTurn
 
-// Module 19253 (conjureTipTurn)
+// Module 19274 (conjureTipTurn)
 import conjureChatTurns from "conjureChatTurns" /* 7807 */;
 import size from "module_2" /* 2 */;
 

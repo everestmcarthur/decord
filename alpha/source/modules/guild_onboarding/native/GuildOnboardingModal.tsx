@@ -1,7 +1,7 @@
 // Module ID: 7622
 // Function ID: 7623
 // Name: GuildOnboardingModal
-// Dependencies: [19, 6688, 5091, 5113, 5145, 7468, 7465, 1071, 21, 1099, 7623, 6884, 7663, 7474, 7694, 7625, 504, 7473, 6659, 7368, 1113, 2]
+// Dependencies: [19, 6688, 5093, 5115, 5147, 7468, 7465, 1071, 21, 1099, 7623, 6884, 7663, 7474, 7694, 7625, 504, 7473, 6659, 7368, 1113, 2]
 // Exports: default
 
 // Module 7622 (GuildOnboardingModal)
@@ -12,9 +12,9 @@ import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7465 */;
 import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7473 */;
 import react from "react" /* 19 */;
 import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6688 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5145 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

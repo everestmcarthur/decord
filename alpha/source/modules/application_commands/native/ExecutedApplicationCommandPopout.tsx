@@ -1,41 +1,41 @@
-// Module ID: 12041
-// Function ID: 12042
+// Module ID: 12046
+// Function ID: 12047
 // Name: ExecutedApplicationCommandPopout
-// Dependencies: [19, 17, 5243, 5091, 5148, 5113, 6168, 5184, 1389, 9964, 6729, 1071, 1505, 6730, 21, 5242, 575, 2123, 1188, 5671, 5813, 5297, 5762, 5858, 1113, 7666, 504, 6547, 9366, 8467, 5958, 1418, 6858, 12042, 5952, 6856, 1632, 8310, 5761, 6947, 7693, 8682, 7652, 2]
+// Dependencies: [19, 17, 5245, 5093, 5150, 5115, 6167, 5186, 1389, 9970, 6729, 1071, 1505, 6730, 21, 5244, 575, 2123, 1188, 5670, 5812, 5299, 5761, 5857, 1113, 7666, 504, 6546, 9370, 8471, 5957, 1418, 6858, 12047, 5951, 6856, 1632, 8314, 5760, 6947, 7693, 8686, 7652, 2]
 // Exports: default
 
-// Module 12041 (ExecutedApplicationCommandPopout)
+// Module 12046 (ExecutedApplicationCommandPopout)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import Server from "Server" /* 2123 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import useChannelName from "useChannelName" /* 5857 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8682 */;
-import react_nativeDefault from "react-native" /* 12042 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
+import InteractionActionCreatorsAll from "InteractionActionCreators" /* 8686 */;
+import react_nativeDefault from "react-native" /* 12047 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import MessageStore from "MessageStore" /* 6167 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9964 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9970 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6730 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_16;
@@ -129,7 +129,7 @@ function getCommandOptionComponents(option) {
             let obj = { style: styles.commandOptionMentionText, children: items1 };
             items1 = [closure_19, ];
             let LegacyText = tmp6(1188).LegacyText;
-            const tmp6Result = iter(5858);
+            const tmp6Result = iter(5857);
             items1[1] = tmp6Result.computeChannelName(channel1, UserStore, RelationshipStore);
             const _HermesInternal3 = HermesInternal;
             userComponent = closure_23(LegacyText, obj, "optionValue-" + iter.name);

@@ -1,28 +1,28 @@
-// Module ID: 19652
-// Function ID: 19653
+// Module ID: 19677
+// Function ID: 19678
 // Name: ChannelNameHeader
-// Dependencies: [19, 17, 5091, 5113, 5174, 5623, 1389, 1071, 21, 5242, 575, 504, 1188, 5858, 1506, 5802, 6865, 5762, 1113, 5849, 4317, 10051, 6754, 10462, 7666, 5813, 2]
+// Dependencies: [19, 17, 5093, 5115, 5176, 5622, 1389, 1071, 21, 5244, 575, 504, 1188, 5857, 1506, 5801, 6865, 5761, 1113, 5848, 4317, 10057, 6754, 10469, 7666, 5812, 2]
 
-// Module 19652 (ChannelNameHeader)
+// Module 19677 (ChannelNameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import _modDef4317 from "module_4317" /* 4317 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import transitionToChannel from "transitionToChannel" /* 5802 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import transitionToChannel from "transitionToChannel" /* 5801 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import ChannelUtils from "ChannelUtils" /* 5848 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10051 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10057 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import PresenceStore from "PresenceStore" /* 5622 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -129,7 +129,7 @@ function ChannelSubtitle(channel) {
       const intl = tmp(1113).intl;
       stringResult = intl.string(_modDef4317["D+2/QP"]);
     } else {
-      const tmpResult = tmp(5849);
+      const tmpResult = tmp(5848);
       stringResult = tmpResult.channelTypeString(channel);
     }
     stateFromStores = stringResult;
@@ -139,7 +139,7 @@ function ChannelSubtitle(channel) {
     tmp6 = null;
     if ("" !== stateFromStores) {
       const obj2 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: stateFromStores };
-      tmp6 = closure_12(tmp(5762).Text, obj2);
+      tmp6 = closure_12(tmp(5761).Text, obj2);
     }
   }
   return tmp6;

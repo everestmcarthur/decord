@@ -1,10 +1,10 @@
-// Module ID: 6091
-// Function ID: 6092
+// Module ID: 6090
+// Function ID: 6091
 // Name: SecondaryIndexMapUtils
 // Dependencies: [1346, 2]
 // Exports: isVersionEqual
 
-// Module 6091 (SecondaryIndexMapUtils)
+// Module 6090 (SecondaryIndexMapUtils)
 import _modDef1346 from "module_1346" /* 1346 */;
 import size from "module_2" /* 2 */;
 

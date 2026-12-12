@@ -1,27 +1,27 @@
-// Module ID: 20083
-// Function ID: 20084
+// Module ID: 20108
+// Function ID: 20109
 // Name: useVoicePanelCardUserStateIcons
-// Dependencies: [19, 6082, 5091, 5451, 5447, 5449, 11670, 9312, 563, 14513, 5474, 14450, 18491, 11629, 20052, 5953, 1113, 6973, 575, 2]
+// Dependencies: [19, 6081, 5093, 5449, 5445, 5447, 11675, 9316, 563, 14519, 5472, 14456, 18512, 11634, 20077, 5952, 1113, 6973, 575, 2]
 // Exports: default
 
-// Module 20083 (useVoicePanelCardUserStateIcons)
-import CallConstants from "CallConstants" /* 5449 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9312 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20052 */;
+// Module 20108 (useVoicePanelCardUserStateIcons)
+import CallConstants from "CallConstants" /* 5447 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9316 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11675 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20077 */;
 import react from "react" /* 19 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import VoiceStateStore from "VoiceStateStore" /* 5447 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6081 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, importDefault;
 
 let tmp2;
-const MobileAudioOutputExperimentDefault = tmp2(14450);
-const useMuteAwareLocalVolumeDefault = tmp2(14513);
+const MobileAudioOutputExperimentDefault = tmp2(14456);
+const useMuteAwareLocalVolumeDefault = tmp2(14519);
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const VoicePanelCardUserStateIconType = { STREAM_ICON: "STREAM_ICON", USER_VIDEO_ICON: "USER_VIDEO_ICON", MUTE_DEAFEN_ICON: "MUTE_DEAFEN_ICON", USER_DISCONNECTED_ICON: "DISCONNECTED_ICON", SPEAKER_MUTE_ICON: "SPEAKER_MUTE_ICON", STAGE_MODERATOR_ICON: "STAGE_MODERATOR_ICON" };
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useVoicePanelCardUserStateIcons.tsx");
@@ -61,8 +61,8 @@ export default function useVoicePanelCardUserStateIcons(arg0, id, guildId) {
   }
   muteDeafenIconState = useMuteDeafenIconState(tmp7, guildId);
   let tmp10;
-  const useVideoIconState = tmp4(9312).useVideoIconState;
-  tmp4(9312);
+  const useVideoIconState = tmp4(9316).useVideoIconState;
+  tmp4(9316);
   if (arg0 === tmp6.USER) {
     tmp10 = id;
   }
@@ -88,7 +88,7 @@ export default function useVoicePanelCardUserStateIcons(arg0, id, guildId) {
   if (arg0 === tmp6.STREAM) {
     tmp15 = id;
   }
-  const effectiveVolume = tmp2Result(tmp15, tmp4(5474).MediaEngineContextTypes.STREAM).effectiveVolume;
+  const effectiveVolume = tmp2Result(tmp15, tmp4(5472).MediaEngineContextTypes.STREAM).effectiveVolume;
   const tmp2Result2 = MobileAudioOutputExperimentDefault;
   showTileVolumeIndicator = tmp2Result2.useConfig({ location: "useVoicePanelCardUserStateIcons" }).showTileVolumeIndicator;
   if (showTileVolumeIndicator) {
@@ -97,13 +97,13 @@ export default function useVoicePanelCardUserStateIcons(arg0, id, guildId) {
   if (showTileVolumeIndicator) {
     showTileVolumeIndicator = arg0 === tmp6.STREAM;
   }
-  const tmp4Result9 = tmp4(18491);
+  const tmp4Result9 = tmp4(18512);
   isRTCDisconnectedUIVisible = tmp4Result9.useIsRTCDisconnectedUIVisible(tmp, id);
   const items3 = [videoIconState];
   const items4 = [tmp];
   const tmp4Result10 = tmp4(563);
   const stateFromStores2 = tmp4Result10.useStateFromStores(items3, () => ChannelStore.getChannel(c2), items4);
-  const tmp4Result11 = tmp4(11629);
+  const tmp4Result11 = tmp4(11634);
   isStageUnifiedCall = tmp4Result11.useIsStageUnifiedCall(stateFromStores2, "useVoicePanelCardUserStateIcons");
   const items5 = [muteDeafenIconState];
   const items6 = [isStageUnifiedCall, arg0, id, tmp];

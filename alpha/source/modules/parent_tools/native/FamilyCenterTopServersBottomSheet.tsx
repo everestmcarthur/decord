@@ -1,20 +1,20 @@
-// Module ID: 16942
-// Function ID: 16943
+// Module ID: 16952
+// Function ID: 16953
 // Name: FamilyCenterTopServersBottomSheet
-// Dependencies: [8341, 21, 5242, 575, 504, 8405, 6856, 6707, 7708, 5762, 1113, 2881, 6947, 2]
+// Dependencies: [8345, 21, 5244, 575, 504, 8409, 6856, 6707, 7708, 5761, 1113, 2881, 6947, 2]
 // Exports: default
 
-// Module 16942 (FamilyCenterTopServersBottomSheet)
+// Module 16952 (FamilyCenterTopServersBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import GuildIconDefault from "GuildIcon" /* 6707 */;
 import TableRowGroup2 from "TableRowGroup" /* 6947 */;
 import ActionSheet2 from "ActionSheet" /* 7708 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8341 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8345 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -30,7 +30,7 @@ function GuildRow(guildActivity) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const tmp2Result = guildActivity(8405);
+    const tmp2Result = guildActivity(8409);
     const topUserOrGuildDescription = tmp2Result.getTopUserOrGuildDescription(guildActivity.messages_sent, guildActivity.call_count);
     const obj2 = { label: stateFromStores.name, subLabel: topUserOrGuildDescription, icon: closure_4(GuildIconDefault, obj3) };
     const TableRow = tmp2(6856).TableRow;

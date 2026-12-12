@@ -1,11 +1,11 @@
-// Module ID: 9388
-// Function ID: 9389
+// Module ID: 9392
+// Function ID: 9393
 // Name: BadgeCategory
-// Dependencies: [9387, 2]
+// Dependencies: [9391, 2]
 // Exports: getBadgeCategory
 
-// Module 9388 (BadgeCategory)
-import GuildTraits from "GuildTraits" /* 9387 */;
+// Module 9392 (BadgeCategory)
+import GuildTraits from "GuildTraits" /* 9391 */;
 import size from "module_2" /* 2 */;
 
 const BadgeCategory = { PARTNERED: 0, [0]: "PARTNERED", VERIFIED: 1, [1]: "VERIFIED", VERIFIED_AND_PARTNERED: 2, [2]: "VERIFIED_AND_PARTNERED", COMMUNITY: 3, [3]: "COMMUNITY", DISCOVERABLE: 4, [4]: "DISCOVERABLE", STAFF: 5, [5]: "STAFF", NONE: 6, [6]: "NONE" };

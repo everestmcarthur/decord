@@ -1,27 +1,27 @@
-// Module ID: 10092
-// Function ID: 10093
+// Module ID: 10098
+// Function ID: 10099
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10093, 21, 5242, 575, 5958, 6956, 5302, 5762, 6054, 1113, 2180, 9991, 9992, 6050, 5249, 9977, 504, 7711, 5630, 9988, 1500, 7666, 7693, 5771, 1258, 9990, 10120, 5794, 1188, 10121, 2]
+// Dependencies: [32, 19, 17, 1195, 1389, 1391, 1071, 10099, 21, 5244, 575, 5957, 6956, 5304, 5761, 6053, 1113, 2180, 9997, 9998, 6049, 5251, 9983, 504, 7711, 5629, 9994, 1500, 7666, 7693, 5770, 1258, 9996, 10126, 5793, 1188, 10127, 2]
 
-// Module 10092 (PremiumUpsellAlert)
+// Module 10098 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import shared from "shared" /* 5249 */;
-import native from "native" /* 5302 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5630 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6054 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9977 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9991 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9992 */;
-import AppIconConstants from "AppIconConstants" /* 10093 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10121 */;
+import shared from "shared" /* 5251 */;
+import native from "native" /* 5304 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5629 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import FastImageDefault from "FastImage" /* 5957 */;
+import useThemeDefault from "useTheme" /* 6049 */;
+import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6053 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 9983 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9997 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9998 */;
+import AppIconConstants from "AppIconConstants" /* 10099 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10127 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
@@ -29,7 +29,7 @@ import UserStore from "UserStore" /* 1389 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let TIER_0;

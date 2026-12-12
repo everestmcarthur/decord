@@ -1,24 +1,24 @@
-// Module ID: 19754
-// Function ID: 19755
+// Module ID: 19779
+// Function ID: 19780
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8272, 5091, 1071, 21, 5242, 575, 1634, 504, 8271, 10703, 1188, 10789, 10790, 1113, 7408, 19755, 7425, 2]
+// Dependencies: [32, 19, 17, 8276, 5093, 1071, 21, 5244, 575, 1634, 504, 8275, 10710, 1188, 10796, 10797, 1113, 7408, 19780, 7425, 2]
 // Exports: default
 
-// Module 19754 (ChannelSettingsInstantInvites)
+// Module 19779 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import FastestListDefault from "FastestList" /* 7425 */;
-import InstantInvite from "InstantInvite" /* 10703 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10789 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10790 */;
+import InstantInvite from "InstantInvite" /* 10710 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10796 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10797 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8272 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8276 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -154,7 +154,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(19755), obj8);
+    tmp19Result = tmp19(tmp2(19780), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

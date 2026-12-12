@@ -1,7 +1,7 @@
 // Module ID: 6992
 // Function ID: 6993
 // Name: NativeTextInput
-// Dependencies: [19, 17, 1502, 1071, 21, 6993, 5771, 5745, 6994, 5302, 5406, 2]
+// Dependencies: [19, 17, 1502, 1071, 21, 6993, 5770, 5744, 6994, 5304, 5404, 2]
 // Exports: NativeTextInput, useKeyboardBlurring
 
 // Module 6992 (NativeTextInput)
@@ -80,7 +80,7 @@ export const NativeTextInput = function TextInput(ref) {
       setNativeProps(obj);
     }
   }, items1);
-  let obj = ref1(5771);
+  let obj = ref1(5770);
   const mountLayoutEffect = obj.useMountLayoutEffect(() => {
     const current = ref1.current;
     if (current != null) {
@@ -89,7 +89,7 @@ export const NativeTextInput = function TextInput(ref) {
     }
   });
   const items2 = [ref1];
-  const obj2 = ref1(5745);
+  const obj2 = ref1(5744);
   const isScreenReaderEnabled = obj2.useIsScreenReaderEnabled();
   const callback = react.useCallback(() => {
     const current = ref1.current;
@@ -99,15 +99,15 @@ export const NativeTextInput = function TextInput(ref) {
     }
     return focusResult;
   }, items2);
-  ref1(5302);
+  ref1(5304);
   if (null == iter.keyboardAppearance) {
-    const tmp6Result = ref1(5406);
+    const tmp6Result = ref1(5404);
     iter.keyboardAppearance = tmp6Result.isThemeDark(tmp11) ? KeyboardThemes.DARK : KeyboardThemes.LIGHT;
   }
   const obj3 = { ref: tmp6Result4.mergeRefs(ref1, ref) };
-  const tmp6Result3 = ref1(5406);
-  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "t", defaultValue: "format" }));
-  tmp6Result4 = ref1(5406);
+  const tmp6Result3 = ref1(5404);
+  const merged = Object.assign(tmp6Result3.mergeProps(iter, tmp4, { value: "isArray", defaultValue: "backgroundColor" }));
+  tmp6Result4 = ref1(5404);
   const tmp15 = closure_10(closure_5, obj3);
   let tmp17Result = tmp15;
   const tmp13 = closure_10;

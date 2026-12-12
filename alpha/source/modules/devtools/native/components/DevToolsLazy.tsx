@@ -1,23 +1,20 @@
-// Module ID: 16529
-// Function ID: 16530
+// Module ID: 16539
+// Function ID: 16540
 // Name: DevToolsLazy
-// Dependencies: [19, 17, 9737, 9736, 21, 5757, 16530, 2125, 504, 1381, 18175, 2]
+// Dependencies: [19, 9742, 9741, 21, 5756, 16540, 2125, 504, 1381, 9837, 18194, 2]
 // Exports: default
 
-// Module 16529 (DevToolsLazy)
-import react_native from "react-native" /* 17 */;
+// Module 16539 (DevToolsLazy)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import KeyCommands from "KeyCommands" /* 5757 */;
+import KeyCommands from "KeyCommands" /* 5756 */;
+import react_nativeDefault from "react-native" /* 9837 */;
 import react from "react" /* 19 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9737 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9736 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9742 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9741 */;
 import size from "module_2" /* 2 */;
 
-let NSUserDefaultsBridge;
-
-const NativeModules = react_native.NativeModules;
 const jsx = Fragment.jsx;
 let obj = {
   input: "o",
@@ -25,7 +22,7 @@ let obj = {
   eventName: "keyCommandShowDevTools",
   discoverabilityTitle: "Open DevTools Panel",
   onKeyCommand() {
-    const promise = asyncRequire(16530, dependencyMap.paths);
+    const promise = asyncRequire(16540, dependencyMap.paths);
     promise.then((navigateToDevTools) => {
       navigateToDevTools.navigateToDevTools();
     });
@@ -47,21 +44,21 @@ export default function DevToolsLazy() {
   const obj2 = stateFromStores(504);
   const stateFromStores1 = obj2.useStateFromStores(items1, () => showDevWidget.showDevWidget);
   const effect = react.useEffect(() => {
-    const obj = PlatformUtils;
+    let obj = PlatformUtils;
     if (obj.isIOS()) {
       DeveloperExperimentStore.addChangeListener(() => {
-        NSUserDefaultsBridge = NSUserDefaultsBridge.NSUserDefaultsBridge;
-        if (NSUserDefaultsBridge != null) {
-          const result = NSUserDefaultsBridge.setIsDiscordDeveloper(stateFromStores);
+        const obj = react_nativeDefault;
+        if (obj != null) {
+          const result = obj.setIsDiscordDeveloper(stateFromStores);
         }
       });
     }
   });
-  const obj3 = stateFromStores(5757);
+  const obj3 = stateFromStores(5756);
   const keyCommands = obj3.useKeyCommands(stateFromStores ? items : []);
   if (stateFromStores) {
     if (stateFromStores1) {
-      return jsx(tmp(18175).default, {});
+      return jsx(tmp(18194).default, {});
     }
   }
   return null;

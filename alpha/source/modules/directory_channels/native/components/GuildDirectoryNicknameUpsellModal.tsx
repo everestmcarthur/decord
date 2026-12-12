@@ -1,28 +1,28 @@
-// Module ID: 13684
-// Function ID: 13685
+// Module ID: 13690
+// Function ID: 13691
 // Name: GuildDirectoryNicknameUpsellModal
-// Dependencies: [5, 32, 19, 17, 5113, 13674, 21, 5242, 6942, 575, 504, 7352, 7621, 5915, 6707, 5762, 1113, 6968, 1188, 5776, 13675, 13683, 6884, 7368, 6718, 2]
+// Dependencies: [5, 32, 19, 17, 5115, 13680, 21, 5244, 6942, 575, 504, 7352, 7621, 5914, 6707, 5761, 1113, 6968, 1188, 5775, 13681, 13689, 6884, 7368, 6718, 2]
 // Exports: default
 
-// Module 13684 (GuildDirectoryNicknameUpsellModal)
+// Module 13690 (GuildDirectoryNicknameUpsellModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import GuildIcon from "GuildIcon" /* 6707 */;
 import reactDefault from "react" /* 6718 */;
 import NavigatorHeader from "NavigatorHeader" /* 6884 */;
 import NavigatorConstants from "NavigatorConstants" /* 6942 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import Constants from "Constants" /* 13674 */;
+import Constants from "Constants" /* 13680 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -74,7 +74,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -122,7 +122,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_2 = tmp25;
@@ -169,7 +169,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
   }
   items3 = [tmp13(Text, obj7), ];
   const obj8 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(intl6.t.b3L8yx) };
-  const Text2 = tmp2(5762).Text;
+  const Text2 = tmp2(5761).Text;
   intl2 = tmp2(1113).intl;
   items3[1] = closure_10(Text2, obj8);
   items2[1] = closure_11(closure_6, obj6);
@@ -218,7 +218,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5776).Button;
+  Button = tmp2(5775).Button;
   intl5 = tmp2(1113).intl;
   items2[4] = closure_10(closure_6, obj12);
   return closure_11(tmp12, obj3);

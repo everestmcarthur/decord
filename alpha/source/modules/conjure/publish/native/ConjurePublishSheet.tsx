@@ -1,25 +1,25 @@
-// Module ID: 19056
-// Function ID: 19057
+// Module ID: 19077
+// Function ID: 19078
 // Name: ConjurePublishSheet
-// Dependencies: [5, 32, 19, 17, 5425, 21, 5242, 575, 5671, 19055, 10839, 504, 8872, 19057, 5756, 7655, 10857, 5953, 19065, 1113, 4381, 7708, 5762, 7624, 5776, 19066, 6707, 1188, 2]
+// Dependencies: [5, 32, 19, 17, 5423, 21, 5244, 575, 5670, 19076, 10845, 504, 8876, 19078, 5755, 7655, 10860, 5952, 19086, 1113, 4381, 7708, 5761, 7624, 5775, 19087, 6707, 1188, 2]
 // Exports: default
 
-// Module 19056 (ConjurePublishSheet)
+// Module 19077 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import GuildIcon from "GuildIcon" /* 6707 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10839 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19055 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10845 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19076 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -75,7 +75,7 @@ function PublishSheetBody(project) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -168,7 +168,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -201,7 +201,7 @@ function PublishSheetBody(project) {
               c1(c2[18])(closure_128_0.id);
             }
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c2 = 3;
@@ -224,7 +224,7 @@ function PublishSheetBody(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -259,7 +259,7 @@ function PublishSheetBody(project) {
               run(closure_128_2, obj.conjurePublishReviewRequest(closure_128_3));
             }
             c2 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           c2 = 3;
@@ -423,9 +423,9 @@ function PublishDestination(destination) {
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
   const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4381.XHjO6t) };
-  const Text = tmp8(5762).Text;
+  const Text = tmp8(5761).Text;
   intl2 = tmp8(1113).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5762).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5761).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = React4(View, obj4);
   return React4(View, obj);
 }

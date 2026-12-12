@@ -1,14 +1,14 @@
-// Module ID: 8899
-// Function ID: 8900
+// Module ID: 8903
+// Function ID: 8904
 // Name: UserProfileAnalyticsContext
-// Dependencies: [19, 21, 7666, 8900, 1271, 2]
+// Dependencies: [19, 21, 7666, 8904, 1271, 2]
 // Exports: UserProfileAnalyticsProvider, useCreateUserProfileAnalyticsContext, useUserProfileAnalyticsContext
 
-// Module 8899 (UserProfileAnalyticsContext)
+// Module 8903 (UserProfileAnalyticsContext)
 import Fragment from "Fragment" /* 21 */;
 import v1 from "v1" /* 1271 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8900 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8904 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,19 +1,19 @@
-// Module ID: 16805
-// Function ID: 16806
+// Module ID: 16815
+// Function ID: 16816
 // Name: UserSettingsAccountBackupCodes
-// Dependencies: [19, 17, 15707, 21, 5242, 575, 7700, 5952, 6856, 7635, 1113, 5753, 504, 16795, 5761, 5762, 6947, 2]
+// Dependencies: [19, 17, 15716, 21, 5244, 575, 7700, 5951, 6856, 7635, 1113, 5752, 504, 16805, 5760, 5761, 6947, 2]
 // Exports: default
 
-// Module 16805 (UserSettingsAccountBackupCodes)
+// Module 16815 (UserSettingsAccountBackupCodes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import MFAActionCreatorsDefault from "MFAActionCreators" /* 16795 */;
+import MFAActionCreatorsDefault from "MFAActionCreators" /* 16805 */;
 import react from "react" /* 19 */;
-import MFAStore from "MFAStore" /* 15707 */;
+import MFAStore from "MFAStore" /* 15716 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -71,7 +71,7 @@ export default function UserSettingsAccountBackupCodes(headerLabel) {
     headerLabel = intl.format(stateFromStores(1113).t.OhmvYt, {});
   }
   stateFromStores = undefined;
-  let obj = stateFromStores(5753);
+  let obj = stateFromStores(5752);
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);
   const items = [MFAStore];
   const tmp6 = closure_8();
@@ -98,7 +98,7 @@ export default function UserSettingsAccountBackupCodes(headerLabel) {
     obj.clearBackupCodes();
   }, []);
   const obj3 = { spacing: nativeDefault.space.PX_24, style: { paddingHorizontal: token, paddingTop: nativeDefault.space.PX_16 }, children: items2 };
-  const Stack = stateFromStores(5761).Stack;
+  const Stack = stateFromStores(5760).Stack;
   items2 = [, , , ];
   ({ paddingHorizontal: token, paddingTop: nativeDefault.space.PX_16 });
   items2[0] = headerLabel.map((children, index) => {
@@ -151,7 +151,7 @@ export default function UserSettingsAccountBackupCodes(headerLabel) {
     };
     TableRow = tmp3(6856).TableRow;
     obj9 = { variant: "body-md/semibold", style: tmp6.generateCode, children: intl4.string(stateFromStores(1113).t.RIThUu) };
-    Text = tmp3(5762).Text;
+    Text = tmp3(5761).Text;
     intl4 = tmp3(1113).intl;
     tmp10Result4 = tmp10(TableRowGroup3, obj7);
   }

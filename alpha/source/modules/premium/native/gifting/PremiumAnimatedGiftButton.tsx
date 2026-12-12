@@ -1,16 +1,16 @@
-// Module ID: 13223
-// Function ID: 13224
+// Module ID: 13228
+// Function ID: 13229
 // Name: PremiumAnimatedGiftButton
-// Dependencies: [19, 5243, 21, 5242, 575, 5753, 504, 1381, 1659, 6865, 6642, 2]
+// Dependencies: [19, 5245, 21, 5244, 575, 5752, 504, 1381, 1659, 6865, 6642, 2]
 // Exports: PremiumAnimatedGiftButton
 
-// Module 13223 (PremiumAnimatedGiftButton)
+// Module 13228 (PremiumAnimatedGiftButton)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import createStyles from "createStyles" /* 5242 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

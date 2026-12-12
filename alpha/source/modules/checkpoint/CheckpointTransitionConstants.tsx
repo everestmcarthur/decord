@@ -1,9 +1,9 @@
-// Module ID: 12633
-// Function ID: 12634
+// Module ID: 12638
+// Function ID: 12639
 // Name: CheckpointTransitionConstants
 // Dependencies: [2]
 
-// Module 12633 (CheckpointTransitionConstants)
+// Module 12638 (CheckpointTransitionConstants)
 import size from "module_2" /* 2 */;
 
 const obj = { delay: 0, duration: 350 };

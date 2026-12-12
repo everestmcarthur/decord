@@ -1,14 +1,14 @@
-// Module ID: 14789
-// Function ID: 14790
+// Module ID: 14797
+// Function ID: 14798
 // Name: MediaViewerItem
-// Dependencies: [32, 19, 17, 21, 1381, 5827, 14790, 14791, 8915, 8914, 12075, 8910, 7023, 14792, 14276, 2]
+// Dependencies: [32, 19, 17, 21, 1381, 5826, 14798, 14799, 8919, 8918, 12080, 8914, 7023, 14800, 14282, 2]
 
-// Module 14789 (MediaViewerItem)
+// Module 14797 (MediaViewerItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import useMediaViewerSources from "useMediaViewerSources" /* 8910 */;
-import useEntranceAnimation from "useEntranceAnimation" /* 14791 */;
+import useMediaViewerSources from "useMediaViewerSources" /* 8914 */;
+import useEntranceAnimation from "useEntranceAnimation" /* 14799 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;

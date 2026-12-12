@@ -1,12 +1,12 @@
-// Module ID: 14851
-// Function ID: 14852
+// Module ID: 14859
+// Function ID: 14860
 // Name: useVirtualCurrencyBalance
-// Dependencies: [9553, 504, 2]
+// Dependencies: [9557, 504, 2]
 // Exports: getVirtualCurrencyBalance, useHasEnoughVirtualCurrency, useVirtualCurrencyBalance
 
-// Module 14851 (useVirtualCurrencyBalance)
+// Module 14859 (useVirtualCurrencyBalance)
 import get_initialized from "get initialized" /* 504 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9553 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9557 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

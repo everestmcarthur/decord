@@ -1,13 +1,13 @@
 // Module ID: 6692
 // Function ID: 6693
 // Name: usePreviewDisabledGuild
-// Dependencies: [19, 5113, 6688, 504, 6659, 5105, 2]
+// Dependencies: [19, 5115, 6688, 504, 6659, 5107, 2]
 // Exports: default
 
 // Module 6692 (usePreviewDisabledGuild)
 import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6659 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import MemberVerificationFormStore from "MemberVerificationFormStore" /* 6688 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ export default function usePreviewDisabledGuild(arg0) {
   if (stateFromStores == null) {
     let result = null;
     if (null != stateFromStores1) {
-      const tmpResult = tmp(5105);
+      const tmpResult = tmp(5107);
       result = tmpResult.fromVerificationGateGuild(stateFromStores1);
     }
     stateFromStores = result;

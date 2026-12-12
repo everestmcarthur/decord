@@ -1,39 +1,39 @@
-// Module ID: 9115
-// Function ID: 9116
+// Module ID: 9119
+// Function ID: 9120
 // Name: ForumHooks
-// Dependencies: [5, 19, 6118, 6164, 6165, 8282, 5091, 6085, 5113, 5174, 5434, 1389, 9116, 8278, 9117, 8279, 8288, 1071, 5098, 1112, 504, 8287, 572, 12, 1257, 5771, 11, 8311, 5100, 8441, 6546, 8587, 9002, 9118, 7611, 2]
+// Dependencies: [5, 19, 6117, 6163, 6164, 8286, 5093, 6084, 5115, 5176, 5432, 1389, 9120, 8282, 9121, 8283, 8292, 1071, 5100, 1112, 504, 8291, 572, 12, 1257, 5770, 11, 8315, 5102, 8445, 6545, 8591, 9006, 9122, 7611, 2]
 // Exports: getForumPostAuthor, useAutomaticForumSearch, useCanManageChannel, useCanSearchForumPosts, useCanViewArchivedPosts, useChannelTemplate, useDefaultReactionEmoji, useExistingPin, useFacepileUsers, useForumActiveThreadIds, useForumPostAuthor, useForumPostFirstMessageMarkup, useForumPostMessageAuthor, useForumPostReadStates, useForumSearchQuery, useForumSearchState, useForumThreadsForChannelList, useHasForumSearchQuery, useLastActiveTimestamp, useLoadForumUnreadCounts, useMaxPossibleForumPostReactions, useMessageCount, useMostUsedReaction, useSomeForumPostReactions, useUnreadThreadsCountForParent
 
-// Module 9115 (ForumHooks)
+// Module 9119 (ForumHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5100 */;
-import useMessageAuthor from "useMessageAuthor" /* 6546 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
+import useMessageAuthor from "useMessageAuthor" /* 6545 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7611 */;
-import ForumUtils from "ForumUtils" /* 8287 */;
-import ForumConstants from "ForumConstants" /* 8288 */;
-import ThreadUtils from "ThreadUtils" /* 8311 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8587 */;
+import ForumUtils from "ForumUtils" /* 8291 */;
+import ForumConstants from "ForumConstants" /* 8292 */;
+import ThreadUtils from "ThreadUtils" /* 8315 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8591 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8282 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
+import EmojiStore from "EmojiStore" /* 6117 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6163 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6164 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8286 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6084 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
 import UserStore from "UserStore" /* 1389 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9116 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8278 */;
-import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9117 */;
-import ForumSearchStore from "ForumSearchStore" /* 8279 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9120 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8282 */;
+import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9121 */;
+import ForumSearchStore from "ForumSearchStore" /* 8283 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -44,9 +44,9 @@ let closure_20;
 let closure_21;
 let closure_22;
 let closure_23;
-const f96729 = (count) => count.count + count.burst_count;
-const f96730 = (burst_count) => burst_count.burst_count;
-const f96732 = () => PermissionStore.can(constants.READ_MESSAGE_HISTORY, closure_0);
+const f96900 = (count) => count.count + count.burst_count;
+const f96901 = (burst_count) => burst_count.burst_count;
+const f96903 = () => PermissionStore.can(constants.READ_MESSAGE_HISTORY, closure_0);
 const ForumTimestampFormats = ForumConstants.ForumTimestampFormats;
 ({ AnalyticsObjectTypes: closure_20, AnalyticsObjects: closure_21, EMPTY_STRING_SNOWFLAKE_ID: closure_22, Permissions: closure_23 } = Constants);
 const ChannelFlags = ChannelConstants.ChannelFlags;
@@ -180,7 +180,7 @@ export function useMostUsedReaction(reactions) {
       reactions = [];
     }
     if (0 !== reactions.length) {
-      const items = [f96729, f96730];
+      const items = [f96900, f96901];
       const obj = _modDef12;
       return obj.orderBy(reactions, items, ["desc", "desc"])[0];
     }
@@ -289,7 +289,7 @@ export function useSomeForumPostReactions(message) {
     }
     let orderByResult = reactions;
     if (flag) {
-      const items = [f96729, f96730];
+      const items = [f96900, f96901];
       const obj = _modDef12;
       orderByResult = obj.orderBy(reactions, items, ["desc", "desc"]);
     }
@@ -366,7 +366,7 @@ export function useMaxPossibleForumPostReactions(message) {
     if (reactions == null) {
       reactions = [];
     }
-    const items = [f96729, f96730];
+    const items = [f96900, f96901];
     const obj = _modDef12;
     return obj.orderBy(reactions, items, ["desc", "desc"]);
   }, items1);
@@ -480,7 +480,7 @@ export function useForumPostMessageAuthor(message, thread) {
   const items = [UserStore];
   const obj = id(504);
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(id));
-  const obj2 = id(6546);
+  const obj2 = id(6545);
   const nullableMessageAuthor = obj2.useNullableMessageAuthor(message);
   const items1 = [guildId, id];
   const effect = react.useEffect(() => {
@@ -675,7 +675,7 @@ export function useCanSearchForumPosts(channel) {
   _require = channel;
   const items = [PermissionStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f96732);
+  return obj.useStateFromStores(items, f96903);
 }
 export function useCanViewArchivedPosts(channel) {
   _require = channel;
@@ -729,7 +729,7 @@ export function useAutomaticForumSearch(channel, tagFilter, tagSetting) {
   _require = channel;
   let obj2 = require("get initialized");
   const items1 = [PermissionStore];
-  const stateFromStores = obj2.useStateFromStores(items1, f96732);
+  const stateFromStores = obj2.useStateFromStores(items1, f96903);
   const ref = isSearchLoading.useRef(null);
   const useRef = isSearchLoading.useRef;
   set = new Set();
@@ -772,7 +772,7 @@ export function useAutomaticForumSearch(channel, tagFilter, tagSetting) {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "IconComponent", done: "IconComponent" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     let c2;
@@ -811,7 +811,7 @@ export function useAutomaticForumSearch(channel, tagFilter, tagSetting) {
                           c2 = 0;
                         }
                         c0 = 3;
-                        return { value: "IconComponent", done: "IconComponent" };
+                        return { value: "JSON", done: null };
                       }
                     } catch (tmp15) {
                       if (0 === c2) {

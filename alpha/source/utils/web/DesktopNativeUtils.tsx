@@ -1,14 +1,14 @@
 // Module ID: 6672
 // Function ID: 6673
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 1381, 510, 6673, 6674, 6675, 4, 6676, 6677, 1382, 1287, 6559, 5454, 2]
+// Dependencies: [32, 5, 1071, 38, 1381, 510, 6673, 6674, 6675, 4, 6676, 6677, 1382, 1287, 6558, 5452, 2]
 
 // Module 6672 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5454 */;
-import flow_Client from "flow/Client" /* 6559 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5452 */;
+import flow_Client from "flow/Client" /* 6558 */;
 import DomainMigrationUtils from "DomainMigrationUtils" /* 6673 */;
 import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6675 */;
 import IPCEvents from "IPCEvents" /* 6676 */;
@@ -76,7 +76,7 @@ obj = function _transcodeImageToPng() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -674,7 +674,7 @@ let obj2 = {
               obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -708,7 +708,7 @@ let obj2 = {
                 const dock = closure_129_0.dock;
                 dock.cancelBounce(closure_0);
                 c3 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp10) {
               c3 = 3;
@@ -734,7 +734,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -763,7 +763,7 @@ let obj2 = {
             return obj;
           }
           c0 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           c0 = 3;
           throw tmp8;
@@ -789,7 +789,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -896,7 +896,7 @@ let obj2 = {
             return obj;
           } else {
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp39) {
           c4 = 3;
@@ -920,7 +920,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -968,7 +968,7 @@ let obj2 = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -1006,7 +1006,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c8;
@@ -1496,7 +1496,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1645,7 +1645,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1874,7 +1874,7 @@ let obj2 = {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

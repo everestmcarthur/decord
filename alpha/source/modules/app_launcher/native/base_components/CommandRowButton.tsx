@@ -1,10 +1,10 @@
-// Module ID: 13085
-// Function ID: 13086
+// Module ID: 13090
+// Function ID: 13091
 // Name: CommandRowButton
-// Dependencies: [5, 32, 19, 21, 12481, 12253, 12444, 8310, 6869, 5776, 1113, 5969, 575, 2]
+// Dependencies: [5, 32, 19, 21, 12486, 12258, 12449, 8314, 6869, 5775, 1113, 5968, 575, 2]
 // Exports: default, useCommandRowSend
 
-// Module 13085 (CommandRowButton)
+// Module 13090 (CommandRowButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
@@ -26,10 +26,10 @@ export default function CommandRowIcon(hasOptions) {
     tmp3Result = tmp3(tmp4(6869).TableRowArrow, {});
   } else {
     const obj = { size: "sm", text: intl.string(intl2.t.TXNS7S), onPress: tmp2, icon: null, iconPosition: "end", grow: false, variant: "tertiary", disabled: tmp };
-    const Button = tmp4(5776).Button;
+    const Button = tmp4(5775).Button;
     intl = tmp4(1113).intl;
     ({ size: "sm", color: nativeDefault.colors.REDESIGN_BUTTON_TERTIARY_TEXT });
-    const SendMessageIcon = tmp4(5969).SendMessageIcon;
+    const SendMessageIcon = tmp4(5968).SendMessageIcon;
     tmp3Result = tmp3(Button, obj);
   }
   return tmp3Result;
@@ -71,7 +71,7 @@ export function useCommandRowSend(command) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -120,7 +120,7 @@ export function useCommandRowSend(command) {
           c3 = 0;
           closure_128_5(false);
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp25) {
         onExecuteCommand = tmp25;

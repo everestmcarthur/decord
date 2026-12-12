@@ -1,23 +1,23 @@
-// Module ID: 11811
-// Function ID: 11812
+// Module ID: 11816
+// Function ID: 11817
 // Name: ForumPostActionBar
-// Dependencies: [19, 17, 5175, 5176, 5091, 1071, 21, 5242, 575, 504, 11578, 11518, 9100, 11812, 6865, 1113, 6879, 5762, 9264, 5967, 6063, 11, 6559, 11813, 2]
+// Dependencies: [19, 17, 5177, 5178, 5093, 1071, 21, 5244, 575, 504, 11583, 11523, 9104, 11817, 6865, 1113, 6879, 5761, 9268, 5966, 6062, 11, 6558, 11818, 2]
 // Exports: default
 
-// Module 11811 (ForumPostActionBar)
+// Module 11816 (ForumPostActionBar)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import flow_Client from "flow/Client" /* 6559 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11518 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6062 */;
+import flow_Client from "flow/Client" /* 6558 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11523 */;
 import react from "react" /* 19 */;
-import LurkingStore from "LurkingStore" /* 5175 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import LurkingStore from "LurkingStore" /* 5177 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -56,7 +56,7 @@ export default function ForumPostActionBar(channel) {
   let obj = channel(504);
   const items = [ChannelStore];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channel.parent_id));
-  let obj2 = channel(11578);
+  let obj2 = channel(11583);
   const firstMessage = obj2.useFirstForumPostMessage(channel).firstMessage;
   const items1 = [JoinedThreadsStore];
   const obj3 = channel(504);
@@ -70,11 +70,11 @@ export default function ForumPostActionBar(channel) {
   });
   const obj6 = { style: items3, children: items4 };
   items3 = [tmp.actionBarContainer, ];
-  const obj5 = channel(9100);
+  const obj5 = channel(9104);
   items3[1] = obj5.useGradientTop();
   let tmp9 = null != firstMessage;
   if (tmp9) {
-    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(11812).ForumPostActionBarReactions, obj8) };
+    const obj7 = { style: tmp.reactionRow, children: closure_8(channel(11817).ForumPostActionBarReactions, obj8) };
     obj8 = { thread: channel, parentChannel: stateFromStores, firstMessage };
     tmp9 = closure_8(tmp8, obj7);
   }
@@ -100,7 +100,7 @@ export default function ForumPostActionBar(channel) {
       obj10.onPress = handleFollow;
       const items6 = [closure_8(channel(6879).CheckmarkLargeIcon, { size: "xs", color: "text-brand" }), ];
       const obj11 = { style: tmp.buttonText, variant: "body-sm/semibold", color: "text-brand", children: intl3.string(channel(1113).t["OtF+lC"]) };
-      const Text2 = tmp2(5762).Text;
+      const Text2 = tmp2(5761).Text;
       intl3 = tmp2(1113).intl;
       items6[1] = closure_8(Text2, obj11);
       obj10.children = items6;
@@ -109,9 +109,9 @@ export default function ForumPostActionBar(channel) {
       obj10.accessibilityLabel = string(t["DjZ+6E"]);
       obj10.style = tmp.actionButton;
       obj10.onPress = handleFollow;
-      const items7 = [closure_8(channel(9264).BellIcon, { size: "xs" }), ];
+      const items7 = [closure_8(channel(9268).BellIcon, { size: "xs" }), ];
       const obj12 = { style: tmp.buttonText, variant: "body-sm/semibold", color: "interactive-text-default", children: intl2.string(channel(1113).t["0rQinA"]) };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       intl2 = tmp2(1113).intl;
       items7[1] = closure_8(Text, obj12);
       obj10.children = items7;
@@ -133,7 +133,7 @@ export default function ForumPostActionBar(channel) {
         const result = obj.handleCopyLinkForumPost(guildId, tmp.id, obj2);
       }
     },
-    children: closure_8(channel(5967).LinkIcon, { size: "xs" })
+    children: closure_8(channel(5966).LinkIcon, { size: "xs" })
   };
   const PressableOpacity2 = tmp2(6865).PressableOpacity;
   intl4 = tmp2(1113).intl;
@@ -150,7 +150,7 @@ export default function ForumPostActionBar(channel) {
       obj2 = SnowflakeUtilsDefault;
       jumpToMessage(obj);
     },
-    children: closure_8(channel(11813).ArrowLargeUpIcon, { size: "xs" })
+    children: closure_8(channel(11818).ArrowLargeUpIcon, { size: "xs" })
   };
   const PressableOpacity3 = tmp2(6865).PressableOpacity;
   intl5 = tmp2(1113).intl;

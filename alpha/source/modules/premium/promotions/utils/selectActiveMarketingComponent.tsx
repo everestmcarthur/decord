@@ -1,11 +1,11 @@
-// Module ID: 9689
-// Function ID: 9690
+// Module ID: 9694
+// Function ID: 9695
 // Name: selectActiveMarketingComponent
-// Dependencies: [9690, 2]
+// Dependencies: [9695, 2]
 // Exports: default
 
-// Module 9689 (selectActiveMarketingComponent)
-import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9690 */;
+// Module 9694 (selectActiveMarketingComponent)
+import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9695 */;
 import size from "module_2" /* 2 */;
 
 function comparePriorityDescending(promotionPriority, promotionPriority2) {

@@ -1,23 +1,23 @@
-// Module ID: 18994
-// Function ID: 18995
+// Module ID: 19015
+// Function ID: 19016
 // Name: GuildFeedBanner
-// Dependencies: [19, 17, 15435, 5113, 18995, 1071, 21, 5242, 575, 1659, 1500, 6050, 15436, 1381, 1416, 6711, 504, 18996, 5958, 5249, 18997, 18998, 5788, 6695, 6707, 5762, 1188, 6865, 5953, 1113, 11794, 9390, 2]
+// Dependencies: [19, 17, 15444, 5115, 19016, 1071, 21, 5244, 575, 1659, 1500, 6049, 15445, 1381, 1416, 6711, 504, 19017, 5957, 5251, 19018, 19019, 5787, 6695, 6707, 5761, 1188, 6865, 5952, 1113, 11799, 9394, 2]
 
-// Module 18994 (GuildFeedBanner)
+// Module 19015 (GuildFeedBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import timing_timing from "timing/timing" /* 5787 */;
 import timingPresets from "timingPresets" /* 6695 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15436 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15445 */;
 import react from "react" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15435 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GuildFeedConstants from "GuildFeedConstants" /* 18995 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15444 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildFeedConstants from "GuildFeedConstants" /* 19016 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let set;
@@ -77,7 +77,7 @@ function GuildFeedBanner(guild) {
   const animatedStyle = obj2.useAnimatedStyle(GuildFeedBannerTsx1);
   const bound = Math.max(0.22 * sharedValue(1500)().height, closure_7);
   const items2 = [guild];
-  const tmp10 = sharedValue(6050)();
+  const tmp10 = sharedValue(6049)();
   const effect = react.useEffect(() => {
     const obj = GuildPopoutActionCreators;
     const guildForPopout = obj.fetchGuildForPopout(guild.id);
@@ -126,7 +126,7 @@ function GuildFeedBanner(guild) {
   const obj3 = { style: tmp.container, children: items7 };
   let obj4 = { style: items6, children: closure_9(tmp8Result, obj5) };
   items6 = [{ height: bound, width: "100%" }, animatedStyle];
-  const tmp15 = sharedValue(18996)();
+  const tmp15 = sharedValue(19017)();
   View = tmp8(1659).View;
   obj5 = {
     style: tmp.bannerImage,
@@ -137,14 +137,14 @@ function GuildFeedBanner(guild) {
       const result = set(obj.withTiming(1, timingPresets.timingSlow));
     }
   };
-  tmp8Result = sharedValue(5958);
+  tmp8Result = sharedValue(5957);
   if (memo == null) {
     let tmp8Result3;
-    const tmp2Result4 = guild(5249);
+    const tmp2Result4 = guild(5251);
     if (tmp2Result4.isThemeDark(tmp10)) {
-      tmp8Result3 = tmp8(18997);
+      tmp8Result3 = tmp8(19018);
     } else {
-      tmp8Result3 = tmp8(18998);
+      tmp8Result3 = tmp8(19019);
     }
     memo = tmp8Result3;
   }
@@ -161,7 +161,7 @@ function GuildFeedBanner(guild) {
   const obj10 = { style: tmp.textContainer, children: items11 };
   items11 = [, ];
   const obj11 = { lineClamp: 1, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: name };
-  items11[0] = closure_9(guild(5762).Text, obj11);
+  items11[0] = closure_9(guild(5761).Heading, obj11);
   let tmp18Result = null;
   if (null != guildBadgeSource) {
     const obj12 = { style: tmp.icon, source: guildBadgeSource, disableColor: true };
@@ -172,7 +172,7 @@ function GuildFeedBanner(guild) {
   let tmp18Result2 = null;
   if (null != description) {
     const obj13 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: description };
-    tmp18Result2 = tmp18(tmp2(5762).Text, obj13);
+    tmp18Result2 = tmp18(tmp2(5761).Text, obj13);
   }
   items10[2] = tmp18Result2;
   let tmp16Result4 = null != discoverableGuild && !hideMemberCount;
@@ -196,10 +196,10 @@ function GuildFeedBanner(guild) {
       };
       const PressableOpacity = tmp2(6865).PressableOpacity;
       const obj16 = { size: "custom", color: sharedValue(575).colors.BADGE_INVERTED_BACKGROUND, secondaryColor: sharedValue(575).colors.BADGE_INVERTED_TEXT, style: tmp.publicIcon };
-      const ExperimentalWebBadgeIcon = tmp2(9390).ExperimentalWebBadgeIcon;
+      const ExperimentalWebBadgeIcon = tmp2(9394).ExperimentalWebBadgeIcon;
       items12 = [closure_9(ExperimentalWebBadgeIcon, obj16), ];
       const obj17 = { variant: "body-xs/medium", color: "text-default", children: intl.string(guild(1113).t["B/vjCu"]) };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       intl = tmp2(1113).intl;
       items12[1] = closure_9(Text, obj17);
       tmp16Result = tmp16(PressableOpacity, obj15);
@@ -214,7 +214,7 @@ function GuildFeedBanner(guild) {
         const obj19 = { style: tmp.dotOnline };
         items14 = [closure_9(View, obj19), ];
         const obj20 = { variant: "body-xs/medium", color: "text-default", children: intl2.format(guild(1113).t.QCNv6P, obj21) };
-        const Text2 = tmp2(5762).Text;
+        const Text2 = tmp2(5761).Text;
         intl2 = tmp2(1113).intl;
         obj21 = { online: null, offline: null };
         ({ presenceCount: obj24.online, memberCount: obj24.offline } = discoverableGuild);

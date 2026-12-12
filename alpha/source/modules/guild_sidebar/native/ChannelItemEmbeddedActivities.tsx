@@ -1,16 +1,16 @@
-// Module ID: 18488
-// Function ID: 18489
+// Module ID: 18509
+// Function ID: 18510
 // Name: ChannelItemEmbeddedActivities
-// Dependencies: [19, 17, 21, 5242, 575, 7676, 5762, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7676, 5761, 2]
 // Exports: default
 
-// Module 18488 (ChannelItemEmbeddedActivities)
+// Module 18509 (ChannelItemEmbeddedActivities)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GameIcon from "GameIcon" /* 7676 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameIconDefault = GameIcon;
@@ -70,7 +70,7 @@ export default function ChannelItemEmbeddedActivities(muted) {
       items1[1] = obj6;
       const _HermesInternal = HermesInternal;
       obj7 = { style: tmp3.overflow, variant: "body-xs/semibold", children: "+" + diff };
-      Text = tmp11(5762).Text;
+      Text = tmp11(5761).Text;
       tmp16Result = tmp16(tmp15, obj5);
     }
     items[1] = tmp16Result;

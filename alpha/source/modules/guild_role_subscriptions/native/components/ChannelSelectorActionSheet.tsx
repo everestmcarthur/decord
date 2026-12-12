@@ -1,30 +1,30 @@
-// Module ID: 20908
-// Function ID: 20909
+// Module ID: 20931
+// Function ID: 20932
 // Name: ChannelSelectorActionSheet
-// Dependencies: [32, 19, 17, 5091, 7612, 5113, 5174, 5184, 1389, 1071, 21, 5242, 575, 5858, 17380, 5671, 6948, 6856, 1634, 504, 1113, 7652, 7651, 7420, 7626, 13817, 5809, 9195, 2125, 9198, 9203, 5762, 2]
+// Dependencies: [32, 19, 17, 5093, 7612, 5115, 5176, 5186, 1389, 1071, 21, 5244, 575, 5857, 17399, 5670, 6948, 6856, 1634, 504, 1113, 7652, 7651, 7420, 7626, 13823, 5808, 9199, 2125, 9202, 9207, 5761, 2]
 // Exports: default
 
-// Module 20908 (ChannelSelectorActionSheet)
+// Module 20931 (ChannelSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9198 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9203 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import useChannelName from "useChannelName" /* 5857 */;
+import useCreateChannelSubmit from "useCreateChannelSubmit" /* 9202 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9207 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildCategoryStore from "GuildCategoryStore" /* 7612 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_14;
@@ -40,8 +40,8 @@ function ChannelRow(channel) {
   channel = channel.channel;
   const onChannelSelected = channel.onChannelSelected;
   ({ selected, guild, start, end } = channel);
-  let str = onChannelSelected(5858)(channel);
-  let obj = channel(17380);
+  let str = onChannelSelected(5857)(channel);
+  let obj = channel(17399);
   const items = [onChannelSelected, channel];
   const channelIconComponentOrDefault = obj.getChannelIconComponentOrDefault(channel, guild);
   const callback = react.useCallback(() => {
@@ -199,18 +199,18 @@ export default function ChannelSelectorActionSheet(guildId) {
             }
           };
           ModalActionCreatorsDefault;
-          const tmp3 = asyncRequire(9195, dependencyMap.paths);
+          const tmp3 = asyncRequire(9199, dependencyMap.paths);
           pushLazy(tmp3, obj2, CreateChannelModalActionCreatorsDefault.CREATE_CHANNEL_MODAL_KEY);
         }
     };
     TableRow = tmp7(6856).TableRow;
-    obj9 = { IconComponent: tmp7(13817).PlusMediumIcon };
+    obj9 = { IconComponent: tmp7(13823).PlusMediumIcon };
     Icon = tmp7(6856).TableRow.Icon;
     intl3 = tmp7(1113).intl;
     tmp10Result = tmp10(tmp11, obj7);
   }
   obj10 = { style: tmp.emptyState, variant: "body-md/normal", color: "text-muted", children: intl4.string(tmp7(1113).t.V6nAfF) };
-  Text = tmp7(5762).Text;
+  Text = tmp7(5761).Text;
   intl4 = tmp7(1113).intl;
   return closure_13(BottomSheet, obj3);
 };

@@ -1,12 +1,12 @@
-// Module ID: 15891
-// Function ID: 15892
+// Module ID: 15900
+// Function ID: 15901
 // Name: ConjureCustomWidget
-// Dependencies: [5113, 504, 1453, 7736, 2]
+// Dependencies: [5115, 504, 1453, 7736, 2]
 // Exports: composeConjureCustomWidgetPrompt, useCanConjureCustomWidget
 
-// Module 15891 (ConjureCustomWidget)
+// Module 15900 (ConjureCustomWidget)
 import ConjureUtils from "ConjureUtils" /* 7736 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

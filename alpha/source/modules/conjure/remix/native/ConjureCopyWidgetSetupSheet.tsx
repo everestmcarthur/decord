@@ -1,20 +1,20 @@
-// Module ID: 10870
-// Function ID: 10871
+// Module ID: 10873
+// Function ID: 10874
 // Name: ConjureCopyWidgetSetupSheet
-// Dependencies: [19, 502, 8785, 21, 5813, 5671, 7655, 10833, 7708, 7651, 1113, 4381, 6701, 2]
+// Dependencies: [19, 502, 8789, 21, 5812, 5670, 7655, 10841, 7708, 7651, 1113, 4381, 6701, 2]
 // Exports: showConjureCopyWidgetSetupSheet
 
-// Module 10870 (ConjureCopyWidgetSetupSheet)
+// Module 10873 (ConjureCopyWidgetSetupSheet)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
 import reactDefault from "react" /* 7655 */;
 import ActionSheet2 from "ActionSheet" /* 7708 */;
-import Constants from "Constants" /* 8785 */;
-import useConjureCopyWidgetSetupDefault from "useConjureCopyWidgetSetup" /* 10833 */;
+import Constants from "Constants" /* 8789 */;
+import useConjureCopyWidgetSetupDefault from "useConjureCopyWidgetSetup" /* 10841 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

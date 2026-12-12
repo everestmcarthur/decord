@@ -1,14 +1,14 @@
-// Module ID: 17520
-// Function ID: 17521
+// Module ID: 17539
+// Function ID: 17540
 // Name: EmojiFaceVomitingIcon
-// Dependencies: [19, 21, 575, 5957, 17521, 2]
+// Dependencies: [19, 21, 575, 5956, 17540, 2]
 // Exports: EmojiFaceVomitingIcon
 
-// Module 17520 (EmojiFaceVomitingIcon)
+// Module 17539 (EmojiFaceVomitingIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17521 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
+import AssetRegistry from "AssetRegistry" /* 17540 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

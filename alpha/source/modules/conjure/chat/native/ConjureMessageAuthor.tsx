@@ -1,23 +1,23 @@
-// Module ID: 19272
-// Function ID: 19273
+// Module ID: 19293
+// Function ID: 19294
 // Name: ConjureMessageAuthor
-// Dependencies: [19, 17, 21, 5242, 575, 19262, 19273, 5762, 6865, 1113, 11913, 5297, 19274, 4381, 1188, 5958, 19277, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19283, 19294, 5761, 6865, 1113, 11918, 5299, 19295, 4381, 1188, 5957, 19298, 2]
 // Exports: ConjureAvatar, ConjureHeader, ConjureUserAvatar, ConjureUserHeader
 
-// Module 19272 (ConjureMessageAuthor)
+// Module 19293 (ConjureMessageAuthor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19262 */;
-import ConjureMessageTime from "ConjureMessageTime" /* 19273 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19274 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19277 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import FastImageDefault from "FastImage" /* 5957 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19283 */;
+import ConjureMessageTime from "ConjureMessageTime" /* 19294 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19295 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19298 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -55,7 +55,7 @@ class ConjureMessageHeader {
     let tmp5Result2 = null;
     if (null != describeMessageTimeResult) {
       const obj6 = { variant: "body-xs/medium", color: "text-muted", style: tmp.time, children: describeMessageTimeResult };
-      tmp5Result2 = tmp5(tmp2(5762).Text, obj6);
+      tmp5Result2 = tmp5(tmp2(5761).Text, obj6);
     }
     items[1] = tmp5Result2;
     return tmp7(tmp8, obj3);
@@ -78,9 +78,9 @@ export function ConjureUserHeader(arg0) {
   let userId;
   let messageAuthorUser;
   ({ userId, at } = arg0);
-  let obj = messageAuthorUser(11913);
+  let obj = messageAuthorUser(11918);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
-  const obj2 = messageAuthorUser(5297);
+  const obj2 = messageAuthorUser(5299);
   const name = obj2.useName(messageAuthorUser);
   [][0] = messageAuthorUser;
   let tmp4 = null;
@@ -112,7 +112,7 @@ export function ConjureUserAvatar(size) {
     NORMAL = messageAuthorUser(1188).AvatarSizes.NORMAL;
   }
   messageAuthorUser = undefined;
-  let obj = messageAuthorUser(11913);
+  let obj = messageAuthorUser(11918);
   messageAuthorUser = obj.useMessageAuthorUser(userId);
   const items = [messageAuthorUser];
   const callback = react.useCallback(() => {

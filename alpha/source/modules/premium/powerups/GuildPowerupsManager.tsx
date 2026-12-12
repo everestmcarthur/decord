@@ -1,19 +1,19 @@
-// Module ID: 20355
-// Function ID: 20356
+// Module ID: 20380
+// Function ID: 20381
 // Name: GuildPowerupsManager
-// Dependencies: [5113, 5174, 5274, 8519, 7619, 5116, 7771, 13519, 18418, 5653, 13498, 8512, 2]
+// Dependencies: [5115, 5176, 5276, 8523, 7619, 5118, 7771, 13525, 18439, 5652, 13504, 8516, 2]
 
-// Module 20355 (GuildPowerupsManager)
-import FavoritesUtils from "FavoritesUtils" /* 5116 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
-import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8512 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13498 */;
-import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13519 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18418 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8519 */;
+// Module 20380 (GuildPowerupsManager)
+import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5652 */;
+import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8516 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13504 */;
+import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13525 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18439 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8523 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
@@ -48,7 +48,7 @@ class GuildPowerupsManager extends AutomaticLifecycleManager {
           if (!tmp7Result.getHasAllocateBoostPermission(PermissionStore, guild)) {
             const tmp7Result5 = useIsCurrentUserEligibleForPowerupUpsells;
             let isCurrentUserEligibleForPowerupUpsells = tmp7Result5.getIsCurrentUserEligibleForPowerupUpsells();
-            let isMobile = tmp7(5653).isMobile;
+            let isMobile = tmp7(5652).isMobile;
             if (isMobile) {
               const tmp7Result6 = useIsCurrentUserEligibleForPowerupUpsells;
               isMobile = tmp7Result6.getIsCurrentUserEligibleForPowerupUpsells();

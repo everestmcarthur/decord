@@ -1,19 +1,19 @@
-// Module ID: 19357
-// Function ID: 19358
+// Module ID: 19378
+// Function ID: 19379
 // Name: ConjureNativeCollapsibleSection
-// Dependencies: [32, 19, 17, 21, 575, 5779, 5242, 5762, 1659, 5773, 1712, 7719, 9163, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5778, 5244, 5761, 1659, 5772, 1712, 7719, 9167, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 19357 (ConjureNativeCollapsibleSection)
+// Module 19378 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import springPresets from "springPresets" /* 5779 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import spring_spring from "spring/spring" /* 5772 */;
+import springPresets from "springPresets" /* 5778 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, tmp6, tmp7;
@@ -64,7 +64,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   let tmp26;
   let tmp27;
   let tmp28;
-  const f119084 = () => onToggleExpanded;
+  const f119302 = () => onToggleExpanded;
   let flag = showHeader.showHeader;
   ({ title, meta } = showHeader);
   if (flag === undefined) {
@@ -113,8 +113,8 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       closure_5(false);
     }
   }, []);
-  const first1 = sharedValue1(react.useState(f119084), 2)[0];
-  const tmp12 = sharedValue1(react.useState(f119084), 2);
+  const first1 = sharedValue1(react.useState(f119302), 2)[0];
+  const tmp12 = sharedValue1(react.useState(f119302), 2);
   if (first1 !== onToggleExpanded) {
     tmp14(() => onToggleExpanded);
     tmp10(false);

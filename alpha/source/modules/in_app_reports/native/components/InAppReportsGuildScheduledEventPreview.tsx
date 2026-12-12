@@ -1,17 +1,17 @@
-// Module ID: 15100
-// Function ID: 15101
+// Module ID: 15108
+// Function ID: 15109
 // Name: InAppReportsGuildScheduledEventPreview
-// Dependencies: [19, 17, 5113, 21, 5242, 575, 504, 5239, 5762, 1113, 6707, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 504, 5241, 5761, 1113, 6707, 2]
 // Exports: default
 
-// Module 15100 (InAppReportsGuildScheduledEventPreview)
+// Module 15108 (InAppReportsGuildScheduledEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6707 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,10 +43,10 @@ export default function GuildScheduledEventPreview(event) {
     return null;
   } else {
     const obj2 = { style: tmp.container, children: items1 };
-    const tmp2Result = event(5239);
+    const tmp2Result = event(5241);
     const obj3 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: intl.string(event(1113).t.SDTOL7) };
     const hexWithOpacityResult = tmp2Result.hexWithOpacity(tmp.borderColor.color, 0.08);
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5761).Text;
     intl = tmp2(1113).intl;
     items1 = [closure_5(Text, obj3), ];
     const obj4 = { style: items2, children: items4 };
@@ -58,10 +58,10 @@ export default function GuildScheduledEventPreview(event) {
     const tmp10 = GuildIconDefault;
     items3 = [closure_5(tmp10, obj7), ];
     const obj8 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
-    items3[1] = closure_5(event(5762).Text, obj8);
+    items3[1] = closure_5(event(5761).Text, obj8);
     items4 = [closure_6(View, obj6), ];
     const obj9 = { style: tmp.eventName, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: event.name };
-    items4[1] = closure_5(event(5762).Text, obj9);
+    items4[1] = closure_5(event(5761).Text, obj9);
     items1[1] = closure_6(View, obj4);
     return closure_6(View, obj2);
   }

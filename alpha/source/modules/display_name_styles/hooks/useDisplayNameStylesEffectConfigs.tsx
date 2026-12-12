@@ -1,15 +1,15 @@
-// Module ID: 10465
-// Function ID: 10466
+// Module ID: 10472
+// Function ID: 10473
 // Name: useDisplayNameStylesEffectConfigs
-// Dependencies: [19, 1400, 3375, 10466, 1113, 1399, 2]
+// Dependencies: [19, 1400, 3375, 10473, 1113, 1399, 2]
 // Exports: useDisplayNameStylesEffectConfig
 
-// Module 10465 (useDisplayNameStylesEffectConfigs)
+// Module 10472 (useDisplayNameStylesEffectConfigs)
 import intl2 from "intl" /* 1113 */;
 import DisplayNameFont from "DisplayNameFont" /* 1399 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
 import _modDef3375 from "module_3375" /* 3375 */;
-import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10466 */;
+import useDisplayNameStylesEffectDefaultColorsDefault from "useDisplayNameStylesEffectDefaultColors" /* 10473 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

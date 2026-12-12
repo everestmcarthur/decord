@@ -1,30 +1,30 @@
-// Module ID: 13927
-// Function ID: 13928
+// Module ID: 13933
+// Function ID: 13934
 // Name: SocialLayerStorefrontPoductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5243, 6628, 7753, 1071, 21, 5242, 575, 1659, 5773, 5788, 5673, 1500, 504, 9959, 7750, 5762, 5776, 1113, 5958, 5789, 7624, 6891, 6940, 8863, 7672, 7669, 11847, 7693, 1258, 5771, 10547, 4251, 9509, 5297, 2]
+// Dependencies: [32, 717, 19, 17, 5245, 6628, 7753, 1071, 21, 5244, 575, 1659, 5772, 5787, 5672, 1500, 504, 9965, 7750, 5761, 5775, 1113, 5957, 5788, 7624, 6891, 6940, 8867, 7672, 7669, 11852, 7693, 1258, 5770, 10554, 4251, 9513, 5299, 2]
 // Exports: SocialLayerStorefrontProductGiftPurchaseSuccessModal, SocialLayerStorefrontProductSelfPurchaseSuccessModal
 
-// Module 13927 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 13933 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef4251 from "module_4251" /* 4251 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import HapticUtils from "HapticUtils" /* 5672 */;
 import XSmallIcon from "XSmallIcon" /* 6940 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7750 */;
 import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7753 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10547 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10554 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import SKUStore from "SKUStore" /* 6628 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

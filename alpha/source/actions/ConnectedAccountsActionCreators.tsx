@@ -1,14 +1,14 @@
 // Module ID: 7689
 // Function ID: 7690
 // Name: ConnectedAccountsActionCreators
-// Dependencies: [5, 7475, 1071, 3, 1287, 7606, 1258, 7690, 7607, 5914, 1266, 572, 2]
+// Dependencies: [5, 7475, 1071, 3, 1287, 7606, 1258, 7690, 7607, 5913, 1266, 572, 2]
 
 // Module 7689 (ConnectedAccountsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5913 */;
 import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7606 */;
 import postConnectionCallback from "postConnectionCallback" /* 7607 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -216,7 +216,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -324,7 +324,7 @@ let obj = {
       } else {
         logger.error("Two-way link: missing authorize location");
       }
-      await "IconComponent";
+      await "JSON";
       return arg1;
     })();
   },

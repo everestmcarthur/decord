@@ -1,19 +1,19 @@
-// Module ID: 18679
-// Function ID: 18680
+// Module ID: 18700
+// Function ID: 18701
 // Name: GuildsBarPendingGuild
-// Dependencies: [19, 5275, 5109, 5274, 6097, 21, 5242, 575, 18630, 5753, 504, 6707, 18661, 18633, 5277, 6640, 18580, 18668, 18622, 1659, 18650, 5958, 2]
+// Dependencies: [19, 5277, 5111, 5276, 6096, 21, 5244, 575, 18651, 5752, 504, 6707, 18682, 18654, 5279, 6640, 18601, 18689, 18643, 1659, 18671, 5957, 2]
 
-// Module 18679 (GuildsBarPendingGuild)
+// Module 18700 (GuildsBarPendingGuild)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIcon from "GuildIcon" /* 6707 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18622 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18643 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import createStyles from "createStyles" /* 5242 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import SortedGuildStore from "SortedGuildStore" /* 6096 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -153,7 +153,7 @@ const memoResult = react.memo(function GuildsBarPendingGuild(guildId) {
     const tmp5Result2 = token(stateFromStores[11]);
     tmp19Result = tmp19(tmp5Result2, obj9);
   }
-  return <tmp5Result id={guildId} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} cutouts={cutouts} selected={stateFromStores} sharedId={sharedValue} circle={!stateFromStores} overState="format" unread={null} label={str} config={memo} styles={guildsBarAnimatedWrapperStyles} externalChildren={badge} expandedChildren={null}>{tmp19Result}</tmp5Result>;
+  return <tmp5Result id={guildId} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} cutouts={cutouts} selected={stateFromStores} sharedId={sharedValue} circle={!stateFromStores} overState="formatToPlainString" unread={null} label={str} config={memo} styles={guildsBarAnimatedWrapperStyles} externalChildren={badge} expandedChildren={null}>{tmp19Result}</tmp5Result>;
 });
 size = size_mod;
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarPendingGuild.tsx");

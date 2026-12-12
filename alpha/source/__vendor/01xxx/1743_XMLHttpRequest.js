@@ -457,7 +457,7 @@ let items = [
                   upload.__dispatch("loadstart", obj9);
                 }
               }
-              obj2 = { data: "t", contentType: "format" };
+              obj2 = { data: "isArray", contentType: "backgroundColor" };
             } else {
               self.__dispatch("loadstart");
               const _setTimeout = setTimeout;

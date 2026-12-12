@@ -1,7 +1,7 @@
 // Module ID: 6741
 // Function ID: 6742
 // Name: getSoundmojiASTFromString
-// Dependencies: [5450, 6168, 1071, 6742, 6743, 6745, 6748, 1416, 2]
+// Dependencies: [5448, 6167, 1071, 6742, 6743, 6745, 6748, 1416, 2]
 // Exports: default, getSoundmojiFromMessage
 
 // Module 6741 (getSoundmojiASTFromString)
@@ -10,8 +10,8 @@ import AvatarUtils from "AvatarUtils" /* 1416 */;
 import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6742 */;
 import isSoundValidDefault from "isSoundValid" /* 6743 */;
 import getSoundStringDefault from "getSoundString" /* 6748 */;
-import SoundboardStore from "SoundboardStore" /* 5450 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import SoundboardStore from "SoundboardStore" /* 5448 */;
+import MessageStore from "MessageStore" /* 6167 */;
 import size from "module_2" /* 2 */;
 
 const MessageStates = Constants.MessageStates;

@@ -1,14 +1,14 @@
-// Module ID: 16661
-// Function ID: 16662
+// Module ID: 16671
+// Function ID: 16672
 // Name: GridVerticalIcon
-// Dependencies: [19, 21, 575, 5957, 16662, 2]
+// Dependencies: [19, 21, 575, 5956, 16672, 2]
 // Exports: GridVerticalIcon
 
-// Module 16661 (GridVerticalIcon)
+// Module 16671 (GridVerticalIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 16662 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
+import AssetRegistry from "AssetRegistry" /* 16672 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

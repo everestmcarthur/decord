@@ -1,17 +1,17 @@
-// Module ID: 20816
-// Function ID: 20817
+// Module ID: 20839
+// Function ID: 20840
 // Name: EligibilityActionSheet
-// Dependencies: [19, 1071, 21, 5242, 5671, 9246, 8268, 20817, 7652, 5762, 1113, 20821, 2]
+// Dependencies: [19, 1071, 21, 5244, 5670, 9250, 8272, 20840, 7652, 5761, 1113, 20844, 2]
 // Exports: default
 
-// Module 20816 (EligibilityActionSheet)
+// Module 20839 (EligibilityActionSheet)
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 20817 */;
-import EligibilityChecklistDefault from "EligibilityChecklist" /* 20821 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import useCreatorMonetizationEligibilityItemsDefault from "useCreatorMonetizationEligibilityItems" /* 20840 */;
+import EligibilityChecklistDefault from "EligibilityChecklist" /* 20844 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -56,7 +56,7 @@ export default function EligibilityActionSheet(onRequireModeratorMFAClick) {
   const tmp3 = useCreatorMonetizationEligibilityItemsDefault(eligibility, memo);
   const BottomSheet = onRequireModeratorMFAClick(7652).BottomSheet;
   let obj2 = { style: tmp.title, variant: "heading-lg/semibold", color: "mobile-text-heading-primary", children: intl.string(onRequireModeratorMFAClick(1113).t["3s47iN"]) };
-  const Heading = onRequireModeratorMFAClick(5762).Heading;
+  const Heading = onRequireModeratorMFAClick(5761).Heading;
   intl = onRequireModeratorMFAClick(1113).intl;
   items1 = [closure_5(Heading, obj2), ];
   let obj3 = { style: tmp.container, items: tmp3 };

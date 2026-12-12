@@ -1,11 +1,11 @@
 // Module ID: 7771
 // Function ID: 7772
 // Name: GameServerExperiment
-// Dependencies: [5658, 2]
+// Dependencies: [5657, 2]
 // Exports: getGameServerEnabled, useGameServerEnabled
 
 // Module 7771 (GameServerExperiment)
-import createExperiment from "module_5658" /* 5658 */;
+import createExperiment from "module_5657" /* 5657 */;
 import size from "module_2" /* 2 */;
 
 let items;

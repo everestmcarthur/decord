@@ -1,16 +1,16 @@
-// Module ID: 12380
-// Function ID: 12381
+// Module ID: 12385
+// Function ID: 12386
 // Name: prefetchGameOrganizationAccountLinkState
-// Dependencies: [5, 2171, 7608, 11566, 11567, 7667, 7671, 7674, 2]
+// Dependencies: [5, 2171, 7608, 11571, 11572, 7667, 7671, 7674, 2]
 // Exports: default
 
-// Module 12380 (prefetchGameOrganizationAccountLinkState)
+// Module 12385 (prefetchGameOrganizationAccountLinkState)
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7608 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11567 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11566 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11571 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, invite;
@@ -30,7 +30,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -71,7 +71,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         } else if (1 === c5) {
           c4 = 0;
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -99,7 +99,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
           }
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         if (0 === c4) {
           c6 = 3;

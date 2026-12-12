@@ -1,20 +1,20 @@
-// Module ID: 20740
-// Function ID: 20741
+// Module ID: 20763
+// Function ID: 20764
 // Name: SelectConnectionActionSheet
-// Dependencies: [32, 19, 17, 21, 11949, 6856, 1188, 6050, 7651, 1113, 9780, 1416, 5249, 5671, 9281, 7708, 9282, 6995, 7624, 6947, 2]
+// Dependencies: [32, 19, 17, 21, 11954, 6856, 1188, 6049, 7651, 1113, 9785, 1416, 5251, 5670, 9285, 7708, 9286, 6995, 7624, 6947, 2]
 // Exports: default
 
-// Module 20740 (SelectConnectionActionSheet)
+// Module 20763 (SelectConnectionActionSheet)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useThemeDefault from "useTheme" /* 6050 */;
+import shared from "shared" /* 5251 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import useThemeDefault from "useTheme" /* 6049 */;
 import TableRow2 from "TableRow" /* 6856 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
-import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11949 */;
+import useGetOrFetchApplicationBatched from "useGetOrFetchApplicationBatched" /* 11954 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,9 +30,9 @@ const TableRowGroup = tmp3(6947);
 const BottomSheetModal = tmp3(6995);
 const common_SafeAreaView = tmp3(7624);
 const ActionSheet2 = tmp3(7708);
-const SegmentedControlState = tmp3(9281);
-const SegmentedControl = tmp3(9282);
-const ConnectionsHooks = tmp3(9780);
+const SegmentedControlState = tmp3(9285);
+const SegmentedControl = tmp3(9286);
+const ConnectionsHooks = tmp3(9785);
 function IdentityApplicationRow(arg0) {
   let applicationId;
   let description;

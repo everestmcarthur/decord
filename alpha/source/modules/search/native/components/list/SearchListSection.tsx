@@ -1,15 +1,15 @@
-// Module ID: 19589
-// Function ID: 19590
+// Module ID: 19607
+// Function ID: 19608
 // Name: SearchListSection
-// Dependencies: [19, 17, 9106, 21, 5242, 5762, 7719, 12938, 6865, 2]
+// Dependencies: [19, 17, 9110, 21, 5244, 5761, 7719, 12943, 6865, 2]
 
-// Module 19589 (SearchListSection)
+// Module 19607 (SearchListSection)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import SearchConstants from "SearchConstants" /* 9106 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import SearchConstants from "SearchConstants" /* 9110 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -40,7 +40,7 @@ const memoResult = react.memo(function SearchListSection(trailing) {
     if (true === collapsed) {
       ChevronSmallDownIcon = tmp3(7719).ChevronSmallRightIcon;
     } else {
-      ChevronSmallDownIcon = tmp3(12938).ChevronSmallDownIcon;
+      ChevronSmallDownIcon = tmp3(12943).ChevronSmallDownIcon;
     }
     const obj = { accessibilityRole: "button", accessibilityLabel: title, accessibilityState: obj3, activeOpacity: 0.4, onPress: onToggle, style: tmp.section, children: items1 };
     items1 = [tmp5, ];

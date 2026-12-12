@@ -1,28 +1,28 @@
-// Module ID: 8900
-// Function ID: 8901
+// Module ID: 8904
+// Function ID: 8905
 // Name: UserProfileAnalyticsUtils
-// Dependencies: [8901, 7608, 8632, 5822, 5154, 5623, 5184, 1389, 7847, 8785, 1071, 1082, 1416, 5624, 8804, 1258, 5621, 8907, 2]
+// Dependencies: [8905, 7608, 8636, 5821, 5156, 5622, 5186, 1389, 7851, 8789, 1071, 1082, 1416, 5623, 8808, 1258, 5620, 8911, 2]
 // Exports: getActivityType, getTrackUserRelationshipProperties, getUserStatus, maybeTrackUserProfileUiViewed, trackDmProfileToggled, trackUserProfileActivityAction, trackUserProfileActivityJoined, trackUserProfileBadgeAction, trackUserProfileEditAction, trackUserProfileEditSaved, trackUserProfileWishlistAction
 
-// Module 8900 (UserProfileAnalyticsUtils)
+// Module 8904 (UserProfileAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5620 */;
+import ActivityTypes from "ActivityTypes" /* 5623 */;
 import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7608 */;
-import Constants3 from "Constants" /* 8785 */;
-import useDisplayProfile from "useDisplayProfile" /* 8804 */;
-import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8907 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8901 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8632 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import GuildMemberStore from "GuildMemberStore" /* 5154 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import Constants3 from "Constants" /* 8789 */;
+import useDisplayProfile from "useDisplayProfile" /* 8808 */;
+import UserProfilePerformanceAnalyticsExperiment from "UserProfilePerformanceAnalyticsExperiment" /* 8911 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8905 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8636 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5821 */;
+import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import PresenceStore from "PresenceStore" /* 5622 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7847 */;
+import UserProfileStore from "UserProfileStore" /* 7851 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;
@@ -492,8 +492,8 @@ export function trackUserProfileActivityJoined(userId) {
       if ("VOICE" !== activityType) {
         const _Object = Object;
         const _Object2 = Object;
-        const keys = Object.keys(tmp3(5624).ActivityTypes);
-        const values = Object.values(tmp3(5624).ActivityTypes);
+        const keys = Object.keys(tmp3(5623).ActivityTypes);
+        const values = Object.values(tmp3(5623).ActivityTypes);
         str2 = keys[values.indexOf(values, activityType)];
       }
       tmp11 = str2;
@@ -560,7 +560,7 @@ export function trackUserProfileActivityAction(userId) {
   }
   const merged3 = Object.assign(obj4);
   if (null != stream) {
-    type = tmp3(5624).ActivityTypes.STREAMING;
+    type = tmp3(5623).ActivityTypes.STREAMING;
   } else if (activity != null) {
     type = activity.type;
   }
@@ -570,8 +570,8 @@ export function trackUserProfileActivityAction(userId) {
     if ("VOICE" !== type) {
       const _Object = Object;
       const _Object2 = Object;
-      const keys = Object.keys(tmp3(5624).ActivityTypes);
-      const values = Object.values(tmp3(5624).ActivityTypes);
+      const keys = Object.keys(tmp3(5623).ActivityTypes);
+      const values = Object.values(tmp3(5623).ActivityTypes);
       str = keys[values.indexOf(values, type)];
     }
     tmp11 = str;

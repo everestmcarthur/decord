@@ -1,13 +1,13 @@
-// Module ID: 5800
-// Function ID: 5801
+// Module ID: 5799
+// Function ID: 5800
 // Name: useScaledTextLineHeight
-// Dependencies: [5801, 5762, 5783, 2]
+// Dependencies: [5800, 5761, 5782, 2]
 // Exports: scaleLineHeight, scaleTextLineHeight, useScaledTextLineHeight
 
-// Module 5800 (useScaledTextLineHeight)
-import Text_Text from "Text/Text" /* 5762 */;
-import useFontScale from "useFontScale" /* 5783 */;
-import react_nativeDefault from "react-native" /* 5801 */;
+// Module 5799 (useScaledTextLineHeight)
+import Text_Text from "Text/Text" /* 5761 */;
+import useFontScale from "useFontScale" /* 5782 */;
+import react_nativeDefault from "react-native" /* 5800 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

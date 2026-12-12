@@ -1,33 +1,33 @@
-// Module ID: 20594
-// Function ID: 20595
+// Module ID: 20617
+// Function ID: 20618
 // Name: AuditLog
-// Dependencies: [19, 17, 1193, 1408, 5184, 1389, 1071, 21, 5242, 575, 1418, 1416, 7477, 5249, 7672, 5762, 1381, 5302, 20582, 5297, 1188, 1113, 5105, 5858, 5849, 2175, 1257, 1089, 11463, 7632, 6858, 20586, 6865, 5671, 5813, 16545, 504, 2]
+// Dependencies: [19, 17, 1193, 1408, 5186, 1389, 1071, 21, 5244, 575, 1418, 1416, 7477, 5251, 7672, 5761, 1381, 5304, 20607, 5299, 1188, 1113, 5107, 5857, 5848, 2175, 1257, 1089, 11466, 7632, 6858, 20611, 6865, 5670, 5812, 16555, 504, 2]
 
-// Module 20594 (AuditLog)
+// Module 20617 (AuditLog)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
-import UserUtilsDefault from "UserUtils" /* 5297 */;
-import native2 from "native" /* 5302 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
+import UserUtilsDefault from "UserUtils" /* 5299 */;
+import native2 from "native" /* 5304 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import PlatformsDefault from "Platforms" /* 7477 */;
 import EmojiDefault from "Emoji" /* 7632 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7672 */;
-import AppliedForumTag from "AppliedForumTag" /* 11463 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20582 */;
+import AppliedForumTag from "AppliedForumTag" /* 11466 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20607 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserRecord from "UserRecord" /* 1408 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import get_initialized from "get initialized" /* 504 */;
 import size_mod from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ let size;
 let size1;
 let tmp;
 let unpackModuleId;
-const showUserProfileActionSheetDefault = tmp(5813);
+const showUserProfileActionSheetDefault = tmp(5812);
 function ApplicationHook(applicationId) {
   applicationId = applicationId.applicationId;
   const obj = useGetOrFetchApplications;
@@ -199,7 +199,7 @@ class AuditLog extends PureComponent {
                 const tmp15 = require;
                 if (obj6.isGuildRecord(target)) {
                   const obj5 = { variant: "body-md/medium", color: "text-default", children: target.name };
-                  tmp8Result = gesture(tmp15(5762).Text, obj5, `target${tmp5.id}`);
+                  tmp8Result = gesture(tmp15(5761).Text, obj5, `target${tmp5.id}`);
                 }
               }
             }
@@ -681,7 +681,7 @@ class AuditLog extends PureComponent {
     const obj5 = { style: tmp.rowContainer, children: null };
     const items2 = [, , , ];
     const obj6 = { action: log.action };
-    items2[0] = closure_14(user(20586), obj6);
+    items2[0] = closure_14(user(20611), obj6);
     const obj7 = {
       accessibilityRole: "button",
       accessibilityLabel: intl.string(tmp10(1113).t.iXAna6),
@@ -714,7 +714,7 @@ class AuditLog extends PureComponent {
               const value = tmp18Result.get(log.options.integration_type);
               if (null != value) {
                 const icon = value.icon;
-                const tmp9Result = tmp9(5249);
+                const tmp9Result = tmp9(5251);
                 const tmp25 = tmp9Result.isThemeDark(theme) ? icon.darkPNG : icon.lightPNG;
                 const tmp9Result5 = tmp9(1416);
                 source = tmp9Result5.makeSource(tmp25);
@@ -740,7 +740,7 @@ class AuditLog extends PureComponent {
           items2[2] = closure_15(PressableOpacity2, obj9);
           let tmp17Result = null;
           if (checkChangesToRenderResult) {
-            const obj11 = { style: items4, size: tmp10(1188).Icon.Sizes.CUSTOM, source: user(16545) };
+            const obj11 = { style: items4, size: tmp10(1188).Icon.Sizes.CUSTOM, source: user(16555) };
             items4 = [tmp.arrow, rotate90];
             const Icon = tmp10(1188).Icon;
             tmp17Result = tmp17(Icon, obj11);

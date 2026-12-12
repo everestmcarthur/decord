@@ -1,7 +1,7 @@
 // Module ID: 7362
 // Function ID: 7363
 // Name: UserSettingsConfirmPassword
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5242, 575, 7363, 504, 7364, 5915, 1244, 1113, 7366, 5762, 6969, 7321, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5244, 575, 7363, 504, 7364, 5914, 1244, 1113, 7366, 5761, 6969, 7321, 5775, 2]
 // Exports: UserSettingsConfirmPasswordWrapped
 
 // Module 7362 (UserSettingsConfirmPassword)
@@ -18,7 +18,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,8 +32,8 @@ let obj3;
 let tmp3;
 let unpackModuleId;
 const intl5 = tmp3(1113);
-const Text_Text = tmp3(5762);
-const components_Button_Button = tmp3(5776);
+const Text_Text = tmp3(5761);
+const components_Button_Button = tmp3(5775);
 const TextInput_TextInput = tmp3(6969);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
@@ -95,7 +95,7 @@ class UserSettingsConfirmPasswordInner {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c3;
@@ -196,7 +196,7 @@ class UserSettingsConfirmPasswordInner {
               closure_129_4(false);
             }
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } catch (tmp75) {
             closure_2 = tmp75;
             if (0 === c3) {

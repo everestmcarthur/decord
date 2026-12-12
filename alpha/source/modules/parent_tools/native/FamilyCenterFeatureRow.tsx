@@ -1,28 +1,28 @@
-// Module ID: 16929
-// Function ID: 16930
+// Module ID: 16939
+// Function ID: 16940
 // Name: FamilyCenterFeatureRow
-// Dependencies: [19, 17, 21, 5242, 575, 12595, 1113, 2881, 16930, 16931, 13359, 6985, 10749, 16926, 5761, 5762, 6947, 6856, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 12600, 1113, 2881, 16940, 16941, 13365, 6985, 10756, 16936, 5760, 5761, 6947, 6856, 2]
 // Exports: default
 
-// Module 16929 (FamilyCenterFeatureRow)
+// Module 16939 (FamilyCenterFeatureRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Stack_Stack from "Stack/Stack" /* 5760 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import TableRow2 from "TableRow" /* 6856 */;
 import TableRowGroup2 from "TableRowGroup" /* 6947 */;
 import EyeIcon from "EyeIcon" /* 6985 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10749 */;
-import useAgeSpecificText4 from "useAgeSpecificText" /* 12595 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13359 */;
-import QrCodeIcon from "QrCodeIcon" /* 16926 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 16930 */;
-import ChatCheckIcon from "ChatCheckIcon" /* 16931 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10756 */;
+import useAgeSpecificText4 from "useAgeSpecificText" /* 12600 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13365 */;
+import QrCodeIcon from "QrCodeIcon" /* 16936 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 16940 */;
+import ChatCheckIcon from "ChatCheckIcon" /* 16941 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let header;

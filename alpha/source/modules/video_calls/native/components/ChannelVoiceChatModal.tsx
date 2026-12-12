@@ -1,17 +1,17 @@
-// Module ID: 10898
-// Function ID: 10899
+// Module ID: 10901
+// Function ID: 10902
 // Name: ChannelVoiceChatModal
-// Dependencies: [19, 21, 5413, 5302, 10899, 5858, 5805, 10685, 6821, 13845, 2]
+// Dependencies: [19, 21, 5411, 5304, 10902, 5857, 5804, 10692, 6821, 13851, 2]
 // Exports: default
 
-// Module 10898 (ChannelVoiceChatModal)
+// Module 10901 (ChannelVoiceChatModal)
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5302 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5413 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10685 */;
-import reactDefault from "react" /* 13845 */;
+import native from "native" /* 5304 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5804 */;
+import useChannelNameDefault from "useChannelName" /* 5857 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10692 */;
+import reactDefault from "react" /* 13851 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

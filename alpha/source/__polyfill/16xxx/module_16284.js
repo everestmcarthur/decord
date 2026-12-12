@@ -1,55 +1,26 @@
 // Module ID: 16284
 // Function ID: 16285
-// Dependencies: [16243, 16285, 16289]
+// Dependencies: [16273, 16248]
 
 // Module 16284
-import _mod16243 from "module_16243" /* 16243 */;
-import _mod16285 from "module_16285" /* 16285 */;
+import _mod16248 from "module_16248" /* 16248 */;
+import module_16273 from "module_16273" /* 16273 */;
 
-let tmp;
-const _mod16289 = tmp(16289);
-const f111631 = (arg0, arg1, arg2) => {
-  const tmp3 = _mod16243(arg0);
-  const tmp4 = _mod16285(tmp3);
-  if (0 === tmp4) {
-    return !c0 && -1;
+let _moduleResult = module_16273(_mod16248.document);
+if (_moduleResult) {
+  const _module1 = module_16273;
+  _moduleResult = _module1(_mod16248.document.createElement);
+}
+let c2 = _moduleResult;
+
+export default (arg0) => {
+  let element;
+  const tmp = c2;
+  if (tmp) {
+    const _document = _mod16248.document;
+    element = _document.createElement(arg0);
   } else {
-    let sum = _mod16289(arg2, tmp4);
-    const tmp16 = c0;
-    if (tmp16) {
-      if (arg1 != arg1) {
-        if (tmp4 > sum) {
-          while (tmp3[+sum] == tmp3[+sum]) {
-            sum = tmp7 + 1;
-          }
-          return true;
-        }
-      }
-      return !c0 && -1;
-    }
-    let sum1 = sum;
-    if (tmp4 > sum) {
-      let num;
-      while (true) {
-        num = c0;
-        if (c0) {
-          if (tmp3[sum1] === arg1) {
-            break;
-          }
-        }
-        sum1 = sum1 + 1;
-      }
-      if (!num) {
-        num = sum1;
-      }
-      if (!num) {
-        num = 0;
-      }
-      return num;
-    }
+    element = {};
   }
+  return element;
 };
-let c0 = false;
-const obj = { includes: f111631, indexOf: f111631 };
-
-export default obj;

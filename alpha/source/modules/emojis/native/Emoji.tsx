@@ -1,16 +1,16 @@
 // Module ID: 7632
 // Function ID: 7633
 // Name: Emoji
-// Dependencies: [19, 17, 1193, 21, 1381, 5192, 1188, 5958, 5249, 7633, 7634, 2]
+// Dependencies: [19, 17, 1193, 21, 1381, 5194, 1188, 5957, 5251, 7633, 7634, 2]
 // Exports: default
 
 // Module 7632 (Emoji)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5192 */;
-import shared from "shared" /* 5249 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
+import shared from "shared" /* 5251 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import size from "module_2" /* 2 */;

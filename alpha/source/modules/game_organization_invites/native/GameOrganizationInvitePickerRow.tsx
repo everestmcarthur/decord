@@ -1,13 +1,13 @@
-// Module ID: 12192
-// Function ID: 12193
+// Module ID: 12197
+// Function ID: 12198
 // Name: GameOrganizationInvitePickerRow
-// Dependencies: [19, 10783, 5873, 21, 12193, 5753, 575, 6856, 12194, 5761, 6813, 5762, 1113, 2685, 10785, 2]
+// Dependencies: [19, 10790, 5872, 21, 12198, 5752, 575, 6856, 12199, 5760, 6813, 5761, 1113, 2685, 10792, 2]
 
-// Module 12192 (GameOrganizationInvitePickerRow)
-import useToken from "useToken" /* 5753 */;
-import Constants from "Constants" /* 5873 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10783 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12193 */;
+// Module 12197 (GameOrganizationInvitePickerRow)
+import useToken from "useToken" /* 5752 */;
+import Constants from "Constants" /* 5872 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10790 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12198 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -19,8 +19,8 @@ let metroRequire;
 let tmp;
 const nativeDefault = tmp(575);
 const _modDef2685 = tmp(2685);
-const InviteButtonDefault = tmp(10785);
-const GameOrganizationIconDefault = tmp(12194);
+const InviteButtonDefault = tmp(10792);
+const GameOrganizationIconDefault = tmp(12199);
 let closure_4 = InstantInviteSendStateStore.useInstantInviteSendStates;
 const InviteSendStates = Constants.InviteSendStates;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -70,12 +70,12 @@ const memoResult = react.memo(function GameOrganizationInvitePickerRow(organizat
   if (null != memberCount) {
     if (null != maxMembers) {
       const obj4 = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: items1 };
-      const Stack = tmp4(5761).Stack;
+      const Stack = tmp4(5760).Stack;
       const obj5 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
       const GroupIcon = tmp4(6813).GroupIcon;
       items1 = [metroRequire(GroupIcon, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2685.VuENGl, obj7) };
-      const Text = tmp4(5762).Text;
+      const Text = tmp4(5761).Text;
       intl = tmp4(1113).intl;
       obj7 = { count: memberCount, max: maxMembers };
       items1[1] = metroRequire(Text, obj6);

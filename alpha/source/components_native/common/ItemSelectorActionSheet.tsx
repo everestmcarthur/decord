@@ -1,10 +1,10 @@
-// Module ID: 9173
-// Function ID: 9174
+// Module ID: 9177
+// Function ID: 9178
 // Name: ItemSelectorActionSheet
-// Dependencies: [19, 21, 5753, 575, 1634, 7652, 7651, 7709, 6995, 6945, 6948, 2]
+// Dependencies: [19, 21, 5752, 575, 1634, 7652, 7651, 7709, 6995, 6945, 6948, 2]
 // Exports: default
 
-// Module 9173 (ItemSelectorActionSheet)
+// Module 9177 (ItemSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import react from "react" /* 19 */;
@@ -31,7 +31,7 @@ export default function ItemSelectorActionSheet(arg0) {
   ({ title, items } = arg0);
   ({ selectedItem: importDefault, onItemSelect: dependencyMap, onClose } = arg0);
   ({ body, hasIcons } = arg0);
-  let obj = items(5753);
+  let obj = items(5752);
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);
   const bottom = useSafeAreaInsetsDefault().bottom;
   const findIndexResult = items.findIndex((value) => value.value === importDefault);

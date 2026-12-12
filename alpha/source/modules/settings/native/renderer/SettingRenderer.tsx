@@ -1,40 +1,40 @@
-// Module ID: 16720
-// Function ID: 16721
+// Module ID: 16730
+// Function ID: 16731
 // Name: SettingRenderer
-// Dependencies: [32, 109, 19, 17, 2196, 16719, 5113, 11870, 21, 5242, 575, 1188, 6856, 504, 1506, 16721, 1113, 10561, 6707, 16723, 16724, 5762, 7712, 7711, 5256, 6945, 6948, 7700, 5952, 14456, 5673, 5674, 6858, 5761, 2031, 1381, 14457, 6865, 5776, 5753, 16725, 2024, 2]
+// Dependencies: [32, 109, 19, 17, 2196, 16729, 5115, 11875, 21, 5244, 575, 1188, 6856, 504, 1506, 16731, 1113, 10568, 6707, 16733, 16734, 5761, 7712, 7711, 5258, 6945, 6948, 7700, 5951, 14462, 5672, 5673, 6858, 5760, 2031, 1381, 14463, 6865, 5775, 5752, 16735, 2024, 2]
 // Exports: renderSettingItem, renderSettingSearchResultItem, renderSettingSearchResultPlaceholderItem
 
-// Module 16720 (SettingRenderer)
+// Module 16730 (SettingRenderer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
-import react2 from "react" /* 5256 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import react2 from "react" /* 5258 */;
+import HapticUtils from "HapticUtils" /* 5672 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5673 */;
+import useToken from "useToken" /* 5752 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import GuildIcon from "GuildIcon" /* 6707 */;
 import TableRadioRow from "TableRadioRow" /* 6948 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
 import FormSwitch from "FormSwitch" /* 7712 */;
-import ClydeIcon from "ClydeIcon" /* 10561 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14456 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 16721 */;
-import useHighlightSettingItem from "useHighlightSettingItem" /* 16723 */;
-import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 16724 */;
-import Tracking from "Tracking" /* 16725 */;
+import ClydeIcon from "ClydeIcon" /* 10568 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14462 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 16731 */;
+import useHighlightSettingItem from "useHighlightSettingItem" /* 16733 */;
+import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 16734 */;
+import Tracking from "Tracking" /* 16735 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16719 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 11870 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 16729 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 11875 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -619,7 +619,7 @@ let closure_26 = react.memo(function StaticSetting(arg0) {
   let trailing;
   const tmp = trailing;
   ({ setting, useTitle } = arg0);
-  let obj = trailing(16723);
+  let obj = trailing(16733);
   let highlightSettingItem = obj.useHighlightSettingItem(setting);
   let obj2 = trailing(504);
   const items = [LocaleStore];

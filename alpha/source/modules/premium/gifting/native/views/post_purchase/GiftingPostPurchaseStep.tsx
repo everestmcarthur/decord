@@ -1,20 +1,20 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 13977
+// Function ID: 13978
 // Name: GiftingPostPurchaseStep
-// Dependencies: [32, 19, 17, 1389, 21, 5242, 575, 13972, 6891, 1634, 1506, 10473, 7666, 7693, 504, 13973, 1113, 2983, 10470, 8043, 13975, 13979, 13981, 5776, 8649, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 13978, 6891, 1634, 1506, 10480, 7666, 7693, 504, 13979, 1113, 2983, 10477, 8047, 13981, 13985, 13987, 5775, 8653, 2]
 // Exports: default
 
-// Module 13971 (GiftingPostPurchaseStep)
+// Module 13977 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2983 from "module_2983" /* 2983 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10470 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10477 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, navigation;

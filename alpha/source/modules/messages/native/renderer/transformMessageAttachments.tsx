@@ -1,25 +1,25 @@
-// Module ID: 14881
-// Function ID: 14882
+// Module ID: 14889
+// Function ID: 14890
 // Name: transformMessageAttachments
-// Dependencies: [8411, 1071, 1407, 11564, 5854, 8671, 5856, 1381, 8670, 1113, 12144, 8693, 8916, 6577, 8691, 2]
+// Dependencies: [8415, 1071, 1407, 11569, 5853, 8675, 5855, 1381, 8674, 1113, 12149, 8697, 8920, 6577, 8695, 2]
 // Exports: default
 
-// Module 14881 (transformMessageAttachments)
+// Module 14889 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5856 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5853 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5855 */;
 import _modDef6577 from "module_6577" /* 6577 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8411 */;
-import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8670 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8671 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8691 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8693 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8916 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11564 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12144 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8415 */;
+import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8674 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8675 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8695 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8697 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8920 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11569 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12149 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;

@@ -1,18 +1,18 @@
-// Module ID: 19295
-// Function ID: 19296
+// Module ID: 19316
+// Function ID: 19317
 // Name: ConjurePublishNoticeLine
-// Dependencies: [19, 21, 19287, 19296, 19297, 5762, 1113, 19216, 9007, 19298, 4381, 5671, 19299, 2]
+// Dependencies: [19, 21, 19308, 19317, 19318, 5761, 1113, 19237, 9011, 19319, 4381, 5670, 19320, 2]
 // Exports: default
 
-// Module 19295 (ConjurePublishNoticeLine)
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import transitionToGuild from "transitionToGuild" /* 9007 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19287 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19296 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19297 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19298 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 19299 */;
+// Module 19316 (ConjurePublishNoticeLine)
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import transitionToGuild from "transitionToGuild" /* 9011 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19308 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19317 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19318 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19319 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 19320 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -133,7 +133,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [format(publishNoticeMessageResult, obj), ];
   if (null != tmp4.guildId) {
     const obj2 = { guildId: tmp4.guildId, update: notice.update };
-    tmp10 = closure_3(tmp6(19297).ConjureAutomodSettingsLink, obj2);
+    tmp10 = closure_3(tmp6(19318).ConjureAutomodSettingsLink, obj2);
   } else {
     tmp10 = null;
     if (!tmp4.automod) {

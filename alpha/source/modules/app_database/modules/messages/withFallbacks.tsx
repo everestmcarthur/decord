@@ -1,17 +1,17 @@
-// Module ID: 9764
-// Function ID: 9765
+// Module ID: 9769
+// Function ID: 9770
 // Name: withFallbacks
-// Dependencies: [32, 5091, 6097, 1071, 9758, 9762, 9763, 2]
+// Dependencies: [32, 5093, 6096, 1071, 9763, 9767, 9768, 2]
 // Exports: withFallbacks
 
-// Module 9764 (withFallbacks)
+// Module 9769 (withFallbacks)
 import Constants from "Constants" /* 1071 */;
-import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9758 */;
-import isReadableChannel from "isReadableChannel" /* 9762 */;
-import isLimitedChannel from "isLimitedChannel" /* 9763 */;
+import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9763 */;
+import isReadableChannel from "isReadableChannel" /* 9767 */;
+import isLimitedChannel from "isLimitedChannel" /* 9768 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import SortedGuildStore from "SortedGuildStore" /* 6096 */;
 import size from "module_2" /* 2 */;
 
 function isSaveableChannel(item10025) {

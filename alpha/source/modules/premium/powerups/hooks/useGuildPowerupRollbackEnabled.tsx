@@ -1,10 +1,10 @@
-// Module ID: 13526
-// Function ID: 13527
+// Module ID: 13532
+// Function ID: 13533
 // Name: useGuildPowerupRollbackEnabled
 // Dependencies: [2]
 // Exports: default
 
-// Module 13526 (useGuildPowerupRollbackEnabled)
+// Module 13532 (useGuildPowerupRollbackEnabled)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useGuildPowerupRollbackEnabled.tsx");

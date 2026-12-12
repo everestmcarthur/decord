@@ -1,7 +1,7 @@
 // Module ID: 7637
 // Function ID: 7638
 // Name: DropdownOptionsActionSheet
-// Dependencies: [19, 17, 6118, 7468, 1392, 21, 5242, 563, 7632, 1416, 6872, 5762, 7638, 1634, 5671, 7651, 1113, 7652, 6995, 1188, 5776, 2]
+// Dependencies: [19, 17, 6117, 7468, 1392, 21, 5244, 563, 7632, 1416, 6872, 5761, 7638, 1634, 5670, 7651, 1113, 7652, 6995, 1188, 5775, 2]
 // Exports: default
 
 // Module 7637 (DropdownOptionsActionSheet)
@@ -10,12 +10,12 @@ import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl4 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
+import EmojiStore from "EmojiStore" /* 6117 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -164,7 +164,7 @@ export default function DropdownOptionsActionSheet(arg0) {
     items2 = [closure_8(CardSection, obj7), ];
     const obj8 = { style: tmp.closeButtonWrapper, children: closure_8(Button, obj9) };
     obj9 = { onPress: tmp5, text: intl3.string(intl4.t.cpT0Cq), grow: true };
-    Button = tmp3(5776).Button;
+    Button = tmp3(5775).Button;
     intl3 = tmp3(1113).intl;
     items2[1] = closure_8(responses, obj8);
     return closure_8(BottomSheet, obj4);

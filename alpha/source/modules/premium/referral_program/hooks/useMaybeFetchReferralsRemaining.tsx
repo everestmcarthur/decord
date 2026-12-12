@@ -1,13 +1,13 @@
-// Module ID: 8619
-// Function ID: 8620
+// Module ID: 8623
+// Function ID: 8624
 // Name: useMaybeFetchReferralsRemaining
-// Dependencies: [19, 1389, 6059, 504, 8620, 8621, 2]
+// Dependencies: [19, 1389, 6058, 504, 8624, 8625, 2]
 // Exports: useMaybeFetchReferralsRemaining
 
-// Module 8619 (useMaybeFetchReferralsRemaining)
+// Module 8623 (useMaybeFetchReferralsRemaining)
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6058 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -24,10 +24,10 @@ export function useMaybeFetchReferralsRemaining(flag) {
   const items = [UserStore];
   const obj = flag(504);
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj3 = flag(8620);
+  const obj3 = flag(8624);
   const hasDiscountApplied = obj3.useHasDiscountApplied();
   let verified;
-  const obj4 = flag(8621);
+  const obj4 = flag(8625);
   const hasActiveTrial = obj4.useHasActiveTrial();
   if (stateFromStores != null) {
     verified = stateFromStores.verified;

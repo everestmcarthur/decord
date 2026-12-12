@@ -1,13 +1,13 @@
-// Module ID: 20470
-// Function ID: 20471
+// Module ID: 20495
+// Function ID: 20496
 // Name: RelationshipManager
-// Dependencies: [1071, 5249, 1113, 20471, 7619, 2]
+// Dependencies: [1071, 5251, 1113, 20496, 7619, 2]
 
-// Module 20470 (RelationshipManager)
+// Module 20495 (RelationshipManager)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5249 */;
-import RelationshipUtilsAll from "RelationshipUtils" /* 20471 */;
+import shared from "shared" /* 5251 */;
+import RelationshipUtilsAll from "RelationshipUtils" /* 20496 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 15305
-// Function ID: 15306
+// Module ID: 15314
+// Function ID: 15315
 // Name: MidjourneyOnboardingConstants
 // Dependencies: [2]
 
-// Module 15305 (MidjourneyOnboardingConstants)
+// Module 15314 (MidjourneyOnboardingConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/midjourney_onboarding/MidjourneyOnboardingConstants.tsx");

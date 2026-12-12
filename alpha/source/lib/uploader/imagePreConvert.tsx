@@ -1,12 +1,12 @@
-// Module ID: 9982
-// Function ID: 9983
+// Module ID: 9988
+// Function ID: 9989
 // Name: imagePreConvert
-// Dependencies: [32, 5, 6570, 6615, 6623, 2125, 6600, 2]
+// Dependencies: [32, 5, 6569, 6615, 6623, 2125, 6600, 2]
 // Exports: itemNeedsImagePreConversion, maybePreConvertImageItem
 
-// Module 9982 (imagePreConvert)
+// Module 9988 (imagePreConvert)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import UploadPlatform from "UploadPlatform" /* 6570 */;
+import UploadPlatform from "UploadPlatform" /* 6569 */;
 import imageFilename from "imageFilename" /* 6615 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -53,7 +53,7 @@ let value = function _maybePreConvertImageItem() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

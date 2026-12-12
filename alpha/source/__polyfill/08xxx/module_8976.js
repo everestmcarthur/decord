@@ -1,22 +1,20 @@
 // Module ID: 8976
 // Function ID: 8977
-// Dependencies: [8967, 8960, 5282]
+// Dependencies: [8972, 8973, 8974, 5284, 8964]
 
 // Module 8976
-import normalizeColor from "normalizeColor" /* 8960 */;
-import _mod8967 from "module_8967" /* 8967 */;
-import "module_5282";
-import module_5282_mod from "module_5282" /* 5282 */;
+import normalizeColor2 from "normalizeColor" /* 8964 */;
+import _mod8972 from "module_8972" /* 8972 */;
+import normalizeColor3 from "normalizeColor" /* 8973 */;
+import merged22 from "merged2" /* 8974 */;
+import "module_5284";
+import module_5284_mod from "module_5284" /* 5284 */;
 
-let arrayOf;
-let module_5282;
-let size;
-const obj = { color: normalizeColor, fontFamily: module_5282.string, fontSize: module_5282.number, fontStyle: module_5282.oneOf(["normal", "italic"]), fontWeight: module_5282.oneOf(["normal", "bold", "100", "200", "300", "400", "500", "600", "700", "800", "900"]), fontVariant: arrayOf(module_5282.oneOf(["small-caps", "oldstyle-nums", "lining-nums", "tabular-nums", "proportional-nums"])), textShadowOffset: module_5282.shape(size), textShadowRadius: module_5282.number, textShadowColor: normalizeColor, letterSpacing: module_5282.number, lineHeight: module_5282.number, textAlign: module_5282.oneOf(["auto", "left", "right", "center", "justify"]), textAlignVertical: module_5282.oneOf(["auto", "top", "bottom", "center"]), includeFontPadding: module_5282.bool, textDecorationLine: module_5282.oneOf(["none", "underline", "line-through", "underline line-through"]), textDecorationStyle: module_5282.oneOf(["solid", "double", "dotted", "dashed"]), textDecorationColor: normalizeColor, textTransform: module_5282.oneOf(["none", "capitalize", "uppercase", "lowercase"]), writingDirection: module_5282.oneOf(["auto", "ltr", "rtl"]) };
-const module_8967 = Object.assign(_mod8967);
-module_5282 = module_5282_mod;
-arrayOf = module_5282.arrayOf;
-module_5282 = module_5282_mod;
-size = { width: module_5282.number, height: module_5282.number };
-module_5282 = module_5282_mod;
+let module_5284;
+const obj = { resizeMode: module_5284.oneOf(["center", "contain", "cover", "repeat", "stretch"]), backfaceVisibility: module_5284.oneOf(["visible", "hidden"]), backgroundColor: normalizeColor2, borderColor: normalizeColor2, borderWidth: module_5284.number, borderRadius: module_5284.number, overflow: module_5284.oneOf(["visible", "hidden"]), tintColor: normalizeColor2, opacity: module_5284.number, overlayColor: module_5284.string, borderTopLeftRadius: module_5284.number, borderTopRightRadius: module_5284.number, borderBottomLeftRadius: module_5284.number, borderBottomRightRadius: module_5284.number };
+const size = Object.assign(_mod8972);
+const normalizeColor = Object.assign(normalizeColor3);
+const merged2 = Object.assign(merged22);
+module_5284 = module_5284_mod;
 
 export default obj;

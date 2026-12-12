@@ -1,13 +1,13 @@
-// Module ID: 14798
-// Function ID: 14799
+// Module ID: 14806
+// Function ID: 14807
 // Name: ZoomLayoutPager
-// Dependencies: [32, 19, 17, 21, 5779, 1659, 1712, 5773, 7023, 2]
+// Dependencies: [32, 19, 17, 21, 5778, 1659, 1712, 5772, 7023, 2]
 
-// Module 14798 (ZoomLayoutPager)
+// Module 14806 (ZoomLayoutPager)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import springPresets from "springPresets" /* 5779 */;
+import springPresets from "springPresets" /* 5778 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

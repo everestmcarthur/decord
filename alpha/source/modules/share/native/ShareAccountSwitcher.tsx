@@ -1,23 +1,23 @@
-// Module ID: 15356
-// Function ID: 15357
+// Module ID: 15365
+// Function ID: 15366
 // Name: ShareAccountSwitcher
-// Dependencies: [19, 17, 13406, 502, 15297, 13407, 21, 5242, 575, 15349, 504, 5671, 15352, 1113, 13410, 7708, 7651, 15357, 2]
+// Dependencies: [19, 17, 13412, 502, 15306, 13413, 21, 5244, 575, 15358, 504, 5670, 15361, 1113, 13416, 7708, 7651, 15366, 2]
 // Exports: default
 
-// Module 15356 (ShareAccountSwitcher)
+// Module 15365 (ShareAccountSwitcher)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import MultiAccountStore from "MultiAccountStore" /* 13406 */;
-import Constants from "Constants" /* 13407 */;
-import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13410 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15297 */;
-import ShareUtils from "ShareUtils" /* 15352 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import MultiAccountStore from "MultiAccountStore" /* 13412 */;
+import Constants from "Constants" /* 13413 */;
+import MultiAccountActionCreators from "MultiAccountActionCreators" /* 13416 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15306 */;
+import ShareUtils from "ShareUtils" /* 15361 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -37,7 +37,7 @@ export default function ShareAccountSwitcher() {
   let intl;
   let stateFromStores;
   let tmp = closure_10();
-  let obj = stateFromStores(15349);
+  let obj = stateFromStores(15358);
   const multiAccountUsers = obj.useMultiAccountUsers().multiAccountUsers;
   let obj2 = stateFromStores(504);
   const items = [AuthenticationStore];

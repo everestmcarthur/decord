@@ -1,25 +1,25 @@
-// Module ID: 11081
-// Function ID: 11082
+// Module ID: 11084
+// Function ID: 11085
 // Name: ExpressionPickerActionSheet
-// Dependencies: [19, 5091, 7653, 11082, 21, 1659, 5829, 1632, 504, 11083, 5671, 1500, 1634, 6942, 1381, 11084, 7652, 11085, 2]
+// Dependencies: [19, 5093, 7653, 11085, 21, 1659, 5828, 1632, 504, 11086, 5670, 1500, 1634, 6942, 1381, 11087, 7652, 11088, 2]
 // Exports: default
 
-// Module 11081 (ExpressionPickerActionSheet)
+// Module 11084 (ExpressionPickerActionSheet)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import KeyboardTypes from "KeyboardTypes" /* 1632 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useKeyboardType from "useKeyboardType" /* 5829 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import useKeyboardType from "useKeyboardType" /* 5828 */;
 import NavigatorConstants from "NavigatorConstants" /* 6942 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11082 */;
-import react_native from "react-native" /* 11083 */;
-import ExpressionPickerDefault from "ExpressionPicker" /* 11085 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11085 */;
+import react_native from "react-native" /* 11086 */;
+import ExpressionPickerDefault from "ExpressionPicker" /* 11088 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ export default function ExpressionPickerActionSheet(arg0) {
     const tmp15 = closure_8;
     if (isIOSResult) {
       const obj4 = { animatedSheetIndex: sharedValue, followSystemKeyboard: true, constrainToActionSheet: true };
-      isIOSResult = closure_7(tmp6(11084), obj4);
+      isIOSResult = closure_7(tmp6(11087), obj4);
     }
     const obj5 = { children: items1 };
     items1 = [isIOSResult, ];

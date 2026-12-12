@@ -1,28 +1,28 @@
-// Module ID: 18737
-// Function ID: 18738
+// Module ID: 18758
+// Function ID: 18759
 // Name: ConnectionBanner
-// Dependencies: [32, 19, 17, 15631, 17207, 1071, 21, 5242, 575, 1113, 5753, 18738, 18740, 5762, 504, 671, 1659, 6924, 5789, 1258, 17206, 5773, 1712, 15632, 2]
+// Dependencies: [32, 19, 17, 15640, 17219, 1071, 21, 5244, 575, 1113, 5752, 18759, 18761, 5761, 504, 671, 1659, 6924, 5788, 1258, 17218, 5772, 1712, 15641, 2]
 // Exports: default
 
-// Module 18737 (ConnectionBanner)
+// Module 18758 (ConnectionBanner)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import useToken from "useToken" /* 5752 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import spring_spring from "spring/spring" /* 5772 */;
+import LinearGradientDefault from "LinearGradient" /* 5788 */;
 import _modDef6924 from "module_6924" /* 6924 */;
-import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15631 */;
+import ConnectivityIndicatorStateStore2 from "ConnectivityIndicatorStateStore" /* 15640 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import YouBarConstants from "YouBarConstants" /* 17207 */;
+import YouBarConstants from "YouBarConstants" /* 17219 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,14 +57,14 @@ function ConnectionBannerIcon(state) {
         if (constants.BACK_ONLINE === state) {
           const obj = { style: tmp.leadingSlot, children: authStore2(ConnectionFineIcon, obj4) };
           obj4 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-          ConnectionFineIcon = tmp2(18740).ConnectionFineIcon;
+          ConnectionFineIcon = tmp2(18761).ConnectionFineIcon;
           return authStore2(metroRequire, obj);
         }
       }
     }
     const obj5 = { style: tmp.leadingSlot, children: authStore2(ConnectionUnknownIcon, obj6) };
     obj6 = { size: "xs", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-    ConnectionUnknownIcon = tmp2(18738).ConnectionUnknownIcon;
+    ConnectionUnknownIcon = tmp2(18759).ConnectionUnknownIcon;
     return authStore2(metroRequire, obj5);
   }
 }
@@ -140,7 +140,7 @@ function BackOnlineGlow(progress) {
   let token;
   progress = progress.progress;
   const tmp = closure_21();
-  let obj = token(5753);
+  let obj = token(5752);
   token = obj.useToken(nativeDefault.colors.ICON_FEEDBACK_POSITIVE);
   let items = [token];
   const memo = react.useMemo(() => {
@@ -319,7 +319,7 @@ export default function ConnectionBanner() {
   let ref;
   let state;
   let stateFromStores;
-  let obj = stateFromStores(15632);
+  let obj = stateFromStores(15641);
   const config = obj.useConfig({ location: "ConnectionBanner" });
   const hidden = config.hidden;
   const timeoutMs = config.timeoutMs;

@@ -1,14 +1,14 @@
-// Module ID: 10885
-// Function ID: 10886
+// Module ID: 10888
+// Function ID: 10889
 // Name: MessageRequestActionCreators
-// Dependencies: [5, 1071, 1287, 10886, 572, 5910, 2]
+// Dependencies: [5, 1071, 1287, 10889, 572, 5909, 2]
 // Exports: acceptMessageRequest, clearMessageRequestState, fetchUserCountryCode, markAsMessageRequest, rejectMessageRequest, rejectMessageRequestBatch
 
-// Module 10885 (MessageRequestActionCreators)
+// Module 10888 (MessageRequestActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import MessageRequestTypes from "MessageRequestTypes" /* 10886 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5909 */;
+import MessageRequestTypes from "MessageRequestTypes" /* 10889 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let body = function _acceptMessageRequest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -66,7 +66,7 @@ let body = function _acceptMessageRequest() {
             const obj = closure_130_1(closure_130_2[4]);
             obj.dispatch(obj7);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp11) {
           c4 = 3;

@@ -1,22 +1,22 @@
-// Module ID: 18193
-// Function ID: 18194
+// Module ID: 18212
+// Function ID: 18213
 // Name: ChooseAccount
-// Dependencies: [5, 19, 17, 13406, 13407, 1071, 21, 5242, 575, 1506, 15349, 1258, 13410, 5670, 1113, 1188, 5671, 7705, 7346, 5762, 6693, 15357, 6865, 9289, 8247, 18194, 2]
+// Dependencies: [5, 19, 17, 13412, 13413, 1071, 21, 5244, 575, 1506, 15358, 1258, 13416, 5669, 1113, 1188, 5670, 7705, 7346, 5761, 6693, 15366, 6865, 9293, 8251, 18213, 2]
 // Exports: default
 
-// Module 18193 (ChooseAccount)
+// Module 18212 (ChooseAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import MultiAccountStore from "MultiAccountStore" /* 13406 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5669 */;
+import MultiAccountStore from "MultiAccountStore" /* 13412 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import Constants_mod from "Constants" /* 13407 */;
+import Constants_mod from "Constants" /* 13413 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -78,7 +78,7 @@ export default function ChooseAccount() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ export default function ChooseAccount() {
               obj2.removeAccount(closure_0.id);
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp22) {
           c4 = 3;
@@ -249,9 +249,9 @@ export default function ChooseAccount() {
       }
     }
   };
-  const FormRow = require("module_8247").FormRow;
-  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18194) };
-  Icon = require("module_8247").FormRow.Icon;
+  const FormRow = require("module_8251").FormRow;
+  obj7 = { themedColor: multiAccountUsers(575).colors.TEXT_LINK, size: require("native").Icon.Sizes.SMALL_20, source: multiAccountUsers(18213) };
+  Icon = require("module_8251").FormRow.Icon;
   intl3 = require("intl").intl;
   items[1] = closure_11(FormRow, obj6);
   return closure_11(tmp2, obj3);

@@ -1,10 +1,10 @@
-// Module ID: 19200
-// Function ID: 19201
+// Module ID: 19221
+// Function ID: 19222
 // Name: useConjureAuthorizePreviewWidget
-// Dependencies: [5, 32, 19, 7813, 15090, 15089, 2]
+// Dependencies: [5, 32, 19, 7813, 15098, 15097, 2]
 // Exports: default
 
-// Module 19200 (useConjureAuthorizePreviewWidget)
+// Module 19221 (useConjureAuthorizePreviewWidget)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -50,7 +50,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -117,7 +117,7 @@ export default function useConjureAuthorizePreviewWidget(arg0, arg1) {
             return obj9;
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp33) {
           if (0 === pending) {
             c4 = 3;

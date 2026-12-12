@@ -1,20 +1,20 @@
-// Module ID: 18644
-// Function ID: 18645
+// Module ID: 18665
+// Function ID: 18666
 // Name: GuildsBarMessages
-// Dependencies: [19, 8981, 5274, 1071, 21, 18580, 18630, 504, 18633, 575, 1113, 18645, 6795, 2]
+// Dependencies: [19, 8985, 5276, 1071, 21, 18601, 18651, 504, 18654, 575, 1113, 18666, 6795, 2]
 
-// Module 18644 (GuildsBarMessages)
+// Module 18665 (GuildsBarMessages)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18580 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18630 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18633 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 18601 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18651 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18654 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 8981 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
+import ICYMIStore from "ICYMIStore" /* 8985 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;

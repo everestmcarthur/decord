@@ -1,27 +1,27 @@
-// Module ID: 20180
-// Function ID: 20181
+// Module ID: 20205
+// Function ID: 20206
 // Name: VoicePanelDisconnectCancelButton
-// Dependencies: [32, 19, 5090, 5822, 5091, 8000, 11671, 21, 5242, 575, 11670, 9928, 1659, 1712, 9910, 5805, 12007, 14407, 7999, 6074, 13849, 20181, 9112, 20176, 1113, 2]
+// Dependencies: [32, 19, 5092, 5821, 5093, 8004, 11676, 21, 5244, 575, 11675, 9934, 1659, 1712, 9916, 5804, 12012, 14413, 8003, 6073, 13855, 20206, 9116, 20201, 1113, 2]
 // Exports: default
 
-// Module 20180 (VoicePanelDisconnectCancelButton)
+// Module 20205 (VoicePanelDisconnectCancelButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7999 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9910 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9928 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11671 */;
-import StreamActionCreators from "StreamActionCreators" /* 12007 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14407 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5804 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6073 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8003 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9916 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9934 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11676 */;
+import StreamActionCreators from "StreamActionCreators" /* 12012 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14413 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import VoicePanelStore from "VoicePanelStore" /* 8000 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5821 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import VoicePanelStore from "VoicePanelStore" /* 8004 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,27 +1,27 @@
-// Module ID: 19344
-// Function ID: 19345
+// Module ID: 19365
+// Function ID: 19366
 // Name: BeeIllocon
-// Dependencies: [19, 21, 19345, 19346, 19347, 6956, 5958, 2]
+// Dependencies: [19, 21, 19366, 19367, 19368, 6956, 5957, 2]
 // Exports: BeeIllocon
 
-// Module 19344 (BeeIllocon)
+// Module 19365 (BeeIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import react_native from "react-native" /* 6956 */;
-import _modDef19345 from "module_19345" /* 19345 */;
-import _modDef19346 from "module_19346" /* 19346 */;
-import _modDef19347 from "module_19347" /* 19347 */;
+import _modDef19366 from "module_19366" /* 19366 */;
+import _modDef19367 from "module_19367" /* 19367 */;
+import _modDef19368 from "module_19368" /* 19368 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19345 };
+let obj2 = { uri: _modDef19366 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19346 };
-({ uri: _modDef19346 });
-obj[3] = { uri: _modDef19347 };
-({ uri: _modDef19347 });
+obj[2] = { uri: _modDef19367 };
+({ uri: _modDef19367 });
+obj[3] = { uri: _modDef19368 };
+({ uri: _modDef19368 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BeeIllocon.native.tsx");
 

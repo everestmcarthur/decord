@@ -1,21 +1,21 @@
-// Module ID: 18225
-// Function ID: 18226
+// Module ID: 18244
+// Function ID: 18245
 // Name: PrivacyHint
-// Dependencies: [19, 17, 5911, 18188, 1071, 21, 5242, 5762, 1113, 5303, 6875, 8247, 18226, 2]
+// Dependencies: [19, 17, 5910, 18207, 1071, 21, 5244, 5761, 1113, 5305, 6875, 8251, 18245, 2]
 // Exports: default
 
-// Module 18225 (PrivacyHint)
+// Module 18244 (PrivacyHint)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import react_native from "react-native" /* 5303 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5911 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18188 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18226 */;
+import react_native from "react-native" /* 5305 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5910 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18207 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18245 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -58,12 +58,12 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
     tmp9 = tmp7;
   } else {
     const obj4 = { selected: consent };
-    tmp7Result = tmp7(tmp2(8247).FormRow.Radio, obj4);
+    tmp7Result = tmp7(tmp2(8251).FormRow.Radio, obj4);
     tmp9 = tmp7;
   }
   items = [tmp7Result, ];
   const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.checkboxLabel, children: intl2.format(intl3.t.qMDAP0, obj6) };
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5761).Text;
   intl2 = tmp2(1113).intl;
   obj6 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
   items[1] = tmp9(Text, obj5);

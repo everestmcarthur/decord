@@ -1,13 +1,13 @@
 // Module ID: 6711
 // Function ID: 6712
 // Name: GuildBadge
-// Dependencies: [19, 1071, 21, 6712, 6713, 6714, 6715, 5105, 1188, 2]
+// Dependencies: [19, 1071, 21, 6712, 6713, 6714, 6715, 5107, 1188, 2]
 
 // Module 6711 (GuildBadge)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5105 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6712 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 6713 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 6714 */;

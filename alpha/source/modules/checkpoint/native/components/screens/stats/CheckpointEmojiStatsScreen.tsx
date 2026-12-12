@@ -1,10 +1,10 @@
-// Module ID: 12899
-// Function ID: 12900
+// Module ID: 12904
+// Function ID: 12905
 // Name: CheckpointEmojiStatsScreen
-// Dependencies: [32, 19, 17, 5243, 12622, 6173, 21, 5242, 575, 1381, 12865, 12867, 12900, 1416, 12870, 1113, 3599, 7632, 12857, 1500, 12855, 504, 6544, 3567, 12901, 12639, 12903, 12885, 12887, 12886, 12888, 1346, 2]
+// Dependencies: [32, 19, 17, 5245, 12627, 6172, 21, 5244, 575, 1381, 12870, 12872, 12905, 1416, 12875, 1113, 3599, 7632, 12862, 1500, 12860, 504, 6543, 3567, 12906, 12644, 12908, 12890, 12892, 12891, 12893, 1346, 2]
 // Exports: default
 
-// Module 12899 (CheckpointEmojiStatsScreen)
+// Module 12904 (CheckpointEmojiStatsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
@@ -12,18 +12,18 @@ import _modDef1346 from "module_1346" /* 1346 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef3599 from "module_3599" /* 3599 */;
 import EmojiDefault from "Emoji" /* 7632 */;
-import CheckpointTextDefault from "CheckpointText" /* 12857 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 12865 */;
-import useCheckpointPressSoundDefault from "useCheckpointPressSound" /* 12867 */;
-import CheckpointPressableDefault from "CheckpointPressable" /* 12870 */;
-import _modDef12900 from "module_12900" /* 12900 */;
+import CheckpointTextDefault from "CheckpointText" /* 12862 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 12870 */;
+import useCheckpointPressSoundDefault from "useCheckpointPressSound" /* 12872 */;
+import CheckpointPressableDefault from "CheckpointPressable" /* 12875 */;
+import _modDef12905 from "module_12905" /* 12905 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import CheckpointStore from "CheckpointStore" /* 12622 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import CheckpointStore from "CheckpointStore" /* 12627 */;
+import CheckpointConstants from "CheckpointConstants" /* 6172 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ function EmojiChip(emoji) {
   ({ rank, isActive, isReducedMotion, onSelect: closure_129_1 } = emoji);
   const tmp = closure_12();
   const obj = {
-    source: _modDef12900,
+    source: _modDef12905,
     onPress() {
       return closure_1_1(emoji);
     }
@@ -152,7 +152,7 @@ export default function CheckpointEmojiStatsScreen() {
   let useReducedMotion;
   let tmp = closure_12();
   let tmp2 = emoji;
-  const tmp4 = emoji(12865)();
+  const tmp4 = emoji(12870)();
   const width = emoji(1500)({ ignoreKeyboard: true }).width;
   let obj = require("CheckpointScreen");
   const checkpointScreenContentHeight = obj.useCheckpointScreenContentHeight(true);
@@ -227,17 +227,17 @@ export default function CheckpointEmojiStatsScreen() {
     }
   }
   if (!stateFromStores2 && !(!stateFromStores2 && null != stateFromStores1)) {
-    EmojiSlightlySmilingFaceIcon = tmp5(12901).EmojiFrowningFaceIcon;
+    EmojiSlightlySmilingFaceIcon = tmp5(12906).EmojiFrowningFaceIcon;
   } else {
-    EmojiSlightlySmilingFaceIcon = tmp5(12639).EmojiSlightlySmilingFaceIcon;
+    EmojiSlightlySmilingFaceIcon = tmp5(12644).EmojiSlightlySmilingFaceIcon;
   }
   const obj7 = { centered: tmp4, children: closure_10(View, obj8) };
   obj8 = { style: tmp4 ? tmp.wideContainer : tmp.container, children: items4 };
   const obj9 = { style: tmp4 ? tmp.wideCubeContainer : tmp.emojiCubeContainer, children: closure_9(tmp2Result4, obj10) };
   obj10 = { emoji, scale: tmp25 };
   tmp25 = undefined;
-  const tmp2Result = tmp2(12855);
-  tmp2Result4 = tmp2(12903);
+  const tmp2Result = tmp2(12860);
+  tmp2Result4 = tmp2(12908);
   if (tmp4) {
     tmp25 = result;
   }
@@ -254,24 +254,24 @@ export default function CheckpointEmojiStatsScreen() {
   const obj13 = { size: "xs", color };
   items6[0] = closure_9(EmojiSlightlySmilingFaceIcon, obj13);
   const obj14 = { isStepHeading: true, variant: "heading-sm/semibold", style: tmp.titleText, children: stringResult.toLocaleUpperCase() };
-  const tmp2Result5 = tmp2(12857);
+  const tmp2Result5 = tmp2(12862);
   items6[1] = closure_9(tmp2Result5, obj14);
   items7 = [closure_10(View, obj12), , , , ];
   let tmp20Result = tmp15;
   if (tmp20Result) {
     const obj15 = { value: stateFromStores1.numEmojisSent };
-    tmp20Result = tmp20(tmp2(12885), obj15);
+    tmp20Result = tmp20(tmp2(12890), obj15);
   }
   items7[1] = tmp20Result;
   if (stateFromStores2) {
-    const obj16 = { accessible: true, accessibilityLabel: tmp5Result3.formatCheckpointStatAccessibilityLabel("emoji", roundResult), style: tmp.number, children: closure_9(tmp2(12886), obj17) };
+    const obj16 = { accessible: true, accessibilityLabel: tmp5Result3.formatCheckpointStatAccessibilityLabel("emoji", roundResult), style: tmp.number, children: closure_9(tmp2(12891), obj17) };
     obj17 = { end: roundResult };
     tmp5Result3 = require("CheckpointNumberUtils");
     stateFromStores2 = tmp20(tmp23, obj16);
   }
   items7[2] = stateFromStores2;
   const obj18 = { variant: "heading-lg/medium", accessibilityLabel: formatToPlainStringResult, children: formatToPlainStringResult1 };
-  const tmp2Result6 = tmp2(12857);
+  const tmp2Result6 = tmp2(12862);
   if (!stateFromStores2 && null != stateFromStores1) {
     const intl6 = tmp5(1113).intl;
     const formatToPlainString = intl6.formatToPlainString;

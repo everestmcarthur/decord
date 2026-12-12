@@ -1,19 +1,19 @@
-// Module ID: 10050
-// Function ID: 10051
+// Module ID: 10056
+// Function ID: 10057
 // Name: ForLaterCardHeader
-// Dependencies: [17, 5113, 21, 5242, 575, 7719, 504, 6707, 10051, 1188, 6795, 5858, 6754, 1113, 5762, 2]
+// Dependencies: [17, 5115, 21, 5244, 575, 7719, 504, 6707, 10057, 1188, 6795, 5857, 6754, 1113, 5761, 2]
 // Exports: ForLaterCardHeader
 
-// Module 10050 (ForLaterCardHeader)
+// Module 10056 (ForLaterCardHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
+import useChannelNameDefault from "useChannelName" /* 5857 */;
 import GuildIconDefault from "GuildIcon" /* 6707 */;
 import ChevronSmallRightIcon from "ChevronSmallRightIcon" /* 7719 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10051 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10057 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -73,7 +73,7 @@ function ChannelName(channel) {
   }
   items1 = [tmp12, ];
   const obj6 = { style: tmp.channelName, variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: formatToPlainStringResult };
-  items1[1] = closure_5(channel(5762).Text, obj6);
+  items1[1] = closure_5(channel(5761).Text, obj6);
   return tmp10(tmp11, obj4);
 }
 const View = react_native.View;

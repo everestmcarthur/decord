@@ -1,12 +1,12 @@
-// Module ID: 20333
-// Function ID: 20334
+// Module ID: 20358
+// Function ID: 20359
 // Name: FeedbackConfig
-// Dependencies: [5451, 12046, 7723, 2]
+// Dependencies: [5449, 12051, 7723, 2]
 
-// Module 20333 (FeedbackConfig)
+// Module 20358 (FeedbackConfig)
 import HotspotStore from "HotspotStore" /* 7723 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import Constants from "Constants" /* 12046 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import Constants from "Constants" /* 12051 */;
 import size from "module_2" /* 2 */;
 
 let FeedbackGroup;

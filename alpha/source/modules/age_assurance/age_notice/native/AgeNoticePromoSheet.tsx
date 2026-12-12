@@ -1,24 +1,24 @@
-// Module ID: 16750
-// Function ID: 16751
+// Module ID: 16760
+// Function ID: 16761
 // Name: AgeNoticePromoSheet
-// Dependencies: [19, 5907, 1071, 5088, 21, 5242, 575, 5888, 16751, 5671, 16749, 8034, 5898, 2195, 8268, 1113, 3635, 10800, 5958, 16752, 6092, 5776, 2]
+// Dependencies: [19, 5906, 1071, 5090, 21, 5244, 575, 5887, 16761, 5670, 16759, 8038, 5897, 2195, 8272, 1113, 3635, 10807, 5957, 16762, 6091, 5775, 2]
 // Exports: default
 
-// Module 16750 (AgeNoticePromoSheet)
+// Module 16760 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import _modDef3635 from "module_3635" /* 3635 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5907 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16749 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5897 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5906 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8038 */;
+import openUserSettings from "openUserSettings" /* 8272 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 16759 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -50,9 +50,9 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   let dismissOnce;
   markAsDismissed = markAsDismissed.markAsDismissed;
   const tmp = closure_10();
-  let obj = dismissOnce(5888);
+  let obj = dismissOnce(5887);
   const isVerifiedTeen = obj.useIsVerifiedTeen();
-  let obj2 = dismissOnce(16751);
+  let obj2 = dismissOnce(16761);
   dismissOnce = obj2.useDismissOnce(markAsDismissed);
   const items = [dismissOnce];
   const items1 = [dismissOnce];
@@ -112,9 +112,9 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
     tmp15 = obj3;
   }
   const obj4 = { illustration: closure_8(tmp14Result, obj5), title: intl2.string(tmp14(3635).GdTVPF), description: formatResult, onDismiss: callback, actions: closure_9(ButtonGroup, obj8) };
-  const PromoSheet = tmp2(10800).PromoSheet;
-  obj5 = { source: tmp14(16752), style: tmp.illustration, resizeMode: "contain" };
-  tmp14Result = tmp14(5958);
+  const PromoSheet = tmp2(10807).PromoSheet;
+  obj5 = { source: tmp14(16762), style: tmp.illustration, resizeMode: "contain" };
+  tmp14Result = tmp14(5957);
   intl2 = tmp2(1113).intl;
   const intl3 = tmp2(1113).intl;
   const format = intl3.format;
@@ -127,12 +127,12 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
     formatResult = format(tmp14Result2.xuvWqy, obj7);
   }
   obj8 = { size: "lg", style: tmp.actions, children: items5 };
-  ButtonGroup = tmp2(6092).ButtonGroup;
+  ButtonGroup = tmp2(6091).ButtonGroup;
   items5 = [, ];
   const obj9 = { size: "lg", text: tmp15.text, onPress: tmp15.onPress };
-  items5[0] = closure_8(dismissOnce(5776).Button, obj9);
+  items5[0] = closure_8(dismissOnce(5775).Button, obj9);
   const obj10 = { size: "lg", variant: "secondary", text: intl4.string(dismissOnce(1113).t["NX+WJN"]), onPress: callback1 };
-  const Button = tmp2(5776).Button;
+  const Button = tmp2(5775).Button;
   intl4 = tmp2(1113).intl;
   items5[1] = closure_8(Button, obj10);
   return closure_8(PromoSheet, obj4);

@@ -1,19 +1,19 @@
 // Module ID: 7366
 // Function ID: 7367
 // Name: UserSettingsAccountUnverifiedHeader
-// Dependencies: [19, 1389, 21, 5242, 575, 6881, 1113, 504, 6865, 5762, 2]
+// Dependencies: [19, 1389, 21, 5244, 575, 6881, 1113, 504, 6865, 5761, 2]
 // Exports: default
 
 // Module 7366 (UserSettingsAccountUnverifiedHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6881 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

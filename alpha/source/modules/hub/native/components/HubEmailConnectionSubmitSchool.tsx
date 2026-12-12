@@ -1,26 +1,26 @@
-// Module ID: 13800
-// Function ID: 13801
+// Module ID: 13806
+// Function ID: 13807
 // Name: HubEmailConnectionSubmitSchool
-// Dependencies: [5, 32, 19, 17, 13777, 1071, 21, 5242, 575, 1506, 7352, 13793, 5915, 13787, 1188, 1113, 5762, 6969, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 13783, 1071, 21, 5244, 575, 1506, 7352, 13799, 5914, 13793, 1188, 1113, 5761, 6969, 5775, 2]
 // Exports: default
 
-// Module 13800 (HubEmailConnectionSubmitSchool)
+// Module 13806 (HubEmailConnectionSubmitSchool)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 6969 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import HubConstants from "HubConstants" /* 13777 */;
-import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13787 */;
+import HubConstants from "HubConstants" /* 13783 */;
+import HubEmailConnectionModal from "HubEmailConnectionModal" /* 13793 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, dependencyMap;
@@ -85,7 +85,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -140,7 +140,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
             c3 = 0;
             closure_129_3(false);
             c5 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp41) {
           closure_2 = tmp41;
@@ -230,7 +230,7 @@ export default function HubEmailConnectionSubmitSchool(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5776).Button;
+  Button = tmp2(5775).Button;
   intl5 = tmp2(1113).intl;
   items2[2] = closure_9(first1, obj11);
   return closure_9(HubEmailConnectionScreen, obj9);

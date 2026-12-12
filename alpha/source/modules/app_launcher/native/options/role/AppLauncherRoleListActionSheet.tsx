@@ -1,19 +1,19 @@
-// Module ID: 13167
-// Function ID: 13168
+// Module ID: 13172
+// Function ID: 13173
 // Name: AppLauncherRoleListActionSheet
-// Dependencies: [32, 19, 7630, 5149, 5148, 1071, 21, 13165, 9230, 504, 7631, 6856, 5762, 6813, 6631, 5671, 13152, 13153, 2]
+// Dependencies: [32, 19, 7630, 5151, 5150, 1071, 21, 13170, 9234, 504, 7631, 6856, 5761, 6813, 6631, 5670, 13157, 13158, 2]
 // Exports: default
 
-// Module 13167 (AppLauncherRoleListActionSheet)
+// Module 13172 (AppLauncherRoleListActionSheet)
 import Constants from "Constants" /* 1071 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5149 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5151 */;
 import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7631 */;
-import ShieldUserIcon2 from "ShieldUserIcon" /* 9230 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13165 */;
+import ShieldUserIcon2 from "ShieldUserIcon" /* 9234 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13170 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7630 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -59,7 +59,7 @@ class RoleRow {
       const obj = GuildRoleMemberActionCreatorsAll;
       const memberCounts = obj.fetchMemberCounts(guildId);
     }, items1);
-    const obj2 = { label: closure_10(guildRole(5762).Text, obj3), icon: closure_10(RoleIcon, { role: guildRole }), trailing: tmp8 };
+    const obj2 = { label: closure_10(guildRole(5761).Text, obj3), icon: closure_10(RoleIcon, { role: guildRole }), trailing: tmp8 };
     const TableRow = guildRole(6856).TableRow;
     tmp8 = null;
     obj3 = { lineClamp: 1, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guildRole.name };
@@ -67,7 +67,7 @@ class RoleRow {
       tmp8 = null;
       if (null != stateFromStores) {
         const obj4 = { variant: "body-sm/normal", color: "text-muted", children: items2 };
-        const Text = tmp2(5762).Text;
+        const Text = tmp2(5761).Text;
         items2 = [closure_10(tmp2(6813).GroupIcon, { size: "xxs", color: "text-muted" }), " ", stateFromStores];
         tmp8 = closure_11(Text, obj4);
       }

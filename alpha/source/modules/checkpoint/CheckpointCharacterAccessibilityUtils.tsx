@@ -1,14 +1,14 @@
-// Module ID: 6540
-// Function ID: 6541
+// Module ID: 6539
+// Function ID: 6540
 // Name: CheckpointCharacterAccessibilityUtils
-// Dependencies: [6541, 6218, 6542, 1113, 3599, 2]
+// Dependencies: [6540, 6217, 6541, 1113, 3599, 2]
 // Exports: getCheckpointCharacterAccessibilityLabel
 
-// Module 6540 (CheckpointCharacterAccessibilityUtils)
+// Module 6539 (CheckpointCharacterAccessibilityUtils)
 import _modDef3599 from "module_3599" /* 3599 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6218 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
-import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6542 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6217 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6540 */;
+import CheckpointTraitOptionNames from "CheckpointTraitOptionNames" /* 6541 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ export function getCheckpointCharacterAccessibilityLabel(character) {
         } else if (CheckpointCustomizationUtils.CheckpointCustomizationOption.OUTFIT_COLOR === item) {
           const tmpResult5 = CheckpointCharacterTraits;
           if (tmpResult5.getOutfitDefaultOptionId(tmp3) !== tmp3) {
-            tmp6 = tmp(6542).CHECKPOINT_OUTFIT_TO_COLOR_NAME[tmp3];
+            tmp6 = tmp(6541).CHECKPOINT_OUTFIT_TO_COLOR_NAME[tmp3];
           }
         } else {
           tmp6 = tmp7[tmp3];

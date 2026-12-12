@@ -1,18 +1,18 @@
-// Module ID: 11626
-// Function ID: 11627
+// Module ID: 11631
+// Function ID: 11632
 // Name: StageSpeakInviteNotification
-// Dependencies: [19, 17, 10923, 21, 5242, 575, 5858, 1113, 11627, 11628, 10968, 10978, 11630, 5761, 8100, 6940, 8004, 7635, 11632, 5762, 7999, 2]
+// Dependencies: [19, 17, 10926, 21, 5244, 575, 5857, 1113, 11632, 11633, 10971, 10981, 11635, 5760, 8104, 6940, 8008, 7635, 11637, 5761, 8003, 2]
 
-// Module 11626 (StageSpeakInviteNotification)
+// Module 11631 (StageSpeakInviteNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 7999 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8004 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10923 */;
-import speakOnStageDefault from "speakOnStage" /* 11632 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8003 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8008 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 10926 */;
+import speakOnStageDefault from "speakOnStage" /* 11637 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -55,17 +55,17 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
   const channel = notification.channel;
   const guild = notification.guild;
   let tmp = closure_8();
-  let stringResult = guild(5858)(channel);
+  let stringResult = guild(5857)(channel);
   if (stringResult == null) {
     const intl = channel(1113).intl;
     stringResult = intl.string(channel(1113).t["/YzI63"]);
   }
   dependencyMap = stringResult;
-  const tmp6 = guild(11627)();
+  const tmp6 = guild(11632)();
   react = tmp6;
-  let obj = channel(11628);
+  let obj = channel(11633);
   isVoicePanelOpen = obj.useIsVoicePanelOpen(channel.id);
-  const obj2 = channel(10968);
+  const obj2 = channel(10971);
   handleDismissNotification = obj2.useInAppNotificationContext().handleDismissNotification;
   ref = react.useRef(false);
   const items = [handleDismissNotification];
@@ -112,11 +112,11 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
     notification
   };
   obj4 = { style: tmp.iconContainer, children: ref(HandRequestSpeakIcon, obj5) };
-  const NotificationPressable = channel(10978).NotificationPressable;
+  const NotificationPressable = channel(10981).NotificationPressable;
   obj5 = { size: "md", color: guild(575).colors.WHITE };
-  HandRequestSpeakIcon = channel(11630).HandRequestSpeakIcon;
+  HandRequestSpeakIcon = channel(11635).HandRequestSpeakIcon;
   obj6 = { direction: "horizontal", spacing: guild(575).space.PX_8, style: tmp.actions, children: items4 };
-  Stack = channel(5761).Stack;
+  Stack = channel(5760).Stack;
   const obj7 = {
     size: "sm",
     variant: "secondary",
@@ -128,7 +128,7 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
       callback("declined");
     }
   };
-  const IconButton = channel(8100).IconButton;
+  const IconButton = channel(8104).IconButton;
   intl2 = channel(1113).intl;
   items4 = [ref(IconButton, obj7), ];
   const obj8 = {
@@ -141,11 +141,11 @@ const memoResult = react.memo(function StageSpeakInviteNotification(notification
       callback("accepted");
     }
   };
-  const IconButton2 = channel(8100).IconButton;
+  const IconButton2 = channel(8104).IconButton;
   intl3 = channel(1113).intl;
   items4[1] = ref(IconButton2, obj8);
   obj9 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp: handleDismissNotification, children: intl4.string(channel(1113).t.Ul1RJQ) };
-  Text = channel(5762).Text;
+  Text = channel(5761).Text;
   intl4 = channel(1113).intl;
   return ref(NotificationPressable, obj3);
 });

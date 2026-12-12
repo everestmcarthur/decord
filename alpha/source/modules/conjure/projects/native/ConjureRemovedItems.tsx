@@ -1,27 +1,27 @@
-// Module ID: 12524
-// Function ID: 12525
+// Module ID: 12529
+// Function ID: 12530
 // Name: ConjureRemovedItems
-// Dependencies: [19, 17, 21, 5242, 575, 1113, 9296, 6830, 12125, 6798, 5761, 5762, 5303, 6875, 4381, 6947, 6855, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 9300, 6830, 12130, 6798, 5760, 5761, 5305, 6875, 4381, 6947, 6855, 2]
 // Exports: ConjureRemoveEverythingField, default, formatWithAppTag
 
-// Module 12524 (ConjureRemovedItems)
+// Module 12529 (ConjureRemovedItems)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import react_native from "react-native" /* 5303 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import react_native from "react-native" /* 5305 */;
+import Stack_Stack from "Stack/Stack" /* 5760 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import FolderIcon from "FolderIcon" /* 6798 */;
 import AppsIcon from "AppsIcon" /* 6830 */;
 import TableCheckboxRow2 from "TableCheckboxRow" /* 6855 */;
 import FormCheckbox from "FormCheckbox" /* 6875 */;
 import TableRowGroup2 from "TableRowGroup" /* 6947 */;
-import BotTagDefault from "BotTag" /* 9296 */;
-import RobotIcon from "RobotIcon" /* 12125 */;
+import BotTagDefault from "BotTag" /* 9300 */;
+import RobotIcon from "RobotIcon" /* 12130 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -109,7 +109,7 @@ function OptionalItemRow(arg0) {
   }
   obj3 = { direction: "horizontal", spacing: 8, align: "center", children: items };
   const obj4 = { kind: item.kind };
-  Stack = tmp2(5761).Stack;
+  Stack = tmp2(5760).Stack;
   items = [metroRequire(ItemIcon, obj4), , ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.optionalLabel, children: item.label };
   items[1] = metroRequire(Text_Text.Text, obj5);

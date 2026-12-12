@@ -1,14 +1,14 @@
-// Module ID: 17516
-// Function ID: 17517
+// Module ID: 17535
+// Function ID: 17536
 // Name: EmojiCryingFaceIcon
-// Dependencies: [19, 21, 575, 5957, 17517, 2]
+// Dependencies: [19, 21, 575, 5956, 17536, 2]
 // Exports: EmojiCryingFaceIcon
 
-// Module 17516 (EmojiCryingFaceIcon)
+// Module 17535 (EmojiCryingFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17517 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
+import AssetRegistry from "AssetRegistry" /* 17536 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

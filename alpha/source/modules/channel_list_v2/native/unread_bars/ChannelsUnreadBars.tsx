@@ -1,28 +1,28 @@
-// Module ID: 18432
-// Function ID: 18433
+// Module ID: 18453
+// Function ID: 18454
 // Name: ChannelsUnreadBars
-// Dependencies: [32, 19, 17, 5243, 5176, 5091, 9087, 5434, 6100, 5799, 6101, 21, 5242, 9790, 5783, 7442, 17210, 551, 558, 504, 1659, 1712, 18387, 7325, 5673, 5674, 18433, 2]
+// Dependencies: [32, 19, 17, 5245, 5178, 5093, 9091, 5432, 6099, 5798, 6100, 21, 5244, 9795, 5782, 7442, 17222, 551, 558, 504, 1659, 1712, 18406, 7325, 5672, 5673, 18454, 2]
 
-// Module 18432 (ChannelsUnreadBars)
+// Module 18453 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import useFontScale from "useFontScale" /* 5783 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
+import HapticUtils from "HapticUtils" /* 5672 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5673 */;
+import useFontScale from "useFontScale" /* 5782 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5798 */;
+import ReadStateConstants from "ReadStateConstants" /* 6100 */;
 import FastList from "FastList" /* 7442 */;
-import ChannelListState from "ChannelListState" /* 9790 */;
+import ChannelListState from "ChannelListState" /* 9795 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5176 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
-import ReadStateStore from "ReadStateStore" /* 5434 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9091 */;
+import ReadStateStore from "ReadStateStore" /* 5432 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

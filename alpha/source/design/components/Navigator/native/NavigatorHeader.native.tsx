@@ -1,15 +1,15 @@
 // Module ID: 6884
 // Function ID: 6885
 // Name: NavigatorHeader
-// Dependencies: [5, 19, 17, 1071, 21, 5242, 575, 5762, 5783, 6885, 6888, 1507, 6890, 1113, 6891, 6940, 1634, 6942, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5244, 575, 5761, 5782, 6885, 6888, 1507, 6890, 1113, 6891, 6940, 1634, 6942, 2]
 // Exports: FauxHeader, HeaderSubmittingIndicator, NavigatorHeader, getHeaderBackButton, getHeaderCloseButton, getHeaderConditionalBackButton, getHeaderNoTitle, getHeaderTextButton, renderBackImage, useNavigatorHeaderSize
 
 // Module 6884 (NavigatorHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useFontScale from "useFontScale" /* 5783 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useFontScale from "useFontScale" /* 5782 */;
 import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 6885 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6888 */;
 import _mod6891 from "module_6891" /* 6891 */;
@@ -19,7 +19,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -182,7 +182,7 @@ export function NavigatorHeader(subtitle) {
   }
   if (tmp9Result) {
     const obj4 = { lineClamp: 1, allowFontScaling: false, style: tmp.navigatorHeaderSubtitle, variant: subtitleVariant, color: "text-subtle", children: subtitle };
-    tmp9Result = tmp9(tmp4(5762).Text, obj4);
+    tmp9Result = tmp9(tmp4(5761).Text, obj4);
   }
   items1[1] = tmp9Result;
   items1[2] = tmp3;
@@ -217,7 +217,7 @@ export function getHeaderConditionalBackButton(callback1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -250,7 +250,7 @@ export function getHeaderConditionalBackButton(callback1) {
                 }
               }
               c2 = 3;
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp9) {
             c2 = 3;

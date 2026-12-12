@@ -1,13 +1,13 @@
-// Module ID: 15086
-// Function ID: 15087
+// Module ID: 15094
+// Function ID: 15095
 // Name: useApplicationWidgetConfigs
-// Dependencies: [19, 10835, 5066, 504, 1257, 10834, 2]
+// Dependencies: [19, 7814, 5068, 504, 1257, 7844, 2]
 // Exports: default
 
-// Module 15086 (useApplicationWidgetConfigs)
+// Module 15094 (useApplicationWidgetConfigs)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 10834 */;
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 10835 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7814 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7844 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

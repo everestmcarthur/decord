@@ -1,18 +1,18 @@
-// Module ID: 18168
-// Function ID: 18169
+// Module ID: 18187
+// Function ID: 18188
 // Name: RedesignSettingsCategoryFriendsActivityScreen
-// Dependencies: [19, 8480, 21, 18158, 1113, 11869, 3279, 5771, 17634, 18159, 2]
+// Dependencies: [19, 8484, 21, 18177, 1113, 11874, 3279, 5770, 17653, 18178, 2]
 
-// Module 18168 (RedesignSettingsCategoryFriendsActivityScreen)
+// Module 18187 (RedesignSettingsCategoryFriendsActivityScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1113 */;
 import _modDef3279 from "module_3279" /* 3279 */;
-import useMountEffectDefault from "useMountEffect" /* 5771 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
-import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17634 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18158 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18159 */;
+import useMountEffectDefault from "useMountEffect" /* 5770 */;
+import SettingsConstants from "SettingsConstants" /* 8484 */;
+import SettingBuilders from "SettingBuilders" /* 11874 */;
+import FamilyCenterAgeGroupPrefetch from "FamilyCenterAgeGroupPrefetch" /* 17653 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18177 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18178 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

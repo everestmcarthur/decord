@@ -1,7 +1,7 @@
 // Module ID: 6859
 // Function ID: 6860
 // Name: CardTokens
-// Dependencies: [5242, 575, 2]
+// Dependencies: [5244, 575, 2]
 // Exports: createCardShadowToken
 
 // Module 6859 (CardTokens)

@@ -1,17 +1,17 @@
-// Module ID: 17238
-// Function ID: 17239
+// Module ID: 17252
+// Function ID: 17253
 // Name: QuestBottomSheetHooks
-// Dependencies: [5, 19, 6106, 17208, 17234, 5671, 9869, 17239, 9734, 9835, 6113, 9746, 6109, 2]
+// Dependencies: [5, 19, 6105, 17220, 17246, 5670, 9875, 17253, 9739, 9841, 6112, 9751, 6108, 2]
 // Exports: useMobileActivityPressHandler, useWatchTaskPressHandler
 
-// Module 17238 (QuestBottomSheetHooks)
-import QuestConstants from "QuestConstants" /* 6106 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9734 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9835 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17239 */;
+// Module 17252 (QuestBottomSheetHooks)
+import QuestConstants from "QuestConstants" /* 6105 */;
+import QuestTypes from "QuestTypes" /* 6108 */;
+import AdCreativeType from "AdCreativeType" /* 6112 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9739 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9751 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9841 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17253 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ export function useMobileActivityPressHandler(questId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ export function useMobileActivityPressHandler(questId) {
           }
           captureAdUserAction(obj6);
           launchMobileActivity = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         launchMobileActivity = 3;

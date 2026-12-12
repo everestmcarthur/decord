@@ -1,13 +1,13 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 19719
+// Function ID: 19720
 // Name: UserSettingsFriendRequests
-// Dependencies: [19, 17, 1071, 21, 5066, 7364, 6947, 1113, 7711, 1407, 2]
+// Dependencies: [19, 17, 1071, 21, 5068, 7364, 6947, 1113, 7711, 1407, 2]
 // Exports: default
 
-// Module 19694 (UserSettingsFriendRequests)
+// Module 19719 (UserSettingsFriendRequests)
 import react_native from "react-native" /* 17 */;
 import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
@@ -32,7 +32,7 @@ export default function UserSettingsFriendRequests() {
   let items1;
   let obj2;
   let setting;
-  let FriendSourceFlagsSetting = setting(5066).FriendSourceFlagsSetting;
+  let FriendSourceFlagsSetting = setting(5068).FriendSourceFlagsSetting;
   setting = FriendSourceFlagsSetting.useSetting();
   const items = [setting];
   const memo = react.useMemo(() => {

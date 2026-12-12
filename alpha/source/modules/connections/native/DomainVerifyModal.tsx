@@ -1,24 +1,24 @@
-// Module ID: 7971
-// Function ID: 7972
+// Module ID: 7975
+// Function ID: 7976
 // Name: DomainVerifyModal
-// Dependencies: [32, 19, 17, 1071, 21, 5242, 575, 1506, 1287, 7624, 5762, 1113, 6968, 7972, 5776, 5809, 6884, 7368, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 1506, 1287, 7624, 5761, 1113, 6968, 7976, 5775, 5808, 6884, 7368, 2]
 // Exports: default
 
-// Module 7971 (DomainVerifyModal)
+// Module 7975 (DomainVerifyModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import DomainVerifyUtils from "DomainVerifyUtils" /* 7972 */;
+import DomainVerifyUtils from "DomainVerifyUtils" /* 7976 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -315,7 +315,7 @@ function HTTPProofScreen(proof) {
   const tmp8 = closure_9;
   if (tmp9Result) {
     const obj10 = { variant: "body-md/normal", color: "text-feedback-critical", style: tmp.error, children: tmp5 };
-    tmp9Result = tmp9(tmp2(5762).Text, obj10);
+    tmp9Result = tmp9(tmp2(5761).Text, obj10);
   }
   items[2] = tmp9Result;
   const obj11 = { style: tmp.button, children: closure_8(Button, obj12) };
@@ -368,7 +368,7 @@ function HTTPProofScreen(proof) {
       });
     }
   };
-  Button = tmp2(5776).Button;
+  Button = tmp2(5775).Button;
   intl4 = tmp2(1113).intl;
   items[3] = closure_8(View, obj11);
   const obj13 = { style: tmp.button, children: closure_8(Button2, obj14) };
@@ -379,7 +379,7 @@ function HTTPProofScreen(proof) {
       closure_2.pop();
     }
   };
-  Button2 = tmp2(5776).Button;
+  Button2 = tmp2(5775).Button;
   intl5 = tmp2(1113).intl;
   items[4] = closure_8(View, obj13);
   return tmp8(SafeAreaPaddingView, obj2);

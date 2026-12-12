@@ -1,15 +1,15 @@
-// Module ID: 17270
-// Function ID: 17271
+// Module ID: 17284
+// Function ID: 17285
 // Name: useVideoQuestClickCtaAndMaybeCloseModal
-// Dependencies: [19, 1071, 9869, 5986, 9854, 9871, 9746, 2]
+// Dependencies: [19, 1071, 9875, 5985, 9860, 9877, 9751, 2]
 // Exports: useVideoQuestClickCtaAndMaybeCloseModal
 
-// Module 17270 (useVideoQuestClickCtaAndMaybeCloseModal)
+// Module 17284 (useVideoQuestClickCtaAndMaybeCloseModal)
 import Constants from "Constants" /* 1071 */;
-import parseURLDefault from "parseURL" /* 5986 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9746 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9854 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9871 */;
+import parseURLDefault from "parseURL" /* 5985 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9751 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9860 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9877 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

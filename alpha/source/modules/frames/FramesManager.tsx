@@ -1,15 +1,17 @@
-// Module ID: 16488
-// Function ID: 16489
+// Module ID: 16498
+// Function ID: 16499
 // Name: FramesManager
-// Dependencies: [5095, 5436, 1071, 7619, 16389, 7845, 5438, 16489, 1258, 2]
+// Dependencies: [5097, 5434, 1071, 7619, 16399, 7849, 5436, 16499, 13858, 1258, 2]
 
-// Module 16488 (FramesManager)
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5438 */;
-import leaveFrame from "leaveFrame" /* 7845 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16389 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16489 */;
-import FramesStore from "FramesStore" /* 5436 */;
+// Module 16498 (FramesManager)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import leaveFrame from "leaveFrame" /* 7849 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 13858 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16399 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16499 */;
+import FramesStore from "FramesStore" /* 5434 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
@@ -123,16 +125,16 @@ class FramesManager extends AutomaticLifecycleManager {
     applyArgumentsResult.handleRPCDisconnect = function handleRPCDisconnect(reason) {
       reason = reason.reason;
       if (null != reason) {
-        const tmp7 = importDefault;
         if (isPostMessageDisconnectDefault(reason)) {
           const frameByEmbeddedContext = FramesStore.getFrameByEmbeddedContext(reason.context, reason.source.iframeId);
           if (null != frameByEmbeddedContext) {
+            closeFramePopoutDefault(frameByEmbeddedContext.id);
             const obj3 = leaveFrame;
             obj3.leaveFrame(frameByEmbeddedContext.id);
             if (reason.code !== metroRequire.CLOSE_NORMAL) {
               const obj = { rpc_close_code: null, rpc_message: null, application_id: frameByEmbeddedContext.applicationId };
               ({ code: obj2.rpc_close_code, message: obj2.rpc_message } = reason);
-              const tmp7Result = tmp7(1258);
+              const tmp7Result = AnalyticsUtilsDefault;
               tmp7Result.track(hasOwnProperty.ACTIVITY_CLOSED_RPC_ERROR, obj);
               const result = require.showRPCDisconnectErrorUI(reason);
             }

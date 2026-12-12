@@ -1,15 +1,15 @@
-// Module ID: 16674
-// Function ID: 16675
+// Module ID: 16684
+// Function ID: 16685
 // Name: GummyStripes
-// Dependencies: [19, 17, 21, 5242, 1089, 2]
+// Dependencies: [19, 17, 21, 5244, 1089, 2]
 // Exports: default
 
-// Module 16674 (GummyStripes)
+// Module 16684 (GummyStripes)
 import react_native from "react-native" /* 17 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

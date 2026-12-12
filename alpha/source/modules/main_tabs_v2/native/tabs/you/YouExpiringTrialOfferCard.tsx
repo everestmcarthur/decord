@@ -1,25 +1,25 @@
-// Module ID: 19729
-// Function ID: 19730
+// Module ID: 19754
+// Function ID: 19755
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 15679, 1071, 6043, 1391, 21, 1088, 5242, 575, 19730, 1258, 1113, 2175, 563, 6054, 6051, 19728, 2195, 5762, 2180, 6865, 1188, 8759, 5789, 7717, 2]
+// Dependencies: [19, 17, 15688, 1071, 6042, 1391, 21, 1088, 5244, 575, 19755, 1258, 1113, 2175, 563, 6053, 6050, 19753, 2195, 5761, 2180, 6865, 1188, 8763, 5788, 7717, 2]
 // Exports: default
 
-// Module 19729 (YouExpiringTrialOfferCard)
+// Module 19754 (YouExpiringTrialOfferCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import ColorConstants from "ColorConstants" /* 6043 */;
-import useCountdownDefault from "useCountdown" /* 6051 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19730 */;
+import LinearGradientDefault from "LinearGradient" /* 5788 */;
+import ColorConstants from "ColorConstants" /* 6042 */;
+import useCountdownDefault from "useCountdown" /* 6050 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 19755 */;
 import react from "react" /* 19 */;
-import NoticeStore from "NoticeStore" /* 15679 */;
+import NoticeStore from "NoticeStore" /* 15688 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -75,7 +75,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
   let obj2 = navigateToPremium(563);
   const items = [shouldShowExpiringTrialOfferCard];
   const stateFromStores = obj2.useStateFromStores(items, () => shouldShowExpiringTrialOfferCard.getNoticeType());
-  let obj3 = navigateToPremium(6054);
+  let obj3 = navigateToPremium(6053);
   const premiumTrialOffer = obj3.usePremiumTrialOffer();
   let num = 0;
   const tmp7 = useCountdownDefault;
@@ -87,7 +87,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = tmp7(num, closure_15);
-  const tmp4Result = tmp4(19728);
+  const tmp4Result = tmp4(19753);
   shouldShowExpiringTrialOfferCard = tmp4Result.useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {
@@ -113,7 +113,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
         }
         const articleURL = getArticleURL(PREMIUM_TRIAL);
         let obj4 = { style: tmp3.header, children: closure_12(Text, obj10) };
-        Text = tmp4(5762).Text;
+        Text = tmp4(5761).Text;
         const subscriptionTrial = premiumTrialOffer.subscriptionTrial;
         let interval;
         const formatIntervalDuration = tmp4(2180).formatIntervalDuration;

@@ -1,7 +1,7 @@
 // Module ID: 7652
 // Function ID: 7653
 // Name: Sheet/BottomSheet
-// Dependencies: [32, 19, 17, 7653, 21, 5242, 575, 1381, 1634, 5745, 7654, 6995, 6942, 5789, 1091, 1500, 1659, 7655, 5256, 7656, 5771, 1712, 7657, 7658, 7409, 5413, 7659, 7660, 5302, 2]
+// Dependencies: [32, 19, 17, 7653, 21, 5244, 575, 1381, 1634, 5744, 7654, 6995, 6942, 5788, 1091, 1500, 1659, 7655, 5258, 7656, 5770, 1712, 7657, 7658, 7409, 5411, 7659, 7660, 5304, 2]
 // Exports: BottomSheet, useBottomSheetContainerStyle, useBottomSheetWidth
 
 // Module 7652 (Sheet/BottomSheet)
@@ -10,8 +10,8 @@ import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5744 */;
+import LinearGradientDefault from "LinearGradient" /* 5788 */;
 import BottomSheetModal from "BottomSheetModal" /* 6995 */;
 import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7654 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7657 */;
@@ -21,7 +21,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7653 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let Platform;

@@ -1,18 +1,18 @@
-// Module ID: 19909
-// Function ID: 19910
+// Module ID: 19934
+// Function ID: 19935
 // Name: NitroFileUploadUpsellPromoSheet
-// Dependencies: [19, 17, 1071, 5088, 21, 5242, 575, 5771, 8268, 10069, 10800, 19905, 1113, 2985, 5776, 2]
+// Dependencies: [19, 17, 1071, 5090, 21, 5244, 575, 5770, 8272, 10075, 10807, 19930, 1113, 2985, 5775, 2]
 // Exports: default
 
-// Module 19909 (NitroFileUploadUpsellPromoSheet)
+// Module 19934 (NitroFileUploadUpsellPromoSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5088 */;
-import openUserSettings from "openUserSettings" /* 8268 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import openUserSettings from "openUserSettings" /* 8272 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

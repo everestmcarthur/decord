@@ -1,14 +1,14 @@
-// Module ID: 8622
-// Function ID: 8623
+// Module ID: 8626
+// Function ID: 8627
 // Name: usePremiumDiscountOffer
-// Dependencies: [6040, 1391, 8623, 8615, 563, 2]
+// Dependencies: [6039, 1391, 8627, 8619, 563, 2]
 // Exports: usePremiumDiscountOffer
 
-// Module 8622 (usePremiumDiscountOffer)
+// Module 8626 (usePremiumDiscountOffer)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import ProductIds from "ProductIds" /* 8615 */;
-import useDiscountOfferDefault from "useDiscountOffer" /* 8623 */;
-import IAPStore from "IAPStore" /* 6040 */;
+import ProductIds from "ProductIds" /* 8619 */;
+import useDiscountOfferDefault from "useDiscountOffer" /* 8627 */;
+import IAPStore from "IAPStore" /* 6039 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ let hasOwnProperty;
 const result = size.fileFinishedImporting("modules/premium/hooks/usePremiumDiscountOffer.android.tsx");
 
 export function usePremiumDiscountOffer() {
-  const f95543 = (item) => offerIds.has(item);
+  const f95714 = (item) => offerIds.has(item);
   let obj = useStateFromStores;
   const items = [IAPStore];
   const offerIds = obj.useStateFromStoresObject(items, () => {
@@ -30,7 +30,7 @@ export function usePremiumDiscountOffer() {
   let tmp5 = null;
   if (0 !== values.length) {
     let tmp6 = null;
-    if (values.every(f95543)) {
+    if (values.every(f95714)) {
       tmp6 = tmp4;
     }
     tmp5 = tmp6;
@@ -40,7 +40,7 @@ export function usePremiumDiscountOffer() {
   let tmp8 = null;
   if (0 !== values2.length) {
     let tmp9 = null;
-    if (values2.every(f95543)) {
+    if (values2.every(f95714)) {
       tmp9 = tmp7;
     }
     tmp8 = tmp9;

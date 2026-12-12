@@ -1,28 +1,28 @@
-// Module ID: 12394
-// Function ID: 12395
+// Module ID: 12399
+// Function ID: 12400
 // Name: DevToolsExperimentsScreen
-// Dependencies: [32, 19, 17, 5660, 502, 5113, 5661, 21, 5242, 575, 11888, 11889, 7352, 7419, 12395, 12, 1188, 11547, 7420, 7425, 5867, 5664, 5671, 6856, 5762, 1256, 12392, 6947, 5865, 7700, 5953, 7652, 7651, 2]
+// Dependencies: [32, 19, 17, 5659, 502, 5115, 5660, 21, 5244, 575, 11893, 11894, 7352, 7419, 12400, 12, 1188, 11552, 7420, 7425, 5866, 5663, 5670, 6856, 5761, 1256, 12397, 6947, 5864, 7700, 5952, 7652, 7651, 2]
 
-// Module 12394 (DevToolsExperimentsScreen)
+// Module 12399 (DevToolsExperimentsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import FingerprintUtils from "FingerprintUtils" /* 1256 */;
-import ExperimentManager from "ExperimentManager" /* 5664 */;
-import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5867 */;
+import ExperimentManager from "ExperimentManager" /* 5663 */;
+import ExperimentDevToolsUtils from "ExperimentDevToolsUtils" /* 5866 */;
 import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7651 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import useExperimentAssignments from "useExperimentAssignments" /* 12392 */;
+import useExperimentAssignments from "useExperimentAssignments" /* 12397 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
+import ExperimentStore from "ExperimentStore" /* 5659 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import ExperimentConstants from "ExperimentConstants" /* 5661 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import ExperimentConstants from "ExperimentConstants" /* 5660 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -258,7 +258,7 @@ class ExperimentDetails {
     let tmp6Result;
     ({ experiment, override, id, options, onCopyLink } = arg0);
     let tmp = closure_13();
-    let obj = onCopyLink(5865);
+    let obj = onCopyLink(5864);
     const uRLForExperiment = obj.getURLForExperiment(id);
     const items = [uRLForExperiment, onCopyLink];
     const obj2 = { style: obj3, children: items1 };

@@ -1,11 +1,11 @@
-// Module ID: 19742
-// Function ID: 19743
+// Module ID: 19767
+// Function ID: 19768
 // Name: ThreadAutoArchiveBottomSheet
-// Dependencies: [19, 5098, 21, 9980, 6945, 1113, 6948, 2]
+// Dependencies: [19, 5100, 21, 9986, 6945, 1113, 6948, 2]
 
-// Module 19742 (ThreadAutoArchiveBottomSheet)
+// Module 19767 (ThreadAutoArchiveBottomSheet)
 import Fragment from "Fragment" /* 21 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
 import TableRadioRow from "TableRadioRow" /* 6948 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

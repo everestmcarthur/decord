@@ -1,12 +1,12 @@
-// Module ID: 18511
-// Function ID: 18512
+// Module ID: 18532
+// Function ID: 18533
 // Name: useIsEligibleForTierTemplateUpsell
-// Dependencies: [5113, 1071, 504, 15342, 7748, 2]
+// Dependencies: [5115, 1071, 504, 15351, 7748, 2]
 // Exports: default
 
-// Module 18511 (useIsEligibleForTierTemplateUpsell)
+// Module 18532 (useIsEligibleForTierTemplateUpsell)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

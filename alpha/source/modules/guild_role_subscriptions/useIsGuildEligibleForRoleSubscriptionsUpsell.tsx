@@ -1,13 +1,13 @@
-// Module ID: 18510
-// Function ID: 18511
+// Module ID: 18531
+// Function ID: 18532
 // Name: useIsGuildEligibleForRoleSubscriptionsUpsell
-// Dependencies: [5109, 5113, 1389, 1071, 504, 7749, 2]
+// Dependencies: [5111, 5115, 1389, 1071, 504, 7749, 2]
 // Exports: default
 
-// Module 18510 (useIsGuildEligibleForRoleSubscriptionsUpsell)
+// Module 18531 (useIsGuildEligibleForRoleSubscriptionsUpsell)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

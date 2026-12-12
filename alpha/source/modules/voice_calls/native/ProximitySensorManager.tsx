@@ -1,15 +1,15 @@
-// Module ID: 20467
-// Function ID: 20468
+// Module ID: 20492
+// Function ID: 20493
 // Name: ProximitySensorManager
-// Dependencies: [5090, 5822, 5451, 5469, 20468, 5470, 1381, 7619, 2]
+// Dependencies: [5092, 5821, 5449, 5467, 20493, 5468, 1381, 7619, 2]
 
-// Module 20467 (ProximitySensorManager)
-import VoiceCallTypes from "VoiceCallTypes" /* 5470 */;
-import react_nativeDefault from "react-native" /* 20468 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5451 */;
-import AudioRouteStore from "AudioRouteStore" /* 5469 */;
+// Module 20492 (ProximitySensorManager)
+import VoiceCallTypes from "VoiceCallTypes" /* 5468 */;
+import react_nativeDefault from "react-native" /* 20493 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5821 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import AudioRouteStore from "AudioRouteStore" /* 5467 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 

@@ -1,32 +1,32 @@
-// Module ID: 13558
-// Function ID: 13559
+// Module ID: 13564
+// Function ID: 13565
 // Name: GuildPowerupsMultiPerkBottomSheet
-// Dependencies: [17, 21, 5242, 575, 671, 5264, 6050, 13519, 13525, 13526, 13527, 13559, 13528, 13544, 13545, 13550, 13531, 1188, 1113, 5762, 13532, 5776, 2913, 1634, 13560, 7652, 6995, 13563, 13556, 2]
+// Dependencies: [17, 21, 5244, 575, 671, 5266, 6049, 13525, 13531, 13532, 13533, 13565, 13534, 13550, 13551, 13556, 13537, 1188, 1113, 5761, 13538, 5775, 2913, 1634, 13566, 7652, 6995, 13569, 13562, 2]
 // Exports: default
 
-// Module 13558 (GuildPowerupsMultiPerkBottomSheet)
+// Module 13564 (GuildPowerupsMultiPerkBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import themes from "themes" /* 5264 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13519 */;
-import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13525 */;
-import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13526 */;
-import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13527 */;
-import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13528 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13531 */;
-import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13544 */;
-import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13545 */;
-import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13550 */;
-import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13556 */;
-import useGuildPowerupColorConfigDefault from "useGuildPowerupColorConfig" /* 13559 */;
-import usePowerupGroupConfigDefault from "usePowerupGroupConfig" /* 13560 */;
-import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13563 */;
+import themes from "themes" /* 5266 */;
+import useThemeDefault from "useTheme" /* 6049 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13525 */;
+import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13531 */;
+import useGuildPowerupRollbackEnabledDefault from "useGuildPowerupRollbackEnabled" /* 13532 */;
+import useCalculatePowerupCardStatus from "useCalculatePowerupCardStatus" /* 13533 */;
+import useGetGuildPowerupBannerImageDefault from "useGetGuildPowerupBannerImage" /* 13534 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13537 */;
+import useCanGuildPowerupBeToggledDefault from "useCanGuildPowerupBeToggled" /* 13550 */;
+import useGuildPowerupOnActivateDefault from "useGuildPowerupOnActivate" /* 13551 */;
+import useGuildPowerupOnShowDeactivateDefault from "useGuildPowerupOnShowDeactivate" /* 13556 */;
+import GuildPowerupsDisabledWarningDefault from "GuildPowerupsDisabledWarning" /* 13562 */;
+import useGuildPowerupColorConfigDefault from "useGuildPowerupColorConfig" /* 13565 */;
+import usePowerupGroupConfigDefault from "usePowerupGroupConfig" /* 13566 */;
+import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13569 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const usePowerupActiveStatusDefault = usePowerupActiveStatus;
@@ -39,9 +39,9 @@ let obj3;
 let tmp;
 const intl3 = tmp(1113);
 const native = tmp(1188);
-const Text_Text = tmp(5762);
-const components_Button_Button = tmp(5776);
-const GuildPowerupsCardFooter = tmp(13532);
+const Text_Text = tmp(5761);
+const components_Button_Button = tmp(5775);
+const GuildPowerupsCardFooter = tmp(13538);
 function GuildPowerupsMultiPerkCard(arg0) {
   let c1;
   let forceStaticImage;

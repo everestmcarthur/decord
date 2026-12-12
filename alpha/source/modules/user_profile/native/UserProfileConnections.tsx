@@ -1,35 +1,35 @@
-// Module ID: 15919
-// Function ID: 15920
+// Module ID: 15928
+// Function ID: 15929
 // Name: UserProfileConnections
-// Dependencies: [19, 17, 2196, 5298, 7718, 1071, 7691, 21, 1188, 5242, 575, 11963, 5753, 5249, 11968, 11969, 8899, 7690, 7477, 1416, 7975, 5621, 5950, 5673, 7700, 5952, 1113, 5762, 6856, 5957, 12487, 5302, 504, 15920, 7717, 6947, 15923, 2]
+// Dependencies: [19, 17, 2196, 5300, 7718, 1071, 7691, 21, 1188, 5244, 575, 11968, 5752, 5251, 11973, 11974, 8903, 7690, 7477, 1416, 7979, 5620, 5949, 5672, 7700, 5951, 1113, 5761, 6856, 5956, 12492, 5304, 504, 15929, 7717, 6947, 15932, 2]
 // Exports: UserProfileAccountConnectionsCard, UserProfileApplicationRoleConnectionsCard
 
-// Module 15919 (UserProfileConnections)
+// Module 15928 (UserProfileConnections)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5249 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import useToken from "useToken" /* 5753 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import shared from "shared" /* 5251 */;
+import HapticUtils from "HapticUtils" /* 5672 */;
+import useToken from "useToken" /* 5752 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import TableRowGroup from "TableRowGroup" /* 6947 */;
 import Constants2 from "Constants" /* 7691 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7975 */;
-import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 11963 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11968 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11969 */;
-import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15923 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7979 */;
+import ConnectionMetadataVanityItems from "ConnectionMetadataVanityItems" /* 11968 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11973 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11974 */;
+import useUserProfileApplicationRoleConnectionsDefault from "useUserProfileApplicationRoleConnections" /* 15932 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import StreamerModeStore from "StreamerModeStore" /* 5298 */;
+import StreamerModeStore from "StreamerModeStore" /* 5300 */;
 import Constants_mod from "Constants" /* 7718 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import native_mod from "native" /* 1188 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -409,7 +409,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
     tmp7 = null;
     if (null != applicationRoleConnection.platform_username) {
       const obj4 = { variant: "body-xs/medium", color: "text-subtle", children: applicationRoleConnection.platform_username };
-      tmp7 = authStore2(tmp2(5762).Text, obj4);
+      tmp7 = authStore2(tmp2(5761).Text, obj4);
     }
   }
   const items = [tmp7, , ];
@@ -425,7 +425,7 @@ const memoResult = react.memo(function UserAccountConnection(applicationRoleConn
   items[1] = tmp9;
   const obj7 = { style: tmp.poweredByContainer, children: authStore2(Text, obj8) };
   obj8 = { variant: "body-xs/medium", color: "text-muted", children: intl.format(intl3.t.zIT9YA, obj9) };
-  Text = tmp2(5762).Text;
+  Text = tmp2(5761).Text;
   intl = tmp2(1113).intl;
   obj9 = {
     applicationHook() {
@@ -460,7 +460,7 @@ export function UserProfileAccountConnectionsCard(userId) {
   userId = userId.userId;
   const style = userId.style;
   const tmp2 = closure_16();
-  let obj = userId(5302);
+  let obj = userId(5304);
   const theme = obj.useThemeContext().theme;
   const items = [LocaleStore];
   const obj2 = userId(504);
@@ -468,8 +468,8 @@ export function UserProfileAccountConnectionsCard(userId) {
   const items1 = [StreamerModeStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items1, () => StreamerModeStore.hidePersonalInformation);
-  ({ connections, appIdentities } = theme(15920)(userId));
-  theme(15920)(userId);
+  ({ connections, appIdentities } = theme(15929)(userId));
+  theme(15929)(userId);
   const tmp6 = theme;
   if (!stateFromStores) {
     const items2 = [];

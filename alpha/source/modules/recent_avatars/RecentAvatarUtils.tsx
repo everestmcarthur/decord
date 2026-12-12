@@ -1,10 +1,10 @@
-// Module ID: 8720
-// Function ID: 8721
+// Module ID: 8724
+// Function ID: 8725
 // Name: RecentAvatarUtils
 // Dependencies: [1071, 1416, 1450, 1493, 1113, 7359, 1257, 2]
 // Exports: generateAvatarDescription, generateRecentAvatarFileDetails, getImageFormat, getPendingAvatarSrc
 
-// Module 8720 (RecentAvatarUtils)
+// Module 8724 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;

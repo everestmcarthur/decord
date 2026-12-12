@@ -1,7 +1,7 @@
 // Module ID: 7408
 // Function ID: 7409
 // Name: SceneLoadingIndicator
-// Dependencies: [19, 17, 21, 5242, 6701, 7409, 2]
+// Dependencies: [19, 17, 21, 5244, 6701, 7409, 2]
 // Exports: SceneLoadingIndicator
 
 // Module 7408 (SceneLoadingIndicator)
@@ -10,7 +10,7 @@ import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndic
 import NavScrim from "NavScrim" /* 7409 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

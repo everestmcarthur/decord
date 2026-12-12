@@ -1,25 +1,25 @@
-// Module ID: 14408
-// Function ID: 14409
+// Module ID: 14414
+// Function ID: 14415
 // Name: RequestToSpeakActionSheet
-// Dependencies: [32, 19, 17, 502, 5091, 6077, 21, 5242, 575, 504, 5851, 1113, 14409, 14411, 6856, 6083, 8034, 5898, 5671, 8004, 1188, 14413, 5753, 7666, 7693, 6090, 6084, 7652, 6995, 5761, 6947, 14414, 5762, 14419, 2]
+// Dependencies: [32, 19, 17, 502, 5093, 6076, 21, 5244, 575, 504, 5850, 1113, 14415, 14417, 6856, 6082, 8038, 5897, 5670, 8008, 1188, 14419, 5752, 7666, 7693, 6089, 6083, 7652, 6995, 5760, 6947, 14420, 5761, 14425, 2]
 // Exports: default
 
-// Module 14408 (RequestToSpeakActionSheet)
+// Module 14414 (RequestToSpeakActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useAudienceRequestToSpeakStateDefault from "useAudienceRequestToSpeakState" /* 5851 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6083 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8004 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8034 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import useAudienceRequestToSpeakStateDefault from "useAudienceRequestToSpeakState" /* 5850 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5897 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6076 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6082 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8008 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8038 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -28,7 +28,7 @@ let c10;
 let c9;
 let obj2;
 let tmp4;
-const AssetRegistryDefault = tmp4(14413);
+const AssetRegistryDefault = tmp4(14419);
 function ManageSelfSpeakerRow(channel) {
   let Icon;
   let MicrophoneArrowRightIcon;
@@ -47,7 +47,7 @@ function ManageSelfSpeakerRow(channel) {
     id = channel.id;
   }
   const tmp5Result = tmp5(stateFromStores, id);
-  const tmp8 = tmp5Result === tmp(5851).RequestToSpeakStates.ON_STAGE;
+  const tmp8 = tmp5Result === tmp(5850).RequestToSpeakStates.ON_STAGE;
   importDefault = tmp8;
   const intl = tmp(1113).intl;
   const string = intl.string;
@@ -58,9 +58,9 @@ function ManageSelfSpeakerRow(channel) {
     stringResult = string(t["8Joh+p"]);
   }
   if (tmp8) {
-    MicrophoneArrowRightIcon = tmp(14409).GroupArrowDownIcon;
+    MicrophoneArrowRightIcon = tmp(14415).GroupArrowDownIcon;
   } else {
-    MicrophoneArrowRightIcon = tmp(14411).MicrophoneArrowRightIcon;
+    MicrophoneArrowRightIcon = tmp(14417).MicrophoneArrowRightIcon;
   }
   let obj2 = {
     onPress: function handleSetSelfSpeaker() {
@@ -121,7 +121,7 @@ export default function RequestToSpeakActionSheet(channelId) {
   let first1;
   react = undefined;
   const analyticsLocations = channelId.analyticsLocations;
-  const obj = channelId(5753);
+  const obj = channelId(5752);
   const token = obj.useToken(first(575).modules.mobile.TABLE_ROW_PADDING);
   const items = [];
   const tmp6 = closure_11();
@@ -132,8 +132,8 @@ export default function RequestToSpeakActionSheet(channelId) {
   const items1 = [ChannelStore];
   const obj2 = channelId(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
-  const obj3 = channelId(6090);
-  const stageParticipantsCount = obj3.useStageParticipantsCount(channelId, channelId(6084).StageChannelParticipantNamedIndex.ALL_REQUESTED_TO_SPEAK);
+  const obj3 = channelId(6089);
+  const stageParticipantsCount = obj3.useStageParticipantsCount(channelId, channelId(6083).StageChannelParticipantNamedIndex.ALL_REQUESTED_TO_SPEAK);
   const tmp11 = first1(react.useState(0), 2);
   const tmp4 = first;
   first = tmp11[0];
@@ -160,7 +160,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     };
     BottomSheetScrollView = tmp2(6995).BottomSheetScrollView;
     obj7 = { spacing: 8, children: items4 };
-    Stack = tmp2(5761).Stack;
+    Stack = tmp2(5760).Stack;
     const obj8 = {
       spacing: 8,
       onLayout: function handleHeaderLayout(nativeEvent) {
@@ -172,18 +172,18 @@ export default function RequestToSpeakActionSheet(channelId) {
         },
       children: items3
     };
-    const Stack2 = tmp2(5761).Stack;
+    const Stack2 = tmp2(5760).Stack;
     const obj9 = { hasIcons: true, children: items2 };
     const TableRowGroup = tmp2(6947).TableRowGroup;
     const obj10 = { channel: stateFromStores };
-    items2 = [closure_9(tmp2(14414).RequestToSpeakSwitchRow, obj10), ];
+    items2 = [closure_9(tmp2(14420).RequestToSpeakSwitchRow, obj10), ];
     const obj11 = { channel: stateFromStores };
     items2[1] = closure_9(ManageSelfSpeakerRow, obj11);
     items3 = [closure_10(TableRowGroup, obj9), ];
     const obj12 = { style: obj13, children: closure_9(Text, obj14) };
     obj13 = { paddingHorizontal: token };
     obj14 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: format(v5z7q5a, obj15) };
-    Text = tmp2(5762).Text;
+    Text = tmp2(5761).Text;
     const intl = tmp2(1113).intl;
     format = intl.format;
     const _HermesInternal = HermesInternal;
@@ -193,7 +193,7 @@ export default function RequestToSpeakActionSheet(channelId) {
     items4 = [closure_10(Stack2, obj8), ];
     const _Math = Math;
     const obj16 = { channel: stateFromStores, height: Math.max(first1 - first - 8, 0) };
-    const tmp4Result = tmp4(14419);
+    const tmp4Result = tmp4(14425);
     items4[1] = closure_9(tmp4Result, obj16);
     tmp15 = closure_9(AnalyticsLocationProvider, obj4);
   }

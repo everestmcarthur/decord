@@ -1,23 +1,23 @@
-// Module ID: 10980
-// Function ID: 10981
+// Module ID: 10983
+// Function ID: 10984
 // Name: MessageNotificationHeader
-// Dependencies: [19, 17, 5243, 5184, 1389, 21, 5242, 575, 5762, 5858, 1092, 6795, 6797, 6754, 504, 2]
+// Dependencies: [19, 17, 5245, 5186, 1389, 21, 5244, 575, 5761, 5857, 1092, 6795, 6797, 6754, 504, 2]
 // Exports: SimpleNotificationHeader, default
 
-// Module 10980 (MessageNotificationHeader)
+// Module 10983 (MessageNotificationHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelName from "useChannelName" /* 5858 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useChannelName from "useChannelName" /* 5857 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -190,7 +190,7 @@ export default function MessageNotificationHeader(locationTextColor) {
   if (tmp17Result) {
     const obj5 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: items1, children: author.nick };
     items1 = [tmp.primaryText, tmp6];
-    tmp17Result = tmp17(tmp2(5762).Text, obj5);
+    tmp17Result = tmp17(tmp2(5761).Text, obj5);
   }
   items2 = [tmp17Result, ];
   let tmp17Result2 = null != tmp10;

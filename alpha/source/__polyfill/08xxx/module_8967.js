@@ -1,20 +1,43 @@
 // Module ID: 8967
 // Function ID: 8968
-// Dependencies: [8968, 8969, 8970, 5282, 8960]
+// Dependencies: [8968, 8969, 8976, 5284]
 
 // Module 8967
-import normalizeColor2 from "normalizeColor" /* 8960 */;
 import _mod8968 from "module_8968" /* 8968 */;
-import normalizeColor3 from "normalizeColor" /* 8969 */;
-import merged22 from "merged2" /* 8970 */;
-import "module_5282";
-import module_5282_mod from "module_5282" /* 5282 */;
+import _mod8976 from "module_8976" /* 8976 */;
+import DeprecatedStyleSheetPropType_mod from "DeprecatedStyleSheetPropType" /* 8969 */;
+import module_5284_mod from "module_5284" /* 5284 */;
+import "module_5284";
 
-let module_5282;
-const obj = { backfaceVisibility: module_5282.oneOf(["visible", "hidden"]), backgroundColor: normalizeColor2, borderColor: normalizeColor2, borderTopColor: normalizeColor2, borderRightColor: normalizeColor2, borderBottomColor: normalizeColor2, borderLeftColor: normalizeColor2, borderStartColor: normalizeColor2, borderEndColor: normalizeColor2, borderRadius: module_5282.number, borderTopLeftRadius: module_5282.number, borderTopRightRadius: module_5282.number, borderTopStartRadius: module_5282.number, borderTopEndRadius: module_5282.number, borderBottomLeftRadius: module_5282.number, borderBottomRightRadius: module_5282.number, borderBottomStartRadius: module_5282.number, borderBottomEndRadius: module_5282.number, borderStyle: module_5282.oneOf(["solid", "dotted", "dashed"]), borderWidth: module_5282.number, borderTopWidth: module_5282.number, borderRightWidth: module_5282.number, borderBottomWidth: module_5282.number, borderLeftWidth: module_5282.number, opacity: module_5282.number, elevation: module_5282.number };
-const size = Object.assign(_mod8968);
-const normalizeColor = Object.assign(normalizeColor3);
-const merged2 = Object.assign(merged22);
-module_5282 = module_5282_mod;
+let DeprecatedStyleSheetPropType;
+let items;
+let items1;
+let module_5284;
+let oneOfType;
+let oneOfType2;
+const obj = { style: DeprecatedStyleSheetPropType(_mod8976), source: oneOfType(items), blurRadius: module_5284.number, defaultSource: module_5284.number, loadingIndicatorSource: oneOfType2(items1), progressiveRenderingEnabled: module_5284.bool, fadeDuration: module_5284.number, internal_analyticTag: module_5284.string, onLoadStart: module_5284.func, onError: module_5284.func, onLoad: module_5284.func, onLoadEnd: module_5284.func, testID: module_5284.string, resizeMethod: module_5284.oneOf(["auto", "resize", "scale"]), resizeMode: module_5284.oneOf(["cover", "contain", "stretch", "repeat", "center"]) };
+const module_8968 = Object.assign(_mod8968);
+DeprecatedStyleSheetPropType = DeprecatedStyleSheetPropType_mod;
+module_5284 = module_5284_mod;
+oneOfType = module_5284.oneOfType;
+module_5284 = module_5284_mod;
+const shape = module_5284.shape;
+const obj2 = { uri: module_5284.string, headers: module_5284.objectOf(module_5284.string) };
+module_5284 = module_5284_mod;
+items = [shape(obj2), module_5284.number, ];
+module_5284 = module_5284_mod;
+const arrayOf = module_5284.arrayOf;
+module_5284 = module_5284_mod;
+const size = { uri: module_5284.string, width: module_5284.number, height: module_5284.number, headers: module_5284.objectOf(module_5284.string) };
+const shape2 = module_5284.shape;
+items[2] = arrayOf(shape2(size));
+module_5284 = module_5284_mod;
+oneOfType2 = module_5284.oneOfType;
+module_5284 = module_5284_mod;
+items1 = [, ];
+const obj3 = { uri: module_5284.string };
+items1[0] = module_5284.shape(obj3);
+items1[1] = module_5284.number;
+module_5284 = module_5284_mod;
 
 export default obj;

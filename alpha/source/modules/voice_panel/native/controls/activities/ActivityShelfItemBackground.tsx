@@ -1,15 +1,15 @@
-// Module ID: 20119
-// Function ID: 20120
+// Module ID: 20144
+// Function ID: 20145
 // Name: ActivityShelfItemBackground
-// Dependencies: [32, 19, 21, 5242, 6710, 13065, 5958, 2]
+// Dependencies: [32, 19, 21, 5244, 6710, 13070, 5957, 2]
 
-// Module 20119 (ActivityShelfItemBackground)
+// Module 20144 (ActivityShelfItemBackground)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import NativeViewDefault from "NativeView" /* 6710 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

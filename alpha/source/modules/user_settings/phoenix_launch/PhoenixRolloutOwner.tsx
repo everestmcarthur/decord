@@ -1,11 +1,11 @@
-// Module ID: 20465
-// Function ID: 20466
+// Module ID: 20490
+// Function ID: 20491
 // Name: PhoenixRolloutOwner
-// Dependencies: [13406, 2]
+// Dependencies: [13412, 2]
 // Exports: hasRolloutOwnerLeft
 
-// Module 20465 (PhoenixRolloutOwner)
-import MultiAccountStore from "MultiAccountStore" /* 13406 */;
+// Module 20490 (PhoenixRolloutOwner)
+import MultiAccountStore from "MultiAccountStore" /* 13412 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/PhoenixRolloutOwner.tsx");

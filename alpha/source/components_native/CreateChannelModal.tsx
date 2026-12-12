@@ -1,19 +1,19 @@
-// Module ID: 9195
-// Function ID: 9196
+// Module ID: 9199
+// Function ID: 9200
 // Name: CreateChannelModal
-// Dependencies: [32, 19, 17, 5095, 5109, 5091, 5113, 5174, 5184, 1389, 1071, 8007, 21, 5242, 575, 6804, 6812, 6825, 6821, 6818, 6811, 6830, 6802, 6810, 6822, 6820, 6817, 6809, 6829, 1113, 5762, 2195, 5303, 6856, 6949, 8247, 1188, 7352, 504, 38, 5858, 6078, 9196, 9197, 1506, 9198, 9200, 5621, 6884, 9203, 7914, 9204, 12, 9206, 5761, 6969, 6947, 9208, 9215, 7711, 6819, 8097, 9219, 5849, 9228, 1266, 9242, 6718, 7368, 2]
+// Dependencies: [32, 19, 17, 5097, 5111, 5093, 5115, 5176, 5186, 1389, 1071, 8011, 21, 5244, 575, 6804, 6812, 6825, 6821, 6818, 6811, 6830, 6802, 6810, 6822, 6820, 6817, 6809, 6829, 1113, 5761, 2195, 5305, 6856, 6949, 8251, 1188, 7352, 504, 38, 5857, 6077, 9200, 9201, 1506, 9202, 9204, 5620, 6884, 9207, 7918, 9208, 12, 9210, 5760, 6969, 6947, 9212, 9219, 7711, 6819, 8101, 9223, 5848, 9232, 1266, 9246, 6718, 7368, 2]
 // Exports: default
 
-// Module 9195 (CreateChannelModal)
+// Module 9199 (CreateChannelModal)
 import nativeDefault from "native" /* 575 */;
 import intl16 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import ChannelRecord from "ChannelRecord" /* 5095 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import react_native from "react-native" /* 5303 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
+import ChannelRecord from "ChannelRecord" /* 5097 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import react_native from "react-native" /* 5305 */;
+import ChannelUtils from "ChannelUtils" /* 5848 */;
 import reactDefault from "react" /* 6718 */;
 import TextLockIcon from "TextLockIcon" /* 6802 */;
 import TextIcon from "TextIcon" /* 6804 */;
@@ -31,21 +31,21 @@ import AppsLockIcon from "AppsLockIcon" /* 6829 */;
 import AppsIcon from "AppsIcon" /* 6830 */;
 import NavigatorHeader from "NavigatorHeader" /* 6884 */;
 import FormRadio from "FormRadio" /* 6949 */;
-import HeaderActionButton from "HeaderActionButton" /* 7914 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8007 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9203 */;
-import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9206 */;
+import HeaderActionButton from "HeaderActionButton" /* 7918 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8011 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9207 */;
+import sanitizeChannelNameDefault from "sanitizeChannelName" /* 9210 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore_mod from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore_mod from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -134,11 +134,11 @@ function ChannelTypeRow(selected) {
     intl13 = tmp2(1113).intl;
     obj9 = { children: items };
     const obj10 = { variant: "body-xs/normal", color: "text-muted", children: intl14.string(intl16.t.JyCrwS) };
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5761).Text;
     intl14 = tmp2(1113).intl;
     items = [closure_20(Text, obj10), ];
     obj11 = { variant: "body-xs/normal", children: format(v2Sapx1, obj12) };
-    const Text2 = tmp2(5762).Text;
+    const Text2 = tmp2(5761).Text;
     const intl15 = tmp2(1113).intl;
     format = intl15.format;
     obj12 = { hcArticleUrl: obj15.getCreatorSupportArticleURL(constants3.MEDIA_CHANNEL) };
@@ -170,7 +170,7 @@ function ChannelTypeRow(selected) {
   if (true === isBeta) {
     const obj16 = { style: tmp.horizontalContainer, children: items1 };
     const obj17 = { text: label };
-    items1 = [closure_20(tmp2(8247).FormLabel, obj17), ];
+    items1 = [closure_20(tmp2(8251).FormLabel, obj17), ];
     const obj18 = { size: native.BetaSizes.SMALL };
     const BetaTag = tmp2(1188).BetaTag;
     items1[1] = closure_20(BetaTag, obj18);

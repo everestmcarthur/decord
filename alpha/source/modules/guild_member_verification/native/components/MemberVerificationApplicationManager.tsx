@@ -1,13 +1,13 @@
-// Module ID: 20358
-// Function ID: 20359
+// Module ID: 20383
+// Function ID: 20384
 // Name: MemberVerificationApplicationManager
-// Dependencies: [5274, 5275, 7619, 5670, 5277, 6640, 6654, 2]
+// Dependencies: [5276, 5277, 7619, 5669, 5279, 6640, 6654, 2]
 
-// Module 20358 (MemberVerificationApplicationManager)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5277 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5274 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+// Module 20383 (MemberVerificationApplicationManager)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5669 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 18086
-// Function ID: 18087
+// Module ID: 18105
+// Function ID: 18106
 // Name: SettingsSecureFramesVerificationsScreen
-// Dependencies: [19, 17, 1389, 21, 5242, 9344, 6856, 1113, 6865, 6940, 5762, 7363, 1506, 504, 5297, 9084, 18082, 7626, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 9348, 6856, 1113, 6865, 6940, 5761, 7363, 1506, 504, 5299, 9088, 18101, 7626, 2]
 // Exports: default
 
-// Module 18086 (SettingsSecureFramesVerificationsScreen)
+// Module 18105 (SettingsSecureFramesVerificationsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9344 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9348 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, navigation;
@@ -76,10 +76,10 @@ function ClearVerificationsListFooter(userId) {
   }, items);
   const TableRow = userId(6856).TableRow;
   ({ variant: "body-md/semibold", color: "text-feedback-critical", children: intl.string(userId(1113).t["2xL5lu"]) });
-  const Text = userId(5762).Text;
+  const Text = userId(5761).Text;
   intl = userId(1113).intl;
   ({ variant: "body-xs/medium", color: "text-subtle", children: intl2.string(userId(1113).t.kgAfXN) });
-  const Text2 = userId(5762).Text;
+  const Text2 = userId(5761).Text;
   intl2 = userId(1113).intl;
   return <TableRow label={null} subLabel={null} onPress={callback} start end />;
 }
@@ -101,7 +101,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
   let items = [UserStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items, () => UserStore.getUser(userId));
-  const obj4 = navigation(5297);
+  const obj4 = navigation(5299);
   dependencyMap = obj4.getFormattedName(stateFromStores, false);
   const layoutEffect = secureFramesUserVerifiedKeys.useLayoutEffect(() => {
     let intl;
@@ -117,7 +117,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
     intl = intl3.intl;
     setOptions(obj);
   });
-  const obj5 = userId(18082);
+  const obj5 = userId(18101);
   secureFramesUserVerifiedKeys = obj5.useSecureFramesUserVerifiedKeys(userId);
   const items1 = [userId, secureFramesUserVerifiedKeys];
   const items2 = [navigation, secureFramesUserVerifiedKeys];

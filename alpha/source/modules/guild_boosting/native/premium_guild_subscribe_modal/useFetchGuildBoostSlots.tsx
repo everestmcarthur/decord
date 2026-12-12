@@ -1,14 +1,14 @@
-// Module ID: 13600
-// Function ID: 13601
+// Module ID: 13606
+// Function ID: 13607
 // Name: useFetchGuildBoostSlots
-// Dependencies: [5, 32, 19, 8510, 2124, 504, 1091, 10253, 8512, 2]
+// Dependencies: [5, 32, 19, 8514, 2124, 504, 1091, 10259, 8516, 2]
 // Exports: default
 
-// Module 13600 (useFetchGuildBoostSlots)
+// Module 13606 (useFetchGuildBoostSlots)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8510 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8514 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ export default function useFetchGuildBoostSlots() {
               const obj4 = { value, done: true };
               return obj4;
             } else {
-              return { value: "IconComponent", done: "IconComponent" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -97,7 +97,7 @@ export default function useFetchGuildBoostSlots() {
               } else {
                 c1(false);
                 c2 = 3;
-                return { value: "IconComponent", done: "IconComponent" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp11) {
               c2 = 3;

@@ -1,25 +1,25 @@
-// Module ID: 18251
-// Function ID: 18252
+// Module ID: 18270
+// Function ID: 18271
 // Name: MainTabsNavigatorPanel
-// Dependencies: [32, 19, 17, 1071, 5098, 21, 3, 5242, 575, 18252, 5418, 1507, 5420, 11898, 11896, 11899, 18253, 5827, 18254, 5802, 1108, 18255, 8012, 18258, 1659, 6886, 9102, 11701, 18259, 18260, 7023, 18267, 18268, 18960, 18961, 18962, 19658, 18745, 2]
+// Dependencies: [32, 19, 17, 1071, 5100, 21, 3, 5244, 575, 18271, 5416, 1507, 5418, 11903, 11901, 11904, 18272, 5826, 18273, 5801, 1108, 18274, 8016, 18277, 1659, 6886, 9106, 11706, 18278, 18279, 7023, 18286, 18287, 18981, 18982, 18983, 19683, 18766, 2]
 
-// Module 18251 (MainTabsNavigatorPanel)
+// Module 18270 (MainTabsNavigatorPanel)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
-import transitionToChannel from "transitionToChannel" /* 5802 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8012 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18252 */;
-import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18253 */;
-import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18258 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import transitionToChannel from "transitionToChannel" /* 5801 */;
+import ChatInputUtils from "ChatInputUtils" /* 5826 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8016 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18271 */;
+import PanelsNavigationUtils from "PanelsNavigationUtils" /* 18272 */;
+import ChannelScreenAnimatedFrameDefault from "ChannelScreenAnimatedFrame" /* 18277 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let logger, navigation, set;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   let tmp77;
   let tmp78;
   let type1;
-  const f135985 = () => first4;
+  const f136219 = () => first4;
   let flag = showHeaderGradient.showHeaderGradient;
   if (flag === undefined) {
     flag = true;
@@ -191,9 +191,9 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     const obj = navigation(drawerWidth[9]);
     return obj.isActiveTabsGuilds(navigation.getState());
   });
-  [tmp25, c3] = obj3.useState(f135985);
+  [tmp25, c3] = obj3.useState(f136219);
   const items3 = [navigation];
-  _slicedToArray(obj3.useState(f135985), 2);
+  _slicedToArray(obj3.useState(f136219), 2);
   const effect1 = obj3.useEffect(() => {
     let addListenerResult1;
     let state;
@@ -382,7 +382,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
           movePanel(true, false, 0, true);
         }
       } else if (movePanel(false, false, 0, false)) {
-        const tmp4Result = tmp4(5827);
+        const tmp4Result = tmp4(5826);
         tmp4Result.dismissKeyboard();
       }
     }

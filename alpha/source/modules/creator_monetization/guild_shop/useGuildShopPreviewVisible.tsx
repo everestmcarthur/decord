@@ -1,11 +1,11 @@
 // Module ID: 7761
 // Function ID: 7762
 // Name: useGuildShopPreviewVisible
-// Dependencies: [5174, 1071, 5273, 5074, 563, 7746, 2]
+// Dependencies: [5176, 1071, 5275, 5076, 563, 7746, 2]
 // Exports: useGuildShopPreviewVisible
 
 // Module 7761 (useGuildShopPreviewVisible)
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

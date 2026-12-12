@@ -1,14 +1,14 @@
-// Module ID: 6059
-// Function ID: 6060
+// Module ID: 6058
+// Function ID: 6059
 // Name: ReferralTrialStore
-// Dependencies: [1389, 1071, 6060, 1087, 504, 572, 2]
+// Dependencies: [1389, 1071, 6059, 1087, 504, 572, 2]
 
-// Module 6059 (ReferralTrialStore)
+// Module 6058 (ReferralTrialStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6060 */;
+import ReferralTrialActionCreators from "ReferralTrialActionCreators" /* 6059 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

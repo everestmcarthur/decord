@@ -1,44 +1,44 @@
-// Module ID: 19030
-// Function ID: 19031
+// Module ID: 19051
+// Function ID: 19052
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 1389, 2124, 7858, 7817, 5425, 7825, 5437, 21, 5242, 575, 1506, 19031, 1634, 19032, 1648, 1712, 504, 19033, 7813, 10817, 7667, 19034, 15177, 19036, 19037, 5440, 19038, 5953, 1113, 4381, 5426, 19039, 10828, 10837, 1659, 19040, 12938, 19042, 1500, 9281, 7887, 7843, 19043, 19048, 13888, 19078, 5671, 19079, 10815, 19139, 13897, 19145, 17219, 19149, 5952, 19151, 19152, 19154, 19168, 19169, 7828, 14699, 14706, 1507, 19170, 19171, 12527, 19174, 19175, 19184, 19185, 19186, 10813, 10133, 19187, 7908, 10613, 5762, 5776, 19188, 19189, 10839, 19101, 19212, 5418, 5417, 6890, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 2124, 7862, 7818, 5423, 7826, 5435, 21, 5244, 575, 1506, 19052, 1634, 19053, 1648, 1712, 504, 19054, 7813, 10824, 7667, 19055, 15185, 19057, 19058, 5438, 19059, 5952, 1113, 4381, 5424, 19060, 10836, 10843, 1659, 19061, 12943, 19063, 1500, 9285, 7891, 7847, 19064, 19069, 13894, 19099, 5670, 19100, 10822, 19160, 13903, 19166, 17231, 19170, 5951, 19172, 19173, 19175, 19189, 19190, 7829, 14705, 14712, 1507, 19191, 19192, 12532, 19195, 19196, 19205, 19206, 19207, 10820, 10139, 19208, 7912, 10620, 5761, 5775, 19209, 19210, 10845, 19122, 19233, 5416, 5415, 6890, 2]
 // Exports: default
 
-// Module 19030 (ConjureChatScene)
+// Module 19051 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
-import RootNavigationRef from "RootNavigationRef" /* 5418 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5425 */;
-import FramesConstants from "FramesConstants" /* 5437 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
+import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
 import useNavigatorBackPressHandler from "useNavigatorBackPressHandler" /* 6890 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7813 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7828 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7887 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10815 */;
-import ConjureRemix from "ConjureRemix" /* 10817 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13897 */;
-import restartFrames from "restartFrames" /* 14706 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19037 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 19040 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19079 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19139 */;
-import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19145 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 19154 */;
-import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19175 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 7829 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7891 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10822 */;
+import ConjureRemix from "ConjureRemix" /* 10824 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13903 */;
+import restartFrames from "restartFrames" /* 14712 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19058 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19061 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 19100 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19160 */;
+import ConjureConnectToolSheet from "ConjureConnectToolSheet" /* 19166 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 19175 */;
+import ConjureChatMoreSheet from "ConjureChatMoreSheet" /* 19196 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7858 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7817 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7825 */;
+import ConjureConnectionStore_mod from "ConjureConnectionStore" /* 7862 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7818 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7826 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -47,7 +47,7 @@ const ConjureConnectToolSheetDefault = ConjureConnectToolSheet;
 const ConjureHistorySheetDefault = ConjureHistorySheet;
 const ConjureChatMoreSheetDefault = ConjureChatMoreSheet;
 const ConjureProjectStore = ConjureProjectStore2;
-let _require, c6, c7, closure_3, closure_4, navigation;
+let _require, c6, navigation;
 
 let closure_12;
 let closure_19;
@@ -142,6 +142,7 @@ export default function ConjureChatScene(guildId) {
   let Text3;
   let _undefined;
   let c20;
+  let closure_3;
   let entryPoint;
   let frameLaunchParams;
   let has_activity;
@@ -552,7 +553,7 @@ export default function ConjureChatScene(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -588,7 +589,7 @@ export default function ConjureChatScene(guildId) {
             open("CONJURE_PREVIEW_BOT_INSTALL_FAILED", obj);
           }
           navigation = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp16) {
         navigation = 3;
@@ -971,147 +972,99 @@ export default function ConjureChatScene(guildId) {
     let obj7;
     closure_0 = arg0;
     let closure_1 = value;
-    if (c7 === 2) {
-      c7 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    if (1 === c6) {
       if (arg0 === 1) {
+        let c7 = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        c7 = 3;
+        const obj5 = { value, done: true };
+        return obj5;
+      } else if (!ref.current) {
+        ref.current = true;
+        const obj6 = { text: intl2.string(projectId(navigation[33]).qqlUiW), icon: closure_0(navigation[56]).UndoIcon };
+        const open = projectId(navigation[31]).open;
+        const tmp40 = projectId(navigation[31]);
+        intl2 = closure_0(navigation[32]).intl;
+        open("CONJURE_VERSION_RESTORING", obj6);
+        let c5 = 2;
+        c6 = 4;
+        c7 = 1;
+        const obj8 = { value: obj7.restoreSourceHistoryEntry(closure_1, closure_0.sha), done: false };
+        obj7 = closure_0(navigation[57]);
+        return obj8;
       }
+    } else if (2 === c6) {
+      c5 = 0;
+      ref.current = false;
+      throw closure_4;
+    } else if (3 === c6) {
+      const presentError = closure_0(navigation[58]).presentError;
+      const tmp23 = closure_0(navigation[58]);
+      const intl = closure_0(navigation[32]).intl;
+      presentError(intl.string(projectId(navigation[33])["PSdo+w"]));
+      c5 = 0;
+      ref.current = false;
+      c7 = 3;
+      const obj9 = { value: undefined, done: true };
+      return obj9;
     } else {
-      let c5;
-      try {
-        let closure_2;
-        let c1;
-        c7 = 2;
-        if (0 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_3 = tmp;
-            closure_2 = tmp4;
-            c1 = undefined;
-            let tmp55 = closure_1;
-            if (closure_1 === undefined) {
-              tmp55 = null;
-            }
-            c1 = tmp55;
-            closure_2 = undefined;
-            c6 = 1;
+      if (4 === c6) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          ref.current = false;
+          c7 = 3;
+          const obj10 = { value, done: true };
+          return obj10;
+        } else {
+          c5 = 1;
+          const obj11 = { text: formatToPlainString(Z4n6LX, obj13), icon: closure_0(navigation[56]).UndoIcon };
+          const open2 = projectId(navigation[31]).open;
+          const tmp73 = projectId(navigation[31]);
+          const intl3 = closure_0(navigation[32]).intl;
+          formatToPlainString = intl3.formatToPlainString;
+          obj13 = { title: obj15.versionTitle(closure_0.subject).short };
+          Z4n6LX = projectId(navigation[33]).Z4n6LX;
+          obj15 = closure_0(navigation[59]);
+          open2("CONJURE_VERSION_RESTORED", obj11);
+          if (null != c1) {
+            c6 = 5;
             c7 = 1;
-            return { value: "format", done: null };
+            const obj14 = { value: obj2.rewindDataAfterVersionRestore(closure_1, c1), done: false };
+            obj2 = closure_0(navigation[60]);
+            return obj14;
           }
-        } else {
-          if (1 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              const obj5 = { value, done: true };
-              return obj5;
-            } else if (!ref.current) {
-              ref.current = true;
-              const obj6 = { text: intl2.string(projectId(navigation[33]).qqlUiW), icon: closure_0(navigation[56]).UndoIcon };
-              const open = projectId(navigation[31]).open;
-              const tmp40 = projectId(navigation[31]);
-              intl2 = closure_0(navigation[32]).intl;
-              open("CONJURE_VERSION_RESTORING", obj6);
-              c5 = 2;
-              c6 = 4;
-              c7 = 1;
-              const obj8 = { value: obj7.restoreSourceHistoryEntry(closure_1, closure_0.sha), done: false };
-              obj7 = closure_0(navigation[57]);
-              return obj8;
-            }
-          } else if (2 === c6) {
-            c5 = 0;
-            ref.current = false;
-            throw closure_4;
-          } else if (3 === c6) {
-            const presentError = closure_0(navigation[58]).presentError;
-            const tmp23 = closure_0(navigation[58]);
-            const intl = closure_0(navigation[32]).intl;
-            presentError(intl.string(projectId(navigation[33])["PSdo+w"]));
-            c5 = 0;
-            ref.current = false;
-            c7 = 3;
-            const obj9 = { value: undefined, done: true };
-            return obj9;
-          } else {
-            if (4 === c6) {
-              if (arg0 === 1) {
-                c7 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 0;
-                ref.current = false;
-                c7 = 3;
-                const obj10 = { value, done: true };
-                return obj10;
-              } else {
-                c5 = 1;
-                const obj11 = { text: formatToPlainString(Z4n6LX, obj13), icon: closure_0(navigation[56]).UndoIcon };
-                const open2 = projectId(navigation[31]).open;
-                const tmp73 = projectId(navigation[31]);
-                const intl3 = closure_0(navigation[32]).intl;
-                formatToPlainString = intl3.formatToPlainString;
-                obj13 = { title: obj15.versionTitle(closure_0.subject).short };
-                Z4n6LX = projectId(navigation[33]).Z4n6LX;
-                obj15 = closure_0(navigation[59]);
-                open2("CONJURE_VERSION_RESTORED", obj11);
-                if (null != c1) {
-                  c6 = 5;
-                  c7 = 1;
-                  const obj14 = { value: obj2.rewindDataAfterVersionRestore(closure_1, c1), done: false };
-                  obj2 = closure_0(navigation[60]);
-                  return obj14;
-                }
-              }
-            } else if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 0;
-              ref.current = false;
-              c7 = 3;
-              const obj = { value, done: true };
-              return obj;
-            } else {
-              closure_2 = value;
-              if (null != closure_2) {
-                const obj12 = closure_0(navigation[58]);
-                obj12.presentError(closure_2);
-              }
-            }
-            c5 = 0;
-            ref.current = false;
-          }
-          c7 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
         }
-      } catch (tmp56) {
-        closure_4 = tmp56;
-        if (0 === c5) {
-          c7 = 3;
-          throw tmp56;
-        } else if (1 === tmp58) {
-          c6 = 2;
-        } else {
-          c6 = 3;
+      } else if (arg0 === 1) {
+        c7 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 0;
+        ref.current = false;
+        c7 = 3;
+        const obj = { value, done: true };
+        return obj;
+      } else {
+        let closure_2 = value;
+        if (null != closure_2) {
+          const obj12 = closure_0(navigation[58]);
+          obj12.presentError(closure_2);
         }
       }
+      c5 = 0;
+      ref.current = false;
     }
+    yield "JSON";
+    closure_2 = tmp4;
+    let tmp55 = closure_1;
+    if (closure_1 === undefined) {
+      tmp55 = null;
+    }
+    c1 = tmp55;
+    return "formatToPlainString";
   });
   const items42 = [projectId];
   callback7 = useCallback(function() {

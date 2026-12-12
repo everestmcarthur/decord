@@ -1,15 +1,15 @@
-// Module ID: 10293
-// Function ID: 10294
+// Module ID: 10299
+// Function ID: 10300
 // Name: showSpendingLimitReachedAlert
-// Dependencies: [5915, 5917, 8340, 5670, 1113, 10294, 8390, 5952, 2881, 2]
+// Dependencies: [5914, 5916, 8344, 5669, 1113, 10300, 8394, 5951, 2881, 2]
 // Exports: isSpendingLimitError, showSpendingLimitReachedAlert
 
-// Module 10293 (showSpendingLimitReachedAlert)
+// Module 10299 (showSpendingLimitReachedAlert)
 import _modDef2881 from "module_2881" /* 2881 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
-import LayerActionCreators from "LayerActionCreators" /* 8390 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10294 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5669 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5914 */;
+import LayerActionCreators from "LayerActionCreators" /* 8394 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10300 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/native/showSpendingLimitReachedAlert.tsx");
@@ -17,8 +17,8 @@ const result = size.fileFinishedImporting("modules/parent_tools/native/showSpend
 export function isSpendingLimitError(billingError) {
   let tmp3 = billingError instanceof V6OrEarlierAPIError.BillingError;
   if (tmp3) {
-    tmp3 = billingError.code === tmp(5917).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5917).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
-    const tmp4 = billingError.code === tmp(5917).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5917).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
+    tmp3 = billingError.code === tmp(5916).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5916).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
+    const tmp4 = billingError.code === tmp(5916).ErrorCodes.BILLING_SPENDING_LIMIT_REACHED || billingError.code === tmp(5916).ErrorCodes.BILLING_SPENDING_LIMIT_WILL_EXCEED;
   }
   return tmp3;
 }
@@ -30,7 +30,7 @@ export function showSpendingLimitReachedAlert() {
   let intl4;
   let obj4;
   let tmp = activeLinkUserIds;
-  let obj = activeLinkUserIds(8340);
+  let obj = activeLinkUserIds(8344);
   activeLinkUserIds = obj.getActiveLinkUserIds();
   const obj2 = { title: intl.string(activeLinkUserIds(1113).t.QJKKrT), body: intl2.string(activeLinkUserIds(1113).t["73Islf"]), isDismissable: true };
   const show = actions_AlertActionCreatorsDefault.show;

@@ -1,14 +1,14 @@
-// Module ID: 5670
-// Function ID: 5671
+// Module ID: 5669
+// Function ID: 5670
 // Name: actions/AlertActionCreators
-// Dependencies: [19, 21, 5671, 572, 5684, 1113, 5688, 5794, 5794, 2125, 2]
+// Dependencies: [19, 21, 5670, 572, 5683, 1113, 5687, 5793, 5793, 2125, 2]
 
-// Module 5670 (actions/AlertActionCreators)
+// Module 5669 (actions/AlertActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import useAlertStore from "useAlertStore" /* 5683 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -152,11 +152,11 @@ let obj = {
     }
     if (!tmp7) {
       if (flag) {
-        const obj4 = merged(5671);
+        const obj4 = merged(5670);
         obj4.hideActionSheet();
       }
       if (null != c6) {
-        const obj5 = confirmText(5684);
+        const obj5 = confirmText(5683);
         obj5.dismissAlert(c6);
       }
       const obj6 = merged(572);
@@ -168,10 +168,10 @@ let obj = {
       ({ cancelText, onConfirm: c3, onCancel: c4 } = merged);
       c5 = false;
       ({ title, body: body2, children, confirmColor } = merged);
-      const openAlert = confirmText(5684).openAlert;
-      const tmp30 = confirmText(5684);
+      const openAlert = confirmText(5683).openAlert;
+      const tmp30 = confirmText(5683);
       const obj3 = { title, content: body2, extraContent: children, actions: tmp32(tmp33, obj10) };
-      const AlertModal = confirmText(5688).AlertModal;
+      const AlertModal = confirmText(5687).AlertModal;
       const obj7 = {
         variant: obj9.getAlertButtonVariant(confirmColor),
         text: confirmText,
@@ -182,8 +182,8 @@ let obj = {
             }
           }
       };
-      const AlertActionButton = confirmText(5688).AlertActionButton;
-      obj9 = confirmText(5794);
+      const AlertActionButton = confirmText(5687).AlertActionButton;
+      obj9 = confirmText(5793);
       const items = [c3(AlertActionButton, obj7), ];
       let tmp31Result = null;
       const tmp29 = confirmText;
@@ -200,7 +200,7 @@ let obj = {
                 }
               }
         };
-        tmp31Result = tmp31(tmp29(5688).AlertActionButton, obj8);
+        tmp31Result = tmp31(tmp29(5687).AlertActionButton, obj8);
       }
       obj10 = { children: items };
       items[1] = tmp31Result;
@@ -218,14 +218,14 @@ let obj = {
       }, obj11);
     } else {
       if (null != c6) {
-        const obj2 = confirmText(5684);
+        const obj2 = confirmText(5683);
         obj2.dismissAlert(c6);
         c6 = null;
       }
       const self = this;
       const obj12 = {
         importer() {
-            const promise = asyncRequire(5794, dependencyMap.paths);
+            const promise = asyncRequire(5793, dependencyMap.paths);
             return promise.then((result) => {
               let closure_0 = result.default;
               return (arg0) => {

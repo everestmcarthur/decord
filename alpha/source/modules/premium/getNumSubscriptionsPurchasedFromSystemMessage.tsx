@@ -1,10 +1,10 @@
-// Module ID: 8507
-// Function ID: 8508
+// Module ID: 8511
+// Function ID: 8512
 // Name: getNumSubscriptionsPurchasedFromSystemMessage
 // Dependencies: [2]
 // Exports: default
 
-// Module 8507 (getNumSubscriptionsPurchasedFromSystemMessage)
+// Module 8511 (getNumSubscriptionsPurchasedFromSystemMessage)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/getNumSubscriptionsPurchasedFromSystemMessage.tsx");

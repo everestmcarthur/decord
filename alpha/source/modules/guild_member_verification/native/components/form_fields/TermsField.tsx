@@ -1,7 +1,7 @@
 // Module ID: 6721
 // Function ID: 6722
 // Name: TermsField
-// Dependencies: [19, 17, 21, 5242, 6722, 6855, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 6722, 6855, 1113, 2]
 // Exports: default
 
 // Module 6721 (TermsField)
@@ -11,7 +11,7 @@ import TermsFieldListDefault from "TermsFieldList" /* 6722 */;
 import TableCheckboxRow2 from "TableCheckboxRow" /* 6855 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

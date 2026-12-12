@@ -1,23 +1,23 @@
-// Module ID: 21027
-// Function ID: 21028
+// Module ID: 21051
+// Function ID: 21052
 // Name: ParentalConsentConnectionHeader
-// Dependencies: [19, 17, 1389, 21, 5242, 6942, 575, 1634, 504, 5762, 5910, 1113, 3247, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 6942, 575, 1634, 504, 5761, 5909, 1113, 3247, 2]
 // Exports: ParentalConsentConnectionNavbar
 
-// Module 21027 (ParentalConsentConnectionHeader)
+// Module 21051 (ParentalConsentConnectionHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef3247 from "module_3247" /* 3247 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5909 */;
 import NavigatorConstants from "NavigatorConstants" /* 6942 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

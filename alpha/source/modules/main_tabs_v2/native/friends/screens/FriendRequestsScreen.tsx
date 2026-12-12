@@ -1,26 +1,26 @@
-// Module ID: 19695
-// Function ID: 19696
+// Module ID: 19720
+// Function ID: 19721
 // Name: FriendRequestsScreen
-// Dependencies: [32, 19, 17, 9090, 5184, 1389, 9023, 1071, 10621, 21, 5242, 575, 19696, 2125, 5684, 563, 9091, 5066, 18846, 9092, 11, 7666, 7693, 1258, 15844, 7672, 19697, 1346, 5813, 1113, 1506, 6947, 6856, 5762, 9281, 10613, 9282, 6865, 13342, 17226, 10610, 2]
+// Dependencies: [32, 19, 17, 9094, 5186, 1389, 9027, 1071, 10628, 21, 5244, 575, 19721, 2125, 5683, 563, 9095, 5068, 18867, 9096, 11, 7666, 7693, 1258, 15853, 7672, 19722, 1346, 5812, 1113, 1506, 6947, 6856, 5761, 9285, 10620, 9286, 6865, 13348, 17238, 10617, 2]
 // Exports: default
 
-// Module 19695 (FriendRequestsScreen)
+// Module 19720 (FriendRequestsScreen)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import UserRowConstants from "UserRowConstants" /* 9023 */;
-import Constants2 from "Constants" /* 10621 */;
-import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19697 */;
+import useAlertStore from "useAlertStore" /* 5683 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import UserRowConstants from "UserRowConstants" /* 9027 */;
+import Constants2 from "Constants" /* 10628 */;
+import getPendingRelationshipIds from "getPendingRelationshipIds" /* 19722 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9090 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9094 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, navigation, set;
@@ -108,7 +108,7 @@ export default function FriendRequestsScreen() {
       return tmp3;
     });
   });
-  const NotificationCenterAckedBeforeId = analyticsLocations(5066).NotificationCenterAckedBeforeId;
+  const NotificationCenterAckedBeforeId = analyticsLocations(5068).NotificationCenterAckedBeforeId;
   const setting = NotificationCenterAckedBeforeId.useSetting();
   let items1 = [stateFromStoresArray, setting];
   const effect = gameRelationshipsByType1.useEffect(() => {
@@ -138,9 +138,9 @@ export default function FriendRequestsScreen() {
   }), 2);
   first = tmp10[0];
   dependencyMap = tmp12;
-  let obj3 = analyticsLocations(15844);
+  let obj3 = analyticsLocations(15853);
   gameRelationshipsByType = obj3.useGameRelationshipsByType(ignoredUsers.PENDING_INCOMING);
-  let obj4 = analyticsLocations(15844);
+  let obj4 = analyticsLocations(15853);
   gameRelationshipsByType1 = obj4.useGameRelationshipsByType(ignoredUsers.PENDING_OUTGOING);
   const items3 = [gameRelationshipsByType, gameRelationshipsByType1];
   const memo = gameRelationshipsByType1.useMemo(() => {
@@ -346,9 +346,9 @@ export default function FriendRequestsScreen() {
   };
   const tmp29 = first1 === tmp26.Incoming && incoming.length >= incomingData;
   const obj8 = { id: str.toString(), label: intl.string(tmp5(1113).t.bekioP), page: null };
-  const useSegmentedControlState = tmp5(9281).useSegmentedControlState;
+  const useSegmentedControlState = tmp5(9285).useSegmentedControlState;
   str = Outgoing.Incoming;
-  tmp5(9281);
+  tmp5(9285);
   intl = tmp5(1113).intl;
   items10 = [obj8, ];
   const obj9 = { id: str2.toString(), label: intl2.string(tmp5(1113).t.tWqcIF), page: null };
@@ -358,10 +358,10 @@ export default function FriendRequestsScreen() {
   const segmentedControlState = useSegmentedControlState(obj7);
   const obj10 = { value: analyticsLocations, children: items11 };
   const AnalyticsLocationProvider = tmp5(7666).AnalyticsLocationProvider;
-  items11 = [outgoingData(tmp2(10613), { absolute: true }), ];
+  items11 = [outgoingData(tmp2(10620), { absolute: true }), ];
   const obj11 = { style: tmp.container, children: items12 };
   items12 = [, , ];
-  const obj12 = { style: tmp.tabs, children: outgoingData(tmp5(9282).SegmentedControl, { state: segmentedControlState }) };
+  const obj12 = { style: tmp.tabs, children: outgoingData(tmp5(9286).SegmentedControl, { state: segmentedControlState }) };
   items12[0] = outgoingData(pendingIncomingIds, obj12);
   let tmp34Result = null;
   if (tmp29) {
@@ -379,7 +379,7 @@ export default function FriendRequestsScreen() {
     };
     PressableOpacity = tmp5(6865).PressableOpacity;
     obj15 = { variant: "body-sm/semibold", color: "text-brand", children: intl3.string(tmp5(1113).t.O8k7O4) };
-    Text = tmp5(5762).Text;
+    Text = tmp5(5761).Text;
     intl3 = tmp5(1113).intl;
     tmp34Result = tmp34(tmp35, obj13);
   }
@@ -387,7 +387,7 @@ export default function FriendRequestsScreen() {
   if (tmp27) {
     let stringResult;
     const obj16 = { style: tmp.noResultsContainer, children: outgoingData(tmp2Result, obj17) };
-    tmp2Result = tmp2(13342);
+    tmp2Result = tmp2(13348);
     if (first1 === Outgoing.Incoming) {
       const intl5 = tmp5(1113).intl;
       stringResult = intl5.string(tmp5(1113).t["7uvAKe"]);
@@ -395,10 +395,10 @@ export default function FriendRequestsScreen() {
       const intl4 = tmp5(1113).intl;
       stringResult = intl4.string(tmp5(1113).t["yvzX/Z"]);
     }
-    obj17 = { title: stringResult, illustration: tmp5(17226).WumpusCouchSpotIllustration, disableBackgroundOverlay: true };
+    obj17 = { title: stringResult, illustration: tmp5(17238).WumpusCouchSpotIllustration, disableBackgroundOverlay: true };
     tmp34Result2 = tmp34(tmp35, obj16);
   } else {
-    const UsersFastList = tmp5(10610).UsersFastList;
+    const UsersFastList = tmp5(10617).UsersFastList;
     if (first1 === Outgoing.Incoming) {
       outgoingSection = incomingSection;
     }

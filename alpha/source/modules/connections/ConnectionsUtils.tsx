@@ -1,7 +1,7 @@
 // Module ID: 7690
 // Function ID: 7691
 // Name: ConnectionsUtils
-// Dependencies: [5148, 5113, 7691, 1071, 1382, 38, 1113, 12, 7692, 2]
+// Dependencies: [5150, 5115, 7691, 1071, 1382, 38, 1113, 12, 7692, 2]
 // Exports: getCallbackParamsFromURL, getConnectionsCheckText, getCreatedAtDate, getVisibleConnectionsRole, isVerifiedRolesChannelVisible
 
 // Module 7690 (ConnectionsUtils)
@@ -11,8 +11,8 @@ import Constants2 from "Constants" /* 1071 */;
 import intl29 from "intl" /* 1113 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7692 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 7691 */;
 import size from "module_2" /* 2 */;
 

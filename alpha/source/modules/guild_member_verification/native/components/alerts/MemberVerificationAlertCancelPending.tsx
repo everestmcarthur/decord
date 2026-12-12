@@ -1,7 +1,7 @@
 // Module ID: 6653
 // Function ID: 6654
 // Name: MemberVerificationAlertCancelPending
-// Dependencies: [19, 21, 6654, 6650, 1113, 5776, 2]
+// Dependencies: [19, 21, 6654, 6650, 1113, 5775, 2]
 // Exports: default
 
 // Module 6653 (MemberVerificationAlertCancelPending)
@@ -45,7 +45,7 @@ export default function MemberVerificationAlertCancelPending(guildId) {
     const intl2 = tmp7(1113).intl;
     subtitleText = intl2.string(tmp7(1113).t.nQHxqm);
   }
-  const Button = tmp7(5776).Button;
+  const Button = tmp7(5775).Button;
   tmp8 = closure_6;
   tmp9 = closure_5;
   if (confirmText == null) {
@@ -55,7 +55,7 @@ export default function MemberVerificationAlertCancelPending(guildId) {
   obj2 = { children: items1 };
   items1 = [closure_4(Button, { variant: "destructive", text: confirmText, onPress: callback }), ];
   const obj3 = { text: intl4.string(guildId(1113).t.bANR0R), variant: "secondary", onPress: onClose };
-  const Button2 = tmp7(5776).Button;
+  const Button2 = tmp7(5775).Button;
   intl4 = tmp7(1113).intl;
   items1[1] = closure_4(Button2, obj3);
   return closure_4(tmp5, obj);

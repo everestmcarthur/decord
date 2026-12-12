@@ -1,11 +1,11 @@
-// Module ID: 5626
-// Function ID: 5627
+// Module ID: 5625
+// Function ID: 5626
 // Name: hasRichActivity
-// Dependencies: [5624, 2]
+// Dependencies: [5623, 2]
 // Exports: default
 
-// Module 5626 (hasRichActivity)
-import ActivityTypes from "ActivityTypes" /* 5624 */;
+// Module 5625 (hasRichActivity)
+import ActivityTypes from "ActivityTypes" /* 5623 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/hasRichActivity.tsx");

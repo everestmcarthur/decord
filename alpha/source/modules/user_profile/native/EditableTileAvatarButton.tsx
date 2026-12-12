@@ -1,21 +1,21 @@
-// Module ID: 16590
-// Function ID: 16591
+// Module ID: 16600
+// Function ID: 16601
 // Name: EditableTileAvatarButton
-// Dependencies: [19, 5243, 21, 1188, 504, 5066, 8720, 1416, 16585, 1113, 16555, 2]
+// Dependencies: [19, 5245, 21, 1188, 504, 5068, 8724, 1416, 16595, 1113, 16565, 2]
 // Exports: default
 
-// Module 16590 (EditableTileAvatarButton)
+// Module 16600 (EditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8720 */;
-import SpinAnimationDefault from "SpinAnimation" /* 16555 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16585 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 8724 */;
+import SpinAnimationDefault from "SpinAnimation" /* 16565 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16595 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

@@ -1,7 +1,7 @@
 // Module ID: 6649
 // Function ID: 6650
 // Name: MemberVerificationAlertPending
-// Dependencies: [19, 21, 6640, 6650, 6651, 1113, 5776, 2]
+// Dependencies: [19, 21, 6640, 6650, 6651, 1113, 5775, 2]
 // Exports: default
 
 // Module 6649 (MemberVerificationAlertPending)
@@ -42,11 +42,11 @@ export default function MemberVerificationAlertPending(guildId) {
   intl2 = guildId(1113).intl;
   obj2 = { children: items1 };
   const obj3 = { variant: "secondary", text: intl3.string(guildId(1113).t.f293OM), onPress: onClose };
-  const Button = guildId(5776).Button;
+  const Button = guildId(5775).Button;
   intl3 = guildId(1113).intl;
   items1 = [closure_4(Button, obj3), ];
   const obj4 = { text: intl4.string(guildId(1113).t.mqtdmQ), variant: "destructive", onPress: callback };
-  const Button2 = guildId(5776).Button;
+  const Button2 = guildId(5775).Button;
   intl4 = guildId(1113).intl;
   items1[1] = closure_4(Button2, obj4);
   return closure_4(tmp3, obj);

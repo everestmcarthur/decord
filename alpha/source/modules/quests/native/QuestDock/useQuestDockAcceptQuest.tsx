@@ -1,14 +1,14 @@
-// Module ID: 17317
-// Function ID: 17318
+// Module ID: 17335
+// Function ID: 17336
 // Name: useQuestDockAcceptQuest
-// Dependencies: [5, 19, 9696, 6106, 17236, 563, 17198, 17208, 9729, 17149, 14589, 6109, 9746, 17232, 9732, 17239, 2]
+// Dependencies: [5, 19, 9701, 6105, 17250, 563, 17210, 17220, 9734, 17161, 14595, 6108, 9751, 17244, 9737, 17253, 2]
 // Exports: useQuestDockAcceptQuest
 
-// Module 17317 (useQuestDockAcceptQuest)
-import QuestConstants from "QuestConstants" /* 6106 */;
+// Module 17335 (useQuestDockAcceptQuest)
+import QuestConstants from "QuestConstants" /* 6105 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9696 */;
+import QuestStore from "QuestStore" /* 9701 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -54,7 +54,7 @@ export function useQuestDockAcceptQuest() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -126,7 +126,7 @@ export function useQuestDockAcceptQuest() {
             setRestingQuestDockMode(constants.COLLAPSED);
           }
           c3 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp40) {
         c3 = 3;

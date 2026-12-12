@@ -1,11 +1,11 @@
-// Module ID: 20369
-// Function ID: 20370
+// Module ID: 20394
+// Function ID: 20395
 // Name: openInteractionIframeModal
-// Dependencies: [5, 20370, 5809, 20371, 2125, 2]
+// Dependencies: [5, 20395, 5808, 20396, 2125, 2]
 // Exports: default
 
-// Module 20369 (openInteractionIframeModal)
-import InteractionIframeConstants from "InteractionIframeConstants" /* 20370 */;
+// Module 20394 (openInteractionIframeModal)
+import InteractionIframeConstants from "InteractionIframeConstants" /* 20395 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _openInteractionIframeModal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -42,7 +42,7 @@ let obj = function _openInteractionIframeModal() {
           obj = require("ModalActionCreators");
           obj.pushLazy(require("asyncRequire")(paths[3], paths.paths), closure_0, closure_2_4);
           c1 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c1 = 3;

@@ -1,9 +1,9 @@
-// Module ID: 10026
-// Function ID: 10027
+// Module ID: 10032
+// Function ID: 10033
 // Name: ScheduledMessagesConstants
 // Dependencies: [2]
 
-// Module 10026 (ScheduledMessagesConstants)
+// Module 10032 (ScheduledMessagesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ScheduledMessagesConstants.tsx");

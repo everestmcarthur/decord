@@ -1,23 +1,23 @@
-// Module ID: 19133
-// Function ID: 19134
+// Module ID: 19154
+// Function ID: 19155
 // Name: ConjureModelSettingsSheet
-// Dependencies: [32, 19, 17, 7858, 7868, 21, 504, 7885, 19134, 5761, 575, 19135, 5762, 1113, 4381, 7708, 7651, 2]
+// Dependencies: [32, 19, 17, 7862, 7872, 21, 504, 7889, 19155, 5760, 575, 19156, 5761, 1113, 4381, 7708, 7651, 2]
 // Exports: default
 
-// Module 19133 (ConjureModelSettingsSheet)
+// Module 19154 (ConjureModelSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
 import ActionSheet2 from "ActionSheet" /* 7708 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7885 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19134 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19135 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7889 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19155 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19156 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7858 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7868 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7862 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7872 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -58,11 +58,11 @@ function ModelSettingsPicker(projectId) {
   [tmp4, tmp5] = useConjureModelSettingsDraftDefault(tierSettings, callback);
   const obj2 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: items3 };
   _slicedToArray(useConjureModelSettingsDraftDefault(tierSettings, callback), 2);
-  const Stack = projectId(5761).Stack;
+  const Stack = projectId(5760).Stack;
   items3 = [, ];
   const obj3 = { settings: tmp4, tiers: modelSettings.tiers, choices: modelSettings.choices, disabled: tmp, onChange: tmp5 };
   items3[0] = closure_8(ConjureEffortPickerDefault, obj3);
-  const Text = projectId(5762).Text;
+  const Text = projectId(5761).Text;
   const intl = projectId(1113).intl;
   const string = intl.string;
   const tmp8 = _modDef4381;

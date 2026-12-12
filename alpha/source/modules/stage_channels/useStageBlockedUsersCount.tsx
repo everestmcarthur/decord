@@ -1,12 +1,12 @@
-// Module ID: 8245
-// Function ID: 8246
+// Module ID: 8249
+// Function ID: 8250
 // Name: useStageBlockedUsersCount
-// Dependencies: [6080, 504, 6084, 2]
+// Dependencies: [6079, 504, 6083, 2]
 // Exports: getStageBlockedUsersCount, getStageIgnoredUsersCount, useStageBlockedUsers, useStageBlockedUsersCount, useStageIgnoredUsers, useStageIgnoredUsersCount
 
-// Module 8245 (useStageBlockedUsersCount)
-import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
+// Module 8249 (useStageBlockedUsersCount)
+import StageChannelParticipants from "StageChannelParticipants" /* 6083 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6079 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

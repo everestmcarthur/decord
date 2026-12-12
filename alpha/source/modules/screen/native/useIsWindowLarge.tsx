@@ -1,11 +1,11 @@
 // Module ID: 7325
 // Function ID: 7326
 // Name: useIsWindowLarge
-// Dependencies: [5421, 2]
+// Dependencies: [5419, 2]
 // Exports: default, getIsWindowLarge
 
 // Module 7325 (useIsWindowLarge)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5421 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5419 */;
 import size from "module_2" /* 2 */;
 
 const useWindowSizeClassifierDefault = useWindowSizeClassifier;

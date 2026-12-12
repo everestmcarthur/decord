@@ -1,30 +1,30 @@
-// Module ID: 13157
-// Function ID: 13158
+// Module ID: 13162
+// Function ID: 13163
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8301, 5113, 1071, 6729, 21, 12, 11246, 5242, 575, 563, 5671, 13152, 13153, 1113, 38, 6856, 6015, 5762, 1188, 13154, 2]
+// Dependencies: [32, 19, 17, 8305, 5115, 1071, 6729, 21, 12, 11249, 5244, 575, 563, 5670, 13157, 13158, 1113, 38, 6856, 6014, 5761, 1188, 13159, 2]
 // Exports: default
 
-// Module 13157 (AppLauncherAutocompleteActionSheet)
+// Module 13162 (AppLauncherAutocompleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import merged5 from "merged5" /* 6015 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import merged5 from "merged5" /* 6014 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
 import TableRow from "TableRow" /* 6856 */;
-import executeCommandDefault from "executeCommand" /* 11246 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13154 */;
+import executeCommandDefault from "executeCommand" /* 11249 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13159 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8301 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8305 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;

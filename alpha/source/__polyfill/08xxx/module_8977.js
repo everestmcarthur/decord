@@ -1,7 +1,10 @@
 // Module ID: 8977
 // Function ID: 8978
-// Dependencies: []
+// Dependencies: [5284]
 
 // Module 8977
+import module_5284 from "module_5284" /* 5284 */;
 
-export default { SRT: "application/x-subrip", TTML: "application/ttml+xml", VTT: "text/vtt" };
+const point = { x: module_5284.number, y: module_5284.number };
+
+export default module_5284.shape(point);

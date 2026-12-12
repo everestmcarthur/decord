@@ -1,22 +1,22 @@
-// Module ID: 21031
-// Function ID: 21032
+// Module ID: 21055
+// Function ID: 21056
 // Name: PendingRequestList
-// Dependencies: [19, 17, 1389, 21, 5242, 575, 1188, 504, 21029, 21032, 1416, 5762, 1113, 3247, 6865, 2881, 8818, 16972, 16921, 5953, 5761, 21033, 12876, 16926, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 1188, 504, 21053, 21056, 1416, 5761, 1113, 3247, 6865, 2881, 8822, 16984, 16931, 5952, 5760, 21057, 12881, 16936, 2]
 // Exports: default
 
-// Module 21031 (PendingRequestList)
+// Module 21055 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import _modDef3247 from "module_3247" /* 3247 */;
-import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16921 */;
-import AssetRegistryDefault from "AssetRegistry" /* 16972 */;
+import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 16931 */;
+import AssetRegistryDefault from "AssetRegistry" /* 16984 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -99,11 +99,11 @@ class PendingRequestRow {
     if (avatar == null) {
       avatar = request.parent_avatar;
     }
-    const tmp2Result = request(21029);
+    const tmp2Result = request(21053);
     const pendingRequestResolution = tmp2Result.usePendingRequestResolution(request.parent_id);
     ({ isConnected, isResolved } = pendingRequestResolution);
     const obj2 = { style: tmp.row, children: items1 };
-    const tmp2Result2 = request(21032);
+    const tmp2Result2 = request(21056);
     const result = tmp2Result2.formatPendingRequestSentText(request.created_at);
     const obj3 = { avatarStyle: tmp.avatar, source: obj6.getUserAvatarSource(obj4), disablePlaceholder: true };
     const Avatar = tmp2(1188).Avatar;
@@ -111,17 +111,17 @@ class PendingRequestRow {
     obj6 = AvatarUtilsDefault;
     items1 = [closure_7(Avatar, obj3), , ];
     const obj5 = { style: tmp.details, children: items2 };
-    items2 = [closure_7(request(5762).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: globalName }), , ];
+    items2 = [closure_7(request(5761).Text, { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: globalName }), , ];
     let tmp13Result = username1 !== globalName;
     if (tmp13Result) {
       const obj7 = { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: username1 };
-      tmp13Result = tmp13(tmp2(5762).Text, obj7);
+      tmp13Result = tmp13(tmp2(5761).Text, obj7);
     }
     items2[1] = tmp13Result;
-    items2[2] = closure_7(request(5762).Text, { variant: "body-xs/medium", color: "text-muted", children: result });
+    items2[2] = closure_7(request(5761).Text, { variant: "body-xs/medium", color: "text-muted", children: result });
     items1[1] = closure_8(closure_5, obj5);
     if (isResolved) {
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5761).Text;
       const intl3 = tmp2(1113).intl;
       const string = intl3.string;
       const tmp14Result = _modDef3247;
@@ -151,7 +151,7 @@ class PendingRequestRow {
           tmp13Result6 = tmp13(closure_4, obj12);
         } else {
           const obj13 = { size: "sm", color: nativeDefault.colors.WHITE };
-          const CheckmarkLargeBoldIcon = tmp2(8818).CheckmarkLargeBoldIcon;
+          const CheckmarkLargeBoldIcon = tmp2(8822).CheckmarkLargeBoldIcon;
           tmp13Result6 = tmp13(CheckmarkLargeBoldIcon, obj13);
         }
         tmp13Result7 = tmp13(PressableOpacity, obj10);
@@ -317,7 +317,7 @@ export default function PendingRequestList(arg0) {
   const obj6 = { style: tmp.dividerLine };
   items1[0] = c7(c5, obj6);
   const obj7 = { style: tmp.dividerLabel, variant: "body-sm/medium", color: "text-muted", children: intl.string(_modDef3247["/SbB94"]) };
-  const Text = tmp5(5762).Text;
+  const Text = tmp5(5761).Text;
   intl = tmp5(1113).intl;
   items1[1] = c7(Text, obj7);
   const obj8 = { style: tmp.dividerLine };
@@ -331,11 +331,11 @@ export default function PendingRequestList(arg0) {
   items3[0] = c7(c5, obj10);
   const obj11 = { style: tmp.details, children: items4 };
   const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(_modDef3247.z9gkwZ) };
-  const Text2 = tmp5(5762).Text;
+  const Text2 = tmp5(5761).Text;
   intl2 = tmp5(1113).intl;
   items4 = [c7(Text2, obj12), ];
   const obj13 = { variant: "body-xs/medium", color: "text-default", children: intl3.string(_modDef3247["9t4+vC"]) };
-  const Text3 = tmp5(5762).Text;
+  const Text3 = tmp5(5761).Text;
   intl3 = tmp5(1113).intl;
   items4[1] = c7(Text3, obj13);
   items3[1] = tmp7(c5, obj11);

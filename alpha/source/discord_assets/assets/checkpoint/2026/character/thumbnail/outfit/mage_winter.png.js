@@ -1,8 +1,8 @@
-// Module ID: 6397
-// Function ID: 6398
+// Module ID: 6396
+// Function ID: 6397
 // Dependencies: [2]
 
-// Module 6397
+// Module 6396
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/mage_winter.png.js");

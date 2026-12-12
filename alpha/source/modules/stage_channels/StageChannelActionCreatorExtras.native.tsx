@@ -1,22 +1,22 @@
-// Module ID: 7999
-// Function ID: 8000
+// Module ID: 8003
+// Function ID: 8004
 // Name: StageChannelActionCreatorExtras
-// Dependencies: [8000, 8001, 6077, 1071, 5671, 8003, 2125, 8243, 8246, 15122, 11629, 1108, 9124, 5417, 5809, 9924, 5813, 8245, 2]
+// Dependencies: [8004, 8005, 6076, 1071, 5670, 8007, 2125, 8247, 8250, 15130, 11634, 1108, 9128, 5415, 5808, 9930, 5812, 8249, 2]
 // Exports: navigateToStage, openEndGuildEventConfirmationModal, openEndStageModal, openStageBlockedUsersSheet, openStageChannelSettings, openStageSettingsSheet, shouldShowBlockedUsers, showChannelChangeConfirmationAlert, showPlatformUserProfile
 
-// Module 7999 (StageChannelActionCreatorExtras)
+// Module 8003 (StageChannelActionCreatorExtras)
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import useIsOnStartStageScreenStore from "useIsOnStartStageScreenStore" /* 8001 */;
-import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8245 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9124 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11629 */;
-import VoicePanelStore from "VoicePanelStore" /* 8000 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import useIsOnStartStageScreenStore from "useIsOnStartStageScreenStore" /* 8005 */;
+import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8249 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9128 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11634 */;
+import VoicePanelStore from "VoicePanelStore" /* 8004 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6076 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -42,7 +42,7 @@ function openStageChannel(channel) {
       if (!tmpResult2.isModalOpen(voiceChannelKey)) {
         const obj3 = { channel };
         const obj5 = ModalActionCreatorsDefault;
-        obj5.pushLazy(asyncRequire(9924, tmp2.paths), obj3, voiceChannelKey);
+        obj5.pushLazy(asyncRequire(9930, tmp2.paths), obj3, voiceChannelKey);
       }
     }
   }
@@ -55,7 +55,7 @@ const result = size.fileFinishedImporting("modules/stage_channels/StageChannelAc
 export function openStageChannelSettings(channel) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(8003, dependencyMap.paths), hasOwnProperty, obj2);
+  obj.openLazy(asyncRequire(8007, dependencyMap.paths), hasOwnProperty, obj2);
 }
 export function openEndGuildEventConfirmationModal() {
 
@@ -63,17 +63,17 @@ export function openEndGuildEventConfirmationModal() {
 export function openStageBlockedUsersSheet(channel, onAccept) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel, onAccept };
-  obj.openLazy(asyncRequire(8243, dependencyMap.paths), metroRequire, obj2);
+  obj.openLazy(asyncRequire(8247, dependencyMap.paths), metroRequire, obj2);
 }
 export function openStageSettingsSheet(channelId, onOpenRTCDebugOverlay) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channelId, onOpenRTCDebugOverlay };
-  obj.openLazy(asyncRequire(8246, dependencyMap.paths), metroImportDefault, obj2);
+  obj.openLazy(asyncRequire(8250, dependencyMap.paths), metroImportDefault, obj2);
 }
 export function openEndStageModal(channel) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(15122, dependencyMap.paths), metroImportAll, obj2);
+  obj.openLazy(asyncRequire(15130, dependencyMap.paths), metroImportAll, obj2);
 }
 export { openStageChannel };
 export function showPlatformUserProfile(arg0) {

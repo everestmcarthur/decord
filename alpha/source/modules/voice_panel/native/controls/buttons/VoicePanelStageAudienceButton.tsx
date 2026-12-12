@@ -1,19 +1,19 @@
-// Module ID: 20195
-// Function ID: 20196
+// Module ID: 20220
+// Function ID: 20221
 // Name: VoicePanelStageAudienceButton
-// Dependencies: [19, 1190, 21, 5242, 11670, 20175, 6078, 6090, 6084, 20176, 20196, 1113, 4511, 20179, 6710, 6813, 1188, 2]
+// Dependencies: [19, 1190, 21, 5244, 11675, 20200, 6077, 6089, 6083, 20201, 20221, 1113, 4511, 20204, 6710, 6813, 1188, 2]
 // Exports: default
 
-// Module 20195 (VoicePanelStageAudienceButton)
+// Module 20220 (VoicePanelStageAudienceButton)
 import NativeViewDefault from "NativeView" /* 6710 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11670 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20176 */;
-import CircleWithCutoutDefault from "CircleWithCutout" /* 20179 */;
-import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20196 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11675 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20201 */;
+import CircleWithCutoutDefault from "CircleWithCutout" /* 20204 */;
+import openStageAudienceSheetDefault from "openStageAudienceSheet" /* 20221 */;
 import react from "react" /* 19 */;
 import BadgeConstants from "BadgeConstants" /* 1190 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let BADGE_PADDING;
@@ -36,15 +36,15 @@ export default function StageAudienceButton(props) {
   const wrapperSpecs = props.wrapperSpecs;
   const channelId = react.useContext(VoicePanelStateContextDefault).channelId;
   const tmp3 = closure_8();
-  const obj = channelId(20175);
+  const obj = channelId(20200);
   const voicePanelButtonStyles = obj.useVoicePanelButtonStyles(wrapperSpecs);
-  const obj2 = channelId(6078);
+  const obj2 = channelId(6077);
   const canModerateRequestToSpeak = obj2.useCanModerateRequestToSpeak(channelId);
-  const useStageParticipantsCount = channelId(6090).useStageParticipantsCount;
+  const useStageParticipantsCount = channelId(6089).useStageParticipantsCount;
   let num = 0;
-  channelId(6090);
+  channelId(6089);
   if (canModerateRequestToSpeak) {
-    num = useStageParticipantsCount(channelId, channelId(6084).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
+    num = useStageParticipantsCount(channelId, channelId(6083).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
   }
   const element = {
     onPress() {

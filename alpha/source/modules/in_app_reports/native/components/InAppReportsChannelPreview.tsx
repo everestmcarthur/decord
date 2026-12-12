@@ -1,16 +1,16 @@
-// Module ID: 15098
-// Function ID: 15099
+// Module ID: 15106
+// Function ID: 15107
 // Name: InAppReportsChannelPreview
-// Dependencies: [19, 17, 5113, 21, 5242, 575, 5858, 504, 5239, 5762, 1113, 6707, 6825, 2]
+// Dependencies: [19, 17, 5115, 21, 5244, 575, 5857, 504, 5241, 5761, 1113, 6707, 6825, 2]
 // Exports: default
 
-// Module 15098 (InAppReportsChannelPreview)
+// Module 15106 (InAppReportsChannelPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -52,7 +52,7 @@ export default function ChannelPreview(stageInstance) {
   const channel = stageInstance.channel;
   const tmp = closure_7();
   const items = [GuildStore];
-  const tmp4 = channel(5858)(channel);
+  const tmp4 = channel(5857)(channel);
   const obj = stageInstance(504);
   const stateFromStores = obj.useStateFromStores(items, () => {
     let guild_id;
@@ -68,14 +68,14 @@ export default function ChannelPreview(stageInstance) {
     return null;
   } else {
     let obj12;
-    const tmp5Result = stageInstance(5239);
+    const tmp5Result = stageInstance(5241);
     const hexWithOpacityResult = tmp5Result.hexWithOpacity(tmp.borderColor.color, 0.08);
     if (null != channel) {
       const obj2 = { style: items1, children: items2 };
       items1 = [, ];
       ({ container: arr2[0], channelContainer: arr2[1] } = tmp);
       const obj3 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(stageInstance(1113).t["EkdZ+M"]) };
-      const Text = tmp5(5762).Text;
+      const Text = tmp5(5761).Text;
       intl = tmp5(1113).intl;
       items2 = [closure_5(Text, obj3), ];
       const obj4 = { style: items3, children: items4 };
@@ -92,17 +92,17 @@ export default function ChannelPreview(stageInstance) {
       const VoiceNormalIcon = tmp5(6825).VoiceNormalIcon;
       items5 = [closure_5(VoiceNormalIcon, obj9), ];
       const obj10 = { style: tmp.channelNameText, variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: tmp4 };
-      items5[1] = closure_5(stageInstance(5762).Text, obj10);
+      items5[1] = closure_5(stageInstance(5761).Text, obj10);
       items6 = [closure_6(View, obj8), ];
       const obj11 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, children: stateFromStores.name };
-      items6[1] = closure_5(stageInstance(5762).Text, obj11);
+      items6[1] = closure_5(stageInstance(5761).Text, obj11);
       items4[1] = closure_6(View, obj7);
       items2[1] = closure_6(View, obj4);
       obj12 = obj2;
     } else {
       obj12 = { style: tmp.container, children: items7 };
       const obj13 = { style: tmp.title, accessibilityRole: "header", variant: "body-xs/semibold", children: intl2.string(stageInstance(1113).t.InbJ8x) };
-      const Text2 = tmp5(5762).Text;
+      const Text2 = tmp5(5761).Text;
       intl2 = tmp5(1113).intl;
       items7 = [closure_5(Text2, obj13), ];
       const obj14 = { style: items8, children: items10 };
@@ -114,10 +114,10 @@ export default function ChannelPreview(stageInstance) {
       const tmp2Result2 = channel(6707);
       items9 = [closure_5(tmp2Result2, obj17), ];
       const obj18 = { style: tmp.guildName, variant: "body-sm/medium", color: "text-default", children: stateFromStores.name };
-      items9[1] = closure_5(stageInstance(5762).Text, obj18);
+      items9[1] = closure_5(stageInstance(5761).Text, obj18);
       items10 = [closure_6(View, obj16), ];
       const obj19 = { style: tmp.topic, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stageInstance.topic };
-      items10[1] = closure_5(stageInstance(5762).Text, obj19);
+      items10[1] = closure_5(stageInstance(5761).Text, obj19);
       items7[1] = closure_6(View, obj14);
     }
     return closure_6(View, obj12);

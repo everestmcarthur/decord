@@ -1,11 +1,11 @@
-// Module ID: 19088
-// Function ID: 19089
+// Module ID: 19109
+// Function ID: 19110
 // Name: openConjureUnpublishUserAppAlert
-// Dependencies: [5, 32, 19, 2171, 21, 504, 10851, 1113, 4381, 5953, 5688, 5762, 5684, 2]
+// Dependencies: [5, 32, 19, 2171, 21, 504, 10857, 1113, 4381, 5952, 5687, 5761, 5683, 2]
 // Exports: default
 
-// Module 19088 (openConjureUnpublishUserAppAlert)
-import useAlertStore from "useAlertStore" /* 5684 */;
+// Module 19109 (openConjureUnpublishUserAppAlert)
+import useAlertStore from "useAlertStore" /* 5683 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -50,7 +50,7 @@ function ConjureUnpublishUserAppAlert(project) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ function ConjureUnpublishUserAppAlert(project) {
             obj7 = { app: closure_129_2 };
             open("CONJURE_USER_APP_UNPUBLISHED", obj);
             c3 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           } else {
             const intl = tmp(c2[7]).intl;
             tmp = intl.string(tmp4(c2[8])["rE/0SD"]);

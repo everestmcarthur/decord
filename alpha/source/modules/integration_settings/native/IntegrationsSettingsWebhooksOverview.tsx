@@ -1,31 +1,31 @@
-// Module ID: 19774
-// Function ID: 19775
+// Module ID: 19799
+// Function ID: 19800
 // Name: IntegrationsSettingsWebhooksOverview
-// Dependencies: [5, 19, 5091, 5172, 5113, 5174, 1389, 19775, 1071, 21, 5242, 575, 1506, 1416, 6856, 1188, 1113, 11, 5297, 504, 19776, 8249, 19777, 5302, 2195, 5762, 19779, 6947, 8247, 5761, 7409, 2]
+// Dependencies: [5, 19, 5093, 5174, 5115, 5176, 1389, 19800, 1071, 21, 5244, 575, 1506, 1416, 6856, 1188, 1113, 11, 5299, 504, 19801, 8253, 19802, 5304, 2195, 5761, 19804, 6947, 8251, 5760, 7409, 2]
 // Exports: default
 
-// Module 19774 (IntegrationsSettingsWebhooksOverview)
+// Module 19799 (IntegrationsSettingsWebhooksOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import native from "native" /* 5302 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
+import native from "native" /* 5304 */;
+import Stack_Stack from "Stack/Stack" /* 5760 */;
 import NavScrim from "NavScrim" /* 7409 */;
-import _mod8247 from "module_8247" /* 8247 */;
-import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19776 */;
+import _mod8251 from "module_8251" /* 8251 */;
+import WebhooksActionCreatorsDefault from "WebhooksActionCreators" /* 19801 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5172 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5174 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
-import WebhooksStore from "WebhooksStore" /* 19775 */;
+import WebhooksStore from "WebhooksStore" /* 19800 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, importDefault, navigation;
@@ -159,7 +159,7 @@ function CreateWebhookButton(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -205,7 +205,7 @@ function CreateWebhookButton(guild) {
           }
         }
         c4 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         c4 = 3;
         throw tmp17;
@@ -266,7 +266,7 @@ class WebhooksOverview extends PureComponent {
     }
     const helpText = self.getHelpText();
     const tmp2 = closure_20;
-    const children = [closure_18(webhookType(5762).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }), , ];
+    const children = [closure_18(webhookType(5761).Text, { variant: "body-sm/medium", color: "text-muted", children: helpText }), , ];
     let tmp4Result = webhookType === constants3.INCOMING;
     const tmp3 = closure_19;
     const tmp7 = constants3;
@@ -276,7 +276,7 @@ class WebhooksOverview extends PureComponent {
     }
     children[1] = tmp4Result;
     if (0 === found.length) {
-      const obj2 = { Illustration: webhookType(19779).WebhookEmpty, title: stringResult };
+      const obj2 = { Illustration: webhookType(19804).WebhookEmpty, title: stringResult };
       const EmptyState = tmp5(1188).EmptyState;
       if (webhookType === tmp7.CHANNEL_FOLLOWER) {
         const intl2 = tmp5(1113).intl;
@@ -316,7 +316,7 @@ class WebhooksOverview extends PureComponent {
     const tmp = closure_21(this.context);
     const obj = { children: items };
     const obj2 = { style: tmp.form, contentContainerStyle: this.props.contentContainerStyle, children: closure_18(Stack, obj3) };
-    const Form = _mod8247.Form;
+    const Form = _mod8251.Form;
     obj3 = { spacing: nativeDefault.space.PX_24, style: tmp.content, children: this.renderWebhooks() };
     Stack = Stack_Stack.Stack;
     items = [closure_18(Form, obj2), closure_18(NavScrim.NavScrim, {})];

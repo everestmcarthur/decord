@@ -1,14 +1,14 @@
-// Module ID: 10873
-// Function ID: 10874
+// Module ID: 10876
+// Function ID: 10877
 // Name: ShieldIcon
-// Dependencies: [19, 21, 575, 5957, 10874, 2]
+// Dependencies: [19, 21, 575, 5956, 10877, 2]
 // Exports: ShieldIcon
 
-// Module 10873 (ShieldIcon)
+// Module 10876 (ShieldIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 10874 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
+import AssetRegistry from "AssetRegistry" /* 10877 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

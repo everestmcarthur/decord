@@ -1,21 +1,21 @@
-// Module ID: 20291
-// Function ID: 20292
+// Module ID: 20316
+// Function ID: 20317
 // Name: ChannelResyncManager
-// Dependencies: [5, 502, 5091, 6099, 5113, 5816, 1071, 5098, 3, 1088, 7619, 1258, 572, 9809, 1407, 2]
+// Dependencies: [5, 502, 5093, 6098, 5115, 5815, 1071, 5100, 3, 1088, 7619, 1258, 572, 9814, 1407, 2]
 
-// Module 20291 (ChannelResyncManager)
+// Module 20316 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelConstants from "ChannelConstants" /* 5098 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9809 */;
+import ChannelConstants from "ChannelConstants" /* 5100 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 9814 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6098 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5815 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
@@ -141,7 +141,7 @@ let obj = function _scheduleGuildResyncs() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -289,7 +289,7 @@ let obj = function _scheduleGuildResyncs() {
             }
           }
           c4 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp8) {
         c4 = 3;
@@ -312,7 +312,7 @@ obj = function _getResyncGuilds() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

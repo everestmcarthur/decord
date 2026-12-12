@@ -1,14 +1,14 @@
-// Module ID: 8727
-// Function ID: 8728
+// Module ID: 8731
+// Function ID: 8732
 // Name: openProductDetailsActionSheet
-// Dependencies: [8357, 8345, 5671, 8728, 2125, 2]
+// Dependencies: [8361, 8349, 5670, 8732, 2125, 2]
 // Exports: openProductDetailsActionSheet, openProductDetailsActionSheetForSku
 
-// Module 8727 (openProductDetailsActionSheet)
+// Module 8731 (openProductDetailsActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8345 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8357 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8349 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8361 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "Shop Product Preview";
@@ -45,7 +45,7 @@ export function openProductDetailsActionSheet(arg0, stack) {
   tmpResult.productDetailsOpened(skuId);
   const obj2 = { product, initialVariantIndex: num, analyticsLocations, shopAnalyticsContext };
   const obj3 = ActionSheetActionCreatorsDefault;
-  obj3.openLazy(asyncRequire(8728, tmp2.paths), c3, obj2, stack);
+  obj3.openLazy(asyncRequire(8732, tmp2.paths), c3, obj2, stack);
 }
 export function openProductDetailsActionSheetForSku(skuId, stack) {
   let analyticsLocations;
@@ -58,5 +58,5 @@ export function openProductDetailsActionSheetForSku(skuId, stack) {
   obj.productDetailsOpened(skuId);
   const obj2 = ActionSheetActionCreatorsDefault;
   const obj3 = { skuId, initialVariantIndex, analyticsLocations, shopAnalyticsContext, stageCollectibleChangeForEditProfile };
-  obj2.openLazy(asyncRequire(8728, dependencyMap.paths), c3, obj3, stack);
+  obj2.openLazy(asyncRequire(8732, dependencyMap.paths), c3, obj3, stack);
 }

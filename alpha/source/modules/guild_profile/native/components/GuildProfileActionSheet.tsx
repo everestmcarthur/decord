@@ -1,31 +1,31 @@
-// Module ID: 9378
-// Function ID: 9379
+// Module ID: 9382
+// Function ID: 9383
 // Name: GuildProfileActionSheet
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 6050, 5753, 8721, 671, 9379, 14654, 14647, 7652, 5789, 6995, 7657, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 6049, 5752, 8725, 671, 9383, 14660, 14653, 7652, 5788, 6995, 7657, 2]
 // Exports: default
 
-// Module 9378 (GuildProfileActionSheet)
+// Module 9382 (GuildProfileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useThemeDefault from "useTheme" /* 6050 */;
+import LinearGradientDefault from "LinearGradient" /* 5788 */;
+import useThemeDefault from "useTheme" /* 6049 */;
 import BottomSheetModal from "BottomSheetModal" /* 6995 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7652 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7657 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9379 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 14654 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9383 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 14660 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const GuildProfileCreateTagUpsellDefault = tmp4(14647);
+const GuildProfileCreateTagUpsellDefault = tmp4(14653);
 let react = react_mod;
 const View = react_native.View;
 const VerticalGradient = Constants.VerticalGradient;
@@ -49,12 +49,12 @@ export default function GuildProfileActionSheet(guildId) {
   let colors;
   react = colors();
   let tmp = useThemeDefault();
-  let obj = guildId(5753);
+  let obj = guildId(5752);
   const backgroundColor = obj.useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
-  let obj2 = guildId(8721);
+  let obj2 = guildId(8725);
   const bottomSheetRef = obj2.useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
-  let obj3 = guildId(5753);
+  let obj3 = guildId(5752);
   const token = obj3.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let items = [token];
   colors = react.useMemo(() => {

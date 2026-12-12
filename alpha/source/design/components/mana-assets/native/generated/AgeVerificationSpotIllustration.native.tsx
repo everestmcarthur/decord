@@ -1,26 +1,26 @@
-// Module ID: 8093
-// Function ID: 8094
+// Module ID: 8097
+// Function ID: 8098
 // Name: AgeVerificationSpotIllustration
-// Dependencies: [19, 21, 8094, 8095, 8096, 6956, 5958, 2]
+// Dependencies: [19, 21, 8098, 8099, 8100, 6956, 5957, 2]
 // Exports: AgeVerificationSpotIllustration
 
-// Module 8093 (AgeVerificationSpotIllustration)
+// Module 8097 (AgeVerificationSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6956 */;
-import _modDef8094 from "module_8094" /* 8094 */;
-import _modDef8095 from "module_8095" /* 8095 */;
-import _modDef8096 from "module_8096" /* 8096 */;
+import _modDef8098 from "module_8098" /* 8098 */;
+import _modDef8099 from "module_8099" /* 8099 */;
+import _modDef8100 from "module_8100" /* 8100 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef8094 };
+let obj2 = { uri: _modDef8098 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef8095 };
+let obj3 = { uri: _modDef8099 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef8096 };
-({ uri: _modDef8096 });
+obj[3] = { uri: _modDef8100 };
+({ uri: _modDef8100 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AgeVerificationSpotIllustration.native.tsx");
 

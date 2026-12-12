@@ -1,16 +1,16 @@
-// Module ID: 6027
-// Function ID: 6028
+// Module ID: 6026
+// Function ID: 6027
 // Name: OrderRecord
-// Dependencies: [1409, 2189, 6028, 6032, 6033, 1082, 6034, 2]
+// Dependencies: [1409, 2189, 6027, 6031, 6032, 1082, 6033, 2]
 
-// Module 6027 (OrderRecord)
+// Module 6026 (OrderRecord)
 import Constants from "Constants" /* 1082 */;
 import InvoiceRecord from "InvoiceRecord" /* 2189 */;
-import OrderConstants from "OrderConstants" /* 6033 */;
-import OrderConstraintUtils from "OrderConstraintUtils" /* 6034 */;
+import OrderConstants from "OrderConstants" /* 6032 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 6033 */;
 import Record from "Record" /* 1409 */;
-import CheckoutContextRecord from "CheckoutContextRecord" /* 6028 */;
-import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 6032 */;
+import CheckoutContextRecord from "CheckoutContextRecord" /* 6027 */;
+import SubscriptionFacetRecord from "SubscriptionFacetRecord" /* 6031 */;
 import size from "module_2" /* 2 */;
 
 let billing_facet;
@@ -204,9 +204,18 @@ class OrderRecord extends Record {
     }
     return google_offer_id;
   }
-  getBlockingConstraintReasonCode() {
+  getBlockingConstraint() {
     const obj = OrderConstraintUtils;
-    return obj.getBlockingConstraintReasonCode(this.status, this.unsatisfiedConstraints);
+    return obj.getBlockingConstraint(this.status, this.unsatisfiedConstraints);
+  }
+  getBlockingConstraintMessage(intl) {
+    const blockingConstraint = this.getBlockingConstraint();
+    let orderConstraintMessage = null;
+    if (null != blockingConstraint) {
+      const obj = OrderConstraintUtils;
+      orderConstraintMessage = obj.getOrderConstraintMessage(blockingConstraint, intl);
+    }
+    return orderConstraintMessage;
   }
   getMissingPreviewReasonCode() {
     const unsatisfiedConstraints = this.unsatisfiedConstraints;

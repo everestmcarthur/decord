@@ -1,10 +1,10 @@
-// Module ID: 8859
-// Function ID: 8860
+// Module ID: 8863
+// Function ID: 8864
 // Name: useProfileFrameLayerAsset
 // Dependencies: [32, 19, 17, 7718, 2112, 2]
 // Exports: default, isProfileFrameLayerShown
 
-// Module 8859 (useProfileFrameLayerAsset)
+// Module 8863 (useProfileFrameLayerAsset)
 import Constants from "Constants" /* 7718 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

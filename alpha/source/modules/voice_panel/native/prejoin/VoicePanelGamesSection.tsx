@@ -1,21 +1,21 @@
-// Module ID: 20132
-// Function ID: 20133
+// Module ID: 20157
+// Function ID: 20158
 // Name: VoicePanelGamesSection
-// Dependencies: [19, 21, 9374, 9399, 9408, 1113, 9376, 6856, 20133, 9311, 2]
+// Dependencies: [19, 21, 9378, 9403, 9412, 1113, 9380, 6856, 20158, 9315, 2]
 
-// Module 20132 (VoicePanelGamesSection)
+// Module 20157 (VoicePanelGamesSection)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import FormComponents from "FormComponents" /* 9311 */;
-import useGame from "useGame" /* 9374 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9399 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9408 */;
-import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20133 */;
+import FormComponents from "FormComponents" /* 9315 */;
+import useGame from "useGame" /* 9378 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9403 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9412 */;
+import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20158 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const GameActivityIconDefault = tmp3(9376);
+const GameActivityIconDefault = tmp3(9380);
 function GameRow(gameId) {
   let intl2;
   let obj6;

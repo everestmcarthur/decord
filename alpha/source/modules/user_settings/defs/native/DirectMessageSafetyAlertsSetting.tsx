@@ -1,17 +1,17 @@
-// Module ID: 16873
-// Function ID: 16874
+// Module ID: 16883
+// Function ID: 16884
 // Name: DirectMessageSafetyAlertsSetting
-// Dependencies: [8480, 12555, 11721, 11723, 11869, 1113, 11722, 16874, 2]
+// Dependencies: [8484, 12560, 11726, 11728, 11874, 1113, 11727, 16884, 2]
 
-// Module 16873 (DirectMessageSafetyAlertsSetting)
+// Module 16883 (DirectMessageSafetyAlertsSetting)
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8480 */;
-import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11721 */;
-import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 11722 */;
-import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 11723 */;
-import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 12555 */;
-import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 16874 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingsConstants from "SettingsConstants" /* 8484 */;
+import SelfModInappropriateConversationExperiment from "SelfModInappropriateConversationExperiment" /* 11726 */;
+import useSafetyAlertsSettingOrDefault from "useSafetyAlertsSettingOrDefault" /* 11727 */;
+import InappropriateConversationsDefaultOn from "InappropriateConversationsDefaultOn" /* 11728 */;
+import useUserIsConsideredAdultDefault from "useUserIsConsideredAdult" /* 12560 */;
+import updateDmSafetyAlertsSetting from "updateDmSafetyAlertsSetting" /* 16884 */;
+import SettingBuilders from "SettingBuilders" /* 11874 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

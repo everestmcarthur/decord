@@ -1,26 +1,26 @@
-// Module ID: 17057
-// Function ID: 17058
+// Module ID: 17069
+// Function ID: 17070
 // Name: ControllerSpotIllustration
-// Dependencies: [19, 21, 17058, 17059, 17060, 6956, 5958, 2]
+// Dependencies: [19, 21, 17070, 17071, 17072, 6956, 5957, 2]
 // Exports: ControllerSpotIllustration
 
-// Module 17057 (ControllerSpotIllustration)
+// Module 17069 (ControllerSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 6956 */;
-import _modDef17058 from "module_17058" /* 17058 */;
-import _modDef17059 from "module_17059" /* 17059 */;
-import _modDef17060 from "module_17060" /* 17060 */;
+import _modDef17070 from "module_17070" /* 17070 */;
+import _modDef17071 from "module_17071" /* 17071 */;
+import _modDef17072 from "module_17072" /* 17072 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17058 };
+let obj2 = { uri: _modDef17070 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17059 };
+let obj3 = { uri: _modDef17071 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17060 };
-({ uri: _modDef17060 });
+obj[3] = { uri: _modDef17072 };
+({ uri: _modDef17072 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ControllerSpotIllustration.native.tsx");
 

@@ -1,23 +1,23 @@
-// Module ID: 18625
-// Function ID: 18626
+// Module ID: 18646
+// Function ID: 18647
 // Name: GuildsBarFolderSettingsModal
-// Dependencies: [32, 19, 17, 6097, 18626, 21, 5242, 5630, 7352, 5671, 18627, 2125, 575, 5761, 6969, 1113, 6947, 6856, 1089, 12492, 6884, 504, 18624, 7368, 2]
+// Dependencies: [32, 19, 17, 6096, 18647, 21, 5244, 5629, 7352, 5670, 18648, 2125, 575, 5760, 6969, 1113, 6947, 6856, 1089, 12497, 6884, 504, 18645, 7368, 2]
 // Exports: default
 
-// Module 18625 (GuildsBarFolderSettingsModal)
+// Module 18646 (GuildsBarFolderSettingsModal)
 import intl5 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5630 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5629 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
 import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18624 */;
+import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18645 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 18626 */;
+import SortedGuildStore from "SortedGuildStore" /* 6096 */;
+import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 18647 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
@@ -57,7 +57,7 @@ function GuildFolderSettingsScene(color) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     let tmp4 = color;
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(18627, dependencyMap.paths);
+    const tmp3 = asyncRequire(18648, dependencyMap.paths);
     if (color == null) {
       tmp4 = metroImportAll;
     }
@@ -65,7 +65,7 @@ function GuildFolderSettingsScene(color) {
     openLazy(tmp3, "RoleColorPicker", obj);
   }, items);
   obj3 = { spacing: onColorChange(575).space.PX_16, children: items1 };
-  Stack = color(5761).Stack;
+  Stack = color(5760).Stack;
   const obj4 = { label: intl.string(color(1113).t.tGRbjA), placeholder: intl2.string(color(1113).t.xV9hVh), value: name, onChange: onNameChange, maxLength: 32, autoFocus: true, clearable: true };
   const TextInput = color(6969).TextInput;
   intl = color(1113).intl;
@@ -85,7 +85,7 @@ function GuildFolderSettingsScene(color) {
     int2hexResult = intl4.string(tmp8(1113).t.bBvAEH);
   }
   let tmp11 = color;
-  tmp2Result = tmp2(12492);
+  tmp2Result = tmp2(12497);
   if (color == null) {
     tmp11 = closure_8;
   }

@@ -1,25 +1,20 @@
 // Module ID: 16279
 // Function ID: 16280
-// Dependencies: [16245, 16266, 16280, 16290, 16291]
+// Dependencies: [16274, 16280]
 
 // Module 16279
-import _mod16245 from "module_16245" /* 16245 */;
-import _mod16266 from "module_16266" /* 16266 */;
-import f2 from "f" /* 16280 */;
-import _mod16290 from "module_16290" /* 16290 */;
-import _mod16291 from "module_16291" /* 16291 */;
+import _mod16274 from "module_16274" /* 16274 */;
 
-function ownKeys(arg0) {
-  const obj = f2;
-  const fResult = obj.f(_mod16290(arg0));
-  const f = _mod16291.f;
-  let tmp2 = fResult;
-  if (f) {
-    tmp2 = closure_2(fResult, f(arg0));
+let tmp;
+const _mod16280 = tmp(16280);
+
+export default function(arg0) {
+  if (_mod16274(arg0)) {
+    return arg0;
+  } else {
+    const self = this;
+    const self2 = this;
+    const tmp4 = new TypeError(_mod16280(arg0) + " is not a function");
+    throw tmp4;
   }
-  return tmp2;
-}
-let closure_2 = _mod16245([].concat);
-_mod16266("Reflect", "ownKeys") || ownKeys;
-
-export default _mod16266("Reflect", "ownKeys") || ownKeys;
+};

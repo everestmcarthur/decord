@@ -1,13 +1,13 @@
-// Module ID: 12846
-// Function ID: 12847
+// Module ID: 12851
+// Function ID: 12852
 // Name: useCheckpointCharacterReferencedAssets
-// Dependencies: [19, 1361, 12678, 12677, 12844, 12847, 2]
+// Dependencies: [19, 1361, 12683, 12682, 12849, 12852, 2]
 // Exports: useCheckpointCharacterReferencedAssets
 
-// Module 12846 (useCheckpointCharacterReferencedAssets)
+// Module 12851 (useCheckpointCharacterReferencedAssets)
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12677 */;
-import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12678 */;
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12682 */;
+import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12683 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export function useCheckpointCharacterReferencedAssets(preloadedTextureNames) {
   let requestedDataBinding;
   let textureScale;
   let visibleDataBinding;
-  const f104386 = () => {
+  const f104553 = () => {
     const obj = { faceID: faceID2, headwearID: headwearID2, shoesID: shoesID2, wearableID: wearableID2 };
     let closure_2 = device2;
     set = new Set();
@@ -80,8 +80,8 @@ export function useCheckpointCharacterReferencedAssets(preloadedTextureNames) {
   let chapterID2 = requestedDataBinding.chapterID;
   const device2 = requestedDataBinding.device;
   const items1 = [faceID2, headwearID2, shoesID2, wearableID2, chapterID2, device2];
-  const memo = compactAssets.useMemo(f104386, items);
-  const memo1 = compactAssets.useMemo(f104386, items1);
+  const memo = compactAssets.useMemo(f104553, items);
+  const memo1 = compactAssets.useMemo(f104553, items1);
   let obj = textureScale(preloadedTextureNames[5]);
   const checkpointCharacterLoadedTextureNames = obj.useCheckpointCharacterLoadedTextureNames({ visibleTextureNames: memo, requestedTextureNames: memo1 });
   const items2 = [checkpointCharacterLoadedTextureNames, preloadedTextureNames, textureScale, compactAssets];

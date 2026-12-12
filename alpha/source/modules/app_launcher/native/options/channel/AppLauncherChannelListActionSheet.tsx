@@ -1,23 +1,23 @@
-// Module ID: 13177
-// Function ID: 13178
+// Module ID: 13182
+// Function ID: 13183
 // Name: AppLauncherChannelListActionSheet
-// Dependencies: [32, 19, 5113, 21, 5242, 575, 6804, 6754, 13165, 6104, 5671, 13152, 13153, 5858, 6856, 5762, 2]
+// Dependencies: [32, 19, 5115, 21, 5244, 575, 6804, 6754, 13170, 6103, 5670, 13157, 13158, 5857, 6856, 5761, 2]
 // Exports: default
 
-// Module 13177 (AppLauncherChannelListActionSheet)
+// Module 13182 (AppLauncherChannelListActionSheet)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useChannelNameDefault from "useChannelName" /* 5857 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6103 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
 import TextIcon3 from "TextIcon" /* 6804 */;
 import TableRow2 from "TableRow" /* 6856 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13165 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13170 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

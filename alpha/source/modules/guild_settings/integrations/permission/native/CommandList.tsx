@@ -1,15 +1,15 @@
-// Module ID: 20692
-// Function ID: 20693
+// Module ID: 20715
+// Function ID: 20716
 // Name: CommandList
-// Dependencies: [19, 21, 5242, 20693, 20609, 1113, 5761, 575, 6947, 7420, 6856, 2123, 12221, 14696, 8309, 6871, 2]
+// Dependencies: [19, 21, 5244, 20716, 20632, 1113, 5760, 575, 6947, 7420, 6856, 2123, 12226, 14702, 8313, 6871, 2]
 // Exports: default
 
-// Module 20692 (CommandList)
+// Module 20715 (CommandList)
 import nativeDefault from "native" /* 575 */;
-import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20609 */;
+import GuildSettingsModalIntegrationEmptyCardDefault from "GuildSettingsModalIntegrationEmptyCard" /* 20632 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -29,7 +29,7 @@ export default function CommandList(onPressCommand) {
   const tmp2 = onPressCommand;
   const tmp3 = dependencyMap;
   const tmp = closure_5();
-  let obj = onPressCommand(20693);
+  let obj = onPressCommand(20716);
   const integrationPermissionCommandSearch = obj.useIntegrationPermissionCommandSearch();
   ({ results, isLoaded } = integrationPermissionCommandSearch);
   if (isLoaded) {
@@ -37,7 +37,7 @@ export default function CommandList(onPressCommand) {
     if (0 !== tmp6) {
       let tmp13Result;
       let obj2 = { spacing: nativeDefault.space.PX_8, children: items };
-      const Stack = tmp2(5761).Stack;
+      const Stack = tmp2(5760).Stack;
       const obj3 = { title: intl2.string(tmp2(1113).t["0hKkS+"]), style: tmp.title };
       const TableRowGroupTitle = tmp2(6947).TableRowGroupTitle;
       intl2 = tmp2(1113).intl;
@@ -93,7 +93,7 @@ export default function CommandList(onPressCommand) {
         tmp13Result = tmp13(TableRowGroup, obj5);
       } else {
         const obj6 = { text: intl4.string(tmp2(1113).t["Xe+fJM"]) };
-        const tmp12Result = tmp12(20609);
+        const tmp12Result = tmp12(20632);
         intl4 = tmp2(1113).intl;
         tmp13Result = tmp13(tmp12Result, obj6);
       }

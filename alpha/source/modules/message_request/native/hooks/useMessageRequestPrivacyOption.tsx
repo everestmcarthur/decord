@@ -1,27 +1,27 @@
-// Module ID: 15362
-// Function ID: 15363
+// Module ID: 15371
+// Function ID: 15372
 // Name: useMessageRequestPrivacyOption
-// Dependencies: [19, 21, 5066, 7364, 7710, 1113, 13451, 2]
+// Dependencies: [19, 21, 5068, 7364, 7710, 1113, 13457, 2]
 // Exports: useMessageRequestPrivacyOption
 
-// Module 15362 (useMessageRequestPrivacyOption)
+// Module 15371 (useMessageRequestPrivacyOption)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13451 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13457 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserSettings = tmp(5066);
+const UserSettings = tmp(5068);
 function MessageRequestRestrictedGuildPrivacyOption(guild) {
   let intl;
   let intl2;
   guild = guild.guild;
   const id = guild.id;
-  let MessageRequestRestrictedGuildIds = id(5066).MessageRequestRestrictedGuildIds;
+  let MessageRequestRestrictedGuildIds = id(5068).MessageRequestRestrictedGuildIds;
   const setting = MessageRequestRestrictedGuildIds.useSetting();
   const hasItem = setting.includes(id);
-  const RestrictedGuildIds = id(5066).RestrictedGuildIds;
+  const RestrictedGuildIds = id(5068).RestrictedGuildIds;
   const setting1 = RestrictedGuildIds.useSetting();
   const hasItem1 = setting1.includes(guild.id);
   const items = [id];

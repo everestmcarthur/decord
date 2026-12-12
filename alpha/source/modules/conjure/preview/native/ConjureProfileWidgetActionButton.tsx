@@ -1,27 +1,27 @@
-// Module ID: 19201
-// Function ID: 19202
+// Module ID: 19222
+// Function ID: 19223
 // Name: ConjureProfileWidgetActionButton
-// Dependencies: [19, 17, 502, 5425, 1071, 8785, 21, 5242, 575, 5813, 19202, 15874, 5954, 15879, 1113, 4381, 5776, 5762, 504, 2]
+// Dependencies: [19, 17, 502, 5423, 1071, 8789, 21, 5244, 575, 5812, 19223, 15883, 5953, 15888, 1113, 4381, 5775, 5761, 504, 2]
 // Exports: default
 
-// Module 19201 (ConjureProfileWidgetActionButton)
+// Module 19222 (ConjureProfileWidgetActionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import toastUtils from "toastUtils" /* 5954 */;
-import Constants2 from "Constants" /* 8785 */;
-import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 15874 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15879 */;
-import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19202 */;
+import components_Button_Button from "components/Button/Button" /* 5775 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import toastUtils from "toastUtils" /* 5953 */;
+import Constants2 from "Constants" /* 8789 */;
+import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 15883 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 15888 */;
+import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19223 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5425 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -53,7 +53,7 @@ function ProfileWidgetAction(project) {
     const obj3 = { variant: "primary", size: "sm", text: stringResult, disabled: true, onPress: NOOP };
     items = [metroImportAll(components_Button_Button.Button, obj3), ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.hint, children: intl3.string(_modDef4381.kDnsfQ) };
-    const Text = tmp7(5762).Text;
+    const Text = tmp7(5761).Text;
     intl3 = tmp7(1113).intl;
     items[1] = metroImportAll(Text, obj4);
     return React4(View, obj2);
@@ -65,7 +65,7 @@ function ProfileWidgetAction(project) {
   } else if ("open" === tmp4) {
     const obj8 = { style: tmp.container, children: metroImportAll(Button, obj15) };
     obj15 = { variant: "secondary", size: "sm", text: intl2.string(_modDef4381["+W6q0F"]), onPress: tmp6 };
-    Button = tmp7(5776).Button;
+    Button = tmp7(5775).Button;
     intl2 = tmp7(1113).intl;
     return metroImportAll(View, obj8);
   } else {

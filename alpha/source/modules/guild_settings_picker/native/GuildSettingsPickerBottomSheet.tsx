@@ -1,18 +1,18 @@
-// Module ID: 15338
-// Function ID: 15339
+// Module ID: 15347
+// Function ID: 15348
 // Name: GuildSettingsPickerBottomSheet
-// Dependencies: [19, 17, 21, 5242, 575, 15339, 7652, 7651, 15343, 5671, 5776, 38, 9246, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 15348, 7652, 7651, 15352, 5670, 5775, 38, 9250, 2]
 
-// Module 15338 (GuildSettingsPickerBottomSheet)
+// Module 15347 (GuildSettingsPickerBottomSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
-import GuildPickerDefault from "GuildPicker" /* 15343 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9250 */;
+import GuildPickerDefault from "GuildPicker" /* 15352 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -38,7 +38,7 @@ class GuildSettingsPickerBottomSheet {
     feature = feature.feature;
     ({ section: importDefault, subsection: dependencyMap, guildId } = feature);
     const tmp = closure_6();
-    let obj = feature(15339);
+    let obj = feature(15348);
     const guildSettingsPickerFeature = obj.useGuildSettingsPickerFeature(feature);
     ({ selectGuildCta, title, description, isGuildSupported } = guildSettingsPickerFeature);
     let obj2 = { startExpanded: true, header: closure_4(feature(7651).BottomSheetTitleHeader, { title, subtitle: description }), children: closure_5(guildId, obj3) };
@@ -67,7 +67,7 @@ class GuildSettingsPickerBottomSheet {
         obj2.hideActionSheet();
       }
     };
-    items[1] = closure_4(feature(5776).Button, obj5);
+    items[1] = closure_4(feature(5775).Button, obj5);
     return closure_4(BottomSheet, obj2);
   }
 }

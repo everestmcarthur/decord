@@ -1,16 +1,16 @@
-// Module ID: 10671
-// Function ID: 10672
+// Module ID: 10678
+// Function ID: 10679
 // Name: GroupDMRow
-// Dependencies: [19, 9023, 21, 5858, 10051, 1188, 10672, 5762, 6855, 6856, 2]
+// Dependencies: [19, 9027, 21, 5857, 10057, 1188, 10679, 5761, 6855, 6856, 2]
 // Exports: default
 
-// Module 10671 (GroupDMRow)
+// Module 10678 (GroupDMRow)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1188 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import UserRowConstants from "UserRowConstants" /* 9023 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10051 */;
-import useRecipientsLabel from "useRecipientsLabel" /* 10672 */;
+import useChannelNameDefault from "useChannelName" /* 5857 */;
+import UserRowConstants from "UserRowConstants" /* 9027 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10057 */;
+import useRecipientsLabel from "useRecipientsLabel" /* 10679 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ export default function GroupDMRow(channel) {
   tmp5Result = undefined;
   if (null != recipientsLabel) {
     const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, children: recipientsLabel };
-    tmp5Result = tmp5(tmp7(5762).Text, obj4);
+    tmp5Result = tmp5(tmp7(5761).Text, obj4);
   }
   if (str == null) {
     str = "";

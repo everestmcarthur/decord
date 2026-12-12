@@ -1,12 +1,12 @@
-// Module ID: 12101
-// Function ID: 12102
+// Module ID: 12106
+// Function ID: 12107
 // Name: PollStyles
-// Dependencies: [6015, 12102, 12103, 2]
+// Dependencies: [6014, 12107, 12108, 2]
 
-// Module 12101 (PollStyles)
-import merged5 from "merged5" /* 6015 */;
-import PollLayoutTypes from "PollLayoutTypes" /* 12102 */;
-import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 12103 */;
+// Module 12106 (PollStyles)
+import merged5 from "merged5" /* 6014 */;
+import PollLayoutTypes from "PollLayoutTypes" /* 12107 */;
+import PollMessageChatDataTypes from "PollMessageChatDataTypes" /* 12108 */;
 import size from "module_2" /* 2 */;
 
 function normal(border, arg1) {

@@ -1,19 +1,19 @@
-// Module ID: 17657
-// Function ID: 17658
+// Module ID: 17676
+// Function ID: 17677
 // Name: UserSettingsHighlightNotifications
-// Dependencies: [19, 5113, 6097, 6100, 1071, 21, 7620, 7615, 504, 6707, 7711, 8247, 2]
+// Dependencies: [19, 5115, 6096, 6099, 1071, 21, 7620, 7615, 504, 6707, 7711, 8251, 2]
 // Exports: default
 
-// Module 17657 (UserSettingsHighlightNotifications)
+// Module 17676 (UserSettingsHighlightNotifications)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import GuildIconDefault from "GuildIcon" /* 6707 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7615 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7620 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import SortedGuildStore from "SortedGuildStore" /* 6096 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
 import size from "module_2" /* 2 */;
 
 function Row(guildId) {
@@ -71,7 +71,7 @@ export default function UserSettingsHighlightNotifications() {
   [][0] = stateFromStoresArray;
   let tmp4 = null;
   if (0 !== stateFromStoresArray.length) {
-    tmp4 = jsx(tmp(8247).Form, { children: tmp3 });
+    tmp4 = jsx(tmp(8251).Form, { children: tmp3 });
   }
   return tmp4;
 };

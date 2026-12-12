@@ -1,28 +1,28 @@
-// Module ID: 17714
-// Function ID: 17715
+// Module ID: 17733
+// Function ID: 17734
 // Name: CopyClientInfoSetting
-// Dependencies: [11825, 21, 1380, 5671, 12327, 7700, 5952, 1113, 9831, 7710, 7708, 7651, 1381, 5971, 5199, 11869, 6651, 5066, 2]
+// Dependencies: [11830, 21, 1380, 5670, 12332, 7700, 5951, 1113, 9836, 7710, 7708, 7651, 1381, 5970, 5201, 11874, 6651, 5068, 2]
 // Exports: getClientInfoString
 
-// Module 17714 (CopyClientInfoSetting)
+// Module 17733 (CopyClientInfoSetting)
 import intl8 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import UserSettings from "UserSettings" /* 5066 */;
-import DeviceUtils from "DeviceUtils" /* 5199 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import CopyIcon from "CopyIcon" /* 5971 */;
+import UserSettings from "UserSettings" /* 5068 */;
+import DeviceUtils from "DeviceUtils" /* 5201 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
+import CopyIcon from "CopyIcon" /* 5970 */;
 import ClipboardListIcon from "ClipboardListIcon" /* 6651 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7651 */;
 import ClipboardUtils from "ClipboardUtils" /* 7700 */;
 import ActionSheet2 from "ActionSheet" /* 7708 */;
 import ActionSheetRow7 from "ActionSheetRow" /* 7710 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9831 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12327 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11825 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9836 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12332 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11830 */;
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1380 */;
-import SettingBuilders from "SettingBuilders" /* 11869 */;
+import SettingBuilders from "SettingBuilders" /* 11874 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

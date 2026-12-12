@@ -1,20 +1,20 @@
-// Module ID: 16574
-// Function ID: 16575
+// Module ID: 16584
+// Function ID: 16585
 // Name: BackIconWithBadge
-// Dependencies: [19, 17, 9087, 21, 5242, 575, 504, 16575, 1188, 8837, 1361, 6888, 6940, 10645, 2]
+// Dependencies: [19, 17, 9091, 21, 5244, 575, 504, 16585, 1188, 8841, 1361, 6888, 6940, 10652, 2]
 // Exports: CloseIconWithBadgeOnSide, LeftBackIconWithBadge, SettingsLeftIconWithBadge
 
-// Module 16574 (BackIconWithBadge)
+// Module 16584 (BackIconWithBadge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6888 */;
 import XSmallIcon from "XSmallIcon" /* 6940 */;
-import ClipView from "ClipView" /* 8837 */;
-import XLargeIcon from "XLargeIcon" /* 10645 */;
+import ClipView from "ClipView" /* 8841 */;
+import XLargeIcon from "XLargeIcon" /* 10652 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9087 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9091 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

@@ -1,11 +1,11 @@
-// Module ID: 18282
-// Function ID: 18283
+// Module ID: 18301
+// Function ID: 18302
 // Name: useDrawerState
-// Dependencies: [32, 19, 1507, 5417, 2]
+// Dependencies: [32, 19, 1507, 5415, 2]
 // Exports: useDrawerOpen
 
-// Module 18282 (useDrawerState)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5417 */;
+// Module 18301 (useDrawerState)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

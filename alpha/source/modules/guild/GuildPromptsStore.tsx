@@ -1,9 +1,9 @@
-// Module ID: 13673
-// Function ID: 13674
+// Module ID: 13679
+// Function ID: 13680
 // Name: GuildPromptsStore
 // Dependencies: [504, 572, 2]
 
-// Module 13673 (GuildPromptsStore)
+// Module 13679 (GuildPromptsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

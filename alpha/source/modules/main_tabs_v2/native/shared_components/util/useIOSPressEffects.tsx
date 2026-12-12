@@ -1,7 +1,7 @@
 // Module ID: 6867
 // Function ID: 6868
 // Name: useIOSPressEffects
-// Dependencies: [19, 1500, 1659, 1381, 5773, 2]
+// Dependencies: [19, 1500, 1659, 1381, 5772, 2]
 // Exports: useIOSPressEffects
 
 // Module 6867 (useIOSPressEffects)

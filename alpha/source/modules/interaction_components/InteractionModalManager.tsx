@@ -1,16 +1,16 @@
-// Module ID: 20367
-// Function ID: 20368
+// Module ID: 20392
+// Function ID: 20393
 // Name: InteractionModalManager
-// Dependencies: [5, 2171, 8430, 1071, 6177, 20368, 2125, 1258, 5117, 1244, 20369, 16489, 5438, 20372, 7619, 2]
+// Dependencies: [5, 2171, 8434, 1071, 6176, 20393, 2125, 1258, 5119, 1244, 20394, 16499, 5436, 20397, 7619, 2]
 
-// Module 20367 (InteractionModalManager)
+// Module 20392 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16489 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20369 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16499 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import InteractionStore from "InteractionStore" /* 8430 */;
+import InteractionStore from "InteractionStore" /* 8434 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 
@@ -78,7 +78,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ let obj = function _handleInteractionModalCreate() {
               obj.addBreadcrumb(obj8);
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           c4 = 3;

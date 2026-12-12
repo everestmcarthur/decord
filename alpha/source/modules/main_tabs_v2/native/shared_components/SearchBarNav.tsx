@@ -1,10 +1,10 @@
-// Module ID: 13306
-// Function ID: 13307
+// Module ID: 13311
+// Function ID: 13312
 // Name: SearchBarNav
-// Dependencies: [19, 17, 21, 5242, 6942, 575, 6865, 1113, 1381, 6888, 5762, 7420, 2]
+// Dependencies: [19, 17, 21, 5244, 6942, 575, 6865, 1113, 1381, 6888, 5761, 7420, 2]
 // Exports: default
 
-// Module 13306 (SearchBarNav)
+// Module 13311 (SearchBarNav)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -13,7 +13,7 @@ import NavigatorConstants from "NavigatorConstants" /* 6942 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -56,7 +56,7 @@ export default function SearchBarNav(arg0) {
     tmp3Result = tmp3(tmp4(6888).ArrowLargeLeftIcon, obj3);
   } else {
     const obj4 = { style: tmp2.cancelText, maxFontSizeMultiplier: 2, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(intl3.t["ETE/oC"]) };
-    const Text = tmp4(5762).Text;
+    const Text = tmp4(5761).Text;
     intl2 = tmp4(1113).intl;
     tmp3Result = tmp3(Text, obj4);
   }

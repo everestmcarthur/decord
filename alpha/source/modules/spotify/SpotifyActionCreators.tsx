@@ -1,7 +1,7 @@
 // Module ID: 7779
 // Function ID: 7780
 // Name: SpotifyActionCreators
-// Dependencies: [5, 7780, 7778, 1071, 5085, 1287, 1088, 1492, 572, 1381, 7781, 2]
+// Dependencies: [5, 7780, 7778, 1071, 5087, 1287, 1088, 1492, 572, 1381, 7781, 2]
 // Exports: fetchIsSpotifyProtocolRegistered, getDevices, getProfile, pause, play, setActiveDevice, subscribePlayerStateNotifications
 
 // Module 7779 (SpotifyActionCreators)
@@ -25,14 +25,14 @@ let metroImportDefault;
 let metroRequire;
 function apiRequest(fn, arg1, arg2, arg3) {
   let num;
-  const f93825 = (status) => {
+  const f93977 = (status) => {
     let rejectResult = status;
     if (202 === status.status) {
       rejectResult = Promise.reject(status);
     }
     return rejectResult;
   };
-  const f93826 = (error) => {
+  const f93978 = (error) => {
     let tmp = true !== obj.onlyRetryOnAuthorizationErrors;
     if (tmp) {
       let num = 202;
@@ -57,7 +57,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
           timeoutPromiseResult = Promise.resolve();
         }
         let nextPromise = timeoutPromiseResult.then(() => closure_2_11(closure_1_1));
-        let nextPromise1 = nextPromise.then(f128415);
+        let nextPromise1 = nextPromise.then(f128641);
         nextPromise2 = nextPromise1.then((result) => {
           closure_0 = result;
           const promise = new Promise((arg0) => {
@@ -77,8 +77,8 @@ function apiRequest(fn, arg1, arg2, arg3) {
   const merged = Object.assign(arg3);
   ({ authorization: "Bearer " + arg2 });
   const promise = fn(obj);
-  const nextPromise = promise.then(f93825);
-  return nextPromise.catch(f93826);
+  const nextPromise = promise.then(f93977);
+  return nextPromise.catch(f93978);
 }
 function getAccessToken() {
   return obj(...arguments);
@@ -134,7 +134,7 @@ let obj = function _getAccessToken() {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {

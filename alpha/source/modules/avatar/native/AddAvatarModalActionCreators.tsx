@@ -1,20 +1,20 @@
-// Module ID: 20404
-// Function ID: 20405
+// Module ID: 20429
+// Function ID: 20430
 // Name: AddAvatarModalActionCreators
-// Dependencies: [20405, 1071, 1258, 7355, 5669, 1113, 8715, 8717, 5809, 20406, 2125, 13722, 2]
+// Dependencies: [20430, 1071, 1258, 7355, 5668, 1113, 8719, 8721, 5808, 20431, 2125, 13728, 2]
 // Exports: handlePressNext, openAddAvatarModal, showSkipAvatarModal
 
-// Module 20404 (AddAvatarModalActionCreators)
+// Module 20429 (AddAvatarModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5668 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7355 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8715 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8717 */;
-import NUFActionCreators from "NUFActionCreators" /* 13722 */;
-import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20405 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8719 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8721 */;
+import NUFActionCreators from "NUFActionCreators" /* 13728 */;
+import AddAvatarModalConstants from "AddAvatarModalConstants" /* 20430 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,5 +83,5 @@ export function showSkipAvatarModal(arg0) {
 }
 export function openAddAvatarModal() {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(20406, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
+  obj.pushLazy(asyncRequire(20431, dependencyMap.paths), {}, ADD_AVATAR_MODAL_KEY);
 }

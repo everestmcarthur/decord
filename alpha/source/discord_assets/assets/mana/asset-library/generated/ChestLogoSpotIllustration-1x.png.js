@@ -1,8 +1,8 @@
-// Module ID: 17191
-// Function ID: 17192
+// Module ID: 17203
+// Function ID: 17204
 // Dependencies: [2]
 
-// Module 17191
+// Module 17203
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ChestLogoSpotIllustration-1x.png.js");

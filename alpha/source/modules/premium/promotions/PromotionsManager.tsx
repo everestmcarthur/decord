@@ -1,15 +1,15 @@
-// Module ID: 20466
-// Function ID: 20467
+// Module ID: 20491
+// Function ID: 20492
 // Name: PromotionsManager
-// Dependencies: [2196, 2185, 9629, 1082, 7619, 9692, 2179, 2]
+// Dependencies: [2196, 2185, 9633, 1082, 7619, 9697, 2179, 2]
 
-// Module 20466 (PromotionsManager)
+// Module 20491 (PromotionsManager)
 import Constants from "Constants" /* 1082 */;
 import EntitlementTypes from "EntitlementTypes" /* 2179 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9692 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9697 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PromotionsStore from "PromotionsStore" /* 9629 */;
+import PromotionsStore from "PromotionsStore" /* 9633 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
 import size from "module_2" /* 2 */;
 

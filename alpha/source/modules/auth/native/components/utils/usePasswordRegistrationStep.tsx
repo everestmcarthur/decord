@@ -1,11 +1,11 @@
-// Module ID: 18210
-// Function ID: 18211
+// Module ID: 18229
+// Function ID: 18230
 // Name: usePasswordRegistrationStep
-// Dependencies: [5, 32, 19, 18188, 7337, 18211, 1113, 18198, 2]
+// Dependencies: [5, 32, 19, 18207, 7337, 18230, 1113, 18217, 2]
 // Exports: usePasswordRegistrationStep
 
-// Module 18210 (usePasswordRegistrationStep)
-import RegistrationUIStore from "RegistrationUIStore" /* 18188 */;
+// Module 18229 (usePasswordRegistrationStep)
+import RegistrationUIStore from "RegistrationUIStore" /* 18207 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -66,7 +66,7 @@ export function usePasswordRegistrationStep() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;

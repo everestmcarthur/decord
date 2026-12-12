@@ -1,21 +1,21 @@
-// Module ID: 16884
-// Function ID: 16885
+// Module ID: 16894
+// Function ID: 16895
 // Name: ContactSyncNameUpdateModal
-// Dependencies: [5, 32, 19, 17, 13695, 21, 5809, 5242, 575, 6942, 13697, 13701, 5953, 1113, 13715, 6884, 7368, 2]
+// Dependencies: [5, 32, 19, 17, 13701, 21, 5808, 5244, 575, 6942, 13703, 13707, 5952, 1113, 13721, 6884, 7368, 2]
 // Exports: default
 
-// Module 16884 (ContactSyncNameUpdateModal)
+// Module 16894 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import NavigatorConstants from "NavigatorConstants" /* 6942 */;
 import Navigator from "Navigator" /* 7368 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13695 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13701 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import NavigatorHeader_mod from "NavigatorHeader" /* 6884 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ function ContactSyncNameInputScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -95,7 +95,7 @@ function ContactSyncNameInputScreen() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           if (0 === c3) {

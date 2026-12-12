@@ -1,11 +1,9 @@
-// Module ID: 9992
-// Function ID: 9993
+// Module ID: 9998
+// Function ID: 9999
 // Name: PremiumUpsellAlertImages
-// Dependencies: [9993, 9994, 9995, 9996, 9997, 9998, 9999, 10000, 10001, 10002, 10003, 10004, 10005, 10006, 10007, 10008, 10009, 10010, 10011, 10012, 10013, 10014, 10015, 10016, 10017, 10018, 10019, 2]
+// Dependencies: [9999, 10000, 10001, 10002, 10003, 10004, 10005, 10006, 10007, 10008, 10009, 10010, 10011, 10012, 10013, 10014, 10015, 10016, 10017, 10018, 10019, 10020, 10021, 10022, 10023, 10024, 10025, 2]
 
-// Module 9992 (PremiumUpsellAlertImages)
-import _modDef9995 from "module_9995" /* 9995 */;
-import _modDef9998 from "module_9998" /* 9998 */;
+// Module 9998 (PremiumUpsellAlertImages)
 import _modDef10001 from "module_10001" /* 10001 */;
 import _modDef10004 from "module_10004" /* 10004 */;
 import _modDef10007 from "module_10007" /* 10007 */;
@@ -13,24 +11,26 @@ import _modDef10010 from "module_10010" /* 10010 */;
 import _modDef10013 from "module_10013" /* 10013 */;
 import _modDef10016 from "module_10016" /* 10016 */;
 import _modDef10019 from "module_10019" /* 10019 */;
-import AssetRegistry_mod from "AssetRegistry" /* 9993 */;
-import metadata_mod from "module_9994" /* 9994 */;
-import AssetRegistry_mod2 from "AssetRegistry" /* 9996 */;
-import metadata_mod2 from "module_9997" /* 9997 */;
-import AssetRegistry_mod3 from "AssetRegistry" /* 9999 */;
-import metadata_mod3 from "module_10000" /* 10000 */;
-import AssetRegistry_mod4 from "AssetRegistry" /* 10002 */;
-import metadata_mod4 from "module_10003" /* 10003 */;
-import AssetRegistry_mod5 from "AssetRegistry" /* 10005 */;
-import metadata_mod5 from "module_10006" /* 10006 */;
-import AssetRegistry_mod6 from "AssetRegistry" /* 10008 */;
-import metadata_mod6 from "module_10009" /* 10009 */;
-import AssetRegistry_mod7 from "AssetRegistry" /* 10011 */;
-import metadata_mod7 from "module_10012" /* 10012 */;
-import AssetRegistry_mod8 from "AssetRegistry" /* 10014 */;
-import metadata_mod8 from "module_10015" /* 10015 */;
-import AssetRegistry_mod9 from "AssetRegistry" /* 10017 */;
-import metadata_mod9 from "module_10018" /* 10018 */;
+import _modDef10022 from "module_10022" /* 10022 */;
+import _modDef10025 from "module_10025" /* 10025 */;
+import AssetRegistry_mod from "AssetRegistry" /* 9999 */;
+import metadata_mod from "module_10000" /* 10000 */;
+import AssetRegistry_mod2 from "AssetRegistry" /* 10002 */;
+import metadata_mod2 from "module_10003" /* 10003 */;
+import AssetRegistry_mod3 from "AssetRegistry" /* 10005 */;
+import metadata_mod3 from "module_10006" /* 10006 */;
+import AssetRegistry_mod4 from "AssetRegistry" /* 10008 */;
+import metadata_mod4 from "module_10009" /* 10009 */;
+import AssetRegistry_mod5 from "AssetRegistry" /* 10011 */;
+import metadata_mod5 from "module_10012" /* 10012 */;
+import AssetRegistry_mod6 from "AssetRegistry" /* 10014 */;
+import metadata_mod6 from "module_10015" /* 10015 */;
+import AssetRegistry_mod7 from "AssetRegistry" /* 10017 */;
+import metadata_mod7 from "module_10018" /* 10018 */;
+import AssetRegistry_mod8 from "AssetRegistry" /* 10020 */;
+import metadata_mod8 from "module_10021" /* 10021 */;
+import AssetRegistry_mod9 from "AssetRegistry" /* 10023 */;
+import metadata_mod9 from "module_10024" /* 10024 */;
 import size from "module_2" /* 2 */;
 
 let obj11;
@@ -46,56 +46,56 @@ let AssetRegistry = AssetRegistry_mod2;
 let metadata = metadata_mod2;
 const obj = { sources: obj2, placeholder: AssetRegistry };
 obj2 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj2[3] = { uri: _modDef9995 };
-({ uri: _modDef9995 });
+obj2[3] = { uri: _modDef10001 };
+({ uri: _modDef10001 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj4 = { sources: obj5, placeholder: AssetRegistry };
 obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj5[3] = { uri: _modDef9998 };
-({ uri: _modDef9998 });
+obj5[3] = { uri: _modDef10004 };
+({ uri: _modDef10004 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj7 = { sources: obj8, placeholder: AssetRegistry };
 obj8 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj8[3] = { uri: _modDef10001 };
-({ uri: _modDef10001 });
+obj8[3] = { uri: _modDef10007 };
+({ uri: _modDef10007 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj10 = { sources: obj11, placeholder: AssetRegistry };
 obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj11[3] = { uri: _modDef10004 };
-({ uri: _modDef10004 });
+obj11[3] = { uri: _modDef10010 };
+({ uri: _modDef10010 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj13 = { sources: obj14, placeholder: AssetRegistry };
 obj14 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj14[3] = { uri: _modDef10007 };
-({ uri: _modDef10007 });
+obj14[3] = { uri: _modDef10013 };
+({ uri: _modDef10013 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj16 = { sources: obj17, placeholder: AssetRegistry };
 obj17 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj17[3] = { uri: _modDef10010 };
-({ uri: _modDef10010 });
+obj17[3] = { uri: _modDef10016 };
+({ uri: _modDef10016 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj19 = { sources: obj20, placeholder: AssetRegistry };
 obj20 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj20[3] = { uri: _modDef10013 };
-({ uri: _modDef10013 });
+obj20[3] = { uri: _modDef10019 };
+({ uri: _modDef10019 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj22 = { sources: obj23, placeholder: AssetRegistry };
 obj23 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj23[3] = { uri: _modDef10016 };
-({ uri: _modDef10016 });
+obj23[3] = { uri: _modDef10022 };
+({ uri: _modDef10022 });
 AssetRegistry = AssetRegistry_mod2;
 metadata = metadata_mod2;
 const obj25 = { sources: obj26, placeholder: AssetRegistry };
 obj26 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj26[3] = { uri: _modDef10019 };
-({ uri: _modDef10019 });
+obj26[3] = { uri: _modDef10025 };
+({ uri: _modDef10025 });
 const result = size.fileFinishedImporting("modules/premium/roadblocks/native/views/PremiumUpsellAlertImages.tsx");
 
 export const ANIMATED_EMOJI_UPSELL_IMAGE = obj;

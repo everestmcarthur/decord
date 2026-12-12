@@ -1,14 +1,14 @@
-// Module ID: 11075
-// Function ID: 11076
+// Module ID: 11078
+// Function ID: 11079
 // Name: ForumComposerHeader
-// Dependencies: [19, 17, 21, 5242, 575, 5858, 6865, 1113, 6940, 6812, 5762, 6799, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5857, 6865, 1113, 6940, 6812, 5761, 6799, 2]
 // Exports: default
 
-// Module 11075 (ForumComposerHeader)
+// Module 11078 (ForumComposerHeader)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import useChannelNameDefault from "useChannelName" /* 5857 */;
 import BookCheckIcon from "BookCheckIcon" /* 6799 */;
 import ForumIcon from "ForumIcon" /* 6812 */;
 import Pressables from "Pressables" /* 6865 */;
@@ -16,7 +16,7 @@ import XSmallIcon from "XSmallIcon" /* 6940 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c3;

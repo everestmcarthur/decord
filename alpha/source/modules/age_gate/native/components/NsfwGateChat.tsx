@@ -1,21 +1,21 @@
-// Module ID: 11661
-// Function ID: 11662
+// Module ID: 11666
+// Function ID: 11667
 // Name: NsfwGateChat
-// Dependencies: [19, 17, 21, 11662, 11663, 5242, 575, 5958, 6956, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 11667, 11668, 5244, 575, 5957, 6956, 5761, 1113, 2]
 // Exports: default
 
-// Module 11661 (NsfwGateChat)
+// Module 11666 (NsfwGateChat)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import react_native from "react-native" /* 6956 */;
-import _modDef11662 from "module_11662" /* 11662 */;
-import _modDef11663 from "module_11663" /* 11663 */;
+import _modDef11667 from "module_11667" /* 11667 */;
+import _modDef11668 from "module_11668" /* 11668 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -27,11 +27,11 @@ let obj6;
 ({ View: c3, StyleSheet } = react_native2);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11662 };
+let obj2 = { uri: _modDef11667 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11662 };
+let obj3 = { uri: _modDef11667 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef11663 };
+let obj4 = { uri: _modDef11668 };
 obj[3] = obj4;
 let createStyles = createStyles_mod;
 let obj5 = { container: obj6, border: { height: StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, image: { width: 274.5, height: 110 }, description: { marginTop: 16, textAlign: "center" } };

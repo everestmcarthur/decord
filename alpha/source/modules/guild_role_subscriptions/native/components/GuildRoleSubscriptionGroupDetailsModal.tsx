@@ -1,28 +1,28 @@
-// Module ID: 20883
-// Function ID: 20884
+// Module ID: 20906
+// Function ID: 20907
 // Name: GuildRoleSubscriptionGroupDetailsModal
-// Dependencies: [32, 19, 17, 20884, 17342, 1071, 21, 5242, 575, 20885, 20880, 6947, 1113, 20886, 5762, 17354, 7454, 20887, 2]
+// Dependencies: [32, 19, 17, 20907, 17360, 1071, 21, 5244, 575, 20908, 20903, 6947, 1113, 20909, 5761, 17372, 7454, 20910, 2]
 // Exports: default
 
-// Module 20883 (GuildRoleSubscriptionGroupDetailsModal)
+// Module 20906 (GuildRoleSubscriptionGroupDetailsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5761 */;
 import TableRowGroup from "TableRowGroup" /* 6947 */;
 import TextArea2 from "TextArea" /* 7454 */;
-import FormSeparatorDefault from "FormSeparator" /* 17354 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20880 */;
-import FormStylesDefault from "FormStyles" /* 20885 */;
-import FormImagePicker from "FormImagePicker" /* 20886 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20887 */;
+import FormSeparatorDefault from "FormSeparator" /* 17372 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20903 */;
+import FormStylesDefault from "FormStyles" /* 20908 */;
+import FormImagePicker from "FormImagePicker" /* 20909 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20910 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20884 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17342 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 20907 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17360 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c10;

@@ -1,9 +1,9 @@
-// Module ID: 17321
-// Function ID: 17322
+// Module ID: 17339
+// Function ID: 17340
 // Name: QuestBarStartQuestOnClickExperiment
 // Dependencies: [1453, 2]
 
-// Module 17321 (QuestBarStartQuestOnClickExperiment)
+// Module 17339 (QuestBarStartQuestOnClickExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

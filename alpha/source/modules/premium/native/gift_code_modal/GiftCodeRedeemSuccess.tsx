@@ -1,22 +1,22 @@
-// Module ID: 11859
-// Function ID: 11860
+// Module ID: 11864
+// Function ID: 11865
 // Name: GiftCodeRedeemSuccess
-// Dependencies: [32, 19, 17, 6628, 21, 5242, 575, 504, 11842, 7672, 11846, 8358, 2118, 8722, 10432, 7624, 7750, 8863, 7676, 8822, 6015, 1188, 8876, 10460, 10461, 11855, 5762, 1113, 6016, 2945, 5990, 5776, 5809, 2]
+// Dependencies: [32, 19, 17, 6628, 21, 5244, 575, 504, 11847, 7672, 11851, 8362, 2118, 8726, 10438, 7624, 7750, 8867, 7676, 8826, 6014, 1188, 8880, 10467, 10468, 11860, 5761, 1113, 6015, 2945, 5989, 5775, 5808, 2]
 // Exports: default
 
-// Module 11859 (GiftCodeRedeemSuccess)
+// Module 11864 (GiftCodeRedeemSuccess)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8876 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10460 */;
-import NameplatePreview from "NameplatePreview" /* 10461 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11855 */;
+import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 8880 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10467 */;
+import NameplatePreview from "NameplatePreview" /* 10468 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 11860 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SKUStore from "SKUStore" /* 6628 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -76,14 +76,14 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   let obj = giftCode(504);
   const items = [SKUStore];
   const stateFromStores = obj.useStateFromStores(items, () => SKUStore.get(giftCode.skuId));
-  let obj2 = giftCode(11842);
+  let obj2 = giftCode(11847);
   const getOrFetchSubscriptionPlan = obj2.useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
   const obj3 = giftCode(7672);
   const getOrFetchApplication = obj3.useGetOrFetchApplication(giftCode.applicationId);
-  const useFetchCollectiblesProduct = giftCode(11846).useFetchCollectiblesProduct;
-  giftCode(11846);
+  const useFetchCollectiblesProduct = giftCode(11851).useFetchCollectiblesProduct;
+  giftCode(11851);
   let skuId = null;
-  const obj4 = giftCode(8358);
+  const obj4 = giftCode(8362);
   if (obj4.isCollectiblesGiftCode(giftCode)) {
     skuId = giftCode.skuId;
   }
@@ -98,8 +98,8 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   }
   const BUNDLE = tmp2(2118).CollectiblesItemType.BUNDLE;
   let tmp12 = product;
-  const useShopProductItems = tmp2(8722).useShopProductItems;
-  tmp2(8722);
+  const useShopProductItems = tmp2(8726).useShopProductItems;
+  tmp2(8726);
   if (product == null) {
     tmp12 = { items: [] };
     const obj5 = { items: [] };
@@ -107,8 +107,8 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   const shopProductItems = useShopProductItems(tmp12);
   ({ firstAvatarDecoration, firstProfileEffect, firstNameplate } = shopProductItems);
   let tmp15 = product;
-  const useHandleUseNow = tmp2(10432).useHandleUseNow;
-  tmp2(10432);
+  const useHandleUseNow = tmp2(10438).useHandleUseNow;
+  tmp2(10438);
   if (product == null) {
     tmp15 = { skuId: "", type: tmp2(2118).CollectiblesItemType.BUNDLE, items: [] };
     const obj6 = { skuId: "", type: tmp2(2118).CollectiblesItemType.BUNDLE, items: [] };
@@ -141,7 +141,7 @@ export default function GiftCodeRedeemSuccess(giftCode) {
       let tmp28Result;
       const tmp2Result8 = tmp2(7750);
       if (tmp2Result8.isGameItemSKU(stateFromStores)) {
-        const obj9 = { style: tmp.gameItemCard, children: closure_8(user(8863), obj10) };
+        const obj9 = { style: tmp.gameItemCard, children: closure_8(user(8867), obj10) };
         obj10 = { sku: stateFromStores };
         tmp28Result = tmp28(closure_5, obj9);
       } else {
@@ -154,21 +154,21 @@ export default function GiftCodeRedeemSuccess(giftCode) {
     const items1 = [tmp24Result2, , ];
     if (null == stateFromStores) {
       const obj12 = { variant: "heading-xl/semibold", style: tmp.header, accessibilityRole: "header", children: intl4.string(tmp2(1113).t["+BNMcF"]) };
-      const Text4 = tmp2(5762).Text;
+      const Text4 = tmp2(5761).Text;
       intl4 = tmp2(1113).intl;
       tmp34 = closure_8(Text4, obj12);
     } else {
       const tmp2Result9 = tmp2(7750);
       if (tmp2Result9.isGameItemSKU(stateFromStores)) {
         const obj13 = { variant: "heading-xl/semibold", style: tmp.header, accessibilityRole: "header", children: intl3.string(tmp2(1113).t["5glWta"]) };
-        const Text3 = tmp2(5762).Text;
+        const Text3 = tmp2(5761).Text;
         intl3 = tmp2(1113).intl;
         tmp34 = closure_8(Text3, obj13);
       } else {
         if (giftCode.isSubscription) {
           if (null != getOrFetchSubscriptionPlan) {
             const obj14 = { variant: "heading-xl/semibold", style: tmp.header, accessibilityRole: "header", children: intl2.format(tmp2(1113).t["1C2BG/"], obj15) };
-            const Text2 = tmp2(5762).Text;
+            const Text2 = tmp2(5761).Text;
             intl2 = tmp2(1113).intl;
             obj15 = { skuName: stateFromStores.name };
             tmp34 = closure_8(Text2, obj14);
@@ -176,7 +176,7 @@ export default function GiftCodeRedeemSuccess(giftCode) {
         }
         if (null != first) {
           const obj16 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.header, accessibilityRole: "header", children: intl.string(tmp2(1113).t.IMffmm) };
-          const Text = tmp2(5762).Text;
+          const Text = tmp2(5761).Text;
           intl = tmp2(1113).intl;
           tmp34 = closure_8(Text, obj16);
         }
@@ -187,7 +187,7 @@ export default function GiftCodeRedeemSuccess(giftCode) {
     if (tmp2Result10.isGameItemSKU(stateFromStores)) {
       if (null != getOrFetchApplication) {
         const obj17 = { variant: "body-md/medium", style: tmp.message, children: formatToPlainString(W2znvX, obj18) };
-        const Text7 = tmp2(5762).Text;
+        const Text7 = tmp2(5761).Text;
         const intl8 = tmp2(1113).intl;
         formatToPlainString = intl8.formatToPlainString;
         let str2;
@@ -219,13 +219,13 @@ export default function GiftCodeRedeemSuccess(giftCode) {
         obj7.children = items2;
         return closure_9(tmp21, obj7);
       }
-      obj21 = { text: intl9.string(tmp2(1113).t["NX+WJN"]), size: "md", onPress: user(5809).pop };
+      obj21 = { text: intl9.string(tmp2(1113).t["NX+WJN"]), size: "md", onPress: user(5808).pop };
       intl9 = tmp2(1113).intl;
     }
-    const tmp2Result11 = tmp2(6016);
+    const tmp2Result11 = tmp2(6015);
     if (tmp2Result11.isPendingGiftSubscriptionCode(giftCode)) {
       const obj22 = { variant: "body-md/medium", style: tmp.message, children: intl7.string(user(2945).fdrOGN) };
-      const Text6 = tmp2(5762).Text;
+      const Text6 = tmp2(5761).Text;
       intl7 = tmp2(1113).intl;
       tmp39Result = closure_8(Text6, obj22);
       tmp39 = closure_8;
@@ -233,8 +233,8 @@ export default function GiftCodeRedeemSuccess(giftCode) {
       if (giftCode.isSubscription) {
         if (null != getOrFetchSubscriptionPlan) {
           const obj23 = { variant: "body-md/medium", style: tmp.message, children: tmp2Result12.getSubscriptionGiftSuccessText(getOrFetchSubscriptionPlan) };
-          const Text5 = tmp2(5762).Text;
-          tmp2Result12 = tmp2(5990);
+          const Text5 = tmp2(5761).Text;
+          tmp2Result12 = tmp2(5989);
           tmp39Result = closure_8(Text5, obj23);
           tmp39 = closure_8;
         }
@@ -266,12 +266,12 @@ export default function GiftCodeRedeemSuccess(giftCode) {
       tmp24Result = null != tmp18;
       if (tmp24Result) {
         const obj28 = { deco: firstAvatarDecoration, pfx: firstProfileEffect, nameplate: firstNameplate, previewAssets: product.previewAssets, disableStaticBackground: true, size: "large", targetSize: tmp18 };
-        tmp24Result = tmp24(user(8822), obj28);
+        tmp24Result = tmp24(user(8826), obj28);
       }
       tmp24Result2 = tmp24(tmp25, obj26);
     }
   }
-  const str = tmp2(6015);
+  const str = tmp2(6014);
   const match = str.match(first);
   const obj29 = { type: tmp2(2118).CollectiblesItemType.AVATAR_DECORATION };
   const withResult = match.with(obj29, (avatarDecoration) => {

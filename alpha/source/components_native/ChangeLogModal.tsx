@@ -1,28 +1,28 @@
-// Module ID: 17699
-// Function ID: 17700
+// Module ID: 17718
+// Function ID: 17719
 // Name: ChangeLogModal
-// Dependencies: [19, 17, 1071, 5144, 21, 5242, 575, 5302, 1258, 8909, 17700, 5958, 8948, 1113, 6865, 12558, 11217, 1188, 8573, 1500, 8574, 1507, 6884, 2175, 8575, 5762, 5809, 7368, 2]
+// Dependencies: [19, 17, 1071, 5146, 21, 5244, 575, 5304, 1258, 8913, 17719, 5957, 8952, 1113, 6865, 12563, 11220, 1188, 8577, 1500, 8578, 1507, 6884, 2175, 8579, 5761, 5808, 7368, 2]
 // Exports: default
 
-// Module 17699 (ChangeLogModal)
+// Module 17718 (ChangeLogModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChangelogConstants from "ChangelogConstants" /* 5144 */;
-import native from "native" /* 5302 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import ChangelogConstants from "ChangelogConstants" /* 5146 */;
+import native from "native" /* 5304 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import NavigatorHeader2 from "NavigatorHeader" /* 6884 */;
 import Navigator from "Navigator" /* 7368 */;
-import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8573 */;
-import openMediaModal2 from "openMediaModal" /* 8909 */;
-import common_VideoDefault from "common/Video" /* 8948 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11217 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12558 */;
-import _modDef17700 from "module_17700" /* 17700 */;
+import ChangeLogStandardTemplateDefault from "ChangeLogStandardTemplate" /* 8577 */;
+import openMediaModal2 from "openMediaModal" /* 8913 */;
+import common_VideoDefault from "common/Video" /* 8952 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11220 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12563 */;
+import _modDef17719 from "module_17719" /* 17719 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -306,7 +306,7 @@ class ChangeLog extends PureComponent2 {
               },
           useLocalHTML: true
         };
-        items = [closure_7(_modDef17700, obj4), ];
+        items = [closure_7(_modDef17719, obj4), ];
         let tmp6Result = null;
         const tmp4 = closure_8;
         const tmp5 = View;
@@ -316,7 +316,7 @@ class ChangeLog extends PureComponent2 {
           const obj5 = { style: tmp.videoOverlay, source: obj6 };
           const _HermesInternal = HermesInternal;
           obj6 = { uri: "https://i.ytimg.com/vi/" + youtube_video_id + "/hqdefault.jpg" };
-          const tmp7Result = tmp7(5958);
+          const tmp7Result = tmp7(5957);
           tmp6Result = tmp6(tmp7Result, obj5);
         }
         items[1] = tmp6Result;

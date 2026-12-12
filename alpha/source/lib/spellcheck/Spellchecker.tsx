@@ -1,7 +1,7 @@
 // Module ID: 6667
 // Function ID: 6668
 // Name: Spellchecker
-// Dependencies: [5, 32, 2196, 3, 5052, 6668, 6669, 6670, 6671, 1257, 12, 2162, 2]
+// Dependencies: [5, 32, 2196, 3, 5054, 6668, 6669, 6670, 6671, 1257, 12, 2162, 2]
 // Exports: install
 
 // Module 6667 (Spellchecker)
@@ -12,7 +12,7 @@ import _mod6669 from "module_6669" /* 6669 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import DiscordNative from "DiscordNative" /* 5052 */;
+import DiscordNative from "DiscordNative" /* 5054 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

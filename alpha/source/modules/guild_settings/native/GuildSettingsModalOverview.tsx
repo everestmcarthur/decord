@@ -1,22 +1,22 @@
-// Module ID: 20531
-// Function ID: 20532
+// Module ID: 20556
+// Function ID: 20557
 // Name: GuildSettingsModalOverview
-// Dependencies: [19, 5109, 5091, 5172, 5622, 5174, 5184, 1389, 9247, 1071, 21, 5242, 575, 1113, 5302, 5952, 6884, 7914, 9246, 11640, 20532, 1407, 7705, 5670, 5794, 6969, 5858, 6947, 6856, 8495, 20297, 10654, 7711, 6945, 6948, 2195, 20535, 1416, 11688, 7454, 6661, 8247, 5761, 7409, 1506, 504, 2]
+// Dependencies: [19, 5111, 5093, 5174, 5621, 5176, 5186, 1389, 9251, 1071, 21, 5244, 575, 1113, 5304, 5951, 6884, 7918, 9250, 11645, 20557, 1407, 7705, 5669, 5793, 6969, 5857, 6947, 6856, 8499, 20322, 10661, 7711, 6945, 6948, 2195, 20560, 1416, 11693, 7454, 6661, 8251, 5760, 7409, 1506, 504, 2]
 // Exports: default
 
-// Module 20531 (GuildSettingsModalOverview)
+// Module 20556 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import GuildRecord from "GuildRecord" /* 5109 */;
-import native from "native" /* 5302 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import AlertDefault from "Alert" /* 5794 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
+import GuildRecord from "GuildRecord" /* 5111 */;
+import native from "native" /* 5304 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5669 */;
+import Stack_Stack from "Stack/Stack" /* 5760 */;
+import AlertDefault from "Alert" /* 5793 */;
+import useChannelName from "useChannelName" /* 5857 */;
+import ToastUtils from "ToastUtils" /* 5951 */;
 import GuildProfileLimits from "GuildProfileLimits" /* 6661 */;
 import TableRow3 from "TableRow" /* 6856 */;
 import TableRadioGroup2 from "TableRadioGroup" /* 6945 */;
@@ -27,23 +27,23 @@ import NavScrim from "NavScrim" /* 7409 */;
 import TextArea2 from "TextArea" /* 7454 */;
 import showSimpleActionSheet from "showSimpleActionSheet" /* 7705 */;
 import TableSwitchRow8 from "TableSwitchRow" /* 7711 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
-import _mod8247 from "module_8247" /* 8247 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9246 */;
-import openChannelPickerDefault from "openChannelPicker" /* 11640 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11688 */;
-import AssetChooserDefault from "AssetChooser" /* 20535 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7918 */;
+import _mod8251 from "module_8251" /* 8251 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9250 */;
+import openChannelPickerDefault from "openChannelPicker" /* 11645 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 11693 */;
+import AssetChooserDefault from "AssetChooser" /* 20560 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5621 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9251 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation, set;
@@ -465,7 +465,7 @@ class GuildSettingsModalOverview extends PureComponent {
       const intl = intl13.intl;
       channelName = intl.string(intl13.t.ibUhoa);
     }
-    const tmpResult = tmp(8495);
+    const tmpResult = tmp(8499);
     const result = tmpResult.isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
     let hasFlagResult = result;
     if (!hasFlagResult) {
@@ -477,13 +477,13 @@ class GuildSettingsModalOverview extends PureComponent {
       const tmpResult14 = tmp(1407);
       hasFlagResult1 = tmpResult14.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES);
     }
-    const tmpResult15 = tmp(20297);
+    const tmpResult15 = tmp(20322);
     let result1 = tmpResult15.isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
     if (!result1) {
       const tmpResult16 = tmp(1407);
       result1 = tmpResult16.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     }
-    const tmpResult17 = tmp(10654);
+    const tmpResult17 = tmp(10661);
     let guildSpaceExperimentEnabled = tmpResult17.getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
     const obj2 = { title: intl2.string(tmp(1113).t.DP39VH), description: intl3.string(tmp(1113).t.BT9zR3), hasIcons: false, children: items };
     const TableRowGroup = tmp(6947).TableRowGroup;
@@ -770,7 +770,7 @@ class GuildSettingsModalOverview extends PureComponent {
     const obj = { children: items2 };
     const obj2 = { style: tmp.overview, contentContainerStyle: items, children: closure_21(Stack, obj3) };
     items = [tmp.overviewContent, this.props.contentContainerStyle];
-    const Form = _mod8247.Form;
+    const Form = _mod8251.Form;
     obj3 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: items1 };
     Stack = Stack_Stack.Stack;
     items1 = [this.renderGuildName(), this.renderSummaries(), this.renderAFKSettings(), this.renderSystemMessageSettings(), this.renderDefaultNotificationSettings(), this.renderBoostProgressBar(), this.renderDescription(), this.renderBanner(), this.renderSplash(), this.renderDeleteGuild()];

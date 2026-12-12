@@ -1,18 +1,18 @@
-// Module ID: 18392
-// Function ID: 18393
+// Module ID: 18411
+// Function ID: 18412
 // Name: FavoritesGuildActionSheet
-// Dependencies: [19, 5094, 21, 18393, 18394, 504, 7708, 7651, 1113, 7710, 3961, 6797, 5809, 18395, 2125, 13137, 18397, 6983, 5978, 2]
+// Dependencies: [19, 5096, 21, 18412, 18413, 504, 7708, 7651, 1113, 7710, 3961, 6797, 5808, 18414, 2125, 13142, 18416, 6983, 5977, 2]
 // Exports: default
 
-// Module 18392 (FavoritesGuildActionSheet)
+// Module 18411 (FavoritesGuildActionSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef3961 from "module_3961" /* 3961 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18393 */;
-import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18394 */;
-import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18397 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18412 */;
+import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18413 */;
+import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18416 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5094 */;
+import FavoriteStore from "FavoriteStore" /* 5096 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ export default function FavoritesGuildActionSheet(onClose) {
     onPress() {
       onClose();
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(18395, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
+      obj.pushLazy(asyncRequire(18414, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
     }
   };
   ActionSheetRow = onClose(7710).ActionSheetRow;
@@ -87,7 +87,7 @@ export default function FavoritesGuildActionSheet(onClose) {
     };
     ActionSheetRow2 = tmp4(7710).ActionSheetRow;
     intl3 = tmp4(1113).intl;
-    obj9 = { IconComponent: onClose(13137).ArrowsUpDownIcon };
+    obj9 = { IconComponent: onClose(13142).ArrowsUpDownIcon };
     Icon2 = tmp4(7710).ActionSheetRow.Icon;
     tmp7Result = tmp7(Group2, obj7);
   }
@@ -121,7 +121,7 @@ export default function FavoritesGuildActionSheet(onClose) {
         }
     };
     const ActionSheetRow4 = tmp4(7710).ActionSheetRow;
-    obj25 = { IconComponent: onClose(5978).TrashIcon };
+    obj25 = { IconComponent: onClose(5977).TrashIcon };
     Icon4 = tmp4(7710).ActionSheetRow.Icon;
     tmp7Result2 = tmp7(ActionSheetRow4, obj13);
   }

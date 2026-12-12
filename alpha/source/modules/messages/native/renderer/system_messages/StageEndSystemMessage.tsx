@@ -1,14 +1,14 @@
-// Module ID: 8545
-// Function ID: 8546
+// Module ID: 8549
+// Function ID: 8550
 // Name: StageEndSystemMessage
-// Dependencies: [8466, 1113, 8468, 8470, 2]
+// Dependencies: [8470, 1113, 8472, 8474, 2]
 // Exports: createStageEndSystemMessage
 
-// Module 8545 (StageEndSystemMessage)
+// Module 8549 (StageEndSystemMessage)
 import intl2 from "intl" /* 1113 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8466 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8468 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8470 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8470 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8472 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8474 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/StageEndSystemMessage.tsx");

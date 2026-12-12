@@ -1,21 +1,21 @@
-// Module ID: 19089
-// Function ID: 19090
+// Module ID: 19110
+// Function ID: 19111
 // Name: host_approval/ConjureHostApproval
-// Dependencies: [19, 17, 21, 5242, 575, 19090, 19091, 5762, 1113, 4381, 5761, 5776, 7881, 6947, 6856, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19111, 19112, 5761, 1113, 4381, 5760, 5775, 7885, 6947, 6856, 2]
 // Exports: ConjureAllowedHostsSetting, ConjureHostApprovalCards
 
-// Module 19089 (host_approval/ConjureHostApproval)
+// Module 19110 (host_approval/ConjureHostApproval)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 7881 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19090 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 19091 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 7885 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19111 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 19112 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -57,14 +57,14 @@ function ConjureHostApprovalCard(arg0) {
   let tmp6Result = null;
   if ("" !== reason) {
     const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(_modDef4381["5poqiN"], obj5) };
-    const Text3 = tmp7(5762).Text;
+    const Text3 = tmp7(5761).Text;
     intl3 = tmp7(1113).intl;
     obj5 = { reason };
     tmp6Result = tmp6(Text3, obj4);
   }
   items[3] = tmp6Result;
   const obj6 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, children: items1 };
-  const Stack = tmp7(5761).Stack;
+  const Stack = tmp7(5760).Stack;
   const obj7 = {
     variant: "primary",
     size: "sm",
@@ -74,7 +74,7 @@ function ConjureHostApprovalCard(arg0) {
     },
     text: intl4.string(_modDef4381.B05C3K)
   };
-  const Button = tmp7(5776).Button;
+  const Button = tmp7(5775).Button;
   intl4 = tmp7(1113).intl;
   items1 = [closure_4(Button, obj7), , ];
   const obj8 = {
@@ -86,7 +86,7 @@ function ConjureHostApprovalCard(arg0) {
     },
     text: intl5.string(_modDef4381["rGv+om"])
   };
-  const Button2 = tmp7(5776).Button;
+  const Button2 = tmp7(5775).Button;
   intl5 = tmp7(1113).intl;
   items1[1] = closure_4(Button2, obj8);
   const obj9 = {
@@ -98,7 +98,7 @@ function ConjureHostApprovalCard(arg0) {
     },
     text: intl6.string(_modDef4381.vWkaSE)
   };
-  const Button3 = tmp7(5776).Button;
+  const Button3 = tmp7(5775).Button;
   intl6 = tmp7(1113).intl;
   items1[2] = closure_4(Button3, obj9);
   items[4] = closure_5(Stack, obj6);
@@ -117,7 +117,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  let obj = projectId(7881);
+  let obj = projectId(7885);
   const conjureHostApprovals = obj.useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
@@ -138,7 +138,7 @@ export function ConjureAllowedHostsSetting(projectId) {
   let intl3;
   let mapped;
   projectId = projectId.projectId;
-  let obj = projectId(7881);
+  let obj = projectId(7885);
   const conjureAllowedHosts = obj.useConjureAllowedHosts(projectId);
   let tmp4Result2 = null;
   if (null != conjureAllowedHosts) {

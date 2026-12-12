@@ -1,16 +1,16 @@
-// Module ID: 12580
-// Function ID: 12581
+// Module ID: 12585
+// Function ID: 12586
 // Name: AppealIngestionThanks
-// Dependencies: [19, 17, 21, 5242, 12564, 7624, 1188, 2]
+// Dependencies: [19, 17, 21, 5244, 12569, 7624, 1188, 2]
 // Exports: default
 
-// Module 12580 (AppealIngestionThanks)
+// Module 12585 (AppealIngestionThanks)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import AppealIngestionModal from "AppealIngestionModal" /* 12564 */;
+import AppealIngestionModal from "AppealIngestionModal" /* 12569 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

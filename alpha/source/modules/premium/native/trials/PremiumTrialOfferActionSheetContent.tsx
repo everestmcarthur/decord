@@ -1,24 +1,24 @@
-// Module ID: 17854
-// Function ID: 17855
+// Module ID: 17873
+// Function ID: 17874
 // Name: PremiumTrialOfferActionSheetContent
-// Dependencies: [19, 17, 1391, 21, 5242, 12418, 1113, 15153, 6798, 6572, 2180, 17855, 5762, 17859, 5776, 8759, 575, 2]
+// Dependencies: [19, 17, 1391, 21, 5244, 12423, 1113, 15161, 6798, 6571, 2180, 17874, 5761, 17878, 5775, 8763, 575, 2]
 
-// Module 17854 (PremiumTrialOfferActionSheetContent)
+// Module 17873 (PremiumTrialOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6571 */;
 import FolderIcon from "FolderIcon" /* 6798 */;
-import UserIcon from "UserIcon" /* 12418 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15153 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17855 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17859 */;
+import UserIcon from "UserIcon" /* 12423 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15161 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17874 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17878 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -106,10 +106,10 @@ const memoResult = react.memo(function PremiumTrialOfferActionSheetContent(onCon
   items1[2] = hasOwnProperty(PremiumPerksListDefault, { perks: items });
   const obj10 = { style: tmp.buttonContainer, children: hasOwnProperty(Button, obj11) };
   obj11 = { size: "lg", text: intl9.formatToPlainString(intl10.t.xASjq5, { duration: intervalDuration }), onPress: onConfirm, grow: true, icon: hasOwnProperty(NitroWheelIcon, obj12) };
-  Button = tmp3(5776).Button;
+  Button = tmp3(5775).Button;
   intl9 = tmp3(1113).intl;
   obj12 = { size: "md", color: nativeDefault.unsafe_rawColors.WHITE };
-  NitroWheelIcon = tmp3(8759).NitroWheelIcon;
+  NitroWheelIcon = tmp3(8763).NitroWheelIcon;
   items1[3] = hasOwnProperty(View, obj10);
   return tmp6(View, obj7);
 });

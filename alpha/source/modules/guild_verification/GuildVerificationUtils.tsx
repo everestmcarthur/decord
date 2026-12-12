@@ -1,14 +1,14 @@
-// Module ID: 15132
-// Function ID: 15133
+// Module ID: 15140
+// Function ID: 15141
 // Name: GuildVerificationUtils
-// Dependencies: [5275, 1071, 5277, 6639, 6684, 2]
+// Dependencies: [5277, 1071, 5279, 6639, 6684, 2]
 // Exports: inviteGuildHasPendingMemberDisabledVerification, openVerificationModalOrTransitionToApplication
 
-// Module 15132 (GuildVerificationUtils)
+// Module 15140 (GuildVerificationUtils)
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5277 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
 import MemberVerificationModalActionCreators from "MemberVerificationModalActionCreators" /* 6684 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5275 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;

@@ -1,10 +1,10 @@
-// Module ID: 6077
-// Function ID: 6078
+// Module ID: 6076
+// Function ID: 6077
 // Name: StageChannelsConstants
 // Dependencies: [1071, 1113, 2195, 2]
 // Exports: getStagePublicInfoText
 
-// Module 6077 (StageChannelsConstants)
+// Module 6076 (StageChannelsConstants)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;

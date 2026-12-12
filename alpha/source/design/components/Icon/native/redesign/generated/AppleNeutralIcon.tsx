@@ -1,14 +1,14 @@
-// Module ID: 8083
-// Function ID: 8084
+// Module ID: 8087
+// Function ID: 8088
 // Name: AppleNeutralIcon
-// Dependencies: [19, 21, 575, 5957, 8084, 2]
+// Dependencies: [19, 21, 575, 5956, 8088, 2]
 // Exports: AppleNeutralIcon
 
-// Module 8083 (AppleNeutralIcon)
+// Module 8087 (AppleNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 8084 */;
+import BaseIconImage2 from "BaseIconImage" /* 5956 */;
+import AssetRegistry from "AssetRegistry" /* 8088 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

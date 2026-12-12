@@ -1,21 +1,21 @@
-// Module ID: 15019
-// Function ID: 15020
+// Module ID: 15027
+// Function ID: 15028
 // Name: UserProfileWidgetGameReorderGrid
-// Dependencies: [19, 17, 21, 5242, 14993, 1659, 5788, 6695, 15008, 1712, 5673, 7023, 1113, 5251, 7344, 2]
+// Dependencies: [19, 17, 21, 5244, 15001, 1659, 5787, 6695, 15016, 1712, 5672, 7023, 1113, 5253, 7344, 2]
 // Exports: default
 
-// Module 15019 (UserProfileWidgetGameReorderGrid)
+// Module 15027 (UserProfileWidgetGameReorderGrid)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import HapticUtils from "HapticUtils" /* 5672 */;
+import timing_timing from "timing/timing" /* 5787 */;
 import timingPresets from "timingPresets" /* 6695 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15008 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15016 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3;
@@ -433,7 +433,7 @@ let closure_24 = react.memo(function ReorderableGameTile(gameId) {
       handleChange.__closure = items3;
       handleChange.__workletHash = 4939437818335;
       handleChange.__initData = tmp34;
-      const items4 = [closure_15, tmp3, autoScrollSpeed, tmp11, orderShared, gameId, getSlotOffset, columns, itemWidth, itemHeight, gap, tmp7, tmp9(5788).withTiming, tmp9(6695).timingStandard, tmp8, sharedValue7, sharedValue, isDragActive, tmp9(1712).scheduleOnRN, tmp9(5673).triggerHapticFeedback, tmp9(5673).HapticFeedbackTypes, sharedValue3, onCommitOrder];
+      const items4 = [closure_15, tmp3, autoScrollSpeed, tmp11, orderShared, gameId, getSlotOffset, columns, itemWidth, itemHeight, gap, tmp7, tmp9(5787).withTiming, tmp9(6695).timingStandard, tmp8, sharedValue7, sharedValue, isDragActive, tmp9(1712).scheduleOnRN, tmp9(5672).triggerHapticFeedback, tmp9(5672).HapticFeedbackTypes, sharedValue3, onCommitOrder];
       let c0;
       let c1;
       let c2;
@@ -684,7 +684,7 @@ let closure_24 = react.memo(function ReorderableGameTile(gameId) {
                 const moveItemResult = tmp4Result.moveItem(value, index, clampResult);
                 const result = obj.set(moveItemResult);
                 onCommitOrder(moveItemResult);
-                const AccessibilityAnnouncer = tmp4(5251).AccessibilityAnnouncer;
+                const AccessibilityAnnouncer = tmp4(5253).AccessibilityAnnouncer;
                 const announce = AccessibilityAnnouncer.announce;
                 const intl = tmp4(1113).intl;
                 const obj2 = { from: index + 1, to: clampResult + 1 };
@@ -745,8 +745,8 @@ export default function UserProfileWidgetGameReorderGrid(gameIds) {
       const result = sharedValue.set(gameIds);
     }
   }, items);
-  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15008)(scrollRef));
-  columns(15008)(scrollRef);
+  ({ scrollOffset: c10, autoScrollSpeed: c11 } = columns(15016)(scrollRef));
+  columns(15016)(scrollRef);
   const rounded = Math.ceil(gameIds.length / columns);
   let num = 0;
   if (rounded > 0) {

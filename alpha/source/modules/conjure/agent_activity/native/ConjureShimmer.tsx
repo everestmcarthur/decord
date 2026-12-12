@@ -1,19 +1,19 @@
-// Module ID: 19263
-// Function ID: 19264
+// Module ID: 19284
+// Function ID: 19285
 // Name: ConjureShimmer
-// Dependencies: [32, 19, 17, 5243, 21, 5242, 504, 1659, 5788, 671, 6924, 5789, 2]
+// Dependencies: [32, 19, 17, 5245, 21, 5244, 504, 1659, 5787, 671, 6924, 5788, 2]
 // Exports: default
 
-// Module 19263 (ConjureShimmer)
+// Module 19284 (ConjureShimmer)
 import _modDef671 from "module_671" /* 671 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import timing_timing from "timing/timing" /* 5787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5243 */;
+import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

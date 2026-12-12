@@ -1,20 +1,20 @@
-// Module ID: 20572
-// Function ID: 20573
+// Module ID: 20597
+// Function ID: 20598
 // Name: RuleActionRows
-// Dependencies: [19, 5091, 5172, 12541, 21, 5242, 575, 20549, 11640, 1113, 5671, 20573, 2125, 20574, 20552, 6856, 5761, 5762, 6875, 20546, 6947, 2]
+// Dependencies: [19, 5093, 5174, 12546, 21, 5244, 575, 20574, 11645, 1113, 5670, 20598, 2125, 20599, 20577, 6856, 5760, 5761, 6875, 20571, 6947, 2]
 // Exports: default
 
-// Module 20572 (RuleActionRows)
+// Module 20597 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
-import GuildChannelStore from "GuildChannelStore" /* 5172 */;
+import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import TableRow2 from "TableRow" /* 6856 */;
 import FormCheckbox from "FormCheckbox" /* 6875 */;
-import Constants from "Constants" /* 12541 */;
-import getActionInfo from "getActionInfo" /* 20552 */;
+import Constants from "Constants" /* 12546 */;
+import getActionInfo from "getActionInfo" /* 20577 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5091 */;
+import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -49,14 +49,14 @@ function RuleActionRow(onPress) {
     const TableRow = tmp3(6856).TableRow;
     obj3 = { IconComponent: icon };
     obj4 = { spacing: nativeDefault.space.PX_4, style: tmp.subLabel, children: metroImportDefault(Text, obj6) };
-    Stack = tmp3(5761).Stack;
+    Stack = tmp3(5760).Stack;
     const items = [actionInfo.descriptionText, ];
     let tmp9Result = null != actionInfo.helperText;
-    Text = tmp3(5762).Text;
+    Text = tmp3(5761).Text;
     if (tmp9Result) {
       const obj5 = { variant: "body-xs/medium", color: "text-subtle", children: items1 };
       items1 = [" ", actionInfo.helperText];
-      tmp9Result = tmp9(tmp3(5762).Text, obj5);
+      tmp9Result = tmp9(tmp3(5761).Text, obj5);
     }
     obj6 = { variant: "body-xs/medium", color: "text-subtle", children: items };
     items[1] = tmp9Result;
@@ -86,7 +86,7 @@ export default function RuleActionRows(rule) {
   const onChangeRule = rule.onChangeRule;
   let tmp = rule;
   let tmp2 = dependencyMap;
-  let obj = rule(20546);
+  let obj = rule(20571);
   const availableActionTypes = obj.getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {

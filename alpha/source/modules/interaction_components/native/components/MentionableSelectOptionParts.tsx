@@ -1,27 +1,27 @@
-// Module ID: 12417
-// Function ID: 12418
+// Module ID: 12422
+// Function ID: 12423
 // Name: MentionableSelectOptionParts
-// Dependencies: [19, 17, 5148, 5623, 1389, 1071, 21, 5242, 575, 6181, 1188, 7699, 7716, 9230, 9295, 5762, 12418, 1113, 2]
+// Dependencies: [19, 17, 5150, 5622, 1389, 1071, 21, 5244, 575, 6180, 1188, 7699, 7716, 9234, 9299, 5761, 12423, 1113, 2]
 // Exports: mentionableOptionAccessibilityLabel, renderMentionableOptionDescription, renderMentionableOptionIcon, renderMentionableOptionSuffix
 
-// Module 12417 (MentionableSelectOptionParts)
+// Module 12422 (MentionableSelectOptionParts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6181 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6180 */;
 import RoleIconUtils from "RoleIconUtils" /* 7699 */;
 import RoleIconDefault from "RoleIcon" /* 7716 */;
-import DiscordTagDefault from "DiscordTag" /* 9295 */;
-import UserIcon from "UserIcon" /* 12418 */;
+import DiscordTagDefault from "DiscordTag" /* 9299 */;
+import UserIcon from "UserIcon" /* 12423 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5148 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import PresenceStore from "PresenceStore" /* 5622 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -89,7 +89,7 @@ export function renderMentionableOptionIcon(type, guild, guildId) {
           }
         }
         let colorString;
-        const ShieldUserIcon = tmp(9230).ShieldUserIcon;
+        const ShieldUserIcon = tmp(9234).ShieldUserIcon;
         const tmp8 = metroImportAll;
         if (role != null) {
           colorString = role.colorString;

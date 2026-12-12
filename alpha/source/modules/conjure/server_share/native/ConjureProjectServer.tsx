@@ -1,15 +1,15 @@
-// Module ID: 19087
-// Function ID: 19088
+// Module ID: 19108
+// Function ID: 19109
 // Name: ConjureProjectServer
-// Dependencies: [19, 5113, 5425, 21, 504, 5427, 6947, 1113, 4381, 6856, 19088, 2]
+// Dependencies: [19, 5115, 5423, 21, 504, 5425, 6947, 1113, 4381, 6856, 19109, 2]
 // Exports: default
 
-// Module 19087 (ConjureProjectServer)
+// Module 19108 (ConjureProjectServer)
 import Fragment from "Fragment" /* 21 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5425 */;
-import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19088 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
+import openConjureUnpublishUserAppAlertDefault from "openConjureUnpublishUserAppAlert" /* 19109 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5113 */;
+import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
@@ -31,7 +31,7 @@ export default function ConjureProjectServer(projectId) {
   const items1 = [projectId];
   const obj = projectId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
-  const obj2 = projectId(5427);
+  const obj2 = projectId(5425);
   const result = obj2.conjureServerProjectGuildId(stateFromStores);
   dependencyMap = result;
   const items2 = [GuildStore];

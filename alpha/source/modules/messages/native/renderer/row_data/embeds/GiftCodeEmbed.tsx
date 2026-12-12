@@ -1,40 +1,40 @@
-// Module ID: 14891
-// Function ID: 14892
+// Module ID: 14899
+// Function ID: 14900
 // Name: GiftCodeEmbed
-// Dependencies: [17, 502, 11834, 1389, 6628, 1071, 1391, 14892, 14893, 14894, 14895, 14896, 14897, 6956, 14231, 14234, 14232, 14233, 14235, 14236, 14237, 14238, 13943, 5297, 8440, 5249, 5411, 1113, 12390, 12391, 575, 2175, 6016, 2945, 8414, 8442, 14239, 14898, 14899, 14240, 14227, 7750, 2180, 2]
+// Dependencies: [17, 502, 11839, 1389, 6628, 1071, 1391, 14900, 14901, 14902, 14903, 14904, 14905, 6956, 14237, 14240, 14238, 14239, 14241, 14242, 14243, 14244, 13949, 5299, 8444, 5251, 5409, 1113, 12395, 12396, 575, 2175, 6015, 2945, 8418, 8446, 14245, 14906, 14907, 14246, 14233, 7750, 2180, 2]
 // Exports: createGiftCodeEmbed
 
-// Module 14891 (GiftCodeEmbed)
+// Module 14899 (GiftCodeEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl18 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import shared from "shared" /* 5249 */;
-import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6016 */;
+import shared from "shared" /* 5251 */;
+import GiftSubscriptionCodeUtils from "GiftSubscriptionCodeUtils" /* 6015 */;
 import react_native from "react-native" /* 6956 */;
-import react_native2 from "react-native" /* 8414 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8440 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8442 */;
-import _modDef13943 from "module_13943" /* 13943 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14227 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14231 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14232 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14233 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14234 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14235 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 14236 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 14237 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 14238 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 14239 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 14240 */;
-import _modDef14892 from "module_14892" /* 14892 */;
-import _modDef14893 from "module_14893" /* 14893 */;
-import _modDef14894 from "module_14894" /* 14894 */;
-import _modDef14895 from "module_14895" /* 14895 */;
-import _modDef14896 from "module_14896" /* 14896 */;
-import _modDef14897 from "module_14897" /* 14897 */;
+import react_native2 from "react-native" /* 8418 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8444 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8446 */;
+import _modDef13949 from "module_13949" /* 13949 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14233 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14237 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14238 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14239 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14240 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14241 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 14242 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 14243 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 14244 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 14245 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 14246 */;
+import _modDef14900 from "module_14900" /* 14900 */;
+import _modDef14901 from "module_14901" /* 14901 */;
+import _modDef14902 from "module_14902" /* 14902 */;
+import _modDef14903 from "module_14903" /* 14903 */;
+import _modDef14904 from "module_14904" /* 14904 */;
+import _modDef14905 from "module_14905" /* 14905 */;
 import react_native3 from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GiftCodeStore from "GiftCodeStore" /* 11834 */;
+import GiftCodeStore from "GiftCodeStore" /* 11839 */;
 import UserStore from "UserStore" /* 1389 */;
 import SKUStore from "SKUStore" /* 6628 */;
 import Constants from "Constants" /* 1071 */;
@@ -77,7 +77,7 @@ function getGiftStyleUrl(giftStyle) {
   } else if (unpackModuleId.SEASONAL_COFFEE === giftStyle) {
     return AssetRegistryDefault9;
   } else if (unpackModuleId.NITROWEEN_STANDARD === giftStyle) {
-    obj = { uri: _modDef13943 };
+    obj = { uri: _modDef13949 };
     return obj;
   } else {
     return AssetRegistryDefault2;
@@ -87,26 +87,26 @@ function getGiftStyleUrl(giftStyle) {
 ({ AbortCodes: c9, MessageTypes: c10 } = Constants);
 ({ PremiumGiftStyles: unpackModuleId, PremiumSubscriptionSKUs: closure_12 } = PremiumConstants);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14892 };
+let obj2 = { uri: _modDef14900 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14892 };
+let obj3 = { uri: _modDef14900 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef14893 };
+let obj4 = { uri: _modDef14901 };
 obj[3] = obj4;
 let obj5 = { 1: null, 2: null, 3: null };
-let obj6 = { uri: _modDef14894 };
+let obj6 = { uri: _modDef14902 };
 obj5[1] = obj6;
-let obj7 = { uri: _modDef14894 };
+let obj7 = { uri: _modDef14902 };
 obj5[2] = obj7;
-let obj8 = { uri: _modDef14895 };
+let obj8 = { uri: _modDef14903 };
 obj5[3] = obj8;
 let obj9 = { 1: null, 2: null, 3: null };
-let obj10 = { uri: _modDef14896 };
+let obj10 = { uri: _modDef14904 };
 obj9[1] = obj10;
-let obj11 = { uri: _modDef14896 };
+let obj11 = { uri: _modDef14904 };
 obj9[2] = obj11;
-obj9[3] = { uri: _modDef14897 };
-({ uri: _modDef14897 });
+obj9[3] = { uri: _modDef14905 };
+({ uri: _modDef14905 });
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/GiftCodeEmbed.tsx");
 
 export function createGiftCodeEmbed(message, forcedTheme) {
@@ -134,7 +134,7 @@ export function createGiftCodeEmbed(message, forcedTheme) {
       tmp4 = backgroundColor;
       const tmp3 = _require;
       if (obj2.isThemeDark(forcedTheme)) {
-        const tmp3Result = tmp3(5411);
+        const tmp3Result = tmp3(5409);
         const embedBackground = tmp3Result.getEmbedBackground();
         let tmp5Result = subtitleColor(embedBackground);
         if (tmp5Result == null) {
@@ -171,10 +171,10 @@ export function createGiftCodeEmbed(message, forcedTheme) {
               titleColor = titleColor.resolveAssetSource;
               const obj21 = shared;
               if (obj21.isThemeDark(forcedTheme)) {
-                tmp118Result = tmp118(12390);
+                tmp118Result = tmp118(12395);
                 tmp120 = tmp118;
               } else {
-                tmp118Result = tmp118(12391);
+                tmp118Result = tmp118(12396);
                 tmp120 = tmp118;
               }
               const obj2 = { thumbnailUrl: titleColor(tmp118Result).uri, headerText: str8.toUpperCase(), titleText: intl15.string(intl18.t.SdKbX2), titleColor: tmp122, headerColor: dependencyMap, thumbnailBackgroundColor, subtitle: stringResult, subtitleColor };
@@ -321,10 +321,10 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                 renderer_EmbedUtils;
                 const tmp81Result2 = shared;
                 if (tmp81Result2.isThemeDark(forcedTheme)) {
-                  tmp90Result = tmp90(14898);
+                  tmp90Result = tmp90(14906);
                   tmp92 = tmp90;
                 } else {
-                  tmp90Result = tmp90(14899);
+                  tmp90Result = tmp90(14907);
                   tmp92 = tmp90;
                 }
                 assetUriForEmbed6 = getAssetUriForEmbed6(tmp90Result);
@@ -347,10 +347,10 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                 renderer_EmbedUtils;
                 const tmp69Result2 = shared;
                 if (tmp69Result2.isThemeDark(forcedTheme)) {
-                  tmp78Result = tmp78(14898);
+                  tmp78Result = tmp78(14906);
                   tmp80 = tmp78;
                 } else {
-                  tmp78Result = tmp78(14899);
+                  tmp78Result = tmp78(14907);
                   tmp80 = tmp78;
                 }
                 assetUriForEmbed6 = getAssetUriForEmbed4(tmp78Result);
@@ -368,10 +368,10 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                     renderer_EmbedUtils;
                     const obj24 = shared;
                     if (obj24.isThemeDark(forcedTheme)) {
-                      tmp137Result = tmp137(14898);
+                      tmp137Result = tmp137(14906);
                       tmp50 = tmp137;
                     } else {
-                      tmp137Result = tmp137(14899);
+                      tmp137Result = tmp137(14907);
                       tmp50 = tmp137;
                     }
                     const assetUriForEmbed7 = getAssetUriForEmbed7(tmp137Result);
@@ -393,10 +393,10 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                 renderer_EmbedUtils;
                 const tmp56Result2 = shared;
                 if (tmp56Result2.isThemeDark(forcedTheme)) {
-                  tmp65Result = tmp65(14898);
+                  tmp65Result = tmp65(14906);
                   tmp67 = tmp65;
                 } else {
-                  tmp65Result = tmp65(14899);
+                  tmp65Result = tmp65(14907);
                   tmp67 = tmp65;
                 }
                 assetUriForEmbed6 = getAssetUriForEmbed2(tmp65Result);
@@ -426,7 +426,7 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                   const intl11 = tmp53(1113).intl;
                   const formatToPlainString = intl11.formatToPlainString;
                   const t1SOId = tmp53(1113).t.t1SOId;
-                  const tmp50Result = tmp50(5297);
+                  const tmp50Result = tmp50(5299);
                   let str4 = tmp50Result.getName(currentUser);
                   if (str4 == null) {
                     str4 = "";
@@ -449,7 +449,7 @@ export function createGiftCodeEmbed(message, forcedTheme) {
                     const intl13 = tmp53(1113).intl;
                     const formatToPlainString2 = intl13.formatToPlainString;
                     const DDO4Wz = tmp53(1113).t.DDO4Wz;
-                    const tmp50Result4 = tmp50(5297);
+                    const tmp50Result4 = tmp50(5299);
                     let str7 = tmp50Result4.getName(user);
                     if (str7 == null) {
                       str7 = "";

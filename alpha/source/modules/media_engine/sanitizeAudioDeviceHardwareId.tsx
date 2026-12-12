@@ -1,10 +1,10 @@
-// Module ID: 5609
-// Function ID: 5610
+// Module ID: 5608
+// Function ID: 5609
 // Name: sanitizeAudioDeviceHardwareId
 // Dependencies: [2]
 // Exports: default
 
-// Module 5609 (sanitizeAudioDeviceHardwareId)
+// Module 5608 (sanitizeAudioDeviceHardwareId)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_engine/sanitizeAudioDeviceHardwareId.tsx");

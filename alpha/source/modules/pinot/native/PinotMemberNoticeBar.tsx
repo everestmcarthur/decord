@@ -1,21 +1,21 @@
-// Module ID: 11806
-// Function ID: 11807
+// Module ID: 11811
+// Function ID: 11812
 // Name: PinotMemberNoticeBar
-// Dependencies: [19, 17, 1071, 21, 5242, 575, 11807, 11796, 5950, 2195, 5762, 1113, 3667, 6865, 6940, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 11812, 11801, 5949, 2195, 5761, 1113, 3667, 6865, 6940, 2]
 // Exports: PinotMemberNoticeBar
 
-// Module 11806 (PinotMemberNoticeBar)
+// Module 11811 (PinotMemberNoticeBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import PinotAnalytics from "PinotAnalytics" /* 11796 */;
-import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11807 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import LinkingDefault from "Linking" /* 5949 */;
+import PinotAnalytics from "PinotAnalytics" /* 11801 */;
+import PinotMemberNoticeCaret from "PinotMemberNoticeCaret" /* 11812 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -65,7 +65,7 @@ export function PinotMemberNoticeBar(channel) {
   let obj = { style: tmp.underlay, children: closure_7(View, obj2) };
   obj2 = { style: tmp.bar, children: items1 };
   let obj3 = { variant: "body-sm/normal", color: "text-default", style: tmp.text, children: intl.format(onDismiss(3667).Jry6Gr, obj4) };
-  const Text = channel(5762).Text;
+  const Text = channel(5761).Text;
   intl = channel(1113).intl;
   obj4 = {
     learnMoreHook(children, arg1) {

@@ -1,14 +1,14 @@
 // Module ID: 6745
 // Function ID: 6746
 // Name: getSoundFromMessage
-// Dependencies: [6168, 6744, 6746, 1094, 2]
+// Dependencies: [6167, 6744, 6746, 1094, 2]
 // Exports: default
 
 // Module 6745 (getSoundFromMessage)
 import MessageReferenceTypes from "MessageReferenceTypes" /* 1094 */;
 import SoundboardConstants from "SoundboardConstants" /* 6744 */;
 import SoundboardTypes from "SoundboardTypes" /* 6746 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import MessageStore from "MessageStore" /* 6167 */;
 import size from "module_2" /* 2 */;
 
 function getSoundFromSounds(arr, arg1) {

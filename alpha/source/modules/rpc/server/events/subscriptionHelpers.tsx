@@ -1,23 +1,23 @@
-// Module ID: 16430
-// Function ID: 16431
+// Module ID: 16440
+// Function ID: 16441
 // Name: subscriptionHelpers
-// Dependencies: [5090, 15170, 9696, 1071, 2150, 5437, 12263, 7783, 16376, 16377, 9959, 16378, 9743, 2]
+// Dependencies: [5092, 15178, 9701, 1071, 2150, 5435, 12268, 7783, 16386, 16387, 9965, 16388, 9748, 2]
 // Exports: getInitialSubscriptionPayload
 
-// Module 16430 (subscriptionHelpers)
+// Module 16440 (subscriptionHelpers)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 2150 */;
-import FramesConstants from "FramesConstants" /* 5437 */;
+import FramesConstants from "FramesConstants" /* 5435 */;
 import getSocketFrameDefault from "getSocketFrame" /* 7783 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9743 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 9959 */;
-import Constants3 from "Constants" /* 12263 */;
-import useThermalState from "useThermalState" /* 16376 */;
-import ThermalStates from "ThermalStates" /* 16377 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16378 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5090 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15170 */;
-import QuestStore from "QuestStore" /* 9696 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9748 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 9965 */;
+import Constants3 from "Constants" /* 12268 */;
+import useThermalState from "useThermalState" /* 16386 */;
+import ThermalStates from "ThermalStates" /* 16387 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16388 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15178 */;
+import QuestStore from "QuestStore" /* 9701 */;
 import size from "module_2" /* 2 */;
 
 const RPCEvents = Constants.RPCEvents;

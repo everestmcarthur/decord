@@ -1,10 +1,10 @@
-// Module ID: 14668
-// Function ID: 14669
+// Module ID: 14674
+// Function ID: 14675
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 5096, 6077, 1071, 5097, 21, 5242, 575, 5809, 6865, 1113, 1188, 7458, 9291, 6707, 504, 7723, 8247, 5762, 12558, 14669, 14670, 5771, 1258, 2024, 8004, 7726, 5915, 13202, 14671, 8033, 5776, 7624, 6702, 2]
+// Dependencies: [5, 32, 19, 17, 5098, 6076, 1071, 5099, 21, 5244, 575, 5808, 6865, 1113, 1188, 7458, 9295, 6707, 504, 7723, 8251, 5761, 12563, 14675, 14676, 5770, 1258, 2024, 8008, 7726, 5914, 13207, 14677, 8037, 5775, 7624, 6702, 2]
 // Exports: default
 
-// Module 14668 (StartStageChannelModal)
+// Module 14674 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,22 +12,22 @@ import intl9 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5097 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
 import GuildIcon from "GuildIcon" /* 6707 */;
 import Pressables from "Pressables" /* 6865 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7458 */;
 import HotspotStore2 from "HotspotStore" /* 7723 */;
-import _mod8247 from "module_8247" /* 8247 */;
-import StageSparkleDefault from "StageSparkle" /* 9291 */;
+import _mod8251 from "module_8251" /* 8251 */;
+import StageSparkleDefault from "StageSparkle" /* 9295 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 5096 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6077 */;
+import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6076 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,9 +108,9 @@ class NotificationToggle {
     });
     const obj = { DEPRECATED_style: tmp.notificationToggle, label: tmp7(metroImportDefault, obj2), onPress: onToggle, trailing: gesture(native.Checkbox, { selected: sendStartNotification }) };
     obj2 = { style: tmp.label, children: items1 };
-    const FormRow = _mod8247.FormRow;
+    const FormRow = _mod8251.FormRow;
     const obj3 = { text: intl.string(intl9.t.BYJgew) };
-    const FormLabel = _mod8247.FormLabel;
+    const FormLabel = _mod8251.FormLabel;
     intl = intl9.intl;
     items1 = [gesture(FormLabel, obj3), ];
     let tmp6Result = null;
@@ -118,7 +118,7 @@ class NotificationToggle {
     if (stateFromStores) {
       const obj4 = { style: tmp.pill, children: gesture(Text, obj5) };
       obj5 = { style: tmp.pillLabel, variant: "footnote/semibold", color: "text-overlay-light", children: intl2.string(intl9.t.y2b7CA) };
-      Text = tmp2(5762).Text;
+      Text = tmp2(5761).Text;
       intl2 = tmp2(1113).intl;
       tmp6Result = tmp6(tmp8, obj4);
     }
@@ -201,7 +201,7 @@ export default function StartStageChannelModal(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -291,7 +291,7 @@ export default function StartStageChannelModal(arg0) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         } catch (tmp61) {
           if (0 === c3) {
             c5 = 3;

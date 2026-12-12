@@ -1,21 +1,21 @@
-// Module ID: 15843
-// Function ID: 15844
+// Module ID: 15852
+// Function ID: 15853
 // Name: UserProfileGameFriendActionSheet
-// Dependencies: [5, 32, 19, 17, 5184, 1071, 21, 5242, 575, 13639, 7710, 6940, 1188, 5762, 15844, 7672, 5857, 8015, 5952, 5671, 7708, 7651, 1113, 2]
+// Dependencies: [5, 32, 19, 17, 5186, 1071, 21, 5244, 575, 13645, 7710, 6940, 1188, 5761, 15853, 7672, 5856, 8019, 5951, 5670, 7708, 7651, 1113, 2]
 // Exports: default
 
-// Module 15843 (UserProfileGameFriendActionSheet)
+// Module 15852 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13639 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13645 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5184 */;
+import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 let _undefined;
@@ -135,7 +135,7 @@ export default function UserProfileGameFriendActionSheet(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -185,7 +185,7 @@ export default function UserProfileGameFriendActionSheet(user) {
           c3 = 0;
           closure_128_5(false);
           _undefined = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp30) {
         memo = tmp30;

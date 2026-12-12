@@ -1,13 +1,13 @@
-// Module ID: 18659
-// Function ID: 18660
+// Module ID: 18680
+// Function ID: 18681
 // Name: TypingSubtitle
-// Dependencies: [19, 17, 21, 18658, 6754, 6804, 5762, 2]
+// Dependencies: [19, 17, 21, 18679, 6754, 6804, 5761, 2]
 // Exports: default
 
-// Module 18659 (TypingSubtitle)
+// Module 18680 (TypingSubtitle)
 import react_native from "react-native" /* 17 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18658 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18679 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -48,11 +48,11 @@ export default function TypingSubtitle(arg0) {
   items = [tmp7, ];
   let tmp5Result = null;
   const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, style: subtitleStyles.subtitleText, children: items2 };
-  const Text = tmp(5762).Text;
+  const Text = tmp(5761).Text;
   if (null != channelName) {
     const obj5 = { variant: "body-xs/medium", children: items1 };
     items1 = [channelName, "  \u00B7  "];
-    tmp5Result = tmp5(tmp(5762).Text, obj5);
+    tmp5Result = tmp5(tmp(5761).Text, obj5);
   }
   items2 = [tmp5Result, text];
   items[1] = React3(Text, obj4);

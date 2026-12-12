@@ -1,8 +1,8 @@
-// Module ID: 7921
-// Function ID: 7922
+// Module ID: 7925
+// Function ID: 7926
 // Dependencies: [2]
 
-// Module 7921
+// Module 7925
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/connections/xbox_link_landing.png.js");

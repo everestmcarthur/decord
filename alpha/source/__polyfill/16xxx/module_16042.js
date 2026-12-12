@@ -1,18 +1,9 @@
 // Module ID: 16042
 // Function ID: 16043
-// Dependencies: [16040]
+// Dependencies: [16035]
 
 // Module 16042
-import _mod16040 from "module_16040" /* 16040 */;
+import _mod16035 from "module_16035" /* 16035 */;
 
 
-export default function(arg0, arg1, arg2) {
-  try {
-    const self = this;
-    const self2 = this;
-    const tmp5 = new _mod16040(arg1, arg2);
-    return tmp5.test(arg0);
-  } catch (err) {
-    return false;
-  }
-};
+export default (arg0, arg1, arg2) => _mod16035(arg0, arg1, arg2) < 0;

@@ -1,15 +1,15 @@
-// Module ID: 10642
-// Function ID: 10643
+// Module ID: 10649
+// Function ID: 10650
 // Name: UserProfileVoiceActivityIcon
-// Dependencies: [19, 5174, 1082, 21, 504, 9110, 6786, 6820, 6821, 6823, 6822, 6825, 2]
+// Dependencies: [19, 5176, 1082, 21, 504, 9114, 6786, 6820, 6821, 6823, 6822, 6825, 2]
 // Exports: default
 
-// Module 10642 (UserProfileVoiceActivityIcon)
+// Module 10649 (UserProfileVoiceActivityIcon)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6786 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;
@@ -67,7 +67,7 @@ export default function UserProfileVoiceActivityIcon(channel) {
       }
     }
   }
-  const PhoneCallIcon = tmp2(9110).PhoneCallIcon;
+  const PhoneCallIcon = tmp2(9114).PhoneCallIcon;
   const merged5 = Object.assign(merged);
   return <PhoneCallIcon />;
 };

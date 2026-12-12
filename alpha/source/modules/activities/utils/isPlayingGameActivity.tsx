@@ -1,13 +1,13 @@
-// Module ID: 9372
-// Function ID: 9373
+// Module ID: 9376
+// Function ID: 9377
 // Name: isPlayingGameActivity
-// Dependencies: [2150, 5624, 9369, 2]
+// Dependencies: [2150, 5623, 9373, 2]
 // Exports: default
 
-// Module 9372 (isPlayingGameActivity)
+// Module 9376 (isPlayingGameActivity)
 import Constants from "Constants" /* 2150 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9369 */;
+import ActivityTypes from "ActivityTypes" /* 5623 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9373 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = Constants.XBOX_ACTIVITY_APPLICATION_ID;

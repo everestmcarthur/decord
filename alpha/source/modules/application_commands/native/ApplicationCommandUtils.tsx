@@ -1,23 +1,24 @@
-// Module ID: 13204
-// Function ID: 13205
+// Module ID: 13209
+// Function ID: 13210
 // Name: application_commands/ApplicationCommandUtils
-// Dependencies: [8276, 8283, 6729, 1416, 13205, 13206, 8310, 2113, 11469, 9981, 2]
+// Dependencies: [8280, 8287, 6729, 1416, 13210, 13211, 8314, 2113, 11472, 11477, 9987, 2]
 // Exports: getApplicationCommandsIconSource, openCommandAttachmentPreview
 
-// Module 13204 (application_commands/ApplicationCommandUtils)
+// Module 13209 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import AssetRegistryDefault from "AssetRegistry" /* 2113 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
-import DraftStore from "DraftStore" /* 8276 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8310 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9981 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11469 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13205 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13206 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8283 */;
+import DraftStore from "DraftStore" /* 8280 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9987 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11472 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13210 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13211 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8287 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap, importDefault;
+const require = globalThis.__r;
+let _require, dependencyMap, importDefault;
 
 const DraftType = DraftStore.DraftType;
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
@@ -57,12 +58,14 @@ export function getApplicationCommandsIconSource(section, stateFromStores) {
 }
 export function openCommandAttachmentPreview(applicationCommandManager, channelId, name, fn) {
   let upload;
-  let closure_0 = applicationCommandManager;
+  _require = applicationCommandManager;
   importDefault = channelId;
   dependencyMap = name;
   upload = UploadAttachmentStore.getUpload(channelId, name, upload.SlashCommand);
   if (null != upload) {
     let obj = {
+      type: "channel",
+      source: require("trackMediaDraftActionsOpened").MediaDraftActionsSource.APPLICATION_COMMAND,
       channelId,
       disableSpoiler: true,
       onClose: fn,
@@ -87,6 +90,7 @@ export function openCommandAttachmentPreview(applicationCommandManager, channelI
         },
       upload
     };
-    showUploadPreviewActionSheetDefault(obj);
+    const tmp5 = showUploadPreviewActionSheetDefault;
+    tmp5(obj);
   }
 }

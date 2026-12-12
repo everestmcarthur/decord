@@ -1,20 +1,20 @@
-// Module ID: 16701
-// Function ID: 16702
+// Module ID: 16711
+// Function ID: 16712
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 8711, 1389, 21, 5242, 575, 7666, 7693, 504, 16568, 10440, 8801, 16702, 6856, 6707, 14810, 5671, 16704, 2125, 16705, 2]
+// Dependencies: [19, 17, 8715, 1389, 21, 5244, 575, 7666, 7693, 504, 16578, 10447, 8805, 16712, 6856, 6707, 14818, 5670, 16714, 2125, 16715, 2]
 // Exports: default
 
-// Module 16701 (UserSettingsEditGuildProfile)
+// Module 16711 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8801 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10440 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14810 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8805 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10447 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 14818 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8711 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8715 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -67,7 +67,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(16568)();
+  const tmp7 = guild(16578)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj2 = stateFromStores(504);
@@ -128,12 +128,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
       items3 = [showGuildSelector, ];
       const _HermesInternal = HermesInternal;
       const obj7 = { currentUser: stateFromStores, header };
-      const tmp2Result2 = tmp2(16705);
+      const tmp2Result2 = tmp2(16715);
       items3[1] = tmp11(tmp2Result2, obj7, "" + stateFromStores.id + "-" + guild.id);
       return tmp15(AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: items4 };
-  items4 = [header, closure_7(tmp2(16702), {})];
+  items4 = [header, closure_7(tmp2(16712), {})];
   return closure_9(closure_8, obj8);
 };

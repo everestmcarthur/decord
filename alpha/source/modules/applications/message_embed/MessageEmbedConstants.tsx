@@ -1,9 +1,9 @@
-// Module ID: 11571
-// Function ID: 11572
+// Module ID: 11576
+// Function ID: 11577
 // Name: MessageEmbedConstants
 // Dependencies: [2]
 
-// Module 11571 (MessageEmbedConstants)
+// Module 11576 (MessageEmbedConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/message_embed/MessageEmbedConstants.tsx");

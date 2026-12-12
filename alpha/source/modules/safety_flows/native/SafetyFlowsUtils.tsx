@@ -1,17 +1,17 @@
-// Module ID: 21020
-// Function ID: 21021
+// Module ID: 21044
+// Function ID: 21045
 // Name: SafetyFlowsUtils
-// Dependencies: [5, 19, 1389, 21015, 21016, 5809, 20509, 5953, 1113, 3247, 1506, 21019, 2]
+// Dependencies: [5, 19, 1389, 21039, 21040, 5808, 20534, 5952, 1113, 3247, 1506, 21043, 2]
 // Exports: getScreensForTaskType, useOnTaskComplete
 
-// Module 21020 (SafetyFlowsUtils)
+// Module 21044 (SafetyFlowsUtils)
 import intl2 from "intl" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import constants from "constants" /* 20509 */;
-import types from "types" /* 21015 */;
-import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21016 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
+import constants from "constants" /* 20534 */;
+import types from "types" /* 21039 */;
+import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21040 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -36,7 +36,7 @@ let obj = function _fetchAndUpdateTask() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ export function useOnTaskComplete() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ export function useOnTaskComplete() {
             data = value;
             closure_2_8(data, data);
             c4 = 3;
-            return { value: "IconComponent", done: "IconComponent" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c4 = 3;

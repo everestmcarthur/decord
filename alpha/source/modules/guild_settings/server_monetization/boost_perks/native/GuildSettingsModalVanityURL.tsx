@@ -1,28 +1,28 @@
-// Module ID: 20744
-// Function ID: 20745
+// Module ID: 20767
+// Function ID: 20768
 // Name: GuildSettingsModalVanityURL
-// Dependencies: [19, 17, 20745, 5113, 9247, 1071, 21, 5242, 575, 6884, 7914, 1113, 20746, 10719, 5762, 20523, 6969, 5958, 20747, 1506, 504, 7409, 2]
+// Dependencies: [19, 17, 20768, 5115, 9251, 1071, 21, 5244, 575, 6884, 7918, 1113, 20769, 10726, 5761, 20548, 6969, 5957, 20770, 1506, 504, 7409, 2]
 // Exports: default
 
-// Module 20744 (GuildSettingsModalVanityURL)
+// Module 20767 (GuildSettingsModalVanityURL)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import FastImageDefault from "FastImage" /* 5957 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 6969 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7914 */;
-import getInviteURLDefault from "getInviteURL" /* 10719 */;
-import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20523 */;
-import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20746 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20747 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7918 */;
+import getInviteURLDefault from "getInviteURL" /* 10726 */;
+import GuildSettingsVanityURLUtils from "GuildSettingsVanityURLUtils" /* 20548 */;
+import ChangeVanityURLActionCreatorsDefault from "ChangeVanityURLActionCreators" /* 20769 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20770 */;
 import react from "react" /* 19 */;
-import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20745 */;
-import GuildStore from "GuildStore" /* 5113 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9247 */;
+import ChangeVanityURLModalStore from "ChangeVanityURLModalStore" /* 20768 */;
+import GuildStore from "GuildStore" /* 5115 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9251 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let navigation, props;
@@ -219,7 +219,7 @@ class GuildSettingsModalVanityURL extends PureComponent {
     items2[2] = metroImportAll(Text3, obj10);
     if (tmp17Result) {
       const obj11 = { variant: "body-sm/medium", color: "text-muted", children: intl5.string(intl7.t.o3kmm3) };
-      const Text4 = tmp18(5762).Text;
+      const Text4 = tmp18(5761).Text;
       intl5 = tmp18(1113).intl;
       tmp17Result = tmp17(Text4, obj11);
     }

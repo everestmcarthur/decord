@@ -1,9 +1,9 @@
-// Module ID: 5863
-// Function ID: 5864
+// Module ID: 5862
+// Function ID: 5863
 // Name: CodedLink
 // Dependencies: [2]
 
-// Module 5863 (CodedLink)
+// Module 5862 (CodedLink)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/coded_links/CodedLink.tsx");

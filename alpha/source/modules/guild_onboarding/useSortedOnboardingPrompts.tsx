@@ -1,10 +1,10 @@
-// Module ID: 11939
-// Function ID: 11940
+// Module ID: 11944
+// Function ID: 11945
 // Name: useSortedOnboardingPrompts
 // Dependencies: [19, 7468, 563, 2]
 // Exports: default
 
-// Module 11939 (useSortedOnboardingPrompts)
+// Module 11944 (useSortedOnboardingPrompts)
 import react from "react" /* 19 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7468 */;
 import size from "module_2" /* 2 */;

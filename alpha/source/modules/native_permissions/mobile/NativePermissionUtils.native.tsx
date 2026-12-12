@@ -1,14 +1,14 @@
 // Module ID: 6594
 // Function ID: 6595
 // Name: mobile/NativePermissionUtils
-// Dependencies: [5, 19, 17, 6581, 21, 1381, 1631, 6595, 6591, 3, 6596, 6598, 2125, 5684, 1113, 2]
+// Dependencies: [5, 19, 17, 6581, 21, 1381, 1631, 6595, 6591, 3, 6596, 6598, 2125, 5683, 1113, 2]
 
 // Module 6594 (mobile/NativePermissionUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
+import useAlertStore from "useAlertStore" /* 5683 */;
 import NativePermissionBaseUtils2 from "NativePermissionBaseUtils" /* 6591 */;
 import react_nativeDefault from "react-native" /* 6596 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -53,7 +53,7 @@ let requestPermissionLookup = function _combineStatuses() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {

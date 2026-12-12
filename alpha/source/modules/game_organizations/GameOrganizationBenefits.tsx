@@ -1,9 +1,9 @@
-// Module ID: 12363
-// Function ID: 12364
+// Module ID: 12368
+// Function ID: 12369
 // Name: GameOrganizationBenefits
 // Dependencies: [2687, 2]
 
-// Module 12363 (GameOrganizationBenefits)
+// Module 12368 (GameOrganizationBenefits)
 import _modDef2687 from "module_2687" /* 2687 */;
 import size from "module_2" /* 2 */;
 

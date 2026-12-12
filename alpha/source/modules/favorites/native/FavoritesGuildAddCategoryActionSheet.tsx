@@ -1,18 +1,18 @@
-// Module ID: 18407
-// Function ID: 18408
+// Module ID: 18428
+// Function ID: 18429
 // Name: FavoritesGuildAddCategoryActionSheet
-// Dependencies: [32, 19, 5104, 21, 5242, 575, 5116, 10794, 5671, 7652, 7651, 1113, 6969, 5776, 2]
+// Dependencies: [32, 19, 5106, 21, 5244, 575, 5118, 10801, 5670, 7652, 7651, 1113, 6969, 5775, 2]
 // Exports: openFavoritesGuildAddCategoryActionSheet
 
-// Module 18407 (FavoritesGuildAddCategoryActionSheet)
+// Module 18428 (FavoritesGuildAddCategoryActionSheet)
 import nativeDefault from "native" /* 575 */;
-import FavoritesConstants from "FavoritesConstants" /* 5104 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10794 */;
+import FavoritesConstants from "FavoritesConstants" /* 5106 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10801 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 const ActionSheetActionCreatorsDefault = ActionSheetActionCreators;
@@ -34,7 +34,7 @@ function FavoritesGuildAddCategoryActionSheet() {
   let value;
   let tmp = closure_9();
   [value, tmp4] = react.useState("");
-  let obj = value(5116);
+  let obj = value(5118);
   const result = obj.isFavoritesGuildCategoryNameValid(value);
   importDefault = result;
   const items = [result, value];
@@ -58,7 +58,7 @@ function FavoritesGuildAddCategoryActionSheet() {
   intl3 = value(1113).intl;
   items1 = [closure_6(TextInput, obj4), ];
   const obj5 = { text: intl4.string(value(1113).t.CumH4u), onPress: callback, disabled: !result };
-  const Button = value(5776).Button;
+  const Button = value(5775).Button;
   intl4 = value(1113).intl;
   items1[1] = closure_6(Button, obj5);
   return closure_7(BottomSheet, obj2);

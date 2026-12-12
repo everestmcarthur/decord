@@ -1,26 +1,26 @@
-// Module ID: 19888
-// Function ID: 19889
+// Module ID: 19913
+// Function ID: 19914
 // Name: PremiumDiscountOfferActionSheetContent
-// Dependencies: [19, 17, 1391, 21, 5242, 575, 12418, 1113, 15153, 6798, 6572, 2180, 17855, 5762, 17859, 5776, 8759, 2]
+// Dependencies: [19, 17, 1391, 21, 5244, 575, 12423, 1113, 15161, 6798, 6571, 2180, 17874, 5761, 17878, 5775, 8763, 2]
 
-// Module 19888 (PremiumDiscountOfferActionSheetContent)
+// Module 19913 (PremiumDiscountOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import components_Button_Button from "components/Button/Button" /* 5775 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6571 */;
 import FolderIcon from "FolderIcon" /* 6798 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 8759 */;
-import UserIcon from "UserIcon" /* 12418 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15153 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17855 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 17859 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8763 */;
+import UserIcon from "UserIcon" /* 12423 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15161 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 17874 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 17878 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

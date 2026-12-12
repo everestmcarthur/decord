@@ -1,18 +1,18 @@
-// Module ID: 19086
-// Function ID: 19087
+// Module ID: 19107
+// Function ID: 19108
 // Name: ConjureDownstreamUpdatesSwitch
-// Dependencies: [32, 19, 17, 21, 5242, 575, 19060, 7884, 6947, 7711, 1113, 4381, 5762, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 19081, 7888, 6947, 7711, 1113, 4381, 5761, 2]
 // Exports: default
 
-// Module 19086 (ConjureDownstreamUpdatesSwitch)
+// Module 19107 (ConjureDownstreamUpdatesSwitch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7884 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -41,7 +41,7 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   importDefault = undefined;
   const tmp = closure_8();
-  let obj = projectId(19060);
+  let obj = projectId(19081);
   const conjureDownstreamUpdates = obj.useConjureDownstreamUpdates(projectId);
   [first, importDefault] = react.useState(false);
   [][0] = projectId;
@@ -62,7 +62,7 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     if (first) {
       const obj6 = { accessibilityRole: "alert", children: closure_6(Text, obj11) };
       obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp12(4381)["UU+oef"]) };
-      Text = tmp2(5762).Text;
+      Text = tmp2(5761).Text;
       intl3 = tmp2(1113).intl;
       tmp11Result = tmp11(tmp10, obj6);
     } else {

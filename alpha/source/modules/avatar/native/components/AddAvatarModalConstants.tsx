@@ -1,9 +1,9 @@
-// Module ID: 20405
-// Function ID: 20406
+// Module ID: 20430
+// Function ID: 20431
 // Name: AddAvatarModalConstants
 // Dependencies: [2]
 
-// Module 20405 (AddAvatarModalConstants)
+// Module 20430 (AddAvatarModalConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/avatar/native/components/AddAvatarModalConstants.tsx");

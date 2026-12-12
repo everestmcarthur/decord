@@ -1,10 +1,10 @@
-// Module ID: 18096
-// Function ID: 18097
+// Module ID: 18115
+// Function ID: 18116
 // Name: ManageSponsoredContentScreen
-// Dependencies: [19, 17, 1071, 21, 1197, 2322, 5066, 7711, 1113, 5242, 575, 6947, 2195, 2]
+// Dependencies: [19, 17, 1071, 21, 1197, 2322, 5068, 7711, 1113, 5244, 575, 6947, 2195, 2]
 // Exports: default
 
-// Module 18096 (ManageSponsoredContentScreen)
+// Module 18115 (ManageSponsoredContentScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,11 +12,11 @@ import intl3 from "intl" /* 1113 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import _modDef2322 from "module_2322" /* 2322 */;
-import UserSettings from "UserSettings" /* 5066 */;
+import UserSettings from "UserSettings" /* 5068 */;
 import TableRowGroup3 from "TableRowGroup" /* 6947 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5242 */;
+import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -29,7 +29,7 @@ function AdTopicRow(adTopic) {
   let string;
   let tmp4;
   adTopic = adTopic.adTopic;
-  let AdTopicOptOuts = adTopic(5066).AdTopicOptOuts;
+  let AdTopicOptOuts = adTopic(5068).AdTopicOptOuts;
   const setting = AdTopicOptOuts.useSetting();
   const hasItem = setting.includes(adTopic);
   const tmp2 = obj[adTopic];

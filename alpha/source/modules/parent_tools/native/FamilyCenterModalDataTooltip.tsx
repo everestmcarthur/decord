@@ -1,30 +1,30 @@
-// Module ID: 16935
-// Function ID: 16936
+// Module ID: 16945
+// Function ID: 16946
 // Name: FamilyCenterModalDataTooltip
-// Dependencies: [19, 17, 8342, 21, 6795, 12597, 5956, 15220, 6797, 8085, 5980, 12599, 5242, 575, 5762, 12595, 1113, 2881, 12596, 8405, 8042, 8044, 12349, 5776, 5809, 6884, 12145, 2]
+// Dependencies: [19, 17, 8346, 21, 6795, 12602, 5955, 15228, 6797, 8089, 5979, 12604, 5244, 575, 5761, 12600, 1113, 2881, 12601, 8409, 8046, 8048, 12354, 5775, 5808, 6884, 12150, 2]
 // Exports: default
 
-// Module 16935 (FamilyCenterModalDataTooltip)
+// Module 16945 (FamilyCenterModalDataTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import FriendsIcon from "FriendsIcon" /* 5956 */;
-import ClockIcon from "ClockIcon" /* 5980 */;
+import Text_Text from "Text/Text" /* 5761 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import FriendsIcon from "FriendsIcon" /* 5955 */;
+import ClockIcon from "ClockIcon" /* 5979 */;
 import ChatIcon from "ChatIcon" /* 6795 */;
 import ThreadIcon from "ThreadIcon" /* 6797 */;
-import CreditCardIcon from "CreditCardIcon" /* 8085 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8342 */;
-import Modal2 from "Modal" /* 12145 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12596 */;
-import PhoneIcon from "PhoneIcon" /* 12597 */;
-import GiftIcon from "GiftIcon" /* 12599 */;
-import ServerGridIcon from "ServerGridIcon" /* 15220 */;
+import CreditCardIcon from "CreditCardIcon" /* 8089 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8346 */;
+import Modal2 from "Modal" /* 12150 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12601 */;
+import PhoneIcon from "PhoneIcon" /* 12602 */;
+import GiftIcon from "GiftIcon" /* 12604 */;
+import ServerGridIcon from "ServerGridIcon" /* 15228 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5242 */;
+import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

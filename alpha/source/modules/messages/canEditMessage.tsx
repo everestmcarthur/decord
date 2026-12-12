@@ -1,11 +1,11 @@
 // Module ID: 6625
 // Function ID: 6626
 // Name: canEditMessage
-// Dependencies: [1071, 6626, 6170, 6627, 2]
+// Dependencies: [1071, 6626, 6169, 6627, 2]
 // Exports: default
 
 // Module 6625 (canEditMessage)
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6169 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6626 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6627 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,9 +1,9 @@
-// Module ID: 9686
-// Function ID: 9687
+// Module ID: 9691
+// Function ID: 9692
 // Name: PremiumSubscriptionType
 // Dependencies: [2]
 
-// Module 9686 (PremiumSubscriptionType)
+// Module 9691 (PremiumSubscriptionType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/PremiumSubscriptionType.tsx");

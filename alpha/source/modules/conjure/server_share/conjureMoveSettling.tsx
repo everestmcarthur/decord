@@ -1,10 +1,10 @@
-// Module ID: 10828
-// Function ID: 10829
+// Module ID: 10836
+// Function ID: 10837
 // Name: conjureMoveSettling
 // Dependencies: [32, 5, 109, 19, 7806, 510, 7813, 7807, 7809, 2]
 // Exports: cancelConjureMoveSettling, getConjureMoveSettlingState, startConjureMoveSettling, useConjureMoveSettlingState, watchConjureMoveTurn
 
-// Module 10828 (conjureMoveSettling)
+// Module 10836 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
 import conjureChatTurns from "conjureChatTurns" /* 7807 */;
 import conjureChatHistory from "conjureChatHistory" /* 7809 */;
@@ -206,7 +206,7 @@ let obj = function _readAppThenSettle() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -246,7 +246,7 @@ let obj = function _readAppThenSettle() {
           }
           closure_131_19(closure_0, closure_1);
           c6 = 3;
-          return { value: "IconComponent", done: "IconComponent" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         tmp16 = c4;
@@ -713,7 +713,7 @@ obj = function _watchConjureMoveTurn() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -823,7 +823,7 @@ obj = function _watchConjureMoveTurn() {
           }
         }
         c6 = 3;
-        return { value: "IconComponent", done: "IconComponent" };
+        return { value: "JSON", done: null };
       } catch (tmp56) {
         if (0 === c4) {
           c6 = 3;
