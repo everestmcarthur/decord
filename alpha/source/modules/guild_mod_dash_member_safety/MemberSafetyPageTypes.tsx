@@ -1,9 +1,9 @@
-// Module ID: 19034
-// Function ID: 19035
+// Module ID: 19053
+// Function ID: 19054
 // Name: MemberSafetyPageTypes
 // Dependencies: [5279, 2]
 
-// Module 19034 (MemberSafetyPageTypes)
+// Module 19053 (MemberSafetyPageTypes)
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
 import size from "module_2" /* 2 */;
 

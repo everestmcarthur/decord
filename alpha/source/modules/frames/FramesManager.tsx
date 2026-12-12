@@ -1,19 +1,19 @@
-// Module ID: 16498
-// Function ID: 16499
+// Module ID: 16516
+// Function ID: 16517
 // Name: FramesManager
-// Dependencies: [5097, 5434, 1071, 7619, 16399, 7849, 5436, 16499, 13858, 1258, 2]
+// Dependencies: [5097, 5434, 1071, 7620, 16417, 7850, 5436, 16517, 13868, 1258, 2]
 
-// Module 16498 (FramesManager)
+// Module 16516 (FramesManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import leaveFrame from "leaveFrame" /* 7849 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 13858 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16399 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16499 */;
+import leaveFrame from "leaveFrame" /* 7850 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 13868 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16417 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16517 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

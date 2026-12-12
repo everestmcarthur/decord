@@ -1,10 +1,10 @@
-// Module ID: 12300
-// Function ID: 12301
+// Module ID: 12310
+// Function ID: 12311
 // Name: trackApplicationOpen
 // Dependencies: [1071, 1258, 2]
 // Exports: default
 
-// Module 12300 (trackApplicationOpen)
+// Module 12310 (trackApplicationOpen)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 17666
-// Function ID: 17667
+// Module ID: 17685
+// Function ID: 17686
 // Name: showEmailSettingsUpdateErrorToast
-// Dependencies: [5951, 1113, 2]
+// Dependencies: [5952, 1113, 2]
 // Exports: default
 
-// Module 17666 (showEmailSettingsUpdateErrorToast)
+// Module 17685 (showEmailSettingsUpdateErrorToast)
 import intl2 from "intl" /* 1113 */;
-import ToastUtils from "ToastUtils" /* 5951 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/notifications/showEmailSettingsUpdateErrorToast.native.tsx");

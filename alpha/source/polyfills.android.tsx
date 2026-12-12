@@ -1,11 +1,11 @@
-// Module ID: 16147
-// Function ID: 16148
+// Module ID: 16165
+// Function ID: 16166
 // Name: polyfills
-// Dependencies: [16148, 16244, 2]
+// Dependencies: [16166, 16262, 2]
 
-// Module 16147 (polyfills)
-import Locale from "Locale" /* 16148 */;
-import polyfillsNative from "polyfillsNative" /* 16244 */;
+// Module 16165 (polyfills)
+import Locale from "Locale" /* 16166 */;
+import polyfillsNative from "polyfillsNative" /* 16262 */;
 import size from "module_2" /* 2 */;
 
 String.prototype.toLocaleLowerCase = function toLocaleLowerCase() {

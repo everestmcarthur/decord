@@ -1,10 +1,10 @@
-// Module ID: 17697
-// Function ID: 17698
+// Module ID: 17716
+// Function ID: 17717
 // Name: SummaryReminderNotificationExperiment
 // Dependencies: [1453, 2]
 // Exports: useSummaryReminderNotificationExperiment
 
-// Module 17697 (SummaryReminderNotificationExperiment)
+// Module 17716 (SummaryReminderNotificationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 19142
-// Function ID: 19143
+// Module ID: 19168
+// Function ID: 19169
 // Name: useConjureBotPermissionSettings
-// Dependencies: [32, 5, 19, 5111, 5150, 5115, 5176, 5423, 1071, 504, 7850, 7813, 1083, 7816, 2]
+// Dependencies: [32, 5, 19, 5111, 5150, 5115, 5176, 5423, 1071, 504, 7851, 7814, 1083, 7817, 2]
 // Exports: default
 
-// Module 19142 (useConjureBotPermissionSettings)
+// Module 19168 (useConjureBotPermissionSettings)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
-import conjureAppInServer from "conjureAppInServer" /* 7850 */;
+import conjureAppInServer from "conjureAppInServer" /* 7851 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -135,7 +135,7 @@ export default function useConjureBotPermissionSettings(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -172,7 +172,7 @@ export default function useConjureBotPermissionSettings(arg0) {
                 c2 = 0;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp7) {
             if (0 === c2) {
@@ -259,7 +259,7 @@ export default function useConjureBotPermissionSettings(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -316,7 +316,7 @@ export default function useConjureBotPermissionSettings(arg0) {
           c5 = 0;
           closure_1_7(null);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp19) {
         closure_4 = tmp19;

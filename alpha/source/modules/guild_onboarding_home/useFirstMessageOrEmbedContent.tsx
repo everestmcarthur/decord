@@ -1,10 +1,10 @@
-// Module ID: 19031
-// Function ID: 19032
+// Module ID: 19050
+// Function ID: 19051
 // Name: useFirstMessageOrEmbedContent
 // Dependencies: [2]
 // Exports: default
 
-// Module 19031 (useFirstMessageOrEmbedContent)
+// Module 19050 (useFirstMessageOrEmbedContent)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding_home/useFirstMessageOrEmbedContent.tsx");

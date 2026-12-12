@@ -1,12 +1,12 @@
-// Module ID: 20699
-// Function ID: 20700
+// Module ID: 20721
+// Function ID: 20722
 // Name: confirmDiscardIntegrationChanges
-// Dependencies: [5687, 1113, 2]
+// Dependencies: [5688, 1113, 2]
 // Exports: default
 
-// Module 20699 (confirmDiscardIntegrationChanges)
+// Module 20721 (confirmDiscardIntegrationChanges)
 import intl5 from "intl" /* 1113 */;
-import AlertModal from "AlertModal" /* 5687 */;
+import AlertModal from "AlertModal" /* 5688 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/integrations/native/confirmDiscardIntegrationChanges.tsx");

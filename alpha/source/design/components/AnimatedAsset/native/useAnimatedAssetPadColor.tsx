@@ -1,11 +1,11 @@
-// Module ID: 18031
-// Function ID: 18032
+// Module ID: 18050
+// Function ID: 18051
 // Name: useAnimatedAssetPadColor
-// Dependencies: [5752, 2]
+// Dependencies: [5753, 2]
 // Exports: useAnimatedAssetPadColor
 
-// Module 18031 (useAnimatedAssetPadColor)
-import useToken2 from "useToken" /* 5752 */;
+// Module 18050 (useAnimatedAssetPadColor)
+import useToken2 from "useToken" /* 5753 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/AnimatedAsset/native/useAnimatedAssetPadColor.tsx");

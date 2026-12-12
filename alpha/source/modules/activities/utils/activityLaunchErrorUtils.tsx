@@ -1,24 +1,24 @@
-// Module ID: 9917
-// Function ID: 9918
+// Module ID: 9918
+// Function ID: 9919
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 9918, 5440, 1071, 21, 1113, 6682, 4989, 7839, 5068, 9919, 6175, 8685, 5909, 2195, 9920, 2]
+// Dependencies: [5, 19, 9919, 5440, 1071, 21, 1113, 6683, 4989, 7840, 5068, 9920, 6176, 8686, 5910, 2195, 9921, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 9917 (activityLaunchErrorUtils)
+// Module 9918 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1113 */;
 import _modDef4989 from "module_4989" /* 4989 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5440 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6175 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6682 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7839 */;
-import InteractionUtils from "InteractionUtils" /* 8685 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9919 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6176 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6683 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7840 */;
+import InteractionUtils from "InteractionUtils" /* 8686 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9920 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9918 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 9919 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -46,7 +46,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

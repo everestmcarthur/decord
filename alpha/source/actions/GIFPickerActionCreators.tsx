@@ -1,24 +1,24 @@
-// Module ID: 11185
-// Function ID: 11186
+// Module ID: 11195
+// Function ID: 11196
 // Name: GIFPickerActionCreators
-// Dependencies: [2196, 11184, 1071, 1081, 5620, 11093, 11186, 11187, 1287, 572, 12, 1271, 1382, 9081, 5073, 1234, 11188, 5668, 1113, 1258, 2]
+// Dependencies: [2196, 11194, 1071, 1081, 5621, 11103, 11196, 11197, 1287, 572, 12, 1271, 1382, 9082, 5073, 1234, 11198, 5669, 1113, 1258, 2]
 // Exports: addFavoriteGIF, fetchSuggestions, fetchTrending, fetchTrendingGIFs, fetchTrendingSearchTerms, gifUrlKey, initializeSearch, removeFavoriteGIF, resetSearch, search, trackSearchOpened, trackSearchStart, trackSelectGIF
 
-// Module 11185 (GIFPickerActionCreators)
+// Module 11195 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl3 from "intl" /* 1113 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import v1 from "v1" /* 1271 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5620 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5668 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9081 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11093 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11187 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11188 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9082 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11103 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11197 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11198 */;
 import LocaleStore_mod from "LocaleStore" /* 2196 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11184 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11194 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import module_12 from "module_12" /* 12 */;
@@ -36,7 +36,7 @@ let tmp;
 let tmp3;
 let unpackModuleId;
 const HTTPUtils = tmp(1287);
-const GifProvider = tmp3(11186);
+const GifProvider = tmp3(11196);
 function trackSearchResultViewed(totalResults, type) {
   let _location;
   let obj4;
@@ -150,7 +150,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
           let result = obj6.isExternalProxiedAttachmentUrl(toURLSafeResult);
           const tmp10 = importAll;
           if (!result) {
-            const tmp10Result = tmp10(9081);
+            const tmp10Result = tmp10(9082);
             result = tmp10Result.isAttachmentPathUrl(toURLSafeResult);
           }
           tmp9 = result;
@@ -203,7 +203,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
           const obj11 = AttachmentUrlUtilsAll;
           const tmp24 = importAll;
           if (obj11.isAttachmentPathUrl(toURLSafeResult1)) {
-            const tmp24Result = tmp24(9081);
+            const tmp24Result = tmp24(9082);
             const str9 = tmp24Result.removeSignedUrlParameters(toURLSafeResult1);
             url = str9.toString();
           }
@@ -256,7 +256,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
     let result4 = obj3.isExternalProxiedAttachmentUrl(toURLSafeResult2);
     const tmp6 = importAll;
     if (!result4) {
-      const tmp6Result = tmp6(9081);
+      const tmp6Result = tmp6(9082);
       result4 = tmp6Result.isAttachmentPathUrl(toURLSafeResult2);
     }
     tmp5 = result4;
@@ -476,7 +476,7 @@ export function gifUrlKey(uri) {
     const obj2 = AttachmentUrlUtilsAll;
     const tmp5 = importAll;
     if (obj2.isAttachmentPathUrl(toURLSafeResult)) {
-      const tmp5Result = tmp5(9081);
+      const tmp5Result = tmp5(9082);
       const str = tmp5Result.removeSignedUrlParameters(toURLSafeResult);
       str1 = str.toString();
     }
@@ -508,7 +508,7 @@ export function removeFavoriteGIF(uri) {
         const obj2 = AttachmentUrlUtilsAll;
         const tmp7 = importAll;
         if (obj2.isAttachmentPathUrl(toURLSafeResult)) {
-          const tmp7Result = tmp7(9081);
+          const tmp7Result = tmp7(9082);
           const str = tmp7Result.removeSignedUrlParameters(toURLSafeResult);
           str1 = str.toString();
         }

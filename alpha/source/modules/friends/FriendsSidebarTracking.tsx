@@ -1,10 +1,10 @@
-// Module ID: 8311
-// Function ID: 8312
+// Module ID: 8312
+// Function ID: 8313
 // Name: FriendsSidebarTracking
 // Dependencies: [1071, 1258, 2]
 // Exports: trackFriendsSidebarGroupingModeChanged, trackFriendsSidebarHeaderButtonClicked, trackFriendsSidebarToggled, trackFriendsSidebarVoiceGroupingToggled
 
-// Module 8311 (FriendsSidebarTracking)
+// Module 8312 (FriendsSidebarTracking)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

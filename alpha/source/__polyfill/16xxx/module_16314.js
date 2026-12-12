@@ -1,9 +1,16 @@
 // Module ID: 16314
 // Function ID: 16315
-// Dependencies: [16248]
+// Dependencies: [16315]
 
 // Module 16314
-import _mod16248 from "module_16248" /* 16248 */;
+import _mod16315 from "module_16315" /* 16315 */;
 
 
-export default _mod16248;
+export default (arg0) => {
+  const tmp = _mod16315(arg0);
+  let num = 0;
+  if (tmp > 0) {
+    num = min(tmp, 9007199254740991);
+  }
+  return num;
+};

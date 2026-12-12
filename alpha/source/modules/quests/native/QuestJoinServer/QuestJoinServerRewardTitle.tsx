@@ -1,17 +1,17 @@
-// Module ID: 17287
-// Function ID: 17288
+// Module ID: 17306
+// Function ID: 17307
 // Name: QuestJoinServerRewardTitle
-// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 5761, 504, 5782, 9855, 8767, 1113, 2]
+// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 5762, 504, 5783, 9856, 8768, 1113, 2]
 // Exports: default
 
-// Module 17287 (QuestJoinServerRewardTitle)
+// Module 17306 (QuestJoinServerRewardTitle)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useFontScale from "useFontScale" /* 5782 */;
-import OrbsIcon from "OrbsIcon" /* 8767 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9855 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useFontScale from "useFontScale" /* 5783 */;
+import OrbsIcon from "OrbsIcon" /* 8768 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9856 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
@@ -114,7 +114,7 @@ export default function QuestJoinServerRewardTitle(arg0) {
     const obj6 = { size: "custom", color: "text-strong", style: tmp.orbIcon };
     items1 = [metroImportDefault(OrbsIcon.OrbsIcon, obj6), ];
     const obj7 = { variant: "display-sm", color: "text-strong", lineClamp: 1, style: tmp.title, children: formatNumber(num) };
-    const Text = tmp2(5761).Text;
+    const Text = tmp2(5762).Text;
     const data = tmp2(1113).intl.data;
     formatNumber = data.formatNumber;
     const tmp2Result = QuestRewardUtils;

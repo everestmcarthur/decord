@@ -1,10 +1,10 @@
-// Module ID: 15694
-// Function ID: 15695
+// Module ID: 15712
+// Function ID: 15713
 // Name: useHasXboxMonthlyOrbsPerk
 // Dependencies: [1389, 1391, 2180, 1395, 1402, 504, 2]
 // Exports: hasCrepeMonthlyOrbsPerk, useHasXboxMonthlyOrbsPerk
 
-// Module 15694 (useHasXboxMonthlyOrbsPerk)
+// Module 15712 (useHasXboxMonthlyOrbsPerk)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;

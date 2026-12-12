@@ -1,11 +1,11 @@
-// Module ID: 20420
-// Function ID: 20421
+// Module ID: 20442
+// Function ID: 20443
 // Name: MessageQueueManager
-// Dependencies: [7619, 6564, 2]
+// Dependencies: [7620, 6565, 2]
 
-// Module 20420 (MessageQueueManager)
-import MessageQueueDefault from "MessageQueue" /* 6564 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+// Module 20442 (MessageQueueManager)
+import MessageQueueDefault from "MessageQueue" /* 6565 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 class MessageQueueManager extends AutomaticLifecycleManager {

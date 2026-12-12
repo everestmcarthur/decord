@@ -1,15 +1,15 @@
-// Module ID: 8306
-// Function ID: 8307
+// Module ID: 8307
+// Function ID: 8308
 // Name: ApplicationCommandStore
-// Dependencies: [32, 8307, 5147, 8312, 12, 504, 572, 2]
+// Dependencies: [32, 8308, 5147, 8313, 12, 504, 572, 2]
 
-// Module 8306 (ApplicationCommandStore)
+// Module 8307 (ApplicationCommandStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8312 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8307 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;
 

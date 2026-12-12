@@ -1,10 +1,10 @@
-// Module ID: 16480
-// Function ID: 16481
+// Module ID: 16498
+// Function ID: 16499
 // Name: transformApplication
 // Dependencies: [2]
 // Exports: default
 
-// Module 16480 (transformApplication)
+// Module 16498 (transformApplication)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/helpers/transformApplication.tsx");

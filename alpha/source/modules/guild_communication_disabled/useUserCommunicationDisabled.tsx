@@ -1,10 +1,10 @@
-// Module ID: 8486
-// Function ID: 8487
+// Module ID: 8487
+// Function ID: 8488
 // Name: useUserCommunicationDisabled
 // Dependencies: [5156, 1389, 504, 5163, 2]
 // Exports: default, useCurrentUserCommunicationDisabled, userCommunicationDisabled
 
-// Module 8486 (useUserCommunicationDisabled)
+// Module 8487 (useUserCommunicationDisabled)
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5163 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import UserStore from "UserStore" /* 1389 */;

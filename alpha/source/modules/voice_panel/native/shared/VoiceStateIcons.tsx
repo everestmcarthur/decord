@@ -1,20 +1,20 @@
-// Module ID: 9318
-// Function ID: 9319
+// Module ID: 9319
+// Function ID: 9320
 // Name: VoiceStateIcons
-// Dependencies: [19, 17, 21, 5244, 575, 9316, 9319, 9321, 9323, 9325, 1257, 1188, 8107, 9327, 9328, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 9317, 9320, 9322, 9324, 9326, 1257, 1188, 8108, 9328, 9329, 2]
 
-// Module 9318 (VoiceStateIcons)
+// Module 9319 (VoiceStateIcons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import inlineStyles from "inlineStyles" /* 8107 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9316 */;
-import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9321 */;
-import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9323 */;
-import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9325 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9327 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9328 */;
+import inlineStyles from "inlineStyles" /* 8108 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
+import HeadphonesSlashIcon from "HeadphonesSlashIcon" /* 9322 */;
+import MicrophoneDenyIcon2 from "MicrophoneDenyIcon" /* 9324 */;
+import MicrophoneSlashIcon from "MicrophoneSlashIcon" /* 9326 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9328 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9329 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   if (VoiceStateIconUtils.MuteDeafenIconState.DEAFENED_SERVER === state) {
     const items = [style, ];
     let redTint = null;
-    const HeadphonesDenyIcon = tmp2(9319).HeadphonesDenyIcon;
+    const HeadphonesDenyIcon = tmp2(9320).HeadphonesDenyIcon;
     const tmp10 = React3;
     if (!alwaysWhite) {
       redTint = tmp.redTint;
@@ -89,7 +89,7 @@ const memoResult = react.memo(function MuteDeafenIcon(arg0) {
   } else if (VoiceStateIconUtils.MuteDeafenIconState.MUTED_SERVER === state) {
     const items1 = [style, ];
     let redTint1 = null;
-    const MicrophoneDenyIcon = tmp2(9323).MicrophoneDenyIcon;
+    const MicrophoneDenyIcon = tmp2(9324).MicrophoneDenyIcon;
     const tmp7 = React3;
     if (!alwaysWhite) {
       redTint1 = tmp.redTint;

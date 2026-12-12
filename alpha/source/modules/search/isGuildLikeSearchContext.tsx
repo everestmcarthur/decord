@@ -1,10 +1,10 @@
-// Module ID: 13324
-// Function ID: 13325
+// Module ID: 13334
+// Function ID: 13335
 // Name: isGuildLikeSearchContext
 // Dependencies: [1071, 2]
 // Exports: isGuildLikeSearchContext
 
-// Module 13324 (isGuildLikeSearchContext)
+// Module 13334 (isGuildLikeSearchContext)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

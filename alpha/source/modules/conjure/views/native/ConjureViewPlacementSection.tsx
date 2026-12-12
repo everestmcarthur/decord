@@ -1,19 +1,19 @@
-// Module ID: 19097
-// Function ID: 19098
+// Module ID: 19118
+// Function ID: 19119
 // Name: ConjureViewPlacementSection
-// Dependencies: [19, 17, 21, 5244, 575, 7828, 5761, 1113, 4381, 5775, 9570, 6879, 10051, 15233, 6969, 19090, 8104, 5977, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 7829, 5762, 1113, 4381, 5776, 9571, 6880, 10052, 15245, 6970, 19111, 8105, 5978, 2]
 // Exports: default
 
-// Module 19097 (ConjureViewPlacementSection)
+// Module 19118 (ConjureViewPlacementSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import TrashIcon from "TrashIcon" /* 5977 */;
-import TextInput_TextInput from "TextInput/TextInput" /* 6969 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7828 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import TrashIcon from "TrashIcon" /* 5978 */;
+import TextInput_TextInput from "TextInput/TextInput" /* 6970 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7829 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -35,7 +35,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15233);
+const ChevronLargeDownIcon = tmp2(15245);
 function StatusRow(row) {
   let items1;
   let string;
@@ -56,7 +56,7 @@ function StatusRow(row) {
   const obj2 = { variant: "body-sm/medium", color: str, style: tmp.statusName, children: row.name };
   items1[0] = hasOwnProperty(Text, obj2);
   let str2 = "text-muted";
-  const Text2 = tmp6(5761).Text;
+  const Text2 = tmp6(5762).Text;
   if ("cant_add" === row.status) {
     str2 = "text-feedback-warning";
   }
@@ -100,7 +100,7 @@ function ViewPicker(label) {
   label = choices.find((value) => value.value === dependencyMap);
   let obj = { style: tmp.pickerRow, children: items1 };
   let str = "text-strong";
-  const Text = label(5761).Text;
+  const Text = label(5762).Text;
   const tmp3 = closure_6;
   const tmp4 = disabled;
   const tmp6 = label;
@@ -133,7 +133,7 @@ function ViewPicker(label) {
       return hasOwnProperty(Button, obj);
     }
   };
-  items1[1] = label(tmp6(10051).ContextMenu, obj3);
+  items1[1] = label(tmp6(10052).ContextMenu, obj3);
   return tmp3(tmp4, obj);
 }
 function AppChannel(row) {
@@ -199,7 +199,7 @@ function AppChannel(row) {
         disabled
       };
       ({ label: obj6.channelLabel, isPrivate: obj6.checked } = found);
-      tmp12Result = tmp12(tmp15(19090), obj7);
+      tmp12Result = tmp12(tmp15(19111), obj7);
     }
   }
   items2[1] = tmp12Result;
@@ -213,7 +213,7 @@ function AppChannel(row) {
       return placement.removeAppChannel(row.key);
     }
   };
-  const IconButton = tmp13(8104).IconButton;
+  const IconButton = tmp13(8105).IconButton;
   intl4 = tmp13(1113).intl;
   items2[2] = hasOwnProperty(IconButton, obj13);
   items1[1] = metroRequire(View, obj3);

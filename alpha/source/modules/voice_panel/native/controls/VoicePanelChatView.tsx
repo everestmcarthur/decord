@@ -1,19 +1,19 @@
-// Module ID: 13252
-// Function ID: 13253
+// Module ID: 13262
+// Function ID: 13263
 // Name: VoicePanelChatView
-// Dependencies: [19, 17, 11674, 1071, 21, 5244, 5804, 1108, 13250, 1113, 10653, 11675, 1659, 10620, 9104, 1500, 1634, 13253, 8016, 5411, 11902, 5304, 5741, 13254, 11664, 2]
+// Dependencies: [19, 17, 11682, 1071, 21, 5244, 5805, 1108, 13260, 1113, 10654, 11683, 1659, 10621, 9105, 1500, 1634, 13263, 8017, 5411, 11910, 5304, 5742, 13264, 11672, 2]
 
-// Module 13252 (VoicePanelChatView)
+// Module 13262 (VoicePanelChatView)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5804 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8016 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10620 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10653 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11674 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11675 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13250 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10654 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13260 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

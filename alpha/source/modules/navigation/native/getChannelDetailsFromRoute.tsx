@@ -1,10 +1,10 @@
-// Module ID: 10918
-// Function ID: 10919
+// Module ID: 10928
+// Function ID: 10929
 // Name: getChannelDetailsFromRoute
 // Dependencies: [5415, 2]
 // Exports: default
 
-// Module 10918 (getChannelDetailsFromRoute)
+// Module 10928 (getChannelDetailsFromRoute)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import size from "module_2" /* 2 */;
 

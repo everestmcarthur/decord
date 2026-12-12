@@ -1,30 +1,30 @@
-// Module ID: 12927
-// Function ID: 12928
+// Module ID: 12937
+// Function ID: 12938
 // Name: CheckpointCustomizationStat
-// Dependencies: [19, 17, 12627, 6172, 21, 5244, 575, 6540, 12652, 1113, 3599, 6795, 3567, 10798, 12644, 7923, 9277, 504, 12892, 6543, 12901, 12861, 12862, 2]
+// Dependencies: [19, 17, 12637, 6173, 21, 5244, 575, 6541, 12662, 1113, 3599, 6796, 3567, 10799, 12654, 7924, 9278, 504, 12902, 6544, 12911, 12871, 12872, 2]
 // Exports: default
 
-// Module 12927 (CheckpointCustomizationStat)
+// Module 12937 (CheckpointCustomizationStat)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3567 from "module_3567" /* 3567 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import CheckpointConstants from "CheckpointConstants" /* 6172 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6540 */;
-import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6543 */;
-import ChatIcon from "ChatIcon" /* 6795 */;
-import GameControllerIcon from "GameControllerIcon" /* 7923 */;
-import CalendarIcon from "CalendarIcon" /* 9277 */;
-import ServerIcon from "ServerIcon" /* 10798 */;
-import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12644 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12652 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12861 */;
-import CheckpointTextDefault from "CheckpointText" /* 12862 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12892 */;
-import CheckpointTagDefault from "CheckpointTag" /* 12901 */;
+import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
+import CheckpointStatsUtils from "CheckpointStatsUtils" /* 6544 */;
+import ChatIcon from "ChatIcon" /* 6796 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import CalendarIcon from "CalendarIcon" /* 9278 */;
+import ServerIcon from "ServerIcon" /* 10799 */;
+import EmojiSlightlySmilingFaceIcon from "EmojiSlightlySmilingFaceIcon" /* 12654 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12662 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 12871 */;
+import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 12902 */;
+import CheckpointTagDefault from "CheckpointTag" /* 12911 */;
 import react from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 12627 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

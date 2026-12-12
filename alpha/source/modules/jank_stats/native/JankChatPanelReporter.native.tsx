@@ -1,12 +1,12 @@
-// Module ID: 18279
-// Function ID: 18280
+// Module ID: 18298
+// Function ID: 18299
 // Name: JankChatPanelReporter
-// Dependencies: [19, 21, 18280, 18283, 2]
+// Dependencies: [19, 21, 18299, 18302, 2]
 // Exports: default
 
-// Module 18279 (JankChatPanelReporter)
+// Module 18298 (JankChatPanelReporter)
 import Fragment from "Fragment" /* 21 */;
-import getJankScreenName from "getJankScreenName" /* 18280 */;
+import getJankScreenName from "getJankScreenName" /* 18299 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -33,6 +33,6 @@ export default function JankChatPanelReporter(channelId) {
     const obj = getJankScreenName;
     return obj.getChatPanelScreenName(channelId, showCreateThread);
   }, []);
-  showCreateThread(18283);
-  return <tmp3 position={translateX} openAt={0} closedAt={maxWidth} resolveOpenName={callback} resolveClosedName={channelId(18280).getPanelListScreenName} />;
+  showCreateThread(18302);
+  return <tmp3 position={translateX} openAt={0} closedAt={maxWidth} resolveOpenName={callback} resolveClosedName={channelId(18299).getPanelListScreenName} />;
 };

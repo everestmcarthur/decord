@@ -1,12 +1,12 @@
-// Module ID: 8504
-// Function ID: 8505
+// Module ID: 8505
+// Function ID: 8506
 // Name: useIsStickerReplyEnabled
-// Dependencies: [5156, 5176, 1389, 1071, 7774, 2]
+// Dependencies: [5156, 5176, 1389, 1071, 7775, 2]
 // Exports: computeIsStickerReplyEnabled
 
-// Module 8504 (useIsStickerReplyEnabled)
+// Module 8505 (useIsStickerReplyEnabled)
 import Constants from "Constants" /* 1071 */;
-import ThreadHooks from "ThreadHooks" /* 7774 */;
+import ThreadHooks from "ThreadHooks" /* 7775 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;

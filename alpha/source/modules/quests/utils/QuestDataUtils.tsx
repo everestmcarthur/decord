@@ -1,21 +1,21 @@
-// Module ID: 9745
-// Function ID: 9746
+// Module ID: 9746
+// Function ID: 9747
 // Name: QuestDataUtils
-// Dependencies: [9735, 2196, 9736, 9701, 6105, 6108, 1407, 9708, 6112, 9718, 1244, 2]
+// Dependencies: [9736, 2196, 9737, 9702, 6106, 6109, 1407, 9709, 6113, 9719, 1244, 2]
 // Exports: captureQuestsException, earnedDecisionIsValid, findQuestOrReplacement, getAdContext, getAdDecisionData, getAdMetadataSealed, getAdProvenanceMetadataSealed, getAdTrafficMetadataSealed, getBountyByPlacementAndId, getIsQuestExpiredButWithinThirtyDayLookback, getQuestFormattedDate, getQuestPlacementFromQuestContent, hasUnclaimedReward, isBillableQuestContent, isBountyQuestHomePlacement, isDismissed, isDismissible
 
-// Module 9745 (QuestDataUtils)
+// Module 9746 (QuestDataUtils)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import QuestTypes from "QuestTypes" /* 6108 */;
-import AdCreativeType from "AdCreativeType" /* 6112 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9708 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9718 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9735 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9709 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9719 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9736 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import BountyStore from "BountyStore" /* 9736 */;
-import QuestStore from "QuestStore" /* 9701 */;
-import QuestConstants from "QuestConstants" /* 6105 */;
+import BountyStore from "BountyStore" /* 9737 */;
+import QuestStore from "QuestStore" /* 9702 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

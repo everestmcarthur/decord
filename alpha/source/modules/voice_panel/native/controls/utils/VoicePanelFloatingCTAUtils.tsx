@@ -1,24 +1,24 @@
-// Module ID: 20077
-// Function ID: 20078
+// Module ID: 20099
+// Function ID: 20100
 // Name: VoicePanelFloatingCTAUtils
-// Dependencies: [32, 19, 17, 5433, 20078, 5871, 5093, 5099, 21, 6049, 11675, 18852, 9142, 563, 9150, 9145, 9272, 5670, 9152, 20079, 9274, 8253, 9277, 1113, 6940, 18772, 10880, 11634, 11632, 8249, 14394, 11635, 5760, 575, 8104, 8008, 7635, 11637, 14383, 6821, 8003, 20080, 9720, 8921, 5275, 6973, 5076, 18823, 13542, 15988, 2]
+// Dependencies: [32, 19, 17, 5433, 20100, 5872, 5093, 5099, 21, 6050, 11683, 18871, 9143, 563, 9151, 9146, 9273, 5671, 9153, 20101, 9275, 8254, 9278, 1113, 6941, 18791, 10890, 11644, 11642, 8250, 14405, 11645, 5761, 575, 8105, 8009, 7636, 11647, 14394, 6822, 8004, 20102, 9721, 8922, 5275, 6974, 5076, 18842, 13552, 16006, 2]
 // Exports: useShouldShowFloatingCTA
 
-// Module 20077 (VoicePanelFloatingCTAUtils)
+// Module 20099 (VoicePanelFloatingCTAUtils)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1113 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5871 */;
-import XSmallIcon from "XSmallIcon" /* 6940 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8008 */;
-import speakOnStageDefault from "speakOnStage" /* 11637 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18823 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import XSmallIcon from "XSmallIcon" /* 6941 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8009 */;
+import speakOnStageDefault from "speakOnStage" /* 11647 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 18842 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import EventBannerStore from "EventBannerStore" /* 20078 */;
+import EventBannerStore from "EventBannerStore" /* 20100 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -29,8 +29,8 @@ let _require, dependencyMap;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const SoundboardIcon = tmp(13542);
-const getDeviceSpecificString2 = tmp(15988);
+const SoundboardIcon = tmp(13552);
+const getDeviceSpecificString2 = tmp(16006);
 function useStageCTAProps(stateFromStores) {
   let Icon;
   let Icon2;
@@ -51,12 +51,12 @@ function useStageCTAProps(stateFromStores) {
   _require = stateFromStores;
   let obj = react;
   let tmp = showControls;
-  const context = react.useContext(showControls(11675));
+  const context = react.useContext(showControls(11683));
   showControls = context.showControls;
-  const tmp4 = showControls(18852)(context.channelId);
+  const tmp4 = showControls(18871)(context.channelId);
   const obj2 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall = obj2.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
-  const tmp7 = showControls(11632)();
+  const tmp7 = showControls(11642)();
   let id;
   const useStageBlockedUsersCount = require("useStageBlockedUsersCount").useStageBlockedUsersCount;
   require("useStageBlockedUsersCount");
@@ -84,12 +84,12 @@ function useStageCTAProps(stateFromStores) {
     const obj3 = { label: intl.string(require("intl").t.Ul1RJQ), subLabel: tmp17, icon: closure_11(Icon, obj4), trailing: closure_12(Stack, obj5) };
     intl = tmp5(1113).intl;
     if (stageBlockedUsersCount > 0) {
-      tmp17 = tmp(14394)(stageBlockedUsersCount, stageIgnoredUsersCount);
+      tmp17 = tmp(14405)(stageBlockedUsersCount, stageIgnoredUsersCount);
     }
     obj4 = { IconComponent: require("HandRequestSpeakIcon").HandRequestSpeakIcon, variant: "translucent" };
-    Icon = tmp5(8253).RowButton.Icon;
+    Icon = tmp5(8254).RowButton.Icon;
     obj5 = { direction: "horizontal", spacing: tmp(575).space.PX_8, children: items1 };
-    Stack = tmp5(5760).Stack;
+    Stack = tmp5(5761).Stack;
     const obj6 = {
       size: "sm",
       variant: "secondary",
@@ -100,7 +100,7 @@ function useStageCTAProps(stateFromStores) {
           return obj.audienceAckRequestToSpeak(stateFromStores, true);
         }
     };
-    const IconButton = tmp5(8104).IconButton;
+    const IconButton = tmp5(8105).IconButton;
     intl2 = tmp5(1113).intl;
     items1 = [closure_11(IconButton, obj6), ];
     const obj7 = {
@@ -112,13 +112,13 @@ function useStageCTAProps(stateFromStores) {
           return speakOnStageDefault(stateFromStores);
         }
     };
-    const IconButton2 = tmp5(8104).IconButton;
+    const IconButton2 = tmp5(8105).IconButton;
     intl3 = tmp5(1113).intl;
     items1[1] = closure_11(IconButton2, obj7);
     tmp16 = obj3;
   }
   _require = stateFromStores;
-  const tmp20 = tmp(18852)(obj.useContext(tmp(11675)).channelId);
+  const tmp20 = tmp(18871)(obj.useContext(tmp(11683)).channelId);
   const tmp5Result3 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall1 = tmp5Result3.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   let id2;
@@ -145,7 +145,7 @@ function useStageCTAProps(stateFromStores) {
             intl4 = tmp5(1113).intl;
             intl5 = tmp5(1113).intl;
             obj9 = { IconComponent: require("StageIcon").StageIcon, variant: "translucent" };
-            Icon2 = tmp5(8253).RowButton.Icon;
+            Icon2 = tmp5(8254).RowButton.Icon;
             tmp27 = obj8;
           }
         }
@@ -182,10 +182,10 @@ function useFloatingCTAProps(stateFromStores) {
   let tmp7Result10;
   let obj = react;
   let tmp = setShowFloatingCTA;
-  let tmp3 = setShowFloatingCTA(8921)(react.useContext(setShowFloatingCTA(11675)).showFloatingCTA);
+  let tmp3 = setShowFloatingCTA(8922)(react.useContext(setShowFloatingCTA(11683)).showFloatingCTA);
   _require = tmp3;
   setShowFloatingCTA = undefined;
-  setShowFloatingCTA = react.useContext(setShowFloatingCTA(11675)).setShowFloatingCTA;
+  setShowFloatingCTA = react.useContext(setShowFloatingCTA(11683)).setShowFloatingCTA;
   const items = [setShowFloatingCTA, tmp3];
   let memo = react.useMemo(() => {
     let tmp = null;
@@ -197,9 +197,9 @@ function useFloatingCTAProps(stateFromStores) {
   let imminentUpcomingGuildEvents;
   stateFromStores = undefined;
   let nextRecurrenceIdInEvent;
-  const tmp5 = setShowFloatingCTA(6049)();
+  const tmp5 = setShowFloatingCTA(6050)();
   let id1;
-  const tmp6 = setShowFloatingCTA(18852)(react.useContext(setShowFloatingCTA(11675)).channelId);
+  const tmp6 = setShowFloatingCTA(18871)(react.useContext(setShowFloatingCTA(11683)).channelId);
   const useImminentUpcomingGuildEvents = require("useGuildScheduledEvents").useImminentUpcomingGuildEvents;
   require("useGuildScheduledEvents");
   if (stateFromStores != null) {
@@ -226,7 +226,7 @@ function useFloatingCTAProps(stateFromStores) {
   const tmp7Result8 = require("ScheduleUtils");
   nextRecurrenceIdInEvent = tmp7Result8.getNextRecurrenceIdInEvent(stateFromStores);
   let guild_id;
-  const tmpResult = tmp(9272);
+  const tmpResult = tmp(9273);
   if (stateFromStores != null) {
     guild_id = stateFromStores.guild_id;
   }
@@ -258,7 +258,7 @@ function useFloatingCTAProps(stateFromStores) {
           const obj3 = { onPress: callback, icon: closure_11(Icon, obj4), label: name, subLabel: "" + text + " \u2022 " + intl.formatToPlainString(require("intl").t.NywdIj, obj5), trailing: closure_11(Pressable, obj6) };
           text = getGuildScheduledEventHeaderProps(obj2).text;
           obj4 = { IconComponent: require("CalendarIcon").CalendarIcon, variant: "translucent" };
-          Icon = tmp7(8253).RowButton.Icon;
+          Icon = tmp7(8254).RowButton.Icon;
           intl = tmp7(1113).intl;
           const _HermesInternal = HermesInternal;
           obj5 = { count: tmpResultResult };
@@ -270,10 +270,10 @@ function useFloatingCTAProps(stateFromStores) {
     }
   }
   _require = stateFromStores;
-  const context = obj.useContext(tmp(11675));
+  const context = obj.useContext(tmp(11683));
   ({ channelId, isDockEnabled } = context);
   const items4 = [ChannelRTCStore];
-  const tmp29 = tmp(18852)(channelId);
+  const tmp29 = tmp(18871)(channelId);
   const tmp7Result11 = require("useStateFromStores");
   const stateFromStores1 = tmp7Result11.useStateFromStores(items4, () => {
     let id;
@@ -296,7 +296,7 @@ function useFloatingCTAProps(stateFromStores) {
             intl3 = tmp7(1113).intl;
             intl4 = tmp7(1113).intl;
             obj8 = { IconComponent: require("GroupPlusIcon").GroupPlusIcon, variant: "translucent" };
-            Icon2 = tmp7(8253).RowButton.Icon;
+            Icon2 = tmp7(8254).RowButton.Icon;
             tmp33 = obj7;
           }
         }

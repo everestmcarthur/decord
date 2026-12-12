@@ -1,17 +1,17 @@
-// Module ID: 16428
-// Function ID: 16429
+// Module ID: 16446
+// Function ID: 16447
 // Name: providers
-// Dependencies: [5, 7475, 5919, 1071, 2150, 1082, 7689, 7790, 14344, 14347, 7477, 16407, 572, 1108, 7914, 2]
+// Dependencies: [5, 7476, 5920, 1071, 2150, 1082, 7690, 7791, 14355, 14358, 7478, 16425, 572, 1108, 7915, 2]
 
-// Module 16428 (providers)
+// Module 16446 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7689 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14344 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
-import Constants_mod from "Constants" /* 5919 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2150 */;
 import Constants_mod4 from "Constants" /* 1082 */;
@@ -47,7 +47,7 @@ let value = function _refreshProviderAccessToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -269,7 +269,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {

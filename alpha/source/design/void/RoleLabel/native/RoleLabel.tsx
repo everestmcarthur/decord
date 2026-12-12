@@ -1,13 +1,13 @@
-// Module ID: 11082
-// Function ID: 11083
+// Module ID: 11092
+// Function ID: 11093
 // Name: RoleLabel
-// Dependencies: [19, 17, 5245, 21, 5244, 504, 8471, 1188, 5761, 2]
+// Dependencies: [19, 17, 5245, 21, 5244, 504, 8472, 1188, 5762, 2]
 // Exports: RoleLabel
 
-// Module 11082 (RoleLabel)
+// Module 11092 (RoleLabel)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8471 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8472 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
@@ -53,7 +53,7 @@ export function RoleLabel(name) {
   items1 = [tmp12, ];
   const obj7 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", style: {}, maxFontSizeMultiplier: 2, gradientColors: tmp16, children: name };
   tmp16 = undefined;
-  const Text = tmp2(5761).Text;
+  const Text = tmp2(5762).Text;
   const tmp15 = React3;
   if (isRoleStyleAndRoleColorsEligibleForERC) {
     tmp16 = processColorStringsArray;

@@ -1,39 +1,39 @@
-// Module ID: 10312
-// Function ID: 10313
+// Module ID: 10313
+// Function ID: 10314
 // Name: PremiumSubscriptionDetails
-// Dependencies: [32, 5, 19, 17, 1389, 6039, 1391, 1071, 21, 575, 5244, 2180, 10293, 10155, 10313, 10314, 10315, 10316, 10317, 10318, 10319, 10320, 10321, 10322, 8632, 10323, 10324, 10291, 10261, 10325, 10326, 10147, 8619, 10343, 10259, 1271, 5992, 1506, 504, 38, 10344, 7666, 6029, 10156, 1188, 5775, 1113, 5761, 8102, 10347, 7693, 10348, 10350, 2]
+// Dependencies: [32, 5, 19, 17, 1389, 6040, 1391, 1071, 21, 575, 5244, 2180, 10294, 10156, 10314, 10315, 10316, 10317, 10318, 10319, 10320, 10321, 10322, 10323, 8633, 10324, 10325, 10292, 10262, 10326, 10327, 10148, 8620, 10344, 10260, 1271, 5993, 1506, 504, 38, 10345, 7667, 6030, 10157, 1188, 5776, 1113, 5762, 8103, 10348, 7694, 10349, 10351, 2]
 // Exports: default, onCancelClick
 
-// Module 10312 (PremiumSubscriptionDetails)
+// Module 10313 (PremiumSubscriptionDetails)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8632 */;
-import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10147 */;
-import PremiumImages from "PremiumImages" /* 10155 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10291 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10293 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10313 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10314 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 10315 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 10316 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 10317 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 10318 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 10319 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 10320 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 10321 */;
-import AssetRegistryDefault12 from "AssetRegistry" /* 10322 */;
-import AssetRegistryDefault13 from "AssetRegistry" /* 10323 */;
-import AssetRegistryDefault14 from "AssetRegistry" /* 10324 */;
-import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10347 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8633 */;
+import PremiumBundledPlansUtils from "PremiumBundledPlansUtils" /* 10148 */;
+import PremiumImages from "PremiumImages" /* 10156 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10294 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10314 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10315 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 10316 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 10317 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 10318 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 10319 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 10320 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 10321 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 10322 */;
+import AssetRegistryDefault12 from "AssetRegistry" /* 10323 */;
+import AssetRegistryDefault13 from "AssetRegistry" /* 10324 */;
+import AssetRegistryDefault14 from "AssetRegistry" /* 10325 */;
+import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10348 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import IAPStore from "IAPStore" /* 6039 */;
+import IAPStore from "IAPStore" /* 6040 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -63,8 +63,8 @@ let tmp4;
 let tmp6;
 let unpackModuleId;
 const _modDef38 = tmp6(38);
-const openPremiumPlanWhatYouLoseActionSheetDefault = tmp4(10325);
-const PremiumPlanWhatYouLoseActionSheet = tmp3(10326);
+const openPremiumPlanWhatYouLoseActionSheetDefault = tmp4(10326);
+const PremiumPlanWhatYouLoseActionSheet = tmp3(10327);
 function handleCancelSubscription() {
   return obj(...arguments);
 }
@@ -83,7 +83,7 @@ let obj = function _handleCancelSubscription() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -130,7 +130,7 @@ let obj = function _handleCancelSubscription() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp8) {
           c3 = 3;
           throw tmp8;
@@ -223,7 +223,7 @@ obj = function _onResubscribeClick() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -288,7 +288,7 @@ obj = function _onResubscribeClick() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp19) {
           c3 = 3;
           throw tmp19;
@@ -370,7 +370,7 @@ class PremiumSubscriptionHeader {
     const planIdFromInvoice = obj4.getPlanIdFromInvoice(subscription, renewalInvoicePreview);
     [tmp9, c2] = analyticsLocations(react.useState(false), 2);
     const tmp8 = analyticsLocations(react.useState(false), 2);
-    const obj5 = subscription(10344);
+    const obj5 = subscription(10345);
     const appleSubscriptionOwnership = obj5.useAppleSubscriptionOwnership(subscription);
     const isMismatchResult = appleSubscriptionOwnership.isMismatch();
     obj7 = subscription(2180);
@@ -397,7 +397,7 @@ class PremiumSubscriptionHeader {
       const getPlanDescription = PremiumUtilsDefault.getPlanDescription;
       PremiumUtilsDefault;
       if (null != stateFromStores1) {
-        const tmp2Result5 = tmp2(6029);
+        const tmp2Result5 = tmp2(6030);
         formatRateResult = tmp2Result5.formatRate(stateFromStores1.priceString, tmp38.interval, tmp38.intervalCount);
       }
       premiumGuildHeaderDescription = getPlanDescription(obj8);
@@ -415,13 +415,13 @@ class PremiumSubscriptionHeader {
     items3 = [, , , ];
     const obj11 = { image: obj8[premiumBranding][ACTIVE], style: tmp.headerBackground };
     const tmp24 = !isMismatchResult && !tmp20 && subscription.isOnPlatformMatchingExternalPaymentGateway && null == subscription.renewalMutations && subscription.status !== constants5.BILLING_RETRY;
-    items3[0] = closure_16(tmp2(10156).PremiumImage, obj11);
+    items3[0] = closure_16(tmp2(10157).PremiumImage, obj11);
     const obj13 = { image: obj14[premiumBranding][ACTIVE], style: items4 };
     items4 = [closure_22[premiumBranding][ACTIVE], tmp.wumpusImg];
     const obj12 = { style: tmp.logoContainer, children: items5 };
-    items5 = [closure_16(tmp2(10156).PremiumImage, obj13), ];
+    items5 = [closure_16(tmp2(10157).PremiumImage, obj13), ];
     obj14 = { image: obj20[premiumBranding][ACTIVE], style: closure_24[premiumBranding] };
-    items5[1] = closure_16(tmp2(10156).PremiumImage, obj14);
+    items5[1] = closure_16(tmp2(10157).PremiumImage, obj14);
     items3[1] = closure_17(closure_7, obj12);
     const obj15 = { style: closure_25[ACTIVE], children: premiumGuildHeaderDescription };
     items3[2] = closure_16(tmp2(1188).LegacyText, obj15);
@@ -447,7 +447,7 @@ class PremiumSubscriptionHeader {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   let c3;
@@ -487,7 +487,7 @@ class PremiumSubscriptionHeader {
                       c3 = 0;
                       closure_128_2(false);
                       c4 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "JSON", done: "JSON" };
                     }
                   } catch (tmp20) {
                     closure_2 = tmp20;
@@ -506,7 +506,7 @@ class PremiumSubscriptionHeader {
           disabled: tmp9,
           loading: tmp9
         };
-        Button = tmp2(5775).Button;
+        Button = tmp2(5776).Button;
         intl = tmp2(1113).intl;
         tmp27Result = tmp27(tmp26, obj17);
       }
@@ -523,7 +523,7 @@ class PremiumSubscriptionHeader {
         text: stringResult,
         size: "sm"
       };
-      Button2 = tmp2(5775).Button;
+      Button2 = tmp2(5776).Button;
       if (subscription.status === constants5.ACCOUNT_HOLD) {
         const intl3 = tmp2(1113).intl;
         stringResult = intl3.string(tmp2(1113).t.SgX7Ra);
@@ -541,7 +541,7 @@ class PremiumSubscriptionHeader {
       if (null != onClickManagePremiumGuild) {
         const obj21 = { style: tmp.buttonWrapper, children: closure_16(Button3, obj22) };
         obj22 = { onPress: onClickManagePremiumGuild, variant: "primary-overlay", text: intl4.string(tmp2(1113).t.gIVkjm), size: "sm" };
-        Button3 = tmp2(5775).Button;
+        Button3 = tmp2(5776).Button;
         intl4 = tmp2(1113).intl;
         tmp27Result5 = tmp27(tmp26, obj21);
       }
@@ -579,7 +579,7 @@ class PremiumSubscriptionHeader {
         color: "text-overlay-light",
         children: intl5.string(tmp2(1113).t["ETE/oC"])
       };
-      const Text = tmp2(5761).Text;
+      const Text = tmp2(5762).Text;
       intl5 = tmp2(1113).intl;
       tmp27Result6 = tmp27(Text, obj23);
     }
@@ -590,10 +590,10 @@ class PremiumSubscriptionHeader {
     if (isMismatchResult) {
       const obj24 = { accessibilityRole: "alert", style: tmp.appleAccountMismatchNotice, children: items8 };
       const obj25 = { size: "sm", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-      const WarningIcon = tmp2(8102).WarningIcon;
+      const WarningIcon = tmp2(8103).WarningIcon;
       items8 = [closure_16(WarningIcon, obj25), ];
       const obj26 = { variant: "body-sm/medium", color: "text-strong", style: tmp.appleAccountMismatchNoticeText, children: intl6.string(tmp2(1113).t.meauFg) };
-      const Text2 = tmp2(5761).Text;
+      const Text2 = tmp2(5762).Text;
       intl6 = tmp2(1113).intl;
       items8[1] = closure_16(Text2, obj26);
       tmp25Result = tmp25(tmp26, obj24);
@@ -736,7 +736,7 @@ export default function PremiumSubscriptionDetails(subscription) {
   if (null != first) {
     const obj3 = { style, children: items };
     const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(intl7.t.ITurwY) };
-    const Text = tmp4(5761).Text;
+    const Text = tmp4(5762).Text;
     intl = tmp4(1113).intl;
     items = [authStore3(Text, obj4), , , , ];
     let tmp9Result = null != subscription.renewalMutations;
@@ -747,19 +747,19 @@ export default function PremiumSubscriptionDetails(subscription) {
     }
     if (tmp9Result) {
       const obj5 = { subscription, renewalMutations: subscription.renewalMutations };
-      tmp9Result = tmp9(tmp2(10348), obj5);
+      tmp9Result = tmp9(tmp2(10349), obj5);
     }
     items[1] = tmp9Result;
     let tmp9Result2 = subscription.status === constants5.ACCOUNT_HOLD;
     if (tmp9Result2) {
       const obj6 = { subscription };
-      tmp9Result2 = tmp9(tmp2(10350), obj6);
+      tmp9Result2 = tmp9(tmp2(10351), obj6);
     }
     items[2] = tmp9Result2;
     obj7 = { subscription, renewalInvoicePreview: first, onClickManagePremiumGuild };
     items[3] = authStore3(PremiumSubscriptionHeader, obj7);
     obj8 = { style: tmp.desktopSubtext, variant: "body-sm/medium", children: intl2.string(intl7.t["MTG+3O"]) };
-    const Text2 = tmp4(5761).Text;
+    const Text2 = tmp4(5762).Text;
     intl2 = tmp4(1113).intl;
     items[4] = authStore3(Text2, obj8);
     tmp7Result = tmp7(tmp8, obj3);
@@ -779,7 +779,7 @@ export function onCancelClick(subscription, analyticsLocations) {
   } else {
     const obj3 = {
       subscription,
-      mode: tmp(10326).WhatYouLoseMode.CANCEL,
+      mode: tmp(10327).WhatYouLoseMode.CANCEL,
       onContinue(arg0) {
           return closure_2_26(closure_0, closure_1, arg0);
         }

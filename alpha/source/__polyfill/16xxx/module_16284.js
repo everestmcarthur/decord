@@ -1,26 +1,18 @@
 // Module ID: 16284
 // Function ID: 16285
-// Dependencies: [16273, 16248]
+// Dependencies: [16285]
 
 // Module 16284
-import _mod16248 from "module_16248" /* 16248 */;
-import module_16273 from "module_16273" /* 16273 */;
+import prop_mod from "module_16285" /* 16285 */;
 
-let _moduleResult = module_16273(_mod16248.document);
-if (_moduleResult) {
-  const _module1 = module_16273;
-  _moduleResult = _module1(_mod16248.document.createElement);
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
 }
-let c2 = _moduleResult;
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
+}
 
-export default (arg0) => {
-  let element;
-  const tmp = c2;
-  if (tmp) {
-    const _document = _mod16248.document;
-    element = _document.createElement(arg0);
-  } else {
-    element = {};
-  }
-  return element;
-};
+export default prop;

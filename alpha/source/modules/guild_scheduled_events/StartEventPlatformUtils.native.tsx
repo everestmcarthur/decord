@@ -1,15 +1,15 @@
-// Module ID: 14673
-// Function ID: 14674
+// Module ID: 14684
+// Function ID: 14685
 // Name: StartEventPlatformUtils
-// Dependencies: [5, 5093, 5449, 5276, 5099, 1071, 38, 8002, 8008, 6073, 1099, 2]
+// Dependencies: [5, 5093, 5449, 5276, 5099, 1071, 38, 8003, 8009, 6074, 1099, 2]
 // Exports: navigateToEvent, postStartActions
 
-// Module 14673 (StartEventPlatformUtils)
+// Module 14684 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8002 */;
+import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8003 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
@@ -39,7 +39,7 @@ let obj = function _navigateToEvent() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ let obj = function _navigateToEvent() {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } else if (1 === c4) {

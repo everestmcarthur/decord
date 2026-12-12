@@ -1,10 +1,10 @@
-// Module ID: 8896
-// Function ID: 8897
+// Module ID: 8897
+// Function ID: 8898
 // Name: VideoBackgroundProfileFetchExperiment
 // Dependencies: [1453, 2]
 // Exports: useIsVideoBackgroundProfileFetchEnabled
 
-// Module 8896 (VideoBackgroundProfileFetchExperiment)
+// Module 8897 (VideoBackgroundProfileFetchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

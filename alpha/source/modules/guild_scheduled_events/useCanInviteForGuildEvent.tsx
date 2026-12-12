@@ -1,15 +1,15 @@
-// Module ID: 9264
-// Function ID: 9265
+// Module ID: 9265
+// Function ID: 9266
 // Name: useCanInviteForGuildEvent
-// Dependencies: [5098, 5093, 5174, 5115, 5176, 5871, 5099, 1071, 5181, 9265, 504, 2]
+// Dependencies: [5098, 5093, 5174, 5115, 5176, 5872, 5099, 1071, 5181, 9266, 504, 2]
 // Exports: default
 
-// Module 9264 (useCanInviteForGuildEvent)
+// Module 9265 (useCanInviteForGuildEvent)
 import Constants from "Constants" /* 1071 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5871 */;
-import canViewInviteModal from "canViewInviteModal" /* 9265 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import canViewInviteModal from "canViewInviteModal" /* 9266 */;
 import StageInstanceStore from "StageInstanceStore" /* 5098 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;

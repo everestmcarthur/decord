@@ -1,12 +1,12 @@
-// Module ID: 17649
-// Function ID: 17650
+// Module ID: 17668
+// Function ID: 17669
 // Name: AndroidNotificationSettingsStore
-// Dependencies: [5, 1260, 1381, 13405, 1265, 5159, 2]
+// Dependencies: [5, 1260, 1381, 13415, 1265, 5159, 2]
 // Exports: initializeAndroidNotificationSettingsStore, setAndroidMessageNotificationsEnabled, setAndroidNotificationLightsEnabled, setAndroidNotificationSoundsEnabled, setAndroidNotificationVibrationsEnabled, useAndroidMessageNotificationsEnabled, useAndroidNotificationLightsEnabled, useAndroidNotificationSoundsEnabled, useAndroidNotificationVibrationsEnabled
 
-// Module 17649 (AndroidNotificationSettingsStore)
+// Module 17668 (AndroidNotificationSettingsStore)
 import _slicedToArray from "_slicedToArray" /* 5159 */;
-import PushNotificationDefault from "PushNotification" /* 13405 */;
+import PushNotificationDefault from "PushNotification" /* 13415 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
@@ -32,7 +32,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -132,7 +132,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
           c2 = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp24) {
         if (0 === c2) {
           c4 = 3;
@@ -145,7 +145,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
   });
   return obj(...arguments);
 };
-let closure_4 = module_1260.createWithEqualityFn(() => ({ isLightsEnabled: "Text", isVibrationsEnabled: "LengthDelimited", isSoundsEnabled: "fill", isNotifyEveryTime: "AnalyticEvents" }));
+let closure_4 = module_1260.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "Symbol", isSoundsEnabled: "color", isNotifyEveryTime: "__packager_asset" }));
 let result = size.fileFinishedImporting("modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx");
 
 export function initializeAndroidNotificationSettingsStore() {

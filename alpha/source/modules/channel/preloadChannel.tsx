@@ -1,10 +1,10 @@
-// Module ID: 5803
-// Function ID: 5804
+// Module ID: 5804
+// Function ID: 5805
 // Name: preloadChannel
 // Dependencies: [1071, 572, 2]
 // Exports: default
 
-// Module 5803 (preloadChannel)
+// Module 5804 (preloadChannel)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

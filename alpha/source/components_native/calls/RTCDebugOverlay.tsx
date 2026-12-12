@@ -1,26 +1,26 @@
-// Module ID: 14537
-// Function ID: 14538
+// Module ID: 14548
+// Function ID: 14549
 // Name: RTCDebugOverlay
-// Dependencies: [19, 17, 5093, 5115, 5449, 5470, 5817, 1389, 5451, 21, 5244, 5241, 575, 1188, 504, 5857, 14538, 5471, 7624, 5775, 1113, 2]
+// Dependencies: [19, 17, 5093, 5115, 5449, 5470, 5818, 1389, 5451, 21, 5244, 5241, 575, 1188, 504, 5858, 14549, 5471, 7625, 5776, 1113, 2]
 // Exports: default
 
-// Module 14537 (RTCDebugOverlay)
+// Module 14548 (RTCDebugOverlay)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import Constants from "Constants" /* 5451 */;
 import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5471 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7624 */;
-import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14538 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import RTCConnectionUtilsDefault from "RTCConnectionUtils" /* 14549 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import RTCDebugStore from "RTCDebugStore" /* 5470 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5817 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -127,7 +127,7 @@ function RTCDebugGeneral() {
   const stateFromStores1 = obj3.useStateFromStores(items3, () => ChannelStore.getChannel(channelId), items4);
   const obj4 = { id: guildId, name };
   name = null;
-  const tmp4 = channelId(5857)(stateFromStores1);
+  const tmp4 = channelId(5858)(stateFromStores1);
   const tmp6 = Section;
   const tmp7 = ObjectKV;
   if (null != stateFromStores) {

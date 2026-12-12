@@ -1,25 +1,25 @@
-// Module ID: 12924
-// Function ID: 12925
+// Module ID: 12934
+// Function ID: 12935
 // Name: CheckpointHeader
-// Dependencies: [17, 12627, 6172, 21, 5244, 575, 5672, 5808, 6202, 6203, 1634, 504, 12925, 6825, 12864, 12655, 12635, 1113, 6940, 2]
+// Dependencies: [17, 12637, 6173, 21, 5244, 575, 5673, 5809, 6203, 6204, 1634, 504, 12935, 6826, 12874, 12665, 12645, 1113, 6941, 2]
 // Exports: default
 
-// Module 12924 (CheckpointHeader)
+// Module 12934 (CheckpointHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import HapticUtils from "HapticUtils" /* 5672 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
-import _modDef6202 from "module_6202" /* 6202 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import _modDef6203 from "module_6203" /* 6203 */;
-import XSmallIcon from "XSmallIcon" /* 6940 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12635 */;
-import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12655 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12864 */;
-import CheckpointStore from "CheckpointStore" /* 12627 */;
-import CheckpointConstants from "CheckpointConstants" /* 6172 */;
+import _modDef6204 from "module_6204" /* 6204 */;
+import XSmallIcon from "XSmallIcon" /* 6941 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12645 */;
+import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12665 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12874 */;
+import CheckpointStore from "CheckpointStore" /* 12637 */;
+import CheckpointConstants from "CheckpointConstants" /* 6173 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -62,11 +62,11 @@ export default function CheckpointHeader(logoAnimatedUri) {
   let t;
   logoAnimatedUri = logoAnimatedUri.logoAnimatedUri;
   if (logoAnimatedUri === undefined) {
-    logoAnimatedUri = _modDef6202;
+    logoAnimatedUri = _modDef6203;
   }
   let logoStaticUri = logoAnimatedUri.logoStaticUri;
   if (logoStaticUri === undefined) {
-    logoStaticUri = _modDef6203;
+    logoStaticUri = _modDef6204;
   }
   let color = logoAnimatedUri.color;
   if (color === undefined) {
@@ -78,9 +78,9 @@ export default function CheckpointHeader(logoAnimatedUri) {
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => isMuted.isMuted);
   if (stateFromStores) {
-    VoiceNormalIcon = tmp8(12925).VoiceXIcon;
+    VoiceNormalIcon = tmp8(12935).VoiceXIcon;
   } else {
-    VoiceNormalIcon = tmp8(6825).VoiceNormalIcon;
+    VoiceNormalIcon = tmp8(6826).VoiceNormalIcon;
   }
   const obj2 = { style: items1, children: items2 };
   items1 = [tmp5.nav, { marginTop: rect.top, marginLeft: rect.left, marginRight: rect.right }];

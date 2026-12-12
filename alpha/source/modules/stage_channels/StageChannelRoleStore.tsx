@@ -1,15 +1,15 @@
-// Module ID: 6081
-// Function ID: 6082
+// Module ID: 6082
+// Function ID: 6083
 // Name: StageChannelRoleStore
-// Dependencies: [5093, 5156, 5150, 5115, 1389, 5445, 5850, 5181, 5101, 12, 504, 6082, 572, 2]
+// Dependencies: [5093, 5156, 5150, 5115, 1389, 5445, 5851, 5181, 5101, 12, 504, 6083, 572, 2]
 
-// Module 6081 (StageChannelRoleStore)
+// Module 6082 (StageChannelRoleStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5850 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6082 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5851 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6083 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;

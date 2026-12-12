@@ -1,14 +1,9 @@
 // Module ID: 16313
 // Function ID: 16314
-// Dependencies: [16292, 16291]
+// Dependencies: [16314]
 
 // Module 16313
-import _mod16291 from "module_16291" /* 16291 */;
-import _mod16292 from "module_16292" /* 16292 */;
+import _mod16314 from "module_16314" /* 16314 */;
 
-let tmp = Object.keys || (function keys(arg0) {
-  const tmp = _mod16292;
-  return tmp(arg0, _mod16291);
-});
 
-export default tmp;
+export default (arg0) => _mod16314(arg0.length);

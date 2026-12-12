@@ -1,10 +1,10 @@
-// Module ID: 19102
-// Function ID: 19103
+// Module ID: 19123
+// Function ID: 19124
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5423, 504, 19103, 19079, 7885, 13906, 13905, 5424, 7736, 19105, 7816, 7850, 10845, 1113, 4381, 19084, 7813, 10858, 19106, 2]
+// Dependencies: [5, 32, 19, 5423, 504, 19124, 19100, 7886, 13917, 13916, 5424, 7737, 19126, 7817, 7851, 10846, 1113, 4381, 19105, 7814, 10859, 19127, 2]
 // Exports: default
 
-// Module 19102 (useConjureProjectSettingsDraft)
+// Module 19123 (useConjureProjectSettingsDraft)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -347,7 +347,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -492,7 +492,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -596,7 +596,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let tmp97;
@@ -637,7 +637,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {

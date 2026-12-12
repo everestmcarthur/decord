@@ -1,14 +1,14 @@
-// Module ID: 10254
-// Function ID: 10255
+// Module ID: 10255
+// Function ID: 10256
 // Name: useStoreConnectionErrorAlert
-// Dependencies: [19, 6039, 504, 5668, 1113, 2]
+// Dependencies: [19, 6040, 504, 5669, 1113, 2]
 // Exports: default
 
-// Module 10254 (useStoreConnectionErrorAlert)
+// Module 10255 (useStoreConnectionErrorAlert)
 import intl3 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5668 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 6039 */;
+import IAPStore from "IAPStore" /* 6040 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/useStoreConnectionErrorAlert.tsx");

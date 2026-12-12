@@ -1,18 +1,18 @@
-// Module ID: 19078
-// Function ID: 19079
+// Module ID: 19099
+// Function ID: 19100
 // Name: useConjurePublishReview
-// Dependencies: [5, 32, 19, 5150, 5115, 5176, 1389, 5423, 19070, 7826, 1071, 19079, 19081, 19082, 19083, 504, 19084, 7816, 7850, 19072, 19085, 19073, 9204, 7813, 2]
+// Dependencies: [5, 32, 19, 5150, 5115, 5176, 1389, 5423, 19091, 7827, 1071, 19100, 19102, 19103, 19104, 504, 19105, 7817, 7851, 19093, 19106, 19094, 9205, 7814, 2]
 // Exports: conjurePublishReviewRequest, default
 
-// Module 19078 (useConjurePublishReview)
+// Module 19099 (useConjurePublishReview)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7816 */;
-import conjureAppInServer from "conjureAppInServer" /* 7850 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9204 */;
-import conjurePublishReview from "conjurePublishReview" /* 19072 */;
-import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19079 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19082 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19083 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
+import conjureAppInServer from "conjureAppInServer" /* 7851 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9205 */;
+import conjurePublishReview from "conjurePublishReview" /* 19093 */;
+import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 19100 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19103 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19104 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -20,8 +20,8 @@ import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore_mod from "UserStore" /* 1389 */;
-import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19070 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7826 */;
+import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 19091 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let _require, c5, closure_2, constants, constants2, dependencyMap, importDefault
 let closure_14;
 let closure_15;
 let tmp;
-const useConjureViewPlacementDefault = tmp(19085);
+const useConjureViewPlacementDefault = tmp(19106);
 let UserStore = UserStore_mod;
 const isProjectOwner = ConjureProjectStore2.isProjectOwner;
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
@@ -196,7 +196,7 @@ export default function useConjurePublishReview(id, arg1) {
   const trimmed = str.trim();
   let result = null;
   if (tmp16) {
-    const tmp4Result = tmp4(19084);
+    const tmp4Result = tmp4(19105);
     result = tmp4Result.conjureProjectNameError(trimmed);
   }
   UserStore = result;
@@ -205,7 +205,7 @@ export default function useConjurePublishReview(id, arg1) {
   const items3 = [id.id];
   const tmp4Result10 = tmp4(504);
   const stateFromStores1 = tmp4Result10.useStateFromStores(items2, () => ConjureProjectStore.getIntegrationStatus(user.id), items3);
-  const tmp4Result11 = tmp4(7816);
+  const tmp4Result11 = tmp4(7817);
   result1 = tmp4Result11.conjurePendingBotPermissions(stateFromStores1);
   const items4 = [closure_7, closure_6, trimmed];
   const items5 = [tmp19, arg1, result1, id];
@@ -242,7 +242,7 @@ export default function useConjurePublishReview(id, arg1) {
     }
     return items;
   }, items6);
-  const tmp4Result13 = tmp4(19072);
+  const tmp4Result13 = tmp4(19093);
   result2 = tmp4Result13.conjurePublishReviewReason(id, stateFromStores, stateFromStores2);
   const items7 = [stateFromStores2];
   const items8 = [id.id];
@@ -272,9 +272,9 @@ export default function useConjurePublishReview(id, arg1) {
   if (null == tmp28) {
     length = memo1.filter((creates) => creates.creates).length;
   } else {
-    const conjureViewPlacementCreatedChannels = tmp4(19073).conjureViewPlacementCreatedChannels;
+    const conjureViewPlacementCreatedChannels = tmp4(19094).conjureViewPlacementCreatedChannels;
     const draft = tmp28.draft;
-    tmp4(19073);
+    tmp4(19094);
     if (appChannels == null) {
       appChannels = [];
     }

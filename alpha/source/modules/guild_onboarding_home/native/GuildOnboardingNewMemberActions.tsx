@@ -1,25 +1,25 @@
-// Module ID: 19025
-// Function ID: 19026
+// Module ID: 19044
+// Function ID: 19045
 // Name: GuildOnboardingNewMemberActions
-// Dependencies: [19, 17, 6117, 5093, 5156, 5115, 5176, 7764, 8297, 1071, 1392, 5162, 21, 5244, 575, 5305, 504, 5857, 1416, 13258, 1113, 5957, 5190, 5761, 1188, 12330, 6865, 13262, 19026, 1407, 19027, 2]
+// Dependencies: [19, 17, 6118, 5093, 5156, 5115, 5176, 7765, 8298, 1071, 1392, 5162, 21, 5244, 575, 5305, 504, 5858, 1416, 13268, 1113, 5958, 5190, 5762, 1188, 12340, 6866, 13272, 19045, 1407, 19046, 2]
 // Exports: default
 
-// Module 19025 (GuildOnboardingNewMemberActions)
+// Module 19044 (GuildOnboardingNewMemberActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13258 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13268 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6117 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7764 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8297 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8298 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

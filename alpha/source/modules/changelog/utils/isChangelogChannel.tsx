@@ -1,10 +1,10 @@
-// Module ID: 7983
-// Function ID: 7984
+// Module ID: 7984
+// Function ID: 7985
 // Name: isChangelogChannel
 // Dependencies: [5093, 5146, 2]
 // Exports: default
 
-// Module 7983 (isChangelogChannel)
+// Module 7984 (isChangelogChannel)
 import ChangelogConstants from "ChangelogConstants" /* 5146 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;

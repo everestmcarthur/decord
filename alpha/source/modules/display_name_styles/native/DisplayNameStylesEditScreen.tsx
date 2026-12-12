@@ -1,10 +1,10 @@
-// Module ID: 17497
-// Function ID: 17498
+// Module ID: 17516
+// Function ID: 17517
 // Name: DisplayNameStylesEditScreen
-// Dependencies: [32, 19, 17, 5245, 1389, 1398, 1071, 1630, 21, 1400, 5244, 575, 1507, 5768, 1266, 17498, 504, 16691, 8721, 6546, 6049, 1399, 1397, 10472, 10473, 558, 5952, 1113, 17499, 17500, 16680, 1258, 5672, 8722, 8719, 5670, 17501, 2125, 17505, 17506, 17516, 17518, 16597, 5304, 6548, 17519, 3375, 5761, 1188, 7719, 1089, 16683, 5775, 8764, 11755, 1634, 1659, 5772, 2]
+// Dependencies: [32, 19, 17, 5245, 1389, 1398, 1071, 1630, 21, 1400, 5244, 575, 1507, 5769, 1266, 17517, 504, 16710, 8722, 6547, 6050, 1399, 1397, 10473, 10474, 558, 5953, 1113, 17518, 17519, 16699, 1258, 5673, 8723, 8720, 5671, 17520, 2125, 17524, 17525, 17535, 17537, 16616, 5304, 6549, 17538, 3375, 5762, 1188, 7720, 1089, 16702, 5776, 8765, 11763, 1634, 1659, 5773, 2]
 // Exports: default
 
-// Module 17497 (DisplayNameStylesEditScreen)
+// Module 17516 (DisplayNameStylesEditScreen)
 import shallowEqual from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,10 +15,10 @@ import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import HapticUtils from "HapticUtils" /* 5672 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8719 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8722 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8720 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8723 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -89,7 +89,7 @@ function ApplyButton(onPress) {
   onPress(1659);
   items3[2] = nativeDefault;
   items3[3] = stateFromStores;
-  items3[4] = onPress(5772).withSpring;
+  items3[4] = onPress(5773).withSpring;
   items3[5] = closure_12;
   c0 = undefined;
   let c1;
@@ -146,7 +146,7 @@ function ApplyButton(onPress) {
   obj4 = { style: { marginBottom: bottom }, animatedProps, children: closure_13(Button, obj5) };
   View2 = tmp4(1659).View;
   obj5 = { variant: "primary", onPress: callback, size: "lg", text: intl.string(onPress(1113).t["1Qm822"]), loading };
-  Button = tmp(5775).Button;
+  Button = tmp(5776).Button;
   intl = tmp(1113).intl;
   return closure_13(View, obj3);
 }
@@ -466,7 +466,7 @@ export default function DisplayNameStylesEditScreen() {
     }
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { selectedFontId, onSelectFont, displayName: displayNameStylesPendingName, isTryItOut };
-    obj.openLazy(asyncRequire(17501, dependencyMap.paths), "DisplayNameStylesFontPickerSheet", obj2);
+    obj.openLazy(asyncRequire(17520, dependencyMap.paths), "DisplayNameStylesFontPickerSheet", obj2);
   }, items6);
   const useCallback = displayNameStylesPendingName.useCallback;
   if (stateFromStores != null) {
@@ -484,7 +484,7 @@ export default function DisplayNameStylesEditScreen() {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     let id;
     ActionSheetActionCreatorsDefault;
-    const tmp5 = asyncRequire(17505, dependencyMap.paths);
+    const tmp5 = asyncRequire(17524, dependencyMap.paths);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }
@@ -500,7 +500,7 @@ export default function DisplayNameStylesEditScreen() {
           }
       };
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(17506, dependencyMap.paths), "DisplayNameStylesGummyColorPickerSheet", obj2);
+      obj3.openLazy(asyncRequire(17525, dependencyMap.paths), "DisplayNameStylesGummyColorPickerSheet", obj2);
     } else {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
@@ -513,10 +513,10 @@ export default function DisplayNameStylesEditScreen() {
                 return callback(first1, arg0);
               }
         };
-        openLazy(tmp2Result(17516, dependencyMap.paths), "DisplayNameStylesGradientPickerSheet", obj4);
+        openLazy(tmp2Result(17535, dependencyMap.paths), "DisplayNameStylesGradientPickerSheet", obj4);
       } else {
         const obj = { selectedColor: first3, selectedEffectId: first1, onSelectColor };
-        openLazy(tmp2Result(17518, dependencyMap.paths), "DisplayNameStylesColorPickerSheet", obj);
+        openLazy(tmp2Result(17537, dependencyMap.paths), "DisplayNameStylesColorPickerSheet", obj);
       }
     }
   }, items8);

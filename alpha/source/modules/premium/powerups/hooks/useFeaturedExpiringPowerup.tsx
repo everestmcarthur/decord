@@ -1,14 +1,14 @@
-// Module ID: 13520
-// Function ID: 13521
+// Module ID: 13530
+// Function ID: 13531
 // Name: useFeaturedExpiringPowerup
-// Dependencies: [19, 8520, 8523, 504, 13521, 8362, 2]
+// Dependencies: [19, 8521, 8524, 504, 13531, 8363, 2]
 // Exports: default
 
-// Module 13520 (useFeaturedExpiringPowerup)
-import CollectiblesUtils from "CollectiblesUtils" /* 8362 */;
+// Module 13530 (useFeaturedExpiringPowerup)
+import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
 import react from "react" /* 19 */;
-import GameServerStore from "GameServerStore" /* 8520 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8523 */;
+import GameServerStore from "GameServerStore" /* 8521 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

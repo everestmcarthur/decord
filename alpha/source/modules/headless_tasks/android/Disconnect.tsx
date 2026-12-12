@@ -1,11 +1,11 @@
-// Module ID: 21110
-// Function ID: 21111
+// Module ID: 21132
+// Function ID: 21133
 // Name: Disconnect
-// Dependencies: [5093, 21111, 9304, 2]
+// Dependencies: [5093, 21133, 9305, 2]
 
-// Module 21110 (Disconnect)
-import CallsUtils from "CallsUtils" /* 9304 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21111 */;
+// Module 21132 (Disconnect)
+import CallsUtils from "CallsUtils" /* 9305 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21133 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
 

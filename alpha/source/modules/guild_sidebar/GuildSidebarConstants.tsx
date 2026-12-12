@@ -1,9 +1,9 @@
-// Module ID: 9801
-// Function ID: 9802
+// Module ID: 9802
+// Function ID: 9803
 // Name: GuildSidebarConstants
 // Dependencies: [2]
 
-// Module 9801 (GuildSidebarConstants)
+// Module 9802 (GuildSidebarConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_sidebar/GuildSidebarConstants.tsx");

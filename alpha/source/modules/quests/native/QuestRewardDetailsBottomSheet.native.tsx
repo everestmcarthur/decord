@@ -1,18 +1,18 @@
-// Module ID: 9733
-// Function ID: 9734
+// Module ID: 9734
+// Function ID: 9735
 // Name: QuestRewardDetailsBottomSheet
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 9731, 5670, 9734, 9855, 9706, 1113, 504, 7652, 5760, 14591, 5761, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 9732, 5671, 9735, 9856, 9707, 1113, 504, 7653, 5761, 14602, 5762, 2]
 // Exports: default
 
-// Module 9733 (QuestRewardDetailsBottomSheet)
+// Module 9734 (QuestRewardDetailsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9706 */;
-import QuestUtils from "QuestUtils" /* 9731 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9734 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9855 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9707 */;
+import QuestUtils from "QuestUtils" /* 9732 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9856 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -57,20 +57,20 @@ function QuestRewardDetailsBottomSheet(quest) {
   let obj = quest(504);
   const items2 = [UserStore];
   const stateFromStores = obj.useStateFromStores(items2, () => currentUser.getCurrentUser());
-  const obj2 = quest(9855);
+  const obj2 = quest(9856);
   const defaultRewardName = obj2.getDefaultRewardName(quest.config, stateFromStores);
-  const BottomSheet = quest(7652).BottomSheet;
+  const BottomSheet = quest(7653).BottomSheet;
   const obj3 = { direction: "vertical", spacing: memo(575).space.PX_16, style: tmp.wrapper, children: items5 };
-  const Stack = quest(5760).Stack;
+  const Stack = quest(5761).Stack;
   const obj4 = { align: "center", direction: "horizontal", spacing: memo(575).space.PX_16, children: items3 };
-  const Stack2 = quest(5760).Stack;
-  items3 = [closure_6(memo(14591), { quest, height: 56, width: 56, withAnimation: true }), ];
+  const Stack2 = quest(5761).Stack;
+  items3 = [closure_6(memo(14602), { quest, height: 56, width: 56, withAnimation: true }), ];
   const obj5 = { direction: "vertical", spacing: memo(575).space.PX_4, style: tmp.rewardDetailsCopy, children: items4 };
-  const Stack3 = quest(5760).Stack;
+  const Stack3 = quest(5761).Stack;
   const obj6 = { variant: "body-sm/medium", color: "text-subtle", children: intl.string(quest(1113).t["jyYgZ+"]) };
-  const Text = quest(5761).Text;
+  const Text = quest(5762).Text;
   intl = quest(1113).intl;
-  items4 = [closure_6(Text, obj6), closure_6(quest(5761).Text, { variant: "heading-lg/semibold", color: "text-strong", children: defaultRewardName })];
+  items4 = [closure_6(Text, obj6), closure_6(quest(5762).Text, { variant: "heading-lg/semibold", color: "text-strong", children: defaultRewardName })];
   items3[1] = closure_7(Stack3, obj5);
   items5 = [closure_7(Stack2, obj4), ];
   let tmp9Result = null != memo1;
@@ -80,7 +80,7 @@ function QuestRewardDetailsBottomSheet(quest) {
     const obj8 = { style: tmp.separator };
     items6 = [closure_6(View, obj8), ];
     const obj9 = { variant: "body-md/normal", color: "text-subtle", children: memo1 };
-    items6[1] = closure_6(tmp4(5761).Text, obj9);
+    items6[1] = closure_6(tmp4(5762).Text, obj9);
     tmp9Result = tmp9(closure_8, obj7);
   }
   items5[1] = tmp9Result;

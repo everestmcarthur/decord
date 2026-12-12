@@ -1,12 +1,12 @@
-// Module ID: 7329
-// Function ID: 7330
+// Module ID: 7330
+// Function ID: 7331
 // Name: NativeCeremonies
-// Dependencies: [5, 3, 5928, 5924, 1113, 1381, 7330, 7331, 1631, 2]
+// Dependencies: [5, 3, 5929, 5925, 1113, 1381, 7331, 7332, 1631, 2]
 
-// Module 7329 (NativeCeremonies)
+// Module 7330 (NativeCeremonies)
 import LoggerDefault from "Logger" /* 3 */;
 import intl2 from "intl" /* 1113 */;
-import react_nativeDefault from "react-native" /* 5928 */;
+import react_nativeDefault from "react-native" /* 5929 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let obj = function _promptForRegisterCredential() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -135,7 +135,7 @@ obj = {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -219,7 +219,7 @@ obj = {
   },
   registerAndroidCredentialManagerPasskey(setError) {
     let setRegistering;
-    const registerPasskey = setRegistering(5928).registerPasskey;
+    const registerPasskey = setRegistering(5929).registerPasskey;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -250,7 +250,7 @@ obj = {
   },
   registerAndroidDevicePasskey(setError) {
     let setRegistering;
-    const register = setRegistering(5928).register;
+    const register = setRegistering(5929).register;
     setError = undefined;
     setError = setError.setError;
     setRegistering = setError.setRegistering;
@@ -284,7 +284,7 @@ obj = {
     let setRegistering;
     obj = setError(1381);
     const isAndroidResult = obj.isAndroid();
-    const tmp2 = setRegistering(5928);
+    const tmp2 = setRegistering(5929);
     if (isAndroidResult) {
       const registerPasskey = tmp2.registerPasskey;
       setError = undefined;
@@ -347,7 +347,7 @@ obj = {
     let setRegistering;
     let register = fn;
     if (fn === undefined) {
-      register = setRegistering(5928).register;
+      register = setRegistering(5929).register;
     }
     setError = undefined;
     setError = setError.setError;

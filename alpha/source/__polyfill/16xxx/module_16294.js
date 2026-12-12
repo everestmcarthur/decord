@@ -1,55 +1,27 @@
 // Module ID: 16294
 // Function ID: 16295
-// Dependencies: [16253, 16295, 16299]
+// Dependencies: [16292, 16266]
 
 // Module 16294
-import _mod16253 from "module_16253" /* 16253 */;
-import _mod16295 from "module_16295" /* 16295 */;
+import _mod16266 from "module_16266" /* 16266 */;
+import _mod16292 from "module_16292" /* 16292 */;
 
-let tmp;
-const _mod16299 = tmp(16299);
-const f111808 = (arg0, arg1, arg2) => {
-  const tmp3 = _mod16253(arg0);
-  const tmp4 = _mod16295(tmp3);
-  if (0 === tmp4) {
-    return !c0 && -1;
-  } else {
-    let sum = _mod16299(arg2, tmp4);
-    const tmp16 = c0;
-    if (tmp16) {
-      if (arg1 != arg1) {
-        if (tmp4 > sum) {
-          while (tmp3[+sum] == tmp3[+sum]) {
-            sum = tmp7 + 1;
-          }
-          return true;
-        }
-      }
-      return !c0 && -1;
+
+export default function(arg0, arg1) {
+  let tmp3;
+  if (arguments.length < 2) {
+    const tmp7 = _mod16266[arg0];
+    let tmp8;
+    if (_mod16292(tmp7)) {
+      tmp8 = tmp7;
     }
-    let sum1 = sum;
-    if (tmp4 > sum) {
-      let num;
-      while (true) {
-        num = c0;
-        if (c0) {
-          if (tmp3[sum1] === arg1) {
-            break;
-          }
-        }
-        sum1 = sum1 + 1;
-      }
-      if (!num) {
-        num = sum1;
-      }
-      if (!num) {
-        num = 0;
-      }
-      return num;
+    tmp3 = tmp8;
+  } else {
+    tmp3 = _mod16266[arg0];
+    const tmp = require;
+    if (tmp3) {
+      tmp3 = tmp(16266)[arg0][arg1];
     }
   }
+  return tmp3;
 };
-let c0 = false;
-const obj = { includes: f111808, indexOf: f111808 };
-
-export default obj;

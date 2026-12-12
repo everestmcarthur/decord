@@ -1,10 +1,10 @@
-// Module ID: 19880
-// Function ID: 19881
+// Module ID: 19902
+// Function ID: 19903
 // Name: PlayableCoachmark
-// Dependencies: [32, 19, 17, 2124, 17211, 1071, 5090, 21, 5244, 575, 572, 9864, 6890, 1113, 4829, 19881, 11542, 504, 1091, 16472, 9719, 5076, 7660, 2]
+// Dependencies: [32, 19, 17, 2124, 17230, 1071, 5090, 21, 5244, 575, 572, 9865, 6891, 1113, 4829, 19903, 11552, 504, 1091, 16490, 9720, 5076, 7661, 2]
 // Exports: default
 
-// Module 19880 (PlayableCoachmark)
+// Module 19902 (PlayableCoachmark)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,14 +12,14 @@ import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef4829 from "module_4829" /* 4829 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import PlayableTypes from "PlayableTypes" /* 9864 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16472 */;
-import _modDef19881 from "module_19881" /* 19881 */;
+import PlayableTypes from "PlayableTypes" /* 9865 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 16490 */;
+import _modDef19903 from "module_19903" /* 19903 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import PlayableStore from "PlayableStore" /* 17211 */;
+import PlayableStore from "PlayableStore" /* 17230 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -68,8 +68,8 @@ function SelectedCoachmark(frameId) {
     intl = intl4.intl;
     intl2 = intl4.intl;
     intl3 = intl4.intl;
-    obj2 = { type: "image", src: { uri: _modDef19881 }, aspectRatio: "16/9" };
-    ({ uri: _modDef19881 });
+    obj2 = { type: "image", src: { uri: _modDef19903 }, aspectRatio: "16/9" };
+    ({ uri: _modDef19903 });
     return obj;
   }, items2);
   let obj2 = frameId(onPresentationChange[16]);

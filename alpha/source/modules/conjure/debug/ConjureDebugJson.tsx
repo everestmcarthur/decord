@@ -1,10 +1,10 @@
-// Module ID: 19506
-// Function ID: 19507
+// Module ID: 19528
+// Function ID: 19529
 // Name: ConjureDebugJson
 // Dependencies: [2]
 // Exports: extractLogJson
 
-// Module 19506 (ConjureDebugJson)
+// Module 19528 (ConjureDebugJson)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugJson.tsx");

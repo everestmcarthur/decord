@@ -1,13 +1,13 @@
-// Module ID: 7906
-// Function ID: 7907
+// Module ID: 7907
+// Function ID: 7908
 // Name: oauth2/actions
-// Dependencies: [5, 5093, 5147, 1071, 1287, 5909, 1080, 2]
+// Dependencies: [5, 5093, 5147, 1071, 1287, 5910, 1080, 2]
 // Exports: acceptWhitelist, authorize, fetchAuthorization, fetchChannels, finishUserCode, finishUserCodeTwoWayLinkError, logoutWithRedirect, startSamsungAuthorization, verifyUserCode
 
-// Module 7906 (oauth2/actions)
+// Module 7907 (oauth2/actions)
 import utils_PathUtils from "utils/PathUtils" /* 1080 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5909 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
@@ -79,7 +79,7 @@ let obj = function _authorize() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -190,7 +190,7 @@ obj = function _fetchAuthorization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -274,7 +274,7 @@ obj = function _startSamsungAuthorization() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -305,7 +305,7 @@ obj = function _startSamsungAuthorization() {
             return { value, done: true };
           } else {
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp4) {
           c5 = 3;

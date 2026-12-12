@@ -1,19 +1,19 @@
-// Module ID: 20470
-// Function ID: 20471
+// Module ID: 20492
+// Function ID: 20493
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 17, 13409, 1071, 21, 5244, 575, 1258, 13410, 5670, 7652, 5957, 20471, 5761, 1113, 6091, 5775, 2]
+// Dependencies: [19, 17, 13419, 1071, 21, 5244, 575, 1258, 13420, 5671, 7653, 5958, 20493, 5762, 1113, 6092, 5776, 2]
 // Exports: default
 
-// Module 20470 (NotificationReactivationActionSheet)
+// Module 20492 (NotificationReactivationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import FastImageDefault from "FastImage" /* 5957 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13409 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13410 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20471 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13419 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20493 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -68,26 +68,26 @@ export default function NotificationReactivationActionSheet(location) {
   }, items1);
   let obj = { children: closure_8(View, obj2) };
   obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = _location(7652).BottomSheet;
+  const BottomSheet = _location(7653).BottomSheet;
   let obj3 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain" };
   const tmp4 = FastImageDefault;
   items2 = [closure_7(tmp4, obj3), , , ];
   const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(_location(1113).t.a4bgO0) };
-  const Text = _location(5761).Text;
+  const Text = _location(5762).Text;
   intl = _location(1113).intl;
   items2[1] = closure_7(Text, obj4);
   const obj5 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: intl2.string(_location(1113).t["rW5gw/"]) };
-  const Text2 = _location(5761).Text;
+  const Text2 = _location(5762).Text;
   intl2 = _location(1113).intl;
   items2[2] = closure_7(Text2, obj5);
   const obj6 = { style: tmp.buttons, children: items3 };
-  const ButtonGroup = _location(6091).ButtonGroup;
+  const ButtonGroup = _location(6092).ButtonGroup;
   const obj7 = { text: intl3.string(_location(1113).t.a4bgO0), onPress: callback };
-  const Button = _location(5775).Button;
+  const Button = _location(5776).Button;
   intl3 = _location(1113).intl;
   items3 = [closure_7(Button, obj7), ];
   const obj8 = { text: intl4.string(_location(1113).t["/L3kom"]), onPress: callback1, variant: "secondary" };
-  const Button2 = _location(5775).Button;
+  const Button2 = _location(5776).Button;
   intl4 = _location(1113).intl;
   items3[1] = closure_7(Button2, obj8);
   items2[3] = closure_8(ButtonGroup, obj6);

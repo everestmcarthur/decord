@@ -1,15 +1,15 @@
-// Module ID: 12020
-// Function ID: 12021
+// Module ID: 12031
+// Function ID: 12032
 // Name: GuildRoomUtils
-// Dependencies: [12017, 12021, 12022, 12019, 12018, 2]
+// Dependencies: [12028, 12032, 12033, 12030, 12029, 2]
 // Exports: findSeat, serverGuildRoomToClient
 
-// Module 12020 (GuildRoomUtils)
-import GuildRoomTypes from "GuildRoomTypes" /* 12018 */;
-import GuildRoomSeats from "GuildRoomSeats" /* 12019 */;
-import GuildRoomConstants from "GuildRoomConstants" /* 12021 */;
-import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 12022 */;
-import GuildRoomStore from "GuildRoomStore" /* 12017 */;
+// Module 12031 (GuildRoomUtils)
+import GuildRoomTypes from "GuildRoomTypes" /* 12029 */;
+import GuildRoomSeats from "GuildRoomSeats" /* 12030 */;
+import GuildRoomConstants from "GuildRoomConstants" /* 12032 */;
+import GuildRoomBackgrounds from "GuildRoomBackgrounds" /* 12033 */;
+import GuildRoomStore from "GuildRoomStore" /* 12028 */;
 import size from "module_2" /* 2 */;
 
 let map, map1;

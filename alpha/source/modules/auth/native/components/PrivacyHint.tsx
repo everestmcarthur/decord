@@ -1,17 +1,17 @@
-// Module ID: 18244
-// Function ID: 18245
+// Module ID: 18263
+// Function ID: 18264
 // Name: PrivacyHint
-// Dependencies: [19, 17, 5910, 18207, 1071, 21, 5244, 5761, 1113, 5305, 6875, 8251, 18245, 2]
+// Dependencies: [19, 17, 5911, 18226, 1071, 21, 5244, 5762, 1113, 5305, 6876, 8252, 18264, 2]
 // Exports: default
 
-// Module 18244 (PrivacyHint)
+// Module 18263 (PrivacyHint)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import react_native from "react-native" /* 5305 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5910 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18207 */;
-import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18245 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5911 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18226 */;
+import PromotionalEmailCheckBoxDefault from "PromotionalEmailCheckBox" /* 18264 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -54,16 +54,16 @@ function PrivacyPolicyCheckbox(onToggleConsent) {
   const tmp6 = React3;
   if (asCheckbox) {
     const obj3 = { checked: consent };
-    tmp7Result = tmp7(tmp2(6875).FormCheckbox, obj3);
+    tmp7Result = tmp7(tmp2(6876).FormCheckbox, obj3);
     tmp9 = tmp7;
   } else {
     const obj4 = { selected: consent };
-    tmp7Result = tmp7(tmp2(8251).FormRow.Radio, obj4);
+    tmp7Result = tmp7(tmp2(8252).FormRow.Radio, obj4);
     tmp9 = tmp7;
   }
   items = [tmp7Result, ];
   const obj5 = { variant: "body-xs/medium", color: "text-muted", style: tmp.checkboxLabel, children: intl2.format(intl3.t.qMDAP0, obj6) };
-  const Text = tmp2(5761).Text;
+  const Text = tmp2(5762).Text;
   intl2 = tmp2(1113).intl;
   obj6 = { termsURL: MarketingURLs.TERMS, privacyURL: MarketingURLs.PRIVACY };
   items[1] = tmp9(Text, obj5);

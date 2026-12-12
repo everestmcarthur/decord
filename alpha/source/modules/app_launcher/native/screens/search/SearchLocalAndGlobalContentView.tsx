@@ -1,22 +1,22 @@
-// Module ID: 13089
-// Function ID: 13090
+// Module ID: 13099
+// Function ID: 13100
 // Name: SearchLocalAndGlobalContentView
-// Dependencies: [32, 19, 17, 9970, 13045, 1505, 21, 5244, 575, 13026, 13031, 13090, 12229, 1113, 6856, 12258, 13029, 1634, 7419, 12286, 13044, 8314, 8312, 13091, 13092, 5253, 13075, 13067, 13087, 5761, 13093, 9167, 13094, 2]
+// Dependencies: [32, 19, 17, 9971, 13055, 1505, 21, 5244, 575, 13036, 13041, 13100, 12240, 1113, 6857, 12269, 13039, 1634, 7420, 12297, 13054, 8315, 8313, 13101, 13102, 5253, 13085, 13077, 13097, 5762, 13103, 9168, 13104, 2]
 // Exports: SearchLocalAndGlobalContentView
 
-// Module 13089 (SearchLocalAndGlobalContentView)
+// Module 13099 (SearchLocalAndGlobalContentView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import TableRow2 from "TableRow" /* 6856 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8312 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9970 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12229 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13026 */;
-import react2 from "react" /* 13029 */;
-import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13045 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12240 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13036 */;
+import react2 from "react" /* 13039 */;
+import ApplicationDirectorySearchStore from "ApplicationDirectorySearchStore" /* 13055 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
@@ -69,15 +69,15 @@ function CommandRow(arg0) {
   let onPressSend;
   let tmp = hasOptions;
   ({ context, onPress, isFirstRow, isLastRow, beforeExecuteCommand, onExecuteCommand } = arg0);
-  obj = hasOptions(13026);
+  obj = hasOptions(13036);
   const appLauncherIconSource = obj.getAppLauncherIconSource(application);
   let tmp4 = null != appLauncherIconSource;
   if (tmp4) {
     const obj2 = { iconSource: appLauncherIconSource };
-    tmp4 = closure_10(onPressSend(13031), obj2);
+    tmp4 = closure_10(onPressSend(13041), obj2);
   }
-  const tmpResult = tmp(13090);
-  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: tmp(12229).AppLauncherSectionName.SEARCH };
+  const tmpResult = tmp(13100);
+  const obj3 = { command, context, beforeExecuteCommand, onExecuteCommand, sectionName: tmp(12240).AppLauncherSectionName.SEARCH };
   const commandRowSend = tmpResult.useCommandRowSend(obj3);
   hasOptions = commandRowSend.hasOptions;
   onPressSend = commandRowSend.onPressSend;
@@ -100,9 +100,9 @@ function CommandRow(arg0) {
       onPressSend();
     }
   }, items1);
-  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13090), { hasOptions, sending, onPressSend }) };
-  const TableRow = tmp(6856).TableRow;
-  tmpResult2 = tmp(12258);
+  const obj4 = { icon: tmp4, label: command.displayName, subLabel: tmpResult2.getSectionName(application), subLabelLineClamp: 1, start: isFirstRow, end: isLastRow, onPress, accessibilityActions: memo, onAccessibilityAction: callback, trailing: closure_10(onPressSend(13100), { hasOptions, sending, onPressSend }) };
+  const TableRow = tmp(6857).TableRow;
+  tmpResult2 = tmp(12269);
   return closure_10(TableRow, obj4);
 }
 function PlaceholderCommandRow(isFirstRow) {

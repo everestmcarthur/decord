@@ -1,20 +1,20 @@
-// Module ID: 13879
-// Function ID: 13880
+// Module ID: 13889
+// Function ID: 13890
 // Name: useChannelMoveAction
-// Dependencies: [7612, 5115, 5176, 5186, 5276, 6099, 1389, 13880, 1071, 504, 5118, 13881, 13883, 13882, 5857, 1113, 2]
+// Dependencies: [7613, 5115, 5176, 5186, 5276, 6100, 1389, 13890, 1071, 504, 5118, 13891, 13893, 13892, 5858, 1113, 2]
 // Exports: default
 
-// Module 13879 (useChannelMoveAction)
+// Module 13889 (useChannelMoveAction)
 import Constants from "Constants" /* 1071 */;
-import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13881 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7612 */;
+import getChannelMoveBlockerDefault from "getChannelMoveBlocker" /* 13891 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
-import getChannelListRecord from "getChannelListRecord" /* 13880 */;
+import getChannelListRecord from "getChannelListRecord" /* 13890 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,9 +65,9 @@ export default function useChannelMoveAction(getGuildId) {
   ({ categories, listChannel, guild } = stateFromStoresObject);
   const isBlocked = stateFromStoresObject.isBlocked;
   let isCategoryResult = listChannel.isCategory();
-  const tmpResult4 = tmp(13883);
+  const tmpResult4 = tmp(13893);
   const categoryKey = tmpResult4.getCategoryKey(listChannel.parent_id, categories);
-  const tmpResult5 = tmp(13883);
+  const tmpResult5 = tmp(13893);
   const reorderSiblings = tmpResult5.getReorderSiblings(listChannel, categories);
   let tmp12 = null;
   const tmp7 = GuildStore;

@@ -1,16 +1,16 @@
-// Module ID: 14459
-// Function ID: 14460
+// Module ID: 14470
+// Function ID: 14471
 // Name: UserSettingsVoiceInputOptions
-// Dependencies: [19, 17, 2137, 1071, 21, 5244, 7705, 1113, 5601, 504, 14453, 6856, 5761, 7711, 14460, 2]
+// Dependencies: [19, 17, 2137, 1071, 21, 5244, 7706, 1113, 5602, 504, 14464, 6857, 5762, 7712, 14471, 2]
 // Exports: default
 
-// Module 14459 (UserSettingsVoiceInputOptions)
+// Module 14470 (UserSettingsVoiceInputOptions)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5601 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7705 */;
-import VoiceSensitivityDefault from "VoiceSensitivity" /* 14460 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7706 */;
+import VoiceSensitivityDefault from "VoiceSensitivity" /* 14471 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import Fragment from "Fragment" /* 21 */;
@@ -82,13 +82,13 @@ export default function UserSettingsVoiceInputOptions() {
   const vadAutoThreshold = stateFromStoresObject.vadAutoThreshold;
   const vadThreshold = stateFromStoresObject.vadThreshold;
   let obj2 = { title: intl.string(inputMode(1113).t.LKCupB), hasIcons: false, children: items1 };
-  const UserSettingsTableRowGroup = inputMode(14453).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = inputMode(14464).UserSettingsTableRowGroup;
   intl = inputMode(1113).intl;
   const obj3 = { label: intl2.string(inputMode(1113).t["pS+K2L"]), trailing: closure_6(Text, obj4), onPress: handleInputModePress };
-  const TableRow = inputMode(6856).TableRow;
+  const TableRow = inputMode(6857).TableRow;
   intl2 = inputMode(1113).intl;
   obj4 = { style: iter.value, variant: "body-md/medium", color: "text-muted", children: stringResult };
-  Text = inputMode(5761).Text;
+  Text = inputMode(5762).Text;
   const tmp6 = InputModes;
   if (inputMode === InputModes.PUSH_TO_TALK) {
     const intl4 = tmp(1113).intl;
@@ -110,11 +110,11 @@ export default function UserSettingsVoiceInputOptions() {
           return obj.setMode(inputMode, obj2);
         }
     };
-    const TableSwitchRow = tmp(7711).TableSwitchRow;
+    const TableSwitchRow = tmp(7712).TableSwitchRow;
     intl5 = tmp(1113).intl;
     items2 = [closure_6(TableSwitchRow, obj6), ];
     const obj7 = { label: intl6.string(inputMode(1113).t["o+2oMK"]), subLabel: closure_6(View, obj8) };
-    const TableRow2 = tmp(6856).TableRow;
+    const TableRow2 = tmp(6857).TableRow;
     intl6 = tmp(1113).intl;
     obj8 = { style: iter.slider, children: closure_6(VoiceSensitivityDefault, obj9) };
     obj9 = {

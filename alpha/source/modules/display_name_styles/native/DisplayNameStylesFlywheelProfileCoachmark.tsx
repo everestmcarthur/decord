@@ -1,14 +1,14 @@
-// Module ID: 19741
-// Function ID: 19742
+// Module ID: 19763
+// Function ID: 19764
 // Name: DisplayNameStylesFlywheelProfileCoachmark
-// Dependencies: [19, 17, 1389, 5090, 21, 5244, 504, 2180, 1113, 3375, 11542, 19742, 2]
+// Dependencies: [19, 17, 1389, 5090, 21, 5244, 504, 2180, 1113, 3375, 11552, 19764, 2]
 // Exports: default
 
-// Module 19741 (DisplayNameStylesFlywheelProfileCoachmark)
+// Module 19763 (DisplayNameStylesFlywheelProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19742 */;
+import DisplayNameLockeAbstractUI from "DisplayNameLockeAbstractUI" /* 19764 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -77,7 +77,7 @@ export default function DisplayNameStylesFlywheelProfileCoachmark(visible) {
       return closure_1_7(closure_1_9, {});
     }
   }), items2);
-  const tmpResult = visible(11542);
+  const tmpResult = visible(11552);
   const coachmark = tmpResult.useCoachmark(targetRef, memo);
   return null;
 };

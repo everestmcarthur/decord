@@ -1,15 +1,15 @@
-// Module ID: 19679
-// Function ID: 19680
+// Module ID: 19701
+// Function ID: 19702
 // Name: ChannelDetailsLinkedLobby
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 7672, 5761, 1113, 2195, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 7673, 5762, 1113, 2195, 2]
 // Exports: default
 
-// Module 19679 (ChannelDetailsLinkedLobby)
+// Module 19701 (ChannelDetailsLinkedLobby)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7672 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7673 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -50,7 +50,7 @@ export default function ChannelDetailsLinkedLobby(channel) {
     let formatResult;
     const obj = { style: items, children: items2 };
     items = [tmp.container, containerStyle];
-    const Text = tmp2(5761).Text;
+    const Text = tmp2(5762).Text;
     const tmp11 = hasOwnProperty;
     if (null != getOrFetchApplication) {
       const intl2 = tmp2(1113).intl;

@@ -1,10 +1,10 @@
-// Module ID: 5809
-// Function ID: 5810
+// Module ID: 5810
+// Function ID: 5811
 // Name: getDeprecatedModalData
 // Dependencies: [5245, 1071, 2]
 // Exports: default
 
-// Module 5809 (getDeprecatedModalData)
+// Module 5810 (getDeprecatedModalData)
 import Constants from "Constants" /* 1071 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;

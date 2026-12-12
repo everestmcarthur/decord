@@ -1,18 +1,18 @@
-// Module ID: 20215
-// Function ID: 20216
+// Module ID: 20237
+// Function ID: 20238
 // Name: VoicePanelScreenshareButton
-// Dependencies: [19, 5093, 21, 1631, 13546, 18779, 5244, 20200, 18773, 20216, 20201, 1113, 6710, 11675, 504, 2]
+// Dependencies: [19, 5093, 21, 1631, 13556, 18798, 5244, 20222, 18792, 20238, 20223, 1113, 6711, 11683, 504, 2]
 // Exports: default
 
-// Module 20215 (VoicePanelScreenshareButton)
+// Module 20237 (VoicePanelScreenshareButton)
 import Fragment from "Fragment" /* 21 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11675 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13546 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18773 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18779 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20200 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20201 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13556 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18792 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18798 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20222 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20223 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
@@ -46,7 +46,7 @@ function ScreenshareButtonInner(arg0) {
     color = voicePanelButtonStyles.iconFillSelected.color;
   }
   if (videoBlocked) {
-    let MobilePhoneDenyIcon = tmp2(20216).MobilePhoneDenyIcon;
+    let MobilePhoneDenyIcon = tmp2(20238).MobilePhoneDenyIcon;
   } else {
     MobilePhoneDenyIcon = MobilePhoneShareIcon;
   }

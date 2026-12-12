@@ -1,10 +1,10 @@
-// Module ID: 5802
-// Function ID: 5803
+// Module ID: 5803
+// Function ID: 5804
 // Name: useGuildIdForChannelRoute
 // Dependencies: [5096, 5276, 1071, 504, 5118, 2]
 // Exports: default, getGuildIdForGenericRedirect
 
-// Module 5802 (useGuildIdForChannelRoute)
+// Module 5803 (useGuildIdForChannelRoute)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5118 */;

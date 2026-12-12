@@ -1,15 +1,15 @@
-// Module ID: 19689
-// Function ID: 19690
+// Module ID: 19711
+// Function ID: 19712
 // Name: trackFavoritesGuildViewed
-// Dependencies: [1389, 5096, 1071, 1391, 2114, 1258, 10814, 2]
+// Dependencies: [1389, 5096, 1071, 1391, 2114, 1258, 10815, 2]
 // Exports: default
 
-// Module 19689 (trackFavoritesGuildViewed)
+// Module 19711 (trackFavoritesGuildViewed)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumTypeUtilsDefault from "PremiumTypeUtils" /* 2114 */;
-import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10814 */;
+import FavoritesGuildAnalytics from "FavoritesGuildAnalytics" /* 10815 */;
 import UserStore from "UserStore" /* 1389 */;
 import FavoriteStore from "FavoriteStore" /* 5096 */;
 import size from "module_2" /* 2 */;

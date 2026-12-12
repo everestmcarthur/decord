@@ -1,18 +1,18 @@
-// Module ID: 8483
-// Function ID: 8484
+// Module ID: 8484
+// Function ID: 8485
 // Name: DoubleTapNitroAlert
-// Dependencies: [19, 17, 8479, 1071, 8484, 21, 5244, 8272, 5683, 5687, 6973, 1113, 2]
+// Dependencies: [19, 17, 8480, 1071, 8485, 21, 5244, 8273, 5684, 5688, 6974, 1113, 2]
 // Exports: default
 
-// Module 8483 (DoubleTapNitroAlert)
+// Module 8484 (DoubleTapNitroAlert)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import AlertModal2 from "AlertModal" /* 5687 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 6973 */;
-import openUserSettings from "openUserSettings" /* 8272 */;
-import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 8479 */;
-import SettingsConstants from "SettingsConstants" /* 8484 */;
+import AlertModal2 from "AlertModal" /* 5688 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 6974 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import DoubleTapToRaectConstants from "DoubleTapToRaectConstants" /* 8480 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

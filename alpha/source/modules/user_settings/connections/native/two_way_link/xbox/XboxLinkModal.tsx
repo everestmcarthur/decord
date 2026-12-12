@@ -1,17 +1,17 @@
-// Module ID: 7916
-// Function ID: 7917
+// Module ID: 7917
+// Function ID: 7918
 // Name: XboxLinkModal
-// Dependencies: [19, 7917, 1071, 21, 7918, 7919, 7915, 1113, 7920, 7928, 7929, 7933, 7938, 7943, 7945, 7927, 7949, 7368, 2]
+// Dependencies: [19, 7918, 1071, 21, 7919, 7920, 7916, 1113, 7921, 7929, 7930, 7934, 7939, 7944, 7946, 7928, 7950, 7369, 2]
 // Exports: default
 
-// Module 7916 (XboxLinkModal)
+// Module 7917 (XboxLinkModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7915 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7917 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7918 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7919 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7916 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7918 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7920 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export default function XboxLinkModal(startAtSignIn) {
   if (flag === undefined) {
     flag = false;
   }
-  let obj = flag(7927);
+  let obj = flag(7928);
   const twoWayLinkStyles = obj.useTwoWayLinkStyles();
   const items = [twoWayLinkStyles, flag];
   const tmp6 = flag ? XboxLinkModalScenes.PRE_CONNECT : XboxLinkModalScenes.LANDING;
@@ -115,9 +115,9 @@ export default function XboxLinkModal(startAtSignIn) {
       }
     };
   }, items);
-  const tmpResult = flag(7949);
+  const tmpResult = flag(7950);
   const accountLinkStepTracking = tmpResult.useAccountLinkStepTracking(PlatformTypes.XBOX, locationStack, tmp6);
-  const Navigator = tmp(7368).Navigator;
+  const Navigator = tmp(7369).Navigator;
   const intl = tmp(1113).intl;
   return <Navigator onStateChange={accountLinkStepTracking} screens={memo} initialRouteName={tmp6} headerBackTitle={intl.string(flag(1113).t["13/7kX"])} />;
 };

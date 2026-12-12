@@ -1,21 +1,21 @@
-// Module ID: 20960
-// Function ID: 20961
+// Module ID: 20982
+// Function ID: 20983
 // Name: GuildRoleSubscriptionTierTemplateRolePreview
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 1113, 563, 5856, 5957, 5761, 1089, 1188, 7716, 17394, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 1113, 563, 5857, 5958, 5762, 1089, 1188, 7717, 17413, 2]
 // Exports: GuildRoleSubscriptionRolePreview
 
-// Module 20960 (GuildRoleSubscriptionTierTemplateRolePreview)
+// Module 20982 (GuildRoleSubscriptionTierTemplateRolePreview)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtilsAll from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
-import FastImageDefault from "FastImage" /* 5957 */;
-import RoleIconDefault from "RoleIcon" /* 7716 */;
-import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17394 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import RoleIconDefault from "RoleIcon" /* 7717 */;
+import getGuildRoleSubscriptionPreviewTimeDefault from "getGuildRoleSubscriptionPreviewTime" /* 17413 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;

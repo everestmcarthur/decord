@@ -1,20 +1,20 @@
-// Module ID: 6736
-// Function ID: 6737
+// Module ID: 6737
+// Function ID: 6738
 // Name: MarkupChannelMentionRule
-// Dependencies: [5148, 5093, 5115, 5176, 5186, 1389, 1071, 2159, 1416, 1113, 6737, 5848, 5857, 6738, 5805, 6735, 2074, 2]
+// Dependencies: [5148, 5093, 5115, 5176, 5186, 1389, 1071, 2159, 1416, 1113, 6738, 5849, 5858, 6739, 5806, 6736, 2074, 2]
 // Exports: getGuildIdFromChannelId
 
-// Module 6736 (MarkupChannelMentionRule)
+// Module 6737 (MarkupChannelMentionRule)
 import intl3 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import _modDef2074 from "module_2074" /* 2074 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import LinkUtils from "LinkUtils" /* 5805 */;
-import ChannelUtils from "ChannelUtils" /* 5848 */;
-import useChannelName from "useChannelName" /* 5857 */;
-import MarkupTextRuleDefault from "MarkupTextRule" /* 6735 */;
-import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6737 */;
-import markup_ChannelUtils from "markup/ChannelUtils" /* 6738 */;
+import LinkUtils from "LinkUtils" /* 5806 */;
+import ChannelUtils from "ChannelUtils" /* 5849 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import MarkupTextRuleDefault from "MarkupTextRule" /* 6736 */;
+import useChannelRoleSubscriptionStatus from "useChannelRoleSubscriptionStatus" /* 6738 */;
+import markup_ChannelUtils from "markup/ChannelUtils" /* 6739 */;
 import GatedChannelStore from "GatedChannelStore" /* 5148 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;

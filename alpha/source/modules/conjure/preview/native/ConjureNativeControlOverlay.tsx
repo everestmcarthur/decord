@@ -1,16 +1,16 @@
-// Module ID: 19214
-// Function ID: 19215
+// Module ID: 19240
+// Function ID: 19241
 // Name: ConjureNativeControlOverlay
-// Dependencies: [19, 17, 5245, 21, 5244, 575, 19215, 15175, 504, 1659, 5772, 5778, 5787, 1113, 4381, 15473, 18005, 5761, 5775, 2]
+// Dependencies: [19, 17, 5245, 21, 5244, 575, 19241, 15187, 504, 1659, 5773, 5779, 5788, 1113, 4381, 15486, 18024, 5762, 5776, 2]
 // Exports: default
 
-// Module 19214 (ConjureNativeControlOverlay)
+// Module 19240 (ConjureNativeControlOverlay)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5772 */;
-import springPresets from "springPresets" /* 5778 */;
-import timing_timing from "timing/timing" /* 5787 */;
-import useConjureControlBar from "useConjureControlBar" /* 19215 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import springPresets from "springPresets" /* 5779 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import useConjureControlBar from "useConjureControlBar" /* 19241 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -89,12 +89,12 @@ export default function ConjureNativeControlOverlay(arg0) {
   ({ active, children } = arg0);
   let tmp = closure_9();
   let tmp2 = conjureControlPhase;
-  let obj = conjureControlPhase(19215);
+  let obj = conjureControlPhase(19241);
   conjureControlPhase = obj.useConjureControlPhase(active);
-  let obj2 = conjureControlPhase(19215);
+  let obj2 = conjureControlPhase(19241);
   const conjureControlStop = obj2.useConjureControlStop(projectId);
   ({ stop, stopping } = conjureControlStop);
-  const obj3 = conjureControlPhase(15175);
+  const obj3 = conjureControlPhase(15187);
   const conjureControlTuning = obj3.useConjureControlTuning(projectId);
   let items = [sharedValue2];
   const obj4 = conjureControlPhase(504);
@@ -261,16 +261,16 @@ export default function ConjureNativeControlOverlay(arg0) {
       items10 = [tmp.bar, animatedStyle1];
       View2 = tmp28(1659).View;
       if (tmp8) {
-        tmp44Result = tmp44(tmp2(15473).AILoader, { size: 12, color: "text-overlay-light" });
+        tmp44Result = tmp44(tmp2(15486).AILoader, { size: 12, color: "text-overlay-light" });
       } else {
         const obj8 = { size: "sm", color: tmp28(575).colors.TEXT_OVERLAY_LIGHT };
-        const SparklesIcon = tmp2(18005).SparklesIcon;
+        const SparklesIcon = tmp2(18024).SparklesIcon;
         tmp44Result = tmp44(SparklesIcon, obj8);
       }
       items11 = [tmp44Result, , ];
       const obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", lineClamp: 1, style: tmp.title, accessibilityLabel: combined, children: stringResult };
       combined = stringResult;
-      const Text = tmp2(5761).Text;
+      const Text = tmp2(5762).Text;
       if (tmp8) {
         const intl2 = tmp2(1113).intl;
         const _HermesInternal = HermesInternal;
@@ -283,7 +283,7 @@ export default function ConjureNativeControlOverlay(arg0) {
         if (null != stop) {
           const obj10 = { style: tmp.actions, children: closure_6(Button, obj11) };
           obj11 = { variant: "primary-overlay", size: "sm", text: intl3.string(tmp28(4381).oU59sU), loading: stopping, onPress: stop };
-          Button = tmp2(5775).Button;
+          Button = tmp2(5776).Button;
           intl3 = tmp2(1113).intl;
           tmp44Result3 = tmp44(tmp33, obj10);
         }

@@ -1,26 +1,26 @@
-// Module ID: 14272
-// Function ID: 14273
+// Module ID: 14283
+// Function ID: 14284
 // Name: CouchSpotIllustration
-// Dependencies: [19, 21, 14273, 14274, 14275, 6956, 5957, 2]
+// Dependencies: [19, 21, 14284, 14285, 14286, 6957, 5958, 2]
 // Exports: CouchSpotIllustration
 
-// Module 14272 (CouchSpotIllustration)
+// Module 14283 (CouchSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6956 */;
-import _modDef14273 from "module_14273" /* 14273 */;
-import _modDef14274 from "module_14274" /* 14274 */;
-import _modDef14275 from "module_14275" /* 14275 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef14284 from "module_14284" /* 14284 */;
+import _modDef14285 from "module_14285" /* 14285 */;
+import _modDef14286 from "module_14286" /* 14286 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14273 };
+let obj2 = { uri: _modDef14284 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14274 };
+let obj3 = { uri: _modDef14285 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14275 };
-({ uri: _modDef14275 });
+obj[3] = { uri: _modDef14286 };
+({ uri: _modDef14286 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CouchSpotIllustration.native.tsx");
 

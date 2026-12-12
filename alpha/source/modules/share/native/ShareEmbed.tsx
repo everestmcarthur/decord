@@ -1,15 +1,15 @@
-// Module ID: 15363
-// Function ID: 15364
+// Module ID: 15376
+// Function ID: 15377
 // Name: ShareEmbed
-// Dependencies: [19, 17, 21, 5244, 575, 6701, 5957, 5761, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 6702, 5958, 5762, 2]
 // Exports: default
 
-// Module 15363 (ShareEmbed)
+// Module 15376 (ShareEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import FastImageDefault from "FastImage" /* 5957 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6701 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6702 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -147,7 +147,7 @@ export default function ShareEmbed(embed) {
       const tmp13 = closure_7;
       if (tmp9Result) {
         let obj2 = { style: tmp.thumbnail, source: memo, resizeMode: "cover" };
-        tmp9Result = tmp9(isLoadingEmbed(5957), obj2);
+        tmp9Result = tmp9(isLoadingEmbed(5958), obj2);
       }
       let obj3 = { children: items6 };
       items6 = [tmp9Result, ];

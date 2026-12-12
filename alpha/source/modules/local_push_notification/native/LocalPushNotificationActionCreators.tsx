@@ -1,19 +1,19 @@
-// Module ID: 21080
-// Function ID: 21081
+// Module ID: 21102
+// Function ID: 21103
 // Name: LocalPushNotificationActionCreators
-// Dependencies: [7894, 1071, 9758, 572, 1244, 1258, 6634, 12291, 2125, 5801, 6558, 10838, 2]
+// Dependencies: [7895, 1071, 9759, 572, 1244, 1258, 6635, 12302, 2125, 5802, 6559, 10839, 2]
 // Exports: receiveLocalNotification
 
-// Module 21080 (LocalPushNotificationActionCreators)
+// Module 21102 (LocalPushNotificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 7894 */;
+import Constants2 from "Constants" /* 7895 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const GuildActionCreatorsDefault = tmp(6634);
+const GuildActionCreatorsDefault = tmp(6635);
 const LocalNotificationTypes = Constants2.LocalNotificationTypes;
 const AnalyticEvents = Constants.AnalyticEvents;
 let result = size.fileFinishedImporting("modules/local_push_notification/native/LocalPushNotificationActionCreators.tsx");
@@ -23,7 +23,7 @@ export function receiveLocalNotification(getData) {
   let constants2;
   let data;
   if (null != getData.getData) {
-    let obj2 = data(9758);
+    let obj2 = data(9759);
     obj2.trackAppOpened("notification");
     data = getData.getData();
     let type = data.type;

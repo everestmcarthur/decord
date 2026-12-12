@@ -1,24 +1,24 @@
-// Module ID: 20373
-// Function ID: 20374
+// Module ID: 20395
+// Function ID: 20396
 // Name: FrecencyUserSettingsManager
-// Dependencies: [5, 9972, 9971, 6117, 5448, 6157, 6166, 1233, 1081, 1366, 1088, 7619, 5073, 1234, 1235, 12, 2]
+// Dependencies: [5, 9973, 9972, 6118, 5448, 6158, 6167, 1233, 1081, 1366, 1088, 7620, 5073, 1234, 1235, 12, 2]
 
-// Module 20373 (FrecencyUserSettingsManager)
+// Module 20395 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
 import ApplicationConstants from "ApplicationConstants" /* 1366 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
-import FrecencyStore2 from "FrecencyStore" /* 6166 */;
+import FrecencyStore2 from "FrecencyStore" /* 6167 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9972 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9971 */;
-import EmojiStore from "EmojiStore" /* 6117 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9973 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 9972 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
 import SoundboardStore from "SoundboardStore" /* 5448 */;
-import StickersPersistedStore from "StickersPersistedStore" /* 6157 */;
+import StickersPersistedStore from "StickersPersistedStore" /* 6158 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 const FrecencyStore = FrecencyStore2;
@@ -76,7 +76,7 @@ let actions = function _saveProtos() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -108,12 +108,12 @@ let actions = function _saveProtos() {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp4) {
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

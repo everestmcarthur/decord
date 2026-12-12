@@ -1,10 +1,10 @@
-// Module ID: 8388
-// Function ID: 8389
+// Module ID: 8389
+// Function ID: 8390
 // Name: ImmersiveBannerBlockRecord
-// Dependencies: [8380, 2]
+// Dependencies: [8381, 2]
 
-// Module 8388 (ImmersiveBannerBlockRecord)
-import ShopBlockType from "ShopBlockType" /* 8380 */;
+// Module 8389 (ImmersiveBannerBlockRecord)
+import ShopBlockType from "ShopBlockType" /* 8381 */;
 import size from "module_2" /* 2 */;
 
 class ImmersiveBannerBlockRecord {

@@ -1,15 +1,15 @@
-// Module ID: 8434
-// Function ID: 8435
+// Module ID: 8435
+// Function ID: 8436
 // Name: InteractionStore
-// Dependencies: [32, 502, 5093, 1088, 6177, 6176, 6062, 504, 572, 2]
+// Dependencies: [32, 502, 5093, 1088, 6178, 6177, 6063, 504, 572, 2]
 
-// Module 8434 (InteractionStore)
+// Module 8435 (InteractionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6062 */;
-import InteractionTypes from "InteractionTypes" /* 6176 */;
-import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6177 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
+import InteractionTypes from "InteractionTypes" /* 6177 */;
+import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6178 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -140,7 +140,7 @@ obj = {
       if (null != closure_8[nonce]) {
         const tmp4 = require;
         if (closure_8[nonce].state === interactions_InteractionTypes.InteractionState.QUEUED) {
-          closure_8[nonce].state = tmp4(6177).InteractionState.CREATED;
+          closure_8[nonce].state = tmp4(6178).InteractionState.CREATED;
           const onCreate = tmp3.onCreate;
           if (onCreate != null) {
             onCreate(tmp);
@@ -206,7 +206,7 @@ obj = {
           delete closure_12[nonce];
         }
       } else {
-        obj = { state: tmp7(6177).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
+        obj = { state: tmp7(6178).InteractionState.FAILED, errorCode, errorMessage, reasonCode };
         const merged = Object.assign(tmp21);
         closure_8[nonce] = obj;
       }

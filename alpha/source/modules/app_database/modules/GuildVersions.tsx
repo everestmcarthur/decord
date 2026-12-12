@@ -1,9 +1,9 @@
-// Module ID: 9815
-// Function ID: 9816
+// Module ID: 9816
+// Function ID: 9817
 // Name: GuildVersions
 // Dependencies: [32, 5, 5115, 3, 5122, 1257, 2]
 
-// Module 9815 (GuildVersions)
+// Module 9816 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
@@ -78,7 +78,7 @@ class GuildVersions {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c4;

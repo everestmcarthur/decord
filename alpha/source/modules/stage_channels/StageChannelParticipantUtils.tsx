@@ -1,10 +1,10 @@
-// Module ID: 14426
-// Function ID: 14427
+// Module ID: 14437
+// Function ID: 14438
 // Name: StageChannelParticipantUtils
 // Dependencies: [1088, 5299, 1113, 2]
 // Exports: participantMemberInfo
 
-// Module 14426 (StageChannelParticipantUtils)
+// Module 14437 (StageChannelParticipantUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl6 from "intl" /* 1113 */;
 import UserUtils from "UserUtils" /* 5299 */;

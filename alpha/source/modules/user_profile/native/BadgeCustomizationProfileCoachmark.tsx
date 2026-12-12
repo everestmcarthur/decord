@@ -1,10 +1,10 @@
-// Module ID: 19746
-// Function ID: 19747
+// Module ID: 19768
+// Function ID: 19769
 // Name: BadgeCustomizationProfileCoachmark
-// Dependencies: [19, 1389, 5090, 504, 2180, 5258, 19747, 1113, 5311, 11542, 2]
+// Dependencies: [19, 1389, 5090, 504, 2180, 5258, 19769, 1113, 5311, 11552, 2]
 // Exports: default
 
-// Module 19746 (BadgeCustomizationProfileCoachmark)
+// Module 19768 (BadgeCustomizationProfileCoachmark)
 import intl4 from "intl" /* 1113 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import BadgesCoachmarkRive from "BadgesCoachmarkRive" /* 5311 */;

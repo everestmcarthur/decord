@@ -1,12 +1,12 @@
-// Module ID: 12006
-// Function ID: 12007
+// Module ID: 12017
+// Function ID: 12018
 // Name: handleAcceptEventInstantInvite
-// Dependencies: [5871, 5870, 7987, 9152, 12007, 2]
+// Dependencies: [5872, 5871, 7988, 9153, 12018, 2]
 // Exports: default
 
-// Module 12006 (handleAcceptEventInstantInvite)
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7987 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5871 */;
+// Module 12017 (handleAcceptEventInstantInvite)
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 7988 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/native/handleAcceptEventInstantInvite.tsx");
@@ -16,7 +16,7 @@ export default function handleAcceptEventInstantInvite(code) {
     const obj = code(dependencyMap[3]);
     const result = obj.transitionToEventDetailsFromInvite(guildScheduledEvent);
   }
-  let obj = code(5870);
+  let obj = code(5871);
   const tmp = code;
   if (obj.isGuildScheduledEventInviteEmbed(code)) {
     code = code.code;
@@ -35,10 +35,10 @@ export default function handleAcceptEventInstantInvite(code) {
           return obj.acceptInvite(obj2);
         }
         let obj2 = { onConfirm: acceptInvite };
-        const tmpResult = tmp(12007);
+        const tmpResult = tmp(12018);
         if (!tmpResult.handleNSFWGuildInvite(code, obj2)) {
           const obj3 = { inviteKey: code, context: { location: "Guild Scheduled Event Invite Button Embed" }, callback };
-          const obj4 = guildScheduledEvent(7987);
+          const obj4 = guildScheduledEvent(7988);
           obj4.acceptInvite(obj3);
         }
       }

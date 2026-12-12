@@ -1,19 +1,19 @@
-// Module ID: 19454
-// Function ID: 19455
+// Module ID: 19476
+// Function ID: 19477
 // Name: ConjureHomeCarousel
-// Dependencies: [19, 17, 5245, 2124, 1071, 21, 575, 5244, 19455, 1659, 19458, 5957, 1416, 5761, 17063, 19459, 19467, 504, 1507, 8876, 1113, 4381, 2]
+// Dependencies: [19, 17, 5245, 2124, 1071, 21, 575, 5244, 19477, 1659, 19480, 5958, 1416, 5762, 17082, 19481, 19489, 504, 1507, 8877, 1113, 4381, 2]
 
-// Module 19454 (ConjureHomeCarousel)
+// Module 19476 (ConjureHomeCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19455 */;
-import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19458 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19459 */;
-import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19467 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19477 */;
+import conjureHomeCarouselFan from "conjureHomeCarouselFan" /* 19480 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19481 */;
+import conjureHomeInspirationEntries from "conjureHomeInspirationEntries" /* 19489 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
@@ -36,9 +36,9 @@ let size;
 let size1;
 let tmp2;
 const _modDef1659 = tmp2(1659);
-const FastImageDefault = tmp2(5957);
-const LocalSvgDefault = tmp2(17063);
-const conjureHomeInspirationArtDefault = tmp2(19459);
+const FastImageDefault = tmp2(5958);
+const LocalSvgDefault = tmp2(17082);
+const conjureHomeInspirationArtDefault = tmp2(19481);
 let View = react_native.View;
 const AppStates = Constants.AppStates;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -165,7 +165,7 @@ let closure_13 = react.memo(function ConjureHomeCarouselItem(inspiration) {
   const obj12 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, children: inspiration.name };
   items8[0] = metroImportAll(Text_Text.Text, obj12);
   const obj13 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: tmp5Result4.conjureHomeCategoryLabel(inspiration.category) };
-  const Text = tmp5(5761).Text;
+  const Text = tmp5(5762).Text;
   tmp5Result4 = conjureHomeInspirationEntries;
   items8[1] = metroImportAll(Text, obj13);
   items7[1] = React4(View, obj11);

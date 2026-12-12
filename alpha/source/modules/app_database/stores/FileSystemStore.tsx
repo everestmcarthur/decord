@@ -1,9 +1,9 @@
-// Module ID: 9762
-// Function ID: 9763
+// Module ID: 9763
+// Function ID: 9764
 // Name: FileSystemStore
 // Dependencies: [5, 3, 1088, 504, 572, 5122, 2]
 
-// Module 9762 (FileSystemStore)
+// Module 9763 (FileSystemStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -62,7 +62,7 @@ function refresh() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ function refresh() {
             }
           }
           isLowDisk = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp37) {
         isLowDisk = 3;

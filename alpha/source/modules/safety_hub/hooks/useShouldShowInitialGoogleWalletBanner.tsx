@@ -1,15 +1,15 @@
-// Module ID: 16783
-// Function ID: 16784
+// Module ID: 16802
+// Function ID: 16803
 // Name: useShouldShowInitialGoogleWalletBanner
-// Dependencies: [5, 32, 19, 8070, 8044, 504, 1381, 8043, 8075, 1402, 8078, 2]
+// Dependencies: [5, 32, 19, 8071, 8045, 504, 1381, 8044, 8076, 1402, 8079, 2]
 // Exports: useShouldShowInitialGoogleWalletBanner
 
-// Module 16783 (useShouldShowInitialGoogleWalletBanner)
-import SafetyHubConstants from "SafetyHubConstants" /* 8044 */;
+// Module 16802 (useShouldShowInitialGoogleWalletBanner)
+import SafetyHubConstants from "SafetyHubConstants" /* 8045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8070 */;
+import SafetyHubStore from "SafetyHubStore" /* 8071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -63,7 +63,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -141,7 +141,7 @@ export function useShouldShowInitialGoogleWalletBanner() {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp24) {
             if (0 === c2) {

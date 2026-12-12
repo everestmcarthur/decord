@@ -1,10 +1,10 @@
-// Module ID: 8651
-// Function ID: 8652
+// Module ID: 8652
+// Function ID: 8653
 // Name: getGuildOrPackEmojiByName
 // Dependencies: [5193, 2]
 // Exports: default
 
-// Module 8651 (getGuildOrPackEmojiByName)
+// Module 8652 (getGuildOrPackEmojiByName)
 import EmojiTypes from "EmojiTypes" /* 5193 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 5614
-// Function ID: 5615
+// Module ID: 5615
+// Function ID: 5616
 // Name: VideoBackgroundStore
 // Dependencies: [1195, 1233, 2137, 5147, 1389, 5472, 504, 572, 2]
 
-// Module 5614 (VideoBackgroundStore)
+// Module 5615 (VideoBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;

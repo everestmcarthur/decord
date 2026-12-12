@@ -1,15 +1,15 @@
-// Module ID: 18170
-// Function ID: 18171
+// Module ID: 18189
+// Function ID: 18190
 // Name: NotifyServerMembersOnGoLiveSetting
-// Dependencies: [8484, 11874, 1113, 3119, 5068, 18171, 2]
+// Dependencies: [8485, 11882, 1113, 3119, 5068, 18190, 2]
 
-// Module 18170 (NotifyServerMembersOnGoLiveSetting)
+// Module 18189 (NotifyServerMembersOnGoLiveSetting)
 import intl2 from "intl" /* 1113 */;
 import _modDef3119 from "module_3119" /* 3119 */;
 import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8484 */;
-import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18171 */;
-import SettingBuilders from "SettingBuilders" /* 11874 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18190 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

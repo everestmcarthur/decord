@@ -1,13 +1,13 @@
-// Module ID: 18401
-// Function ID: 18402
+// Module ID: 18420
+// Function ID: 18421
 // Name: VoiceGuildTag
-// Dependencies: [19, 17, 1389, 8442, 21, 1381, 5244, 575, 504, 8720, 9381, 5761, 2]
+// Dependencies: [19, 17, 1389, 8443, 21, 1381, 5244, 575, 504, 8721, 9382, 5762, 2]
 // Exports: default
 
-// Module 18401 (VoiceGuildTag)
+// Module 18420 (VoiceGuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildTagConstants from "GuildTagConstants" /* 8442 */;
+import GuildTagConstants from "GuildTagConstants" /* 8443 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,8 +52,8 @@ export default function VoiceGuildTagChiplet(userId) {
   const obj = userId(504);
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(userId), items1);
   let primaryGuild;
-  const getUserPrimaryGuild = userId(8720).getUserPrimaryGuild;
-  userId(8720);
+  const getUserPrimaryGuild = userId(8721).getUserPrimaryGuild;
+  userId(8721);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }
@@ -63,13 +63,13 @@ export default function VoiceGuildTagChiplet(userId) {
     if (null != tag) {
       const obj2 = { style: tmp.gapContainer, children: closure_6(View, obj3) };
       obj3 = { style: tmp.tagContainer, children: items2 };
-      const tmp2Result = userId(8720);
+      const tmp2Result = userId(8721);
       const guildTagBadgeUrl = tmp2Result.getGuildTagBadgeUrl(guildId, tmp8, GuildTagBadgeSize.SIZE_12);
       const obj4 = { source: obj5, size: GuildTagBadgeSize.SIZE_12 };
       obj5 = { uri: guildTagBadgeUrl };
-      items2 = [closure_5(userId(9381).GuildTagBadge, obj4), ];
+      items2 = [closure_5(userId(9382).GuildTagBadge, obj4), ];
       const obj6 = { variant: "body-xs/semibold", color: "text-default", style: tmp.tag, children: tag };
-      items2[1] = closure_5(userId(5761).Text, obj6);
+      items2[1] = closure_5(userId(5762).Text, obj6);
       return closure_5(View, obj2);
     }
   }

@@ -1,15 +1,15 @@
-// Module ID: 11539
-// Function ID: 11540
+// Module ID: 11549
+// Function ID: 11550
 // Name: DoubleTapEmojiUpdatedToast
-// Dependencies: [5245, 1392, 1416, 5744, 5253, 1113, 5952, 2]
+// Dependencies: [5245, 1392, 1416, 5745, 5253, 1113, 5953, 2]
 // Exports: getToastEmojiEntity, showDoubleTapEmojiUpdatedToast
 
-// Module 11539 (DoubleTapEmojiUpdatedToast)
+// Module 11549 (DoubleTapEmojiUpdatedToast)
 import intl3 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5744 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 

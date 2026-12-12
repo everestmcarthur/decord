@@ -1,24 +1,24 @@
-// Module ID: 19087
-// Function ID: 19088
+// Module ID: 19108
+// Function ID: 19109
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9589, 6825, 6830, 5424, 12130, 18781, 19088, 10876, 13900, 5244, 575, 5952, 6829, 19090, 12490, 1113, 4381, 19091, 19093, 6969, 7454, 5957, 5761, 19097, 19072, 19098, 6872, 2]
+// Dependencies: [19, 17, 21, 9590, 6826, 6831, 5424, 12141, 18800, 19109, 10886, 13911, 5244, 575, 5953, 6830, 19111, 12500, 1113, 4381, 19112, 19114, 6970, 7455, 5958, 5762, 19118, 19093, 19119, 6873, 2]
 // Exports: default
 
-// Module 19087 (ConjurePublishReviewDetails)
+// Module 19108 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6825 */;
-import AppsLockIcon2 from "AppsLockIcon" /* 6829 */;
-import AppsIcon from "AppsIcon" /* 6830 */;
-import ScreenIcon from "ScreenIcon" /* 9589 */;
-import ShieldIcon from "ShieldIcon" /* 10876 */;
-import RobotIcon from "RobotIcon" /* 12130 */;
-import WindowTopIcon from "WindowTopIcon" /* 13900 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18781 */;
-import BadgeIcon from "BadgeIcon" /* 19088 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19090 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6826 */;
+import AppsLockIcon2 from "AppsLockIcon" /* 6830 */;
+import AppsIcon from "AppsIcon" /* 6831 */;
+import ScreenIcon from "ScreenIcon" /* 9590 */;
+import ShieldIcon from "ShieldIcon" /* 10886 */;
+import RobotIcon from "RobotIcon" /* 12141 */;
+import WindowTopIcon from "WindowTopIcon" /* 13911 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18800 */;
+import BadgeIcon from "BadgeIcon" /* 19109 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19111 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -32,7 +32,7 @@ let obj5;
 let obj6;
 let size;
 let tmp7;
-const Badge_Badge = tmp7(6872);
+const Badge_Badge = tmp7(6873);
 function RowSection(rows) {
   let items;
   rows = rows.rows;

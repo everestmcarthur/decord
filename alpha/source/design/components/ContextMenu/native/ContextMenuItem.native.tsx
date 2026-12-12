@@ -1,14 +1,14 @@
-// Module ID: 15522
-// Function ID: 15523
+// Module ID: 15535
+// Function ID: 15536
 // Name: ContextMenuItem
-// Dependencies: [19, 17, 21, 1659, 5244, 10052, 575, 10053, 5772, 5778, 5777, 1712, 5761, 2]
+// Dependencies: [19, 17, 21, 1659, 5244, 10053, 575, 10054, 5773, 5779, 5778, 1712, 5762, 2]
 // Exports: ContextMenuItem
 
-// Module 15522 (ContextMenuItem)
+// Module 15535 (ContextMenuItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10052 */;
-import ContextMenuState from "ContextMenuState" /* 10053 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
+import ContextMenuState from "ContextMenuState" /* 10054 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

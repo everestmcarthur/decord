@@ -1,21 +1,21 @@
-// Module ID: 12518
-// Function ID: 12519
+// Module ID: 12528
+// Function ID: 12529
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5158, 1071, 21, 1113, 5244, 575, 7352, 11514, 5770, 1258, 12519, 5952, 5856, 5761, 6945, 6948, 7454, 5775, 2]
+// Dependencies: [5, 32, 19, 17, 5158, 1071, 21, 1113, 5244, 575, 7353, 11524, 5771, 1258, 12529, 5953, 5857, 5762, 6946, 6949, 7455, 5776, 2]
 
-// Module 12518 (GuildDisableCommunication)
+// Module 12528 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useMountEffectDefault from "useMountEffect" /* 5770 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6945 */;
-import TableRadioRow2 from "TableRadioRow" /* 6948 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7352 */;
-import TextArea2 from "TextArea" /* 7454 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11514 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useMountEffectDefault from "useMountEffect" /* 5771 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 6946 */;
+import TableRadioRow2 from "TableRadioRow" /* 6949 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
+import TextArea2 from "TextArea" /* 7455 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11524 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -135,7 +135,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -179,7 +179,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
             open("GUILD_COMMUNICATION_DISABLED_SUCCESS", obj);
             closure_129_2();
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c3 = 3;

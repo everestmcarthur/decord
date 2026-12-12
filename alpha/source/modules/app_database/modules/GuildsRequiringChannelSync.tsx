@@ -1,9 +1,9 @@
-// Module ID: 9814
-// Function ID: 9815
+// Module ID: 9815
+// Function ID: 9816
 // Name: GuildsRequiringChannelSync
 // Dependencies: [5097, 502, 5093, 5156, 5150, 5115, 5176, 1071, 5100, 1082, 1083, 3, 5122, 5166, 1271, 1258, 1407, 2]
 
-// Module 9814 (GuildsRequiringChannelSync)
+// Module 9815 (GuildsRequiringChannelSync)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;

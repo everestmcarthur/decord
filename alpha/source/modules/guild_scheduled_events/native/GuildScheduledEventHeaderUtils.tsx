@@ -1,16 +1,16 @@
-// Module ID: 9274
-// Function ID: 9275
+// Module ID: 9275
+// Function ID: 9276
 // Name: GuildScheduledEventHeaderUtils
-// Dependencies: [5871, 5099, 9145, 575, 9275, 1113, 8270, 9276, 2]
+// Dependencies: [5872, 5099, 9146, 575, 9276, 1113, 8271, 9277, 2]
 // Exports: getGuildScheduledEventHeaderProps
 
-// Module 9274 (GuildScheduledEventHeaderUtils)
+// Module 9275 (GuildScheduledEventHeaderUtils)
 import nativeDefault from "native" /* 575 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import ScheduleUtils from "ScheduleUtils" /* 9145 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9275 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9276 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5871 */;
+import ScheduleUtils from "ScheduleUtils" /* 9146 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9276 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9277 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -52,7 +52,7 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     const intl4 = tmp(1113).intl;
     let stringResult = intl4.string(tmp(1113).t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = tmp8(8270);
+      tmp8Result = tmp8(8271);
     }
     let entity_type;
     if (event != null) {
@@ -66,11 +66,11 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
     stringResult1 = stringResult;
     tmp8Result3 = tmp8Result;
   } else if (tmp7) {
-    tmp8Result3 = tmp8(9276);
+    tmp8Result3 = tmp8(9277);
     stringResult1 = startDateTimeString;
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else if (currentOrPastEvent) {
-    tmp8Result3 = tmp8(9276);
+    tmp8Result3 = tmp8(9277);
     const intl3 = tmp(1113).intl;
     stringResult1 = intl3.string(tmp(1113).t.WINqKV);
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;

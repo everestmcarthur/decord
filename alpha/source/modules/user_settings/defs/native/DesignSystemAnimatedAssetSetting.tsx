@@ -1,12 +1,12 @@
-// Module ID: 18020
-// Function ID: 18021
+// Module ID: 18039
+// Function ID: 18040
 // Name: DesignSystemAnimatedAssetSetting
-// Dependencies: [8484, 1071, 11874, 18021, 2]
+// Dependencies: [8485, 1071, 11882, 18040, 2]
 
-// Module 18020 (DesignSystemAnimatedAssetSetting)
+// Module 18039 (DesignSystemAnimatedAssetSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8484 */;
-import SettingBuilders from "SettingBuilders" /* 11874 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,19 +1,19 @@
-// Module ID: 17322
-// Function ID: 17323
+// Module ID: 17341
+// Function ID: 17342
 // Name: QuestDockEnrolledHeader
-// Dependencies: [32, 19, 17, 17216, 21, 575, 5244, 17250, 9734, 14595, 6108, 17290, 5799, 17260, 5761, 2]
+// Dependencies: [32, 19, 17, 17235, 21, 575, 5244, 17269, 9735, 14606, 6109, 17309, 5800, 17279, 5762, 2]
 
-// Module 17322 (QuestDockEnrolledHeader)
+// Module 17341 (QuestDockEnrolledHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5799 */;
-import QuestTypes from "QuestTypes" /* 6108 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9734 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14595 */;
-import QuestDockConstants from "QuestDockConstants" /* 17216 */;
-import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17250 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17260 */;
-import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17290 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14606 */;
+import QuestDockConstants from "QuestDockConstants" /* 17235 */;
+import QuestDockCreativeContext from "QuestDockCreativeContext" /* 17269 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17279 */;
+import useQuestJoinServerBarCopy from "useQuestJoinServerBarCopy" /* 17309 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -74,7 +74,7 @@ const memoResult = react.memo(function QuestDockEnrolledHeader() {
   const obj14 = { variant: tmp10, color: "mobile-text-heading-primary", lineClamp: 1, maxFontSizeMultiplier: 2, children: title };
   title = undefined;
   const obj13 = { style: tmp4.copy, children: items1 };
-  const Text = tmp(5761).Text;
+  const Text = tmp(5762).Text;
   if (questJoinServerBarCopy != null) {
     title = questJoinServerBarCopy.title;
   }
@@ -86,7 +86,7 @@ const memoResult = react.memo(function QuestDockEnrolledHeader() {
   if (scaledTextLineHeight + scaledTextLineHeight1 <= closure_9) {
     const obj15 = { variant: tmp12, color: "text-muted", lineClamp: 1, children: subtitle };
     subtitle = undefined;
-    const Text2 = tmp(5761).Text;
+    const Text2 = tmp(5762).Text;
     if (questJoinServerBarCopy != null) {
       subtitle = questJoinServerBarCopy.subtitle;
     }

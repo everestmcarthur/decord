@@ -1,16 +1,16 @@
-// Module ID: 8552
-// Function ID: 8553
+// Module ID: 8553
+// Function ID: 8554
 // Name: StageRaiseHandSystemMessage
-// Dependencies: [6079, 5093, 5176, 1071, 1113, 2195, 8470, 11, 5850, 8472, 8474, 2]
+// Dependencies: [6080, 5093, 5176, 1071, 1113, 2195, 8471, 11, 5851, 8473, 8475, 2]
 // Exports: createStageRaiseHandSystemMessage
 
-// Module 8552 (StageRaiseHandSystemMessage)
+// Module 8553 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl5 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8470 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8472 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6079 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import Constants from "Constants" /* 1071 */;
@@ -61,7 +61,7 @@ export function createStageRaiseHandSystemMessage(message) {
     if (participant != null) {
       rtsState = participant.rtsState;
     }
-    canResult = rtsState === tmp(5850).RequestToSpeakStates.REQUESTED_TO_SPEAK;
+    canResult = rtsState === tmp(5851).RequestToSpeakStates.REQUESTED_TO_SPEAK;
   }
   if (canResult) {
     canResult = toISOStringResult === toISOStringResult1;
@@ -84,6 +84,6 @@ export function createStageRaiseHandSystemMessage(message) {
       tmp10 = obj5;
     }
   }
-  const merged = Object.assign(tmp6(8474)(message));
+  const merged = Object.assign(tmp6(8475)(message));
   return obj3;
 }

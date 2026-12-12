@@ -1,13 +1,13 @@
-// Module ID: 17622
-// Function ID: 17623
+// Module ID: 17641
+// Function ID: 17642
 // Name: ChatSetting
-// Dependencies: [1071, 11874, 1113, 17623, 17625, 2]
+// Dependencies: [1071, 11882, 1113, 17642, 17644, 2]
 
-// Module 17622 (ChatSetting)
+// Module 17641 (ChatSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import ImageTextIcon from "ImageTextIcon" /* 17623 */;
-import SettingBuilders from "SettingBuilders" /* 11874 */;
+import ImageTextIcon from "ImageTextIcon" /* 17642 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

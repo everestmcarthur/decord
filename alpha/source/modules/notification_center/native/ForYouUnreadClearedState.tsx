@@ -1,16 +1,16 @@
-// Module ID: 18897
-// Function ID: 18898
+// Module ID: 18916
+// Function ID: 18917
 // Name: ForYouUnreadClearedState
-// Dependencies: [19, 17, 21, 5244, 575, 1188, 11495, 5761, 1113, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1188, 11505, 5762, 1113, 2]
 // Exports: ForYouUnreadClearedState
 
-// Module 18897 (ForYouUnreadClearedState)
+// Module 18916 (ForYouUnreadClearedState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11495 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11505 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

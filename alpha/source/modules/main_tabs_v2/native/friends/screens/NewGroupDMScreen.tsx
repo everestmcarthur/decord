@@ -1,25 +1,25 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19725
+// Function ID: 19726
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 5093, 15724, 5449, 1389, 9027, 1071, 21, 5244, 575, 8016, 9128, 8018, 12291, 5670, 504, 12167, 12171, 12166, 1258, 5952, 1113, 19702, 9088, 12172, 5951, 9105, 10751, 7987, 10726, 1188, 10610, 19635, 2]
+// Dependencies: [32, 5, 19, 17, 5093, 15742, 5449, 1389, 9028, 1071, 21, 5244, 575, 8017, 9129, 8019, 12302, 5671, 504, 12178, 12182, 12177, 1258, 5953, 1113, 19724, 9089, 12183, 5952, 9106, 10752, 7988, 10727, 1188, 10611, 19657, 2]
 // Exports: default
 
-// Module 19703 (NewGroupDMScreen)
+// Module 19725 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ToastUtils from "ToastUtils" /* 5951 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8016 */;
-import UserRowConstants from "UserRowConstants" /* 9027 */;
-import HeaderShared from "HeaderShared" /* 9088 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12172 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19702 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import UserRowConstants from "UserRowConstants" /* 9028 */;
+import HeaderShared from "HeaderShared" /* 9089 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12183 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19724 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15724 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 15742 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
@@ -62,7 +62,7 @@ let obj = function _handleOneRecipientInDM() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -140,7 +140,7 @@ obj = function _handleInviteUsers() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -212,7 +212,7 @@ obj = function _handleInviteUsers() {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "JSON", done: "JSON" };
                           }
                         } else {
                           try {
@@ -271,7 +271,7 @@ obj = function _handleInviteUsers() {
                                 obj.call(closure_3, false, true);
                                 length(c2[16])(closure_3);
                                 c2 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "JSON", done: "JSON" };
                               }
                               closure_3 = value;
                               length = 3;
@@ -497,7 +497,7 @@ export default function NewGroupDMScreen(navigation) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -582,7 +582,7 @@ export default function NewGroupDMScreen(navigation) {
           c3 = 0;
           closure_129_11(false);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp48) {
         locationPage = tmp48;
@@ -817,7 +817,7 @@ export default function NewGroupDMScreen(navigation) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -864,7 +864,7 @@ export default function NewGroupDMScreen(navigation) {
             closure_1_25(false);
           }
           channel = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp14) {
           channel = 3;
           throw tmp14;

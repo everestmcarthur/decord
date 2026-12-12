@@ -1,18 +1,18 @@
-// Module ID: 13347
-// Function ID: 13348
+// Module ID: 13357
+// Function ID: 13358
 // Name: NewMessageUserList
-// Dependencies: [32, 19, 17, 5093, 5186, 1389, 9027, 21, 5244, 575, 6631, 5299, 5857, 12, 10611, 1113, 5761, 10615, 10617, 13348, 13349, 2]
+// Dependencies: [32, 19, 17, 5093, 5186, 1389, 9028, 21, 5244, 575, 6632, 5299, 5858, 12, 10612, 1113, 5762, 10616, 10618, 13358, 13359, 2]
 // Exports: default, useSearchGDMNames
 
-// Module 13347 (NewMessageUserList)
+// Module 13357 (NewMessageUserList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useChannelName from "useChannelName" /* 5857 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6631 */;
-import UserRowConstants from "UserRowConstants" /* 9027 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
+import UserRowConstants from "UserRowConstants" /* 9028 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -49,7 +49,7 @@ function matchGroupDMRecipients(trimmed1, recipients) {
           toLocaleLowerCaseResult1 = globalName.toLocaleLowerCase();
         }
         if (null != toLocaleLowerCaseResult1) {
-          if (tmp19(6631)(trimmed1, tmp7)) {
+          if (tmp19(6632)(trimmed1, tmp7)) {
             obj.return();
             return 1;
           }
@@ -60,7 +60,7 @@ function matchGroupDMRecipients(trimmed1, recipients) {
           toLocaleLowerCaseResult2 = nickname.toLocaleLowerCase();
         }
         if (null != toLocaleLowerCaseResult2) {
-          if (tmp19(6631)(trimmed1, tmp12)) {
+          if (tmp19(6632)(trimmed1, tmp12)) {
             obj.return();
             return 1;
           }

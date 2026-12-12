@@ -1,13 +1,13 @@
-// Module ID: 11846
-// Function ID: 11847
+// Module ID: 11854
+// Function ID: 11855
 // Name: useGiftCodeErrorMessage
-// Dependencies: [32, 8366, 11839, 504, 6015, 1113, 5989, 2]
+// Dependencies: [32, 8367, 11847, 504, 6016, 1113, 5990, 2]
 // Exports: default
 
-// Module 11846 (useGiftCodeErrorMessage)
+// Module 11854 (useGiftCodeErrorMessage)
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8366 */;
-import GiftCodeStore from "GiftCodeStore" /* 11839 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8367 */;
+import GiftCodeStore from "GiftCodeStore" /* 11847 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 20330
-// Function ID: 20331
+// Module ID: 20352
+// Function ID: 20353
 // Name: CustomStatusManager
-// Dependencies: [7801, 1071, 5087, 7619, 5068, 10922, 5073, 1228, 10921, 2]
+// Dependencies: [7802, 1071, 5087, 7620, 5068, 10932, 5073, 1228, 10931, 2]
 
-// Module 20330 (CustomStatusManager)
+// Module 20352 (CustomStatusManager)
 import UserSettings from "UserSettings" /* 5068 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
 import Timers from "Timers" /* 5087 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

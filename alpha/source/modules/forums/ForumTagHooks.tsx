@@ -1,13 +1,13 @@
-// Module ID: 11051
-// Function ID: 11052
+// Module ID: 11061
+// Function ID: 11062
 // Name: ForumTagHooks
-// Dependencies: [19, 5093, 5176, 1082, 504, 1257, 11052, 2]
+// Dependencies: [19, 5093, 5176, 1082, 504, 1257, 11062, 2]
 // Exports: useAppliedTags, useAvailableTags, useSomeAppliedTags, useVisibleAppliedForumTags, useVisibleForumTags
 
-// Module 11051 (ForumTagHooks)
+// Module 11061 (ForumTagHooks)
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ReportToModUtils from "ReportToModUtils" /* 11052 */;
+import ReportToModUtils from "ReportToModUtils" /* 11062 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

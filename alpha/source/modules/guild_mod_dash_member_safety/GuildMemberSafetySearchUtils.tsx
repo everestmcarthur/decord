@@ -1,11 +1,11 @@
-// Module ID: 9791
-// Function ID: 9792
+// Module ID: 9792
+// Function ID: 9793
 // Name: GuildMemberSafetySearchUtils
-// Dependencies: [8312, 2]
+// Dependencies: [8313, 2]
 // Exports: splitQuery
 
-// Module 9791 (GuildMemberSafetySearchUtils)
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8312 */;
+// Module 9792 (GuildMemberSafetySearchUtils)
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8313 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_mod_dash_member_safety/GuildMemberSafetySearchUtils.tsx");

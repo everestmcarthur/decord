@@ -1,8 +1,8 @@
-// Module ID: 17345
-// Function ID: 17346
+// Module ID: 17364
+// Function ID: 17365
 // Dependencies: [2]
 
-// Module 17345
+// Module 17364
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/BG_Smoke_Full_FigmaMatched_Frame0.png.js");

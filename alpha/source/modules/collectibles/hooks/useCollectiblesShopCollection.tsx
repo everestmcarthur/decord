@@ -1,15 +1,15 @@
-// Module ID: 18095
-// Function ID: 18096
+// Module ID: 18114
+// Function ID: 18115
 // Name: useCollectiblesShopCollection
-// Dependencies: [19, 8778, 8351, 9580, 9581, 504, 9577, 9584, 2]
+// Dependencies: [19, 8779, 8352, 9581, 9582, 504, 9578, 9585, 2]
 // Exports: default
 
-// Module 18095 (useCollectiblesShopCollection)
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9581 */;
-import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9584 */;
+// Module 18114 (useCollectiblesShopCollection)
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9582 */;
+import StorefrontCollectionActionCreators from "StorefrontCollectionActionCreators" /* 9585 */;
 import react from "react" /* 19 */;
-import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8778 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8351 */;
+import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8779 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8352 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/collectibles/hooks/useCollectiblesShopCollection.tsx");

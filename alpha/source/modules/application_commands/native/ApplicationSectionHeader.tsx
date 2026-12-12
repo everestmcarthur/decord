@@ -1,10 +1,10 @@
-// Module ID: 13391
-// Function ID: 13392
+// Module ID: 13401
+// Function ID: 13402
 // Name: ApplicationSectionHeader
-// Dependencies: [19, 17, 5156, 21, 5244, 575, 504, 13209, 1113, 5957, 5761, 2]
+// Dependencies: [19, 17, 5156, 21, 5244, 575, 504, 13219, 1113, 5958, 5762, 2]
 // Exports: default
 
-// Module 13391 (ApplicationSectionHeader)
+// Module 13401 (ApplicationSectionHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
@@ -49,7 +49,7 @@ export default function ApplicationSectionHeader(section) {
       }
     }
   });
-  const obj2 = section(13209);
+  const obj2 = section(13219);
   const applicationCommandsIconSource = obj2.getApplicationCommandsIconSource(section, stateFromStores);
   let nick;
   if (stateFromStores != null) {
@@ -67,9 +67,9 @@ export default function ApplicationSectionHeader(section) {
   const tmp8 = View;
   if (tmp9) {
     const obj4 = { style: tmp.applicationIcon, source: applicationCommandsIconSource };
-    tmp9 = closure_5(guildId(5957), obj4);
+    tmp9 = closure_5(guildId(5958), obj4);
   }
-  items1 = [tmp9, closure_5(tmp2(5761).Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name })];
+  items1 = [tmp9, closure_5(tmp2(5762).Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name })];
   return tmp7(tmp8, obj3);
 };
 export const APPLICATION_SECTION_HEADER_HEIGHT = 32;

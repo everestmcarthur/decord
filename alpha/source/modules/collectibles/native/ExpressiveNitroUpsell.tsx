@@ -1,19 +1,19 @@
-// Module ID: 14846
-// Function ID: 14847
+// Module ID: 14857
+// Function ID: 14858
 // Name: ExpressiveNitroUpsell
-// Dependencies: [19, 17, 1073, 21, 5244, 575, 671, 5752, 5670, 14847, 2125, 7693, 1113, 5761, 5788, 1381, 8763, 7719, 2]
+// Dependencies: [19, 17, 1073, 21, 5244, 575, 671, 5753, 5671, 14858, 2125, 7694, 1113, 5762, 5789, 1381, 8764, 7720, 2]
 // Exports: default
 
-// Module 14846 (ExpressiveNitroUpsell)
+// Module 14857 (ExpressiveNitroUpsell)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl3 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import LinearGradientDefault from "LinearGradient" /* 5788 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -60,12 +60,12 @@ export default function _default(onTrackPress) {
   importDefault = tmp;
   let tmp5 = onTrackPress;
   const tmp4 = _modDef671;
-  let obj = onTrackPress(5752);
+  let obj = onTrackPress(5753);
   const tmp4Result = tmp4(obj.useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_START));
   const alphaResult = tmp4Result.alpha(0.4);
   const hexResult = alphaResult.hex();
   const tmp7 = _modDef671;
-  const obj4 = onTrackPress(5752);
+  const obj4 = onTrackPress(5753);
   let items = [onTrackPress];
   const tmp7Result = tmp7(obj4.useToken(nativeDefault.colors.EXPRESSIVE_GRADIENT_NITRO_PINK_END));
   const items1 = [tmp.strikedPrice];
@@ -82,7 +82,7 @@ export default function _default(onTrackPress) {
     ActionSheetActionCreatorsDefault;
     const obj = { analyticsLocations: items, title: intl.string(intl3.t.XcOMLu), description: intl2.string(intl3.t.JhE8nA) };
     items = [];
-    const tmp5 = asyncRequire(14847, dependencyMap.paths);
+    const tmp5 = asyncRequire(14858, dependencyMap.paths);
     items[0] = AnalyticsLocationDefault.COLLECTIBLES_SHOP_DETAILS_MODAL;
     intl = intl3.intl;
     intl2 = intl3.intl;
@@ -101,7 +101,7 @@ export default function _default(onTrackPress) {
   items2 = [hexResult, hexResult1];
   items3 = [closure_7(LinearGradientDefault, obj3), , ];
   const items4 = [tmp.nitroUpsellSavings, ];
-  const Text = onTrackPress(5761).Text;
+  const Text = onTrackPress(5762).Text;
   let androidTextPadding;
   const obj9 = onTrackPress(1381);
   const tmp13 = closure_4;
@@ -114,9 +114,9 @@ export default function _default(onTrackPress) {
   items3[1] = closure_7(Text, obj5);
   const obj6 = { style: tmp.nitroUpsellCta, children: items5 };
   const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm", style: tmp.nitroUpsellIcon };
-  const NitroWheelIcon = tmp5(8763).NitroWheelIcon;
+  const NitroWheelIcon = tmp5(8764).NitroWheelIcon;
   items5 = [closure_7(NitroWheelIcon, obj7), , ];
-  const Text2 = tmp5(5761).Text;
+  const Text2 = tmp5(5762).Text;
   let androidTextPadding1;
   const tmp16 = closure_5;
   const tmp5Result = tmp5(1381);
@@ -127,7 +127,7 @@ export default function _default(onTrackPress) {
   intl2 = tmp5(1113).intl;
   items5[1] = closure_7(Text2, obj8);
   const obj10 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "xs", style: tmp.nitroUpsellChevron };
-  const ChevronSmallRightIcon = tmp5(7719).ChevronSmallRightIcon;
+  const ChevronSmallRightIcon = tmp5(7720).ChevronSmallRightIcon;
   items5[2] = closure_7(ChevronSmallRightIcon, obj10);
   items3[2] = closure_8(tmp16, obj6);
   return closure_8(tmp13, obj2);

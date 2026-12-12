@@ -1,10 +1,10 @@
-// Module ID: 17394
-// Function ID: 17395
+// Module ID: 17413
+// Function ID: 17414
 // Name: getGuildRoleSubscriptionPreviewTime
 // Dependencies: [5065, 2]
 // Exports: default
 
-// Module 17394 (getGuildRoleSubscriptionPreviewTime)
+// Module 17413 (getGuildRoleSubscriptionPreviewTime)
 import DateUtils from "DateUtils" /* 5065 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,16 @@
 // Module ID: 16269
 // Function ID: 16270
-// Dependencies: [16248]
+// Dependencies: [16270]
 
 // Module 16269
-import _mod16248 from "module_16248" /* 16248 */;
+import _mod16270 from "module_16270" /* 16270 */;
 
-const tmp = _mod16248.navigator && _mod16248.navigator.userAgent;
-let str = "";
-if (tmp) {
-  const _String = String;
-  str = String(tmp);
-}
 
-export default str;
+export default !_mod16270(() => {
+  const obj = {
+    get() {
+      return 7;
+    }
+  };
+  return 7 !== Object.defineProperty({}, 1, obj)[1];
+});

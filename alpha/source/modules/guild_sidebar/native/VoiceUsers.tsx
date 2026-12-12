@@ -1,18 +1,18 @@
-// Module ID: 18397
-// Function ID: 18398
+// Module ID: 18416
+// Function ID: 18417
 // Name: VoiceUsers
-// Dependencies: [19, 17, 5156, 21, 5244, 575, 10950, 9105, 9317, 504, 18398, 5799, 1113, 13544, 5761, 18402, 12479, 18403, 2]
+// Dependencies: [19, 17, 5156, 21, 5244, 575, 10960, 9106, 9318, 504, 18417, 5800, 1113, 13554, 5762, 18421, 12489, 18422, 2]
 // Exports: default, getAudienceItemHeight
 
-// Module 18397 (VoiceUsers)
+// Module 18416 (VoiceUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5799 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9105 */;
-import ChannelListLayout from "ChannelListLayout" /* 10950 */;
-import HeadphonesIcon from "HeadphonesIcon" /* 13544 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9106 */;
+import ChannelListLayout from "ChannelListLayout" /* 10960 */;
+import HeadphonesIcon from "HeadphonesIcon" /* 13554 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import Fragment from "Fragment" /* 21 */;
@@ -82,10 +82,10 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   const collapsed = voiceState.collapsed;
   const voiceState2 = voiceState.voiceState;
   const isFirst = voiceState.isFirst;
-  const tmp3 = closure_11(channel(9105)());
-  const withLocalSelfMuteDeaf = user(9317).withLocalSelfMuteDeaf;
-  user(9317);
-  let obj = user(9317);
+  const tmp3 = closure_11(channel(9106)());
+  const withLocalSelfMuteDeaf = user(9318).withLocalSelfMuteDeaf;
+  user(9318);
+  let obj = user(9318);
   const result = withLocalSelfMuteDeaf(voiceState2, obj.useLocalSelfMuteDeaf());
   const items = [GuildMemberStore];
   const items1 = [channel.guild_id, user.id];
@@ -106,7 +106,7 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   }
   const obj3 = { style: userCollapsedOverlap, children: closure_6(tmpResult, obj6, user.id) };
   obj6 = { user, member, mute: null, deaf: null, selfVideo: null, selfMute: null, selfDeaf: null, suppress: null, collapsed, sessionId: result.sessionId, channel, isGuest };
-  tmpResult = tmp(18398);
+  tmpResult = tmp(18417);
   if (member == null) {
     member = storeMember;
   }

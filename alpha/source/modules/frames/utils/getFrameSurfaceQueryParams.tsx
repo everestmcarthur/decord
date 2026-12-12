@@ -1,10 +1,10 @@
-// Module ID: 20016
-// Function ID: 20017
+// Module ID: 20038
+// Function ID: 20039
 // Name: getFrameSurfaceQueryParams
 // Dependencies: [5436, 38, 2]
 // Exports: default
 
-// Module 20016 (getFrameSurfaceQueryParams)
+// Module 20038 (getFrameSurfaceQueryParams)
 import _modDef38 from "module_38" /* 38 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 17653
-// Function ID: 17654
+// Module ID: 17672
+// Function ID: 17673
 // Name: FamilyCenterAgeGroupPrefetch
-// Dependencies: [8345, 8347, 2]
+// Dependencies: [8346, 8348, 2]
 // Exports: prefetchFamilyCenterAgeGroup
 
-// Module 17653 (FamilyCenterAgeGroupPrefetch)
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8347 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8345 */;
+// Module 17672 (FamilyCenterAgeGroupPrefetch)
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8348 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8346 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterAgeGroupPrefetch.tsx");

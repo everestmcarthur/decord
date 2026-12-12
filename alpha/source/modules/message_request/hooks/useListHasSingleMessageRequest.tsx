@@ -1,10 +1,10 @@
-// Module ID: 19842
-// Function ID: 19843
+// Module ID: 19864
+// Function ID: 19865
 // Name: useListHasSingleMessageRequest
-// Dependencies: [19, 5430, 5431, 19843, 504, 6709, 19844, 2]
+// Dependencies: [19, 5430, 5431, 19865, 504, 6710, 19866, 2]
 // Exports: useListHasSingleMessageRequest, useListHasSingleSpamMessageRequest
 
-// Module 19842 (useListHasSingleMessageRequest)
+// Module 19864 (useListHasSingleMessageRequest)
 import react_mod from "react" /* 19 */;
 import MessageRequestStore from "MessageRequestStore" /* 5430 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;

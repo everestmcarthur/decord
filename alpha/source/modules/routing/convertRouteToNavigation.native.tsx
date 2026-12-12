@@ -1,19 +1,19 @@
-// Module ID: 14582
-// Function ID: 14583
+// Module ID: 14593
+// Function ID: 14594
 // Name: convertRouteToNavigation
-// Dependencies: [1071, 5100, 9113, 5418, 5415, 5416, 5281, 5294, 5626, 10838, 2]
+// Dependencies: [1071, 5100, 9114, 5418, 5415, 5416, 5281, 5294, 5627, 10839, 2]
 // Exports: convertRouteToNavigation
 
-// Module 14582 (convertRouteToNavigation)
+// Module 14593 (convertRouteToNavigation)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
 import matchPathCompat from "matchPathCompat" /* 5281 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import useChatLayout from "useChatLayout" /* 5418 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5626 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9113 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10838 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9114 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10839 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

@@ -1,14 +1,14 @@
-// Module ID: 14016
-// Function ID: 14017
+// Module ID: 14027
+// Function ID: 14028
 // Name: ExperimentalMythicIcon
-// Dependencies: [19, 21, 575, 5956, 14017, 2]
+// Dependencies: [19, 21, 575, 5957, 14028, 2]
 // Exports: ExperimentalMythicIcon
 
-// Module 14016 (ExperimentalMythicIcon)
+// Module 14027 (ExperimentalMythicIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5956 */;
-import AssetRegistry from "AssetRegistry" /* 14017 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 14028 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

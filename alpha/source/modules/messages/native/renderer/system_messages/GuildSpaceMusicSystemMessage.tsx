@@ -1,21 +1,21 @@
-// Module ID: 8661
-// Function ID: 8662
+// Module ID: 8662
+// Function ID: 8663
 // Name: GuildSpaceMusicSystemMessage
-// Dependencies: [5093, 6084, 1389, 5244, 575, 8460, 8461, 5856, 8470, 1113, 8472, 8446, 8662, 8474, 2]
+// Dependencies: [5093, 6085, 1389, 5244, 575, 8461, 8462, 5857, 8471, 1113, 8473, 8447, 8663, 8475, 2]
 // Exports: createGuildSpaceMusicSystemMessage
 
-// Module 8661 (GuildSpaceMusicSystemMessage)
+// Module 8662 (GuildSpaceMusicSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8446 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8460 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8461 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8470 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8472 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8474 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8662 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8461 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8462 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8471 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8473 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8475 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8663 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6084 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

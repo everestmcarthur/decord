@@ -1,20 +1,20 @@
-// Module ID: 14933
-// Function ID: 14934
+// Module ID: 14944
+// Function ID: 14945
 // Name: VoiceChannelLinkEmbed
-// Dependencies: [32, 17, 5111, 5093, 5115, 5176, 5186, 1389, 1071, 5872, 8444, 1416, 1381, 1113, 6754, 5857, 2]
+// Dependencies: [32, 17, 5111, 5093, 5115, 5176, 5186, 1389, 1071, 5873, 8445, 1416, 1381, 1113, 6755, 5858, 2]
 // Exports: createVoiceChannelLinkEmbed
 
-// Module 14933 (VoiceChannelLinkEmbed)
+// Module 14944 (VoiceChannelLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import GuildRecord from "GuildRecord" /* 5111 */;
-import useChannelName from "useChannelName" /* 5857 */;
-import Constants2 from "Constants" /* 5872 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8444 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import Constants2 from "Constants" /* 5873 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;

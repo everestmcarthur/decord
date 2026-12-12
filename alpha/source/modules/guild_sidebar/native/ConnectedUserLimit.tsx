@@ -1,17 +1,17 @@
-// Module ID: 18395
-// Function ID: 18396
+// Module ID: 18414
+// Function ID: 18415
 // Name: ConnectedUserLimit
-// Dependencies: [19, 21, 9307, 18396, 2]
+// Dependencies: [19, 21, 9308, 18415, 2]
 // Exports: ConnectedUserLimit
 
-// Module 18395 (ConnectedUserLimit)
+// Module 18414 (ConnectedUserLimit)
 import Fragment from "Fragment" /* 21 */;
-import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 9307 */;
+import useChannelVideoLimitDefault from "useChannelVideoLimit" /* 9308 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const VoiceChannelUserLimitDefault = tmp(18396);
+const VoiceChannelUserLimitDefault = tmp(18415);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/guild_sidebar/native/ConnectedUserLimit.tsx");
 

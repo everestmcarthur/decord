@@ -1,17 +1,17 @@
-// Module ID: 17674
-// Function ID: 17675
+// Module ID: 17693
+// Function ID: 17694
 // Name: UserSettingsCommunityNotifications
-// Dependencies: [19, 10907, 21, 5244, 575, 504, 11, 8251, 5760, 6947, 7711, 1113, 5073, 2]
+// Dependencies: [19, 10917, 21, 5244, 575, 504, 11, 8252, 5761, 6948, 7712, 1113, 5073, 2]
 // Exports: default
 
-// Module 17674 (UserSettingsCommunityNotifications)
+// Module 17693 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
-import TableRowGroup2 from "TableRowGroup" /* 6947 */;
-import TableSwitchRow3 from "TableSwitchRow" /* 7711 */;
+import TableRowGroup2 from "TableRowGroup" /* 6948 */;
+import TableSwitchRow3 from "TableSwitchRow" /* 7712 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10907 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 10917 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ export default function UserSettingsCommunityNotifications() {
   let tmp5 = null;
   if (0 !== keys.length) {
     let obj3 = { children: closure_4(Stack, obj4) };
-    const Form = tmp2(8251).Form;
+    const Form = tmp2(8252).Form;
     obj4 = {
       spacing: 24,
       style: tmp.container,
@@ -79,7 +79,7 @@ export default function UserSettingsCommunityNotifications() {
           return hasOwnProperty(TableRowGroup, obj, item);
         })
     };
-    Stack = tmp2(5760).Stack;
+    Stack = tmp2(5761).Stack;
     tmp5 = closure_4(Form, obj3);
   }
   return tmp5;

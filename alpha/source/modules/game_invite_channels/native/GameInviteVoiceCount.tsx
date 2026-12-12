@@ -1,10 +1,10 @@
-// Module ID: 12483
-// Function ID: 12484
+// Module ID: 12493
+// Function ID: 12494
 // Name: GameInviteVoiceCount
-// Dependencies: [19, 17, 5450, 21, 5244, 504, 6825, 575, 5761, 2]
+// Dependencies: [19, 17, 5450, 21, 5244, 504, 6826, 575, 5762, 2]
 // Exports: default
 
-// Module 12483 (GameInviteVoiceCount)
+// Module 12493 (GameInviteVoiceCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
@@ -32,10 +32,10 @@ export default function GameInviteVoiceCount(channel) {
   if (0 !== stateFromStores) {
     const obj2 = { style: tmp.container, children: items2 };
     const obj3 = { size: "xs", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const VoiceNormalIcon = tmp2(6825).VoiceNormalIcon;
+    const VoiceNormalIcon = tmp2(6826).VoiceNormalIcon;
     items2 = [closure_5(VoiceNormalIcon, obj3), ];
     const obj4 = { variant: "body-sm/medium", color: "text-feedback-positive", children: stateFromStores };
-    items2[1] = closure_5(channel(5761).Text, obj4);
+    items2[1] = closure_5(channel(5762).Text, obj4);
     tmp5 = closure_6(View, obj2);
   }
   return tmp5;

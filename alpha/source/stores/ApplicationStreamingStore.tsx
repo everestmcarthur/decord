@@ -1,20 +1,20 @@
-// Module ID: 5821
-// Function ID: 5822
+// Module ID: 5822
+// Function ID: 5823
 // Name: ApplicationStreamingStore
-// Dependencies: [5443, 2145, 502, 5093, 5115, 2137, 5176, 5449, 5147, 5445, 1071, 5818, 1088, 5822, 5823, 5250, 5824, 5825, 2125, 5846, 504, 5934, 572, 2]
+// Dependencies: [5443, 2145, 502, 5093, 5115, 2137, 5176, 5449, 5147, 5445, 1071, 5819, 1088, 5823, 5824, 5250, 5825, 5826, 2125, 5847, 504, 5935, 572, 2]
 
-// Module 5821 (ApplicationStreamingStore)
+// Module 5822 (ApplicationStreamingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
-import Constants2 from "Constants" /* 5818 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5822 */;
-import _slicedToArrayDefault from "_slicedToArray" /* 5823 */;
-import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5824 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5846 */;
-import canSpectateDefault from "canSpectate" /* 5934 */;
+import Constants2 from "Constants" /* 5819 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
+import _slicedToArrayDefault from "_slicedToArray" /* 5824 */;
+import getTitleFromPickedStreamContentDefault from "getTitleFromPickedStreamContent" /* 5825 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5847 */;
+import canSpectateDefault from "canSpectate" /* 5935 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -718,7 +718,7 @@ let obj = {
     let streamType;
     ({ streamType, guildId, channelId, pid, sourceId } = arg0);
     ({ sourceName, sourceIcon, previewDisabled } = arg0);
-    const obj = sourceId(5822);
+    const obj = sourceId(5823);
     const obj2 = { streamType, guildId, channelId, ownerId: AuthenticationStore.getId() };
     const encodeStreamKeyResult = obj.encodeStreamKey(obj2);
     let startsWithResult;
@@ -825,7 +825,7 @@ let obj = {
       } else if (reason === constants3.SAFETY_GUILD_RATE_LIMITED) {
         const obj = StreamKeyUtils;
         guildId = obj.decodeStreamKey(streamKey).guildId;
-        const promise = asyncRequire(5825, dependencyMap.paths);
+        const promise = asyncRequire(5826, dependencyMap.paths);
         promise.then((result) => {
           result.default(guildId);
         });

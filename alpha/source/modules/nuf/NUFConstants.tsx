@@ -1,9 +1,9 @@
-// Module ID: 13729
-// Function ID: 13730
+// Module ID: 13739
+// Function ID: 13740
 // Name: NUFConstants
 // Dependencies: [2]
 
-// Module 13729 (NUFConstants)
+// Module 13739 (NUFConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/NUFConstants.tsx");

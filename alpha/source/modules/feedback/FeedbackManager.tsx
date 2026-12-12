@@ -1,16 +1,16 @@
-// Module ID: 20356
-// Function ID: 20357
+// Module ID: 20378
+// Function ID: 20379
 // Name: feedback/FeedbackManager
-// Dependencies: [7724, 20357, 12051, 20358, 5068, 510, 12, 7619, 2]
+// Dependencies: [7725, 20379, 12062, 20380, 5068, 510, 12, 7620, 2]
 
-// Module 20356 (feedback/FeedbackManager)
+// Module 20378 (feedback/FeedbackManager)
 import _mod12 from "module_12" /* 12 */;
 import UserSettings from "UserSettings" /* 5068 */;
-import FeedbackConfig from "FeedbackConfig" /* 20358 */;
-import HotspotStore from "hotspot/HotspotStore" /* 7724 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20357 */;
-import Constants from "Constants" /* 12051 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import FeedbackConfig from "FeedbackConfig" /* 20380 */;
+import HotspotStore from "hotspot/HotspotStore" /* 7725 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20379 */;
+import Constants from "Constants" /* 12062 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let _require, optOutExpiryTime;

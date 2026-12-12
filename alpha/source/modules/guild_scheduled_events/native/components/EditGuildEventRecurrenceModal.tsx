@@ -1,22 +1,22 @@
-// Module ID: 9154
-// Function ID: 9155
+// Module ID: 9155
+// Function ID: 9156
 // Name: EditGuildEventRecurrenceModal
-// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 1634, 9149, 9145, 9155, 2024, 9156, 5775, 1113, 9163, 9158, 9164, 9165, 5761, 7368, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5244, 575, 1634, 9150, 9146, 9156, 2024, 9157, 5776, 1113, 9164, 9159, 9165, 9166, 5762, 7369, 2]
 // Exports: default
 
-// Module 9154 (EditGuildEventRecurrenceModal)
+// Module 9155 (EditGuildEventRecurrenceModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useEventExceptionDefault from "useEventException" /* 9149 */;
-import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9155 */;
-import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9156 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9158 */;
-import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9163 */;
-import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9164 */;
-import GuildEventScheduleDefault from "GuildEventSchedule" /* 9165 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useEventExceptionDefault from "useEventException" /* 9150 */;
+import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9156 */;
+import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9157 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9159 */;
+import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9164 */;
+import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9165 */;
+import GuildEventScheduleDefault from "GuildEventSchedule" /* 9166 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -77,7 +77,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -113,7 +113,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
             closure_128_1();
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp12) {
           c2 = 3;
           throw tmp12;
@@ -140,9 +140,9 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   ({ left, right } = tmp2);
   let tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
-  obj = guildEvent(9145);
+  obj = guildEvent(9146);
   const baseScheduleForRecurrence = obj.getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj2 = guildEvent(9145);
+  let obj2 = guildEvent(9146);
   const scheduleForRecurrenceWithException = obj2.getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp3);
   [c5, c6] = _slicedToArray(react.useState(scheduleForRecurrenceWithException), 2);
   const tmp6 = _slicedToArray(react.useState(scheduleForRecurrenceWithException), 2);
@@ -175,7 +175,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
     },
     disabled: null != first
   };
-  const Button = guildEvent(5775).Button;
+  const Button = guildEvent(5776).Button;
   intl = guildEvent(1113).intl;
   const action = closure_8(Button, obj3);
   let obj4 = {
@@ -207,7 +207,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
     },
     fullscreen: true
   };
-  let obj5 = { style: items1, children: closure_8(guildEvent(7368).Navigator, obj6) };
+  let obj5 = { style: items1, children: closure_8(guildEvent(7369).Navigator, obj6) };
   items1 = [tmp.container, { paddingLeft: left, paddingRight: right }];
   obj6 = { screens: { [closure_11.TIME]: obj4 }, initialRouteName: obj.TIME, cardShadowEnabled: false, cardOverlayEnabled: false, cardStyle: tmp.cardStyle };
   return closure_8(first, obj5);

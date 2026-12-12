@@ -1,23 +1,23 @@
-// Module ID: 9984
-// Function ID: 9985
+// Module ID: 9985
+// Function ID: 9986
 // Name: ThreadCreationHooks
-// Dependencies: [32, 5, 19, 9120, 502, 5093, 8280, 6167, 9985, 1112, 1071, 5249, 7774, 8648, 9211, 1113, 9986, 11, 1287, 8303, 9987, 8650, 1407, 6570, 9989, 8279, 5620, 6062, 5668, 572, 5251, 1088, 10826, 14256, 2]
+// Dependencies: [32, 5, 19, 9121, 502, 5093, 8281, 6168, 9986, 1112, 1071, 5249, 7775, 8649, 9212, 1113, 9987, 11, 1287, 8304, 9988, 8651, 1407, 6571, 9990, 8280, 5621, 6063, 5669, 572, 5251, 1088, 10827, 14267, 2]
 // Exports: createThread, useCreateForumPostCommon, useCreateThreadCommon, usePrivateThreadMode
 
-// Module 9984 (ThreadCreationHooks)
+// Module 9985 (ThreadCreationHooks)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import MessageConstants from "MessageConstants" /* 5249 */;
-import ThreadHooks from "ThreadHooks" /* 7774 */;
-import DraftStore from "DraftStore" /* 8280 */;
-import MessageParserDefault from "MessageParser" /* 8648 */;
-import SlowmodeStore from "SlowmodeStore" /* 9985 */;
+import ThreadHooks from "ThreadHooks" /* 7775 */;
+import DraftStore from "DraftStore" /* 8281 */;
+import MessageParserDefault from "MessageParser" /* 8649 */;
+import SlowmodeStore from "SlowmodeStore" /* 9986 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9120 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9121 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6167 */;
+import MessageStore from "MessageStore" /* 6168 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ function getDefaultThreadName(stateFromStores, parentMessageId) {
       str3 = "";
     }
     const str4 = unparse(str3, stateFromStores.id, true);
-    const tmp17Result = tmp17(9211);
+    const tmp17Result = tmp17(9212);
     const str6 = tmp17Result(str4.split("\n")[0], true);
     let str7 = str6.replace(/^[ #-]+/, "");
     const items = [];
@@ -174,7 +174,7 @@ let obj = function _createThread_() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -588,7 +588,7 @@ export function useCreateThreadCommon(parentChannel) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -688,7 +688,7 @@ export function useCreateThreadCommon(parentChannel) {
             obj = parentMessageId(threadSettings[20]);
             obj.clearAll(user.id, closure_2_9.FirstThreadMessage);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp41) {
           c7 = 3;
@@ -773,7 +773,7 @@ export function useCreateForumPostCommon(parentChannel) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let tmp90;

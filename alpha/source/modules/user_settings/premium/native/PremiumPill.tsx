@@ -1,10 +1,10 @@
-// Module ID: 6048
-// Function ID: 6049
+// Module ID: 6049
+// Function ID: 6050
 // Name: PremiumPill
-// Dependencies: [19, 17, 21, 5244, 575, 6049, 6050, 6052, 1113, 5761, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 6050, 6051, 6053, 1113, 5762, 2]
 // Exports: PremiumPill
 
-// Module 6048 (PremiumPill)
+// Module 6049 (PremiumPill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

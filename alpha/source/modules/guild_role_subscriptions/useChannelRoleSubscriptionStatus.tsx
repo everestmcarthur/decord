@@ -1,10 +1,10 @@
-// Module ID: 6737
-// Function ID: 6738
+// Module ID: 6738
+// Function ID: 6739
 // Name: useChannelRoleSubscriptionStatus
 // Dependencies: [5148, 5093, 5176, 1071, 504, 2]
 // Exports: default
 
-// Module 6737 (useChannelRoleSubscriptionStatus)
+// Module 6738 (useChannelRoleSubscriptionStatus)
 import Constants from "Constants" /* 1071 */;
 import GatedChannelStore from "GatedChannelStore" /* 5148 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

@@ -1,18 +1,18 @@
-// Module ID: 18367
-// Function ID: 18368
+// Module ID: 18386
+// Function ID: 18387
 // Name: HappeningNowCardUser
-// Dependencies: [19, 17, 5622, 1389, 17458, 1071, 21, 1188, 5244, 7666, 504, 1258, 5812, 2125, 5299, 9261, 17459, 8902, 2]
+// Dependencies: [19, 17, 5623, 1389, 17477, 1071, 21, 1188, 5244, 7667, 504, 1258, 5813, 2125, 5299, 9262, 17478, 8903, 2]
 
-// Module 18367 (HappeningNowCardUser)
+// Module 18386 (HappeningNowCardUser)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17458 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17477 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5622 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -55,7 +55,7 @@ const memoResult = react.memo(function HappeningNowCardUser(index) {
     obj.track(AnalyticEvents.ACTIVITY_CARD_CLICKED, obj2);
     const tmp = dependencyMap;
     if (null != stateFromStores) {
-      const promise = asyncRequire(5812, tmp.paths);
+      const promise = asyncRequire(5813, tmp.paths);
       promise.then((result) => {
         const obj = { userId: localUser.id, localUser, sourceAnalyticsLocations };
         return result.default(obj);

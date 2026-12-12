@@ -1,14 +1,30 @@
 // Module ID: 16038
 // Function ID: 16039
-// Dependencies: [16021]
+// Dependencies: [16039]
 
 // Module 16038
-import _mod16021 from "module_16021" /* 16021 */;
+import _mod16039 from "module_16039" /* 16039 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16021(arg0, arg2);
-  const tmp = new _mod16021(arg1, arg2);
-  const tmp2 = obj.compare(tmp) || obj.compareBuild(tmp);
-  return tmp2;
+export default function(arg0, arg1) {
+  let flag = arg2;
+  if (arg2 === undefined) {
+    flag = false;
+  }
+  if (arg0 instanceof _mod16039) {
+    return arg0;
+  } else {
+    try {
+      const self = this;
+      const self2 = this;
+      const tmp5 = new _mod16039(arg0, arg1);
+      return tmp5;
+    } catch (tmp7) {
+      if (flag) {
+        throw tmp7;
+      } else {
+        return null;
+      }
+    }
+  }
 };

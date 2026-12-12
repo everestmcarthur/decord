@@ -1,9 +1,9 @@
-// Module ID: 9218
-// Function ID: 9219
+// Module ID: 9219
+// Function ID: 9220
 // Name: GuildEmbeddedApplicationUnsupportedReason
 // Dependencies: [2]
 
-// Module 9218 (GuildEmbeddedApplicationUnsupportedReason)
+// Module 9219 (GuildEmbeddedApplicationUnsupportedReason)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/GuildEmbeddedApplicationUnsupportedReason.tsx");

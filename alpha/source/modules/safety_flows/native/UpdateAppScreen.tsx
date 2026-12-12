@@ -1,15 +1,15 @@
-// Module ID: 21050
-// Function ID: 21051
+// Module ID: 21072
+// Function ID: 21073
 // Name: UpdateAppScreen
-// Dependencies: [17, 21, 5244, 575, 5761, 1113, 3247, 5775, 2]
+// Dependencies: [17, 21, 5244, 575, 5762, 1113, 3247, 5776, 2]
 // Exports: default
 
-// Module 21050 (UpdateAppScreen)
+// Module 21072 (UpdateAppScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef3247 from "module_3247" /* 3247 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

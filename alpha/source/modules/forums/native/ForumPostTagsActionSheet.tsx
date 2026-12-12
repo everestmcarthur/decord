@@ -1,15 +1,15 @@
-// Module ID: 11519
-// Function ID: 11520
+// Module ID: 11529
+// Function ID: 11530
 // Name: ForumPostTagsActionSheet
-// Dependencies: [32, 19, 17, 8292, 21, 5244, 1113, 11051, 7708, 7651, 11520, 5775, 9122, 5670, 2]
+// Dependencies: [32, 19, 17, 8293, 21, 5244, 1113, 11061, 7709, 7652, 11530, 5776, 9123, 5671, 2]
 // Exports: default
 
-// Module 11519 (ForumPostTagsActionSheet)
+// Module 11529 (ForumPostTagsActionSheet)
 import react_native from "react-native" /* 17 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import ForumConstants from "ForumConstants" /* 8292 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9122 */;
-import AvailableForumTagDefault from "AvailableForumTag" /* 11520 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ForumConstants from "ForumConstants" /* 8293 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9123 */;
+import AvailableForumTagDefault from "AvailableForumTag" /* 11530 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -75,7 +75,7 @@ export default function ForumPostTagsActionSheet(thread) {
   let tmp3 = closure_9();
   let tmp4 = thread;
   const tmp5 = dependencyMap;
-  let obj = thread(11051);
+  let obj = thread(11061);
   let appliedTags = obj.useAppliedTags(thread);
   const useState = first.useState;
   let _Set = Set;
@@ -85,7 +85,7 @@ export default function ForumPostTagsActionSheet(thread) {
   const _Set1 = new _Set(appliedTags);
   [first, closure_5] = useState(_Set1);
   closure_6 = first.size >= closure_6;
-  const tmp4Result = tmp4(11051);
+  const tmp4Result = tmp4(11061);
   const visibleForumTags = tmp4Result.useVisibleForumTags(parentChannel);
   let obj2 = {
     onDismiss() {
@@ -98,9 +98,9 @@ export default function ForumPostTagsActionSheet(thread) {
     header: toggleTag(BottomSheetTitleHeader, obj3),
     children: items
   };
-  const ActionSheet = tmp4(7708).ActionSheet;
+  const ActionSheet = tmp4(7709).ActionSheet;
   obj3 = { title, subtitle: intl2.string(tmp4(1113).t["+HS9+m"]), subtitleStyle: tmp3.subtitle };
-  BottomSheetTitleHeader = tmp4(7651).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp4(7652).BottomSheetTitleHeader;
   intl2 = tmp4(1113).intl;
   items = [, ];
   const obj4 = {
@@ -136,7 +136,7 @@ export default function ForumPostTagsActionSheet(thread) {
       obj2.hideActionSheet();
     }
   };
-  Button = tmp4(5775).Button;
+  Button = tmp4(5776).Button;
   intl3 = tmp4(1113).intl;
   items[1] = toggleTag(closure_5, obj5);
   return closure_8(ActionSheet, obj2);

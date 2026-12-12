@@ -1,12 +1,12 @@
-// Module ID: 15444
-// Function ID: 15445
+// Module ID: 15457
+// Function ID: 15458
 // Name: GuildPopoutStore
-// Dependencies: [502, 9010, 504, 572, 2]
+// Dependencies: [502, 9011, 504, 572, 2]
 
-// Module 15444 (GuildPopoutStore)
+// Module 15457 (GuildPopoutStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9010 */;
+import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9011 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

@@ -1,22 +1,22 @@
-// Module ID: 18422
-// Function ID: 18423
+// Module ID: 18441
+// Function ID: 18442
 // Name: ChannelReorderActionSheet
-// Dependencies: [19, 5671, 21, 5244, 575, 5770, 5744, 5754, 7708, 1113, 4991, 5761, 6947, 6856, 5670, 2]
+// Dependencies: [19, 5672, 21, 5244, 575, 5771, 5745, 5755, 7709, 1113, 4991, 5762, 6948, 6857, 5671, 2]
 // Exports: default
 
-// Module 18422 (ChannelReorderActionSheet)
+// Module 18441 (ChannelReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4991 from "module_4991" /* 4991 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5744 */;
-import react_native from "react-native" /* 5754 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useMountEffect from "useMountEffect" /* 5770 */;
-import TableRow from "TableRow" /* 6856 */;
-import ActionSheet2 from "ActionSheet" /* 7708 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
+import react_native from "react-native" /* 5755 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useMountEffect from "useMountEffect" /* 5771 */;
+import TableRow from "TableRow" /* 6857 */;
+import ActionSheet2 from "ActionSheet" /* 7709 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5671 */;
+import ActionSheetStore from "ActionSheetStore" /* 5672 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp2;
-const TableRowGroup2 = tmp2(6947);
+const TableRowGroup2 = tmp2(6948);
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { heading: obj2 };
 obj2 = { textAlign: "center", paddingVertical: nativeDefault.space.PX_16 };

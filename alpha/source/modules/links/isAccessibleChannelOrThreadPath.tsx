@@ -1,10 +1,10 @@
-// Module ID: 7735
-// Function ID: 7736
+// Module ID: 7736
+// Function ID: 7737
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5428, 5093, 5150, 5115, 1071, 5100, 7736, 7738, 7747, 7750, 7760, 7762, 7763, 7768, 7770, 7771, 7772, 10659, 1257, 10817, 8016, 15206, 2]
+// Dependencies: [5, 5428, 5093, 5150, 5115, 1071, 5100, 7737, 7739, 7748, 7751, 7761, 7763, 7764, 7769, 7771, 7772, 7773, 10660, 1257, 10818, 8017, 15218, 2]
 // Exports: default
 
-// Module 7735 (isAccessibleChannelOrThreadPath)
+// Module 7736 (isAccessibleChannelOrThreadPath)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildOnboardingStore from "GuildOnboardingStore" /* 5428 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -47,7 +47,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

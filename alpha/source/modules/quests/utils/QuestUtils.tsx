@@ -1,22 +1,22 @@
-// Module ID: 9746
-// Function ID: 9747
+// Module ID: 9747
+// Function ID: 9748
 // Name: utils/QuestUtils
-// Dependencies: [32, 5443, 5115, 5176, 5445, 9747, 6105, 9748, 9749, 5846, 9750, 9751, 2]
+// Dependencies: [32, 5443, 5115, 5176, 5445, 9748, 6106, 9749, 9750, 5847, 9751, 9752, 2]
 // Exports: canLaunchActivity, filterQuestsForSocialEntrypoints, getQuestType, isPlayAnyActivityQuest, isQuestFeaturedByHero, isShareableQuest, isStreamingAndCanWatch, setQuestHomeUtmContext, shouldShowBountiesGivenFilters
 
-// Module 9746 (utils/QuestUtils)
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5846 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9748 */;
-import QuestSharePolicy from "QuestSharePolicy" /* 9749 */;
-import QuestType2 from "QuestType" /* 9750 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9751 */;
+// Module 9747 (utils/QuestUtils)
+import StreamPermissionUtils from "StreamPermissionUtils" /* 5847 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
+import QuestSharePolicy from "QuestSharePolicy" /* 9750 */;
+import QuestType2 from "QuestType" /* 9751 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import QuestUtmStore from "QuestUtmStore" /* 9747 */;
-import QuestConstants from "QuestConstants" /* 6105 */;
+import QuestUtmStore from "QuestUtmStore" /* 9748 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -114,13 +114,13 @@ export function isQuestFeaturedByHero(questHomeHero, id) {
 }
 export function shouldShowBountiesGivenFilters(filters) {
   let constants2;
-  const f98549 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
+  const f98642 = (item) => item.filter === constants.VIRTUAL_CURRENCY;
   const found = filters.filter((group) => "task" === group.group);
   const found1 = filters.filter((group) => "reward" === group.group);
   let tmp = 0 === found.length || found.some((item) => item.filter === constants2.VIDEO);
   if (tmp) {
-    tmp = 0 === found1.length || found1.some(f98549);
-    0 === found1.length || found1.some(f98549);
+    tmp = 0 === found1.length || found1.some(f98642);
+    0 === found1.length || found1.some(f98642);
   }
   return tmp;
 }

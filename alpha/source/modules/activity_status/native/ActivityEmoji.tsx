@@ -1,13 +1,13 @@
-// Module ID: 10650
-// Function ID: 10651
+// Module ID: 10651
+// Function ID: 10652
 // Name: ActivityEmoji
-// Dependencies: [19, 21, 5244, 5068, 1416, 9527, 7632, 2]
+// Dependencies: [19, 21, 5244, 5068, 1416, 9528, 7633, 2]
 // Exports: default
 
-// Module 10650 (ActivityEmoji)
+// Module 10651 (ActivityEmoji)
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmojiDefault from "Emoji" /* 7632 */;
+import EmojiDefault from "Emoji" /* 7633 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -57,7 +57,7 @@ export default function ActivityEmoji(emoji) {
   if (null != emoji) {
     let tmp11;
     if (null == emoji) {
-      tmp11 = jsx(tmp2(9527).ReactionIcon, { style, size: "sm" });
+      tmp11 = jsx(tmp2(9528).ReactionIcon, { style, size: "sm" });
     } else {
       const items1 = [style, ];
       const size1 = { width: size, height: size };

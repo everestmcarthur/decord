@@ -1,13 +1,13 @@
-// Module ID: 17633
-// Function ID: 17634
+// Module ID: 17652
+// Function ID: 17653
 // Name: EmbedAndLinkPreviewsSetting
-// Dependencies: [8484, 11874, 1113, 5068, 2]
+// Dependencies: [8485, 11882, 1113, 5068, 2]
 
-// Module 17633 (EmbedAndLinkPreviewsSetting)
+// Module 17652 (EmbedAndLinkPreviewsSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8484 */;
-import SettingBuilders from "SettingBuilders" /* 11874 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

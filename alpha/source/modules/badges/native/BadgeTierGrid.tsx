@@ -1,10 +1,10 @@
-// Module ID: 14029
-// Function ID: 14030
+// Module ID: 14040
+// Function ID: 14041
 // Name: BadgeTierGrid
-// Dependencies: [19, 17, 21, 5244, 575, 5761, 1113, 11160, 14000, 13999, 6819, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 11170, 14011, 14010, 6820, 2]
 // Exports: default
 
-// Module 14029 (BadgeTierGrid)
+// Module 14040 (BadgeTierGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
@@ -56,7 +56,7 @@ export default function BadgeTierGrid(badge) {
     const tmp6 = badge;
     const tmp7 = dependencyMap;
     let obj2 = { variant: "body-sm/medium", color: "text-default", style: tmp.progressLabel, children: intl.formatToPlainString(badge(1113).t.KyTwIh, obj3) };
-    let Text = badge(5761).Text;
+    let Text = badge(5762).Text;
     intl = badge(1113).intl;
     obj3 = { username: targetUsername };
     isViewingOtherUser = closure_4(Text, obj2);
@@ -146,7 +146,7 @@ export default function BadgeTierGrid(badge) {
     })
   };
   let tiers = badge.tiers;
-  let tmp9 = isViewingOtherUser(11160);
+  let tmp9 = isViewingOtherUser(11170);
   const tmp8 = closure_4;
   if (tiers == null) {
     tiers = [];

@@ -1,9 +1,9 @@
-// Module ID: 8017
-// Function ID: 8018
+// Module ID: 8018
+// Function ID: 8019
 // Name: ChangelogStore
 // Dependencies: [2196, 1233, 5146, 510, 5068, 504, 572, 2]
 
-// Module 8017 (ChangelogStore)
+// Module 8018 (ChangelogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

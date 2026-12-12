@@ -1,11 +1,11 @@
-// Module ID: 13339
-// Function ID: 13340
+// Module ID: 13349
+// Function ID: 13350
 // Name: getSearchQueryContentCounts
-// Dependencies: [13318, 2]
+// Dependencies: [13328, 2]
 // Exports: getSearchQueryContentCounts
 
-// Module 13339 (getSearchQueryContentCounts)
-import QueryTokenizer from "QueryTokenizer" /* 13318 */;
+// Module 13349 (getSearchQueryContentCounts)
+import QueryTokenizer from "QueryTokenizer" /* 13328 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/search/tracking/getSearchQueryContentCounts.tsx");

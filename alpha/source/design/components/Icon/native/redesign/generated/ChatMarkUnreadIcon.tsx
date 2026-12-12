@@ -1,14 +1,14 @@
-// Module ID: 10891
-// Function ID: 10892
+// Module ID: 10901
+// Function ID: 10902
 // Name: ChatMarkUnreadIcon
-// Dependencies: [19, 21, 575, 5956, 10892, 2]
+// Dependencies: [19, 21, 575, 5957, 10902, 2]
 // Exports: ChatMarkUnreadIcon
 
-// Module 10891 (ChatMarkUnreadIcon)
+// Module 10901 (ChatMarkUnreadIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5956 */;
-import AssetRegistry from "AssetRegistry" /* 10892 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 10902 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 9083
-// Function ID: 9084
+// Module ID: 9084
+// Function ID: 9085
 // Name: ForwardActionCreators
-// Dependencies: [32, 5, 5093, 5176, 1071, 5249, 8990, 8648, 1094, 8650, 1407, 6062, 9045, 2]
+// Dependencies: [32, 5, 5093, 5176, 1071, 5249, 8991, 8649, 1094, 8651, 1407, 6063, 9046, 2]
 
-// Module 9083 (ForwardActionCreators)
+// Module 9084 (ForwardActionCreators)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5249 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -34,7 +34,7 @@ let obj = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -161,7 +161,7 @@ let obj = {
               return obj;
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp56) {
           c3 = 3;

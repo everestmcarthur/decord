@@ -1,10 +1,10 @@
-// Module ID: 5934
-// Function ID: 5935
+// Module ID: 5935
+// Function ID: 5936
 // Name: canSpectate
 // Dependencies: [5451, 2]
 // Exports: default
 
-// Module 5934 (canSpectate)
+// Module 5935 (canSpectate)
 import Constants from "Constants" /* 5451 */;
 import size from "module_2" /* 2 */;
 

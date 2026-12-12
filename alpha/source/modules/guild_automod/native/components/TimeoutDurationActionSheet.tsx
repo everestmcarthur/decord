@@ -1,16 +1,16 @@
-// Module ID: 20598
-// Function ID: 20599
+// Module ID: 20620
+// Function ID: 20621
 // Name: TimeoutDurationActionSheet
-// Dependencies: [19, 12546, 5158, 21, 20577, 7708, 7651, 5761, 1113, 6945, 5670, 6948, 2]
+// Dependencies: [19, 12556, 5158, 21, 20599, 7709, 7652, 5762, 1113, 6946, 5671, 6949, 2]
 // Exports: default
 
-// Module 20598 (TimeoutDurationActionSheet)
+// Module 20620 (TimeoutDurationActionSheet)
 import intl3 from "intl" /* 1113 */;
 import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5158 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import TableRadioRow2 from "TableRadioRow" /* 6948 */;
-import Constants from "Constants" /* 12546 */;
-import getActionInfo from "getActionInfo" /* 20577 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import TableRadioRow2 from "TableRadioRow" /* 6949 */;
+import Constants from "Constants" /* 12556 */;
+import getActionInfo from "getActionInfo" /* 20599 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,9 +40,9 @@ export default function TimeoutDurationActionSheet(triggerType) {
   if (action != null) {
     durationSeconds = action.metadata.durationSeconds;
   }
-  const ActionSheet = tmp(7708).ActionSheet;
+  const ActionSheet = tmp(7709).ActionSheet;
   let str;
-  const BottomSheetTitleHeader = tmp(7651).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = tmp(7652).BottomSheetTitleHeader;
   if (actionInfo != null) {
     str = actionInfo.headerText;
   }
@@ -51,11 +51,11 @@ export default function TimeoutDurationActionSheet(triggerType) {
   }
   const obj2 = { startExpanded: true, header: closure_5(BottomSheetTitleHeader, { title: str }), children: items };
   const obj3 = { variant: "body-md/normal", children: intl.string(intl3.t.DWGBAh) };
-  const Text = tmp(5761).Text;
+  const Text = tmp(5762).Text;
   intl = tmp(1113).intl;
   items = [tmp6(Text, obj3), ];
   let headerText;
-  const TableRadioGroup = tmp(6945).TableRadioGroup;
+  const TableRadioGroup = tmp(6946).TableRadioGroup;
   if (actionInfo != null) {
     headerText = actionInfo.headerText;
   }
@@ -81,7 +81,7 @@ export default function TimeoutDurationActionSheet(triggerType) {
     str2 = String(durationSeconds);
   }
   const obj5 = { value: "", label: intl2.string(intl3.t.PoWNfe) };
-  let TableRadioRow = tmp(6948).TableRadioRow;
+  let TableRadioRow = tmp(6949).TableRadioRow;
   intl2 = tmp(1113).intl;
   items1 = [
     tmp6(TableRadioRow, obj5),

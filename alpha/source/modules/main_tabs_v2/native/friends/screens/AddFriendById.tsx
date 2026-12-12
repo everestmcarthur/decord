@@ -1,18 +1,18 @@
-// Module ID: 15310
-// Function ID: 15311
+// Module ID: 15323
+// Function ID: 15324
 // Name: AddFriendById
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 1113, 5761, 6976, 8023, 8019, 5951, 1258, 5253, 7454, 5775, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 1113, 5762, 6977, 8024, 8020, 5952, 1258, 5253, 7455, 5776, 2]
 // Exports: default
 
-// Module 15310 (AddFriendById)
+// Module 15323 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import ToastUtils from "ToastUtils" /* 5951 */;
-import TextField2 from "TextField" /* 6976 */;
-import FriendsUtils from "FriendsUtils" /* 8023 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import TextField2 from "TextField" /* 6977 */;
+import FriendsUtils from "FriendsUtils" /* 8024 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -373,12 +373,12 @@ export default function _default(arg0) {
   items6 = [, , ];
   ({ messageLabel: arr7[0], inputHeaderText: arr7[1] } = tmp);
   items6[2] = headerTextStyle;
-  const Text = sourcePage(5761).Text;
+  const Text = sourcePage(5762).Text;
   intl = sourcePage(1113).intl;
   const items7 = [closure_9(Text, obj5), , ];
   const obj6 = { returnKeyType: "done", submitBehavior: "submit", value: first2, maxLength: 120, onSubmitEditing: handleSubmitEditing, onChange: callback1, status: str2 };
   str2 = undefined;
-  const TextArea = sourcePage(7454).TextArea;
+  const TextArea = sourcePage(7455).TextArea;
   const tmp19 = constants3;
   if (first1.field === constants3.MESSAGE) {
     if (first1.status === tmp4.ERROR) {
@@ -401,13 +401,13 @@ export default function _default(arg0) {
     const obj9 = { style: tmp.redesignGrow };
     items8[1] = tmp16(tmp15, obj9);
     const obj10 = { size: "lg", text: intl3.string(sourcePage(1113).t["PMsq/b"]), disabled: length <= 0, onPress: handleSubmitEditing, loading: first1.status === tmp4.LOADING, grow: false };
-    const Button = tmp17(5775).Button;
+    const Button = tmp17(5776).Button;
     intl3 = tmp17(1113).intl;
     items8[2] = tmp16(Button, obj10);
     return tmp13(tmp14, obj8);
   }
   const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: intl2.string(sourcePage(1113).t.UtfQNw) };
-  const Text2 = tmp17(5761).Text;
+  const Text2 = tmp17(5762).Text;
   intl2 = tmp17(1113).intl;
   tmp16Result = tmp16(Text2, obj11);
 };

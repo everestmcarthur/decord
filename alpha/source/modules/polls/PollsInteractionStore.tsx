@@ -1,10 +1,10 @@
-// Module ID: 11835
-// Function ID: 11836
+// Module ID: 11843
+// Function ID: 11844
 // Name: PollsInteractionStore
 // Dependencies: [1260, 1265, 558, 11, 2]
 // Exports: clearAllPollState, clearChannelPollState, clearPollState, getPollState, updatePollState, useChannelPollInteractions, useMessagePollInteractions
 
-// Module 11835 (PollsInteractionStore)
+// Module 11843 (PollsInteractionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import react_native from "react-native" /* 1265 */;

@@ -1,15 +1,15 @@
-// Module ID: 12935
-// Function ID: 12936
+// Module ID: 12945
+// Function ID: 12946
 // Name: useTraitPicker
-// Dependencies: [19, 6172, 12936, 12937, 12938, 12635, 2]
+// Dependencies: [19, 6173, 12946, 12947, 12948, 12645, 2]
 // Exports: useTraitPicker
 
-// Module 12935 (useTraitPicker)
-import CheckpointConstants from "CheckpointConstants" /* 6172 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12635 */;
-import useTraitPickerSelection from "useTraitPickerSelection" /* 12936 */;
-import useTraitPickerOptions from "useTraitPickerOptions" /* 12937 */;
-import useAutoSelectTraitOption from "useAutoSelectTraitOption" /* 12938 */;
+// Module 12945 (useTraitPicker)
+import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12645 */;
+import useTraitPickerSelection from "useTraitPickerSelection" /* 12946 */;
+import useTraitPickerOptions from "useTraitPickerOptions" /* 12947 */;
+import useAutoSelectTraitOption from "useAutoSelectTraitOption" /* 12948 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

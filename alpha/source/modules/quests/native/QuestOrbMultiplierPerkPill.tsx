@@ -1,20 +1,20 @@
-// Module ID: 17296
-// Function ID: 17297
+// Module ID: 17315
+// Function ID: 17316
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 6049, 5266, 5752, 5241, 9734, 9858, 1113, 8763, 5761, 6865, 17297, 5788, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 6050, 5266, 5753, 5241, 9735, 9859, 1113, 8764, 5762, 6866, 17316, 5789, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
-// Module 17296 (QuestOrbMultiplierPerkPill)
+// Module 17315 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ColorUtils from "ColorUtils" /* 5241 */;
 import themes from "themes" /* 5266 */;
-import useToken from "useToken" /* 5752 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useTheme from "useTheme" /* 6049 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9734 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9858 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17297 */;
+import useToken from "useToken" /* 5753 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useTheme from "useTheme" /* 6050 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9735 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 9859 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17316 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -102,7 +102,7 @@ export function QuestOrbMultiplierPerkPill(questId) {
     let tmp19 = tmp21Result;
     const tmp17 = closure_7;
     if (!tmp13) {
-      tmp19 = closure_6(tmp2(8763).NitroWheelIcon, { size: "xs", color: "white" });
+      tmp19 = closure_6(tmp2(8764).NitroWheelIcon, { size: "xs", color: "white" });
     }
     const obj13 = { children: items2 };
     items2 = [tmp19, ];
@@ -127,10 +127,10 @@ export function QuestOrbMultiplierPerkPill(questId) {
     const obj17 = { backgroundColor: tmp14 };
     items3[1] = obj17;
     const tmp16Result = closure_8(tmp17, obj13);
-    const PressableOpacity = tmp2(6865).PressableOpacity;
+    const PressableOpacity = tmp2(6866).PressableOpacity;
     if (!tmp13) {
       const obj18 = { style: tmp.fullGradient, colors: items, start, end };
-      tmp21Result = tmp21(tmp6(5788), obj18);
+      tmp21Result = tmp21(tmp6(5789), obj18);
     }
     items4 = [tmp21Result, ];
     const obj19 = { style: tmp.fullGradientContent, children: tmp16Result };

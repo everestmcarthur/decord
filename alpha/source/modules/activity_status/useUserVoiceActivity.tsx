@@ -1,10 +1,10 @@
-// Module ID: 10633
-// Function ID: 10634
+// Module ID: 10634
+// Function ID: 10635
 // Name: useUserVoiceActivity
 // Dependencies: [5093, 5176, 5445, 1082, 504, 2]
 // Exports: canViewUserVoiceChannel, default, getUserVoiceState
 
-// Module 10633 (useUserVoiceActivity)
+// Module 10634 (useUserVoiceActivity)
 import Constants from "Constants" /* 1082 */;
 import ChannelStore_mod from "ChannelStore" /* 5093 */;
 import PermissionStore_mod from "PermissionStore" /* 5176 */;
@@ -92,7 +92,7 @@ let PermissionStore = PermissionStore_mod;
 let VoiceStateStore = VoiceStateStore_mod;
 const Permissions = Constants.Permissions;
 let closure_6 = { ChannelStore, PermissionStore, VoiceStateStore };
-let closure_7 = Object.freeze({ voiceState: "isArray", voiceChannel: "backgroundColor" });
+let closure_7 = Object.freeze({ voiceState: "t", voiceChannel: "formatToPlainString" });
 const result = size.fileFinishedImporting("modules/activity_status/useUserVoiceActivity.tsx");
 
 export default function useUserVoiceActivity(userId) {

@@ -1,20 +1,20 @@
-// Module ID: 20544
-// Function ID: 20545
+// Module ID: 20566
+// Function ID: 20567
 // Name: GuildSettingsModal
-// Dependencies: [32, 19, 5115, 9251, 1071, 21, 18419, 9250, 1266, 1113, 6884, 20545, 20556, 20565, 20566, 20585, 20604, 20609, 20622, 20636, 20648, 20661, 20676, 20678, 19799, 19808, 20686, 20690, 20691, 20722, 20723, 20724, 19810, 18420, 20725, 20726, 20746, 20767, 20771, 20774, 20777, 12512, 12526, 12533, 20778, 20783, 20784, 20809, 20831, 20897, 20898, 20912, 20949, 20952, 20953, 20956, 20964, 20965, 1634, 6718, 504, 7368, 2]
+// Dependencies: [32, 19, 5115, 9252, 1071, 21, 18438, 9251, 1266, 1113, 6885, 20567, 20578, 20587, 20588, 20607, 20626, 20631, 20644, 20658, 20670, 20683, 20698, 20700, 19821, 19830, 20708, 20712, 20713, 20744, 20745, 20746, 19832, 18439, 20747, 20748, 20768, 20789, 20793, 20796, 20799, 12522, 12536, 12543, 20800, 20805, 20806, 20831, 20853, 20919, 20920, 20934, 20971, 20974, 20975, 20978, 20986, 20987, 1634, 6719, 504, 7369, 2]
 // Exports: default
 
-// Module 20544 (GuildSettingsModal)
+// Module 20566 (GuildSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import intl46 from "intl" /* 1113 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9250 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18419 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18438 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9251 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

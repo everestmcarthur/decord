@@ -1,20 +1,20 @@
-// Module ID: 16860
-// Function ID: 16861
+// Module ID: 16879
+// Function ID: 16880
 // Name: SettingsScreenNotices
-// Dependencies: [19, 17, 1389, 21, 5244, 575, 8409, 16861, 16862, 5900, 5899, 5887, 16871, 16872, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 575, 8410, 16880, 16881, 5901, 5900, 5888, 16890, 16891, 2]
 // Exports: default
 
-// Module 16860 (SettingsScreenNotices)
+// Module 16879 (SettingsScreenNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5899 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5900 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8409 */;
-import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 16861 */;
-import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16862 */;
-import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 16871 */;
-import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 16872 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5900 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
+import FamilyCenterSettingsNoticeDefault from "FamilyCenterSettingsNotice" /* 16880 */;
+import AgeNoticeSettingsNoticesLazy from "AgeNoticeSettingsNoticesLazy" /* 16881 */;
+import AgeConfirmationNoticeDefault from "AgeConfirmationNotice" /* 16890 */;
+import SensitiveContentFiltersNotices from "SensitiveContentFiltersNotices" /* 16891 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -24,7 +24,7 @@ let items;
 let items1;
 let items2;
 let tmp;
-const AgeVerificationUtils = tmp(5887);
+const AgeVerificationUtils = tmp(5888);
 function predicate() {
   const obj = RegionalFeatureConfigUtils;
   let isFeatureAgeGatedResult = obj.isFeatureAgeGated(AgeGatedFeature.AgeGatedFeature.REACTIVE_CHECK);

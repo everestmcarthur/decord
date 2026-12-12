@@ -1,17 +1,17 @@
-// Module ID: 12506
-// Function ID: 12507
+// Module ID: 12516
+// Function ID: 12517
 // Name: GuildAntiRaidActionCreators
-// Dependencies: [5, 5115, 8538, 1071, 1258, 5620, 9250, 2175, 1287, 10930, 2]
+// Dependencies: [5, 5115, 8539, 1071, 1258, 5621, 9251, 2175, 1287, 10940, 2]
 // Exports: handleReportRaid, handleResolveRaid, setGuildIncidentActions, setGuildRaidAlerts, trackReportRaidViewed
 
-// Module 12506 (GuildAntiRaidActionCreators)
+// Module 12516 (GuildAntiRaidActionCreators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5620 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8538 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9250 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10930 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8539 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10940 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import Constants from "Constants" /* 1071 */;
@@ -39,7 +39,7 @@ let obj = function _setGuildRaidAlerts() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _setGuildRaidAlerts() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           c2 = 3;
@@ -175,7 +175,7 @@ obj = function _handleReportRaid() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

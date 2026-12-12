@@ -1,15 +1,15 @@
-// Module ID: 14544
-// Function ID: 14545
+// Module ID: 14555
+// Function ID: 14556
 // Name: SpeakerTile
-// Dependencies: [19, 17, 5433, 5447, 21, 5244, 575, 5241, 14545, 1500, 9965, 504, 8002, 14546, 6865, 1113, 8892, 1188, 14548, 14550, 6984, 5761, 2]
+// Dependencies: [19, 17, 5433, 5447, 21, 5244, 575, 5241, 14556, 1500, 9966, 504, 8003, 14557, 6866, 1113, 8893, 1188, 14559, 14561, 6985, 5762, 2]
 // Exports: getSizeStyle, getTileWidthStyle
 
-// Module 14544 (SpeakerTile)
+// Module 14555 (SpeakerTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CallConstants from "CallConstants" /* 5447 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8002 */;
-import StageTileTypes from "StageTileTypes" /* 14545 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8003 */;
+import StageTileTypes from "StageTileTypes" /* 14556 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import Fragment from "Fragment" /* 21 */;

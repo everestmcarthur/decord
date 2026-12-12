@@ -1,23 +1,23 @@
-// Module ID: 17380
-// Function ID: 17381
+// Module ID: 17399
+// Function ID: 17400
 // Name: UserSettingsGuildRoleSubscriptionsCancel
-// Dependencies: [5, 32, 19, 17, 2185, 21, 5244, 575, 17381, 2175, 1113, 6707, 1188, 5761, 17372, 5957, 17389, 7666, 7693, 10131, 5669, 5992, 5951, 5916, 5775, 17377, 17367, 17390, 17391, 504, 2]
+// Dependencies: [5, 32, 19, 17, 2185, 21, 5244, 575, 17400, 2175, 1113, 6708, 1188, 5762, 17391, 5958, 17408, 7667, 7694, 10132, 5670, 5993, 5952, 5917, 5776, 17396, 17386, 17409, 17410, 504, 2]
 // Exports: default
 
-// Module 17380 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17399 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import FastImageDefault from "FastImage" /* 5957 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17367 */;
-import FormSeparatorDefault from "FormSeparator" /* 17372 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17377 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17381 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17389 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17391 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17386 */;
+import FormSeparatorDefault from "FormSeparator" /* 17391 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17396 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17400 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17408 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17410 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ let obj2;
 let obj4;
 let tmp2;
 let unpackModuleId;
-const FastAssetImageDefault = tmp2(17390);
+const FastAssetImageDefault = tmp2(17409);
 function WhatYouLose(subscription) {
   let guild;
   let intl3;
@@ -104,9 +104,9 @@ function CancelSubscriptionButtonFooter(guild) {
   [tmp3, c3] = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp4 = dependencyMap;
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
-  const tmp5 = subscription(7666);
-  const analyticsLocations = tmp5(subscription(7693).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
-  let obj = subscription(10131);
+  const tmp5 = subscription(7667);
+  const analyticsLocations = tmp5(subscription(7694).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
+  let obj = subscription(10132);
   const cancelSubscription1 = obj.useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;
@@ -140,7 +140,7 @@ function CancelSubscriptionButtonFooter(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -269,7 +269,7 @@ function CancelSubscriptionButtonFooter(guild) {
             _undefined = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp59) {
         if (0 === _undefined) {
@@ -281,7 +281,7 @@ function CancelSubscriptionButtonFooter(guild) {
       }
     }
   }), items);
-  Button = guild(5775).Button;
+  Button = guild(5776).Button;
   const tmp9 = closure_7;
   if (!tmp3) {
     if (isPurchasedViaAppleGeneric) {
@@ -328,7 +328,7 @@ function Content(subscription) {
       const obj5 = { guild, listingId: listing.id, subscription };
       items1 = [authStore(WhatYouLose, obj5), authStore(native.Spacer, { size: 24 }), , , ];
       const obj6 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(intl4.t.xyvN8p) };
-      const Text = tmp5(5761).Text;
+      const Text = tmp5(5762).Text;
       intl = tmp5(1113).intl;
       items1[2] = authStore(Text, obj6);
       items1[3] = authStore(native.Spacer, { size: 16 });

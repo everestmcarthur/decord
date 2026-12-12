@@ -1,17 +1,17 @@
-// Module ID: 16407
-// Function ID: 16408
+// Module ID: 16425
+// Function ID: 16426
 // Name: socketFrameVisibility
-// Dependencies: [5434, 1071, 7784, 7790, 2]
+// Dependencies: [5434, 1071, 7785, 7791, 2]
 // Exports: isEmbeddedAppFrameVisible, isSocketFrameVisible, validateSocketFrameVisible
 
-// Module 16407 (socketFrameVisibility)
+// Module 16425 (socketFrameVisibility)
 import Constants from "Constants" /* 1071 */;
-import isPostMessageSocketDefault from "isPostMessageSocket" /* 7784 */;
+import isPostMessageSocketDefault from "isPostMessageSocket" /* 7785 */;
 import FramesStore from "FramesStore" /* 5434 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const RPCErrorDefault = tmp(7790);
+const RPCErrorDefault = tmp(7791);
 const RPCErrors = Constants.RPCErrors;
 const result = size.fileFinishedImporting("modules/rpc/helpers/socketFrameVisibility.tsx");
 

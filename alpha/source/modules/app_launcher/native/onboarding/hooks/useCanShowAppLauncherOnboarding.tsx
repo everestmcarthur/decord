@@ -1,19 +1,19 @@
-// Module ID: 13018
-// Function ID: 13019
+// Module ID: 13028
+// Function ID: 13029
 // Name: useCanShowAppLauncherOnboarding
-// Dependencies: [32, 5093, 5621, 1389, 13019, 13020, 6729, 1088, 504, 11, 5076, 9719, 5275, 2]
+// Dependencies: [32, 5093, 5622, 1389, 13029, 13030, 6730, 1088, 504, 11, 5076, 9720, 5275, 2]
 // Exports: default
 
-// Module 13018 (useCanShowAppLauncherOnboarding)
+// Module 13028 (useCanShowAppLauncherOnboarding)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6729 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5621 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import UserStore from "UserStore" /* 1389 */;
-import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13019 */;
-import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13020 */;
+import AppLauncherOnboardingPersistedStore from "AppLauncherOnboardingPersistedStore" /* 13029 */;
+import AppLauncherOnboardingStore from "AppLauncherOnboardingStore" /* 13030 */;
 import size from "module_2" /* 2 */;
 
 const BuiltInSectionId = ApplicationCommandConstants.BuiltInSectionId;
@@ -70,7 +70,7 @@ export default function useCanShowAppLauncherOnboarding(channelId) {
   if (!tmp16) {
     items4.push(channelId(5076).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING);
   }
-  const tmp2Result11 = channelId(9719);
+  const tmp2Result11 = channelId(9720);
   const first = _slicedToArray(tmp2Result11.useSelectedDismissibleContent(items4), 1)[0];
   const APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING = tmp2(5076).DismissibleContent.APP_LAUNCHER_GLOBAL_SEARCH_ONBOARDING;
   const items5 = [AppLauncherOnboardingStore];

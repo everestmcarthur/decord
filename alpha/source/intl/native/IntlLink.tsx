@@ -1,14 +1,14 @@
-// Module ID: 9921
-// Function ID: 9922
+// Module ID: 9922
+// Function ID: 9923
 // Name: IntlLink
-// Dependencies: [19, 21, 5244, 575, 5258, 5949, 2074, 1188, 2]
+// Dependencies: [19, 21, 5244, 575, 5258, 5950, 2074, 1188, 2]
 // Exports: IntlLink
 
-// Module 9921 (IntlLink)
+// Module 9922 (IntlLink)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2074 from "module_2074" /* 2074 */;
-import LinkingDefault from "Linking" /* 5949 */;
+import LinkingDefault from "Linking" /* 5950 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

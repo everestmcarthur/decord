@@ -1,12 +1,12 @@
-// Module ID: 19225
-// Function ID: 19226
+// Module ID: 19251
+// Function ID: 19252
 // Name: PortalKeyboardRendererComponent
-// Dependencies: [19, 5093, 21, 5304, 5755, 8458, 1632, 13010, 12229, 19226, 19232, 2]
+// Dependencies: [19, 5093, 21, 5304, 5756, 8459, 1632, 13020, 12240, 19252, 19258, 2]
 
-// Module 19225 (PortalKeyboardRendererComponent)
+// Module 19251 (PortalKeyboardRendererComponent)
 import Fragment from "Fragment" /* 21 */;
-import useBackPressHandler from "useBackPressHandler" /* 5755 */;
-import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8458 */;
+import useBackPressHandler from "useBackPressHandler" /* 5756 */;
+import FakePlaceholderPrivateChannel from "FakePlaceholderPrivateChannel" /* 8459 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import size from "module_2" /* 2 */;
@@ -65,12 +65,12 @@ const memoResult = react.memo(function PortalKeyboardRendererComponent(item) {
   if (null != memo) {
     if (undefined !== memo1) {
       if (tmp(1632).KeyboardTypes.APP_LAUNCHER === type) {
-        chatInputRef(13010);
-        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(12229).AppLauncherEntrypoint.TEXT} />;
+        chatInputRef(13020);
+        return <tmp14 context={memo1} chatInputRef={chatInputRef} onClose={cleanUp} transitionState={state} entrypoint={tmp(12240).AppLauncherEntrypoint.TEXT} />;
       } else if (tmp(1632).KeyboardTypes.MEDIA === type) {
-        return jsx(chatInputRef(19226), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19252), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else if (tmp(1632).KeyboardTypes.EXPRESSION === type) {
-        return jsx(chatInputRef(19232), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
+        return jsx(chatInputRef(19258), { channel: memo, chatInputRef, onClose: cleanUp, transitionState: state });
       } else {
         return null;
       }

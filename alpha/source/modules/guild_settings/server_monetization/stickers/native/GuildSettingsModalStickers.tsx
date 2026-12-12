@@ -1,17 +1,17 @@
-// Module ID: 20648
-// Function ID: 20649
+// Module ID: 20670
+// Function ID: 20671
 // Name: GuildSettingsModalStickers
-// Dependencies: [19, 17, 5115, 5176, 1389, 1071, 5071, 21, 1113, 8513, 20649, 10143, 14186, 5244, 575, 1634, 504, 9150, 20651, 7408, 5761, 5920, 5775, 20652, 8251, 20658, 6856, 10987, 1188, 5856, 6869, 20659, 2]
+// Dependencies: [19, 17, 5115, 5176, 1389, 1071, 5071, 21, 1113, 8514, 20671, 10144, 14197, 5244, 575, 1634, 504, 9151, 20673, 7409, 5762, 5921, 5776, 20674, 8252, 20680, 6857, 10997, 1188, 5857, 6870, 20681, 2]
 
-// Module 20648 (GuildSettingsModalStickers)
+// Module 20670 (GuildSettingsModalStickers)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import StickersConstants from "StickersConstants" /* 5071 */;
-import BoostGemIcon from "BoostGemIcon" /* 10143 */;
-import BoostTier3Icon from "BoostTier3Icon" /* 14186 */;
-import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 20649 */;
-import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20652 */;
-import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20659 */;
+import BoostGemIcon from "BoostGemIcon" /* 10144 */;
+import BoostTier3Icon from "BoostTier3Icon" /* 14197 */;
+import BoostGemOutlineIcon from "BoostGemOutlineIcon" /* 20671 */;
+import showGuildSettingsStickerCreateModalDefault from "showGuildSettingsStickerCreateModal" /* 20674 */;
+import showGuildSettingsModalStickerInfoActionSheet from "showGuildSettingsModalStickerInfoActionSheet" /* 20681 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildStore from "GuildStore" /* 5115 */;
@@ -19,7 +19,7 @@ import PermissionStore from "PermissionStore" /* 5176 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildBoostingUtils_mod from "GuildBoostingUtils" /* 8513 */;
+import GuildBoostingUtils_mod from "GuildBoostingUtils" /* 8514 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 

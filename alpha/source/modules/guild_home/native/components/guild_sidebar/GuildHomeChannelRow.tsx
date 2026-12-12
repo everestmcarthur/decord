@@ -1,17 +1,17 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18498
+// Function ID: 18499
 // Name: GuildHomeChannelRow
-// Dependencies: [19, 1071, 5100, 5798, 21, 5244, 575, 1099, 13368, 1113, 15971, 2]
+// Dependencies: [19, 1071, 5100, 5799, 21, 5244, 575, 1099, 13378, 1113, 15989, 2]
 // Exports: default
 
-// Module 18479 (GuildHomeChannelRow)
+// Module 18498 (GuildHomeChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5798 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13368 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13378 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ export default function GuildHomeChannelRow(selected) {
     const obj = router_utils;
     obj.transitionTo(Routes.CHANNEL(id, StaticChannelRoute.GUILD_HOME));
   }, items);
-  const ChannelModes = id(13368).ChannelModes;
+  const ChannelModes = id(13378).ChannelModes;
   if (selected) {
     DEFAULT = ChannelModes.SELECTED;
     tmp5 = tmp3;
@@ -49,9 +49,9 @@ export default function GuildHomeChannelRow(selected) {
   BaseChannelItemDefault;
   const intl = tmp5(1113).intl;
   ({ name: intl2.string(tmp5(1113).t.VbpLyU), mode: DEFAULT });
-  const BaseChannelName = tmp5(13368).BaseChannelName;
+  const BaseChannelName = tmp5(13378).BaseChannelName;
   intl2 = tmp5(1113).intl;
-  ({ mode: DEFAULT, IconComponent: tmp5(15971).SignPostIcon });
-  const BaseChannelIcon = tmp5(13368).BaseChannelIcon;
+  ({ mode: DEFAULT, IconComponent: tmp5(15989).SignPostIcon });
+  const BaseChannelIcon = tmp5(13378).BaseChannelIcon;
   return <tmp7 onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(tmp5(1113).t.VbpLyU)} accessibilityState={{ selected }} mode={DEFAULT} name={null} icon={null} />;
 };

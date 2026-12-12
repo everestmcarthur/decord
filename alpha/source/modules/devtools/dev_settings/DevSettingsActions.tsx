@@ -1,12 +1,12 @@
-// Module ID: 17879
-// Function ID: 17880
+// Module ID: 17898
+// Function ID: 17899
 // Name: DevSettingsActions
-// Dependencies: [5764, 572, 2]
+// Dependencies: [5765, 572, 2]
 // Exports: clearAll, toggle
 
-// Module 17879 (DevSettingsActions)
+// Module 17898 (DevSettingsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DevSettingsStore from "DevSettingsStore" /* 5764 */;
+import DevSettingsStore from "DevSettingsStore" /* 5765 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/devtools/dev_settings/DevSettingsActions.tsx");

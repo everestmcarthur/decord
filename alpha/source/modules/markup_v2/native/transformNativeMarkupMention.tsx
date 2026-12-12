@@ -1,15 +1,15 @@
-// Module ID: 8603
-// Function ID: 8604
+// Module ID: 8604
+// Function ID: 8605
 // Name: transformNativeMarkupMention
-// Dependencies: [6753, 6728, 5795, 6736, 8604, 2]
+// Dependencies: [6754, 6729, 5796, 6737, 8605, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8603 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5795 */;
-import MarkupRules from "MarkupRules" /* 6728 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6736 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6753 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8604 */;
+// Module 8604 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5796 */;
+import MarkupRules from "MarkupRules" /* 6729 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6737 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6754 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8605 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,10 +37,10 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: false }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: false }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

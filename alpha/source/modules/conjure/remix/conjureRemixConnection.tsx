@@ -1,13 +1,13 @@
-// Module ID: 10825
-// Function ID: 10826
+// Module ID: 10826
+// Function ID: 10827
 // Name: conjureRemixConnection
-// Dependencies: [32, 5, 572, 7823, 1481, 1482, 7822, 2]
+// Dependencies: [32, 5, 572, 7824, 1481, 1482, 7823, 2]
 // Exports: acceptRemix, sendRetryRemix
 
-// Module 10825 (conjureRemixConnection)
+// Module 10826 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7822 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7823 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ let obj = function _acceptRemix() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c5;
@@ -142,7 +142,7 @@ let obj = function _acceptRemix() {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: null };
+                                return { value: "JSON", done: "JSON" };
                               }
                             } else {
                               try {
@@ -268,7 +268,7 @@ obj = function _mintUpstreamTicket() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -323,7 +323,7 @@ obj = function _mintUpstreamTicket() {
             c6 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp21) {
         status = tmp21;

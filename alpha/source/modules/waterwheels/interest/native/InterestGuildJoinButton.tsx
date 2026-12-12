@@ -1,14 +1,14 @@
-// Module ID: 18579
-// Function ID: 18580
+// Module ID: 18598
+// Function ID: 18599
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5095, 21, 5244, 575, 504, 6657, 5279, 8893, 18580, 1113, 2689, 5775, 2]
+// Dependencies: [5, 32, 19, 17, 5095, 21, 5244, 575, 504, 6658, 5279, 8894, 18599, 1113, 2689, 5776, 2]
 // Exports: default
 
-// Module 18579 (InterestGuildJoinButton)
+// Module 18598 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import reactDefault from "react" /* 8893 */;
+import reactDefault from "react" /* 8894 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -64,7 +64,7 @@ export default function InterestGuildJoinButton(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -121,7 +121,7 @@ export default function InterestGuildJoinButton(guildId) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp31) {
           closure_2 = tmp31;
           if (0 === c3) {
@@ -141,7 +141,7 @@ export default function InterestGuildJoinButton(guildId) {
   const items = [closure_7];
   const items1 = [guildId];
   let stateFromStores = obj.useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
-  let obj2 = guildId(6657);
+  let obj2 = guildId(6658);
   const currentUserGuildJoinRequest = obj2.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
@@ -177,7 +177,7 @@ export default function InterestGuildJoinButton(guildId) {
   }
   let str = "sm";
   const obj6 = { style: button, children: obj(Button, obj7) };
-  Button = tmp2(5775).Button;
+  Button = tmp2(5776).Button;
   if (fullWidth) {
     str = "lg";
   }

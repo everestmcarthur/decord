@@ -1,13 +1,13 @@
-// Module ID: 7903
-// Function ID: 7904
+// Module ID: 7904
+// Function ID: 7905
 // Name: Utils
-// Dependencies: [1071, 7904, 1113, 6836, 2]
+// Dependencies: [1071, 7905, 1113, 6837, 2]
 // Exports: getApplicationDetailsText, isContentClassificationRestricted
 
-// Module 7903 (Utils)
+// Module 7904 (Utils)
 import Constants from "Constants" /* 1071 */;
-import utils from "utils" /* 6836 */;
-import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 7904 */;
+import utils from "utils" /* 6837 */;
+import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 7905 */;
 import size from "module_2" /* 2 */;
 
 const MarketingURLs = Constants.MarketingURLs;

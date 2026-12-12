@@ -1,10 +1,10 @@
-// Module ID: 12413
-// Function ID: 12414
+// Module ID: 12423
+// Function ID: 12424
 // Name: MessageGameIconActionSheet
-// Dependencies: [19, 17, 2171, 1071, 21, 5244, 1381, 575, 504, 7652, 1188, 5761, 1113, 2195, 2]
+// Dependencies: [19, 17, 2171, 1071, 21, 5244, 1381, 575, 504, 7653, 1188, 5762, 1113, 2195, 2]
 // Exports: default
 
-// Module 12413 (MessageGameIconActionSheet)
+// Module 12423 (MessageGameIconActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -51,7 +51,7 @@ export default function MessageGameIconActionSheet(applicationId) {
   if (null != stateFromStores) {
     const obj2 = { style: tmp.contentWrapper, children: closure_7(View, obj3) };
     obj3 = { style: tmp.gameDescriptionWrapperOuter, children: items1 };
-    const BottomSheet = tmp2(7652).BottomSheet;
+    const BottomSheet = tmp2(7653).BottomSheet;
     let str;
     const obj4 = { style: tmp.gameIcon, resizeMode: "contain", source: obj6, disableColor: true };
     const Icon = tmp2(1188).Icon;
@@ -66,9 +66,9 @@ export default function MessageGameIconActionSheet(applicationId) {
     items1 = [closure_6(Icon, obj4), ];
     const obj7 = { style: tmp.gameDescriptionWrapper, children: items2 };
     const obj8 = { style: tmp.timestamp, variant: "body-xs/medium", color: "text-muted", children: messageTimestamp };
-    items2 = [closure_6(applicationId(5761).Text, obj8), ];
+    items2 = [closure_6(applicationId(5762).Text, obj8), ];
     const obj9 = { variant: "body-sm/medium", children: items3 };
-    const Text = tmp2(5761).Text;
+    const Text = tmp2(5762).Text;
     const intl = tmp2(1113).intl;
     const obj10 = { applicationName: stateFromStores.name };
     items3 = [intl.format(applicationId(1113).t.J3s8JP, obj10), " ", ];

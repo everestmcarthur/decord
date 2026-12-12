@@ -1,10 +1,10 @@
-// Module ID: 9155
-// Function ID: 9156
+// Module ID: 9156
+// Function ID: 9157
 // Name: LazyAPIPromise
-// Dependencies: [5, 32, 19, 5914, 2]
+// Dependencies: [5, 32, 19, 5915, 2]
 // Exports: default
 
-// Module 9155 (LazyAPIPromise)
+// Module 9156 (LazyAPIPromise)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -33,7 +33,7 @@ export default function useLazyAPIPromise(arg0, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;

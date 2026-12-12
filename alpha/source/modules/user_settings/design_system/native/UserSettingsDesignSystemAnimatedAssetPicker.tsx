@@ -1,13 +1,13 @@
-// Module ID: 18032
-// Function ID: 18033
+// Module ID: 18051
+// Function ID: 18052
 // Name: UserSettingsDesignSystemAnimatedAssetPicker
-// Dependencies: [32, 19, 17, 21, 5244, 575, 7708, 7651, 7420, 6995, 5761, 6945, 5670, 6948, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7709, 7652, 7421, 6996, 5762, 6946, 5671, 6949, 2]
 // Exports: default
 
-// Module 18032 (UserSettingsDesignSystemAnimatedAssetPicker)
+// Module 18051 (UserSettingsDesignSystemAnimatedAssetPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

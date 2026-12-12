@@ -1,14 +1,14 @@
-// Module ID: 13575
-// Function ID: 13576
+// Module ID: 13585
+// Function ID: 13586
 // Name: useGetExpiringGuildPowerups
-// Dependencies: [19, 8523, 504, 13509, 1257, 2]
+// Dependencies: [19, 8524, 504, 13519, 1257, 2]
 // Exports: default
 
-// Module 13575 (useGetExpiringGuildPowerups)
+// Module 13585 (useGetExpiringGuildPowerups)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13509 */;
+import getExpiringGuildEntitlements from "getExpiringGuildEntitlements" /* 13519 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8523 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

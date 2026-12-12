@@ -1,19 +1,19 @@
-// Module ID: 19961
-// Function ID: 19962
+// Module ID: 19983
+// Function ID: 19984
 // Name: HexagonCampaignExpiringPromoSheet
-// Dependencies: [19, 5269, 1071, 5090, 21, 16575, 6108, 5770, 9751, 10251, 10128, 16689, 10807, 19957, 1113, 4765, 5761, 10078, 2]
+// Dependencies: [19, 5269, 1071, 5090, 21, 16594, 6109, 5771, 9752, 10252, 10129, 16708, 10808, 19979, 1113, 4765, 5762, 10079, 2]
 // Exports: default
 
-// Module 19961 (HexagonCampaignExpiringPromoSheet)
+// Module 19983 (HexagonCampaignExpiringPromoSheet)
 import Fragment from "Fragment" /* 21 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import QuestTypes from "QuestTypes" /* 6108 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9751 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10128 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10251 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16575 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import QuestTypes from "QuestTypes" /* 6109 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16594 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

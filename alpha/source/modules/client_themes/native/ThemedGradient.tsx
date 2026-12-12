@@ -1,10 +1,10 @@
-// Module ID: 10620
-// Function ID: 10621
+// Module ID: 10621
+// Function ID: 10622
 // Name: ThemedGradient
-// Dependencies: [19, 17, 5268, 21, 5244, 5251, 5242, 5409, 5241, 1500, 5788, 6049, 575, 5412, 671, 1244, 563, 5414, 10621, 1243, 2]
+// Dependencies: [19, 17, 5268, 21, 5244, 5251, 5242, 5409, 5241, 1500, 5789, 6050, 575, 5412, 671, 1244, 563, 5414, 10622, 1243, 2]
 // Exports: CustomThemedGradient, default, validateColors
 
-// Module 10620 (ThemedGradient)
+// Module 10621 (ThemedGradient)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,9 +17,9 @@ import shared from "shared" /* 5251 */;
 import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5409 */;
 import GuildThemePresets from "GuildThemePresets" /* 5412 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5414 */;
-import LinearGradientDefault from "LinearGradient" /* 5788 */;
-import useThemeDefault from "useTheme" /* 6049 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10621 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10622 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import Fragment from "Fragment" /* 21 */;
@@ -413,7 +413,7 @@ function CustomThemesGradient(arg0) {
   if (reduced.length >= 2) {
     let obj = { colors: reduced, locations: mapped1, start: point, end: point1, style: items2 };
     const tmp10 = closure_6;
-    const tmp2Result = tmp2(5788);
+    const tmp2Result = tmp2(5789);
     if (wide) {
       let obj2 = { width };
       wide = obj2;

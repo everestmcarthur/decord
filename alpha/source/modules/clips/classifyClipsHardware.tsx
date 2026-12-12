@@ -1,11 +1,11 @@
-// Module ID: 20978
-// Function ID: 20979
+// Module ID: 21000
+// Function ID: 21001
 // Name: classifyClipsHardware
-// Dependencies: [6573, 2]
+// Dependencies: [6574, 2]
 // Exports: classifyClipsHardware
 
-// Module 20978 (classifyClipsHardware)
-import ClipsConstants from "ClipsConstants" /* 6573 */;
+// Module 21000 (classifyClipsHardware)
+import ClipsConstants from "ClipsConstants" /* 6574 */;
 import size from "module_2" /* 2 */;
 
 function isHardwareH264Encoder(arr) {

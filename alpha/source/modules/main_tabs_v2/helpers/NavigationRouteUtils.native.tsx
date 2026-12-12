@@ -1,15 +1,15 @@
 // Module ID: 5415
 // Function ID: 5416
 // Name: NavigationRouteUtils
-// Dependencies: [32, 19, 5416, 1507, 1271, 5417, 9831, 5810, 5826, 2]
+// Dependencies: [32, 19, 5416, 1507, 1271, 5417, 9832, 5811, 5827, 2]
 // Exports: coerceChannelSecondaryViewChatRoute, coerceICYMIRoute, coerceModalRoute, coerceSidebarRoute, getCurrentNavigationRouteName, getCurrentRouteParents, getICYMIRouteIfActive, getOpenModalKey, getSelectedChannelFromRoute, getSelectedGuildFromRoute, getTabsRouteIfActive, isGuildsOnTopOfTabs, navigateToChannel, navigateToContextMenuCommands, navigateToCreateThread, navigateToNewGroupDM, navigateToRootTab, popAllModals, popModalsAboveKey, popScreens, pushModal, resetToAuthRoute, routesBelowFirstRemoved, setHomeDrawerState, useCurrentNavigationRouteName, useIsModalOpen, useOpenModalKey
 
 // Module 5415 (NavigationRouteUtils)
 import v1 from "v1" /* 1271 */;
 import Link from "Link" /* 1507 */;
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ChatInputUtils from "ChatInputUtils" /* 5826 */;
-import react_nativeDefault from "react-native" /* 9831 */;
+import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import react_nativeDefault from "react-native" /* 9832 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ let _require;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const Types = tmp(5810);
+const Types = tmp(5811);
 function modalRoutesAboveMain(routes) {
   const items = [];
   const substr = routes.slice(1);
@@ -461,7 +461,7 @@ export function pushModal(trigger) {
   let tmp4 = null == rootNavigationRef || !rootNavigationRef.isReady();
   if (!tmp4) {
     if (runningTTIAutomationResult) {
-      runningTTIAutomationResult = trigger.trigger !== tmp(5810).ModalOpenTrigger.USER_INTERACTION;
+      runningTTIAutomationResult = trigger.trigger !== tmp(5811).ModalOpenTrigger.USER_INTERACTION;
     }
     tmp4 = runningTTIAutomationResult;
   }

@@ -1,9 +1,9 @@
-// Module ID: 6075
-// Function ID: 6076
+// Module ID: 6076
+// Function ID: 6077
 // Name: GuildVerificationStore
 // Dependencies: [5111, 5156, 5150, 5115, 1389, 1071, 5162, 1407, 572, 11, 504, 2]
 
-// Module 6075 (GuildVerificationStore)
+// Module 6076 (GuildVerificationStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

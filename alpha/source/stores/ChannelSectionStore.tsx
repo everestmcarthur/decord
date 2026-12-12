@@ -1,23 +1,23 @@
-// Module ID: 8307
-// Function ID: 8308
+// Module ID: 8308
+// Function ID: 8309
 // Name: ChannelSectionStore
-// Dependencies: [2171, 5659, 8308, 5093, 5115, 5176, 5147, 5276, 1389, 1071, 5100, 1082, 8309, 8310, 8311, 1108, 11, 5652, 504, 1453, 572, 2]
+// Dependencies: [2171, 5660, 8309, 5093, 5115, 5176, 5147, 5276, 1389, 1071, 5100, 1082, 8310, 8311, 8312, 1108, 11, 5653, 504, 1453, 572, 2]
 // Exports: isViewChannelSidebar
 
-// Module 8307 (ChannelSectionStore)
+// Module 8308 (ChannelSectionStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import ApexExperiment from "ApexExperiment" /* 1453 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5652 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8309 */;
-import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8310 */;
-import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8311 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8310 */;
+import FriendsSidebarExperimentDefault from "FriendsSidebarExperiment" /* 8311 */;
+import FriendsSidebarTracking from "FriendsSidebarTracking" /* 8312 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ExperimentStore from "ExperimentStore" /* 5659 */;
-import SearchMessageStore from "SearchMessageStore" /* 8308 */;
+import ExperimentStore from "ExperimentStore" /* 5660 */;
+import SearchMessageStore from "SearchMessageStore" /* 8309 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
@@ -229,7 +229,7 @@ class ChannelSectionStore extends PersistedStore {
       const obj = FriendsSidebarExperimentDefault;
       const tmp11 = importDefault;
       if (obj.getConfig({ location: "ChannelSectionStore" }).appBarToggleEnabled ? flag5 : flag4) {
-        const tmp11Result = tmp11(8310);
+        const tmp11Result = tmp11(8311);
         if (tmp11Result.getConfig({ location: "ChannelSectionStore" }).sidebarEnabled) {
           NONE = constants.FRIENDS;
         }

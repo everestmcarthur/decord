@@ -1,17 +1,17 @@
-// Module ID: 15725
-// Function ID: 15726
+// Module ID: 15743
+// Function ID: 15744
 // Name: RTCConnectionDesyncStore
-// Dependencies: [5446, 5093, 5449, 1389, 5445, 5450, 1071, 5447, 2166, 5856, 9938, 5472, 504, 572, 2]
+// Dependencies: [5446, 5093, 5449, 1389, 5445, 5450, 1071, 5447, 2166, 5857, 9939, 5472, 504, 572, 2]
 
-// Module 15725 (RTCConnectionDesyncStore)
+// Module 15743 (RTCConnectionDesyncStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CachedEntriesMapDefault from "CachedEntriesMap" /* 2166 */;
 import CallConstants from "CallConstants" /* 5447 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9938 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9939 */;
 import VoiceStateRecord from "VoiceStateRecord" /* 5446 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;

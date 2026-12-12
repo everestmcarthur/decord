@@ -1,19 +1,19 @@
-// Module ID: 8381
-// Function ID: 8382
+// Module ID: 8382
+// Function ID: 8383
 // Name: ShopBlockRecordFactory
-// Dependencies: [8382, 8383, 8386, 8387, 8388, 8389, 8390, 8391, 8380, 2]
+// Dependencies: [8383, 8384, 8387, 8388, 8389, 8390, 8391, 8392, 8381, 2]
 // Exports: parseNonHeroShopBlock
 
-// Module 8381 (ShopBlockRecordFactory)
-import ShopBlockType from "ShopBlockType" /* 8380 */;
-import CountdownTimerBlockRecord2 from "CountdownTimerBlockRecord" /* 8382 */;
-import FeaturedBlockRecord2 from "FeaturedBlockRecord" /* 8383 */;
-import FeedBlockRecord2 from "FeedBlockRecord" /* 8386 */;
-import GameServerHostingBannerBlockRecord from "GameServerHostingBannerBlockRecord" /* 8387 */;
-import ImmersiveBannerBlockRecord from "ImmersiveBannerBlockRecord" /* 8388 */;
-import ShelfBlockRecord2 from "ShelfBlockRecord" /* 8389 */;
-import SocialLayerStorefrontPromotionalBannerBlockRecord from "SocialLayerStorefrontPromotionalBannerBlockRecord" /* 8390 */;
-import WideBannerBlockRecord2 from "WideBannerBlockRecord" /* 8391 */;
+// Module 8382 (ShopBlockRecordFactory)
+import ShopBlockType from "ShopBlockType" /* 8381 */;
+import CountdownTimerBlockRecord2 from "CountdownTimerBlockRecord" /* 8383 */;
+import FeaturedBlockRecord2 from "FeaturedBlockRecord" /* 8384 */;
+import FeedBlockRecord2 from "FeedBlockRecord" /* 8387 */;
+import GameServerHostingBannerBlockRecord from "GameServerHostingBannerBlockRecord" /* 8388 */;
+import ImmersiveBannerBlockRecord from "ImmersiveBannerBlockRecord" /* 8389 */;
+import ShelfBlockRecord2 from "ShelfBlockRecord" /* 8390 */;
+import SocialLayerStorefrontPromotionalBannerBlockRecord from "SocialLayerStorefrontPromotionalBannerBlockRecord" /* 8391 */;
+import WideBannerBlockRecord2 from "WideBannerBlockRecord" /* 8392 */;
 import size from "module_2" /* 2 */;
 
 const CountdownTimerBlockRecord = CountdownTimerBlockRecord2.CountdownTimerBlockRecord;

@@ -1,10 +1,10 @@
-// Module ID: 5856
-// Function ID: 5857
+// Module ID: 5857
+// Function ID: 5858
 // Name: NicknameUtils
 // Dependencies: [5093, 5156, 5186, 1113, 5299, 504, 2]
 // Exports: getNickname, useName
 
-// Module 5856 (NicknameUtils)
+// Module 5857 (NicknameUtils)
 import intl2 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

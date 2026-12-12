@@ -1,10 +1,10 @@
-// Module ID: 20007
-// Function ID: 20008
+// Module ID: 20029
+// Function ID: 20030
 // Name: useIsOnMainSurface
 // Dependencies: [32, 19, 5416, 2]
 // Exports: useIsOnMainSurface
 
-// Module 20007 (useIsOnMainSurface)
+// Module 20029 (useIsOnMainSurface)
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

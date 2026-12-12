@@ -1,10 +1,10 @@
-// Module ID: 19935
-// Function ID: 19936
+// Module ID: 19957
+// Function ID: 19958
 // Name: EclairAnnouncementPromoSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 5770, 19936, 19937, 10807, 19930, 6872, 5775, 1113, 2]
+// Dependencies: [19, 17, 5090, 21, 5244, 575, 5771, 19958, 19959, 10808, 19952, 6873, 5776, 1113, 2]
 // Exports: default
 
-// Module 19935 (EclairAnnouncementPromoSheet)
+// Module 19957 (EclairAnnouncementPromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
@@ -46,7 +46,7 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
       markAsDismissed(arg0);
     }
   }, items);
-  const obj = markAsDismissed(5770);
+  const obj = markAsDismissed(5771);
   const unmountEffect = obj.useUnmountEffect(() => {
     callback(ContentDismissActionType.AUTO_DISMISS);
   });
@@ -54,15 +54,15 @@ export default function EclairAnnouncementPromoSheet(markAsDismissed) {
   const callback1 = callback.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items1);
-  const obj2 = markAsDismissed(19936);
-  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(19937).EclairAnnouncementVariant.SUBSCRIBER);
+  const obj2 = markAsDismissed(19958);
+  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(19959).EclairAnnouncementVariant.SUBSCRIBER);
   ({ title, body } = eclairAnnouncementCopy);
   const obj3 = { illustration: closure_6(View, obj4), title, description: body, onDismiss: callback1, actions: closure_5(Button, obj5) };
   obj4 = { style: tmp.illustration, children: items2 };
-  const PromoSheet = markAsDismissed(10807).PromoSheet;
-  items2 = [closure_5(markAsDismissed(19930).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6872).Badge, { type: "beta", variant: "primary" })];
+  const PromoSheet = markAsDismissed(10808).PromoSheet;
+  items2 = [closure_5(markAsDismissed(19952).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_5(markAsDismissed(6873).Badge, { type: "beta", variant: "primary" })];
   obj5 = { grow: true, size: "lg", variant: "primary", text: intl.string(markAsDismissed(1113).t["NX+WJN"]), onPress: callback1 };
-  Button = markAsDismissed(5775).Button;
+  Button = markAsDismissed(5776).Button;
   intl = markAsDismissed(1113).intl;
   return closure_5(PromoSheet, obj3);
 };

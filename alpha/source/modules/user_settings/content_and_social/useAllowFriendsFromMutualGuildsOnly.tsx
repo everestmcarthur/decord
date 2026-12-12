@@ -1,11 +1,11 @@
-// Module ID: 18131
-// Function ID: 18132
+// Module ID: 18150
+// Function ID: 18151
 // Name: useAllowFriendsFromMutualGuildsOnly
-// Dependencies: [19, 5068, 7364, 2]
+// Dependencies: [19, 5068, 7365, 2]
 // Exports: useAllowFriendsFromMutualGuildsOnly
 
-// Module 18131 (useAllowFriendsFromMutualGuildsOnly)
-import UserSettingsUtils from "UserSettingsUtils" /* 7364 */;
+// Module 18150 (useAllowFriendsFromMutualGuildsOnly)
+import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

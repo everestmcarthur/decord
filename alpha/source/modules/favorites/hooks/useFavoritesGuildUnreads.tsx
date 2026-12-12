@@ -1,18 +1,18 @@
-// Module ID: 18668
-// Function ID: 18669
+// Module ID: 18687
+// Function ID: 18688
 // Name: useFavoritesGuildUnreads
-// Dependencies: [6163, 5178, 5093, 9091, 5176, 5432, 6099, 504, 11, 2]
+// Dependencies: [6164, 5178, 5093, 9092, 5176, 5432, 6100, 504, 11, 2]
 // Exports: default
 
-// Module 18668 (useFavoritesGuildUnreads)
+// Module 18687 (useFavoritesGuildUnreads)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6163 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9091 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

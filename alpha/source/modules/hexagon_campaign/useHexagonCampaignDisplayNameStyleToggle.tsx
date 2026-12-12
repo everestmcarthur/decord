@@ -1,12 +1,12 @@
-// Module ID: 16692
-// Function ID: 16693
+// Module ID: 16711
+// Function ID: 16712
 // Name: useHexagonCampaignDisplayNameStyleToggle
-// Dependencies: [5, 32, 19, 1389, 5269, 8721, 6546, 5272, 5770, 8719, 16574, 2]
+// Dependencies: [5, 32, 19, 1389, 5269, 8722, 6547, 5272, 5771, 8720, 16593, 2]
 // Exports: useHexagonCampaignDisplayNameStyleToggle
 
-// Module 16692 (useHexagonCampaignDisplayNameStyleToggle)
-import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6546 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8719 */;
+// Module 16711 (useHexagonCampaignDisplayNameStyleToggle)
+import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6547 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8720 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
   [tmp6, importDefault] = tmp5;
   dependencyMap = react.useRef(false);
   _asyncToGenerator = react.useRef(true);
-  const tmpResult2 = tmp(5770);
+  const tmpResult2 = tmp(5771);
   const unmountEffect = tmpResult2.useUnmountEffect(() => {
     closure_3.current = false;
   });
@@ -63,7 +63,7 @@ export function useHexagonCampaignDisplayNameStyleToggle(user, showEnrollmentErr
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

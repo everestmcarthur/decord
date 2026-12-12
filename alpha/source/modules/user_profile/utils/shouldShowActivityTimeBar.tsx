@@ -1,11 +1,11 @@
-// Module ID: 15797
-// Function ID: 15798
+// Module ID: 15815
+// Function ID: 15816
 // Name: shouldShowActivityTimeBar
-// Dependencies: [5623, 2]
+// Dependencies: [5624, 2]
 // Exports: default
 
-// Module 15797 (shouldShowActivityTimeBar)
-import ActivityTypes from "ActivityTypes" /* 5623 */;
+// Module 15815 (shouldShowActivityTimeBar)
+import ActivityTypes from "ActivityTypes" /* 5624 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/utils/shouldShowActivityTimeBar.tsx");

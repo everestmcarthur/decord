@@ -1,17 +1,17 @@
-// Module ID: 10848
-// Function ID: 10849
+// Module ID: 10849
+// Function ID: 10850
 // Name: requestConjureDevicePermissions
-// Dependencies: [5, 2171, 5434, 10849, 5435, 1088, 10850, 5455, 10851, 572, 2]
+// Dependencies: [5, 2171, 5434, 10850, 5435, 1088, 10851, 5455, 10852, 572, 2]
 // Exports: default, getConjureDevicePermissionStatus
 
-// Module 10848 (requestConjureDevicePermissions)
+// Module 10849 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10850 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10851 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import FramesStore from "FramesStore" /* 5434 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10849 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10850 */;
 import size from "module_2" /* 2 */;
 
 let application, c1, c5, c6, closure_3, frameByIframeId;
@@ -47,7 +47,7 @@ let obj = function _requestConjureDevicePermissions() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -118,7 +118,7 @@ let obj = function _requestConjureDevicePermissions() {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "JSON", done: "JSON" };
                   }
                 } else {
                   try {

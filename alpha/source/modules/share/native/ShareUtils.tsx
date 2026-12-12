@@ -1,14 +1,14 @@
-// Module ID: 15361
-// Function ID: 15362
+// Module ID: 15374
+// Function ID: 15375
 // Name: ShareUtils
-// Dependencies: [5, 8280, 5249, 5952, 5974, 9987, 8303, 6569, 6567, 8648, 9973, 6062, 2]
+// Dependencies: [5, 8281, 5249, 5953, 5975, 9988, 8304, 6570, 6568, 8649, 9974, 6063, 2]
 // Exports: sendShareMessage, showInformationToast
 
-// Module 15361 (ShareUtils)
+// Module 15374 (ShareUtils)
 import MessageConstants from "MessageConstants" /* 5249 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5952 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5974 */;
-import DraftStore from "DraftStore" /* 8280 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import DraftStore from "DraftStore" /* 8281 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _sendShareMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

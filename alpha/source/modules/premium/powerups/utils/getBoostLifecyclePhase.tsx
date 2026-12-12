@@ -1,10 +1,10 @@
-// Module ID: 13598
-// Function ID: 13599
+// Module ID: 13608
+// Function ID: 13609
 // Name: getBoostLifecyclePhase
 // Dependencies: [11, 2]
 // Exports: getBoostLifecycleInfo, getBoostLifecycleTimestamp
 
-// Module 13598 (getBoostLifecyclePhase)
+// Module 13608 (getBoostLifecyclePhase)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

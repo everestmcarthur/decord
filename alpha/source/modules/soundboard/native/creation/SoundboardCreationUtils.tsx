@@ -1,14 +1,14 @@
-// Module ID: 20662
-// Function ID: 20663
+// Module ID: 20684
+// Function ID: 20685
 // Name: SoundboardCreationUtils
-// Dependencies: [32, 5, 1113, 5669, 11007, 1381, 11008, 20663, 1149, 8855, 11853, 7706, 5670, 20664, 2125, 20665, 2]
+// Dependencies: [32, 5, 1113, 5670, 11017, 1381, 11018, 20685, 1149, 8856, 11861, 7707, 5671, 20686, 2125, 20687, 2]
 // Exports: createSoundboardSound, showAddSoundboardSoundOptions
 
-// Module 20662 (SoundboardCreationUtils)
+// Module 20684 (SoundboardCreationUtils)
 import intl5 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5669 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ let obj = function _pickSoundboardSoundFile() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;
@@ -456,7 +456,7 @@ export function showAddSoundboardSoundOptions(guildId) {
     onPress() {
       obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId, analyticsSource: "guild_settings_record" };
-      return obj.openLazy(asyncRequire(20664, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
+      return obj.openLazy(asyncRequire(20686, dependencyMap.paths), "SoundboardRecordSoundActionSheet", obj2);
     }
   };
   intl2 = require("intl").intl;
@@ -479,7 +479,7 @@ export function showAddSoundboardSoundOptions(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -514,7 +514,7 @@ export function showAddSoundboardSoundOptions(guildId) {
             tmp4(c2[15])(obj);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp16) {
         c3 = 3;

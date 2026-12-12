@@ -1,16 +1,16 @@
-// Module ID: 19877
-// Function ID: 19878
+// Module ID: 19899
+// Function ID: 19900
 // Name: PlayableCompletionGlow
-// Dependencies: [32, 19, 17, 5245, 21, 5244, 1381, 5957, 19878, 19874, 504, 2029, 2]
+// Dependencies: [32, 19, 17, 5245, 21, 5244, 1381, 5958, 19900, 19896, 504, 2029, 2]
 // Exports: default
 
-// Module 19877 (PlayableCompletionGlow)
+// Module 19899 (PlayableCompletionGlow)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react_nativeDefault from "react-native" /* 2029 */;
-import FastImageDefault from "FastImage" /* 5957 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19874 */;
-import _modDef19878 from "module_19878" /* 19878 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 19896 */;
+import _modDef19900 from "module_19900" /* 19900 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -41,7 +41,7 @@ function PlayableEdgeGlow(onFinished) {
   }, items);
   const obj2 = PlatformUtils;
   const obj3 = PlatformUtils;
-  const obj5 = { uri: _modDef19878 };
+  const obj5 = { uri: _modDef19900 };
   FastImageDefault;
   return <View style={tmp.glow} pointerEvents="none" needsOffscreenAlphaCompositing={obj2.isAndroid()} renderToHardwareTextureAndroid={obj3.isAndroid()}>{null}</View>;
 }
@@ -83,7 +83,7 @@ export default function PlayableCompletionGlow(playable) {
   const effect = obj.useEffect(() => {
     const tmp = closure_1;
     if (tmp) {
-      const obj = { uri: _modDef19878 };
+      const obj = { uri: _modDef19900 };
       const preload = react_nativeDefault.preload;
       react_nativeDefault;
       preload(obj);

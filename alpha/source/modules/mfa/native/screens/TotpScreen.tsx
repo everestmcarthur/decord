@@ -1,12 +1,12 @@
-// Module ID: 17855
-// Function ID: 17856
+// Module ID: 17874
+// Function ID: 17875
 // Name: TotpScreen
-// Dependencies: [5, 32, 19, 21, 17856, 17851, 1113, 17857, 17854, 2]
+// Dependencies: [5, 32, 19, 21, 17875, 17870, 1113, 17876, 17873, 2]
 // Exports: default
 
-// Module 17855 (TotpScreen)
+// Module 17874 (TotpScreen)
 import Fragment from "Fragment" /* 21 */;
-import MFA from "MFA" /* 17856 */;
+import MFA from "MFA" /* 17875 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -76,7 +76,7 @@ export default function TotpScreen(finish) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -136,7 +136,7 @@ export default function TotpScreen(finish) {
           message2(false);
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp26) {
         if (0 === c5) {
           c7 = 3;

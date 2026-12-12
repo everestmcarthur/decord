@@ -1,14 +1,14 @@
-// Module ID: 17108
-// Function ID: 17109
+// Module ID: 17127
+// Function ID: 17128
 // Name: ClosedCaptionsIcon
-// Dependencies: [19, 21, 575, 5956, 17109, 2]
+// Dependencies: [19, 21, 575, 5957, 17128, 2]
 // Exports: ClosedCaptionsIcon
 
-// Module 17108 (ClosedCaptionsIcon)
+// Module 17127 (ClosedCaptionsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5956 */;
-import AssetRegistry from "AssetRegistry" /* 17109 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 17128 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

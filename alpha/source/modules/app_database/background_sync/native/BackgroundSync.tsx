@@ -1,31 +1,31 @@
-// Module ID: 20306
-// Function ID: 20307
+// Module ID: 20328
+// Function ID: 20329
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 5097, 5093, 5432, 2124, 9762, 1071, 6158, 6117, 5115, 3, 1088, 510, 11059, 1381, 572, 1244, 1258, 5122, 1287, 5123, 11, 12, 9815, 9818, 9816, 17750, 9760, 1257, 9770, 2]
+// Dependencies: [32, 5, 5097, 5093, 5432, 2124, 9763, 1071, 6159, 6118, 5115, 3, 1088, 510, 11069, 1381, 572, 1244, 1258, 5122, 1287, 5123, 11, 12, 9816, 9819, 9817, 17769, 9761, 1257, 9771, 2]
 // Exports: backgroundSync
 
-// Module 20306 (background_sync/BackgroundSync)
+// Module 20328 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
-import modules_Messages from "modules/Messages" /* 9760 */;
-import GuildVersionsDefault from "GuildVersions" /* 9815 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 9816 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 9818 */;
+import modules_Messages from "modules/Messages" /* 9761 */;
+import GuildVersionsDefault from "GuildVersions" /* 9816 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 9817 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 9819 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import "ChannelStore";
 import ReadStateStore from "ReadStateStore" /* 5432 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import FileSystemStore from "FileSystemStore" /* 9762 */;
+import FileSystemStore from "FileSystemStore" /* 9763 */;
 import Constants from "Constants" /* 1071 */;
-import StickersStore from "StickersStore" /* 6158 */;
+import StickersStore from "StickersStore" /* 6159 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import EmojiStore from "EmojiStore" /* 6117 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
 
@@ -224,7 +224,7 @@ obj = function _backgroundSyncPrivateChannels() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -329,7 +329,7 @@ obj = function _backgroundSyncPrivateChannels() {
           closure_1.time_save_private_channel_messages = Date.now() - closure_2;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp44) {
         c6 = 3;
         throw tmp44;
@@ -357,7 +357,7 @@ obj = function _backgroundSyncGuildData() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -558,7 +558,7 @@ obj = function _backgroundSyncGuildData() {
             closure_0.time_save_guild_data = Date.now() - closure_1;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp39) {
         c6 = 3;
@@ -589,7 +589,7 @@ obj = function _backgroundSyncGuildChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -888,7 +888,7 @@ obj = function _backgroundSyncGuildChannels() {
           }
         }
         c22 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     }
   });
@@ -914,7 +914,7 @@ obj = function _processChannelChanges() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       while (true) {
@@ -977,7 +977,7 @@ obj = function _processChannelChanges() {
               }
             }
             c12 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let closure_5;

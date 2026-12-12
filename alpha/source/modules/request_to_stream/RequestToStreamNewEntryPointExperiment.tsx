@@ -1,9 +1,9 @@
-// Module ID: 15786
-// Function ID: 15787
+// Module ID: 15804
+// Function ID: 15805
 // Name: RequestToStreamNewEntryPointExperiment
 // Dependencies: [1454, 2]
 
-// Module 15786 (RequestToStreamNewEntryPointExperiment)
+// Module 15804 (RequestToStreamNewEntryPointExperiment)
 import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 19941
-// Function ID: 19942
+// Module ID: 19963
+// Function ID: 19964
 // Name: AccountLinkManager
-// Dependencies: [32, 5, 7608, 19942, 1071, 1088, 1287, 7619, 2]
+// Dependencies: [32, 5, 7609, 19964, 1071, 1088, 1287, 7620, 2]
 // Exports: claimIncentivizedAccountLinkingReward
 
-// Module 19941 (AccountLinkManager)
+// Module 19963 (AccountLinkManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7608 */;
-import AccountLinkStore from "AccountLinkStore" /* 19942 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;
+import AccountLinkStore from "AccountLinkStore" /* 19964 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let body;
@@ -57,7 +57,7 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
         if ("already_awarded" === status) {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } else {
           if (c1 != null) {
             c1();

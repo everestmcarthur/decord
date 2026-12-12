@@ -1,18 +1,18 @@
-// Module ID: 12457
-// Function ID: 12458
+// Module ID: 12467
+// Function ID: 12468
 // Name: ForumPostUsername
-// Dependencies: [19, 17, 5245, 12453, 21, 5244, 9119, 5103, 11901, 12458, 504, 8471, 1188, 5761, 2]
+// Dependencies: [19, 17, 5245, 12463, 21, 5244, 9120, 5103, 11909, 12468, 504, 8472, 1188, 5762, 2]
 // Exports: ForumPostAuthor, ForumPostMessageAuthor
 
-// Module 12457 (ForumPostUsername)
+// Module 12467 (ForumPostUsername)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1188 */;
 import ForumLayout from "ForumLayout" /* 5103 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8471 */;
-import ForumHooks from "ForumHooks" /* 9119 */;
-import useChatWidthDefault from "useChatWidth" /* 11901 */;
-import ForumChannelStore from "ForumChannelStore" /* 12453 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8472 */;
+import ForumHooks from "ForumHooks" /* 9120 */;
+import useChatWidthDefault from "useChatWidth" /* 11909 */;
+import ForumChannelStore from "ForumChannelStore" /* 12463 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
@@ -47,7 +47,7 @@ function ForumPostUsername(arg0) {
     num = 72;
   }
   const tmp4 = useChatWidthDefault();
-  const diff = tmp4 - tmp2(12458).GRID_HORIZONTAL_PADDING - num;
+  const diff = tmp4 - tmp2(12468).GRID_HORIZONTAL_PADDING - num;
   const items = [AccessibilityStore];
   const tmp2Result = get_initialized;
   const stateFromStores = tmp2Result.useStateFromStores(items, () => roleStyle.roleStyle);
@@ -73,7 +73,7 @@ function ForumPostUsername(arg0) {
       }
       items3 = [tmp24, ];
       let tmp26;
-      const Text = tmp2(5761).Text;
+      const Text = tmp2(5762).Text;
       if (tmp18) {
         tmp26 = processColorStringsArray;
       }

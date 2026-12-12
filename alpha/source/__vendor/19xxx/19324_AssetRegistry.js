@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "9dbd634929394ed3a7c5482d60abf290", name: "StopIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/conjure/chat/native/images", width: 40, height: 40, scales: [2, 3], hash: "ad93134f89e2dfaf8e87bd6ea3076009", name: "conjure_agent_avatar", type: "png" });

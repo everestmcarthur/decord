@@ -1,20 +1,20 @@
-// Module ID: 13842
-// Function ID: 13843
+// Module ID: 13852
+// Function ID: 13853
 // Name: useCreateGameInvitePost
-// Dependencies: [5, 32, 19, 7802, 7801, 9985, 1071, 5100, 12478, 9909, 504, 12256, 9984, 9047, 2]
+// Dependencies: [5, 32, 19, 7803, 7802, 9986, 1071, 5100, 12488, 9910, 504, 12267, 9985, 9048, 2]
 // Exports: useCreateGameInvitePost
 
-// Module 13842 (useCreateGameInvitePost)
+// Module 13852 (useCreateGameInvitePost)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
-import SlowmodeStore2 from "SlowmodeStore" /* 9985 */;
-import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12256 */;
-import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12478 */;
+import SlowmodeStore2 from "SlowmodeStore" /* 9986 */;
+import getCurrentUserPresenceActivityDefault from "getCurrentUserPresenceActivity" /* 12267 */;
+import GameInvitesChannelUtils from "GameInvitesChannelUtils" /* 12488 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import LocalActivityStore from "LocalActivityStore" /* 7802 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import LocalActivityStore from "LocalActivityStore" /* 7803 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import size from "module_2" /* 2 */;
 
 const SlowmodeStore = SlowmodeStore2;
@@ -137,7 +137,7 @@ export function useCreateGameInvitePost(parentChannel) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c2;
@@ -183,7 +183,7 @@ export function useCreateGameInvitePost(parentChannel) {
           c2 = 0;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp16) {
         if (0 === c2) {
           c3 = 3;

@@ -1,26 +1,9 @@
 // Module ID: 8960
 // Function ID: 8961
-// Dependencies: []
+// Dependencies: [8961]
 
 // Module 8960
+import _modDef8961 from "module_8961" /* 8961 */;
 
-export default (obj) => {
-  if (obj instanceof Object) {
-    const _Array = Array;
-    if (!Array.isArray(obj)) {
-      obj = {};
-      for (const key10010 in obj) {
-        if (!obj.hasOwnProperty(key10010)) {
-          continue;
-        } else {
-          obj[key10010] = key10010;
-          continue;
-        }
-        continue;
-      }
-      return obj;
-    }
-  }
-  const error = new Error("keyMirror(...): Argument must be an object.");
-  throw error;
-};
+
+export default _modDef8961({ contain: null, cover: null, stretch: null });

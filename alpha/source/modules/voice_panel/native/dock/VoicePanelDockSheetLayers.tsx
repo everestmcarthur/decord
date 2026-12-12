@@ -1,20 +1,20 @@
-// Module ID: 20100
-// Function ID: 20101
+// Module ID: 20122
+// Function ID: 20123
 // Name: VoicePanelDockSheetLayers
-// Dependencies: [19, 17, 13439, 21, 5244, 11675, 1659, 18796, 575, 8921, 20101, 5833, 2]
+// Dependencies: [19, 17, 13449, 21, 5244, 11683, 1659, 18815, 575, 8922, 20123, 5834, 2]
 // Exports: default
 
-// Module 20100 (VoicePanelDockSheetLayers)
+// Module 20122 (VoicePanelDockSheetLayers)
 import native from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Portal from "Portal" /* 5833 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8921 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11675 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 18796 */;
-import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20101 */;
+import Portal from "Portal" /* 5834 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8922 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 18815 */;
+import voicePanelLayoutTransitionDefault from "voicePanelLayoutTransition" /* 20123 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13439 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13449 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

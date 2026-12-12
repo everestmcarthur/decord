@@ -1,16 +1,16 @@
-// Module ID: 12347
-// Function ID: 12348
+// Module ID: 12357
+// Function ID: 12358
 // Name: useTrackGameOrganizationInviteJoinImpression
-// Dependencies: [5768, 1266, 12337, 2]
+// Dependencies: [5769, 1266, 12347, 2]
 // Exports: default
 
-// Module 12347 (useTrackGameOrganizationInviteJoinImpression)
+// Module 12357 (useTrackGameOrganizationInviteJoinImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5768 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const getGameOrganizationInviteAnalyticsPropertiesDefault = tmp(12337);
+const getGameOrganizationInviteAnalyticsPropertiesDefault = tmp(12347);
 const result = size.fileFinishedImporting("modules/game_organization_invites/useTrackGameOrganizationInviteJoinImpression.tsx");
 
 export default function useTrackGameOrganizationInviteJoinImpression(arg0) {

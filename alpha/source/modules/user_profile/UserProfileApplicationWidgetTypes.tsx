@@ -1,11 +1,11 @@
-// Module ID: 7855
-// Function ID: 7856
+// Module ID: 7856
+// Function ID: 7857
 // Name: UserProfileApplicationWidgetTypes
-// Dependencies: [7852, 2]
+// Dependencies: [7853, 2]
 // Exports: isApplicationWidgetWithId
 
-// Module 7855 (UserProfileApplicationWidgetTypes)
-import WidgetType from "WidgetType" /* 7852 */;
+// Module 7856 (UserProfileApplicationWidgetTypes)
+import WidgetType from "WidgetType" /* 7853 */;
 import size from "module_2" /* 2 */;
 
 class ApplicationWidget {

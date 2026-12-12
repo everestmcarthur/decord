@@ -1,19 +1,19 @@
-// Module ID: 14615
-// Function ID: 14616
+// Module ID: 14626
+// Function ID: 14627
 // Name: conjureHomeProjectState
-// Dependencies: [1233, 5432, 7806, 5423, 7826, 6183, 4381, 7819, 7820, 504, 10835, 2]
+// Dependencies: [1233, 5432, 7807, 5423, 7827, 6184, 4381, 7820, 7821, 504, 10836, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectActivityTimeLabel, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 14615 (conjureHomeProjectState)
+// Module 14626 (conjureHomeProjectState)
 import _modDef4381 from "module_4381" /* 4381 */;
-import getTimestampString from "getTimestampString" /* 6183 */;
-import conjureUnread from "conjureUnread" /* 7819 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10835 */;
+import getTimestampString from "getTimestampString" /* 6184 */;
+import conjureUnread from "conjureUnread" /* 7820 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10836 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7826 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ const getTimestampStringDefault = getTimestampString;
 let _require, dependencyMap;
 
 let tmp3;
-const conjureProjectMute = tmp3(7820);
+const conjureProjectMute = tmp3(7821);
 function getFullFormatterWithWeeks() {
   const obj = { weeks: _modDef4381["ArVv/D"] };
   const obj2 = getTimestampString;
@@ -170,7 +170,7 @@ export function useConjureProjectItemState(project) {
   }
   const tmp = num > 0;
   let closure_1 = tmp;
-  const obj = id(10835);
+  const obj = id(10836);
   const result = obj.conjureProjectHasBuild(project, null);
   dependencyMap = result;
   let obj2 = id(504);

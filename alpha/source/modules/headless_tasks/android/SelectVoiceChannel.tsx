@@ -1,13 +1,13 @@
-// Module ID: 21118
-// Function ID: 21119
+// Module ID: 21140
+// Function ID: 21141
 // Name: SelectVoiceChannel
-// Dependencies: [5093, 5449, 21111, 6073, 9128, 5801, 2]
+// Dependencies: [5093, 5449, 21133, 6074, 9129, 5802, 2]
 
-// Module 21118 (SelectVoiceChannel)
-import transitionToChannel from "transitionToChannel" /* 5801 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6073 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9128 */;
-import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21111 */;
+// Module 21140 (SelectVoiceChannel)
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
+import HeadlessTaskUtilsDefault from "HeadlessTaskUtils" /* 21133 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
 import size from "module_2" /* 2 */;

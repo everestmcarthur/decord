@@ -1,11 +1,11 @@
-// Module ID: 19257
-// Function ID: 19258
+// Module ID: 19283
+// Function ID: 19284
 // Name: useConjureProjectPickerOptions
-// Dependencies: [19, 19163, 2]
+// Dependencies: [19, 19189, 2]
 // Exports: default
 
-// Module 19257 (useConjureProjectPickerOptions)
-import useConjureProjects from "useConjureProjects" /* 19163 */;
+// Module 19283 (useConjureProjectPickerOptions)
+import useConjureProjects from "useConjureProjects" /* 19189 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

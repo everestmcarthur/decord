@@ -1,8 +1,8 @@
-// Module ID: 10387
-// Function ID: 10388
+// Module ID: 10388
+// Function ID: 10389
 // Dependencies: [2]
 
-// Module 10387
+// Module 10388
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/emoji-2x.png.js");

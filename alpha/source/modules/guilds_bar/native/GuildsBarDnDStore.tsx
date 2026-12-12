@@ -1,14 +1,14 @@
-// Module ID: 18642
-// Function ID: 18643
+// Module ID: 18661
+// Function ID: 18662
 // Name: GuildsBarDnDStore
-// Dependencies: [6096, 1260, 1659, 1265, 1244, 5159, 2]
+// Dependencies: [6097, 1260, 1659, 1265, 1244, 5159, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18642 (GuildsBarDnDStore)
+// Module 18661 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import react_native from "react-native" /* 1265 */;
 import _slicedToArray from "_slicedToArray" /* 5159 */;
-import SortedGuildStore from "SortedGuildStore" /* 6096 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: "\u{1F965}",
+    windowSize: null,
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();

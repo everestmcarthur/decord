@@ -1,9 +1,9 @@
-// Module ID: 8915
-// Function ID: 8916
+// Module ID: 8916
+// Function ID: 8917
 // Name: MediaViewerAnalyticsManager
 // Dependencies: [5093, 1071, 560, 1258, 2]
 
-// Module 8915 (MediaViewerAnalyticsManager)
+// Module 8916 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import Constants from "Constants" /* 1071 */;

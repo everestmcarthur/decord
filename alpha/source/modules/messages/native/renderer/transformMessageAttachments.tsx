@@ -1,25 +1,25 @@
-// Module ID: 14889
-// Function ID: 14890
+// Module ID: 14900
+// Function ID: 14901
 // Name: transformMessageAttachments
-// Dependencies: [8415, 1071, 1407, 11569, 5853, 8675, 5855, 1381, 8674, 1113, 12149, 8697, 8920, 6577, 8695, 2]
+// Dependencies: [8416, 1071, 1407, 11579, 5854, 8676, 5856, 1381, 8675, 1113, 12160, 8698, 8921, 6578, 8696, 2]
 // Exports: default
 
-// Module 14889 (transformMessageAttachments)
+// Module 14900 (transformMessageAttachments)
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5853 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5855 */;
-import _modDef6577 from "module_6577" /* 6577 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8415 */;
-import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8674 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8675 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8695 */;
-import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8697 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8920 */;
-import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11569 */;
-import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12149 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 5856 */;
+import _modDef6578 from "module_6578" /* 6578 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
+import sanitizeMediaDimension3 from "sanitizeMediaDimension" /* 8675 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8676 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8696 */;
+import SuspiciousDownloadUtils from "SuspiciousDownloadUtils" /* 8698 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 8921 */;
+import MediaPlaybackFacts from "MediaPlaybackFacts" /* 11579 */;
+import PlaintextFilePreviewHelpers from "PlaintextFilePreviewHelpers" /* 12160 */;
 import size from "module_2" /* 2 */;
 
 const AttachmentType = RowGeneratorConstants.AttachmentType;
@@ -205,7 +205,7 @@ export default function transformMessageAttachments(arg0) {
           const intl3 = tmp(1113).intl;
           stringResult1 = intl3.string(tmp(1113).t["0PQYk3"]);
         }
-        obj13 = _modDef6577;
+        obj13 = _modDef6578;
         const intl4 = tmp(1113).intl;
         str6 = intl4.string(intl8.t.jCV1Tz);
         intl5 = tmp(1113).intl;

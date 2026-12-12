@@ -1,26 +1,26 @@
-// Module ID: 5785
-// Function ID: 5786
+// Module ID: 5786
+// Function ID: 5787
 // Name: ButtonPill
-// Dependencies: [32, 19, 17, 21, 5780, 5244, 575, 5781, 5304, 5752, 5786, 5788, 1659, 5251, 5792, 5258, 5772, 5778, 2]
+// Dependencies: [32, 19, 17, 21, 5781, 5244, 575, 5782, 5304, 5753, 5787, 5789, 1659, 5251, 5793, 5258, 5773, 5779, 2]
 // Exports: ButtonPill
 
-// Module 5785 (ButtonPill)
+// Module 5786 (ButtonPill)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import shared from "shared" /* 5251 */;
 import react2 from "react" /* 5258 */;
 import native from "native" /* 5304 */;
-import useToken from "useToken" /* 5752 */;
-import spring_spring from "spring/spring" /* 5772 */;
-import springPresets from "springPresets" /* 5778 */;
-import ButtonHooks from "ButtonHooks" /* 5781 */;
-import LinearGradientDefault from "LinearGradient" /* 5788 */;
-import ButtonEllipsis from "ButtonEllipsis" /* 5792 */;
+import useToken from "useToken" /* 5753 */;
+import spring_spring from "spring/spring" /* 5773 */;
+import springPresets from "springPresets" /* 5779 */;
+import ButtonHooks from "ButtonHooks" /* 5782 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import ButtonEllipsis from "ButtonEllipsis" /* 5793 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ButtonConstants_mod from "ButtonConstants" /* 5780 */;
+import ButtonConstants_mod from "ButtonConstants" /* 5781 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -75,7 +75,7 @@ function PillWrapper(pressed) {
   let tmp7 = null;
   if (shiny) {
     const obj7 = { variant };
-    tmp7 = metroImportDefault(tmp(5786).ButtonShine, obj7);
+    tmp7 = metroImportDefault(tmp(5787).ButtonShine, obj7);
   }
   if ("experimental_premium-primary" !== variant) {
     let obj11;

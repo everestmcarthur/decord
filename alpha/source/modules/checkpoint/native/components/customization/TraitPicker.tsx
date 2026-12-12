@@ -1,21 +1,21 @@
-// Module ID: 12932
-// Function ID: 12933
+// Module ID: 12942
+// Function ID: 12943
 // Name: TraitPicker
-// Dependencies: [19, 17, 21, 5244, 12930, 575, 6540, 1113, 3599, 5761, 12862, 1500, 5419, 12933, 6219, 6173, 12935, 2]
+// Dependencies: [19, 17, 21, 5244, 12940, 575, 6541, 1113, 3599, 5762, 12872, 1500, 5419, 12943, 6220, 6174, 12945, 2]
 // Exports: default, useTraitOptionSize
 
-// Module 12932 (TraitPicker)
+// Module 12942 (TraitPicker)
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef3599 from "module_3599" /* 3599 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5419 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6540 */;
-import CheckpointTextDefault from "CheckpointText" /* 12862 */;
-import TraitOptionList from "TraitOptionList" /* 12930 */;
-import TraitOptionDetailsDefault from "TraitOptionDetails" /* 12933 */;
-import useTraitPicker from "useTraitPicker" /* 12935 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6541 */;
+import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import TraitOptionList from "TraitOptionList" /* 12940 */;
+import TraitOptionDetailsDefault from "TraitOptionDetails" /* 12943 */;
+import useTraitPicker from "useTraitPicker" /* 12945 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -97,8 +97,8 @@ class TraitPickerOptionList {
     if (someResult) {
       TraitOptionListDefault;
       const merged1 = Object.assign(merged);
-      tmp4 = <tmp8 key={customizationOption} customizationOption={customizationOption} hideRarity={!merged(6540).getIsTraitRarityVisible(customizationOption)} />;
-      const obj2 = merged(6540);
+      tmp4 = <tmp8 key={customizationOption} customizationOption={customizationOption} hideRarity={!merged(6541).getIsTraitRarityVisible(customizationOption)} />;
+      const obj2 = merged(6541);
     } else {
       tmp4 = null;
     }

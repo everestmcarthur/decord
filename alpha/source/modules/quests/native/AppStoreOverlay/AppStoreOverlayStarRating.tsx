@@ -1,13 +1,13 @@
-// Module ID: 9887
-// Function ID: 9888
+// Module ID: 9888
+// Function ID: 9889
 // Name: AppStoreOverlayStarRating
-// Dependencies: [19, 17, 21, 5244, 575, 9888, 9890, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 9889, 9891, 2]
 // Exports: default
 
-// Module 9887 (AppStoreOverlayStarRating)
+// Module 9888 (AppStoreOverlayStarRating)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import StarOutlineIcon2 from "StarOutlineIcon" /* 9888 */;
+import StarOutlineIcon2 from "StarOutlineIcon" /* 9889 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -19,7 +19,7 @@ let rect;
 let size;
 let size1;
 let tmp5;
-const StarIcon2 = tmp5(9890);
+const StarIcon2 = tmp5(9891);
 function FractionalStar(fillAmount) {
   let StarIcon;
   let items;

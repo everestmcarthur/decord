@@ -1,20 +1,20 @@
-// Module ID: 15783
-// Function ID: 15784
+// Module ID: 15801
+// Function ID: 15802
 // Name: AddOrOpenAppButton
-// Dependencies: [5, 32, 19, 9970, 1071, 1505, 21, 13134, 12401, 5670, 7700, 13116, 5951, 1382, 12492, 9570, 1113, 5775, 575, 7667, 8016, 5826, 1632, 1258, 2]
+// Dependencies: [5, 32, 19, 9971, 1071, 1505, 21, 13144, 12411, 5671, 7701, 13126, 5952, 1382, 12502, 9571, 1113, 5776, 575, 7668, 8017, 5827, 1632, 1258, 2]
 // Exports: default
 
-// Module 15783 (AddOrOpenAppButton)
+// Module 15801 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import ToastUtils from "ToastUtils" /* 5951 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9970 */;
-import ApplicationUtils from "ApplicationUtils" /* 12401 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13116 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13134 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
+import ApplicationUtils from "ApplicationUtils" /* 12411 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13126 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13144 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ function AddAppButton(application) {
     let tmp6;
     let obj2 = guildId(1382);
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12492).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(12502).LinkExternalSmallIcon;
       tmp6 = application;
     }
     const items1 = [application];
@@ -63,12 +63,12 @@ function AddAppButton(application) {
         obj2.presentLinkCopied();
       }
     }, items1);
-    const Button = tmp6(5775).Button;
+    const Button = tmp6(5776).Button;
     let intl = tmp6(1113).intl;
     ({ size: "sm", color: guildId(575).colors.WHITE });
     return <Button text={intl.string(tmp6(1113).t.NgXl3C)} onPress={callback} onLongPress={tmp2} accessibilityActions={memo} onAccessibilityAction={callback1} icon={null} />;
   }
-  PlusSmallIcon = application(9570).PlusSmallIcon;
+  PlusSmallIcon = application(9571).PlusSmallIcon;
   tmp6 = application;
 }
 function OpenAppButton(profileApplication) {
@@ -96,7 +96,7 @@ function OpenAppButton(profileApplication) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function OpenAppButton(profileApplication) {
             obj.track(constants.APP_PROFILE_OPEN_APP_BUTTON_CLICKED, obj11);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
         tmp = application1;
         closure_130_3(false);

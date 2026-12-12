@@ -1,18 +1,18 @@
-// Module ID: 14176
-// Function ID: 14177
+// Module ID: 14187
+// Function ID: 14188
 // Name: BoostingUnavailablePill
-// Dependencies: [17, 2194, 21, 5244, 575, 5670, 14177, 2125, 1113, 3795, 5761, 2]
+// Dependencies: [17, 2194, 21, 5244, 575, 5671, 14188, 2125, 1113, 3795, 5762, 2]
 // Exports: default
 
-// Module 14176 (BoostingUnavailablePill)
+// Module 14187 (BoostingUnavailablePill)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2194 */;
 import _modDef3795 from "module_3795" /* 3795 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import Text_Text from "Text/Text" /* 5761 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import react_native from "react-native" /* 17 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ function handlePress() {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   const obj = { aboutText: formatToPlainString(prop, obj2) };
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(14177, dependencyMap.paths);
+  const tmp2 = asyncRequire(14188, dependencyMap.paths);
   const intl = intl2.intl;
   formatToPlainString = intl.formatToPlainString;
   obj2 = { premiumGroupProductName: closure_5() };

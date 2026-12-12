@@ -1,15 +1,15 @@
-// Module ID: 14462
-// Function ID: 14463
+// Module ID: 14473
+// Function ID: 14474
 // Name: VolumeSlider
-// Dependencies: [19, 17, 5451, 21, 14463, 5611, 12925, 6825, 1113, 2]
+// Dependencies: [19, 17, 5451, 21, 14474, 5612, 12935, 6826, 1113, 2]
 // Exports: default
 
-// Module 14462 (VolumeSlider)
+// Module 14473 (VolumeSlider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 5451 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5611 */;
-import Slider2 from "Slider" /* 14463 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
+import Slider2 from "Slider" /* 14474 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

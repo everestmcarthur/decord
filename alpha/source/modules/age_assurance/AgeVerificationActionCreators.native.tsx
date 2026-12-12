@@ -1,23 +1,23 @@
-// Module ID: 8038
-// Function ID: 8039
+// Module ID: 8039
+// Function ID: 8040
 // Name: AgeVerificationActionCreators
-// Dependencies: [5, 1389, 5896, 8039, 6581, 8009, 21, 6588, 5808, 8040, 2125, 8014, 8063, 8064, 1631, 5683, 8065, 1402, 1381, 8066, 8067, 572, 8068, 8080, 5949, 5897, 8243, 8244, 8245, 2]
+// Dependencies: [5, 1389, 5897, 8040, 6582, 8010, 21, 6589, 5809, 8041, 2125, 8015, 8064, 8065, 1631, 5684, 8066, 1402, 1381, 8067, 8068, 572, 8069, 8081, 5950, 5898, 8244, 8245, 8246, 2]
 
-// Module 8038 (AgeVerificationActionCreators)
+// Module 8039 (AgeVerificationActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import useAlertStore from "useAlertStore" /* 5683 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5897 */;
-import LinkingDefault from "Linking" /* 5949 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6581 */;
-import Constants from "Constants" /* 8009 */;
-import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8039 */;
-import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8243 */;
-import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8244 */;
-import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8245 */;
+import useAlertStore from "useAlertStore" /* 5684 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
+import Constants from "Constants" /* 8010 */;
+import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8040 */;
+import ManualReviewDecidedTeenAlertModalDefault from "ManualReviewDecidedTeenAlertModal" /* 8244 */;
+import ManualReviewPendingAlertModalDefault from "ManualReviewPendingAlertModal" /* 8245 */;
+import ManualReviewFallbackAlertModalDefault from "ManualReviewFallbackAlertModal" /* 8246 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5896 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -82,7 +82,7 @@ function openIncodeAgeVerificationModal(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -151,7 +151,7 @@ function openIncodeAgeVerificationModal(arg0) {
               combined = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp21) {
           if (0 === combined) {
@@ -356,7 +356,7 @@ let obj = {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {
@@ -412,7 +412,7 @@ let obj = {
                   }), {}, closure_1_6);
                 }
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } catch (tmp19) {
               c3 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 15925
-// Function ID: 15926
+// Module ID: 15943
+// Function ID: 15944
 // Name: UserProfilePrivacyNotice
-// Dependencies: [32, 19, 17, 1071, 5090, 21, 5244, 575, 1197, 1113, 8343, 5068, 5076, 9719, 5761, 8272, 5974, 6865, 6940, 2]
+// Dependencies: [32, 19, 17, 1071, 5090, 21, 5244, 575, 1197, 1113, 8344, 5068, 5076, 9720, 5762, 8273, 5975, 6866, 6941, 2]
 // Exports: default, useIsPrivacyNoticeVisible
 
-// Module 15925 (UserProfilePrivacyNotice)
+// Module 15943 (UserProfilePrivacyNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,11 +13,11 @@ import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import UserSettings from "UserSettings" /* 5068 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5974 */;
-import XSmallIcon from "XSmallIcon" /* 6940 */;
-import useUserIsTeen from "useUserIsTeen" /* 8343 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9719 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
+import XSmallIcon from "XSmallIcon" /* 6941 */;
+import useUserIsTeen from "useUserIsTeen" /* 8344 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -95,7 +95,7 @@ export default function UserProfilePrivacyNotice() {
     const obj4 = { style: tmp.icon, children: closure_7(CircleInformationIcon.CircleInformationIcon, { size: "xs", color: "icon-feedback-info" }) };
     items1 = [closure_7(View, obj4), , ];
     const obj5 = { style: tmp.text, variant: "body-sm/normal", color: "text-default", children: intl.format(dqQ7AN, obj6) };
-    const Text = tmp2(5761).Text;
+    const Text = tmp2(5762).Text;
     intl = tmp2(1113).intl;
     obj6 = { privacySettingsLink: callback };
     items1[1] = closure_7(Text, obj5);
@@ -108,7 +108,7 @@ export default function UserProfilePrivacyNotice() {
       style: tmp.closeButton,
       children: closure_7(XSmallIcon.XSmallIcon, { size: "xs", color: "icon-feedback-info" })
     };
-    const PressableOpacity = tmp2(6865).PressableOpacity;
+    const PressableOpacity = tmp2(6866).PressableOpacity;
     intl2 = tmp2(1113).intl;
     items1[2] = closure_7(PressableOpacity, obj7);
     return closure_8(View, obj3);

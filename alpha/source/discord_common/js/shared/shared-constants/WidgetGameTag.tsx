@@ -1,9 +1,9 @@
-// Module ID: 14977
-// Function ID: 14978
+// Module ID: 14988
+// Function ID: 14989
 // Name: WidgetGameTag
 // Dependencies: [2]
 
-// Module 14977 (WidgetGameTag)
+// Module 14988 (WidgetGameTag)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/WidgetGameTag.tsx");

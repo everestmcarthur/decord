@@ -1,18 +1,30 @@
 // Module ID: 16258
 // Function ID: 16259
-// Dependencies: [16259]
+// Dependencies: [16169, 16259]
+// Exports: getSupportedUnits
 
 // Module 16258
-import _mod16259 from "module_16259" /* 16259 */;
+const require = globalThis.__r;
+let _require;
 
 
-export default function(arg0) {
-  if (_mod16259(arg0)) {
-    const self = this;
-    const self2 = this;
-    const tmp2 = new TypeError("Can't call method on " + arg0);
-    throw tmp2;
-  } else {
-    return arg0;
-  }
-};
+export function getSupportedUnits(locale) {
+  _require = locale;
+  const units = require("module_16259").units;
+  return units.filter((item) => {
+    function isSupported(unit, arg1) {
+      let str = arg1;
+      if (undefined === arg1) {
+        str = "en";
+      }
+      try {
+        const obj = { style: "unit", unit };
+        const memoizedNumberFormat = locale(closure_1_1[0]).createMemoizedNumberFormat(str, obj);
+        return memoizedNumberFormat.resolvedOptions().unit === unit;
+      } catch (err) {
+        return false;
+      }
+    }
+    return isSupported(item, locale);
+  });
+}

@@ -1,13 +1,13 @@
-// Module ID: 9561
-// Function ID: 9562
+// Module ID: 9562
+// Function ID: 9563
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 5987, 5994, 5916, 6036, 9562, 1113, 6037, 2]
+// Dependencies: [5, 32, 19, 5988, 5995, 5917, 6037, 9563, 1113, 6038, 2]
 // Exports: useOrderSigning
 
-// Module 9561 (useOrderSigning)
-import BillingErrorDefault from "BillingError" /* 5916 */;
-import PaymentConstants from "PaymentConstants" /* 5987 */;
-import ClientBillingError2 from "ClientBillingError" /* 5994 */;
+// Module 9562 (useOrderSigning)
+import BillingErrorDefault from "BillingError" /* 5917 */;
+import PaymentConstants from "PaymentConstants" /* 5988 */;
+import ClientBillingError2 from "ClientBillingError" /* 5995 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -67,12 +67,12 @@ export function useOrderSigning(order) {
     if (!(arg0 instanceof BillingErrorDefault)) {
       const self = this;
       const self2 = this;
-      tmp4 = new tmp3(5916)(arg0);
+      tmp4 = new tmp3(5917)(arg0);
     }
     if (null != arg2) {
       const self3 = this;
       const self4 = this;
-      tmp4 = new tmp3(5916)(arg2);
+      tmp4 = new tmp3(5917)(arg2);
     }
     closure_5(tmp4);
     return tmp4;
@@ -101,7 +101,7 @@ export function useOrderSigning(order) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {

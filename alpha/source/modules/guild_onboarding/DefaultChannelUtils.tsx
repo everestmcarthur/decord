@@ -1,10 +1,10 @@
-// Module ID: 7470
-// Function ID: 7471
+// Module ID: 7471
+// Function ID: 7472
 // Name: DefaultChannelUtils
 // Dependencies: [5148, 5093, 1071, 1083, 504, 5181, 2]
 // Exports: canChannelBeDefault, useCanChannelBeDefault
 
-// Module 7470 (DefaultChannelUtils)
+// Module 7471 (DefaultChannelUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import GatedChannelStore from "GatedChannelStore" /* 5148 */;

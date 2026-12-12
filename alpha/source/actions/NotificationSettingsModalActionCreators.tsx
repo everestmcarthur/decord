@@ -1,9 +1,9 @@
-// Module ID: 7620
-// Function ID: 7621
+// Module ID: 7621
+// Function ID: 7622
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6099, 1071, 5189, 1081, 572, 7615, 7617, 5251, 1113, 11, 1407, 1287, 2]
+// Dependencies: [5, 6100, 1071, 5189, 1081, 572, 7616, 7618, 5251, 1113, 11, 1407, 1287, 2]
 
-// Module 7620 (NotificationSettingsModalActionCreators)
+// Module 7621 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -11,10 +11,10 @@ import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1113 */;
 import NotificationConstants from "NotificationConstants" /* 5189 */;
 import shared from "shared" /* 5251 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7615 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7617 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7618 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -209,7 +209,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -264,7 +264,7 @@ let obj = {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp10) {
           c3 = 3;

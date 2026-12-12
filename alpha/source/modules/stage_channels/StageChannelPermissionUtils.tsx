@@ -1,10 +1,10 @@
-// Module ID: 6077
-// Function ID: 6078
+// Module ID: 6078
+// Function ID: 6079
 // Name: StageChannelPermissionUtils
 // Dependencies: [5177, 5111, 502, 5093, 5115, 5176, 5098, 1071, 1083, 5181, 5101, 504, 2]
 // Exports: canLurkerListen, createModeratorOverwrite, createOrUpdateModeratorOverwrite, isEmptyOverwrite, removeModeratorOverwrite, useCanCreateStageChannelByGuild, useCanModerateRequestToSpeak, useCanToggleRequestToSpeak, useCanUpdateStageChannelModerators
 
-// Module 6077 (StageChannelPermissionUtils)
+// Module 6078 (StageChannelPermissionUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
 import GuildRecord from "GuildRecord" /* 5111 */;

@@ -1,16 +1,16 @@
-// Module ID: 18118
-// Function ID: 18119
+// Module ID: 18137
+// Function ID: 18138
 // Name: DataAndPrivacyScreen
-// Dependencies: [19, 5911, 8484, 1071, 21, 18110, 16864, 1113, 2195, 16862, 9348, 1506, 16904, 16907, 11874, 16860, 16727, 2]
+// Dependencies: [19, 5912, 8485, 1071, 21, 18129, 16883, 1113, 2195, 16881, 9349, 1506, 16923, 16926, 11882, 16879, 16746, 2]
 // Exports: default
 
-// Module 18118 (DataAndPrivacyScreen)
+// Module 18137 (DataAndPrivacyScreen)
 import intl8 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8484 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9348 */;
-import SettingBuilders from "SettingBuilders" /* 11874 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import react from "react" /* 19 */;
-import ConsentStore from "ConsentStore" /* 5911 */;
+import ConsentStore from "ConsentStore" /* 5912 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -64,9 +64,9 @@ export default function DataAndPrivacySettings() {
   const tmp3 = dependencyMap;
   let obj = stackNavigation(1506);
   stackNavigation = obj.useStackNavigation();
-  let obj2 = stackNavigation(18110);
+  let obj2 = stackNavigation(18129);
   const pinotDataPrivacySections = obj2.usePinotDataPrivacySections();
-  let obj3 = stackNavigation(16864);
+  let obj3 = stackNavigation(16883);
   let obj4 = { settings: items, subLabel: format(prop, obj5) };
   items = [MobileUserSettings.USE_DATA_TO_IMPROVE_DISCORD];
   const isProfilePrivacyLocked = obj3.useIsProfilePrivacyLocked();
@@ -114,7 +114,7 @@ export default function DataAndPrivacySettings() {
   let tmp14;
   const push2 = items1.push;
   if (isProfilePrivacyLocked) {
-    tmp14 = closure_8(tmp2(16862).ProfilePrivacyNotice, {});
+    tmp14 = closure_8(tmp2(16881).ProfilePrivacyNotice, {});
   }
   const obj19 = { label: tmp14, settings: items6, subLabel: intl7.format(tmp2(1113).t.N1P5gE, obj20) };
   items6 = [MobileUserSettings.PROFILE_PRIVACY];
@@ -178,8 +178,8 @@ export default function DataAndPrivacySettings() {
     HermesBuiltin.arraySpread(items, items3, tmp3 + 1);
     return createList(obj);
   }, items8);
-  const obj23 = { screen: tmp2(16860).SettingsScreen.DATA_AND_PRIVACY };
-  const tmp9Result = items1(16860);
-  items9 = [closure_8(tmp9Result, obj23), closure_8(items1(16727), { node: memo })];
+  const obj23 = { screen: tmp2(16879).SettingsScreen.DATA_AND_PRIVACY };
+  const tmp9Result = items1(16879);
+  items9 = [closure_8(tmp9Result, obj23), closure_8(items1(16746), { node: memo })];
   return closure_10(closure_9, obj22);
 };

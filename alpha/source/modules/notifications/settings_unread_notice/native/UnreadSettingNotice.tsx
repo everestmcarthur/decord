@@ -1,15 +1,15 @@
-// Module ID: 11820
-// Function ID: 11821
+// Module ID: 11828
+// Function ID: 11829
 // Name: UnreadSettingNotice
-// Dependencies: [19, 17, 1081, 21, 5244, 575, 11821, 5761, 1113, 6865, 11822, 2]
+// Dependencies: [19, 17, 1081, 21, 5244, 575, 11829, 5762, 1113, 6866, 11830, 2]
 // Exports: default
 
-// Module 11820 (UnreadSettingNotice)
+// Module 11828 (UnreadSettingNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import UnreadSettingNoticeImpressionTrackingDefault from "UnreadSettingNoticeImpressionTracking" /* 11821 */;
-import updateChannelUnreadSettingsDefault from "updateChannelUnreadSettings" /* 11822 */;
+import UnreadSettingNoticeImpressionTrackingDefault from "UnreadSettingNoticeImpressionTracking" /* 11829 */;
+import updateChannelUnreadSettingsDefault from "updateChannelUnreadSettings" /* 11830 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

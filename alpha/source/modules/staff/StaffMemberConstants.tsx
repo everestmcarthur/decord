@@ -1,9 +1,9 @@
-// Module ID: 20518
-// Function ID: 20519
+// Module ID: 20540
+// Function ID: 20541
 // Name: StaffMemberConstants
 // Dependencies: [2]
 
-// Module 20518 (StaffMemberConstants)
+// Module 20540 (StaffMemberConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/staff/StaffMemberConstants.tsx");

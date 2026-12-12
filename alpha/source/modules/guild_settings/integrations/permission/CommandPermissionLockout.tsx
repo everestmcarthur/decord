@@ -1,13 +1,13 @@
-// Module ID: 20706
-// Function ID: 20707
+// Module ID: 20728
+// Function ID: 20729
 // Name: CommandPermissionLockout
-// Dependencies: [5150, 9204, 8314, 1113, 2]
+// Dependencies: [5150, 9205, 8315, 1113, 2]
 // Exports: getCommandPermissionLockout, getCommandPermissionLockoutMessage
 
-// Module 20706 (CommandPermissionLockout)
+// Module 20728 (CommandPermissionLockout)
 import intl4 from "intl" /* 1113 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9204 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9205 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ export function getCommandPermissionLockout(guildId, editedTargetPermissions, ar
       obj = { action: obj.REMOVE_ROLE, name: str3 };
       const id = tmp5.id;
       str3 = "@everyone";
-      const tmp6Result = tmp6(9204);
+      const tmp6Result = tmp6(9205);
       if (!tmp6Result.isEveryoneRoleId(guildId, id)) {
         const role = GuildRoleStore.getRole(guildId, id);
         let str4;

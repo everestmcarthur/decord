@@ -1,15 +1,15 @@
-// Module ID: 10808
-// Function ID: 10809
+// Module ID: 10809
+// Function ID: 10810
 // Name: Graphic
-// Dependencies: [19, 17, 21, 5244, 5957, 5304, 5402, 10809, 2]
+// Dependencies: [19, 17, 21, 5244, 5958, 5304, 5402, 10810, 2]
 // Exports: Graphic
 
-// Module 10808 (Graphic)
+// Module 10809 (Graphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5304 */;
 import GraphicTypes from "GraphicTypes" /* 5402 */;
-import FastImageDefault from "FastImage" /* 5957 */;
+import FastImageDefault from "FastImage" /* 5958 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ export function Graphic(aspectRatio) {
     let tmp4 = merged;
     obj = merged(5304);
     if (obj.isAnimatedAsset(merged)) {
-      const tmp4Result = tmp4(10809);
+      const tmp4Result = tmp4(10810);
       animatedAssetAspectRatio = tmp4Result.getAnimatedAssetAspectRatio(merged.animation);
     }
     const items = [tmp2.container, , ];

@@ -1,20 +1,20 @@
-// Module ID: 16578
-// Function ID: 16579
+// Module ID: 16597
+// Function ID: 16598
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8715, 7851, 5156, 5115, 6096, 1389, 1071, 5269, 504, 12555, 5087, 10447, 16579, 10441, 5272, 7358, 16575, 6108, 16576, 5914, 1113, 8722, 2]
+// Dependencies: [109, 5, 19, 8716, 7852, 5156, 5115, 6097, 1389, 1071, 5269, 504, 12565, 5087, 10448, 16598, 10442, 5272, 7359, 16594, 6109, 16595, 5915, 1113, 8723, 2]
 // Exports: default
 
-// Module 16578 (useGuildProfileEditForm)
+// Module 16597 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8715 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8716 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7851 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import SortedGuildStore from "SortedGuildStore" /* 6096 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -142,7 +142,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

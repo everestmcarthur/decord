@@ -1,13 +1,13 @@
-// Module ID: 6561
-// Function ID: 6562
+// Module ID: 6562
+// Function ID: 6563
 // Name: handleExplicitMediaScanTimeoutForMessage
-// Dependencies: [6562, 12, 6563, 2]
+// Dependencies: [6563, 12, 6564, 2]
 // Exports: handleExplicitMediaScanTimeoutForMessage
 
-// Module 6561 (handleExplicitMediaScanTimeoutForMessage)
+// Module 6562 (handleExplicitMediaScanTimeoutForMessage)
 import _mod12 from "module_12" /* 12 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6562 */;
-import findComponentMediaDefault from "findComponentMedia" /* 6563 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6563 */;
+import findComponentMediaDefault from "findComponentMedia" /* 6564 */;
 import size from "module_2" /* 2 */;
 
 function failOverComponentMedia(components) {
@@ -33,12 +33,12 @@ const FAILOVER_SCAN_VERSION = ExplicitMediaRedactionConstants.FAILOVER_SCAN_VERS
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/handleExplicitMediaScanTimeoutForMessage.tsx");
 
 export function handleExplicitMediaScanTimeoutForMessage(message) {
-  const f92003 = (item) => {
+  const f92096 = (item) => {
     const obj = { content_scan_version: -1 };
     const merged = Object.assign(item);
     return obj;
   };
-  const f92004 = (components) => {
+  const f92097 = (components) => {
     if (null == components.components) {
       const obj2 = { contentScanVersion: -1 };
       const merged = Object.assign(components);
@@ -54,8 +54,8 @@ export function handleExplicitMediaScanTimeoutForMessage(message) {
   };
   let attachments = message.attachments;
   let embeds = message.embeds;
-  const attachments1 = attachments.map(f92003);
-  const embeds1 = embeds.map(f92004);
+  const attachments1 = attachments.map(f92096);
+  const embeds1 = embeds.map(f92097);
   let obj = _mod12;
   const components = obj.cloneDeep(message.components);
   const tmp4 = failOverComponentMedia(components);
@@ -68,8 +68,8 @@ export function handleExplicitMediaScanTimeoutForMessage(message) {
         message = message.message;
         const attachments = message.attachments;
         const embeds = message.embeds;
-        const mapped = attachments.map(f92003);
-        const mapped1 = embeds.map(f92004);
+        const mapped = attachments.map(f92096);
+        const mapped1 = embeds.map(f92097);
         let obj = _mod12;
         let cloneDeepResult = obj.cloneDeep(message.components);
         failOverComponentMedia(cloneDeepResult);

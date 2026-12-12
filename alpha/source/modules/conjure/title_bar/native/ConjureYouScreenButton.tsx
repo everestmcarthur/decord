@@ -1,19 +1,19 @@
-// Module ID: 14612
-// Function ID: 14613
+// Module ID: 14623
+// Function ID: 14624
 // Name: ConjureYouScreenButton
-// Dependencies: [19, 21, 5244, 575, 14613, 1507, 14619, 10878, 14622, 14620, 1113, 4381, 14624, 2]
+// Dependencies: [19, 21, 5244, 575, 14624, 1507, 14630, 10888, 14633, 14631, 1113, 4381, 14635, 2]
 
-// Module 14612 (ConjureYouScreenButton)
+// Module 14623 (ConjureYouScreenButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1507 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import MagicWandIcon from "MagicWandIcon" /* 10878 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14613 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14619 */;
-import getIconSize from "getIconSize" /* 14620 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14622 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14624 */;
+import MagicWandIcon from "MagicWandIcon" /* 10888 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 14624 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14630 */;
+import getIconSize from "getIconSize" /* 14631 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14633 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14635 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

@@ -1,32 +1,32 @@
-// Module ID: 17871
-// Function ID: 17872
+// Module ID: 17890
+// Function ID: 17891
 // Name: DevToolsRevenuePlaygroundScreen
-// Dependencies: [5, 32, 19, 17, 8644, 8636, 1233, 5093, 5147, 1389, 5764, 1391, 21, 572, 563, 1287, 5952, 6856, 6869, 6947, 7706, 6062, 1188, 575, 10500, 5244, 6053, 5670, 17872, 2125, 7711, 17879, 10261, 11006, 5808, 17880, 6023, 7693, 17883, 17888, 17890, 17893, 2]
+// Dependencies: [5, 32, 19, 17, 8645, 8637, 1233, 5093, 5147, 1389, 5765, 1391, 21, 572, 563, 1287, 5953, 6857, 6870, 6948, 7707, 6063, 1188, 575, 10501, 5244, 6054, 5671, 17891, 2125, 7712, 17898, 10262, 11016, 5809, 17899, 6024, 7694, 17902, 17907, 17909, 17912, 2]
 // Exports: default
 
-// Module 17871 (DevToolsRevenuePlaygroundScreen)
+// Module 17890 (DevToolsRevenuePlaygroundScreen)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import DevSettingsStore2 from "DevSettingsStore" /* 5764 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6023 */;
-import TableRow6 from "TableRow" /* 6856 */;
-import TableRowArrow from "TableRowArrow" /* 6869 */;
-import TableRowGroup4 from "TableRowGroup" /* 6947 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7706 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7711 */;
-import IAPUtils from "IAPUtils" /* 10261 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11006 */;
-import DevSettingsActions from "DevSettingsActions" /* 17879 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import DevSettingsStore2 from "DevSettingsStore" /* 5765 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
+import TableRow6 from "TableRow" /* 6857 */;
+import TableRowArrow from "TableRowArrow" /* 6870 */;
+import TableRowGroup4 from "TableRowGroup" /* 6948 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7712 */;
+import IAPUtils from "IAPUtils" /* 10262 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11016 */;
+import DevSettingsActions from "DevSettingsActions" /* 17898 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8644 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8636 */;
+import PremiumGiftingIntentStore from "PremiumGiftingIntentStore" /* 8645 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8637 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
@@ -246,7 +246,7 @@ function FriendAnniversary() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;
@@ -317,7 +317,7 @@ function FriendAnniversary() {
           c4 = 0;
           closure_130_7(false);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp49) {
         closure_3 = tmp49;
@@ -353,7 +353,7 @@ function FriendAnniversary() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -420,7 +420,7 @@ function FriendAnniversary() {
             c5 = 0;
             closure_1_8(false);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp40) {
           closure_4 = tmp40;
@@ -689,10 +689,10 @@ function TrialOfferSheetExample() {
   }
   const tmp = premiumTrialOffer;
   const tmp2 = dependencyMap;
-  let obj = premiumTrialOffer(6053);
+  let obj = premiumTrialOffer(6054);
   premiumTrialOffer = obj.usePremiumTrialOffer();
-  const TableRowGroup = premiumTrialOffer(6947).TableRowGroup;
-  const TableRow = premiumTrialOffer(6856).TableRow;
+  const TableRowGroup = premiumTrialOffer(6948).TableRowGroup;
+  const TableRow = premiumTrialOffer(6857).TableRow;
   let obj2 = {
     label: "Trial Offer Nitro Basic",
     subLabel: str2,
@@ -701,12 +701,12 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(17872, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(17891, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };
   items = [closure_17(TableRow, obj2), ];
-  const TableRow2 = tmp(6856).TableRow;
+  const TableRow2 = tmp(6857).TableRow;
   const obj3 = { title: "Trial Offers", hasIcons: false, children: items };
   const obj4 = {
     label: "Trial Offer Nitro",
@@ -716,7 +716,7 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(17872, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(17891, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };

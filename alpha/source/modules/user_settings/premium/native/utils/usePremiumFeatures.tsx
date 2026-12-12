@@ -1,23 +1,23 @@
-// Module ID: 10137
-// Function ID: 10138
+// Module ID: 10138
+// Function ID: 10139
 // Name: usePremiumFeatures
-// Dependencies: [19, 1391, 2194, 1402, 10138, 5955, 1113, 3795, 10139, 2180, 9527, 10141, 8763, 7921, 10143, 10145, 575, 2]
+// Dependencies: [19, 1391, 2194, 1402, 10139, 5956, 1113, 3795, 10140, 2180, 9528, 10142, 8764, 7922, 10144, 10146, 575, 2]
 // Exports: default
 
-// Module 10137 (usePremiumFeatures)
+// Module 10138 (usePremiumFeatures)
 import intl11 from "intl" /* 1113 */;
 import user from "user" /* 1402 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2194 */;
 import _modDef3795 from "module_3795" /* 3795 */;
-import FriendsIcon from "FriendsIcon" /* 5955 */;
-import ScreenStreamIcon from "ScreenStreamIcon" /* 7921 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8763 */;
-import ReactionIcon from "ReactionIcon" /* 9527 */;
-import UploadIcon from "UploadIcon" /* 10139 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 10141 */;
-import BoostGemIcon from "BoostGemIcon" /* 10143 */;
-import UserSquareIcon from "UserSquareIcon" /* 10145 */;
+import FriendsIcon from "FriendsIcon" /* 5956 */;
+import ScreenStreamIcon from "ScreenStreamIcon" /* 7922 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8764 */;
+import ReactionIcon from "ReactionIcon" /* 9528 */;
+import UploadIcon from "UploadIcon" /* 10140 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 10142 */;
+import BoostGemIcon from "BoostGemIcon" /* 10144 */;
+import UserSquareIcon from "UserSquareIcon" /* 10146 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;

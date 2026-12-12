@@ -1,13 +1,13 @@
-// Module ID: 9674
-// Function ID: 9675
+// Module ID: 9675
+// Function ID: 9676
 // Name: nitro_perk_card
-// Dependencies: [32, 1198, 9640, 9642, 9644, 2]
+// Dependencies: [32, 1198, 9641, 9643, 9645, 2]
 
-// Module 9674 (nitro_perk_card)
+// Module 9675 (nitro_perk_card)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9640 */;
-import cta_button from "cta_button" /* 9642 */;
-import theme_aware_asset from "theme_aware_asset" /* 9644 */;
+import localized_string from "localized_string" /* 9641 */;
+import cta_button from "cta_button" /* 9643 */;
+import theme_aware_asset from "theme_aware_asset" /* 9645 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

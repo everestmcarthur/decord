@@ -1,17 +1,17 @@
-// Module ID: 11697
-// Function ID: 11698
+// Module ID: 11705
+// Function ID: 11706
 // Name: ChatViewWrapperAnimatedKeyboard
-// Dependencies: [19, 17, 21, 1659, 6695, 11698, 5787, 6703, 11713, 11715, 7660, 11716, 2]
+// Dependencies: [19, 17, 21, 1659, 6696, 11706, 5788, 6704, 11721, 11723, 7661, 11724, 2]
 // Exports: default
 
-// Module 11697 (ChatViewWrapperAnimatedKeyboard)
+// Module 11705 (ChatViewWrapperAnimatedKeyboard)
 import react_native from "react-native" /* 17 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6703 */;
-import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 11698 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11713 */;
-import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11715 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import useCustomKeyboardHeightDefault from "useCustomKeyboardHeight" /* 6704 */;
+import useChannelSafeAreaHeightSharedValueDefault from "useChannelSafeAreaHeightSharedValue" /* 11706 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 11721 */;
+import useChatViewPointerEventsDefault from "useChatViewPointerEvents" /* 11723 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -24,9 +24,9 @@ let metroRequire;
 let tmp;
 let tmp4;
 const _modDef1659 = tmp(1659);
-const timing_timing = tmp4(5787);
-const LayerScope2 = tmp4(7660);
-const StickyWrapper2 = tmp4(11716);
+const timing_timing = tmp4(5788);
+const LayerScope2 = tmp4(7661);
+const StickyWrapper2 = tmp4(11724);
 let View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const Easing = _mod1659.Easing;

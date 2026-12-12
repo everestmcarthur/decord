@@ -1,10 +1,10 @@
-// Module ID: 6545
-// Function ID: 6546
+// Module ID: 6546
+// Function ID: 6547
 // Name: useMessageAuthor
-// Dependencies: [5093, 5156, 5150, 5115, 5186, 1389, 38, 504, 5299, 6546, 2]
+// Dependencies: [5093, 5156, 5150, 5115, 5186, 1389, 38, 504, 5299, 6547, 2]
 // Exports: default, getMessageAuthor, useUserNickAndColor
 
-// Module 6545 (useMessageAuthor)
+// Module 6546 (useMessageAuthor)
 import _modDef38 from "module_38" /* 38 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

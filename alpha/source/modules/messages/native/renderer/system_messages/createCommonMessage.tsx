@@ -1,17 +1,17 @@
-// Module ID: 8474
-// Function ID: 8475
+// Module ID: 8475
+// Function ID: 8476
 // Name: createCommonMessage
-// Dependencies: [5093, 5244, 5251, 5241, 575, 5065, 8446, 8475, 8476, 8477, 2]
+// Dependencies: [5093, 5244, 5251, 5241, 575, 5065, 8447, 8476, 8477, 8478, 2]
 // Exports: default
 
-// Module 8474 (createCommonMessage)
+// Module 8475 (createCommonMessage)
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5065 */;
 import shared from "shared" /* 5251 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8446 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8475 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8476 */;
-import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8477 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8447 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8476 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8477 */;
+import MessageAccessibilityActions from "MessageAccessibilityActions" /* 8478 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

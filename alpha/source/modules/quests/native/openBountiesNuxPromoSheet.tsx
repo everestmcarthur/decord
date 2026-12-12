@@ -1,12 +1,12 @@
-// Module ID: 17144
-// Function ID: 17145
+// Module ID: 17163
+// Function ID: 17164
 // Name: openBountiesNuxPromoSheet
-// Dependencies: [5670, 17145, 2125, 2]
+// Dependencies: [5671, 17164, 2125, 2]
 // Exports: default
 
-// Module 17144 (openBountiesNuxPromoSheet)
+// Module 17163 (openBountiesNuxPromoSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
 
 const BountiesNuxPromoSheet = "BountiesNuxPromoSheet";
@@ -14,6 +14,6 @@ const result = size.fileFinishedImporting("modules/quests/native/openBountiesNux
 
 export default function openBountiesNuxPromoSheet() {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(17145, dependencyMap.paths), BountiesNuxPromoSheet, {});
+  obj.openLazy(asyncRequire(17164, dependencyMap.paths), BountiesNuxPromoSheet, {});
 };
 export const PROMO_SHEET_KEY = "BountiesNuxPromoSheet";

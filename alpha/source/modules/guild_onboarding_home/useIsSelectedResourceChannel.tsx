@@ -1,15 +1,15 @@
-// Module ID: 11688
-// Function ID: 11689
+// Module ID: 11696
+// Function ID: 11697
 // Name: useIsSelectedResourceChannel
-// Dependencies: [8307, 5093, 5147, 1071, 5100, 563, 1407, 11689, 7763, 2]
+// Dependencies: [8308, 5093, 5147, 1071, 5100, 563, 1407, 11697, 7764, 2]
 // Exports: default
 
-// Module 11688 (useIsSelectedResourceChannel)
+// Module 11696 (useIsSelectedResourceChannel)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import ChannelConstants from "ChannelConstants" /* 5100 */;
-import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11689 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8307 */;
+import isSelectedFromHomeChannelDefault from "isSelectedFromHomeChannel" /* 11697 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8308 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import size from "module_2" /* 2 */;

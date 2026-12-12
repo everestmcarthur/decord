@@ -1,20 +1,20 @@
-// Module ID: 9088
-// Function ID: 9089
+// Module ID: 9089
+// Function ID: 9090
 // Name: HeaderShared
-// Dependencies: [19, 17, 9089, 21, 5244, 575, 5752, 6885, 5761, 6865, 1381, 9090, 9102, 1634, 1507, 9104, 558, 9107, 14726, 1188, 2]
+// Dependencies: [19, 17, 9090, 21, 5244, 575, 5753, 6886, 5762, 6866, 1381, 9091, 9103, 1634, 1507, 9105, 558, 9108, 14737, 1188, 2]
 // Exports: HeaderIconButton, getDefaultChannelStackHeaderProps, getDefaultStackHeaderProps, getRenderBackImage, getRenderHeaderTextButton, getRenderModalBackImage, getRenderModalCloseImage, renderHeader
 
-// Module 9088 (HeaderShared)
+// Module 9089 (HeaderShared)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useToken2 from "useToken" /* 5752 */;
-import Pressables from "Pressables" /* 6865 */;
-import react_native from "react-native" /* 9089 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9102 */;
-import ChannelActionsDefault from "ChannelActions" /* 9107 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14726 */;
+import useToken2 from "useToken" /* 5753 */;
+import Pressables from "Pressables" /* 6866 */;
+import react_native from "react-native" /* 9090 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9103 */;
+import ChannelActionsDefault from "ChannelActions" /* 9108 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 14737 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -33,7 +33,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp2;
-const Text_Text = tmp2(5761);
+const Text_Text = tmp2(5762);
 class GenericHeaderTitle {
   constructor(subtitleColor) {
     let children;
@@ -80,7 +80,7 @@ class GenericHeaderTitle {
     }
     const tmp6 = closure_8();
     closure_5 = tmp6;
-    const tmp7 = tmp5(6885)("os-drawn");
+    const tmp7 = tmp5(6886)("os-drawn");
     if (null == subtitle) {
       if (null == tmp7) {
         let renderTitleContainerResult;

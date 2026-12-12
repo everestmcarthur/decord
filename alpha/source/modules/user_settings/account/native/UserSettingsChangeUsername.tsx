@@ -1,14 +1,14 @@
-// Module ID: 16744
-// Function ID: 16745
+// Module ID: 16763
+// Function ID: 16764
 // Name: UserSettingsChangeUsername
-// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5244, 575, 6014, 16745, 5761, 1113, 1506, 504, 2180, 16746, 7360, 7355, 1287, 1507, 9088, 6969, 7366, 7318, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 1071, 21, 5244, 575, 6015, 16764, 5762, 1113, 1506, 504, 2180, 16765, 7361, 7356, 1287, 1507, 9089, 6970, 7367, 7319, 2]
 // Exports: default
 
-// Module 16744 (UserSettingsChangeUsername)
+// Module 16763 (UserSettingsChangeUsername)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -32,18 +32,18 @@ function UsernameStatusMessage(showHint) {
   let P2;
   showHint = showHint.showHint;
   const usernameStatus = showHint.usernameStatus;
-  const str = showHint(6014);
+  const str = showHint(6015);
   const match = str.match(usernameStatus);
-  let obj = { type: showHint(16745).NameValidationState.ERROR, message: P.select() };
+  let obj = { type: showHint(16764).NameValidationState.ERROR, message: P.select() };
   const _with = match.with;
-  P = showHint(6014).P;
+  P = showHint(6015).P;
   const _withResult = _with(obj, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-critical", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
   });
   const _with2 = _withResult.with;
-  const obj2 = { type: showHint(16745).NameValidationState.AVAILABLE, message: P2.select() };
-  P2 = showHint(6014).P;
+  const obj2 = { type: showHint(16764).NameValidationState.AVAILABLE, message: P2.select() };
+  P2 = showHint(6015).P;
   const _with2Result = _with2(obj2, (children) => {
     const obj = { variant: "body-xs/medium", color: "text-feedback-positive", children };
     return closure_1_11(showHint(dependencyMap[11]).Text, obj);
@@ -204,7 +204,7 @@ export default function UserSettingsChangeUsername() {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else {
             try {

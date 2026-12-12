@@ -1,14 +1,14 @@
-// Module ID: 19784
-// Function ID: 19785
+// Module ID: 19806
+// Function ID: 19807
 // Name: AddModeratorsActionSheet
-// Dependencies: [5, 32, 19, 17, 5115, 8011, 21, 5244, 575, 504, 5857, 6077, 2123, 9205, 5951, 5670, 7652, 7651, 1113, 5775, 9247, 5101, 2]
+// Dependencies: [5, 32, 19, 17, 5115, 8012, 21, 5244, 575, 504, 5858, 6078, 2123, 9206, 5952, 5671, 7653, 7652, 1113, 5776, 9248, 5101, 2]
 // Exports: default
 
-// Module 19784 (AddModeratorsActionSheet)
+// Module 19806 (AddModeratorsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8011 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8012 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -52,7 +52,7 @@ export default function AddModeratorsActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -116,7 +116,7 @@ export default function AddModeratorsActionSheet(channel) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp16) {
           closure_2 = tmp16;

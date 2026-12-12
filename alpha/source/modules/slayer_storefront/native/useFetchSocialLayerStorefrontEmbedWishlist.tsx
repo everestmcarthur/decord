@@ -1,16 +1,16 @@
-// Module ID: 11911
-// Function ID: 11912
+// Module ID: 11919
+// Function ID: 11920
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 7851, 8796, 502, 1389, 504, 8805, 8803, 8802, 2]
+// Dependencies: [19, 7852, 8797, 502, 1389, 504, 8806, 8804, 8803, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 11911 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8802 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8803 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8805 */;
+// Module 11919 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8803 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8804 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8806 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7851 */;
-import WishlistStore from "WishlistStore" /* 8796 */;
+import UserProfileStore from "UserProfileStore" /* 7852 */;
+import WishlistStore from "WishlistStore" /* 8797 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;

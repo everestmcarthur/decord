@@ -1,9 +1,9 @@
-// Module ID: 8458
-// Function ID: 8459
+// Module ID: 8459
+// Function ID: 8460
 // Name: FakePlaceholderPrivateChannel
 // Dependencies: [5097, 1071, 2]
 
-// Module 8458 (FakePlaceholderPrivateChannel)
+// Module 8459 (FakePlaceholderPrivateChannel)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 6156
-// Function ID: 6157
+// Module ID: 6157
+// Function ID: 6158
 // Name: getSystemVersion
 // Dependencies: [5201, 2]
 // Exports: getSystemVersion
 
-// Module 6156 (getSystemVersion)
+// Module 6157 (getSystemVersion)
 import DeviceUtils from "DeviceUtils" /* 5201 */;
 import size from "module_2" /* 2 */;
 

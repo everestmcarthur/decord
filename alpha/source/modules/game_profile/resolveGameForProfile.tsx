@@ -1,10 +1,10 @@
-// Module ID: 16411
-// Function ID: 16412
+// Module ID: 16429
+// Function ID: 16430
 // Name: resolveGameForProfile
-// Dependencies: [5, 2171, 2146, 1071, 7667, 9378, 2]
+// Dependencies: [5, 2171, 2146, 1071, 7668, 9379, 2]
 // Exports: default
 
-// Module 16411 (resolveGameForProfile)
+// Module 16429 (resolveGameForProfile)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
@@ -28,7 +28,7 @@ let obj = function _resolveGameForProfile() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

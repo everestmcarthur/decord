@@ -1,27 +1,27 @@
-// Module ID: 15913
-// Function ID: 15914
+// Module ID: 15931
+// Function ID: 15932
 // Name: UserProfileRecentActivityCard
-// Dependencies: [19, 17, 21, 15798, 8704, 15803, 5244, 575, 8813, 5304, 8221, 5251, 5957, 1416, 2159, 5761, 8707, 15787, 7666, 7693, 15810, 15811, 9403, 9412, 6865, 1113, 2]
+// Dependencies: [19, 17, 21, 15816, 8705, 15821, 5244, 575, 8814, 5304, 8222, 5251, 5958, 1416, 2159, 5762, 8708, 15805, 7667, 7694, 15828, 15829, 9404, 9413, 6866, 1113, 2]
 // Exports: default
 
-// Module 15913 (UserProfileRecentActivityCard)
+// Module 15931 (UserProfileRecentActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import StringUtils from "StringUtils" /* 2159 */;
 import shared from "shared" /* 5251 */;
 import native from "native" /* 5304 */;
-import FastImageDefault from "FastImage" /* 5957 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7666 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7693 */;
-import utils from "utils" /* 8704 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8813 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9412 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15787 */;
-import BadgesAll from "Badges" /* 15798 */;
-import TrendingType from "TrendingType" /* 15803 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15810 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15811 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
+import utils from "utils" /* 8705 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8814 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 15805 */;
+import BadgesAll from "Badges" /* 15816 */;
+import TrendingType from "TrendingType" /* 15821 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 15828 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 15829 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -35,7 +35,7 @@ let obj9;
 let rect;
 let size;
 let tmp4;
-const useOpenGameProfileModalDefault = tmp4(9403);
+const useOpenGameProfileModalDefault = tmp4(9404);
 function GamingEntryBadges(entry) {
   let mapped;
   let obj4;
@@ -45,7 +45,7 @@ function GamingEntryBadges(entry) {
   const found = items.filter((predicate) => predicate.predicate(entry));
   let obj = { location: "user-profile", style: tmp.badges, children: mapped };
   const BadgesContainer = BadgesAll.BadgesContainer;
-  let obj2 = entry(8813);
+  let obj2 = entry(8814);
   if (obj2.isTopGameEntry(entry)) {
     const obj3 = { style: tmp.badgeCell, children: closure_6(BadgesAll.TopGameBadge, obj4) };
     obj4 = { entry };
@@ -150,7 +150,7 @@ let closure_11 = react.memo(function EntryImage(poster) {
     items = [, ];
     ({ imageContainer: arr2[0], imageAspectRatio: arr2[1] } = tmp);
     obj3 = { size: "custom", style: tmp.largeImage, color: isThemeDarkResult ? colors.WHITE : colors.BLACK };
-    UnknownGameIcon = tmp2(8221).UnknownGameIcon;
+    UnknownGameIcon = tmp2(8222).UnknownGameIcon;
     const tmp2Result = shared;
     isThemeDarkResult = tmp2Result.isThemeDark(theme);
     colors = nativeDefault.colors;
@@ -173,7 +173,7 @@ let closure_11 = react.memo(function EntryImage(poster) {
     if (tmp5Result) {
       const obj6 = { style: tmp.smallImageBackground, children: metroRequire(tmp6Result, obj7) };
       obj7 = { source: tmp2Result4.makeSource(smallImage.src), accessibilityLabel: smallImage.alt, style: tmp.smallImage };
-      tmp6Result = tmp6(5957);
+      tmp6Result = tmp6(5958);
       tmp2Result4 = AvatarUtils;
       tmp5Result = tmp5(tmp17, obj6);
     }
@@ -206,7 +206,7 @@ let closure_12 = react.memo(function EntryCardBody(arg0) {
   obj6.isNullOrEmpty(title);
   if (tmp2Result) {
     const obj7 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: title };
-    tmp2Result = tmp2(tmp5(5761).Text, obj7);
+    tmp2Result = tmp2(tmp5(5762).Text, obj7);
   }
   items1 = [tmp2Result, , ];
   const tmp5Result = StringUtils;
@@ -214,7 +214,7 @@ let closure_12 = react.memo(function EntryCardBody(arg0) {
   tmp5Result.isNullOrEmpty(subtitle);
   if (tmp2Result2) {
     const obj8 = { variant: "body-xs/medium", lineClamp: 1, children: subtitle };
-    tmp2Result2 = tmp2(tmp5(5761).Text, obj8);
+    tmp2Result2 = tmp2(tmp5(5762).Text, obj8);
   }
   items1[1] = tmp2Result2;
   const tmp5Result2 = ContentInventoryTypes;
@@ -292,7 +292,7 @@ export default function UserProfileRecentActivityCard(style) {
           media_type = media.media_type;
         }
         let title1;
-        const PODCAST = tmp(8707).ContentInventoryListenedMediaType.PODCAST;
+        const PODCAST = tmp(8708).ContentInventoryListenedMediaType.PODCAST;
         if (media != null) {
           title1 = media.title;
         }
@@ -336,10 +336,10 @@ export default function UserProfileRecentActivityCard(style) {
   const tmp21 = metroRequire(closure_12, { entry, largeImage, smallImage, title: str, subtitle: trimmed, style });
   const obj9 = { value: analyticsLocations, children: tmp20Result };
   tmp20Result = tmp21;
-  const AnalyticsLocationProvider = tmp(7666).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp(7667).AnalyticsLocationProvider;
   if (null != tmp4ResultResult) {
     const obj10 = { onPress: callback, accessibilityRole: "button", accessibilityLabel: formatToPlainString(v9sZWVp, obj11), children: tmp21 };
-    const PressableOpacity = tmp(6865).PressableOpacity;
+    const PressableOpacity = tmp(6866).PressableOpacity;
     const intl = tmp(1113).intl;
     formatToPlainString = intl.formatToPlainString;
     v9sZWVp = tmp(1113).t["9sZWVp"];

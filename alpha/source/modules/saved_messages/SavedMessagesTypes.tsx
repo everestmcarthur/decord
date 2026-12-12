@@ -1,11 +1,11 @@
-// Module ID: 11592
-// Function ID: 11593
+// Module ID: 11602
+// Function ID: 11603
 // Name: SavedMessagesTypes
-// Dependencies: [6169, 2]
+// Dependencies: [6170, 2]
 // Exports: getSavedMessagesRawMessages, savedMessageCreateObjectToClient, savedMessageDataToClient, savedMessageDeleteObjectToClient
 
-// Module 11592 (SavedMessagesTypes)
-import MessageRecordUtils from "MessageRecordUtils" /* 6169 */;
+// Module 11602 (SavedMessagesTypes)
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
 import size from "module_2" /* 2 */;
 
 let message;

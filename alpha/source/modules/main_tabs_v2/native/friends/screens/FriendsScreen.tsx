@@ -1,23 +1,23 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 19716
+// Function ID: 19717
 // Name: FriendsScreen
-// Dependencies: [19, 17, 9820, 5186, 21, 5244, 575, 1506, 7666, 7693, 1634, 504, 19695, 2024, 5812, 19696, 19699, 18895, 5968, 1113, 6856, 13348, 17238, 5775, 10610, 12222, 2]
+// Dependencies: [19, 17, 9821, 5186, 21, 5244, 575, 1506, 7667, 7694, 1634, 504, 19717, 2024, 5813, 19718, 19721, 18914, 5969, 1113, 6857, 13358, 17257, 5776, 10611, 12233, 2]
 // Exports: default
 
-// Module 19694 (FriendsScreen)
+// Module 19716 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2024 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
-import SendMessageIcon from "SendMessageIcon" /* 5968 */;
-import TableRow2 from "TableRow" /* 6856 */;
-import NoResultsDefault from "NoResults" /* 13348 */;
-import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17238 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18895 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import SendMessageIcon from "SendMessageIcon" /* 5969 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import NoResultsDefault from "NoResults" /* 13358 */;
+import WumpusCouchSpotIllustration from "WumpusCouchSpotIllustration" /* 17257 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18914 */;
 import react from "react" /* 19 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9820 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

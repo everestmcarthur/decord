@@ -1,10 +1,10 @@
-// Module ID: 14324
-// Function ID: 14325
+// Module ID: 14335
+// Function ID: 14336
 // Name: getDefaultOrientationLockState
 // Dependencies: [1500, 5419, 572, 2]
 // Exports: getDefaultOrientationLockState, getIsTabletActivitySurface, setOrientationLockState
 
-// Module 14324 (getDefaultOrientationLockState)
+// Module 14335 (getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5419 */;

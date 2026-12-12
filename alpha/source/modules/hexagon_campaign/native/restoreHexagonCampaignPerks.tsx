@@ -1,24 +1,24 @@
-// Module ID: 19954
-// Function ID: 19955
+// Module ID: 19976
+// Function ID: 19977
 // Name: restoreHexagonCampaignPerks
-// Dependencies: [5, 1194, 1193, 1389, 16346, 5269, 5302, 19955, 17308, 17430, 14090, 19956, 5272, 2180, 16574, 2]
+// Dependencies: [5, 1194, 1193, 1389, 16364, 5269, 5302, 19977, 17327, 17449, 14101, 19978, 5272, 2180, 16593, 2]
 // Exports: restoreExpiredHexagonCampaignClientTheme, restoreExpiredHexagonCampaignDisplayNameStyle, restoreExpiredHexagonCampaignPerks
 
-// Module 19954 (restoreHexagonCampaignPerks)
+// Module 19976 (restoreHexagonCampaignPerks)
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5272 */;
 import isPerModeThemingActive from "isPerModeThemingActive" /* 5302 */;
-import AppIconUtils from "AppIconUtils" /* 14090 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 16574 */;
-import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17308 */;
-import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17430 */;
-import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 19955 */;
-import saveHexagonCampaignDisplayNameStyles2 from "saveHexagonCampaignDisplayNameStyles" /* 19956 */;
+import AppIconUtils from "AppIconUtils" /* 14101 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 16593 */;
+import UserSettingsAppearanceThemeUtils from "UserSettingsAppearanceThemeUtils" /* 17327 */;
+import HexagonCampaignPreviousPerkValues from "HexagonCampaignPreviousPerkValues" /* 17449 */;
+import getAppliedHexagonCampaignPerks from "getAppliedHexagonCampaignPerks" /* 19977 */;
+import saveHexagonCampaignDisplayNameStyles2 from "saveHexagonCampaignDisplayNameStyles" /* 19978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16346 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16364 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
 import size from "module_2" /* 2 */;
 

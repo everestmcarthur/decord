@@ -1,16 +1,16 @@
-// Module ID: 15159
-// Function ID: 15160
+// Module ID: 15171
+// Function ID: 15172
 // Name: IntegrationTypeSelector
-// Dependencies: [19, 17, 21, 5244, 575, 1416, 7895, 5960, 1113, 10798, 5957, 5761, 13135, 6947, 6856, 1188, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1416, 7896, 5961, 1113, 10799, 5958, 5762, 13145, 6948, 6857, 1188, 2]
 // Exports: default
 
-// Module 15159 (IntegrationTypeSelector)
+// Module 15171 (IntegrationTypeSelector)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserPlusIcon from "UserPlusIcon" /* 5960 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7895 */;
-import ServerIcon from "ServerIcon" /* 10798 */;
+import UserPlusIcon from "UserPlusIcon" /* 5961 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
+import ServerIcon from "ServerIcon" /* 10799 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

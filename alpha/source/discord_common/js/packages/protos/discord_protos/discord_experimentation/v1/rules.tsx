@@ -1,9 +1,9 @@
-// Module ID: 5868
-// Function ID: 5869
+// Module ID: 5869
+// Function ID: 5870
 // Name: rules
 // Dependencies: [32, 1198, 1228, 2]
 
-// Module 5868 (rules)
+// Module 5869 (rules)
 import _mod1198 from "module_1198" /* 1198 */;
 import wrappers from "wrappers" /* 1228 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

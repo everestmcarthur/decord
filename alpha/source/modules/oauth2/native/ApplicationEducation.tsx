@@ -1,21 +1,21 @@
-// Module ID: 15160
-// Function ID: 15161
+// Module ID: 15172
+// Function ID: 15173
 // Name: ApplicationEducation
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 7904, 5877, 1113, 5955, 15161, 7923, 10749, 5761, 15163, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 7905, 5878, 1113, 5956, 15173, 7924, 10750, 5762, 15175, 2]
 // Exports: default
 
-// Module 15160 (ApplicationEducation)
+// Module 15172 (ApplicationEducation)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5877 */;
-import FriendsIcon from "FriendsIcon" /* 5955 */;
-import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7904 */;
-import GameControllerIcon from "GameControllerIcon" /* 7923 */;
-import SettingsIcon from "SettingsIcon" /* 10749 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15161 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15163 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import FriendsIcon from "FriendsIcon" /* 5956 */;
+import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7905 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import SettingsIcon from "SettingsIcon" /* 10750 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15173 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15175 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -171,7 +171,7 @@ export default function ApplicationEducation(arg0) {
       tmp26 = null;
       if (arr2.length > 0) {
         const obj15 = { variant: "body-sm/normal", color: "text-default", children: arr2 };
-        tmp26 = hasOwnProperty(tmp4(5761).Text, obj15);
+        tmp26 = hasOwnProperty(tmp4(5762).Text, obj15);
       }
     }
     const obj16 = { children: items2 };

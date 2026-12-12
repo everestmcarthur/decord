@@ -1,14 +1,14 @@
-// Module ID: 12423
-// Function ID: 12424
+// Module ID: 12433
+// Function ID: 12434
 // Name: UserIcon
-// Dependencies: [19, 21, 575, 5956, 12424, 2]
+// Dependencies: [19, 21, 575, 5957, 12434, 2]
 // Exports: UserIcon
 
-// Module 12423 (UserIcon)
+// Module 12433 (UserIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5956 */;
-import AssetRegistry from "AssetRegistry" /* 12424 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 12434 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

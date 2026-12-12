@@ -1,15 +1,15 @@
-// Module ID: 9784
-// Function ID: 9785
+// Module ID: 9785
+// Function ID: 9786
 // Name: MemberSafetySupplementalUtils
-// Dependencies: [5, 1071, 1113, 7477, 9785, 6049, 5251, 1287, 2]
+// Dependencies: [5, 1071, 1113, 7478, 9786, 6050, 5251, 1287, 2]
 // Exports: fetchMemberSupplemental, getIntegrationLabel, getJoinSourceTypeLabel, registerFetchedSupplementals, useGetIntegrationIconString
 
-// Module 9784 (MemberSafetySupplementalUtils)
+// Module 9785 (MemberSafetySupplementalUtils)
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1113 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformsDefault from "Platforms" /* 7477 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 9785 */;
+import PlatformsDefault from "Platforms" /* 7478 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9786 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ let obj = function _fetchMemberSupplemental() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c5;

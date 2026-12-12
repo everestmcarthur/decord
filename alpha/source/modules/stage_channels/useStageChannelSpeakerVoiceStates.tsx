@@ -1,17 +1,17 @@
-// Module ID: 18515
-// Function ID: 18516
+// Module ID: 18534
+// Function ID: 18535
 // Name: useStageChannelSpeakerVoiceStates
-// Dependencies: [32, 5096, 5093, 5450, 6079, 504, 5118, 11, 1257, 6083, 6090, 2]
+// Dependencies: [32, 5096, 5093, 5450, 6080, 504, 5118, 11, 1257, 6084, 6091, 2]
 // Exports: default
 
-// Module 18515 (useStageChannelSpeakerVoiceStates)
+// Module 18534 (useStageChannelSpeakerVoiceStates)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import FavoritesUtils from "FavoritesUtils" /* 5118 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import FavoriteStore from "FavoriteStore" /* 5096 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6079 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -641,26 +641,31 @@ export function canPublishProject(project) {
   return tmp3;
 }
 export function canRemixProject(project) {
-  const owner_user_id = project.owner_user_id;
-  const currentUser = UserStore.getCurrentUser();
-  let id;
-  if (currentUser != null) {
-    id = currentUser.id;
-  }
-  let isProjectPublicResult = owner_user_id === id;
-  if (!isProjectPublicResult) {
-    obj = ConjureProjectTypes;
-    let result = obj.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
-    const tmp4 = require;
-    if (result) {
-      const tmp4Result = tmp4(5424);
-      result = tmp4Result.isFullConjureProjectRecord(project);
+  obj = ConjureProjectTypes;
+  let tmp4 = !obj.isExternalAppProject(project);
+  obj.isExternalAppProject(project);
+  if (tmp4) {
+    const owner_user_id = project.owner_user_id;
+    const currentUser = UserStore.getCurrentUser();
+    let id;
+    if (currentUser != null) {
+      id = currentUser.id;
     }
-    isProjectPublicResult = result;
+    let isProjectPublicResult = owner_user_id === id;
+    if (!isProjectPublicResult) {
+      const tmpResult = ConjureProjectTypes;
+      let result = tmpResult.isProjectGuildCollaborationEnabled(project) && null != project.guild_id;
+      if (result) {
+        const tmpResult3 = ConjureProjectTypes;
+        result = tmpResult3.isFullConjureProjectRecord(project);
+      }
+      isProjectPublicResult = result;
+    }
+    if (!isProjectPublicResult) {
+      const tmpResult4 = ConjureProjectTypes;
+      isProjectPublicResult = tmpResult4.isProjectPublic(project);
+    }
+    tmp4 = isProjectPublicResult;
   }
-  if (!isProjectPublicResult) {
-    const obj3 = ConjureProjectTypes;
-    isProjectPublicResult = obj3.isProjectPublic(project);
-  }
-  return isProjectPublicResult;
+  return tmp4;
 }

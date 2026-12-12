@@ -1,19 +1,19 @@
-// Module ID: 14355
-// Function ID: 14356
+// Module ID: 14366
+// Function ID: 14367
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5440, 1071, 21, 5244, 3, 14356, 14357, 8054, 14358, 13887, 1380, 14343, 14359, 14360, 1382, 14361, 14362, 1258, 563, 5668, 1113, 14368, 14334, 5901, 2]
+// Dependencies: [32, 5, 19, 5440, 1071, 21, 5244, 3, 14367, 14368, 8055, 14369, 13897, 1380, 14354, 14370, 14371, 1382, 14372, 14373, 1258, 563, 5669, 1113, 14379, 14345, 5902, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14355 (BaseEmbeddedAppWebView)
+// Module 14366 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5668 */;
-import WebView2 from "WebView" /* 8054 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14356 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import WebView2 from "WebView" /* 8055 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14367 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -353,7 +353,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             } else {
               let c7;
@@ -461,7 +461,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                   c7 = 0;
                 }
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } catch (tmp31) {
                 closure_6 = tmp31;
                 if (0 === c7) {

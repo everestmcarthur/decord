@@ -1,18 +1,18 @@
-// Module ID: 9258
-// Function ID: 9259
+// Module ID: 9259
+// Function ID: 9260
 // Name: EditGuildEventDetails
-// Dependencies: [32, 19, 5871, 5099, 21, 5244, 2175, 1113, 9145, 5253, 1506, 5761, 5775, 2024, 9158, 9164, 9248, 9166, 2]
+// Dependencies: [32, 19, 5872, 5099, 21, 5244, 2175, 1113, 9146, 5253, 1506, 5762, 5776, 2024, 9159, 9165, 9249, 9167, 2]
 // Exports: default
 
-// Module 9258 (EditGuildEventDetails)
+// Module 9259 (EditGuildEventDetails)
 import intl9 from "intl" /* 1113 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5871 */;
-import ScheduleUtils from "ScheduleUtils" /* 9145 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9158 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import ScheduleUtils from "ScheduleUtils" /* 9146 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9159 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -50,7 +50,7 @@ export default function EditGuildEventDetails(guildEvent) {
   let name;
   let scheduledStartTime;
   let tmp12;
-  const f97273 = () => {
+  const f97366 = () => {
     const obj = ScheduleUtils;
     return obj.recurrenceRuleToOption(_modDef2175(scheduledStartTime), recurrenceRule);
   };
@@ -83,8 +83,8 @@ export default function EditGuildEventDetails(guildEvent) {
     }
     return addResult;
   }, items1);
-  [c6, c7] = recurrenceRule(memo.useState(f97273), 2);
-  const tmp4 = recurrenceRule(memo.useState(f97273), 2);
+  [c6, c7] = recurrenceRule(memo.useState(f97366), 2);
+  const tmp4 = recurrenceRule(memo.useState(f97366), 2);
   const memo2 = memo.useMemo(() => onChange(scheduledEndTime[6])(), []);
   const items2 = [memo];
   const memo3 = memo.useMemo(() => {

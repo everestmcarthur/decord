@@ -1,17 +1,17 @@
-// Module ID: 13138
-// Function ID: 13139
+// Module ID: 13148
+// Function ID: 13149
 // Name: FrecencyCommandsSection
-// Dependencies: [19, 17, 1071, 21, 5244, 13113, 13139, 5620, 12229, 5761, 1113, 8314, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 13123, 13149, 5621, 12240, 5762, 1113, 8315, 2]
 // Exports: default
 
-// Module 13138 (FrecencyCommandsSection)
+// Module 13148 (FrecencyCommandsSection)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5620 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8314 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12229 */;
-import AppDetailContent from "AppDetailContent" /* 13113 */;
-import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13139 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8315 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 12240 */;
+import AppDetailContent from "AppDetailContent" /* 13123 */;
+import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13149 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -58,7 +58,7 @@ export default function FrecencyCommandsSection(context) {
     let obj = { style: tmp.container, children: items1 };
     const obj2 = { style: tmp.header, children: arr(Heading, obj3) };
     obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(context(1113).t.acSE0h) };
-    Heading = context(5761).Heading;
+    Heading = context(5762).Heading;
     intl = context(1113).intl;
     items1 = [
       arr(View, obj2),

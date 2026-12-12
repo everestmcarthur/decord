@@ -1,9 +1,9 @@
-// Module ID: 18719
-// Function ID: 18720
+// Module ID: 18738
+// Function ID: 18739
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5268, 18720, 5276, 1389, 17219, 1071, 5090, 21, 5244, 575, 17210, 11703, 11699, 11712, 11903, 17218, 17223, 1659, 5772, 8995, 9003, 9727, 18721, 16756, 504, 10654, 18730, 5416, 5672, 1257, 12, 18731, 2125, 5415, 12232, 9011, 5076, 1113, 8272, 11706, 7023, 1712, 1188, 18745, 18746, 18747, 18752, 18754, 18756, 13436, 5304, 18757, 18758, 2]
+// Dependencies: [5, 19, 17, 5268, 18739, 5276, 1389, 17238, 1071, 5090, 21, 5244, 575, 17229, 11711, 11707, 11720, 11911, 17237, 17242, 1659, 5773, 8996, 9004, 9728, 18740, 16775, 504, 10655, 18749, 5416, 5673, 1257, 12, 18750, 2125, 5415, 12243, 9012, 5076, 1113, 8273, 11714, 7024, 1712, 1188, 18764, 18765, 18766, 18771, 18773, 18775, 13446, 5304, 18776, 18777, 2]
 
-// Module 18719 (YouBar)
+// Module 18738 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,21 +13,21 @@ import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
 import native from "native" /* 5304 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import HapticUtils from "HapticUtils" /* 5672 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import openUserSettings from "openUserSettings" /* 8272 */;
-import transitionToGuild from "transitionToGuild" /* 9011 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12232 */;
-import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18720 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18757 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18758 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12243 */;
+import NPSSurveyInviteStore from "NPSSurveyInviteStore" /* 18739 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18776 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18777 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17219 */;
+import YouBarConstants from "YouBarConstants" /* 17238 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -285,7 +285,7 @@ let closure_27 = react.memo(function YouBar() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -321,7 +321,7 @@ let closure_27 = react.memo(function YouBar() {
           const result1 = tmp.showYouAccountActionSheet();
           const result2 = closure_129_2.set(false);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp9) {
         c3 = 3;
@@ -341,7 +341,7 @@ let closure_27 = react.memo(function YouBar() {
     const coerceGuildsRouteResult = obj.coerceGuildsRoute(getNavigatorCurrentRouteDefault());
     if (null != coerceGuildsRouteResult) {
       const tmpResult = HapticUtils;
-      const result = tmpResult.triggerHapticFeedback(tmp(5672).HapticFeedbackTypes.SOFT);
+      const result = tmpResult.triggerHapticFeedback(tmp(5673).HapticFeedbackTypes.SOFT);
       const params = coerceGuildsRouteResult.params;
       let guildId;
       if (params != null) {

@@ -1,10 +1,10 @@
-// Module ID: 7766
-// Function ID: 7767
+// Module ID: 7767
+// Function ID: 7768
 // Name: useIsNewMember
 // Dependencies: [5149, 5156, 5162, 1407, 1088, 504, 2]
 // Exports: default, getIsNewMember
 
-// Module 7766 (useIsNewMember)
+// Module 7767 (useIsNewMember)
 import DurationsDefault from "Durations" /* 1088 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;

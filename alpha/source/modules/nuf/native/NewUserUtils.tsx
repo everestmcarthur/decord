@@ -1,33 +1,33 @@
-// Module ID: 20447
-// Function ID: 20448
+// Module ID: 20469
+// Function ID: 20470
 // Name: NewUserUtils
-// Dependencies: [5, 18218, 7475, 1389, 5814, 13729, 13409, 1071, 13701, 6581, 18266, 13703, 1381, 6595, 18267, 13410, 1244, 18598, 8995, 10727, 572, 1507, 13706, 5808, 20446, 18600, 1099, 13816, 2]
+// Dependencies: [5, 18237, 7476, 1389, 5815, 13739, 13419, 1071, 13711, 6582, 18285, 13713, 1381, 6596, 18286, 13420, 1244, 18617, 8996, 10728, 572, 1507, 13716, 5809, 20468, 18619, 1099, 13826, 2]
 // Exports: continueToNextStep, getKeyForOnboardingStep
 
-// Module 20447 (NewUserUtils)
+// Module 20469 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1099 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import Link from "Link" /* 1507 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6581 */;
-import react_nativeDefault from "react-native" /* 6595 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8995 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10727 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13701 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13706 */;
-import NUFConstants from "NUFConstants" /* 13729 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13816 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18266 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 18598 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18600 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 20446 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
+import react_nativeDefault from "react-native" /* 6596 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 8996 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10728 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13711 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 13716 */;
+import NUFConstants from "NUFConstants" /* 13739 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 13826 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 18285 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 18617 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 18619 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 20468 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 18218 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7475 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 18237 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
 import UserStore from "UserStore" /* 1389 */;
-import NewUserStore from "NewUserStore" /* 5814 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13409 */;
+import NewUserStore from "NewUserStore" /* 5815 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13419 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -55,7 +55,7 @@ let obj = function _shouldSkipContactSyncStep() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -155,7 +155,7 @@ obj = function _getNextOnboardingStep() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -322,7 +322,7 @@ let closure_18 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     let c3;
@@ -411,7 +411,7 @@ let closure_18 = _asyncToGenerator(async (arg0, value) => {
               } else {
                 c3 = 0;
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               }
             }
           }
@@ -459,7 +459,7 @@ let closure_19 = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "JSON", done: "JSON" };
     }
   } else {
     try {
@@ -536,7 +536,7 @@ let items = [
         let result = obj.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
         const tmp3 = require;
         if (!result) {
-          const tmp3Result = tmp3(8995);
+          const tmp3Result = tmp3(8996);
           result = tmp3Result.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
         }
         tmp2 = result;

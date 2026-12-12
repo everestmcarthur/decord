@@ -1,16 +1,16 @@
-// Module ID: 18716
-// Function ID: 18717
+// Module ID: 18735
+// Function ID: 18736
 // Name: GuildsBarDragPreview
-// Dependencies: [19, 6096, 18642, 18639, 21, 5244, 18298, 1659, 5772, 1712, 5304, 5752, 575, 18650, 18670, 5159, 2]
+// Dependencies: [19, 6097, 18661, 18658, 21, 5244, 18317, 1659, 5773, 1712, 5304, 5753, 575, 18669, 18689, 5159, 2]
 
-// Module 18716 (GuildsBarDragPreview)
+// Module 18735 (GuildsBarDragPreview)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 5159 */;
 import native from "native" /* 5304 */;
-import SortedGuildStore from "SortedGuildStore" /* 6096 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18639 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18658 */;
 import react from "react" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18642 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18661 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -56,7 +56,7 @@ function PreviewItem(overState) {
   ({ dropComplete, gestureState, dropPosition } = overState);
   let tmp = closure_8();
   const tmp2 = overNode;
-  let obj = overNode(18298);
+  let obj = overNode(18317);
   const isHomeDrawerEnabled = obj.useIsHomeDrawerEnabled();
   let obj2 = overNode(1659);
   let items = [closure_11, scrollPosition, dragRegion, listInsets];
@@ -118,7 +118,7 @@ function PreviewItem(overState) {
   const items4 = [closure_14, dropPosition, scrollPosition, gestureState, draggedHeight, derivedValue, derivedValue1, windowSize, , , , , ];
   const useAnimatedStyle = tmp2(1659).useAnimatedStyle;
   tmp2(1659);
-  items4[8] = tmp2(5772).withSpring;
+  items4[8] = tmp2(5773).withSpring;
   items4[9] = closure_10;
   items4[10] = closure_13;
   items4[11] = tmp2(1712).scheduleOnRN;
@@ -196,7 +196,7 @@ function PreviewItem(overState) {
     let items;
     if ("convert-after" === overState) {
       if (null != overNode) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "round", expanded: "<string:402653527>", children: items };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "backgroundColor", expanded: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001690217475947183, children: items };
         items = [tmp2];
         return element;
       }
@@ -243,10 +243,10 @@ function AnimatedItemPreview(cleanUp) {
   cleanUp = cleanUp.cleanUp;
   const tmp2 = transitionState;
   let tmp = closure_8();
-  let obj = transitionState(5752);
+  let obj = transitionState(5753);
   const tmp4 = sharedValue;
   const tmp5 = closure_9(GUILD_ITEM_INSET_LEFT + obj.useToken(sharedValue(575).modules.mobile.GUILD_BAR_ITEM_SIZE) / 2);
-  let obj2 = transitionState(18298);
+  let obj2 = transitionState(18317);
   let isHomeDrawerEnabled = obj2.useIsHomeDrawerEnabled();
   const useSharedValue = transitionState(1659).useSharedValue;
   let num = 1;
@@ -263,7 +263,7 @@ function AnimatedItemPreview(cleanUp) {
   let items = [closure_19, tmp10, sharedValue, , , , , , , ];
   const useAnimatedStyle = tmp2(1659).useAnimatedStyle;
   tmp2(1659);
-  items[3] = tmp2(5772).withSpring;
+  items[3] = tmp2(5773).withSpring;
   items[4] = closure_10;
   items[5] = closure_18;
   items[6] = transitionState;
@@ -388,11 +388,11 @@ function AnimatedItemPreview(cleanUp) {
   if (node.type === tmp9.FOLDER) {
     let obj4 = { id: null, expanded: null, color: null, name: null, childNodes: null, isDragPreview: true, hideExpandedChildren: !isHomeDrawerEnabled };
     ({ id: obj5.id, expanded: obj5.expanded, color: obj5.color, name: obj5.name, children: obj5.childNodes } = node);
-    tmp24Result = tmp24(tmp4(18650), obj4);
+    tmp24Result = tmp24(tmp4(18669), obj4);
   } else {
     const obj8 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: tmp27 };
     tmp27 = !isHomeDrawerEnabled;
-    const tmp4Result = tmp4(18670);
+    const tmp4Result = tmp4(18689);
     if (isHomeDrawerEnabled) {
       tmp27 = transitionState === YEETED;
     }

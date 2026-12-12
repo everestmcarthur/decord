@@ -1,13 +1,13 @@
-// Module ID: 10742
-// Function ID: 10743
+// Module ID: 10743
+// Function ID: 10744
 // Name: InviteSuggestionsActionCreators
-// Dependencies: [10740, 10612, 572, 2]
+// Dependencies: [10741, 10613, 572, 2]
 // Exports: loadInviteSuggestions, searchInviteSuggestions
 
-// Module 10742 (InviteSuggestionsActionCreators)
+// Module 10743 (InviteSuggestionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10612 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10740 */;
+import UserAffinitiesActionCreators from "UserAffinitiesActionCreators" /* 10613 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10741 */;
 import size from "module_2" /* 2 */;
 
 let set;

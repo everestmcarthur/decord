@@ -1,17 +1,17 @@
-// Module ID: 18797
-// Function ID: 18798
+// Module ID: 18816
+// Function ID: 18817
 // Name: VoicePanelDockBadgedIcon
-// Dependencies: [19, 17, 11700, 21, 1188, 18685, 5244, 5304, 5787, 1712, 1659, 8841, 2]
+// Dependencies: [19, 17, 11708, 21, 1188, 18704, 5244, 5304, 5788, 1712, 1659, 8842, 2]
 // Exports: default
 
-// Module 18797 (VoicePanelDockBadgedIcon)
+// Module 18816 (VoicePanelDockBadgedIcon)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1188 */;
 import native2 from "native" /* 5304 */;
 import react from "react" /* 19 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11700 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11708 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18685 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18704 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj2;
 let size;
 let tmp;
 const _mod1712 = tmp(1712);
-const timing_timing = tmp(5787);
+const timing_timing = tmp(5788);
 function StreamBadge(progress) {
   let items1;
   let tmp3Result;
@@ -180,7 +180,7 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   items2[4] = sharedValue(1659).Extrapolation;
   items2[5] = 0.8;
   items2[6] = sum2;
-  items2[7] = sharedValue(8841).CutoutShape;
+  items2[7] = sharedValue(8842).CutoutShape;
   items2[8] = closure_10;
   items2[9] = closure_11;
   items2[10] = closure_9;
@@ -225,7 +225,7 @@ export default function VoicePanelDockBadgedIcon(streaming) {
     return hasOwnProperty(StreamBadge, obj, arg0);
   }, items4);
   let obj = { style: tmp.clip, animatedProps, children };
-  const items5 = [closure_5(tmp2(8841).ClipViewAnimated, obj), ];
+  const items5 = [closure_5(tmp2(8842).ClipViewAnimated, obj), ];
   const TransitionItem = tmp2(5304).TransitionItem;
   let obj2 = { children: items5 };
   items5[1] = closure_5(TransitionItem, { item: streaming, renderItem: callback });

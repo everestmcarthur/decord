@@ -1,12 +1,12 @@
-// Module ID: 19606
-// Function ID: 19607
+// Module ID: 19628
+// Function ID: 19629
 // Name: GenericTextRow
-// Dependencies: [5, 19, 17, 21, 5244, 5761, 19574, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 5762, 19596, 2]
 
-// Module 19606 (GenericTextRow)
+// Module 19628 (GenericTextRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import SearchListRow2 from "SearchListRow" /* 19574 */;
+import SearchListRow2 from "SearchListRow" /* 19596 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -39,7 +39,7 @@ const memoResult = react.memo(function GenericTextRow(text) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -67,7 +67,7 @@ const memoResult = react.memo(function GenericTextRow(text) {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp6) {
         c0 = 3;

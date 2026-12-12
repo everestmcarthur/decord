@@ -1,13 +1,13 @@
-// Module ID: 19098
-// Function ID: 19099
+// Module ID: 19119
+// Function ID: 19120
 // Name: ConjurePublishRemixRow
-// Dependencies: [19, 17, 21, 5244, 575, 1113, 4381, 6879, 5761, 10051, 5775, 15233, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 4381, 6880, 5762, 10052, 5776, 15245, 2]
 // Exports: default
 
-// Module 19098 (ConjurePublishRemixRow)
+// Module 19119 (ConjurePublishRemixRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -21,7 +21,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const ChevronLargeDownIcon = tmp2(15233);
+const ChevronLargeDownIcon = tmp2(15245);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;

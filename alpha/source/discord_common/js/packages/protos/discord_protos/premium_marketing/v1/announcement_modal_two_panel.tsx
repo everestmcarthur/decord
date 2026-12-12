@@ -1,14 +1,14 @@
-// Module ID: 9679
-// Function ID: 9680
+// Module ID: 9680
+// Function ID: 9681
 // Name: announcement_modal_two_panel
-// Dependencies: [32, 1198, 9644, 9640, 9642, 9678, 2]
+// Dependencies: [32, 1198, 9645, 9641, 9643, 9679, 2]
 
-// Module 9679 (announcement_modal_two_panel)
+// Module 9680 (announcement_modal_two_panel)
 import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9640 */;
-import cta_button from "cta_button" /* 9642 */;
-import theme_aware_asset from "theme_aware_asset" /* 9644 */;
-import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9678 */;
+import localized_string from "localized_string" /* 9641 */;
+import cta_button from "cta_button" /* 9643 */;
+import theme_aware_asset from "theme_aware_asset" /* 9645 */;
+import announcement_modal_perk_card from "announcement_modal_perk_card" /* 9679 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

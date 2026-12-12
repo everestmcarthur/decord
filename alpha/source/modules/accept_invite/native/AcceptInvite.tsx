@@ -1,10 +1,10 @@
-// Module ID: 13780
-// Function ID: 13781
+// Module ID: 13790
+// Function ID: 13791
 // Name: AcceptInvite
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 1659, 6858, 1257, 5752, 13781, 13782, 13785, 1416, 1450, 1500, 5957, 13790, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 575, 1659, 6859, 1257, 5753, 13791, 13792, 13795, 1416, 1450, 1500, 5958, 13800, 2]
 // Exports: default
 
-// Module 13780 (AcceptInvite)
+// Module 13790 (AcceptInvite)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
@@ -12,12 +12,12 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5752 */;
-import Card_Card from "Card/Card" /* 6858 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13781 */;
-import InviteDetailsDefault from "InviteDetails" /* 13782 */;
-import InviteError from "InviteError" /* 13785 */;
-import InviteBackgroundImage from "InviteBackgroundImage" /* 13790 */;
+import useToken from "useToken" /* 5753 */;
+import Card_Card from "Card/Card" /* 6859 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 13791 */;
+import InviteDetailsDefault from "InviteDetails" /* 13792 */;
+import InviteError from "InviteError" /* 13795 */;
+import InviteBackgroundImage from "InviteBackgroundImage" /* 13800 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -192,11 +192,11 @@ export default function AcceptInvite(invite) {
   const obj5 = { style: items1, children: items2 };
   items1 = [tmp2.parentContainer, { height, width }];
   const obj6 = { style: { height, width }, children: tmp13Result };
-  const layout = tmp3(13781)().layout;
+  const layout = tmp3(13791)().layout;
   const tmp11 = metroImportDefault;
   if (null != tmp7) {
     const obj7 = { source: tmp7, style: items };
-    tmp13Result = tmp13(tmp3(5957), obj7);
+    tmp13Result = tmp13(tmp3(5958), obj7);
   } else {
     const obj8 = { style: items };
     tmp13Result = tmp13(InviteBackgroundImage.InviteBackgroundImage, obj8);

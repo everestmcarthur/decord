@@ -1,14 +1,14 @@
-// Module ID: 14509
-// Function ID: 14510
+// Module ID: 14520
+// Function ID: 14521
 // Name: transferToXbox
-// Dependencies: [5, 19, 17, 1071, 21, 14501, 14497, 14510, 5669, 14511, 2125, 14504, 12012, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 14512, 14508, 14521, 5670, 14522, 2125, 14515, 12023, 2]
 // Exports: default
 
-// Module 14509 (transferToXbox)
+// Module 14520 (transferToXbox)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14501 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 14512 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ let obj = function _transferToXbox() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ let obj = function _transferToXbox() {
             const obj19 = closure_130_2(closure_130_3[12]);
             obj19.stopOwnStream(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp29) {
           if (0 === c3) {

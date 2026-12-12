@@ -1,17 +1,17 @@
-// Module ID: 15000
-// Function ID: 15001
+// Module ID: 15011
+// Function ID: 15012
 // Name: UserProfileGameDetailsRow
-// Dependencies: [19, 17, 21, 5244, 14975, 575, 5782, 15001, 5761, 15002, 15006, 2159, 15008, 15010, 15005, 2]
+// Dependencies: [19, 17, 21, 5244, 14986, 575, 5783, 15012, 5762, 15013, 15017, 2159, 15019, 15021, 15016, 2]
 
-// Module 15000 (UserProfileGameDetailsRow)
+// Module 15011 (UserProfileGameDetailsRow)
 import nativeDefault from "native" /* 575 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useFontScale from "useFontScale" /* 5782 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14975 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15001 */;
-import useWidgetGamePressDefault from "useWidgetGamePress" /* 15005 */;
-import UserProfileWidgetGameTagsDefault from "UserProfileWidgetGameTags" /* 15010 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useFontScale from "useFontScale" /* 5783 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14986 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15012 */;
+import useWidgetGamePressDefault from "useWidgetGamePress" /* 15016 */;
+import UserProfileWidgetGameTagsDefault from "UserProfileWidgetGameTags" /* 15021 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -79,7 +79,7 @@ let closure_8 = react.memo(function UserProfileGameDetailsRowContent(coverWidth)
     num = num3;
   }
   let num4 = 2;
-  const Text = tmp6(5761).Text;
+  const Text = tmp6(5762).Text;
   if (compact) {
     num4 = 1;
   }
@@ -89,7 +89,7 @@ let closure_8 = react.memo(function UserProfileGameDetailsRowContent(coverWidth)
   const tmp13 = null != editableCommentWidgetType && tmp2.editingCommentRow;
   items[1] = tmp13;
   const obj2 = { game, coverWidth, disableInteraction, onGamePress };
-  const UserProfileWidgetGameCoverContent = tmp6(15002).UserProfileWidgetGameCoverContent;
+  const UserProfileWidgetGameCoverContent = tmp6(15013).UserProfileWidgetGameCoverContent;
   const merged1 = Object.assign(merged);
   items1 = [hasOwnProperty(UserProfileWidgetGameCoverContent, obj2), ];
   let tmp9Result3 = tmp9Result;
@@ -109,7 +109,7 @@ let closure_8 = react.memo(function UserProfileGameDetailsRowContent(coverWidth)
   if (null != editableCommentWidgetType) {
     const obj5 = { widgetType: editableCommentWidgetType, gameId: null, comment: null };
     ({ gameId: obj8.gameId, comment: obj8.comment } = game);
-    tmp9Result4 = tmp9(tmp3(15006), obj5);
+    tmp9Result4 = tmp9(tmp3(15017), obj5);
   } else {
     let trimmed;
     const isNullOrEmpty = StringUtils.isNullOrEmpty;
@@ -122,7 +122,7 @@ let closure_8 = react.memo(function UserProfileGameDetailsRowContent(coverWidth)
     if (tmp9Result4) {
       const obj6 = { style: tmp2.comment, children: items3 };
       const obj7 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED };
-      const QuoteIcon = tmp6(15008).QuoteIcon;
+      const QuoteIcon = tmp6(15019).QuoteIcon;
       items3 = [hasOwnProperty(QuoteIcon, obj7), ];
       const obj9 = { variant: "body-sm/normal", color: "text-muted", lineClamp: num, style: tmp2.commentText, children: game.comment };
       items3[1] = hasOwnProperty(Text_Text.Text, obj9);

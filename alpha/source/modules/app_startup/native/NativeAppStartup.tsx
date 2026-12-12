@@ -1,10 +1,10 @@
-// Module ID: 20251
-// Function ID: 20252
+// Module ID: 20273
+// Function ID: 20274
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 20252, 20254, 17, 20280, 2197, 5147, 2124, 6070, 20281, 1071, 9, 3, 21071, 1381, 9775, 21072, 10, 21074, 21075, 11006, 504, 1265, 1246, 21076, 2128, 21077, 16495, 572, 21078, 9758, 1244, 21079, 21080, 13405, 510, 1258, 16144, 5139, 9052, 5201, 21081, 1248, 8982, 9973, 2198, 1153, 21082, 2125, 21084, 16341, 9833, 21101, 21102, 21103, 9050, 9771, 9759, 5417, 1193, 5245, 16357, 19973, 19974, 1098, 16141, 6069, 16364, 16378, 9091, 21104, 7023, 6071, 9759, 2]
+// Dependencies: [32, 5, 20274, 20276, 17, 20302, 2197, 5147, 2124, 6071, 20303, 1071, 9, 3, 21093, 1381, 9776, 21094, 10, 21096, 21097, 11016, 504, 1265, 1246, 21098, 2128, 21099, 16513, 572, 21100, 9759, 1244, 21101, 21102, 13415, 510, 1258, 16162, 5139, 9053, 5201, 21103, 1248, 8983, 9974, 2198, 1153, 21104, 2125, 21106, 16359, 9834, 21123, 21124, 21125, 9051, 9772, 9760, 5417, 1193, 5245, 16375, 19995, 19996, 1098, 16159, 6070, 16382, 16396, 9092, 21126, 7024, 6072, 9760, 2]
 // Exports: init, initHeadlessTask
 
-// Module 20251 (NativeAppStartup)
+// Module 20273 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -15,21 +15,21 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
 import DatabaseManagerDefault from "DatabaseManager" /* 5139 */;
-import timeRequireDefault from "timeRequire" /* 9775 */;
-import Future from "Future" /* 9973 */;
-import react_nativeDefault from "react-native" /* 16144 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21074 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21075 */;
+import timeRequireDefault from "timeRequire" /* 9776 */;
+import Future from "Future" /* 9974 */;
+import react_nativeDefault from "react-native" /* 16162 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21096 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21097 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_20252 from "module_20252" /* 20252 */;
-import superagentPatch from "superagentPatch" /* 20254 */;
+import module_20274 from "module_20274" /* 20274 */;
+import superagentPatch from "superagentPatch" /* 20276 */;
 import react_native from "react-native" /* 17 */;
-import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20280 */;
+import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20302 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6070 */;
-import ManagerRegistry from "ManagerRegistry" /* 20281 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6071 */;
+import ManagerRegistry from "ManagerRegistry" /* 20303 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -155,7 +155,7 @@ let obj = function _getInitialURLs() {
 function sharedInit() {
   let _true;
   let closure_1;
-  const f138733 = () => closure_1_0(closure_1_3[33]);
+  const f138860 = () => closure_1_0(closure_1_3[33]);
   function handleLocalNotification(getData) {
     const tmp = c0;
     if (tmp) {
@@ -283,7 +283,7 @@ function sharedInit() {
     closure_20.log("Push notification received, the app state is " + state);
     const tmp3 = c0;
     if (tmp3) {
-      timeRequireDefault("receiveNotification", f138733).default(arg0, false, state === constants.ACTIVE);
+      timeRequireDefault("receiveNotification", f138860).default(arg0, false, state === constants.ACTIVE);
       const tmp7 = importDefault;
       if (state !== constants.ACTIVE) {
         tmp7(9).extraProperties.tapped_notification = true;
@@ -300,7 +300,7 @@ function sharedInit() {
       const item = closure_1.forEach((item) => {
         const tmp = _true;
         if (tmp) {
-          closure_1(handleLocalNotification[16])("receiveNotification", f138733).default(item, false, false);
+          closure_1(handleLocalNotification[16])("receiveNotification", f138860).default(item, false, false);
           closure_1(handleLocalNotification[12]).extraProperties.tapped_notification = true;
         } else {
           closure_1_1.push(item);
@@ -325,7 +325,7 @@ obj = function _trackFirstLaunched() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -381,7 +381,7 @@ obj = function _trackFirstLaunched() {
           const result = Storage.set(closure_130_15.APP_FIRST_LAUNCHED, false);
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp25) {
         c6 = 3;
         throw tmp25;
@@ -405,7 +405,7 @@ obj = function _loadStorage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -457,7 +457,7 @@ obj = function _loadStorage() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp20) {
         closure_2 = tmp20;
@@ -513,7 +513,7 @@ obj = function _initializeIntl() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -592,7 +592,7 @@ obj = function _initializeIntl() {
             tmp();
             closure_130_11(() => closure_1_1());
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp28) {
           c4 = 3;
@@ -621,7 +621,7 @@ obj = function _init() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -666,7 +666,7 @@ obj = function _init() {
           closure_128_25.finishInitialUrls();
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         closure_2 = tmp19;
         if (0 === c3) {
@@ -708,7 +708,7 @@ obj = function _initializeApp() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -855,7 +855,7 @@ obj = function _initializeApp() {
             obj = closure_129_0(closure_129_3[73]);
             const sessionHeartbeatScheduler = obj.initSessionHeartbeatScheduler();
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           const tmp20 = closure_0;
           if (tmp20) {
@@ -991,7 +991,7 @@ obj = function _initHeadlessTask() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -1064,7 +1064,7 @@ obj = function _initHeadlessTask() {
           closure_129_1(closure_129_3[54])();
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp19) {
         c3 = 3;
         throw tmp19;

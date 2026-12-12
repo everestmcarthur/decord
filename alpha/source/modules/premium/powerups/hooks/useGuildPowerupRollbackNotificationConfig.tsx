@@ -1,15 +1,15 @@
-// Module ID: 13512
-// Function ID: 13513
+// Module ID: 13522
+// Function ID: 13523
 // Name: useGuildPowerupRollbackNotificationConfig
-// Dependencies: [8523, 13513, 5076, 1113, 2913, 504, 8443, 13514, 2]
+// Dependencies: [8524, 13523, 5076, 1113, 2913, 504, 8444, 13524, 2]
 // Exports: default, getGuildThemeRollbackNotificationConfig
 
-// Module 13512 (useGuildPowerupRollbackNotificationConfig)
+// Module 13522 (useGuildPowerupRollbackNotificationConfig)
 import intl3 from "intl" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
 import dismissible_content from "dismissible_content" /* 5076 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13513 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8523 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13523 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

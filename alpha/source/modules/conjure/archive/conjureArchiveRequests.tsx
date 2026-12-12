@@ -1,13 +1,13 @@
-// Module ID: 19203
-// Function ID: 19204
+// Module ID: 19229
+// Function ID: 19230
 // Name: conjureArchiveRequests
-// Dependencies: [5, 15184, 10831, 1113, 4381, 2]
+// Dependencies: [5, 15196, 10832, 1113, 4381, 2]
 // Exports: describeImportFailure, exportProjectArchive, importProjectArchive
 
-// Module 19203 (conjureArchiveRequests)
+// Module 19229 (conjureArchiveRequests)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 15184 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 15196 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _exportProjectArchive() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ obj = function _importProjectArchive() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -167,7 +167,7 @@ obj = function _importProjectArchive() {
           return obj;
         } else {
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp17) {
         c6 = 3;

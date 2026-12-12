@@ -1,13 +1,13 @@
-// Module ID: 11787
-// Function ID: 11788
+// Module ID: 11795
+// Function ID: 11796
 // Name: useIsChannelPinotPromotable
-// Dependencies: [5097, 5093, 5150, 5115, 1071, 9230, 504, 9228, 2]
+// Dependencies: [5097, 5093, 5150, 5115, 1071, 9231, 504, 9229, 2]
 // Exports: useIsChannelPinotPromotable, usePinotPromotableChannelId
 
-// Module 11787 (useIsChannelPinotPromotable)
+// Module 11795 (useIsChannelPinotPromotable)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
-import PinotEligibility from "PinotEligibility" /* 9228 */;
+import PinotEligibility from "PinotEligibility" /* 9229 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
 import GuildStore from "GuildStore" /* 5115 */;

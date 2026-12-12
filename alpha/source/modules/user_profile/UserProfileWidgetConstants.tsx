@@ -1,13 +1,13 @@
-// Module ID: 7854
-// Function ID: 7855
+// Module ID: 7855
+// Function ID: 7856
 // Name: UserProfileWidgetConstants
-// Dependencies: [2171, 7852, 1113, 2653, 2]
+// Dependencies: [2171, 7853, 1113, 2653, 2]
 // Exports: widgetShowsGameDetails, widgetSupportsComment, widgetSupportsTags
 
-// Module 7854 (UserProfileWidgetConstants)
+// Module 7855 (UserProfileWidgetConstants)
 import intl2 from "intl" /* 1113 */;
 import _modDef2653 from "module_2653" /* 2653 */;
-import WidgetType from "WidgetType" /* 7852 */;
+import WidgetType from "WidgetType" /* 7853 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 

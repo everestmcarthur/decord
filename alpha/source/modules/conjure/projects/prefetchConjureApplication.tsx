@@ -1,11 +1,11 @@
-// Module ID: 11810
-// Function ID: 11811
+// Module ID: 11818
+// Function ID: 11819
 // Name: prefetchConjureApplication
-// Dependencies: [5, 2171, 7667, 572, 2]
+// Dependencies: [5, 2171, 7668, 572, 2]
 // Exports: default
 
-// Module 11810 (prefetchConjureApplication)
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7667 */;
+// Module 11818 (prefetchConjureApplication)
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ let obj = function _fetchBatch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -70,7 +70,7 @@ let obj = function _fetchBatch() {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp14) {
           if (0 === c3) {

@@ -1,16 +1,16 @@
-// Module ID: 9914
-// Function ID: 9915
+// Module ID: 9915
+// Function ID: 9916
 // Name: launchFrame
-// Dependencies: [32, 5, 5434, 5435, 5437, 7842, 7840, 9915, 572, 5442, 7843, 7831, 9917, 9922, 7849, 2]
+// Dependencies: [32, 5, 5434, 5435, 5437, 7843, 7841, 9916, 572, 5442, 7844, 7832, 9918, 9923, 7850, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, launchFrame, refreshProxyTicket, resetFrameGuestClaims, resetFrameLayoutModes, setFramePictureInPictureInteractive, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 9914 (launchFrame)
+// Module 9915 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
 import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5442 */;
-import createProxyTicket2 from "createProxyTicket" /* 7843 */;
-import leaveFrame from "leaveFrame" /* 7849 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9915 */;
+import createProxyTicket2 from "createProxyTicket" /* 7844 */;
+import leaveFrame from "leaveFrame" /* 7850 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 9916 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5434 */;
@@ -49,7 +49,7 @@ let obj = function _launchFrame() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -291,7 +291,7 @@ function promoteFrame(frameId) {
     const tmp4 = require;
     if (null != mainFrame1) {
       if (mainFrame1.intent === metroRequire.MAIN) {
-        const tmp4Result = tmp4(7849);
+        const tmp4Result = tmp4(7850);
         tmp4Result.leaveFrame(mainFrame1.id);
       } else {
         demoteMainFrame(mainFrame1.id);
@@ -329,7 +329,7 @@ obj = function _refreshProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

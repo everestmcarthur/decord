@@ -1,12 +1,12 @@
-// Module ID: 12305
-// Function ID: 12306
+// Module ID: 12315
+// Function ID: 12316
 // Name: getStreamSettingsForPreset
-// Dependencies: [5546, 12306, 1381, 5595, 2]
+// Dependencies: [5546, 12316, 1381, 5596, 2]
 // Exports: canStreamWithPreset, getMaxSettingsForPreset
 
-// Module 12305 (getStreamSettingsForPreset)
+// Module 12315 (getStreamSettingsForPreset)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import canStreamWithSettingsDefault from "canStreamWithSettings" /* 12306 */;
+import canStreamWithSettingsDefault from "canStreamWithSettings" /* 12316 */;
 import StreamSettingsConstants from "StreamSettingsConstants" /* 5546 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ function getStreamSettingsForPreset(arg0, user, guildPremiumTier, arg3) {
             let tmp26Result = tmp26(1381);
             if (tmp26Result.isDesktop()) {
               let str = "getStreamSettingsForPreset";
-              let tmp11 = tmp4(5595)("getStreamSettingsForPreset", user, arg3);
+              let tmp11 = tmp4(5596)("getStreamSettingsForPreset", user, arg3);
               let tmp12 = tmp11;
               let maxResolution;
               if (tmp11 != null) {

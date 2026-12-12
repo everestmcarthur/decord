@@ -1,22 +1,22 @@
-// Module ID: 14460
-// Function ID: 14461
+// Module ID: 14471
+// Function ID: 14472
 // Name: VoiceSensitivity
-// Dependencies: [5, 32, 19, 17, 2137, 6080, 2124, 1071, 6581, 21, 5244, 575, 5241, 1500, 504, 6588, 5472, 5253, 1113, 1188, 8251, 8931, 1381, 2]
+// Dependencies: [5, 32, 19, 17, 2137, 6081, 2124, 1071, 6582, 21, 5244, 575, 5241, 1500, 504, 6589, 5472, 5253, 1113, 1188, 8252, 8932, 1381, 2]
 // Exports: default
 
-// Module 14460 (VoiceSensitivity)
+// Module 14471 (VoiceSensitivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6581 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SpeakingStore from "SpeakingStore" /* 6080 */;
+import SpeakingStore from "SpeakingStore" /* 6081 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -141,7 +141,7 @@ export default function VoiceSensitivity(auto) {
             obj = { value, done: true };
             return obj;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -176,7 +176,7 @@ export default function VoiceSensitivity(auto) {
                 mediaEngine.on(_true(first[16]).MediaEngineEvent.VoiceActivity, closure_1_12);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp16) {
             c2 = 3;

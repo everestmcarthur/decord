@@ -1,21 +1,21 @@
-// Module ID: 17084
-// Function ID: 17085
+// Module ID: 17103
+// Function ID: 17104
 // Name: BountiesScrollPromptFooter
-// Dependencies: [19, 17, 5245, 6105, 21, 5244, 575, 5787, 6695, 504, 1634, 1659, 5370, 17085, 17086, 8760, 2]
+// Dependencies: [19, 17, 5245, 6106, 21, 5244, 575, 5788, 6696, 504, 1634, 1659, 5370, 17104, 17105, 8761, 2]
 // Exports: default
 
-// Module 17084 (BountiesScrollPromptFooter)
+// Module 17103 (BountiesScrollPromptFooter)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5787 */;
-import QuestConstants from "QuestConstants" /* 6105 */;
-import timingPresets from "timingPresets" /* 6695 */;
-import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8760 */;
-import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 17085 */;
-import useVisibilityTransition from "useVisibilityTransition" /* 17086 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import QuestConstants from "QuestConstants" /* 6106 */;
+import timingPresets from "timingPresets" /* 6696 */;
+import AnimatedEnterExitItemDefault from "AnimatedEnterExitItem" /* 8761 */;
+import BountiesModalTransitionsRefactorExperiment from "BountiesModalTransitionsRefactorExperiment" /* 17104 */;
+import useVisibilityTransition from "useVisibilityTransition" /* 17105 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;

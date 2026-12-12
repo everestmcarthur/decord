@@ -1,9 +1,9 @@
-// Module ID: 19950
-// Function ID: 19951
+// Module ID: 19972
+// Function ID: 19973
 // Name: accountLinkUpsellExperimentConfig
 // Dependencies: [2]
 
-// Module 19950 (accountLinkUpsellExperimentConfig)
+// Module 19972 (accountLinkUpsellExperimentConfig)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_account_linking/experiments/accountLinkUpsellExperimentConfig.tsx");

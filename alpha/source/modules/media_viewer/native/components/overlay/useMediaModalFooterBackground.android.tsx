@@ -1,13 +1,13 @@
-// Module ID: 14778
-// Function ID: 14779
+// Module ID: 14789
+// Function ID: 14790
 // Name: useMediaModalFooterBackground
-// Dependencies: [32, 671, 5752, 575, 2]
+// Dependencies: [32, 671, 5753, 575, 2]
 // Exports: default
 
-// Module 14778 (useMediaModalFooterBackground)
+// Module 14789 (useMediaModalFooterBackground)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useToken from "useToken" /* 5752 */;
+import useToken from "useToken" /* 5753 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

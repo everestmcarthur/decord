@@ -1,10 +1,10 @@
-// Module ID: 19161
-// Function ID: 19162
+// Module ID: 19187
+// Function ID: 19188
 // Name: useConjureMoveProject
-// Dependencies: [5, 32, 19, 5423, 1113, 4381, 504, 19162, 10836, 7813, 19165, 10831, 2]
+// Dependencies: [5, 32, 19, 5423, 1113, 4381, 504, 19188, 10837, 7814, 19191, 10832, 2]
 // Exports: default
 
-// Module 19161 (useConjureMoveProject)
+// Module 19187 (useConjureMoveProject)
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -195,7 +195,7 @@ export default function useConjureMoveProject(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

@@ -1,15 +1,15 @@
-// Module ID: 19160
-// Function ID: 19161
+// Module ID: 19186
+// Function ID: 19187
 // Name: showConjureMoveProjectSheet
-// Dependencies: [5, 19, 17, 21, 5244, 575, 19161, 1113, 4381, 5670, 5952, 6868, 12423, 6707, 7708, 7651, 5761, 6947, 6856, 10840, 5775, 2]
+// Dependencies: [5, 19, 17, 21, 5244, 575, 19187, 1113, 4381, 5671, 5953, 6869, 12433, 6708, 7709, 7652, 5762, 6948, 6857, 10841, 5776, 2]
 // Exports: default
 
-// Module 19160 (showConjureMoveProjectSheet)
+// Module 19186 (showConjureMoveProjectSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10840 */;
-import UserIcon from "UserIcon" /* 12423 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10841 */;
+import UserIcon from "UserIcon" /* 12433 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -63,7 +63,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -103,7 +103,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
               const timerId = setTimeout(tmp.open, 300);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp17) {
           c3 = 3;
@@ -228,7 +228,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
             }
         };
         obj4 = { IconComponent: UserIcon.UserIcon };
-        TableRowIcon = tmp(6868).TableRowIcon;
+        TableRowIcon = tmp(6869).TableRowIcon;
         tmp7 = obj3;
       }
       showActionSheet(obj);

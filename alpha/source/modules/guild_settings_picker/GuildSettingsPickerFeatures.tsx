@@ -1,14 +1,14 @@
-// Module ID: 15348
-// Function ID: 15349
+// Module ID: 15361
+// Function ID: 15362
 // Name: GuildSettingsPickerFeatures
-// Dependencies: [32, 19, 5176, 15349, 15350, 1113, 504, 2]
+// Dependencies: [32, 19, 5176, 15362, 15363, 1113, 504, 2]
 // Exports: useGuildSettingsPickerFeature
 
-// Module 15348 (GuildSettingsPickerFeatures)
+// Module 15361 (GuildSettingsPickerFeatures)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1113 */;
-import RoleSubscriptionsOnboardingGuildPickerFeatureSpecDefault from "RoleSubscriptionsOnboardingGuildPickerFeatureSpec" /* 15349 */;
-import RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpecDefault from "RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec" /* 15350 */;
+import RoleSubscriptionsOnboardingGuildPickerFeatureSpecDefault from "RoleSubscriptionsOnboardingGuildPickerFeatureSpec" /* 15362 */;
+import RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpecDefault from "RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec" /* 15363 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5176 */;

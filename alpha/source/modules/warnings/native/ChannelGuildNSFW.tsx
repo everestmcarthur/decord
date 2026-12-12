@@ -1,13 +1,13 @@
-// Module ID: 11669
-// Function ID: 11670
+// Module ID: 11677
+// Function ID: 11678
 // Name: ChannelGuildNSFW
-// Dependencies: [19, 5115, 21, 504, 11670, 5929, 11671, 11672, 2]
+// Dependencies: [19, 5115, 21, 504, 11678, 5930, 11679, 11680, 2]
 // Exports: default
 
-// Module 11669 (ChannelGuildNSFW)
+// Module 11677 (ChannelGuildNSFW)
 import Fragment from "Fragment" /* 21 */;
-import GuildNSFWDefault from "GuildNSFW" /* 11671 */;
-import GatedContentDefault from "GatedContent" /* 11672 */;
+import GuildNSFWDefault from "GuildNSFW" /* 11679 */;
+import GatedContentDefault from "GatedContent" /* 11680 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;
@@ -22,9 +22,9 @@ export default function ChannelGuildNSFW(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const useAdminRestrictedServerGate = guildId(11670).useAdminRestrictedServerGate;
-  guildId(11670);
-  const obj2 = guildId(5929);
+  const useAdminRestrictedServerGate = guildId(11678).useAdminRestrictedServerGate;
+  guildId(11678);
+  const obj2 = guildId(5930);
   const adminRestrictedServerGate = useAdminRestrictedServerGate(stateFromStores, obj2.isAdminRestrictedServerGateChannel(channel));
   if (null == adminRestrictedServerGate) {
     tmp11 = jsx(GuildNSFWDefault, { guildId, channelId: channel.id });

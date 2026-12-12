@@ -1,15 +1,15 @@
-// Module ID: 12886
-// Function ID: 12887
+// Module ID: 12896
+// Function ID: 12897
 // Name: CheckpointStatsIntroScreen
-// Dependencies: [19, 17, 21, 5244, 575, 12870, 12860, 12862, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 12880, 12870, 12872, 2]
 // Exports: default
 
-// Module 12886 (CheckpointStatsIntroScreen)
+// Module 12896 (CheckpointStatsIntroScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointScreenDefault from "CheckpointScreen" /* 12860 */;
-import CheckpointTextDefault from "CheckpointText" /* 12862 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12870 */;
+import CheckpointScreenDefault from "CheckpointScreen" /* 12870 */;
+import CheckpointTextDefault from "CheckpointText" /* 12872 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12880 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

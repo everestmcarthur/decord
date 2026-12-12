@@ -1,14 +1,14 @@
-// Module ID: 11173
-// Function ID: 11174
+// Module ID: 11183
+// Function ID: 11184
 // Name: ObjectIcon
-// Dependencies: [19, 21, 575, 5956, 11174, 2]
+// Dependencies: [19, 21, 575, 5957, 11184, 2]
 // Exports: ObjectIcon
 
-// Module 11173 (ObjectIcon)
+// Module 11183 (ObjectIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5956 */;
-import AssetRegistry from "AssetRegistry" /* 11174 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 11184 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

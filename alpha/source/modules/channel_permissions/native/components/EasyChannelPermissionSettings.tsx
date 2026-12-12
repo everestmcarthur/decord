@@ -1,23 +1,23 @@
-// Module ID: 19781
-// Function ID: 19782
+// Module ID: 19803
+// Function ID: 19804
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 19782, 5093, 5156, 5150, 5115, 5176, 5186, 1389, 8011, 1071, 21, 5244, 575, 1506, 12189, 504, 9204, 9205, 9206, 1113, 5857, 5668, 9233, 5181, 5760, 6947, 7711, 8101, 6856, 13119, 12187, 6890, 5620, 9285, 9286, 19783, 19785, 2]
+// Dependencies: [32, 5, 19, 17, 19804, 5093, 5156, 5150, 5115, 5176, 5186, 1389, 8012, 1071, 21, 5244, 575, 1506, 12200, 504, 9205, 9206, 9207, 1113, 5858, 5669, 9234, 5181, 5761, 6948, 7712, 8102, 6857, 13129, 12198, 6891, 5621, 9286, 9287, 19805, 19807, 2]
 // Exports: default
 
-// Module 19781 (EasyChannelPermissionSettings)
+// Module 19803 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5620 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5668 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8011 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9204 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9205 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9233 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12187 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8012 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9205 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9206 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9234 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12198 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19782 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 19804 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
@@ -82,7 +82,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ function ChannelPermissionSettingsBasicView(channel) {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           const items = [tmp];
           c2 = 2;
@@ -170,7 +170,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ function ChannelPermissionSettingsBasicView(channel) {
             return obj;
           } else if (!value) {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
           const intl = title(c3[23]).intl;
           const string = intl.string;
@@ -255,7 +255,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           intl4 = title(c3[23]).intl;
           show(obj9);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp54) {
           c3 = 3;
           throw tmp54;

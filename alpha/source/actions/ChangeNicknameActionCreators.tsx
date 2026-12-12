@@ -1,12 +1,12 @@
-// Module ID: 9982
-// Function ID: 9983
+// Module ID: 9983
+// Function ID: 9984
 // Name: ChangeNicknameActionCreators
-// Dependencies: [1071, 1287, 6062, 1113, 2]
+// Dependencies: [1071, 1287, 6063, 1113, 2]
 
-// Module 9982 (ChangeNicknameActionCreators)
+// Module 9983 (ChangeNicknameActionCreators)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6062 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

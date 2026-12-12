@@ -1,14 +1,14 @@
-// Module ID: 18608
-// Function ID: 18609
+// Module ID: 18627
+// Function ID: 18628
 // Name: InterestReviewGamesSheet
-// Dependencies: [32, 19, 17, 21, 5244, 575, 7708, 1113, 2689, 5761, 9458, 18609, 8104, 6940, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 7709, 1113, 2689, 5762, 9459, 18628, 8105, 6941, 2]
 // Exports: default
 
-// Module 18608 (InterestReviewGamesSheet)
+// Module 18627 (InterestReviewGamesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2689 from "module_2689" /* 2689 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9458 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9459 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -61,16 +61,16 @@ export default function InterestReviewGamesSheet(onRemove) {
   [arr, c2] = _slicedToArray(react.useState(initialGames), 2);
   const tmp2 = _slicedToArray(react.useState(initialGames), 2);
   let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: intl.string(_modDef2689.e2w2u2), children: closure_7(View, obj2) };
-  const ActionSheet = onRemove(7708).ActionSheet;
+  const ActionSheet = onRemove(7709).ActionSheet;
   intl = onRemove(1113).intl;
   obj2 = { style: tmp.content, children: items1 };
   let obj3 = { style: tmp.header, children: items };
   let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2689.FMkmoG) };
-  const Heading = onRemove(5761).Heading;
+  const Heading = onRemove(5762).Heading;
   intl2 = onRemove(1113).intl;
   items = [closure_6(Heading, obj4), ];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(onRemove(1113).t.DbUmqv, obj6) };
-  const Text = onRemove(5761).Text;
+  const Text = onRemove(5762).Text;
   intl3 = onRemove(1113).intl;
   obj6 = { num: arr.length };
   items[1] = closure_6(Text, obj5);

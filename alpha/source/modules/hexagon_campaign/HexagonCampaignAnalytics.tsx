@@ -1,16 +1,16 @@
-// Module ID: 16575
-// Function ID: 16576
+// Module ID: 16594
+// Function ID: 16595
 // Name: HexagonCampaignAnalytics
-// Dependencies: [5, 19, 5269, 1071, 9740, 6112, 9751, 9757, 1258, 2]
+// Dependencies: [5, 19, 5269, 1071, 9741, 6113, 9752, 9758, 1258, 2]
 // Exports: trackHexagonCampaignContentClicked, trackHexagonCampaignContentViewed, trackHexagonCampaignPerkAction, useTrackHexagonCampaignContentViewed
 
-// Module 16575 (HexagonCampaignAnalytics)
+// Module 16594 (HexagonCampaignAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AdCreativeType from "AdCreativeType" /* 6112 */;
-import AnalyticsActions from "AnalyticsActions" /* 9740 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9751 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9757 */;
+import AdCreativeType from "AdCreativeType" /* 6113 */;
+import AnalyticsActions from "AnalyticsActions" /* 9741 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
@@ -38,7 +38,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -97,7 +97,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
               obj5.sourceQuestContent = sourceQuestContent;
               trackAdContentEvent(obj5);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           }
         } catch (tmp12) {

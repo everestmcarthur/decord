@@ -1,10 +1,10 @@
-// Module ID: 8444
-// Function ID: 8445
+// Module ID: 8445
+// Function ID: 8446
 // Name: getEmbedThemeColors
 // Dependencies: [19, 5244, 5251, 575, 5241, 2]
 // Exports: default, useEmbedThemeColors
 
-// Module 8444 (getEmbedThemeColors)
+// Module 8445 (getEmbedThemeColors)
 import nativeDefault from "native" /* 575 */;
 import shared from "shared" /* 5251 */;
 import react from "react" /* 19 */;

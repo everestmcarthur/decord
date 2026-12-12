@@ -1,27 +1,27 @@
-// Module ID: 11947
-// Function ID: 11948
+// Module ID: 11958
+// Function ID: 11959
 // Name: ChannelBrowser
-// Dependencies: [32, 19, 17, 9799, 7612, 5174, 5115, 6099, 1071, 5090, 21, 1381, 6723, 10960, 6849, 5244, 575, 5761, 7352, 11948, 504, 11950, 5275, 5076, 11946, 7420, 7626, 6858, 6865, 1113, 6979, 5957, 11952, 5857, 5305, 6947, 6875, 5752, 6754, 6855, 6868, 1188, 2]
+// Dependencies: [32, 19, 17, 9800, 7613, 5174, 5115, 6100, 1071, 5090, 21, 1381, 6724, 10970, 6850, 5244, 575, 5762, 7353, 11959, 504, 11961, 5275, 5076, 11957, 7421, 7627, 6859, 6866, 1113, 6980, 5958, 11963, 5858, 5305, 6948, 6876, 5753, 6755, 6856, 6869, 1188, 2]
 // Exports: default
 
-// Module 11947 (ChannelBrowser)
+// Module 11958 (ChannelBrowser)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import MarkupRulesUtils from "MarkupRulesUtils" /* 6849 */;
-import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10960 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import MarkupRulesUtils from "MarkupRulesUtils" /* 6850 */;
+import MarkupInlineChannelMentionRules from "MarkupInlineChannelMentionRules" /* 10970 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9799 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7612 */;
+import NewChannelsStore from "NewChannelsStore" /* 9800 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
 import GuildChannelStore from "GuildChannelStore" /* 5174 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import MarkupUtils from "MarkupUtils" /* 6723 */;
+import MarkupUtils from "MarkupUtils" /* 6724 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -106,7 +106,7 @@ let closure_20 = react.memo(function CategoryRow(channel) {
   const onChannelClick = channel.onChannelClick;
   const tmp = closure_17();
   const items = [UserGuildSettingsStore];
-  const tmp3 = onChannelClick(5857)(channel);
+  const tmp3 = onChannelClick(5858)(channel);
   const obj = channel(504);
   const stateFromStores = obj.useStateFromStores(items, () => UserGuildSettingsStore.isChannelOptedIn(channel.guild_id, channel.id));
   const obj2 = channel(5305);
@@ -121,7 +121,7 @@ let closure_20 = react.memo(function CategoryRow(channel) {
     children: closure_13(tmp11, { children: items1 })
   };
   str = "text";
-  const PressableOpacity = channel(6865).PressableOpacity;
+  const PressableOpacity = channel(6866).PressableOpacity;
   if ("null" !== channel.id) {
     str = checkboxA11yNative.accessibilityRole;
   }
@@ -131,16 +131,16 @@ let closure_20 = react.memo(function CategoryRow(channel) {
   }
   items1 = [, ];
   const obj4 = { style: tmp.categoryTitle, title: tmp3, lineClamp: 1 };
-  items1[0] = closure_12(channel(6947).TableRowGroupTitle, obj4);
+  items1[0] = closure_12(channel(6948).TableRowGroupTitle, obj4);
   let tmp10Result = null;
   tmp11 = closure_14;
   if ("null" !== channel.id) {
     const obj5 = { style: tmp.selectAllContainer, children: items2 };
-    const obj6 = { style: tmp.selectAllCheckbox, children: closure_12(channel(6875).FormCheckbox, obj7) };
+    const obj6 = { style: tmp.selectAllCheckbox, children: closure_12(channel(6876).FormCheckbox, obj7) };
     obj7 = { checked: stateFromStores };
     items2 = [closure_12(View, obj6), ];
     const obj8 = { variant: "body-xs/semibold", color: "interactive-text-default", children: intl.string(channel(1113).t.mSQwnW) };
-    const Text = tmp4(5761).Text;
+    const Text = tmp4(5762).Text;
     intl = tmp4(1113).intl;
     items2[1] = closure_12(Text, obj8);
     tmp10Result = tmp10(View, obj5);

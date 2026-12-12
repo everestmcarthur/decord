@@ -1,14 +1,14 @@
-// Module ID: 19443
-// Function ID: 19444
+// Module ID: 19465
+// Function ID: 19466
 // Name: ConjureNativeTurnTimer
-// Dependencies: [19, 21, 5244, 19444, 5761, 10870, 2]
+// Dependencies: [19, 21, 5244, 19466, 5762, 10871, 2]
 // Exports: default
 
-// Module 19443 (ConjureNativeTurnTimer)
+// Module 19465 (ConjureNativeTurnTimer)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import ConjureDuration from "ConjureDuration" /* 10870 */;
-import useConjureElapsedMs from "useConjureElapsedMs" /* 19444 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ConjureDuration from "ConjureDuration" /* 10871 */;
+import useConjureElapsedMs from "useConjureElapsedMs" /* 19466 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

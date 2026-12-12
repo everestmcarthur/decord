@@ -1,10 +1,10 @@
-// Module ID: 15133
-// Function ID: 15134
+// Module ID: 15144
+// Function ID: 15145
 // Name: shouldShowVoiceChannelChangeConfirmation
 // Dependencies: [5443, 1195, 502, 5115, 5445, 2]
 // Exports: shouldShowVoiceChannelChangeConfirmation
 
-// Module 15133 (shouldShowVoiceChannelChangeConfirmation)
+// Module 15144 (shouldShowVoiceChannelChangeConfirmation)
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

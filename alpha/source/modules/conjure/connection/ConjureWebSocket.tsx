@@ -1,9 +1,9 @@
-// Module ID: 10834
-// Function ID: 10835
+// Module ID: 10835
+// Function ID: 10836
 // Name: ConjureWebSocket
 // Dependencies: [2]
 
-// Module 10834 (ConjureWebSocket)
+// Module 10835 (ConjureWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/connection/ConjureWebSocket.tsx");
@@ -187,7 +187,7 @@ class ConjureWebSocket {
       if (self.socket.readyState === WebSocket.OPEN) {
         const socket = self.socket;
         const _JSON = JSON;
-        const obj = { type: "publish_options", nonce: combined };
+        const obj = { type: "publish_options", nonce: combined, app_name: true };
         socket.send(JSON.stringify(obj));
       }
     }
@@ -232,15 +232,23 @@ class ConjureWebSocket {
         }
         const merged1 = Object.assign(obj4);
         if (null != obj.removedAppChannelIds) {
-          let obj6;
+          let obj8;
+          let obj7;
           if (obj.removedAppChannelIds.length > 0) {
-            obj6 = { removed_app_channel_ids: obj.removedAppChannelIds };
+            obj8 = { removed_app_channel_ids: obj.removedAppChannelIds };
             const obj5 = { removed_app_channel_ids: obj.removedAppChannelIds };
           }
-          const merged2 = Object.assign(obj6);
+          const merged2 = Object.assign(obj8);
+          if (null != obj.externalAppName) {
+            obj7 = { external_app: obj.externalAppName };
+            const obj6 = { external_app: obj.externalAppName };
+          } else {
+            obj7 = {};
+          }
+          const merged3 = Object.assign(obj7);
           send(stringify(obj2));
         }
-        obj6 = {};
+        obj8 = {};
       }
     }
     const error = new Error("WebSocket not open");

@@ -1,19 +1,19 @@
-// Module ID: 11466
-// Function ID: 11467
+// Module ID: 11476
+// Function ID: 11477
 // Name: AppliedForumTag
-// Dependencies: [19, 17, 6117, 1392, 21, 5244, 575, 504, 11467, 1113, 7632, 1416, 5761, 2]
+// Dependencies: [19, 17, 6118, 1392, 21, 5244, 575, 504, 11477, 1113, 7633, 1416, 5762, 2]
 // Exports: AppliedForumTagPill
 
-// Module 11466 (AppliedForumTag)
+// Module 11476 (AppliedForumTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import EmojiDefault from "Emoji" /* 7632 */;
-import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11467 */;
+import EmojiDefault from "Emoji" /* 7633 */;
+import ForumTagContextMenuDefault from "ForumTagContextMenu" /* 11477 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6117 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp5;
-const Text_Text = tmp5(5761);
+const Text_Text = tmp5(5762);
 class AppliedForumTag {
   constructor(hasUnreads) {
     let c2;

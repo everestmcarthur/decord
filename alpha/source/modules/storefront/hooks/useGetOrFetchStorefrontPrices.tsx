@@ -1,11 +1,11 @@
-// Module ID: 8804
-// Function ID: 8805
+// Module ID: 8805
+// Function ID: 8806
 // Name: useGetOrFetchStorefrontPrices
-// Dependencies: [19, 8737, 2]
+// Dependencies: [19, 8738, 2]
 // Exports: useGetOrFetchStorefrontPricesForApplicationId, useGetOrFetchStorefrontPricesForSkuIds
 
-// Module 8804 (useGetOrFetchStorefrontPrices)
-import StorefrontActionCreators from "StorefrontActionCreators" /* 8737 */;
+// Module 8805 (useGetOrFetchStorefrontPrices)
+import StorefrontActionCreators from "StorefrontActionCreators" /* 8738 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

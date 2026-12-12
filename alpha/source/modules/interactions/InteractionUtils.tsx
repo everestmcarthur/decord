@@ -1,20 +1,20 @@
-// Module ID: 8685
-// Function ID: 8686
+// Module ID: 8686
+// Function ID: 8687
 // Name: InteractionUtils
-// Dependencies: [5, 502, 8434, 1071, 11, 8277, 8686, 6176, 1287, 2123, 6062, 8687, 572, 6177, 2, 6174]
+// Dependencies: [5, 502, 8435, 1071, 11, 8278, 8687, 6177, 1287, 2123, 6063, 8688, 572, 6178, 2, 6175]
 // Exports: canRetryInteractionData, executeMessageComponentInteraction, getInteractionInitialResponseDeadlineTimestamp, getInteractionStatusViewState, getInteractionTimeoutTimestamp
 
-// Module 8685 (InteractionUtils)
+// Module 8686 (InteractionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2123 */;
-import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6174 */;
-import InteractionTypes from "InteractionTypes" /* 6176 */;
-import InteractionActionCreators from "InteractionActionCreators" /* 8686 */;
-import _slicedToArray from "_slicedToArray" /* 8687 */;
+import interactionCallbackErrorReason from "interactionCallbackErrorReason" /* 6175 */;
+import InteractionTypes from "InteractionTypes" /* 6177 */;
+import InteractionActionCreators from "InteractionActionCreators" /* 8687 */;
+import _slicedToArray from "_slicedToArray" /* 8688 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import InteractionStore from "InteractionStore" /* 8434 */;
+import InteractionStore from "InteractionStore" /* 8435 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ let obj = function _executeMessageComponentInteraction() {
       } else if (2 === tmp4) {
         custom_id = 0;
         application_id = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           application_id = 3;
@@ -205,7 +205,7 @@ function handleInteractionResponse(nonce, ok, applicationId, channelId, guildId)
                   dispatch2(obj2);
                 }
                 let message;
-                const setFailed2 = tmp26(8686).setFailed;
+                const setFailed2 = tmp26(8687).setFailed;
                 InteractionActionCreators;
                 if (firstSkemaError != null) {
                   message = firstSkemaError.message;

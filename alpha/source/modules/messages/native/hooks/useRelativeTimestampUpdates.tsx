@@ -1,15 +1,15 @@
-// Module ID: 11931
-// Function ID: 11932
+// Module ID: 11942
+// Function ID: 11943
 // Name: useRelativeTimestampUpdates
-// Dependencies: [19, 8415, 5795, 7344, 6749, 10962, 1088, 2]
+// Dependencies: [19, 8416, 5796, 7345, 6750, 10972, 1088, 2]
 // Exports: default
 
-// Module 11931 (useRelativeTimestampUpdates)
+// Module 11942 (useRelativeTimestampUpdates)
 import DurationsDefault from "Durations" /* 1088 */;
-import MarkupTypes from "MarkupTypes" /* 5795 */;
-import TimestampUtils from "TimestampUtils" /* 6749 */;
+import MarkupTypes from "MarkupTypes" /* 5796 */;
+import TimestampUtils from "TimestampUtils" /* 6750 */;
 import react_mod from "react" /* 19 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8415 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8416 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -87,7 +87,7 @@ export default function useRelativeTimestampUpdates(isActive) {
   dependencyMap = react.useRef({ first: -1, last: -1 });
   react = react.useRef(null);
   const ref3 = react.useRef(undefined);
-  const tmp = chatManager(7344)(onRefresh);
+  const tmp = chatManager(7345)(onRefresh);
   let closure_5 = tmp;
   function update() {
     let first;
@@ -144,7 +144,7 @@ export default function useRelativeTimestampUpdates(isActive) {
                     set = new Set();
                     tmp14.shownIn = set;
                   }
-                  let tmp53Result = tmp53(10962);
+                  let tmp53Result = tmp53(10972);
                   tmp14.dueAt = timestamp + tmp53Result.getTimestampUpdateInterval(tmp8.parsed, timestamp);
                   let result = obj.set(tmp8, tmp14);
                 }

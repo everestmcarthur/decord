@@ -1,15 +1,15 @@
-// Module ID: 19286
-// Function ID: 19287
+// Module ID: 19312
+// Function ID: 19313
 // Name: ConjureIdeasIntroTip
-// Dependencies: [19, 21, 19268, 19287, 11165, 1113, 4381, 5775, 2]
+// Dependencies: [19, 21, 19294, 19313, 11175, 1113, 4381, 5776, 2]
 
-// Module 19286 (ConjureIdeasIntroTip)
+// Module 19312 (ConjureIdeasIntroTip)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import LightbulbIcon from "LightbulbIcon" /* 11165 */;
-import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 19268 */;
-import ConjureTipCallout from "ConjureTipCallout" /* 19287 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import LightbulbIcon from "LightbulbIcon" /* 11175 */;
+import conjureIdeasIntroTip from "conjureIdeasIntroTip" /* 19294 */;
+import ConjureTipCallout from "ConjureTipCallout" /* 19313 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

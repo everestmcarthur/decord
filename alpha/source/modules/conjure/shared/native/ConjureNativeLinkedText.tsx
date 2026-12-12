@@ -1,19 +1,19 @@
-// Module ID: 19120
-// Function ID: 19121
+// Module ID: 19141
+// Function ID: 19142
 // Name: ConjureNativeLinkedText
-// Dependencies: [19, 21, 19121, 19130, 19131, 5761, 2]
+// Dependencies: [19, 21, 19142, 19156, 19157, 5762, 2]
 // Exports: conjureLinkedNodes, default
 
-// Module 19120 (ConjureNativeLinkedText)
+// Module 19141 (ConjureNativeLinkedText)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import conjureMarkup from "conjureMarkup" /* 19121 */;
-import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 19130 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import conjureMarkup from "conjureMarkup" /* 19142 */;
+import conjureLinkifyBareDomains from "conjureLinkifyBareDomains" /* 19156 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const conjureShortLinks = tmp(19131);
+const conjureShortLinks = tmp(19157);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/conjure/shared/native/ConjureNativeLinkedText.tsx");
 

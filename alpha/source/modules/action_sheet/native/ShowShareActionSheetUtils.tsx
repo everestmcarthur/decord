@@ -1,17 +1,17 @@
-// Module ID: 9015
-// Function ID: 9016
+// Module ID: 9016
+// Function ID: 9017
 // Name: ShowShareActionSheetUtils
-// Dependencies: [1071, 9016, 1258, 9017, 1382, 1381, 6677, 2]
+// Dependencies: [1071, 9017, 1258, 9018, 1382, 1381, 6678, 2]
 // Exports: getMediaShareParams, resolveShareFileExtension, trackAppClickInNativeShareSheet
 
-// Module 9015 (ShowShareActionSheetUtils)
+// Module 9016 (ShowShareActionSheetUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
-import FileExtensionUtils from "FileExtensionUtils" /* 6677 */;
-import SharePreparingModalConstants from "SharePreparingModalConstants" /* 9016 */;
-import MobileMediaViewerShareExperiment from "MobileMediaViewerShareExperiment" /* 9017 */;
+import FileExtensionUtils from "FileExtensionUtils" /* 6678 */;
+import SharePreparingModalConstants from "SharePreparingModalConstants" /* 9017 */;
+import MobileMediaViewerShareExperiment from "MobileMediaViewerShareExperiment" /* 9018 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

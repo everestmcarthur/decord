@@ -1,12 +1,12 @@
-// Module ID: 8872
-// Function ID: 8873
+// Module ID: 8873
+// Function ID: 8874
 // Name: CollectiblesWishlistUtils
-// Dependencies: [2118, 1113, 8362, 2]
+// Dependencies: [2118, 1113, 8363, 2]
 // Exports: getProductNameAndTypeFromSku, isWishlistableCollectiblesProduct
 
-// Module 8872 (CollectiblesWishlistUtils)
+// Module 8873 (CollectiblesWishlistUtils)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8362 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8363 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/wishlists/CollectiblesWishlistUtils.tsx");

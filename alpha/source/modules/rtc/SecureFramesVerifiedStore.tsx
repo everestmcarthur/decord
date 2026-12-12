@@ -1,22 +1,22 @@
-// Module ID: 9330
-// Function ID: 9331
+// Module ID: 9331
+// Function ID: 9332
 // Name: SecureFramesVerifiedStore
-// Dependencies: [502, 5449, 5817, 9331, 9332, 1071, 9348, 5822, 5472, 504, 572, 2]
+// Dependencies: [502, 5449, 5818, 9332, 9333, 1071, 9349, 5823, 5472, 504, 572, 2]
 
-// Module 9330 (SecureFramesVerifiedStore)
+// Module 9331 (SecureFramesVerifiedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9348 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5817 */;
-import TransientKeyStore from "TransientKeyStore" /* 9331 */;
-import VerifiedKeyStore from "VerifiedKeyStore" /* 9332 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
+import TransientKeyStore from "TransientKeyStore" /* 9332 */;
+import VerifiedKeyStore from "VerifiedKeyStore" /* 9333 */;
 import size from "module_2" /* 2 */;
 
-const f97426 = (acc, item) => {
+const f97519 = (acc, item) => {
   const obj = closure_0(dependencyMap[7]);
   const tmp = true === map.get(obj.decodeStreamKey(item).ownerId);
   const value = map1.get(item);
@@ -68,7 +68,7 @@ function handleUserUpdate(userId) {
       const result = map.set(userId, isKeyVerifiedResult);
     }
     const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-    const reduced = allActiveStreamKeys.reduce(f97426, false);
+    const reduced = allActiveStreamKeys.reduce(f97519, false);
     const tmp16 = computeCallVerification();
     if (!flag) {
       flag = reduced;
@@ -153,7 +153,7 @@ let obj = {
       return tmp;
     }, false);
     const allActiveStreamKeys = StreamRTCConnectionStore.getAllActiveStreamKeys();
-    const reduced1 = allActiveStreamKeys.reduce(f97426, false);
+    const reduced1 = allActiveStreamKeys.reduce(f97519, false);
     const tmp3 = computeCallVerification();
     if (!reduced) {
       reduced = reduced1;

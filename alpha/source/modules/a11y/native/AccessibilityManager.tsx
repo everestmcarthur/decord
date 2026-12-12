@@ -1,18 +1,18 @@
-// Module ID: 16353
-// Function ID: 16354
+// Module ID: 16371
+// Function ID: 16372
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5245, 1071, 1196, 16354, 572, 1258, 16357, 11680, 16355, 5303, 5251, 2]
+// Dependencies: [5, 17, 5245, 1071, 1196, 16372, 572, 1258, 16375, 11688, 16373, 5303, 5251, 2]
 
-// Module 16353 (AccessibilityManager)
+// Module 16371 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5303 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11680 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16354 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16355 */;
-import react_native from "react-native" /* 16357 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11688 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16372 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16373 */;
+import react_native from "react-native" /* 16375 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
@@ -72,7 +72,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -105,7 +105,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp11) {
           c3 = 3;

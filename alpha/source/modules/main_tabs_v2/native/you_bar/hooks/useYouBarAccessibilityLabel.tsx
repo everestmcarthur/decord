@@ -1,22 +1,22 @@
-// Module ID: 18730
-// Function ID: 18731
+// Module ID: 18749
+// Function ID: 18750
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5821, 5093, 5176, 5622, 5186, 7801, 5445, 1071, 5299, 5068, 10634, 8720, 504, 10632, 10633, 10640, 1113, 5623, 10643, 2]
+// Dependencies: [5822, 5093, 5176, 5623, 5186, 7802, 5445, 1071, 5299, 5068, 10635, 8721, 504, 10633, 10634, 10641, 1113, 5624, 10644, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 18730 (useYouBarAccessibilityLabel)
+// Module 18749 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
 import UserUtils from "UserUtils" /* 5299 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10632 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10633 */;
-import isGameActivityDefault from "isGameActivity" /* 10640 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10643 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5821 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10634 */;
+import isGameActivityDefault from "isGameActivity" /* 10641 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10644 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
-import PresenceStore from "PresenceStore" /* 5622 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7801 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 
@@ -45,15 +45,15 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
     text = setting.text;
   }
   let tmp7 = null;
-  const useGameMentionsAsPlainText = tmp3(10634).useGameMentionsAsPlainText;
-  tmp3(10634);
+  const useGameMentionsAsPlainText = tmp3(10635).useGameMentionsAsPlainText;
+  tmp3(10635);
   if ("" !== text) {
     tmp7 = text;
   }
   dependencyMap = useGameMentionsAsPlainText(tmp7);
   let primaryGuild;
-  const getUserPrimaryGuild = tmp3(8720).getUserPrimaryGuild;
-  tmp3(8720);
+  const getUserPrimaryGuild = tmp3(8721).getUserPrimaryGuild;
+  tmp3(8721);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }

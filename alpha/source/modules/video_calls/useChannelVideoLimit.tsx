@@ -1,10 +1,10 @@
-// Module ID: 9307
-// Function ID: 9308
+// Module ID: 9308
+// Function ID: 9309
 // Name: useChannelVideoLimit
 // Dependencies: [5115, 5450, 1071, 504, 2]
 // Exports: default, getChannelVideoLimit
 
-// Module 9307 (useChannelVideoLimit)
+// Module 9308 (useChannelVideoLimit)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;

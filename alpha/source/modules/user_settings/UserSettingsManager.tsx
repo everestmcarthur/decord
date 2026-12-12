@@ -1,11 +1,11 @@
-// Module ID: 20528
-// Function ID: 20529
+// Module ID: 20550
+// Function ID: 20551
 // Name: UserSettingsManager
-// Dependencies: [7619, 5068, 2]
+// Dependencies: [7620, 5068, 2]
 
-// Module 20528 (UserSettingsManager)
+// Module 20550 (UserSettingsManager)
 import UserSettings from "UserSettings" /* 5068 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 let c2 = false;

@@ -1,15 +1,15 @@
-// Module ID: 18105
-// Function ID: 18106
+// Module ID: 18124
+// Function ID: 18125
 // Name: SettingsSecureFramesVerificationsScreen
-// Dependencies: [19, 17, 1389, 21, 5244, 9348, 6856, 1113, 6865, 6940, 5761, 7363, 1506, 504, 5299, 9088, 18101, 7626, 2]
+// Dependencies: [19, 17, 1389, 21, 5244, 9349, 6857, 1113, 6866, 6941, 5762, 7364, 1506, 504, 5299, 9089, 18120, 7627, 2]
 // Exports: default
 
-// Module 18105 (SettingsSecureFramesVerificationsScreen)
+// Module 18124 (SettingsSecureFramesVerificationsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9348 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -34,9 +34,9 @@ function VerificationListItem(userId) {
     const obj = SecureFramesUtils;
     return obj.getSecureFramesUserVerifiedTimestamp(verification.timestamp);
   }, items1);
-  const TableRow = userId(6856).TableRow;
+  const TableRow = userId(6857).TableRow;
   const intl = userId(1113).intl;
-  const PressableHighlight = userId(6865).PressableHighlight;
+  const PressableHighlight = userId(6866).PressableHighlight;
   return <TableRow label={intl.formatToPlainString(userId(1113).t.N4qBBO, { index })} subLabel={memo} start={start} end={end} trailing={null} />;
 }
 function SectionListItem(title) {
@@ -74,12 +74,12 @@ function ClearVerificationsListFooter(userId) {
     const obj = SecureFramesUtils;
     const result = obj.deleteUserPersistentVerifications(userId);
   }, items);
-  const TableRow = userId(6856).TableRow;
+  const TableRow = userId(6857).TableRow;
   ({ variant: "body-md/semibold", color: "text-feedback-critical", children: intl.string(userId(1113).t["2xL5lu"]) });
-  const Text = userId(5761).Text;
+  const Text = userId(5762).Text;
   intl = userId(1113).intl;
   ({ variant: "body-xs/medium", color: "text-subtle", children: intl2.string(userId(1113).t.kgAfXN) });
-  const Text2 = userId(5761).Text;
+  const Text2 = userId(5762).Text;
   intl2 = userId(1113).intl;
   return <TableRow label={null} subLabel={null} onPress={callback} start end />;
 }
@@ -94,7 +94,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
   let secureFramesUserVerifiedKeys;
   let userId;
   const tmp = closure_7();
-  let obj = userId(7363);
+  let obj = userId(7364);
   userId = obj.useSettingNavigationRoute().params.userId;
   let obj2 = userId(1506);
   navigation = obj2.useNavigation();
@@ -117,7 +117,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
     intl = intl3.intl;
     setOptions(obj);
   });
-  const obj5 = userId(18101);
+  const obj5 = userId(18120);
   secureFramesUserVerifiedKeys = obj5.useSecureFramesUserVerifiedKeys(userId);
   const items1 = [userId, secureFramesUserVerifiedKeys];
   const items2 = [navigation, secureFramesUserVerifiedKeys];
@@ -141,6 +141,6 @@ export default function SettingsSecureFramesVerificationsScreen() {
       navigation.pop();
     }
   }, items2);
-  const FlashList = userId(7626).FlashList;
+  const FlashList = userId(7627).FlashList;
   return <View style={tmp.list}>{null}</View>;
 };

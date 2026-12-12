@@ -1,13 +1,13 @@
-// Module ID: 13986
-// Function ID: 13987
+// Module ID: 13997
+// Function ID: 13998
 // Name: useGiftingPostPurchaseBadge
-// Dependencies: [19, 8905, 13956, 504, 8790, 13958, 8910, 1113, 2983, 2977, 10504, 2]
+// Dependencies: [19, 8906, 13967, 504, 8791, 13969, 8911, 1113, 2983, 2977, 10505, 2]
 // Exports: useGiftingPostPurchaseBadge
 
-// Module 13986 (useGiftingPostPurchaseBadge)
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8905 */;
+// Module 13997 (useGiftingPostPurchaseBadge)
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8906 */;
 import react_mod from "react" /* 19 */;
-import GiftingBadgeConstants from "GiftingBadgeConstants" /* 13956 */;
+import GiftingBadgeConstants from "GiftingBadgeConstants" /* 13967 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -98,7 +98,7 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
       return true === has_updates && badgeById.current_tier === tmp;
     }
   }, items3);
-  const tmpResult3 = tmp(13958);
+  const tmpResult3 = tmp(13969);
   const tmp16 = stateFromStores1 && tmpResult3.useIsBadgeUnreadStateEnabled({ location: "GiftingPostPurchaseModal", hasUnread: stateFromStores1 });
   let closure_1 = tmp16;
   const items4 = [tmp16];
@@ -244,8 +244,8 @@ export function useGiftingPostPurchaseBadge(badgeProgress) {
         formatToPlainString2Result = formatToPlainString2(prop, obj6);
       }
     }
-    const getGiftingBadgeProgressPercent = tmp(10504).getGiftingBadgeProgressPercent;
-    tmp(10504);
+    const getGiftingBadgeProgressPercent = tmp(10505).getGiftingBadgeProgressPercent;
+    tmp(10505);
     obj7 = { percent: getGiftingBadgeProgressPercent(sum, tmp9, tmp10), iconUrl: simple_icon_url1 };
     if (tmp9 == null) {
       tmp9 = tmp10;

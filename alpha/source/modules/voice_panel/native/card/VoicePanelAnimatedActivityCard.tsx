@@ -1,9 +1,9 @@
-// Module ID: 20139
-// Function ID: 20140
+// Module ID: 20161
+// Function ID: 20162
 // Name: VoicePanelAnimatedActivityCard
-// Dependencies: [32, 19, 5092, 9944, 5093, 11676, 11674, 1071, 2150, 12268, 21, 5244, 575, 11675, 19053, 504, 20140, 9962, 7672, 13037, 7666, 7693, 11142, 15991, 1659, 1712, 9934, 7023, 2151, 1500, 9929, 20141, 14326, 20142, 20143, 20147, 5304, 2]
+// Dependencies: [32, 19, 5092, 9945, 5093, 11684, 11682, 1071, 2150, 12279, 21, 5244, 575, 11683, 19072, 504, 20162, 9963, 7673, 13047, 7667, 7694, 11152, 16009, 1659, 1712, 9935, 7024, 2151, 1500, 9930, 20163, 14337, 20164, 20165, 20169, 5304, 2]
 
-// Module 20139 (VoicePanelAnimatedActivityCard)
+// Module 20161 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useWindowDimensions from "useWindowDimensions" /* 1500 */;
@@ -11,16 +11,16 @@ import _mod1712 from "module_1712" /* 1712 */;
 import Constants2 from "Constants" /* 2150 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
 import native from "native" /* 5304 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import fetchShelf from "fetchShelf" /* 9962 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11674 */;
-import Constants3 from "Constants" /* 12268 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import fetchShelf from "fetchShelf" /* 9963 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
+import Constants3 from "Constants" /* 12279 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9944 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9945 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11676 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

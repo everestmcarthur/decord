@@ -1,14 +1,14 @@
-// Module ID: 17527
-// Function ID: 17528
+// Module ID: 17546
+// Function ID: 17547
 // Name: CustomTypingIndicatorAnimationPickerSheet
-// Dependencies: [32, 19, 17, 21, 5244, 575, 6858, 5761, 1402, 1113, 4383, 7708, 12990, 5760, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 6859, 5762, 1402, 1113, 4383, 7709, 13000, 5761, 2]
 // Exports: default
 
-// Module 17527 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 17546 (CustomTypingIndicatorAnimationPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5760 */;
-import Card_Card from "Card/Card" /* 6858 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Card_Card from "Card/Card" /* 6859 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -23,7 +23,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp3;
-const Text_Text = tmp3(5761);
+const Text_Text = tmp3(5762);
 function MotionOptionButton(isSelected) {
   let label;
   let onPress;
@@ -90,12 +90,12 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   intl4 = onChange(1113).intl;
   items[3] = obj4;
   const obj5 = { contentStyles: tmp.content, dismissAccessibilityLabel: intl5.string(animation(4383)["q+qHax"]), children: items1 };
-  const ActionSheet = onChange(7708).ActionSheet;
+  const ActionSheet = onChange(7709).ActionSheet;
   intl5 = onChange(1113).intl;
   const obj6 = { style: tmp.previewRow, children: closure_6(tmp4, obj7) };
   obj7 = { config: obj8, size: 54 };
   obj8 = { emojis, animation, typingSuggestion: onChange(1402).TypingSuggestion.UNSPECIFIED };
-  tmp4 = animation(12990);
+  tmp4 = animation(13000);
   items1 = [closure_6(View, obj6), ];
   const obj9 = {
     spacing: 8,
@@ -120,7 +120,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
       return metroRequire(Stack, obj, index);
     })
   };
-  let Stack = onChange(5760).Stack;
+  let Stack = onChange(5761).Stack;
   items2 = [items.slice(0, 2), items.slice(2, 4)];
   items1[1] = closure_6(Stack, obj9);
   return closure_7(ActionSheet, obj5);

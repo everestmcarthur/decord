@@ -1,10 +1,10 @@
-// Module ID: 9693
-// Function ID: 9694
+// Module ID: 9694
+// Function ID: 9695
 // Name: MobileBottomSheetDismissibleContent
 // Dependencies: [5083, 5076, 2]
 // Exports: getMobileBottomSheetDismissibleContent
 
-// Module 9693 (MobileBottomSheetDismissibleContent)
+// Module 9694 (MobileBottomSheetDismissibleContent)
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5083 */;
 import size from "module_2" /* 2 */;

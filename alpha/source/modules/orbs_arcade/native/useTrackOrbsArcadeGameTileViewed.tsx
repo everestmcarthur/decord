@@ -1,14 +1,14 @@
-// Module ID: 17174
-// Function ID: 17175
+// Module ID: 17193
+// Function ID: 17194
 // Name: useTrackOrbsArcadeGameTileViewed
-// Dependencies: [2124, 1071, 14599, 504, 14023, 17175, 2]
+// Dependencies: [2124, 1071, 14610, 504, 14034, 17194, 2]
 // Exports: default
 
-// Module 17174 (useTrackOrbsArcadeGameTileViewed)
+// Module 17193 (useTrackOrbsArcadeGameTileViewed)
 import Constants from "Constants" /* 1071 */;
-import reactDefault from "react" /* 14023 */;
-import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14599 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17175 */;
+import reactDefault from "react" /* 14034 */;
+import ContentImpressionTrackerConstants from "ContentImpressionTrackerConstants" /* 14610 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17194 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import size from "module_2" /* 2 */;
 

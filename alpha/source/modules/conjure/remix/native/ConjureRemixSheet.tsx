@@ -1,20 +1,20 @@
-// Module ID: 10822
-// Function ID: 10823
+// Module ID: 10823
+// Function ID: 10824
 // Name: ConjureRemixSheet
-// Dependencies: [5, 32, 19, 17, 5115, 21, 5244, 575, 10823, 10827, 10828, 1659, 8876, 10824, 1113, 4381, 10830, 10839, 5787, 5670, 10840, 6868, 6830, 10841, 10842, 10873, 5951, 10874, 7708, 7651, 7624, 5761, 5775, 10875, 6969, 5424, 6947, 6856, 6707, 6945, 6948, 5970, 10878, 2]
+// Dependencies: [5, 32, 19, 17, 5115, 21, 5244, 575, 10824, 10828, 10829, 1659, 8877, 10825, 1113, 4381, 10831, 10840, 5788, 5671, 10841, 6869, 6831, 10842, 10843, 10883, 5952, 10884, 7709, 7652, 7625, 5762, 5776, 10885, 6970, 5424, 6948, 6857, 6708, 6946, 6949, 5971, 10888, 2]
 // Exports: default
 
-// Module 10822 (ConjureRemixSheet)
+// Module 10823 (ConjureRemixSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
-import timing_timing from "timing/timing" /* 5787 */;
-import AppsIcon from "AppsIcon" /* 6830 */;
-import TableRowIcon4 from "TableRowIcon" /* 6868 */;
-import ConjureRemix from "ConjureRemix" /* 10824 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10827 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10840 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
+import timing_timing from "timing/timing" /* 5788 */;
+import AppsIcon from "AppsIcon" /* 6831 */;
+import TableRowIcon4 from "TableRowIcon" /* 6869 */;
+import ConjureRemix from "ConjureRemix" /* 10825 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10828 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10841 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -279,7 +279,7 @@ export default function ConjureRemixSheet(project) {
     let closure_1;
     let closure_2;
     let guild;
-    let obj8;
+    let obj9;
     if (c4 === 2) {
       c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -290,7 +290,7 @@ export default function ConjureRemixSheet(project) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -318,30 +318,30 @@ export default function ConjureRemixSheet(project) {
             projectId = undefined;
             guildId = undefined;
             appChannelId = undefined;
-            const tmp140 = closure_18;
-            if (tmp140) {
-              let obj13;
+            const tmp156 = closure_18;
+            if (tmp156) {
+              let obj15;
               guild(true);
               _undefined2(null);
               _var = null;
               let hasProfileWidgetResult = c17 && null == id;
               if (hasProfileWidgetResult) {
-                const obj15 = _var(tmp[23]);
-                hasProfileWidgetResult = obj15.hasProfileWidget(project);
+                const obj17 = _var(tmp[23]);
+                hasProfileWidgetResult = obj17.hasProfileWidget(project);
               }
               c1 = hasProfileWidgetResult;
               const _confirm = memo.confirm;
-              const tmp104 = id;
+              const tmp124 = id;
               if (c17) {
-                const obj9 = { name: str2, copy: true };
-                obj13 = obj9;
+                const obj10 = { name: str2, copy: true };
+                obj15 = obj10;
               } else {
-                obj13 = { name: str2 };
+                obj15 = { name: str2 };
               }
               c3 = 1;
               c4 = 1;
-              const obj14 = {
-                value: _confirm(tmp104, obj13, (arg0, arg1) => {
+              const obj16 = {
+                value: _confirm(tmp124, obj15, (arg0, arg1) => {
                             const tmp = closure_2_17 && null != arg1;
                             if (!tmp) {
                               c0 = arg0;
@@ -352,7 +352,7 @@ export default function ConjureRemixSheet(project) {
                           }),
                 done: false
               };
-              return obj14;
+              return obj16;
             }
           }
         } else {
@@ -362,8 +362,8 @@ export default function ConjureRemixSheet(project) {
               throw value;
             } else if (arg0 === 2) {
               c4 = 3;
-              const obj16 = { value, done: true };
-              return obj16;
+              const obj18 = { value, done: true };
+              return obj18;
             } else {
               tmp = value;
               if (null != tmp) {
@@ -378,22 +378,27 @@ export default function ConjureRemixSheet(project) {
                 }
                 if (null != _var) {
                   if (tmp.ok) {
-                    const tmp87 = c1;
-                    if (tmp87) {
-                      const obj12 = _var(tmp[25]);
-                      const result2 = obj12.showConjureCopyWidgetSetupSheet(tmp.projectId);
+                    if (c1) {
+                      const obj14 = _var(tmp[25]);
+                      const result2 = obj14.showConjureCopyWidgetSetupSheet(tmp.projectId);
+                    } else {
+                      const tmp101 = closure_130_17 && null == tmp.guildId;
+                      if (tmp101) {
+                        const obj13 = _var(tmp[24]);
+                        obj13.openConjureCopy(tmp.projectId, null);
+                      }
                     }
                   } else {
-                    const obj10 = _var(tmp[26]);
-                    obj10.presentError(tmp.message);
+                    const obj11 = _var(tmp[26]);
+                    obj11.presentError(tmp.message);
                     if (!tmp.kept) {
-                      const obj11 = _var(tmp[27]);
-                      const conjureProjectLeave = obj11.requestConjureProjectLeave(_var, { type: "remix_not_created" });
+                      const obj12 = _var(tmp[27]);
+                      const conjureProjectLeave = obj12.requestConjureProjectLeave(_var, { type: "remix_not_created" });
                     }
                   }
                   c4 = 3;
-                  const obj17 = { value: tmp86, done: true };
-                  return obj17;
+                  const obj19 = { value: tmp98, done: true };
+                  return obj19;
                 } else if (tmp.ok) {
                   projectId = tmp.projectId;
                   guildId = tmp.guildId;
@@ -402,7 +407,7 @@ export default function ConjureRemixSheet(project) {
                     if (null != guildId) {
                       guild = guild.getGuild(guildId);
                       let name;
-                      const tmp57 = closure_130_9;
+                      const tmp69 = closure_130_9;
                       if (guild != null) {
                         name = guild.name;
                       }
@@ -410,12 +415,12 @@ export default function ConjureRemixSheet(project) {
                       if (name == null) {
                         _var = "";
                       }
-                      tmp57(_var);
+                      tmp69(_var);
                       c3 = 2;
                       c4 = 1;
-                      const obj18 = { value: obj8.publishConjureCopy(projectId, guildId, closure_130_0.id), done: false };
-                      obj8 = _var(tmp[24]);
-                      return obj18;
+                      const obj20 = { value: obj9.publishConjureCopy(projectId, guildId, closure_130_0.id), done: false };
+                      obj9 = _var(tmp[24]);
+                      return obj20;
                     }
                   }
                 } else {
@@ -423,8 +428,8 @@ export default function ConjureRemixSheet(project) {
                   closure_130_8(tmp.kept);
                   closure_130_7(false);
                   c4 = 3;
-                  const obj19 = { value: undefined, done: true };
-                  return obj19;
+                  const obj21 = { value: undefined, done: true };
+                  return obj21;
                 }
               }
             }
@@ -433,15 +438,15 @@ export default function ConjureRemixSheet(project) {
             throw value;
           } else if (arg0 === 2) {
             c4 = 3;
-            const obj20 = { value, done: true };
-            return obj20;
+            const obj22 = { value, done: true };
+            return obj22;
           } else {
             appChannelId = value;
             if (null != appChannelId) {
-              const obj21 = onRemixed(tmp[19]);
-              const hideActionSheetResult = obj21.hideActionSheet(closure_1_10);
-              const obj22 = _var(tmp[24]);
-              obj22.openConjureCopy(projectId, guildId, appChannelId.appChannelId, _var(tmp[25]).openOwnProfileWidgets);
+              const obj23 = onRemixed(tmp[19]);
+              const hideActionSheetResult = obj23.hideActionSheet(closure_1_10);
+              const obj24 = _var(tmp[24]);
+              obj24.openConjureCopy(projectId, guildId, appChannelId.appChannelId);
               c4 = 3;
               let obj = { value: undefined, done: true };
               return obj;
@@ -452,15 +457,21 @@ export default function ConjureRemixSheet(project) {
           closure_130_1(projectId, guildId);
           const tmp48 = c1;
           if (tmp48) {
-            const obj7 = _var(tmp[25]);
-            const result3 = obj7.showConjureCopyWidgetSetupSheet(projectId);
+            const obj8 = _var(tmp[25]);
+            const result3 = obj8.showConjureCopyWidgetSetupSheet(projectId);
+          } else {
+            const tmp50 = closure_130_17 && null == guildId;
+            if (tmp50) {
+              const obj7 = _var(tmp[24]);
+              obj7.openConjureCopy(projectId, null);
+            }
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
-      } catch (tmp108) {
+        return { value: "JSON", done: "JSON" };
+      } catch (tmp128) {
         c4 = 3;
-        throw tmp108;
+        throw tmp128;
       }
     }
   }), items6);
@@ -566,7 +577,7 @@ export default function ConjureRemixSheet(project) {
       return closure_8(ActionSheet, obj4);
     }
     obj23 = { style: tmp26Result.list, children: items10 };
-    const obj24 = { label: intl11.string(tmp(tmp2[15])["7gI+sw"]), value: str2, onChange: tmp7, maxLength: project(tmp2[35]).MAX_PROJECT_NAME_LENGTH, disabled: tmp9 };
+    let obj24 = { label: intl11.string(tmp(tmp2[15])["7gI+sw"]), value: str2, onChange: tmp7, maxLength: tmp19(tmp2[35]).MAX_PROJECT_NAME_LENGTH, disabled: tmp9 };
     const TextInput = tmp19(tmp2[34]).TextInput;
     intl11 = tmp19(tmp2[14]).intl;
     items10 = [closure_8(TextInput, obj24), , ];

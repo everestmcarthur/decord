@@ -1,19 +1,19 @@
-// Module ID: 18333
-// Function ID: 18334
+// Module ID: 18352
+// Function ID: 18353
 // Name: MessagesLegendList
-// Dependencies: [19, 21, 18334, 18306, 18373, 18374, 18317, 18316, 18320, 18335, 18372, 18375, 13928, 2]
+// Dependencies: [19, 21, 18353, 18325, 18392, 18393, 18336, 18335, 18339, 18354, 18391, 18394, 13939, 2]
 
-// Module 18333 (MessagesLegendList)
+// Module 18352 (MessagesLegendList)
 import Fragment from "Fragment" /* 21 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18306 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18316 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18317 */;
-import useMessagesData from "useMessagesData" /* 18320 */;
-import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18335 */;
-import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18372 */;
-import MessagesItemSeparator from "MessagesItemSeparator" /* 18373 */;
-import MessagesItemSuggestedFriendsHeader from "MessagesItemSuggestedFriendsHeader" /* 18374 */;
-import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18375 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18325 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18335 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18336 */;
+import useMessagesData from "useMessagesData" /* 18339 */;
+import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18354 */;
+import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18391 */;
+import MessagesItemSeparator from "MessagesItemSeparator" /* 18392 */;
+import MessagesItemSuggestedFriendsHeader from "MessagesItemSuggestedFriendsHeader" /* 18393 */;
+import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18394 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

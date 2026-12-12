@@ -1,10 +1,10 @@
-// Module ID: 8048
-// Function ID: 8049
+// Module ID: 8049
+// Function ID: 8050
 // Name: ModalContent
 // Dependencies: [19, 17, 21, 5244, 2]
 // Exports: ModalContent
 
-// Module 8048 (ModalContent)
+// Module 8049 (ModalContent)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

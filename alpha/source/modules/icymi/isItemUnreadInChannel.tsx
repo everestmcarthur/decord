@@ -1,10 +1,10 @@
-// Module ID: 8992
-// Function ID: 8993
+// Module ID: 8993
+// Function ID: 8994
 // Name: isItemUnreadInChannel
 // Dependencies: [5432, 11, 2]
 // Exports: isItemUnreadInChannel
 
-// Module 8992 (isItemUnreadInChannel)
+// Module 8993 (isItemUnreadInChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
 import size from "module_2" /* 2 */;

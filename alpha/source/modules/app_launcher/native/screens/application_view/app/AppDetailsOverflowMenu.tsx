@@ -1,13 +1,13 @@
-// Module ID: 13117
-// Function ID: 13118
+// Module ID: 13127
+// Function ID: 13128
 // Name: AppDetailsOverflowMenu
-// Dependencies: [19, 21, 12258, 13118, 1113, 13119, 5068, 7700, 5951, 11468, 10051, 8104, 7913, 2]
+// Dependencies: [19, 21, 12269, 13128, 1113, 13129, 5068, 7701, 5952, 11478, 10052, 8105, 7914, 2]
 // Exports: default
 
-// Module 13117 (AppDetailsOverflowMenu)
+// Module 13127 (AppDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5951 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,10 +22,10 @@ export default function AppDetailsOverflowMenu(application) {
   let intl2;
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  let obj = application(12258);
+  let obj = application(12269);
   dependencyMap = obj.getInstallAppProps(application);
-  const tmp3 = onAddAppMenuClick(13118);
-  let obj2 = application(12258);
+  const tmp3 = onAddAppMenuClick(13128);
+  let obj2 = application(12269);
   const items = [];
   const tmp3Result = tmp3(obj2.getInstallableApplication(application)) && null != onAddAppMenuClick;
   if (tmp3Result) {
@@ -36,7 +36,7 @@ export default function AppDetailsOverflowMenu(application) {
           const obj = { installAppProps };
           return onAddAppMenuClick(obj);
         },
-      IconComponent: application(13119).CirclePlusIcon
+      IconComponent: application(13129).CirclePlusIcon
     };
     intl = tmp(1113).intl;
     push(obj3);
@@ -52,14 +52,14 @@ export default function AppDetailsOverflowMenu(application) {
           const obj2 = ToastUtils;
           obj2.presentIdCopied();
         },
-      IconComponent: application(11468).IdIcon
+      IconComponent: application(11478).IdIcon
     };
     intl2 = tmp(1113).intl;
     push2(obj4);
   }
   let tmp8 = null;
   if (0 !== items.length) {
-    tmp8 = jsx(tmp(10051).ContextMenu, {
+    tmp8 = jsx(tmp(10052).ContextMenu, {
       items,
       children(ref) {
           ref = ref.ref;

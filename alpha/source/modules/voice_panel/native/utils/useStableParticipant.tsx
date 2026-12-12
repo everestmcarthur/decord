@@ -1,15 +1,15 @@
-// Module ID: 20106
-// Function ID: 20107
+// Module ID: 20128
+// Function ID: 20129
 // Name: useStableParticipant
-// Dependencies: [5433, 502, 2137, 1389, 5447, 558, 504, 5856, 9938, 11681, 2]
+// Dependencies: [5433, 502, 2137, 1389, 5447, 558, 504, 5857, 9939, 11689, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 20106 (useStableParticipant)
+// Module 20128 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import CallConstants from "CallConstants" /* 5447 */;
-import NicknameUtils from "NicknameUtils" /* 5856 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 9938 */;
-import participantHasVideoDefault from "participantHasVideo" /* 11681 */;
+import NicknameUtils from "NicknameUtils" /* 5857 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 9939 */;
+import participantHasVideoDefault from "participantHasVideo" /* 11689 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
@@ -57,7 +57,7 @@ export default function useStableParticipant(id, arg1, arg2) {
         const user = UserStore.getUser(tmp);
         if (null != user) {
           const id3 = user.id;
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "2026-10-ios-iap-transaction-apply", isSelf: id3 === id1 };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: 0, isSelf: id3 === id1 };
           id1 = AuthenticationStore.getId();
           obj5 = NicknameUtils;
           obj6 = useAvatarDecoration;

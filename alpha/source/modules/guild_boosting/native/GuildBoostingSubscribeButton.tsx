@@ -1,18 +1,18 @@
-// Module ID: 13605
-// Function ID: 13606
+// Module ID: 13615
+// Function ID: 13616
 // Name: GuildBoostingSubscribeButton
-// Dependencies: [5, 19, 17, 8514, 6094, 1071, 1391, 21, 13555, 5808, 6092, 13606, 1506, 7666, 563, 1402, 13554, 5775, 1113, 6819, 2]
+// Dependencies: [5, 19, 17, 8515, 6095, 1071, 1391, 21, 13565, 5809, 6093, 13616, 1506, 7667, 563, 1402, 13564, 5776, 1113, 6820, 2]
 // Exports: default
 
-// Module 13605 (GuildBoostingSubscribeButton)
+// Module 13615 (GuildBoostingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6094 */;
-import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13555 */;
+import PremiumGuildSubscribeConstants from "PremiumGuildSubscribeConstants" /* 6095 */;
+import GuildBoostPurchasingUtils from "GuildBoostPurchasingUtils" /* 13565 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8514 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8515 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let location = function _handleBoostPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ let location = function _handleBoostPress() {
             const obj = closure_131_0(closure_131_2[10]);
             obj.closeApplyBoostModal();
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp9) {
           c5 = 3;

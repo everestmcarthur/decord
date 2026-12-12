@@ -1,10 +1,10 @@
-// Module ID: 14390
-// Function ID: 14391
+// Module ID: 14401
+// Function ID: 14402
 // Name: useMyCurrentStageChannel
 // Dependencies: [5093, 5147, 504, 2]
 // Exports: default
 
-// Module 14390 (useMyCurrentStageChannel)
+// Module 14401 (useMyCurrentStageChannel)
 import get_initialized from "get initialized" /* 504 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;

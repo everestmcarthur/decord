@@ -1,14 +1,14 @@
-// Module ID: 19483
-// Function ID: 19484
+// Module ID: 19505
+// Function ID: 19506
 // Name: useConjureActivityLine
-// Dependencies: [7806, 504, 7807, 19243, 19262, 2]
+// Dependencies: [7807, 504, 7808, 19269, 19288, 2]
 // Exports: default
 
-// Module 19483 (useConjureActivityLine)
-import conjureChatTurns from "conjureChatTurns" /* 7807 */;
-import ConjureTimelineTree from "ConjureTimelineTree" /* 19243 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 19262 */;
-import ConjureChatStore from "ConjureChatStore" /* 7806 */;
+// Module 19505 (useConjureActivityLine)
+import conjureChatTurns from "conjureChatTurns" /* 7808 */;
+import ConjureTimelineTree from "ConjureTimelineTree" /* 19269 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 19288 */;
+import ConjureChatStore from "ConjureChatStore" /* 7807 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

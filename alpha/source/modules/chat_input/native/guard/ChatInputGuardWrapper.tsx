@@ -1,25 +1,25 @@
-// Module ID: 13446
-// Function ID: 13447
+// Module ID: 13456
+// Function ID: 13457
 // Name: ChatInputGuardWrapper
-// Dependencies: [19, 5177, 5097, 5156, 5115, 6075, 5186, 1389, 12974, 1071, 7413, 21, 504, 6719, 5163, 5182, 13447, 13448, 11722, 11721, 13449, 13450, 5620, 8019, 5808, 7412, 2125, 7415, 6881, 11961, 11504, 13452, 13461, 13460, 5974, 1113, 13463, 13466, 13467, 13468, 13472, 13473, 13476, 13477, 9277, 13479, 2]
+// Dependencies: [19, 5177, 5097, 5156, 5115, 6076, 5186, 1389, 12984, 1071, 7414, 21, 504, 6720, 5163, 5182, 13457, 13458, 11730, 11729, 13459, 13460, 5621, 8020, 5809, 7413, 2125, 7416, 6882, 11972, 11514, 13462, 13471, 13470, 5975, 1113, 13473, 13476, 13477, 13478, 13482, 13483, 13486, 13487, 9278, 13489, 2]
 // Exports: default
 
-// Module 13446 (ChatInputGuardWrapper)
+// Module 13456 (ChatInputGuardWrapper)
 import Fragment from "Fragment" /* 21 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5163 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5620 */;
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6719 */;
-import PhoneConstants from "PhoneConstants" /* 7413 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8019 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11504 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11961 */;
-import ChatInputConstants from "ChatInputConstants" /* 12974 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6720 */;
+import PhoneConstants from "PhoneConstants" /* 7414 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11514 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 11972 */;
+import ChatInputConstants from "ChatInputConstants" /* 12984 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6075 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;

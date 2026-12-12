@@ -1,18 +1,18 @@
-// Module ID: 8628
-// Function ID: 8629
+// Module ID: 8629
+// Function ID: 8630
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8629, 6060, 6056, 1391, 1071, 1381, 572, 1258, 1287, 1244, 5275, 5076, 5073, 2]
+// Dependencies: [5, 8630, 6061, 6057, 1391, 1071, 1381, 572, 1258, 1287, 1244, 5275, 5076, 5073, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8628 (UserOfferActionCreators)
+// Module 8629 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8629 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6060 */;
-import UserOfferStore from "UserOfferStore" /* 6056 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8630 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
+import UserOfferStore from "UserOfferStore" /* 6057 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ let obj = function _fetchUserOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {

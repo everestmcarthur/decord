@@ -1,16 +1,16 @@
-// Module ID: 20199
-// Function ID: 20200
+// Module ID: 20221
+// Function ID: 20222
 // Name: VoicePanelMicButton
-// Dependencies: [32, 19, 5443, 5149, 502, 5093, 2137, 5176, 1389, 5445, 21, 3, 5244, 504, 13441, 13440, 14520, 11675, 1659, 20096, 5672, 11663, 18851, 20184, 7344, 7023, 1712, 20200, 20201, 1113, 12652, 5761, 9323, 14491, 2]
+// Dependencies: [32, 19, 5443, 5149, 502, 5093, 2137, 5176, 1389, 5445, 21, 3, 5244, 504, 13451, 13450, 14531, 11683, 1659, 20118, 5673, 11671, 18870, 20206, 7345, 7024, 1712, 20222, 20223, 1113, 12662, 5762, 9324, 14502, 2]
 // Exports: MicButton, PTTButton
 
-// Module 20199 (VoicePanelMicButton)
+// Module 20221 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import HapticUtils from "HapticUtils" /* 5672 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11663 */;
-import VoiceActionUtils from "VoiceActionUtils" /* 13440 */;
+import HapticUtils from "HapticUtils" /* 5673 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 11671 */;
+import VoiceActionUtils from "VoiceActionUtils" /* 13450 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5443 */;
@@ -355,10 +355,10 @@ export function MicButton(arg0) {
     let tmp3Result;
     if (dominantMuteState === VoiceActionUtils.DominantMuteState.SERVER_MUTE) {
       const obj2 = { color: voicePanelButtonStyles.iconFillRed.color };
-      tmp3Result = map1(tmp(9323).MicrophoneDenyIcon, obj2);
+      tmp3Result = map1(tmp(9324).MicrophoneDenyIcon, obj2);
     } else {
       let color;
-      const VoicePanelRiveMicButton = tmp(14491).VoicePanelRiveMicButton;
+      const VoicePanelRiveMicButton = tmp(14502).VoicePanelRiveMicButton;
       const tmp3 = map1;
       if (mute) {
         color = tmp5.iconFillRed.color;

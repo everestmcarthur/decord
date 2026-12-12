@@ -1,12 +1,12 @@
-// Module ID: 10662
-// Function ID: 10663
+// Module ID: 10663
+// Function ID: 10664
 // Name: useActiveLeaderboardWinnerData
-// Dependencies: [5156, 5115, 1088, 504, 10659, 2]
+// Dependencies: [5156, 5115, 1088, 504, 10660, 2]
 // Exports: default, getActiveLeaderboardLeaderData, getActiveLeaderboardWinnerData, useActiveLeaderboardLeaderData, useHasActiveLeaderboardBadge
 
-// Module 10662 (useActiveLeaderboardWinnerData)
+// Module 10663 (useActiveLeaderboardWinnerData)
 import DurationsDefault from "Durations" /* 1088 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10659 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10660 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import size from "module_2" /* 2 */;

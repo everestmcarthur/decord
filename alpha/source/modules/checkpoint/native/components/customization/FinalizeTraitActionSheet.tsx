@@ -1,13 +1,13 @@
-// Module ID: 12942
-// Function ID: 12943
+// Module ID: 12952
+// Function ID: 12953
 // Name: FinalizeTraitActionSheet
-// Dependencies: [21, 7708, 7651, 1113, 3599, 6945, 5670, 6540, 6948, 2]
+// Dependencies: [21, 7709, 7652, 1113, 3599, 6946, 5671, 6541, 6949, 2]
 // Exports: default
 
-// Module 12942 (FinalizeTraitActionSheet)
+// Module 12952 (FinalizeTraitActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import _modDef3599 from "module_3599" /* 3599 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -19,9 +19,9 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
   let prop;
   onSelectOption = onSelectOption.onSelectOption;
   const selectedOption = onSelectOption.selectedOption;
-  const ActionSheet = onSelectOption(7708).ActionSheet;
+  const ActionSheet = onSelectOption(7709).ActionSheet;
   let obj2 = { title: intl.string(_modDef3599.Zl5vPW) };
-  const BottomSheetTitleHeader = onSelectOption(7651).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = onSelectOption(7652).BottomSheetTitleHeader;
   intl = onSelectOption(1113).intl;
   ({
     hasIcons: false,
@@ -38,8 +38,8 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
       return <TableRadioRow key={arg0} value={arg0} label={obj2.getCustomizationOptionName(arg0)} />;
     })
   });
-  const TableRadioGroup = onSelectOption(6945).TableRadioGroup;
+  const TableRadioGroup = onSelectOption(6946).TableRadioGroup;
   intl2 = onSelectOption(1113).intl;
-  prop = onSelectOption(6540).FINALIZE_MORE_OPTIONS;
+  prop = onSelectOption(6541).FINALIZE_MORE_OPTIONS;
   return <ActionSheet startExpanded header={null}>{null}</ActionSheet>;
 };

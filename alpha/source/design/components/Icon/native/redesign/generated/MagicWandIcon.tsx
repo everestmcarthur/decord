@@ -1,14 +1,14 @@
-// Module ID: 10878
-// Function ID: 10879
+// Module ID: 10888
+// Function ID: 10889
 // Name: MagicWandIcon
-// Dependencies: [19, 21, 575, 5956, 10879, 2]
+// Dependencies: [19, 21, 575, 5957, 10889, 2]
 // Exports: MagicWandIcon
 
-// Module 10878 (MagicWandIcon)
+// Module 10888 (MagicWandIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5956 */;
-import AssetRegistry from "AssetRegistry" /* 10879 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 10889 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

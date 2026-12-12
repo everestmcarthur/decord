@@ -1,30 +1,30 @@
-// Module ID: 12562
-// Function ID: 12563
+// Module ID: 12572
+// Function ID: 12573
 // Name: ClassificationDetail
-// Dependencies: [19, 17, 2196, 8070, 8044, 1071, 21, 5244, 575, 5761, 8045, 1113, 504, 3699, 12563, 5949, 10876, 6856, 5775, 12564, 12566, 1258, 12567, 5997, 6002, 12568, 7624, 12573, 8043, 2]
+// Dependencies: [19, 17, 2196, 8071, 8045, 1071, 21, 5244, 575, 5762, 8046, 1113, 504, 3699, 12573, 5950, 10886, 6857, 5776, 12574, 12576, 1258, 12577, 5998, 6003, 12578, 7625, 12583, 8044, 2]
 // Exports: default
 
-// Module 12562 (ClassificationDetail)
+// Module 12572 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef3699 from "module_3699" /* 3699 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import LinkingDefault from "Linking" /* 5949 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5997 */;
-import MetricEvents from "MetricEvents" /* 6002 */;
-import TableRow2 from "TableRow" /* 6856 */;
-import SafetyHubModels from "SafetyHubModels" /* 8045 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12563 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12567 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12568 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import LinkingDefault from "Linking" /* 5950 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
+import MetricEvents from "MetricEvents" /* 6003 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import SafetyHubModels from "SafetyHubModels" /* 8046 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12577 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12578 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
-import SafetyHubStore from "SafetyHubStore" /* 8070 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8044 */;
+import SafetyHubStore from "SafetyHubStore" /* 8071 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8045 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -60,7 +60,7 @@ function ClassificationHeader(classificationTypeText) {
   guildMetadata = classificationTypeText.guildMetadata;
   const tmp = closure_16();
   const items = [classificationTypeText, guildMetadata];
-  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5761).Text, obj2) };
+  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5762).Text, obj2) };
   const memo = react.useMemo(() => {
     let formatResult;
     let name;
@@ -287,11 +287,11 @@ function ClassificationPolicyCard(policyExplainerLink) {
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: closure_13(ShieldIcon, obj4) };
   obj4 = { size: "sm", color: nativeDefault.colors.TEXT_LINK };
   tmp2 = TouchableHitBoxDefault;
-  ShieldIcon = policyExplainerLink(10876).ShieldIcon;
+  ShieldIcon = policyExplainerLink(10886).ShieldIcon;
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: closure_13(Text, obj6) };
   obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.format(policyExplainerLink(1113).t.zxUdpj, { classificationDescription: classificationTypeText }) };
-  Text = policyExplainerLink(5761).Text;
+  Text = policyExplainerLink(5762).Text;
   intl = policyExplainerLink(1113).intl;
   items[1] = closure_13(closure_4, obj5);
   return closure_13(closure_4, obj);

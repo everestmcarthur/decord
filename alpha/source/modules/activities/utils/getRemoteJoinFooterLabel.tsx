@@ -1,12 +1,12 @@
-// Module ID: 14949
-// Function ID: 14950
+// Module ID: 14960
+// Function ID: 14961
 // Name: getRemoteJoinFooterLabel
-// Dependencies: [7935, 1113, 2]
+// Dependencies: [7936, 1113, 2]
 // Exports: getRemoteJoinFooterLabel
 
-// Module 14949 (getRemoteJoinFooterLabel)
+// Module 14960 (getRemoteJoinFooterLabel)
 import intl6 from "intl" /* 1113 */;
-import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7935 */;
+import ActivityGamePlatforms from "ActivityGamePlatforms" /* 7936 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getRemoteJoinFooterLabel.tsx");

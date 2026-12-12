@@ -1,18 +1,18 @@
-// Module ID: 7806
-// Function ID: 7807
+// Module ID: 7807
+// Function ID: 7808
 // Name: ConjureChatStore
-// Dependencies: [32, 109, 5423, 7807, 7809, 7808, 504, 7810, 7811, 1113, 4381, 572, 2]
+// Dependencies: [32, 109, 5423, 7808, 7810, 7809, 504, 7811, 7812, 1113, 4381, 572, 2]
 // Exports: getOlderHistoryCursor
 
-// Module 7806 (ConjureChatStore)
+// Module 7807 (ConjureChatStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import conjureChatTurns from "conjureChatTurns" /* 7807 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7808 */;
-import conjureChatHistory from "conjureChatHistory" /* 7809 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7810 */;
-import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7811 */;
+import conjureChatTurns from "conjureChatTurns" /* 7808 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7809 */;
+import conjureChatHistory from "conjureChatHistory" /* 7810 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7811 */;
+import conjureAgentHiddenMessages from "conjureAgentHiddenMessages" /* 7812 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
@@ -20,8 +20,8 @@ import size from "module_2" /* 2 */;
 
 let set3;
 
-const f94093 = (disposition) => "queued" === disposition.disposition;
-const f94094 = (disposition) => {
+const f94186 = (disposition) => "queued" === disposition.disposition;
+const f94187 = (disposition) => {
   if ("queued" !== disposition.disposition) {
     return disposition;
   } else {
@@ -29,7 +29,7 @@ const f94094 = (disposition) => {
     return _objectWithoutProperties(disposition, closure_1_4);
   }
 };
-const f94095 = (kind) => "preview_ready" === kind.kind;
+const f94188 = (kind) => "preview_ready" === kind.kind;
 function withoutDisposition(disposition) {
   if (null == disposition.disposition) {
     return disposition;
@@ -75,7 +75,7 @@ function releaseQueued(projectId, arg1) {
         let everyResult = null != tmp21 && "assistant" === tmp21.role && null == tmp21.turn_id;
         if (everyResult) {
           const steps = tmp21.steps;
-          everyResult = steps.every(f94095);
+          everyResult = steps.every(f94188);
         }
         if (everyResult) {
           const obj3 = conjureChatTurns;
@@ -331,7 +331,7 @@ function applyAgentReactions(items) {
         let tmp4 = item10022;
         if ("reaction" === item10022.kind) {
           if (null != tmp4.message_id) {
-            let obj2 = map(7810);
+            let obj2 = map(7811);
             let result = obj2.agentReactionFromStep(tmp4);
             if (null != result) {
               let result1 = map.set(tmp4.message_id, tmp10);
@@ -384,14 +384,14 @@ function nextTurnPlaceholder(value5, findIndexResult) {
           }
           if (everyResult) {
             let steps = tmp3.steps;
-            everyResult = steps.every(f94095);
+            everyResult = steps.every(f94188);
           }
           if (everyResult) {
-            let tmp6Result = tmp6(7807);
+            let tmp6Result = tmp6(7808);
             everyResult = !tmp6Result.isOutsideTurn(tmp3);
           }
           if (everyResult) {
-            let tmp6Result2 = tmp6(7807);
+            let tmp6Result2 = tmp6(7808);
             everyResult = !tmp6Result2.turnSettled(tmp3);
           }
           let num = -1;
@@ -712,8 +712,8 @@ let obj = {
           let tmp8 = items1;
           if (!result1) {
             let mapped = items1;
-            if (items1.some(f94093)) {
-              mapped = items1.map(f94094);
+            if (items1.some(f94186)) {
+              mapped = items1.map(f94187);
             }
             const push = mapped.push;
             const tmp20Result4 = conjureChatHistory;
@@ -885,7 +885,7 @@ let obj = {
             let everyResult = null != tmp90 && "assistant" === tmp90.role && null == tmp90.turn_id;
             if (everyResult) {
               const steps = tmp90.steps;
-              everyResult = steps.every(f94095);
+              everyResult = steps.every(f94188);
             }
             if (everyResult) {
               const obj9 = conjureChatTurns;
@@ -943,7 +943,7 @@ let obj = {
         if (!obj2.sameAgentReaction(value[findIndexResult].agentReaction, reaction)) {
           const obj = { agentReaction: reaction };
           set = tmp.set;
-          const replaceAt = tmp2(7807).replaceAt;
+          const replaceAt = tmp2(7808).replaceAt;
           conjureChatTurns;
           const merged = Object.assign(value[findIndexResult]);
           const result = set(projectId, replaceAt(value, findIndexResult, obj));
@@ -1033,7 +1033,7 @@ let obj = {
         return false;
       } else {
         const obj2 = { ts: timestamp, id, attachments };
-        const obj6 = id(7809);
+        const obj6 = id(7810);
         const newMessageResult = obj6.newMessage("assistant", content, obj2);
         newMessageResult.kind = "side_reply";
         newMessageResult.in_reply_to = inReplyTo;
@@ -1049,14 +1049,14 @@ let obj = {
             let everyResult = null != tmp9 && "assistant" === tmp9.role && null == tmp9.turn_id;
             if (everyResult) {
               const steps = tmp9.steps;
-              everyResult = steps.every(f94095);
+              everyResult = steps.every(f94188);
             }
             if (everyResult) {
-              const tmp23Result = id(7807);
+              const tmp23Result = id(7808);
               everyResult = !tmp23Result.isOutsideTurn(tmp9);
             }
             if (everyResult) {
-              const tmp23Result3 = id(7807);
+              const tmp23Result3 = id(7808);
               everyResult = !tmp23Result3.turnSettled(tmp9);
             }
             tmp8 = everyResult;
@@ -1083,7 +1083,7 @@ let obj = {
           if ("answered" === disposition) {
             if (-1 !== findLastIndexResult) {
               if (findLastIndexResult < findIndexResult) {
-                const tmp23Result4 = id(7807);
+                const tmp23Result4 = id(7808);
                 if (!tmp23Result4.turnSettled(items[findLastIndexResult])) {
                   items.splice(findIndexResult + 1, 0, _slicedToArray(items.splice(findLastIndexResult, 1), 1)[0]);
                 }
@@ -1119,7 +1119,7 @@ let obj = {
       return false;
     } else {
       const obj3 = { ts: timestamp, id };
-      const obj2 = id(7809);
+      const obj2 = id(7810);
       const newMessageResult = obj2.newMessage("assistant", content, obj3);
       newMessageResult.kind = "publish_notice";
       newMessageResult.publishNotice = publishNotice;
@@ -1135,7 +1135,7 @@ let obj = {
       let tmp6 = null;
       if (-1 !== findLastIndexResult) {
         tmp6 = null;
-        const tmp2Result = id(7807);
+        const tmp2Result = id(7808);
         if (!tmp2Result.turnSettled(value[findLastIndexResult])) {
           tmp6 = value[findLastIndexResult];
         }
@@ -1156,8 +1156,8 @@ let obj = {
           items[arraySpreadResult] = obj4;
           const arraySpreadResult4 = HermesBuiltin.arraySpread(items, value.slice(findLastIndexResult + 1), arraySpreadResult + 1);
           items[arraySpreadResult4] = newMessageResult;
-          const newMessage = tmp2(7809).newMessage;
-          id(7809);
+          const newMessage = tmp2(7810).newMessage;
+          id(7810);
           if (null != tmp6.turn_id) {
             obj6 = { turnId: tmp6.turn_id };
             const obj5 = { turnId: tmp6.turn_id };
@@ -1220,7 +1220,7 @@ let obj = {
     if (!tmp2) {
       let tmp5 = null != value;
       if (tmp5) {
-        let obj2 = step(7807);
+        let obj2 = step(7808);
         tmp5 = -1 !== obj2.resolveTurnIndex(value, undefined);
       }
       tmp2 = tmp5;
@@ -1346,7 +1346,7 @@ let obj = {
           let tmp7 = -1 === findTurnSegmentResult;
           const tmp4 = require;
           if (!tmp7) {
-            const tmp4Result = tmp4(7807);
+            const tmp4Result = tmp4(7808);
             tmp7 = !tmp4Result.turnSettled(value[findTurnSegmentResult]);
           }
           let flag2 = !tmp7;
@@ -1405,8 +1405,8 @@ let obj = {
           flag = tmp10;
         }
         let mapped = value2;
-        if (value2.some(f94093)) {
-          mapped = value2.map(f94094);
+        if (value2.some(f94186)) {
+          mapped = value2.map(f94187);
         }
         if (flag) {
           const push = mapped.push;
@@ -1568,7 +1568,7 @@ let obj = {
       if (flag2) {
         const obj2 = { provisionalTodo: text };
         set = tmp.set;
-        const replaceAt = tmp3(7807).replaceAt;
+        const replaceAt = tmp3(7808).replaceAt;
         conjureChatTurns;
         const merged = Object.assign(value[findTurnSegmentResult]);
         const result = set(projectId, replaceAt(value, findTurnSegmentResult, obj2));

@@ -1,9 +1,9 @@
-// Module ID: 8016
-// Function ID: 8017
+// Module ID: 8017
+// Function ID: 8018
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 8017, 5097, 5093, 5432, 1071, 8018, 1287, 8024, 8031, 6636, 5416, 5801, 6073, 572, 7983, 1258, 1099, 5251, 1113, 8034, 5803, 5991, 2]
+// Dependencies: [32, 5, 8018, 5097, 5093, 5432, 1071, 8019, 1287, 8025, 8032, 6637, 5416, 5802, 6074, 572, 7984, 1258, 1099, 5251, 1113, 8035, 5804, 5992, 2]
 
-// Module 8016 (ChannelActionCreators)
+// Module 8017 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
@@ -11,13 +11,13 @@ import HTTPUtils from "HTTPUtils" /* 1287 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import shared from "shared" /* 5251 */;
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import preloadChannelDefault from "preloadChannel" /* 5803 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6073 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7983 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8024 */;
+import preloadChannelDefault from "preloadChannel" /* 5804 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 7984 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 8025 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8017 */;
+import ChangelogStore from "ChangelogStore" /* 8018 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
 import Constants from "Constants" /* 1071 */;
@@ -32,8 +32,8 @@ let map1;
 let tmp;
 let tmp5;
 let unpackModuleId;
-const transitionToChannel = tmp5(5801);
-const SurveyActionTypes = tmp(8031);
+const transitionToChannel = tmp5(5802);
+const SurveyActionTypes = tmp(8032);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -76,7 +76,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -316,7 +316,7 @@ let obj = {
         const tmp6 = require;
         if (null != obj2.getRootNavigationRef()) {
           const obj4 = { navigationReplace: flag2 };
-          const tmp6Result = tmp6(5801);
+          const tmp6Result = tmp6(5802);
           tmp6Result.transitionToChannel(channel.id, obj4);
           tmp3 = channel;
         } else {
@@ -371,7 +371,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -680,7 +680,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;
@@ -827,7 +827,7 @@ let obj = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c3;

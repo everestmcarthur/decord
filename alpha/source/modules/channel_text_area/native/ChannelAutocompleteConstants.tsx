@@ -1,9 +1,9 @@
-// Module ID: 11248
-// Function ID: 11249
+// Module ID: 11258
+// Function ID: 11259
 // Name: channel_text_area/ChannelAutocompleteConstants
 // Dependencies: [2]
 
-// Module 11248 (channel_text_area/ChannelAutocompleteConstants)
+// Module 11258 (channel_text_area/ChannelAutocompleteConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/channel_text_area/native/ChannelAutocompleteConstants.tsx");

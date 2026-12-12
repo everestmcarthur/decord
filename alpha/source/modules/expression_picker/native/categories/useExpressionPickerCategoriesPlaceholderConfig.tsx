@@ -1,13 +1,13 @@
-// Module ID: 11177
-// Function ID: 11178
+// Module ID: 11187
+// Function ID: 11188
 // Name: useExpressionPickerCategoriesPlaceholderConfig
-// Dependencies: [19, 1071, 5244, 575, 7432, 2]
+// Dependencies: [19, 1071, 5244, 575, 7433, 2]
 // Exports: default
 
-// Module 11177 (useExpressionPickerCategoriesPlaceholderConfig)
+// Module 11187 (useExpressionPickerCategoriesPlaceholderConfig)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7432 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7433 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

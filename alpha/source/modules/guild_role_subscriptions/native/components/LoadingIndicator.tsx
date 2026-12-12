@@ -1,10 +1,10 @@
-// Module ID: 17370
-// Function ID: 17371
+// Module ID: 17389
+// Function ID: 17390
 // Name: LoadingIndicator
 // Dependencies: [19, 17, 21, 5244, 2]
 // Exports: default
 
-// Module 17370 (LoadingIndicator)
+// Module 17389 (LoadingIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

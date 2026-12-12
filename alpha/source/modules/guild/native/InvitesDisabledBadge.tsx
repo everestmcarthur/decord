@@ -1,14 +1,14 @@
-// Module ID: 18660
-// Function ID: 18661
+// Module ID: 18679
+// Function ID: 18680
 // Name: InvitesDisabledBadge
-// Dependencies: [19, 17, 21, 5244, 575, 1188, 13789, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1188, 13799, 2]
 
-// Module 18660 (InvitesDisabledBadge)
+// Module 18679 (InvitesDisabledBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13789 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13799 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;

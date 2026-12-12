@@ -1,13 +1,13 @@
-// Module ID: 7826
-// Function ID: 7827
+// Module ID: 7827
+// Function ID: 7828
 // Name: ConjurePublishStatusStore
-// Dependencies: [5423, 504, 558, 7827, 572, 2]
+// Dependencies: [5423, 504, 558, 7828, 572, 2]
 
-// Module 7826 (ConjurePublishStatusStore)
+// Module 7827 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7827 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 7828 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
@@ -18,8 +18,9 @@ const map2 = new Map();
 const map3 = new Map();
 const map4 = new Map();
 const map5 = new Map();
+const map6 = new Map();
 const set1 = new Set();
-let closure_11 = [];
+let closure_12 = [];
 const Store = get_initializedDefault.Store;
 class ConjurePublishStatusStore extends Store {
   initialize() {
@@ -42,29 +43,36 @@ class ConjurePublishStatusStore extends Store {
     }
     return value;
   }
+  getPublishApprovalCopy(arg0) {
+    let value = map2.get(arg0);
+    if (value == null) {
+      value = null;
+    }
+    return value;
+  }
   getPublishProgress(projectId) {
-    let value = map2.get(projectId);
+    let value = map3.get(projectId);
     if (value == null) {
       value = null;
     }
     return value;
   }
   getSafetyRecheck(projectId) {
-    let value = map5.get(projectId);
+    let value = map6.get(projectId);
     if (value == null) {
       value = null;
     }
     return value;
   }
   getPublishAdds(projectId) {
-    let value = map4.get(projectId);
+    let value = map5.get(projectId);
     if (value == null) {
       value = null;
     }
     return value;
   }
   getPublishFailure(arg0) {
-    let value = map3.get(arg0);
+    let value = map4.get(arg0);
     if (value == null) {
       value = null;
     }
@@ -75,19 +83,19 @@ class ConjurePublishStatusStore extends Store {
   }
 }
 const prototype = ConjurePublishStatusStore.prototype;
-let closure_12 = [];
 let closure_13 = [];
 let closure_14 = [];
+let closure_15 = [];
 let obj = {
   LOGOUT: function handleLogout() {
     const obj = map;
     if (0 === map.size) {
       if (0 === set.size) {
         if (0 === map1.size) {
-          if (0 === map2.size) {
-            if (0 === map3.size) {
-              if (0 === map4.size) {
-                if (0 === map5.size) {
+          if (0 === map3.size) {
+            if (0 === map4.size) {
+              if (0 === map5.size) {
+                if (0 === map6.size) {
                   if (0 === set1.size) {
                     return false;
                   }
@@ -105,6 +113,7 @@ let obj = {
     map3.clear();
     map4.clear();
     map5.clear();
+    map6.clear();
     set1.clear();
   },
   CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess() {
@@ -129,20 +138,20 @@ let obj = {
       }
       continue;
     }
-    const keys2 = map2.keys();
+    const keys2 = map3.keys();
     for (const item10048 of keys2) {
       let tmp15 = item10048;
       if (null == ConjureProjectStore.getProject(item10048)) {
-        let deleteResult2 = map2.delete(tmp15);
+        let deleteResult2 = map3.delete(tmp15);
         flag = true;
       }
       continue;
     }
-    const keys3 = map3.keys();
+    const keys3 = map4.keys();
     for (const item10065 of keys3) {
       let tmp21 = item10065;
       if (null == ConjureProjectStore.getProject(item10065)) {
-        let deleteResult3 = map3.delete(tmp21);
+        let deleteResult3 = map4.delete(tmp21);
         flag = true;
       }
       continue;
@@ -159,11 +168,11 @@ let obj = {
     let surface;
     ({ projectId, publishState, surface, previewAppChannels, newAppChannels } = previewDevicePermissions);
     if (newAppChannels === undefined) {
-      newAppChannels = closure_13;
+      newAppChannels = closure_14;
     }
     previewDevicePermissions = previewDevicePermissions.previewDevicePermissions;
     if (previewDevicePermissions === undefined) {
-      previewDevicePermissions = closure_12;
+      previewDevicePermissions = closure_13;
     }
     let publishedRevision = previewDevicePermissions.publishedRevision;
     if (publishedRevision === undefined) {
@@ -185,21 +194,37 @@ let obj = {
     if (flag2 === undefined) {
       flag2 = false;
     }
+    let externalApp = previewDevicePermissions.externalApp;
+    if (externalApp === undefined) {
+      externalApp = null;
+    }
+    let flag3 = previewDevicePermissions.externalAppDisabled;
+    if (flag3 === undefined) {
+      flag3 = false;
+    }
+    let externalAppTitle = previewDevicePermissions.externalAppTitle;
+    if (externalAppTitle === undefined) {
+      externalAppTitle = null;
+    }
+    let externalAppBody = previewDevicePermissions.externalAppBody;
+    if (externalAppBody === undefined) {
+      externalAppBody = null;
+    }
     let views = previewDevicePermissions.views;
     if (views === undefined) {
       views = null;
     }
     let pendingChangesSummary = previewDevicePermissions.pendingChangesSummary;
     if (pendingChangesSummary === undefined) {
-      pendingChangesSummary = closure_14;
+      pendingChangesSummary = closure_15;
     }
-    let flag3 = previewDevicePermissions.pendingChangesSummaryLoading;
-    if (flag3 === undefined) {
-      flag3 = false;
+    let flag4 = previewDevicePermissions.pendingChangesSummaryLoading;
+    if (flag4 === undefined) {
+      flag4 = false;
     }
     const deleteResult = !flag && map1.delete(projectId);
-    const deleteResult1 = !flag && map2.delete(projectId);
-    const deleteResult2 = !flag && !set.has(projectId) && map4.delete(projectId);
+    const deleteResult1 = !flag && map3.delete(projectId);
+    const deleteResult2 = !flag && !set.has(projectId) && map5.delete(projectId);
     const value = map.get(projectId);
     let deleteResult3 = flag;
     const obj = map;
@@ -207,7 +232,7 @@ let obj = {
       deleteResult3 = null != value && value.publishedRevision !== publishedRevision;
     }
     if (deleteResult3) {
-      deleteResult3 = map3.delete(projectId);
+      deleteResult3 = map4.delete(projectId);
     }
     if (null == patchNotesSent) {
       let patchNotesSent1;
@@ -215,7 +240,7 @@ let obj = {
         patchNotesSent1 = value.patchNotesSent;
       }
       if (patchNotesSent1 == null) {
-        patchNotesSent1 = closure_11;
+        patchNotesSent1 = closure_12;
       }
       patchNotesSent = patchNotesSent1;
     } else {
@@ -224,7 +249,7 @@ let obj = {
         patchNotesSent2 = value.patchNotesSent;
       }
       if (patchNotesSent2 == null) {
-        patchNotesSent2 = closure_11;
+        patchNotesSent2 = closure_12;
       }
       patchNotesSent2.length === patchNotesSent.length && patchNotesSent2.every((publishedRevision, index) => publishedRevision.publishedRevision === patchNotesSent[index].publishedRevision && publishedRevision.messageId === tmp[index].messageId);
     }
@@ -244,14 +269,14 @@ let obj = {
                   const areArraysShallowEqual = shallowEqual.areArraysShallowEqual;
                   shallowEqual;
                   if (newAppChannels2 == null) {
-                    newAppChannels2 = closure_13;
+                    newAppChannels2 = closure_14;
                   }
                   if (areArraysShallowEqual(newAppChannels2, newAppChannels)) {
                     let previewDevicePermissions2 = value.previewDevicePermissions;
                     const areArraysShallowEqual2 = shallowEqual.areArraysShallowEqual;
                     shallowEqual;
                     if (previewDevicePermissions2 == null) {
-                      previewDevicePermissions2 = closure_12;
+                      previewDevicePermissions2 = closure_13;
                     }
                     if (areArraysShallowEqual2(previewDevicePermissions2, previewDevicePermissions)) {
                       if (value.publishedRevision === publishedRevision) {
@@ -259,31 +284,55 @@ let obj = {
                           if (value.publishing === flag) {
                             if (value.patchNotesSent === patchNotesSent) {
                               if (value.newUiUnpublished === newUiUnpublished) {
-                                let flag4 = value.safetyHold;
-                                if (flag4 == null) {
-                                  flag4 = false;
+                                let flag5 = value.safetyHold;
+                                if (flag5 == null) {
+                                  flag5 = false;
                                 }
-                                if (flag4 === flag2) {
-                                  let views1 = value.views;
-                                  const sameConjureViewsStatus = conjureViewsStatus.sameConjureViewsStatus;
-                                  conjureViewsStatus;
-                                  if (views1 == null) {
-                                    views1 = null;
+                                if (flag5 === flag2) {
+                                  let externalApp1 = value.externalApp;
+                                  if (externalApp1 == null) {
+                                    externalApp1 = null;
                                   }
-                                  if (sameConjureViewsStatus(views1, views)) {
-                                    let pendingChangesSummary2 = value.pendingChangesSummary;
-                                    const areArraysShallowEqual3 = shallowEqual.areArraysShallowEqual;
-                                    shallowEqual;
-                                    if (pendingChangesSummary2 == null) {
-                                      pendingChangesSummary2 = closure_14;
+                                  if (externalApp1 === externalApp) {
+                                    let flag6 = value.externalAppDisabled;
+                                    if (flag6 == null) {
+                                      flag6 = false;
                                     }
-                                    if (areArraysShallowEqual3(pendingChangesSummary2, pendingChangesSummary)) {
-                                      let flag5 = value.pendingChangesSummaryLoading;
-                                      if (flag5 == null) {
-                                        flag5 = false;
+                                    if (flag6 === flag3) {
+                                      let externalAppTitle1 = value.externalAppTitle;
+                                      if (externalAppTitle1 == null) {
+                                        externalAppTitle1 = null;
                                       }
-                                      if (flag5 === flag3) {
-                                        return false;
+                                      if (externalAppTitle1 === externalAppTitle) {
+                                        let externalAppBody1 = value.externalAppBody;
+                                        if (externalAppBody1 == null) {
+                                          externalAppBody1 = null;
+                                        }
+                                        if (externalAppBody1 === externalAppBody) {
+                                          let views1 = value.views;
+                                          const sameConjureViewsStatus = conjureViewsStatus.sameConjureViewsStatus;
+                                          conjureViewsStatus;
+                                          if (views1 == null) {
+                                            views1 = null;
+                                          }
+                                          if (sameConjureViewsStatus(views1, views)) {
+                                            let pendingChangesSummary2 = value.pendingChangesSummary;
+                                            const areArraysShallowEqual3 = shallowEqual.areArraysShallowEqual;
+                                            shallowEqual;
+                                            if (pendingChangesSummary2 == null) {
+                                              pendingChangesSummary2 = closure_15;
+                                            }
+                                            if (areArraysShallowEqual3(pendingChangesSummary2, pendingChangesSummary)) {
+                                              let flag7 = value.pendingChangesSummaryLoading;
+                                              if (flag7 == null) {
+                                                flag7 = false;
+                                              }
+                                              if (flag7 === flag4) {
+                                                return false;
+                                              }
+                                            }
+                                          }
+                                        }
                                       }
                                     }
                                   }
@@ -302,18 +351,18 @@ let obj = {
         }
       }
     }
-    const result = obj.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, views, pendingChangesSummary, pendingChangesSummaryLoading: flag3 });
+    const result = obj.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, externalApp, externalAppDisabled: flag3, externalAppTitle, externalAppBody, views, pendingChangesSummary, pendingChangesSummaryLoading: flag4 });
   },
   CONJURE_PROJECT_PUBLISH_START: function handleProjectPublishStart(arg0) {
     let adds;
     let projectId;
     ({ projectId, adds } = arg0);
     set.add(projectId);
-    map3.delete(projectId);
+    map4.delete(projectId);
     if (null == adds) {
-      map4.delete(projectId);
+      map5.delete(projectId);
     } else {
-      const result = map4.set(projectId, adds);
+      const result = map5.set(projectId, adds);
     }
   },
   CONJURE_PROJECT_PUBLISH_SETTLE: function handleProjectPublishSettle(projectId) {
@@ -325,9 +374,9 @@ let obj = {
       publishing = value.publishing;
     }
     let deleteResult2 = true !== publishing;
-    const deleteResult1 = deleteResult2 && map2.delete(projectId);
+    const deleteResult1 = deleteResult2 && map3.delete(projectId);
     if (deleteResult2) {
-      deleteResult2 = map4.delete(projectId);
+      deleteResult2 = map5.delete(projectId);
     }
     if (!deleteResult) {
       deleteResult = deleteResult1;
@@ -341,46 +390,53 @@ let obj = {
     let message;
     let projectId;
     ({ projectId, message } = arg0);
-    const obj = map3;
-    if (map3.get(projectId) === message) {
+    const obj = map4;
+    if (map4.get(projectId) === message) {
       return false;
     } else {
       const result = obj.set(projectId, message);
     }
   },
   CONJURE_PROJECT_PUBLISH_APPROVAL: function handleProjectPublishApproval(arg0) {
+    let approvalCopy;
     let approvalUrl;
-    let deleteResult;
+    let deleteResult1;
     let projectId;
-    ({ projectId, approvalUrl } = arg0);
+    ({ projectId, approvalUrl, approvalCopy } = arg0);
     if (null == approvalUrl) {
-      deleteResult = map1.delete(projectId);
+      map2.delete(projectId);
+      deleteResult1 = map1.delete(projectId);
     } else {
-      deleteResult = map1.get(projectId) !== approvalUrl;
+      deleteResult1 = map1.get(projectId) !== approvalUrl;
       const obj = map1;
-      if (deleteResult) {
+      if (deleteResult1) {
         const result = obj.set(projectId, approvalUrl);
+        if (null == approvalCopy) {
+          map2.delete(projectId);
+        } else {
+          const result1 = map2.set(projectId, approvalCopy);
+        }
       }
     }
-    return deleteResult;
+    return deleteResult1;
   },
   CONJURE_PROJECT_SAFETY_RECHECK: function handleProjectSafetyRecheck(arg0) {
     let projectId;
     let recheck;
     ({ projectId, recheck } = arg0);
     if (null == recheck) {
-      return map5.delete(projectId);
+      return map6.delete(projectId);
     } else {
-      const result = map5.set(projectId, recheck);
+      const result = map6.set(projectId, recheck);
     }
   },
   CONJURE_PROJECT_PUBLISH_PROGRESS: function handleProjectPublishProgress(arg0) {
     let progress;
     let projectId;
     ({ projectId, progress } = arg0);
-    const value = map2.get(projectId);
+    const value = map3.get(projectId);
     let stage;
-    const obj = map2;
+    const obj = map3;
     if (value != null) {
       stage = value.stage;
     }
@@ -417,7 +473,7 @@ let obj = {
       const merged = Object.assign(value);
       let patchNotesSent = value.patchNotesSent;
       if (patchNotesSent == null) {
-        patchNotesSent = closure_11;
+        patchNotesSent = closure_12;
       }
       items = [];
       items[HermesBuiltin.arraySpread(items, patchNotesSent.filter((publishedRevision) => publishedRevision.publishedRevision !== publishedRevision.publishedRevision), 0)] = sent;
@@ -429,10 +485,10 @@ let obj = {
     map.delete(projectId);
     set.delete(projectId);
     map1.delete(projectId);
-    map2.delete(projectId);
     map3.delete(projectId);
     map4.delete(projectId);
     map5.delete(projectId);
+    map6.delete(projectId);
     set1.delete(projectId);
   }
 };

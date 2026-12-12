@@ -1,16 +1,16 @@
-// Module ID: 16447
-// Function ID: 16448
+// Module ID: 16465
+// Function ID: 16466
 // Name: soundboard
-// Dependencies: [5, 5448, 1389, 5919, 1082, 5877, 11853, 6746, 14344, 14471, 14467, 7790, 14473, 7693, 2]
+// Dependencies: [5, 5448, 1389, 5920, 1082, 5878, 11861, 6747, 14355, 14482, 14478, 7791, 14484, 7694, 2]
 
-// Module 16447 (soundboard)
-import OAuth2Scopes from "OAuth2Scopes" /* 5877 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 11853 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14344 */;
+// Module 16465 (soundboard)
+import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 11861 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SoundboardStore from "SoundboardStore" /* 5448 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants_mod from "Constants" /* 5919 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -122,7 +122,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ let obj4 = {
                   playSound(tmp4, id, items);
                 }
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "JSON", done: "JSON" };
               } else {
                 const obj8 = { errorCode: constants.INVALID_PERMISSIONS };
                 const self3 = this;

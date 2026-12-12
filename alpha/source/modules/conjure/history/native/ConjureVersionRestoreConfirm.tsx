@@ -1,14 +1,14 @@
-// Module ID: 19176
-// Function ID: 19177
+// Module ID: 19202
+// Function ID: 19203
 // Name: ConjureVersionRestoreConfirm
-// Dependencies: [32, 19, 21, 5687, 1113, 4381, 6947, 6855, 5683, 2]
+// Dependencies: [32, 19, 21, 5688, 1113, 4381, 6948, 6856, 5684, 2]
 // Exports: confirmRestoreVersion
 
-// Module 19176 (ConjureVersionRestoreConfirm)
+// Module 19202 (ConjureVersionRestoreConfirm)
 import intl7 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import useAlertStore from "useAlertStore" /* 5683 */;
-import AlertModal2 from "AlertModal" /* 5687 */;
+import useAlertStore from "useAlertStore" /* 5684 */;
+import AlertModal2 from "AlertModal" /* 5688 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -42,9 +42,9 @@ function ConjureVersionRestoreAlert(matchingBackup) {
   tmp4Result = undefined;
   if (null != matchingBackup) {
     const obj2 = { hasIcons: false, children: hasOwnProperty(TableCheckboxRow, obj3) };
-    const TableRowGroup = tmp5(6947).TableRowGroup;
+    const TableRowGroup = tmp5(6948).TableRowGroup;
     obj3 = { label: intl3.string(_modDef4381["+/pFME"]), subLabel: intl4.string(_modDef4381["+I112y"]), checked: first, onPress: tmp3 };
-    TableCheckboxRow = tmp5(6855).TableCheckboxRow;
+    TableCheckboxRow = tmp5(6856).TableCheckboxRow;
     intl3 = tmp5(1113).intl;
     intl4 = tmp5(1113).intl;
     tmp4Result = tmp4(TableRowGroup, obj2);
@@ -65,11 +65,11 @@ function ConjureVersionRestoreAlert(matchingBackup) {
       return tmp(tmp2);
     }
   };
-  const AlertActionButton = tmp5(5687).AlertActionButton;
+  const AlertActionButton = tmp5(5688).AlertActionButton;
   intl5 = tmp5(1113).intl;
   items = [hasOwnProperty(AlertActionButton, obj5), ];
   const obj6 = { variant: "secondary", text: intl6.string(intl7.t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5687).AlertActionButton;
+  const AlertActionButton2 = tmp5(5688).AlertActionButton;
   intl6 = tmp5(1113).intl;
   items[1] = hasOwnProperty(AlertActionButton2, obj6);
   return hasOwnProperty(AlertModal, obj);

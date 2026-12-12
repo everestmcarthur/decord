@@ -1,10 +1,10 @@
-// Module ID: 8889
-// Function ID: 8890
+// Module ID: 8890
+// Function ID: 8891
 // Name: useBadges
 // Dependencies: [5300, 1389, 5068, 563, 1113, 2]
 // Exports: default
 
-// Module 8889 (useBadges)
+// Module 8890 (useBadges)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;

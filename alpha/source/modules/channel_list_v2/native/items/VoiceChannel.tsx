@@ -1,24 +1,24 @@
-// Module ID: 18511
-// Function ID: 18512
+// Module ID: 18530
+// Function ID: 18531
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9794, 5176, 5432, 6099, 5450, 5798, 1071, 21, 575, 6783, 6684, 2125, 9128, 9142, 18510, 18512, 9928, 504, 18503, 10634, 6723, 8451, 9261, 1258, 18504, 18392, 10681, 1113, 5848, 18404, 18397, 13035, 2]
+// Dependencies: [5, 19, 17, 9795, 5176, 5432, 6100, 5450, 5799, 1071, 21, 575, 6784, 6685, 2125, 9129, 9143, 18529, 18531, 9929, 504, 18522, 10635, 6724, 8452, 9262, 1258, 18523, 18411, 10682, 1113, 5849, 18423, 18416, 13045, 2]
 
-// Module 18511 (VoiceChannel)
+// Module 18530 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5450 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9261 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10681 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13035 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13045 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9794 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9795 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5798 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 14942
-// Function ID: 14943
+// Module ID: 14953
+// Function ID: 14954
 // Name: createConjureProjectLinkEmbed
-// Dependencies: [17, 12949, 5244, 575, 11808, 5626, 11914, 8444, 1113, 4381, 12951, 11919, 11915, 2]
+// Dependencies: [17, 12959, 5244, 575, 11816, 5627, 11922, 8445, 1113, 4381, 12961, 11927, 11923, 2]
 // Exports: default
 
-// Module 14942 (createConjureProjectLinkEmbed)
+// Module 14953 (createConjureProjectLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5626 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8444 */;
-import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11808 */;
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11914 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11915 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11919 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12949 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12951 */;
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8445 */;
+import conjureDefaultAppIcon2 from "conjureDefaultAppIcon" /* 11816 */;
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 11922 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11923 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 11927 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 12959 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 12961 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -108,9 +108,9 @@ export default function createConjureProjectLinkEmbed(applicationId, ticket, the
         };
         const merged3 = Object.assign(obj2);
         if (null != tmp21) {
-          INFO_ONLY = tmp(12951).ConjureProjectEmbedDisplayType.READY;
+          INFO_ONLY = tmp(12961).ConjureProjectEmbedDisplayType.READY;
         } else {
-          INFO_ONLY = tmp(12951).ConjureProjectEmbedDisplayType.INFO_ONLY;
+          INFO_ONLY = tmp(12961).ConjureProjectEmbedDisplayType.INFO_ONLY;
         }
         tmp25 = null;
         if ("" !== str3) {

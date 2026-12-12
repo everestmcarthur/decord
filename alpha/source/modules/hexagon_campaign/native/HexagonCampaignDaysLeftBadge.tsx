@@ -1,16 +1,16 @@
-// Module ID: 16693
-// Function ID: 16694
+// Module ID: 16712
+// Function ID: 16713
 // Name: HexagonCampaignDaysLeftBadge
-// Dependencies: [19, 21, 16694, 6872, 1113, 4765, 5979, 2]
+// Dependencies: [19, 21, 16713, 6873, 1113, 4765, 5980, 2]
 // Exports: default
 
-// Module 16693 (HexagonCampaignDaysLeftBadge)
+// Module 16712 (HexagonCampaignDaysLeftBadge)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4765 from "module_4765" /* 4765 */;
-import ClockIcon from "ClockIcon" /* 5979 */;
-import Badge_Badge from "Badge/Badge" /* 6872 */;
-import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 16694 */;
+import ClockIcon from "ClockIcon" /* 5980 */;
+import Badge_Badge from "Badge/Badge" /* 6873 */;
+import useHexagonCampaignDaysLeft from "useHexagonCampaignDaysLeft" /* 16713 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

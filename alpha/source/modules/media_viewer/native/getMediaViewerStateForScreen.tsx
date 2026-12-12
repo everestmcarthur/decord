@@ -1,11 +1,11 @@
-// Module ID: 14798
-// Function ID: 14799
+// Module ID: 14809
+// Function ID: 14810
 // Name: getMediaViewerStateForScreen
-// Dependencies: [8919, 2]
+// Dependencies: [8920, 2]
 // Exports: default
 
-// Module 14798 (getMediaViewerStateForScreen)
-import MediaSourceUtil from "MediaSourceUtil" /* 8919 */;
+// Module 14809 (getMediaViewerStateForScreen)
+import MediaSourceUtil from "MediaSourceUtil" /* 8920 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

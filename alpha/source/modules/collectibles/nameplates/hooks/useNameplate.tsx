@@ -1,10 +1,10 @@
-// Module ID: 10654
-// Function ID: 10655
+// Module ID: 10655
+// Function ID: 10656
 // Name: useNameplate
 // Dependencies: [19, 5156, 504, 2115, 2]
 // Exports: useNameplate
 
-// Module 10654 (useNameplate)
+// Module 10655 (useNameplate)
 import utils from "utils" /* 2115 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;

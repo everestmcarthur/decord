@@ -1,10 +1,10 @@
-// Module ID: 12955
-// Function ID: 12956
+// Module ID: 12965
+// Function ID: 12966
 // Name: activityBookmarkUtils
 // Dependencies: [1382, 2]
 // Exports: extractActivityBookmarkParams, getLinkChannelId
 
-// Module 12955 (activityBookmarkUtils)
+// Module 12965 (activityBookmarkUtils)
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 

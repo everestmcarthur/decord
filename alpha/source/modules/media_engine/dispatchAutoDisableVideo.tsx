@@ -1,10 +1,10 @@
-// Module ID: 5653
-// Function ID: 5654
+// Module ID: 5654
+// Function ID: 5655
 // Name: dispatchAutoDisableVideo
 // Dependencies: [5451, 572, 2]
 // Exports: default
 
-// Module 5653 (dispatchAutoDisableVideo)
+// Module 5654 (dispatchAutoDisableVideo)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 5451 */;
 import size from "module_2" /* 2 */;

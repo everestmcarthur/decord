@@ -1,14 +1,14 @@
-// Module ID: 6033
-// Function ID: 6034
+// Module ID: 6034
+// Function ID: 6035
 // Name: OrderConstraintUtils
-// Dependencies: [6032, 5987, 1113, 3795, 2]
+// Dependencies: [6033, 5988, 1113, 3795, 2]
 // Exports: getBlockingConstraint, getOrderConstraintMessage
 
-// Module 6033 (OrderConstraintUtils)
+// Module 6034 (OrderConstraintUtils)
 import intl10 from "intl" /* 1113 */;
 import _modDef3795 from "module_3795" /* 3795 */;
-import PaymentConstants from "PaymentConstants" /* 5987 */;
-import OrderConstants from "OrderConstants" /* 6032 */;
+import PaymentConstants from "PaymentConstants" /* 5988 */;
+import OrderConstants from "OrderConstants" /* 6033 */;
 import size from "module_2" /* 2 */;
 
 function isSpendingLimitReasonCode(reason_code) {

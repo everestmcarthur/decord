@@ -1,10 +1,10 @@
-// Module ID: 16774
-// Function ID: 16775
+// Module ID: 16793
+// Function ID: 16794
 // Name: SettingsAgeGroupResetAlert
-// Dependencies: [5, 21, 1506, 5902, 5683, 5951, 1113, 5687, 3603, 5687, 2]
+// Dependencies: [5, 21, 1506, 5903, 5684, 5952, 1113, 5688, 3603, 5688, 2]
 // Exports: default
 
-// Module 16774 (SettingsAgeGroupResetAlert)
+// Module 16793 (SettingsAgeGroupResetAlert)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ export default function SettingsAgeGroupResetAlert() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let c2;
@@ -87,7 +87,7 @@ export default function SettingsAgeGroupResetAlert() {
             closure_128_0.goBack();
             c2 = 0;
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } catch (tmp25) {
           if (0 === c2) {

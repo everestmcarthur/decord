@@ -1,21 +1,21 @@
-// Module ID: 18317
-// Function ID: 18318
+// Module ID: 18336
+// Function ID: 18337
 // Name: MessagesItemSuggestedFriend
-// Dependencies: [32, 19, 17, 5186, 1071, 21, 5244, 575, 5799, 5812, 2125, 563, 1113, 5299, 18318, 18319, 1258, 6865, 1188, 5761, 5775, 5968, 7626, 13929, 2]
+// Dependencies: [32, 19, 17, 5186, 1071, 21, 5244, 575, 5800, 5813, 2125, 563, 1113, 5299, 18337, 18338, 1258, 6866, 1188, 5762, 5776, 5969, 7627, 13940, 2]
 // Exports: getMessagesItemSuggestedFriendHeight
 
-// Module 18317 (MessagesItemSuggestedFriend)
+// Module 18336 (MessagesItemSuggestedFriend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5799 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7626 */;
-import LegendList from "LegendList" /* 13929 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18318 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18319 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7627 */;
+import LegendList from "LegendList" /* 13940 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18337 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18338 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -69,7 +69,7 @@ let closure_12 = react.memo(function MessagesItemSuggestedFriendView(height) {
     return items;
   }, items);
   const callback = react.useCallback(() => {
-    const promise = asyncRequire(5812, dependencyMap.paths);
+    const promise = asyncRequire(5813, dependencyMap.paths);
     promise.then((result) => {
       const obj = { userId: suggestedFriend.user.id, localUser: suggestedFriend.user, location: "Messages Tab User Profile" };
       return result.default(obj);

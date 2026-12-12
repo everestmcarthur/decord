@@ -1,25 +1,25 @@
-// Module ID: 13403
-// Function ID: 13404
+// Module ID: 13413
+// Function ID: 13414
 // Name: ChatInputNotificationNudge
-// Dependencies: [32, 19, 17, 5178, 6099, 13404, 1071, 5090, 13409, 21, 5244, 575, 1258, 10895, 5761, 6865, 13410, 1113, 13411, 6940, 504, 13134, 13419, 9719, 5076, 2]
+// Dependencies: [32, 19, 17, 5178, 6100, 13414, 1071, 5090, 13419, 21, 5244, 575, 1258, 10905, 5762, 6866, 13420, 1113, 13421, 6941, 504, 13144, 13429, 9720, 5076, 2]
 // Exports: default
 
-// Module 13403 (ChatInputNotificationNudge)
+// Module 13413 (ChatInputNotificationNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13134 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13404 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13410 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13411 */;
-import PostReactionPermissionNudgeExperimentDefault from "PostReactionPermissionNudgeExperiment" /* 13419 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13144 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13414 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13420 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13421 */;
+import PostReactionPermissionNudgeExperimentDefault from "PostReactionPermissionNudgeExperiment" /* 13429 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13409 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13419 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -149,15 +149,15 @@ export default function ChatInputNotificationNudge(channel) {
     return isMutedResult;
   });
   const tmp5 = !stateFromStores && !useIsAppDMDefault(channel);
-  const tmpResult = tmp(13410);
+  const tmpResult = tmp(13420);
   const shouldShowPushNotificationNudgeByPromptType = tmpResult.useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.CHANNEL_BANNER);
   const tmp4Result = PostReactionPermissionNudgeExperimentDefault;
   const enabled = tmp4Result.useConfig({ location: "ChatInputNotificationNudge" }).enabled;
-  const tmpResult4 = tmp(13410);
+  const tmpResult4 = tmp(13420);
   const shouldShowPushNotificationNudgeByPromptType1 = tmpResult4.useShouldShowPushNotificationNudgeByPromptType(PermissionPromptType.POST_REACTION_BANNER);
   let prop = null;
-  const useSelectedTimeRecurringDismissibleContent = tmp(9719).useSelectedTimeRecurringDismissibleContent;
-  tmp(9719);
+  const useSelectedTimeRecurringDismissibleContent = tmp(9720).useSelectedTimeRecurringDismissibleContent;
+  tmp(9720);
   if (tmp5) {
     prop = null;
     if (shouldShowPushNotificationNudgeByPromptType) {
@@ -169,8 +169,8 @@ export default function ChatInputNotificationNudge(channel) {
   importDefault = tmp15;
   _slicedToArray(useSelectedTimeRecurringDismissibleContent(prop, obj2, undefined, true), 2);
   let prop1 = null;
-  const useSelectedTimeRecurringDismissibleContent2 = tmp(9719).useSelectedTimeRecurringDismissibleContent;
-  tmp(9719);
+  const useSelectedTimeRecurringDismissibleContent2 = tmp(9720).useSelectedTimeRecurringDismissibleContent;
+  tmp(9720);
   const tmp11 = cooldownDurationMs;
   const tmp12 = _slicedToArray;
   if (tmp5) {

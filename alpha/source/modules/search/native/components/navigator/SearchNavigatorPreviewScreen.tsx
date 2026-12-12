@@ -1,14 +1,14 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19841
+// Function ID: 19842
 // Name: SearchNavigatorPreviewScreen
-// Dependencies: [19, 17, 1071, 21, 5244, 1506, 1509, 13334, 19778, 2]
+// Dependencies: [19, 17, 1071, 21, 5244, 1506, 1509, 13344, 19800, 2]
 // Exports: default
 
-// Module 19819 (SearchNavigatorPreviewScreen)
+// Module 19841 (SearchNavigatorPreviewScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import TrackingDefault from "Tracking" /* 13334 */;
+import TrackingDefault from "Tracking" /* 13344 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

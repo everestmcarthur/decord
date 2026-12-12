@@ -1,12 +1,12 @@
-// Module ID: 17290
-// Function ID: 17291
+// Module ID: 17309
+// Function ID: 17310
 // Name: useQuestJoinServerBarCopy
-// Dependencies: [14595, 9748, 1113, 2]
+// Dependencies: [14606, 9749, 1113, 2]
 // Exports: useQuestJoinServerBarCopy
 
-// Module 17290 (useQuestJoinServerBarCopy)
-import QuestTaskUtils from "QuestTaskUtils" /* 9748 */;
-import QuestCopyHooks from "QuestCopyHooks" /* 14595 */;
+// Module 17309 (useQuestJoinServerBarCopy)
+import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
+import QuestCopyHooks from "QuestCopyHooks" /* 14606 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/QuestJoinServer/useQuestJoinServerBarCopy.tsx");

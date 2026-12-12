@@ -1,14 +1,14 @@
-// Module ID: 15460
-// Function ID: 15461
+// Module ID: 15473
+// Function ID: 15474
 // Name: AgeKeyReturnHandler
-// Dependencies: [5896, 8063, 5415, 5808, 2]
+// Dependencies: [5897, 8064, 5415, 5809, 2]
 // Exports: handleAgeKeyReturn
 
-// Module 15460 (AgeKeyReturnHandler)
+// Module 15473 (AgeKeyReturnHandler)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
-import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8063 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5896 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import AgeVerificationCustomTab from "AgeVerificationCustomTab" /* 8064 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
 import size from "module_2" /* 2 */;
 
 let c3;

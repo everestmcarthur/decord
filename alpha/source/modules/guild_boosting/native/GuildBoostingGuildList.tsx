@@ -1,26 +1,26 @@
-// Module ID: 14199
-// Function ID: 14200
+// Module ID: 14210
+// Function ID: 14211
 // Name: GuildBoostingGuildList
-// Dependencies: [19, 17, 5115, 6096, 1071, 21, 5244, 575, 6049, 504, 8519, 12563, 9011, 7360, 6707, 5761, 5957, 11233, 1113, 14168, 2]
+// Dependencies: [19, 17, 5115, 6097, 1071, 21, 5244, 575, 6050, 504, 8520, 12573, 9012, 7361, 6708, 5762, 5958, 11243, 1113, 14179, 2]
 // Exports: default
 
-// Module 14199 (GuildBoostingGuildList)
+// Module 14210 (GuildBoostingGuildList)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import FastImageDefault from "FastImage" /* 5957 */;
-import useThemeDefault from "useTheme" /* 6049 */;
-import GuildIconDefault from "GuildIcon" /* 6707 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7360 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8519 */;
-import transitionToGuild from "transitionToGuild" /* 9011 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11233 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12563 */;
-import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 14168 */;
+import FastImageDefault from "FastImage" /* 5958 */;
+import useThemeDefault from "useTheme" /* 6050 */;
+import GuildIconDefault from "GuildIcon" /* 6708 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8520 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11243 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
+import BoostedGuildTierProgressCircleDefault from "BoostedGuildTierProgressCircle" /* 14179 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import SortedGuildStore from "SortedGuildStore" /* 6096 */;
+import SortedGuildStore from "SortedGuildStore" /* 6097 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -58,19 +58,19 @@ function GuildBoostingGuildListItem(guildId) {
         },
       children: items1
     };
-    const obj3 = { guild: stateFromStores, size: guildId(6707).GuildIconSizes.LARGE, style: tmp.guildIcon, selected: false };
+    const obj3 = { guild: stateFromStores, size: guildId(6708).GuildIconSizes.LARGE, style: tmp.guildIcon, selected: false };
     const tmp2Result = TouchableHitBoxDefault;
     const tmp2Result3 = GuildIconDefault;
     items1 = [closure_7(tmp2Result3, obj3), , ];
     const obj4 = { style: tmp.guildCardDescription, children: items2 };
     const obj5 = { variant: "body-md/semibold", children: stateFromStores.name };
-    items2 = [closure_7(guildId(5761).Text, obj5), ];
+    items2 = [closure_7(guildId(5762).Text, obj5), ];
     const obj6 = { style: tmp.subscriptionInfo, children: items3 };
     const obj7 = { source: AssetRegistryDefault, style: tmp.premiumGuildImage, resizeMode: "contain", resizeMethod: "resize" };
     const tmp2Result4 = FastImageDefault;
     items3 = [closure_7(tmp2Result4, obj7), ];
     const obj8 = { variant: "body-xs/medium", children: intl.format(guildId(1113).t.If4iTS, obj9) };
-    const Text = tmp5(5761).Text;
+    const Text = tmp5(5762).Text;
     intl = tmp5(1113).intl;
     obj9 = { subscriberCount: tmp8 };
     items3[1] = closure_7(Text, obj8);

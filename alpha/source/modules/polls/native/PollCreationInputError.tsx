@@ -1,10 +1,10 @@
-// Module ID: 13208
-// Function ID: 13209
+// Module ID: 13218
+// Function ID: 13219
 // Name: PollCreationInputError
-// Dependencies: [19, 17, 21, 5244, 575, 5253, 1188, 5761, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5253, 1188, 5762, 2]
 // Exports: default
 
-// Module 13208 (PollCreationInputError)
+// Module 13218 (PollCreationInputError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
@@ -37,6 +37,6 @@ export default function PollCreationInputError(message) {
   }, items);
   size = { width: 16, height: 16, style: tmp.icon };
   const obj = { style: tmp.container, children: items1 };
-  items1 = [closure_4(message(1188).WarningCircle, size), closure_4(message(5761).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children: message })];
+  items1 = [closure_4(message(1188).WarningCircle, size), closure_4(message(5762).Text, { variant: "body-xs/medium", color: "text-feedback-critical", children: message })];
   return closure_5(View, obj);
 };

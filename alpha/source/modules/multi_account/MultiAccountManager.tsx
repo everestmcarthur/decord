@@ -1,17 +1,17 @@
-// Module ID: 20424
-// Function ID: 20425
+// Module ID: 20446
+// Function ID: 20447
 // Name: MultiAccountManager
-// Dependencies: [5093, 1389, 13412, 15357, 7619, 572, 15567, 5801, 2]
+// Dependencies: [5093, 1389, 13422, 15370, 7620, 572, 15580, 5802, 2]
 
-// Module 20424 (MultiAccountManager)
+// Module 20446 (MultiAccountManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import transitionToChannel from "transitionToChannel" /* 5801 */;
-import GatewaySocket from "GatewaySocket" /* 15567 */;
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import GatewaySocket from "GatewaySocket" /* 15580 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
-import MultiAccountStore from "MultiAccountStore" /* 13412 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15357 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7619 */;
+import MultiAccountStore from "MultiAccountStore" /* 13422 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15370 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
 import size from "module_2" /* 2 */;
 
 class MultiAccountManager extends AutomaticLifecycleManager {

@@ -1,10 +1,10 @@
-// Module ID: 13905
-// Function ID: 13906
+// Module ID: 13916
+// Function ID: 13917
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 5423, 1113, 4381, 504, 13906, 13907, 7813, 2]
+// Dependencies: [5, 32, 19, 5423, 1113, 4381, 504, 13917, 13918, 7814, 2]
 // Exports: conjureSharingOptions, default
 
-// Module 13905 (useConjureSharingMode)
+// Module 13916 (useConjureSharingMode)
 import intl4 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
@@ -66,7 +66,7 @@ export default function useConjureSharingMode(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;

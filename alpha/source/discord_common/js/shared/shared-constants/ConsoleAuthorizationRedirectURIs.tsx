@@ -1,9 +1,9 @@
-// Module ID: 7958
-// Function ID: 7959
+// Module ID: 7959
+// Function ID: 7960
 // Name: ConsoleAuthorizationRedirectURIs
 // Dependencies: [2]
 
-// Module 7958 (ConsoleAuthorizationRedirectURIs)
+// Module 7959 (ConsoleAuthorizationRedirectURIs)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["https://discord.com/connections/playstation-stg/link", "https://discord.com/connections/playstation/link"]) };

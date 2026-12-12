@@ -1,14 +1,14 @@
-// Module ID: 9100
-// Function ID: 9101
+// Module ID: 9101
+// Function ID: 9102
 // Name: MaskedBadge
-// Dependencies: [19, 21, 5244, 575, 1188, 9101, 2]
+// Dependencies: [19, 21, 5244, 575, 1188, 9102, 2]
 // Exports: default
 
-// Module 9100 (MaskedBadge)
+// Module 9101 (MaskedBadge)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import shared_components_BadgeDefault from "shared_components/Badge" /* 9101 */;
+import shared_components_BadgeDefault from "shared_components/Badge" /* 9102 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;

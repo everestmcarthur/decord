@@ -1,18 +1,18 @@
-// Module ID: 5602
-// Function ID: 5603
+// Module ID: 5603
+// Function ID: 5604
 // Name: SpatialAudioStore
-// Dependencies: [1248, 2137, 5449, 5603, 5451, 12, 510, 5604, 1244, 504, 5472, 572, 2]
+// Dependencies: [1248, 2137, 5449, 5604, 5451, 12, 510, 5605, 1244, 504, 5472, 572, 2]
 
-// Module 5602 (SpatialAudioStore)
+// Module 5603 (SpatialAudioStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5604 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5605 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5603 */;
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5604 */;
 import Constants from "Constants" /* 5451 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;

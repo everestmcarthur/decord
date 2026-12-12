@@ -1,10 +1,10 @@
-// Module ID: 6087
-// Function ID: 6088
+// Module ID: 6088
+// Function ID: 6089
 // Name: useGuildMemberDisplayRole
 // Dependencies: [5156, 5115, 5181, 504, 2]
 // Exports: default
 
-// Module 6087 (useGuildMemberDisplayRole)
+// Module 6088 (useGuildMemberDisplayRole)
 import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;

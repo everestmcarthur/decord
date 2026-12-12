@@ -1,24 +1,24 @@
-// Module ID: 15307
-// Function ID: 15308
+// Module ID: 15320
+// Function ID: 15321
 // Name: AddFriendModalActionCreators
-// Dependencies: [1389, 5808, 15308, 2125, 2]
+// Dependencies: [1389, 5809, 15321, 2125, 2]
 
-// Module 15307 (AddFriendModalActionCreators)
+// Module 15320 (AddFriendModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
   openAddFriendModalDeeplink() {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(15308, dependencyMap.paths));
+    obj.pushLazy(asyncRequire(15321, dependencyMap.paths));
   },
   openAddFriendModal(sourceMetadata) {
     if (null != UserStore.getCurrentUser()) {
       const obj2 = { sourceMetadata };
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(15308, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(15321, dependencyMap.paths), obj2);
     }
   }
 };

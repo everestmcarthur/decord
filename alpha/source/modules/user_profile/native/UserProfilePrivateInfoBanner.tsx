@@ -1,15 +1,15 @@
-// Module ID: 15923
-// Function ID: 15924
+// Module ID: 15941
+// Function ID: 15942
 // Name: UserProfilePrivateInfoBanner
-// Dependencies: [17, 21, 5244, 575, 5761, 1113, 2]
+// Dependencies: [17, 21, 5244, 575, 5762, 1113, 2]
 // Exports: default
 
-// Module 15923 (UserProfilePrivateInfoBanner)
+// Module 15941 (UserProfilePrivateInfoBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 

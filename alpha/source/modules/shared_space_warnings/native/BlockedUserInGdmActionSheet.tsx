@@ -1,25 +1,25 @@
-// Module ID: 20510
-// Function ID: 20511
+// Module ID: 20532
+// Function ID: 20533
 // Name: BlockedUserInGdmActionSheet
-// Dependencies: [19, 17, 5093, 1389, 15702, 1071, 21, 5244, 575, 5761, 5856, 1113, 504, 1257, 1188, 12423, 10057, 7682, 5974, 1258, 7708, 5957, 11736, 6947, 6856, 5775, 5670, 20511, 8016, 2]
+// Dependencies: [19, 17, 5093, 1389, 15720, 1071, 21, 5244, 575, 5762, 5857, 1113, 504, 1257, 1188, 12433, 10058, 7683, 5975, 1258, 7709, 5958, 11744, 6948, 6857, 5776, 5671, 20533, 8017, 2]
 // Exports: default
 
-// Module 20510 (BlockedUserInGdmActionSheet)
+// Module 20532 (BlockedUserInGdmActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
-import TableRow2 from "TableRow" /* 6856 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8016 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20511 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import TableRow2 from "TableRow" /* 6857 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20533 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import UserStore from "UserStore" /* 1389 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15702 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 15720 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -146,12 +146,12 @@ function UserCalloutAvatars(userIds) {
       const Avatar = tmp(1188).Avatar;
       tmp8 = closure_10(Avatar, obj3);
     } else {
-      tmp8 = closure_10(tmp(12423).UserIcon, {});
+      tmp8 = closure_10(tmp(12433).UserIcon, {});
     }
     tmp5 = tmp8;
   } else {
     const obj4 = { users: found, size: userIds(1188).AvatarSizes.REFRESH_MEDIUM_32 };
-    const FacepileGroupDMAvatar = tmp(10057).FacepileGroupDMAvatar;
+    const FacepileGroupDMAvatar = tmp(10058).FacepileGroupDMAvatar;
     tmp5 = closure_10(FacepileGroupDMAvatar, obj4);
   }
   return tmp5;

@@ -1,17 +1,17 @@
-// Module ID: 10983
-// Function ID: 10984
+// Module ID: 10993
+// Function ID: 10994
 // Name: MessageNotificationHeader
-// Dependencies: [19, 17, 5245, 5186, 1389, 21, 5244, 575, 5761, 5857, 1092, 6795, 6797, 6754, 504, 2]
+// Dependencies: [19, 17, 5245, 5186, 1389, 21, 5244, 575, 5762, 5858, 1092, 6796, 6798, 6755, 504, 2]
 // Exports: SimpleNotificationHeader, default
 
-// Module 10983 (MessageNotificationHeader)
+// Module 10993 (MessageNotificationHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useChannelName from "useChannelName" /* 5857 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
@@ -49,11 +49,11 @@ function LocationText(channel) {
         if (null != parentChannel) {
           let ThreadIcon;
           if (parentChannel.type === ChannelTypes.ChannelTypes.GUILD_FORUM) {
-            ThreadIcon = tmp3(6795).ChatIcon;
+            ThreadIcon = tmp3(6796).ChatIcon;
           }
           simpleChannelIconComponent = ThreadIcon;
         }
-        ThreadIcon = tmp3(6797).ThreadIcon;
+        ThreadIcon = tmp3(6798).ThreadIcon;
       } else {
         const tmp3Result = utils_ChannelUtils;
         simpleChannelIconComponent = tmp3Result.getSimpleChannelIconComponent(tmp);
@@ -190,7 +190,7 @@ export default function MessageNotificationHeader(locationTextColor) {
   if (tmp17Result) {
     const obj5 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, style: items1, children: author.nick };
     items1 = [tmp.primaryText, tmp6];
-    tmp17Result = tmp17(tmp2(5761).Text, obj5);
+    tmp17Result = tmp17(tmp2(5762).Text, obj5);
   }
   items2 = [tmp17Result, ];
   let tmp17Result2 = null != tmp10;

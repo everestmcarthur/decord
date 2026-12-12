@@ -1,13 +1,13 @@
-// Module ID: 13921
-// Function ID: 13922
+// Module ID: 13932
+// Function ID: 13933
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 21, 5244, 575, 5299, 1113, 4381, 5812, 1188, 5761, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 5299, 1113, 4381, 5813, 1188, 5762, 2]
 // Exports: default
 
-// Module 13921 (ConjureAppProfileCreator)
+// Module 13932 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -60,10 +60,10 @@ export default function ConjureAppProfileCreator(creator) {
   const Avatar = creator(1188).Avatar;
   items = [closure_5(Avatar, obj4), ];
   const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: format(ThorDA, obj6) };
-  const Text = tmp2(5761).Text;
+  const Text = tmp2(5762).Text;
   const intl2 = tmp2(1113).intl;
   format = intl2.format;
-  obj6 = { name: closure_5(creator(5761).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") };
+  obj6 = { name: closure_5(creator(5762).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") };
   ThorDA = _modDef4381.ThorDA;
   items[1] = closure_5(Text, obj5);
   return closure_5(closure_4, obj2);

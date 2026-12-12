@@ -1,14 +1,14 @@
-// Module ID: 11791
-// Function ID: 11792
+// Module ID: 11799
+// Function ID: 11800
 // Name: usePinotMemberCoachmark
-// Dependencies: [32, 19, 11792, 11787, 9719, 5076, 11795, 5275, 2]
+// Dependencies: [32, 19, 11800, 11795, 9720, 5076, 11803, 5275, 2]
 // Exports: useIsPinotMemberCoachmarkPending, usePinotMemberCoachmark
 
-// Module 11791 (usePinotMemberCoachmark)
+// Module 11799 (usePinotMemberCoachmark)
 import dismissible_content from "dismissible_content" /* 5076 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
-import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 11792 */;
-import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 11795 */;
+import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 11800 */;
+import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 11803 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -23,12 +23,12 @@ export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
   let items1;
   let pinotPromotableChannelId;
   const tmp2 = dependencyMap;
-  let obj = pinotPromotableChannelId(11792);
+  let obj = pinotPromotableChannelId(11800);
   const isPinotMemberCoachmarkEligible = obj.useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
-  const obj2 = pinotPromotableChannelId(11787);
+  const obj2 = pinotPromotableChannelId(11795);
   pinotPromotableChannelId = obj2.usePinotPromotableChannelId(channel, mobile_member_coachmark);
-  const useSelectedDismissibleContent = pinotPromotableChannelId(9719).useSelectedDismissibleContent;
-  pinotPromotableChannelId(9719);
+  const useSelectedDismissibleContent = pinotPromotableChannelId(9720).useSelectedDismissibleContent;
+  pinotPromotableChannelId(9720);
   if (isPinotMemberCoachmarkEligible) {
     const items = [tmp(5076).DismissibleContent.PINOT_MEMBER_COACHMARK];
     items1 = items;

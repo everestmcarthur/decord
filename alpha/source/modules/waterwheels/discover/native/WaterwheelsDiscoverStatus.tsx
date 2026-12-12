@@ -1,10 +1,10 @@
-// Module ID: 18621
-// Function ID: 18622
+// Module ID: 18640
+// Function ID: 18641
 // Name: WaterwheelsDiscoverStatus
-// Dependencies: [19, 17, 21, 5244, 575, 1381, 5253, 1113, 2689, 18622, 5761, 5775, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1381, 5253, 1113, 2689, 18641, 5762, 5776, 2]
 // Exports: WaterwheelsDiscoverRefreshError, default
 
-// Module 18621 (WaterwheelsDiscoverStatus)
+// Module 18640 (WaterwheelsDiscoverStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -215,11 +215,11 @@ export function WaterwheelsDiscoverRefreshError(visible) {
   }, items3);
   let obj = { style: tmp.banner, accessibilityLiveRegion: "polite", children: items4 };
   const obj2 = { variant: "body-sm/medium", color: "text-subtle", style: tmp.bannerText, children: intl.string(visibilityInitialized(2689)["4O8kV0"]) };
-  const Text = visible(5761).Text;
+  const Text = visible(5762).Text;
   intl = visible(1113).intl;
   items4 = [closure_5(Text, obj2), ];
   const obj3 = { size: "sm", variant: "secondary", text: intl2.string(visible(1113).t["7NqTJn"]), onPress: onRetry, disabled: syncExternalStore };
-  const Button = visible(5775).Button;
+  const Button = visible(5776).Button;
   intl2 = visible(1113).intl;
   items4[1] = closure_5(Button, obj3);
   return closure_6(View, obj);

@@ -1,12 +1,21 @@
 // Module ID: 16040
 // Function ID: 16041
-// Dependencies: [16038]
+// Dependencies: []
 
 // Module 16040
-import _mod16038 from "module_16038" /* 16038 */;
+let closure_0 = Object.freeze({ loose: true });
+let closure_1 = Object.freeze({});
 
-
-export default (arr, arg1) => {
-  let closure_0 = arg1;
-  return arr.sort((arg0, arg1) => _mod16038(arg1, arg0, closure_0));
+export default (arg0) => {
+  let tmp2;
+  let tmp = arg0;
+  if (tmp) {
+    if (typeof tmp !== "object") {
+      tmp = closure_0;
+    }
+    tmp2 = tmp;
+  } else {
+    tmp2 = closure_1;
+  }
+  return tmp2;
 };

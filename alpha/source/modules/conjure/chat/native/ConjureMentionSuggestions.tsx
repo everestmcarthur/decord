@@ -1,14 +1,14 @@
-// Module ID: 19452
-// Function ID: 19453
+// Module ID: 19474
+// Function ID: 19475
 // Name: ConjureMentionSuggestions
-// Dependencies: [19, 21, 5244, 575, 6947, 1113, 4381, 6856, 1188, 5299, 19127, 2]
+// Dependencies: [19, 21, 5244, 575, 6948, 1113, 4381, 6857, 1188, 5299, 19153, 2]
 // Exports: default
 
-// Module 19452 (ConjureMentionSuggestions)
+// Module 19474 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import TableRowGroup3 from "TableRowGroup" /* 6947 */;
+import TableRowGroup3 from "TableRowGroup" /* 6948 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

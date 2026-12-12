@@ -1,15 +1,15 @@
-// Module ID: 11485
-// Function ID: 11486
+// Module ID: 11495
+// Function ID: 11496
 // Name: MediaKeyboardBottomSheetActions
-// Dependencies: [19, 17, 21, 5244, 575, 1381, 5409, 671, 1634, 5752, 5788, 6865, 5761, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1381, 5409, 671, 1634, 5753, 5789, 6866, 5762, 2]
 
-// Module 11485 (MediaKeyboardBottomSheetActions)
+// Module 11495 (MediaKeyboardBottomSheetActions)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import LinearGradientDefault from "LinearGradient" /* 5788 */;
-import Pressables from "Pressables" /* 6865 */;
+import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import Pressables from "Pressables" /* 6866 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -23,7 +23,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const Text_Text = tmp2(5761);
+const Text_Text = tmp2(5762);
 let react = react_mod;
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -76,14 +76,14 @@ const memoResult = react.memo(function MediaKeyboardBottomSheetActions(onHeightC
     hexResult = alphaResult.hex();
   }
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const tmpResult = tmp(5752);
+  const tmpResult = tmp(5753);
   const tmp6 = closure_8(bottom, tmpResult.useToken(nativeDefault.colors.MOBILE_FLOATINGBAR_BACKGROUND_HIGHER), hexResult);
   importDefault = tmp6;
-  const tmpResult4 = tmp(5752);
+  const tmpResult4 = tmp(5753);
   dependencyMap = tmpResult4.useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_ICON_COLOR_ACTIVE);
-  const tmpResult5 = tmp(5752);
+  const tmpResult5 = tmp(5753);
   react = tmpResult5.useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_COLOR_ACTIVE);
-  const tmpResult6 = tmp(5752);
+  const tmpResult6 = tmp(5753);
   variant = tmpResult6.useToken(nativeDefault.modules.mobile.MEDIA_KEYBOARD_BUTTON_TEXT_VARIANT);
   let items = [tmp6.gradient.color];
   const memo = react.useMemo(() => {

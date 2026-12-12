@@ -1,16 +1,16 @@
-// Module ID: 12141
-// Function ID: 12142
+// Module ID: 12152
+// Function ID: 12153
 // Name: PlaintextFileMarkdownPreview
-// Dependencies: [32, 19, 17, 1082, 21, 5244, 575, 5761, 7979, 5949, 12074, 1381, 12142, 2]
+// Dependencies: [32, 19, 17, 1082, 21, 5244, 575, 5762, 7980, 5950, 12085, 1381, 12153, 2]
 // Exports: default
 
-// Module 12141 (PlaintextFileMarkdownPreview)
+// Module 12152 (PlaintextFileMarkdownPreview)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7979 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12074 */;
-import PlaintextFileMarkdownParser from "PlaintextFileMarkdownParser" /* 12142 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12085 */;
+import PlaintextFileMarkdownParser from "PlaintextFileMarkdownParser" /* 12153 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -36,7 +36,7 @@ let obj6;
 let obj7;
 let obj8;
 let obj9;
-const f103481 = (type) => {
+const f103590 = (type) => {
   let tmp = typeof type !== "string";
   if (typeof type !== "string") {
     let tmp3 = "link" === type.type;
@@ -44,7 +44,7 @@ const f103481 = (type) => {
       let someResult = "element" === type.type;
       if (someResult) {
         const children = type.children;
-        someResult = children.some(f103481);
+        someResult = children.some(f103590);
       }
       tmp3 = someResult;
     }
@@ -52,7 +52,7 @@ const f103481 = (type) => {
   }
   return tmp;
 };
-const f103482 = (type, index) => {
+const f103591 = (type, index) => {
   let children;
   let children1;
   let children2;
@@ -67,24 +67,24 @@ const f103482 = (type, index) => {
       if ("strong" === tag) {
         const obj2 = { variant: obj3.strongVariant };
         const merged = Object.assign(tmp);
-        obj3 = { variant: obj2.variant, color: "none", children: children.map(f103482) };
+        obj3 = { variant: obj2.variant, color: "none", children: children.map(f103591) };
         children = type.children;
         const Text3 = Text_Text.Text;
         tmp10 = metroImportDefault(Text3, obj3, index);
       } else if ("em" === tag) {
-        const obj4 = { variant: obj3.variant, color: "none", style: styles.italic, children: children1.map(f103482) };
+        const obj4 = { variant: obj3.variant, color: "none", style: styles.italic, children: children1.map(f103591) };
         children1 = type.children;
         let closure_0 = tmp;
         const Text2 = Text_Text.Text;
         tmp10 = metroImportDefault(Text2, obj4, index);
       } else if ("s" === tag) {
-        const obj5 = { variant: obj3.variant, color: "none", style: styles.strikethrough, children: children2.map(f103482) };
+        const obj5 = { variant: obj3.variant, color: "none", style: styles.strikethrough, children: children2.map(f103591) };
         children2 = type.children;
         closure_0 = tmp;
         const Text = Text_Text.Text;
         tmp10 = metroImportDefault(Text, obj5, index);
       } else {
-        const obj6 = { children: children3.map(f103482) };
+        const obj6 = { children: children3.map(f103591) };
         children3 = type.children;
         closure_0 = tmp;
         const Fragment = react.Fragment;
@@ -174,7 +174,7 @@ function MarkdownLink(arg0) {
       const obj = { urlString: _undefined };
       showLongPressURLActionSheetDefault(obj);
     },
-    children: children.map(f103482)
+    children: children.map(f103591)
   };
   children = node.children;
   const Text = require("Text/Text").Text;
@@ -187,9 +187,9 @@ function InlineText(arg0) {
   let tmp4;
   let tmp6;
   ({ nodes, context, textAlign } = arg0);
-  const obj = { variant: context.variant, color: "text-default", style: tmp4, selectable: tmp6, children: nodes.map(f103482) };
+  const obj = { variant: context.variant, color: "text-default", style: tmp4, selectable: tmp6, children: nodes.map(f103591) };
   tmp4 = undefined;
-  const Text = context(5761).Text;
+  const Text = context(5762).Text;
   const tmp = closure_7;
   const tmp2 = context;
   if (null != textAlign) {
@@ -200,7 +200,7 @@ function InlineText(arg0) {
   const isAndroidResult = tmp2Result.isAndroid();
   tmp6 = !isAndroidResult;
   if (isAndroidResult) {
-    tmp6 = !nodes.some(f103481);
+    tmp6 = !nodes.some(f103590);
   }
   return tmp(Text, obj);
 }
@@ -385,15 +385,15 @@ function renderBlock(type, length, styles) {
           let tmp3 = closure_10[type.tag];
           if (null != tmp3) {
             let obj3 = { styles, variant: tmp3, strongVariant: tmp3 };
-            let obj4 = { variant: obj3.variant, color: "text-strong", selectable: tmp20, children: children1.map(f103482) };
+            let obj4 = { variant: obj3.variant, color: "text-strong", selectable: tmp20, children: children1.map(f103591) };
             let children = type.children;
-            const Heading = obj3(5761).Heading;
+            const Heading = obj3(5762).Heading;
             const obj10 = obj3(1381);
             const isAndroidResult = obj10.isAndroid();
             tmp20 = !isAndroidResult;
             const tmp16 = closure_7;
             if (isAndroidResult) {
-              tmp20 = !children.some(f103481);
+              tmp20 = !children.some(f103590);
             }
             children1 = type.children;
             return tmp16(Heading, obj4, length);

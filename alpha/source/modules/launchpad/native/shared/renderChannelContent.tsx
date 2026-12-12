@@ -1,18 +1,18 @@
-// Module ID: 19588
-// Function ID: 19589
+// Module ID: 19610
+// Function ID: 19611
 // Name: renderChannelContent
-// Dependencies: [19, 17, 5798, 6100, 21, 5244, 1381, 19585, 6786, 19589, 5761, 6819, 8102, 18394, 2]
+// Dependencies: [19, 17, 5799, 6101, 21, 5244, 1381, 19607, 6787, 19611, 5762, 6820, 8103, 18413, 2]
 // Exports: default
 
-// Module 19588 (renderChannelContent)
+// Module 19610 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5798 */;
-import ReadStateConstants from "ReadStateConstants" /* 6100 */;
-import LockIcon from "LockIcon" /* 6819 */;
-import WarningIcon from "WarningIcon" /* 8102 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19585 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19589 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
+import ReadStateConstants from "ReadStateConstants" /* 6101 */;
+import LockIcon from "LockIcon" /* 6820 */;
+import WarningIcon from "WarningIcon" /* 8103 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19607 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19611 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -53,7 +53,7 @@ function ChannelContent(arg0) {
   const tmp4 = getLayoutStylesDefault();
   if (tmp9Result5) {
     if (!locked) {
-      locked = tmp2(6786)(channel);
+      locked = tmp2(6787)(channel);
     }
     tmp9Result5 = locked;
   }
@@ -115,7 +115,7 @@ function ChannelContent(arg0) {
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
       const obj12 = { locked: needSubscriptionToAccess, isInMainTabsExperiment: true };
-      isSubscriptionGated = tmp9(tmp2(18394), obj12);
+      isSubscriptionGated = tmp9(tmp2(18413), obj12);
     }
     items3[2] = isSubscriptionGated;
     tmp11Result = tmp11(tmp10, obj8);

@@ -1,14 +1,14 @@
-// Module ID: 15693
-// Function ID: 15694
+// Module ID: 15711
+// Function ID: 15712
 // Name: ProgramRewardsUtils
-// Dependencies: [1389, 1391, 15694, 15695, 2180, 2]
+// Dependencies: [1389, 1391, 15712, 15713, 2180, 2]
 // Exports: canFetchAnyProgramReward, canFetchNitroProgramReward, canFetchXboxProgramReward, hasNecessaryPremiumSubscriptionStatus, isProgramRewardStale
 
-// Module 15693 (ProgramRewardsUtils)
+// Module 15711 (ProgramRewardsUtils)
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumUtils from "PremiumUtils" /* 2180 */;
-import useHasXboxMonthlyOrbsPerk from "useHasXboxMonthlyOrbsPerk" /* 15694 */;
-import ProgramRewardsTypes from "ProgramRewardsTypes" /* 15695 */;
+import useHasXboxMonthlyOrbsPerk from "useHasXboxMonthlyOrbsPerk" /* 15712 */;
+import ProgramRewardsTypes from "ProgramRewardsTypes" /* 15713 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

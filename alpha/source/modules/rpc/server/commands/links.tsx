@@ -1,32 +1,32 @@
-// Module ID: 16417
-// Function ID: 16418
+// Module ID: 16435
+// Function ID: 16436
 // Name: links
-// Dependencies: [5, 5092, 2171, 5919, 1071, 2150, 16406, 1258, 5165, 1381, 16418, 16381, 16419, 5250, 16420, 16407, 5945, 7979, 16421, 7790, 16389, 14347, 14344, 8272, 2157, 16422, 16425, 2]
+// Dependencies: [5, 5092, 2171, 5920, 1071, 2150, 16424, 1258, 5165, 1381, 16436, 16399, 16437, 5250, 16438, 16425, 5946, 7980, 16439, 7791, 16407, 14358, 14355, 8273, 2157, 16440, 16443, 2]
 
-// Module 16417 (links)
+// Module 16435 (links)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
-import RPCErrorDefault from "RPCError" /* 7790 */;
-import openUserSettings from "openUserSettings" /* 8272 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14344 */;
-import RPCHelpers from "RPCHelpers" /* 14347 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16381 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16406 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16407 */;
-import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16418 */;
-import internalDeepLinks from "internalDeepLinks" /* 16419 */;
-import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 16420 */;
-import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 16422 */;
-import getFrameChannelIdDefault from "getFrameChannelId" /* 16425 */;
+import RPCErrorDefault from "RPCError" /* 7791 */;
+import openUserSettings from "openUserSettings" /* 8273 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14355 */;
+import RPCHelpers from "RPCHelpers" /* 14358 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16399 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16424 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16425 */;
+import getEmbeddedActivityPopoutWindowKeyDefault from "getEmbeddedActivityPopoutWindowKey" /* 16436 */;
+import internalDeepLinks from "internalDeepLinks" /* 16437 */;
+import fetchIsLinkTrusted2 from "fetchIsLinkTrusted" /* 16438 */;
+import openActivityShareLinkModal2 from "openActivityShareLinkModal" /* 16440 */;
+import getFrameChannelIdDefault from "getFrameChannelId" /* 16443 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import Constants_mod from "Constants" /* 5919 */;
+import Constants_mod from "Constants" /* 5920 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Constants_mod3 from "Constants" /* 2150 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16389 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16407 */;
 import size from "module_2" /* 2 */;
 
 let c1, currentEmbeddedActivity, getApplication;
@@ -43,8 +43,7 @@ let metroImportDefault;
 let metroRequire;
 function trackExternalLink(application, arg1, arg2) {
   const str = new URL(arg1);
-  const tmp = "client.vibeyard.tools" === str.hostname && "/link" === str.pathname;
-  if (tmp) {
+  if ("/link" === str.pathname) {
     str.search = "";
     str.hash = "";
     str.username = "";
@@ -83,7 +82,7 @@ let value = function _openExternalLink() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -186,7 +185,6 @@ let value = function _openExternalLink() {
             const obj15 = closure_131_0(closure_131_2[15]);
             if (obj15.isSocketFrameVisible(application)) {
               let resolved;
-              let tmp5 = application;
               const tmp6 = closure_5;
               if (tmp6) {
                 closure_131_1(closure_131_2[16])(str1);
@@ -207,12 +205,8 @@ let value = function _openExternalLink() {
                     onConfirm() {
                       closure_1(closure_2[16])(href);
                       const str = new URL(href);
-                      let tmp5 = "client.vibeyard.tools" === str.hostname;
                       const tmp4 = closure_2_0;
-                      if (tmp5) {
-                        tmp5 = "/link" === str.pathname;
-                      }
-                      if (tmp5) {
+                      if ("/link" === str.pathname) {
                         str.search = "";
                         str.hash = "";
                         str.username = "";
@@ -232,12 +226,8 @@ let value = function _openExternalLink() {
                     },
                     onCancel() {
                       const str = new URL(href);
-                      let tmp2 = "client.vibeyard.tools" === str.hostname;
                       const tmp = closure_2_0;
-                      if (tmp2) {
-                        tmp2 = "/link" === str.pathname;
-                      }
-                      if (tmp2) {
+                      if ("/link" === str.pathname) {
                         str.search = "";
                         str.hash = "";
                         str.username = "";
@@ -313,7 +303,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -413,9 +403,9 @@ let obj4 = {
     ({ custom_id: importDefault, message: dependencyMap, link_id: _asyncToGenerator } = socket.args);
     let tmp = socket;
     let tmp2 = dependencyMap;
-    let obj = socket(14347);
+    let obj = socket(14358);
     let result = obj.validatePostMessageTransport(socket.transport);
-    let obj2 = socket(14347);
+    let obj2 = socket(14358);
     const validateApplicationResult = obj2.validateApplication(socket.application);
     let c4 = validateApplicationResult;
     if (null == validateApplicationResult) {
@@ -427,7 +417,7 @@ let obj4 = {
     } else {
       const tmpResult = tmp(2157);
       if (tmpResult.isEmbeddedApplication(socket.application)) {
-        const tmpResult2 = tmp(16407);
+        const tmpResult2 = tmp(16425);
         const result1 = tmpResult2.validateSocketFrameVisible(socket);
         const self3 = this;
         const self4 = this;

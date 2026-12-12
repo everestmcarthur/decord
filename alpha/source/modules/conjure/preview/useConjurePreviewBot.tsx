@@ -1,17 +1,17 @@
-// Module ID: 19059
-// Function ID: 19060
+// Module ID: 19079
+// Function ID: 19080
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 7862, 5423, 7816, 10845, 15193, 5424, 504, 2]
+// Dependencies: [32, 5, 19, 7863, 5423, 7817, 10846, 15205, 5424, 504, 2]
 // Exports: default, retryConjurePreviewBot
 
-// Module 19059 (useConjurePreviewBot)
-import conjureBotPermissions from "conjureBotPermissions" /* 7816 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10845 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15193 */;
+// Module 19079 (useConjurePreviewBot)
+import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 10846 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15205 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7862 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _retryConjurePreviewBot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -150,7 +150,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    const obj2 = id(7816);
+    const obj2 = id(7817);
     usesPreviewAppResult = obj2.approvesConjureProjectPermissions(approvable_bot_permissions);
   }
   const items = [ConjureConnectionStore];

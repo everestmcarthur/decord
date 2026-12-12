@@ -1,21 +1,21 @@
-// Module ID: 8279
-// Function ID: 8280
+// Module ID: 8280
+// Function ID: 8281
 // Name: Tracking
-// Dependencies: [5093, 8280, 8282, 8283, 1071, 5620, 8284, 1258, 8293, 8294, 1381, 8298, 2]
+// Dependencies: [5093, 8281, 8283, 8284, 1071, 5621, 8285, 1258, 8294, 8295, 1381, 8299, 2]
 // Exports: maybeTrackForumNewPostDraftCreated, trackForumAddMediaToOriginalPostClicked, trackForumChannelMediaUploaderClicked, trackForumChannelSeenBatch, trackForumCreateNewPostClick, trackForumCreateNewPostKeybindUsed, trackForumCreateNewPostStarted, trackForumEnableAutomodClicked, trackForumLayoutUpdated, trackForumMorePostsLoaded, trackForumNewPostCleared, trackForumOnboardingClicked, trackForumPostClicked, trackForumPostCreated, trackForumPostLinkCopied, trackForumPostSidebarViewed, trackForumPreviewPostClicked, trackForumScrolled, trackForumSearchCleared, trackForumSearched, trackForumSortOrderUpdated, trackForumTagFilterClicked, trackForumUpsellModalClicked, trackForumUpsellModalViewed, trackMobileForumComposerDismissed, trackMobileForumComposerOpened
 
-// Module 8279 (Tracking)
+// Module 8280 (Tracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5620 */;
-import DraftStore2 from "DraftStore" /* 8280 */;
-import TrackingUtils from "TrackingUtils" /* 8284 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8293 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8294 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8298 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import DraftStore2 from "DraftStore" /* 8281 */;
+import TrackingUtils from "TrackingUtils" /* 8285 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8294 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8295 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8299 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8282 */;
-import ForumSearchStore from "ForumSearchStore" /* 8283 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8283 */;
+import ForumSearchStore from "ForumSearchStore" /* 8284 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 

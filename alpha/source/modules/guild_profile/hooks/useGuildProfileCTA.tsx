@@ -1,18 +1,18 @@
-// Module ID: 12386
-// Function ID: 12387
+// Module ID: 12396
+// Function ID: 12397
 // Name: useGuildProfileCTA
-// Dependencies: [19, 502, 5156, 5115, 5859, 1389, 1071, 504, 1407, 8001, 12387, 8720, 6662, 2]
+// Dependencies: [19, 502, 5156, 5115, 5860, 1389, 1071, 504, 1407, 8002, 12397, 8721, 6663, 2]
 // Exports: default, getGuildProfileCTAType
 
-// Module 12386 (useGuildProfileCTA)
+// Module 12396 (useGuildProfileCTA)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildTagUtils from "GuildTagUtils" /* 8720 */;
-import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12387 */;
+import GuildTagUtils from "GuildTagUtils" /* 8721 */;
+import usePendingFolderGuildIds from "usePendingFolderGuildIds" /* 12397 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;
-import InviteStore from "InviteStore" /* 5859 */;
+import InviteStore from "InviteStore" /* 5860 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -81,7 +81,7 @@ export default function useGuildProfileCTA(id, arg1, arg2) {
       if (invite.state !== validInviteKey.BANNED) {
         let obj;
         if (invite.state !== tmp9.EXPIRED) {
-          obj = { validInviteKey: inviteKeyForGuildId, isBypassInvite: hasFlag(num, tmp6(8001).GuildInviteFlags.IS_APPLICATION_BYPASS), inviteRoles: invite.roles };
+          obj = { validInviteKey: inviteKeyForGuildId, isBypassInvite: hasFlag(num, tmp6(8002).GuildInviteFlags.IS_APPLICATION_BYPASS), inviteRoles: invite.roles };
           num = invite.flags;
           hasFlag = FlagUtils.hasFlag;
           FlagUtils;
@@ -254,7 +254,7 @@ export function getGuildProfileCTAType(guildProfileFromInvite, code) {
         if (num == null) {
           num = 0;
         }
-        flag = hasFlag(num, tmp13(8001).GuildInviteFlags.IS_APPLICATION_BYPASS);
+        flag = hasFlag(num, tmp13(8002).GuildInviteFlags.IS_APPLICATION_BYPASS);
         tmp11 = inviteKeyForGuildId;
       }
     }

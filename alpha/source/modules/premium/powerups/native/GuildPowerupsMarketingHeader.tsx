@@ -1,21 +1,21 @@
-// Module ID: 15216
-// Function ID: 15217
+// Module ID: 15228
+// Function ID: 15229
 // Name: GuildPowerupsMarketingHeader
-// Dependencies: [19, 17, 8523, 21, 5244, 575, 671, 5761, 15217, 13504, 13525, 1113, 2913, 15218, 2]
+// Dependencies: [19, 17, 8524, 21, 5244, 575, 671, 5762, 15229, 13514, 13535, 1113, 2913, 15230, 2]
 // Exports: default
 
-// Module 15216 (GuildPowerupsMarketingHeader)
+// Module 15228 (GuildPowerupsMarketingHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13504 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13525 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15217 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15218 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13514 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13535 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15229 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15230 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8523 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8524 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -64,7 +64,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
     }
     if (0 !== num) {
       ({ style: tmp.text, variant: "body-sm/semibold", children: format(v7lwpzR, obj7) });
-      const Text = guild(5761).Text;
+      const Text = guild(5762).Text;
       const intl = guild(1113).intl;
       format = intl.format;
       let str2 = "";

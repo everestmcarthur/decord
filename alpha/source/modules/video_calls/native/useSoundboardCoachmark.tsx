@@ -1,11 +1,11 @@
-// Module ID: 20209
-// Function ID: 20210
+// Module ID: 20231
+// Function ID: 20232
 // Name: useSoundboardCoachmark
-// Dependencies: [32, 19, 5093, 2137, 5449, 5450, 18845, 504, 14473, 20077, 8921, 5076, 9719, 20096, 2]
+// Dependencies: [32, 19, 5093, 2137, 5449, 5450, 18864, 504, 14484, 20099, 8922, 5076, 9720, 20118, 2]
 // Exports: default
 
-// Module 20209 (useSoundboardCoachmark)
-import useControlsLockDefault from "useControlsLock" /* 20096 */;
+// Module 20231 (useSoundboardCoachmark)
+import useControlsLockDefault from "useControlsLock" /* 20118 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
@@ -67,11 +67,11 @@ export default function useSoundboardCoachmark(arg0, activeIndex) {
   const items4 = [tmp5];
   const tmpResult = tmp(504);
   const stateFromStores4 = tmpResult.useStateFromStores(items4, () => ChannelStore.getChannel(closure_0));
-  const tmpResult5 = tmp(20077);
+  const tmpResult5 = tmp(20099);
   const stageCTAProps = tmpResult5.useStageCTAProps(stateFromStores4);
-  const tmpResult6 = tmp(20077);
+  const tmpResult6 = tmp(20099);
   const floatingCTAProps = tmpResult6.useFloatingCTAProps(stateFromStores4);
-  const tmpResult7 = tmp(8921);
+  const tmpResult7 = tmp(8922);
   if (enabled) {
     enabled = tmpResult7.useDerivedStateFromSharedValue(activeIndex, (hidden) => !hidden.hidden && !hidden.drawerMode);
   }
@@ -90,7 +90,7 @@ export default function useSoundboardCoachmark(arg0, activeIndex) {
     }
     return items1;
   }, items5);
-  const tmpResult8 = tmp(9719);
+  const tmpResult8 = tmp(9720);
   [tmp16, tmp17] = tmpResult8.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true, deduplicateImpressions: true });
   _slicedToArray(tmpResult8.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true, deduplicateImpressions: true }), 2);
   const tmp18 = tmp16 === tmp(5076).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX;

@@ -1,14 +1,14 @@
-// Module ID: 17553
-// Function ID: 17554
+// Module ID: 17572
+// Function ID: 17573
 // Name: EmojiSalutingFaceIcon
-// Dependencies: [19, 21, 575, 5956, 17554, 2]
+// Dependencies: [19, 21, 575, 5957, 17573, 2]
 // Exports: EmojiSalutingFaceIcon
 
-// Module 17553 (EmojiSalutingFaceIcon)
+// Module 17572 (EmojiSalutingFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5956 */;
-import AssetRegistry from "AssetRegistry" /* 17554 */;
+import BaseIconImage2 from "BaseIconImage" /* 5957 */;
+import AssetRegistry from "AssetRegistry" /* 17573 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

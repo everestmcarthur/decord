@@ -1,10 +1,10 @@
-// Module ID: 5874
-// Function ID: 5875
+// Module ID: 5875
+// Function ID: 5876
 // Name: GuildProfileUtils
 // Dependencies: [5097, 1071, 5107, 2]
 // Exports: getEstablishedDate, guildInviteCanEmbedProfile
 
-// Module 5874 (GuildProfileUtils)
+// Module 5875 (GuildProfileUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;

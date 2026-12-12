@@ -1,15 +1,15 @@
-// Module ID: 8335
-// Function ID: 8336
+// Module ID: 8336
+// Function ID: 8337
 // Name: IarSettingsUpsellsConfigRegistry
-// Dependencies: [19, 8322, 8336, 8337, 8341, 1257, 2]
+// Dependencies: [19, 8323, 8337, 8338, 8342, 1257, 2]
 // Exports: useIarReportSettingsUpsells, useSettingsUpsellsConfigs
 
-// Module 8335 (IarSettingsUpsellsConfigRegistry)
+// Module 8336 (IarSettingsUpsellsConfigRegistry)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import MenuTypes from "MenuTypes" /* 8322 */;
-import IarSettingsUpsellsConfigDmSpamFilterDefault from "IarSettingsUpsellsConfigDmSpamFilter" /* 8336 */;
-import IarSettingsUpsellsConfigScFiltersSexualMediaDefault from "IarSettingsUpsellsConfigScFiltersSexualMedia" /* 8337 */;
-import IarSettingsUpsellsConfigScFiltersGraphicMediaDefault from "IarSettingsUpsellsConfigScFiltersGraphicMedia" /* 8341 */;
+import MenuTypes from "MenuTypes" /* 8323 */;
+import IarSettingsUpsellsConfigDmSpamFilterDefault from "IarSettingsUpsellsConfigDmSpamFilter" /* 8337 */;
+import IarSettingsUpsellsConfigScFiltersSexualMediaDefault from "IarSettingsUpsellsConfigScFiltersSexualMedia" /* 8338 */;
+import IarSettingsUpsellsConfigScFiltersGraphicMediaDefault from "IarSettingsUpsellsConfigScFiltersGraphicMedia" /* 8342 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

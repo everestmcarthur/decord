@@ -1,10 +1,11 @@
 // Module ID: 5692
 // Function ID: 5693
 // Name: TabsHost
-// Dependencies: [5693]
+// Dependencies: [5693, 5701]
 
 // Module 5692 (TabsHost)
-import TabsHostDefault from "TabsHost" /* 5693 */;
+const require = globalThis.__r;
 
+({ Host: require("TabsHost").TabsHost, Screen: require("TabsScreen").TabsScreen });
 
-export const TabsHost = TabsHostDefault;
+export const Tabs = { Host: require("TabsHost").TabsHost, Screen: require("TabsScreen").TabsScreen };

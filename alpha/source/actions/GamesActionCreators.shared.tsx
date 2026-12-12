@@ -1,22 +1,22 @@
-// Module ID: 12272
-// Function ID: 12273
+// Module ID: 12283
+// Function ID: 12284
 // Name: tryJoinAsFrame
-// Dependencies: [5, 5092, 5433, 5093, 5622, 1071, 5435, 9374, 12257, 12269, 12273, 5165, 12288, 2157, 5436, 12294, 12296, 9912, 9934, 12297, 12298, 8016, 2]
+// Dependencies: [5, 5092, 5433, 5093, 5623, 1071, 5435, 9375, 12268, 12280, 12284, 5165, 12299, 2157, 5436, 12304, 12306, 9913, 9935, 12307, 12308, 8017, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 12272 (tryJoinAsFrame)
+// Module 12283 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8016 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12257 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12269 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12273 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12298 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 12268 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 12280 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 12284 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 12308 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import PresenceStore from "PresenceStore" /* 5622 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import size from "module_2" /* 2 */;
 
 let application, c8, c9, channelId2, customId, embeddedActivitiesForChannel, inviterUserId, referrerId, source, user;
@@ -48,7 +48,7 @@ let obj = function _tryJoinAsFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -195,7 +195,7 @@ obj = function _startFrame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -349,7 +349,7 @@ obj = function _startActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c4;

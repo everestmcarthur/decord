@@ -1,13 +1,13 @@
-// Module ID: 18144
-// Function ID: 18145
+// Module ID: 18163
+// Function ID: 18164
 // Name: DoubleTapToReactSetting
-// Dependencies: [8484, 11874, 1113, 5068, 2]
+// Dependencies: [8485, 11882, 1113, 5068, 2]
 
-// Module 18144 (DoubleTapToReactSetting)
+// Module 18163 (DoubleTapToReactSetting)
 import intl2 from "intl" /* 1113 */;
 import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8484 */;
-import SettingBuilders from "SettingBuilders" /* 11874 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

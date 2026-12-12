@@ -1,21 +1,21 @@
-// Module ID: 9760
-// Function ID: 9761
+// Module ID: 9761
+// Function ID: 9762
 // Name: modules/Messages
-// Dependencies: [5, 32, 5815, 5093, 9761, 3, 6559, 5122, 9767, 9770, 5123, 11, 2]
+// Dependencies: [5, 32, 5816, 5093, 9762, 3, 6560, 5122, 9768, 9771, 5123, 11, 2]
 // Exports: isLikelyNotDelta
 
-// Module 9760 (modules/Messages)
+// Module 9761 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
 import _mod5123 from "module_5123" /* 5123 */;
-import requireSortedDescending from "requireSortedDescending" /* 6559 */;
-import isReadableChannel from "isReadableChannel" /* 9767 */;
-import KvMessage2 from "KvMessage" /* 9770 */;
+import requireSortedDescending from "requireSortedDescending" /* 6560 */;
+import isReadableChannel from "isReadableChannel" /* 9768 */;
+import KvMessage2 from "KvMessage" /* 9771 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5815 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9761 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9762 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, importDefault;
@@ -140,7 +140,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -200,7 +200,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -416,7 +416,7 @@ class Messages {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -468,7 +468,7 @@ class Messages {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp13) {
           c3 = 3;
           throw tmp13;

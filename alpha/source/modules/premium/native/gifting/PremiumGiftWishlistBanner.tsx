@@ -1,17 +1,17 @@
-// Module ID: 10548
-// Function ID: 10549
+// Module ID: 10549
+// Function ID: 10550
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7751, 1391, 1071, 1073, 8789, 21, 575, 5244, 9534, 8795, 10549, 10553, 7666, 7693, 1258, 5812, 10501, 10554, 5416, 5952, 1113, 8349, 13934, 5299, 5761, 13960, 13965, 2]
+// Dependencies: [5, 19, 17, 7752, 1391, 1071, 1073, 8790, 21, 575, 5244, 9535, 8796, 10550, 10554, 7667, 7694, 1258, 5813, 10502, 10555, 5416, 5953, 1113, 8350, 13945, 5299, 5762, 13971, 13976, 2]
 // Exports: PremiumGiftWishlistBanner
 
-// Module 10548 (PremiumGiftWishlistBanner)
+// Module 10549 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5812 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7751 */;
-import Constants2 from "Constants" /* 8789 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10553 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7752 */;
+import Constants2 from "Constants" /* 8790 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10554 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -155,7 +155,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp23) {
           c2 = 3;
           throw tmp23;

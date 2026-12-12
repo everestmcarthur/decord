@@ -1,16 +1,16 @@
-// Module ID: 13570
-// Function ID: 13571
+// Module ID: 13580
+// Function ID: 13581
 // Name: GuildPowerupsBoostInfo
-// Dependencies: [17, 8524, 21, 5244, 575, 13571, 10143, 5761, 2]
+// Dependencies: [17, 8525, 21, 5244, 575, 13581, 10144, 5762, 2]
 // Exports: default
 
-// Module 13570 (GuildPowerupsBoostInfo)
+// Module 13580 (GuildPowerupsBoostInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8524 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10143 */;
-import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 13571 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8525 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10144 */;
+import getGuildPowerupsBoostInfoText from "getGuildPowerupsBoostInfoText" /* 13581 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ export default function GuildPowerupsBoostInfo(arg0) {
   }
   items = [hasOwnProperty(BoostGemIcon, { size: "sm", color: TEXT_MUTED }), ];
   let str = "text-subtle";
-  const Text = tmp2(5761).Text;
+  const Text = tmp2(5762).Text;
   if (type === tmp8.AVAILABLE) {
     str = "text-strong";
   }

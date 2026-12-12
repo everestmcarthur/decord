@@ -1,10 +1,10 @@
-// Module ID: 5907
-// Function ID: 5908
+// Module ID: 5908
+// Function ID: 5909
 // Name: AgeNoticeExperiment
 // Dependencies: [1453, 2]
 // Exports: isAgeNoticeEnabled, useIsAgeNoticeEnabled
 
-// Module 5907 (AgeNoticeExperiment)
+// Module 5908 (AgeNoticeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

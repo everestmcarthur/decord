@@ -1,16 +1,16 @@
-// Module ID: 19136
-// Function ID: 19137
+// Module ID: 19162
+// Function ID: 19163
 // Name: ConjureNativeFieldHeading
-// Dependencies: [19, 17, 21, 5244, 575, 1113, 4381, 5761, 19120, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 1113, 4381, 5762, 19141, 2]
 // Exports: conjureFieldAccessibilityLabel, default
 
-// Module 19136 (ConjureNativeFieldHeading)
+// Module 19162 (ConjureNativeFieldHeading)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 19120 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 19141 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -51,7 +51,7 @@ export default function ConjureNativeFieldHeading(label) {
   let tmp4Result = null;
   if (optional) {
     const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(_modDef4381["3q5CYS"]) };
-    const Text = tmp5(5761).Text;
+    const Text = tmp5(5762).Text;
     intl = tmp5(1113).intl;
     tmp4Result = tmp4(Text, obj4);
   }

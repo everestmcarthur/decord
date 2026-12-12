@@ -1,11 +1,11 @@
-// Module ID: 16079
-// Function ID: 16080
+// Module ID: 16097
+// Function ID: 16098
 // Name: InputWatcher
-// Dependencies: [32, 5, 5818, 4, 5087, 5472, 1361, 16019, 5054, 6672, 572, 2]
+// Dependencies: [32, 5, 5819, 4, 5087, 5472, 1361, 16037, 5054, 6673, 572, 2]
 
-// Module 16079 (InputWatcher)
+// Module 16097 (InputWatcher)
 import logger_Logger from "logger/Logger" /* 4 */;
-import Constants from "Constants" /* 5818 */;
+import Constants from "Constants" /* 5819 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ class InputWatcher {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         let closure_2;
@@ -136,7 +136,7 @@ class InputWatcher {
             _Promise.dispatch(obj);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp42) {
           closure_2 = tmp42;
           if (0 === osVolume) {
@@ -170,7 +170,7 @@ class InputWatcher {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           try {
@@ -208,7 +208,7 @@ class InputWatcher {
             const obj2 = c1(inputDetected[10]);
             obj2.dispatch(obj6);
             inputDetected = 3;
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           } catch (tmp11) {
             inputDetected = 3;
             throw tmp11;

@@ -1,11 +1,11 @@
-// Module ID: 12005
-// Function ID: 12006
+// Module ID: 12016
+// Function ID: 12017
 // Name: MarkupReactLinkUtils
-// Dependencies: [7979, 6850, 2]
+// Dependencies: [7980, 6851, 2]
 // Exports: isLinkTrusted
 
-// Module 12005 (MarkupReactLinkUtils)
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7979 */;
+// Module 12016 (MarkupReactLinkUtils)
+import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup/MarkupReactLinkUtils.tsx");
@@ -22,7 +22,7 @@ export function isLinkTrusted(target) {
       }
       tmp = tmp5(tmp6, title);
     }
-    const tmp2Result = tmp2(6850);
+    const tmp2Result = tmp2(6851);
     title = tmp2Result.astToString(target.content);
   }
   return tmp;

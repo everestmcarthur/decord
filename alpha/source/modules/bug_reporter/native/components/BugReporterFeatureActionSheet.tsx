@@ -1,15 +1,15 @@
-// Module ID: 11034
-// Function ID: 11035
+// Module ID: 11044
+// Function ID: 11045
 // Name: BugReporterFeatureActionSheet
-// Dependencies: [32, 19, 17, 21, 5244, 575, 5761, 6948, 10996, 5670, 7352, 12, 6631, 7419, 10622, 7652, 7651, 1113, 7420, 7425, 2]
+// Dependencies: [32, 19, 17, 21, 5244, 575, 5762, 6949, 11006, 5671, 7353, 12, 6632, 7420, 10623, 7653, 7652, 1113, 7421, 7426, 2]
 // Exports: default
 
-// Module 11034 (BugReporterFeatureActionSheet)
+// Module 11044 (BugReporterFeatureActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import Text_Text from "Text/Text" /* 5761 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -61,11 +61,11 @@ let closure_10 = react.memo(function BugReporterFeature(item) {
       obj.hideActionSheet();
     }
   };
-  const TableRadioRow = item(6948).TableRadioRow;
-  obj2 = item(10996);
-  const obj3 = item(10996);
+  const TableRadioRow = item(6949).TableRadioRow;
+  obj2 = item(11006);
+  const obj3 = item(11006);
   featureId = obj3.getFeatureId(item);
-  obj4 = item(10996);
+  obj4 = item(11006);
   return closure_6(TableRadioRow, obj);
 });
 const result = size.fileFinishedImporting("modules/bug_reporter/native/components/BugReporterFeatureActionSheet.tsx");

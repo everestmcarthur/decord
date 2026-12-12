@@ -1,13 +1,13 @@
-// Module ID: 18680
-// Function ID: 18681
+// Module ID: 18699
+// Function ID: 18700
 // Name: TypingSubtitle
-// Dependencies: [19, 17, 21, 18679, 6754, 6804, 5761, 2]
+// Dependencies: [19, 17, 21, 18698, 6755, 6805, 5762, 2]
 // Exports: default
 
-// Module 18680 (TypingSubtitle)
+// Module 18699 (TypingSubtitle)
 import react_native from "react-native" /* 17 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6754 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18679 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 18698 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ export default function TypingSubtitle(arg0) {
     channelIconComponentWithGuild = tmpResult.getChannelIconComponentWithGuild(channel, guild);
   }
   if (channelIconComponentWithGuild == null) {
-    channelIconComponentWithGuild = tmp(6804).TextIcon;
+    channelIconComponentWithGuild = tmp(6805).TextIcon;
   }
   let tmp7 = null;
   const obj2 = { style: subtitleStyles.subtitleRow, children: items };
@@ -48,11 +48,11 @@ export default function TypingSubtitle(arg0) {
   items = [tmp7, ];
   let tmp5Result = null;
   const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, style: subtitleStyles.subtitleText, children: items2 };
-  const Text = tmp(5761).Text;
+  const Text = tmp(5762).Text;
   if (null != channelName) {
     const obj5 = { variant: "body-xs/medium", children: items1 };
     items1 = [channelName, "  \u00B7  "];
-    tmp5Result = tmp5(tmp(5761).Text, obj5);
+    tmp5Result = tmp5(tmp(5762).Text, obj5);
   }
   items2 = [tmp5Result, text];
   items[1] = React3(Text, obj4);

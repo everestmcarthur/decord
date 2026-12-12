@@ -1,11 +1,11 @@
-// Module ID: 13451
-// Function ID: 13452
+// Module ID: 13461
+// Function ID: 13462
 // Name: useChangelogIdFromChannel
-// Dependencies: [6167, 504, 2]
+// Dependencies: [6168, 504, 2]
 // Exports: default
 
-// Module 13451 (useChangelogIdFromChannel)
-import MessageStore from "MessageStore" /* 6167 */;
+// Module 13461 (useChangelogIdFromChannel)
+import MessageStore from "MessageStore" /* 6168 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

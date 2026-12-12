@@ -1,17 +1,17 @@
-// Module ID: 19166
-// Function ID: 19167
+// Module ID: 19192
+// Function ID: 19193
 // Name: ConjureConnectToolSheet
-// Dependencies: [19, 17, 21, 5244, 575, 19167, 7700, 5951, 5687, 1113, 4381, 7708, 7651, 5761, 6858, 5775, 19168, 2]
+// Dependencies: [19, 17, 21, 5244, 575, 19193, 7701, 5952, 5688, 1113, 4381, 7709, 7652, 5762, 6859, 5776, 19194, 2]
 // Exports: default
 
-// Module 19166 (ConjureConnectToolSheet)
+// Module 19192 (ConjureConnectToolSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import AlertModal from "AlertModal" /* 5687 */;
-import ToastUtils from "ToastUtils" /* 5951 */;
-import ClipboardUtils from "ClipboardUtils" /* 7700 */;
+import AlertModal from "AlertModal" /* 5688 */;
+import ToastUtils from "ToastUtils" /* 5952 */;
+import ClipboardUtils from "ClipboardUtils" /* 7701 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -69,7 +69,7 @@ export default function ConjureConnectToolSheet(projectId) {
   mint = undefined;
   projectId = projectId.projectId;
   let tmp = closure_7();
-  let obj = connection(19167);
+  let obj = connection(19193);
   const mcpConnectionPanel = obj.useMcpConnectionPanel(projectId);
   connection = mcpConnectionPanel.connection;
   ({ loading, mint } = mcpConnectionPanel);
@@ -105,51 +105,51 @@ export default function ConjureConnectToolSheet(projectId) {
     showConfirmModal(obj);
   }, items1);
   let obj2 = { header: closure_5(BottomSheetTitleHeader, obj3), children: closure_6(View, obj4) };
-  const ActionSheet = connection(7708).ActionSheet;
+  const ActionSheet = connection(7709).ActionSheet;
   obj3 = { title: intl.string(mint(4381)["7937yd"]) };
-  BottomSheetTitleHeader = connection(7651).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = connection(7652).BottomSheetTitleHeader;
   intl = connection(1113).intl;
   obj4 = { style: tmp.content, children: items2 };
   const obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(mint(4381).WltAg2) };
-  const Text = connection(5761).Text;
+  const Text = connection(5762).Text;
   intl2 = connection(1113).intl;
   items2 = [closure_5(Text, obj5), , ];
   if (null != connection) {
     const obj6 = { style: tmp.section, children: items3 };
     const obj7 = { variant: "body-xs/semibold", color: "text-muted", children: intl4.string(mint(4381).UCwV3L) };
-    const Text3 = tmp2(5761).Text;
+    const Text3 = tmp2(5762).Text;
     intl4 = tmp2(1113).intl;
     items3 = [closure_5(Text3, obj7), , , ];
-    const obj8 = { variant: "primary", children: closure_5(connection(5761).Text, obj9) };
-    const Card = tmp2(6858).Card;
+    const obj8 = { variant: "primary", children: closure_5(connection(5762).Text, obj9) };
+    const Card = tmp2(6859).Card;
     obj9 = { variant: "body-sm/normal", color: "text-default", selectable: true, children: connection.url };
     items3[1] = closure_5(Card, obj8);
     const obj10 = { style: tmp.actions, children: items4 };
     const obj11 = { style: tmp.action, children: closure_5(Button, obj12) };
     obj12 = { variant: "primary", size: "md", text: intl5.string(connection(1113).t.OpuAlK), onPress: callback };
-    Button = tmp2(5775).Button;
+    Button = tmp2(5776).Button;
     intl5 = tmp2(1113).intl;
     items4 = [closure_5(View, obj11), ];
     const obj13 = { style: tmp.action, children: closure_5(Button2, obj14) };
     obj14 = { variant: "secondary", size: "md", text: intl6.string(mint(4381).FBKOBq), loading, onPress: callback1 };
-    Button2 = tmp2(5775).Button;
+    Button2 = tmp2(5776).Button;
     intl6 = tmp2(1113).intl;
     items4[1] = closure_5(View, obj13);
     items3[2] = closure_6(View, obj10);
     const obj15 = { variant: "body-xs/normal", color: "text-muted", children: format(EQ8k1i, obj16) };
-    const Text4 = tmp2(5761).Text;
+    const Text4 = tmp2(5762).Text;
     const intl7 = tmp2(1113).intl;
     format = intl7.format;
     obj16 = { time: tmp2Result.formatMcpConnectionExpiry(connection) };
     EQ8k1i = tmp8(4381).EQ8k1i;
-    tmp2Result = connection(19168);
+    tmp2Result = connection(19194);
     items3[3] = closure_5(Text4, obj15);
     tmp7Result = tmp9(tmp10, obj6);
   } else {
     tmp7Result = null;
     if (loading) {
       const obj17 = { variant: "body-sm/normal", color: "text-muted", children: intl3.string(mint(4381).Q6xQTM) };
-      const Text2 = tmp2(5761).Text;
+      const Text2 = tmp2(5762).Text;
       intl3 = tmp2(1113).intl;
       tmp7Result = tmp7(Text2, obj17);
     }
@@ -160,7 +160,7 @@ export default function ConjureConnectToolSheet(projectId) {
     const obj18 = { style: tmp.failedRow, accessibilityRole: "alert", children: items5 };
     const obj19 = { style: tmp.failedText, children: closure_5(Text5, obj20) };
     obj20 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl8.string(mint(4381).IAF2eN) };
-    Text5 = tmp2(5761).Text;
+    Text5 = tmp2(5762).Text;
     intl8 = tmp2(1113).intl;
     items5 = [closure_5(View, obj19), ];
     const obj21 = {
@@ -172,7 +172,7 @@ export default function ConjureConnectToolSheet(projectId) {
           mint(false);
         }
     };
-    const Button3 = tmp2(5775).Button;
+    const Button3 = tmp2(5776).Button;
     intl9 = tmp2(1113).intl;
     items5[1] = closure_5(Button3, obj21);
     tmp9Result2 = tmp9(tmp10, obj18);

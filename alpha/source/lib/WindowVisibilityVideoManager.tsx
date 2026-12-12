@@ -1,15 +1,15 @@
-// Module ID: 5557
-// Function ID: 5558
+// Module ID: 5558
+// Function ID: 5559
 // Name: WindowVisibilityVideoManager
-// Dependencies: [5475, 5087, 3, 1088, 572, 5558, 5561, 5562, 2]
+// Dependencies: [5475, 5087, 3, 1088, 572, 5559, 5562, 5563, 2]
 
-// Module 5557 (WindowVisibilityVideoManager)
+// Module 5558 (WindowVisibilityVideoManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ExternalPipDefault from "ExternalPip" /* 5558 */;
-import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5561 */;
-import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5562 */;
+import ExternalPipDefault from "ExternalPip" /* 5559 */;
+import WindowVisibilityUtilsDefault from "WindowVisibilityUtils" /* 5562 */;
+import DesktopGamePerfExperiment from "DesktopGamePerfExperiment" /* 5563 */;
 import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
 import size from "module_2" /* 2 */;
 

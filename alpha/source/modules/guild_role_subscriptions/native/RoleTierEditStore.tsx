@@ -1,14 +1,14 @@
-// Module ID: 20907
-// Function ID: 20908
+// Module ID: 20929
+// Function ID: 20930
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1265, 1260, 7744, 5159, 5770, 17367, 2]
+// Dependencies: [32, 5, 1265, 1260, 7745, 5159, 5771, 17386, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 20907 (RoleTierEditStore)
+// Module 20929 (RoleTierEditStore)
 import react_native from "react-native" /* 1265 */;
 import _slicedToArray2 from "_slicedToArray" /* 5159 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7744 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17367 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7745 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17386 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5770)(() => {
+  tiers(5771)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {
@@ -91,7 +91,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -147,7 +147,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp21) {
             if (0 === c2) {

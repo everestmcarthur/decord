@@ -1,10 +1,10 @@
-// Module ID: 16943
-// Function ID: 16944
+// Module ID: 16962
+// Function ID: 16963
 // Name: FamilyCenterActivityCard
-// Dependencies: [19, 17, 8346, 1071, 21, 5244, 575, 12601, 8344, 8409, 12600, 1113, 2881, 1188, 16944, 5761, 12563, 5808, 16945, 2125, 10351, 16946, 16947, 12597, 5670, 5951, 5299, 9177, 1258, 13484, 16948, 16949, 16950, 16953, 16960, 2]
+// Dependencies: [19, 17, 8347, 1071, 21, 5244, 575, 12611, 8345, 8410, 12610, 1113, 2881, 1188, 16963, 5762, 12573, 5809, 16964, 2125, 10352, 16965, 16966, 12607, 5671, 5952, 5299, 9178, 1258, 13494, 16967, 16968, 16969, 16972, 16979, 2]
 // Exports: default
 
-// Module 16943 (FamilyCenterActivityCard)
+// Module 16962 (FamilyCenterActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,21 +12,21 @@ import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import useUserLinks from "useUserLinks" /* 8344 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8409 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10351 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12563 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 12600 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12601 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 16944 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16946 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 16947 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 16949 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 16950 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 16953 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import useUserLinks from "useUserLinks" /* 8345 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8410 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10352 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12573 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 12610 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12611 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 16963 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 16965 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 16966 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 16968 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 16969 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 16972 */;
 import react_mod from "react" /* 19 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8346 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8347 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -49,7 +49,7 @@ let obj8;
 let size;
 let size1;
 let tmp3;
-const Text_Text = tmp3(5761);
+const Text_Text = tmp3(5762);
 function FamilyCenterActivityCardPrefaceText() {
   let Icon2;
   let items;
@@ -89,7 +89,7 @@ function FamilyCenterActivityCardPrefaceText() {
   items = [tmp16, , ];
   const obj7 = { style: tmp.text, variant: "body-xs/semibold", color: "text-subtle", children: tmp19 };
   tmp19 = ageSpecificText;
-  const Text = tmp5(5761).Text;
+  const Text = tmp5(5762).Text;
   if (activeLinkUserIds.length > 1) {
     tmp19 = ageSpecificText;
     if (tmp4) {
@@ -223,7 +223,7 @@ class FamilyCenterActivityCardAccountSelect {
                 selectedItem: tmp.id,
                 hasIcons: false
               };
-              const tmp6 = asyncRequire(9177, dependencyMap.paths);
+              const tmp6 = asyncRequire(9178, dependencyMap.paths);
               intl = intl5.intl;
               openLazy(tmp6, FamilyCenterTeenAccountSelect, obj);
             }
@@ -336,7 +336,7 @@ export default function FamilyCenterActivityCard() {
   if (undefined === selectedTeenUser) {
     return null;
   } else {
-    const tmp2Result = tmp2(8409);
+    const tmp2Result = tmp2(8410);
     const sortedActivityTypeConfigs = tmp2Result.getSortedActivityTypeConfigs();
     const obj2 = { style: tmp.card, children: items };
     const obj3 = { style: tmp.preface, children: closure_8(FamilyCenterActivityCardPrefaceText, {}) };
@@ -383,7 +383,7 @@ export default function FamilyCenterActivityCard() {
     items2[2] = tmp11Result;
     items1[1] = closure_9(View, obj5);
     items[1] = closure_9(View, obj4);
-    const obj8 = { style: tmp.settingsControls, children: closure_8(tmp14(16960), {}) };
+    const obj8 = { style: tmp.settingsControls, children: closure_8(tmp14(16979), {}) };
     items[2] = closure_8(View, obj8);
     return closure_9(View, obj2);
   }

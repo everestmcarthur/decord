@@ -1,15 +1,15 @@
-// Module ID: 10915
-// Function ID: 10916
+// Module ID: 10925
+// Function ID: 10926
 // Name: ThreadNotificationSettings
-// Dependencies: [5093, 6099, 5178, 1112, 1071, 1407, 504, 2]
+// Dependencies: [5093, 6100, 5178, 1112, 1071, 1407, 504, 2]
 // Exports: useThreadNotificationSetting
 
-// Module 10915 (ThreadNotificationSettings)
+// Module 10925 (ThreadNotificationSettings)
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import size from "module_2" /* 2 */;
 

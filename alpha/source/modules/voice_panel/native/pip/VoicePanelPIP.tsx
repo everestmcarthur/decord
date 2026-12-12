@@ -1,27 +1,27 @@
-// Module ID: 20177
-// Function ID: 20178
+// Module ID: 20199
+// Function ID: 20200
 // Name: VoicePanelPIP
-// Dependencies: [19, 17, 5092, 5434, 8004, 11676, 11674, 20026, 5437, 5435, 21, 5244, 11675, 11686, 11684, 20089, 1659, 20025, 11680, 5772, 5787, 1188, 7023, 1712, 20097, 5558, 504, 5165, 9912, 9969, 8921, 1113, 20178, 6710, 20182, 20183, 5304, 2]
+// Dependencies: [19, 17, 5092, 5434, 8005, 11684, 11682, 20048, 5437, 5435, 21, 5244, 11683, 11694, 11692, 20111, 1659, 20047, 11688, 5773, 5788, 1188, 7024, 1712, 20119, 5559, 504, 5165, 9913, 9970, 8922, 1113, 20200, 6711, 20204, 20205, 5304, 2]
 // Exports: usePIPTileHandoff
 
-// Module 20177 (VoicePanelPIP)
+// Module 20199 (VoicePanelPIP)
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 5304 */;
 import FramesConstants from "FramesConstants" /* 5435 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9912 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9969 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11674 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11675 */;
-import VoicePanelPIPHandoff from "VoicePanelPIPHandoff" /* 11684 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11686 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 9970 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11683 */;
+import VoicePanelPIPHandoff from "VoicePanelPIPHandoff" /* 11692 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 11694 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import FramesStore from "FramesStore" /* 5434 */;
-import VoicePanelStore from "VoicePanelStore" /* 8004 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11676 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20026 */;
+import VoicePanelStore from "VoicePanelStore" /* 8005 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11684 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20048 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -538,7 +538,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(function() { /* body not rendered: F146903 */ });
+          found = allTouches.filter(function() { /* body not rendered: F147030 */ });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1383,12 +1383,12 @@ function usePIPTileHandoff() {
 let closure_41 = react.memo(function PIPWrapper(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
-  const pipHandoff = react.useContext(transitionCleanUp(11675)).pipHandoff;
-  const obj = transitionState(11686);
+  const pipHandoff = react.useContext(transitionCleanUp(11683)).pipHandoff;
+  const obj = transitionState(11694);
   const mode = obj.usePIPState().mode;
-  const obj2 = transitionState(11684);
+  const obj2 = transitionState(11692);
   const pIPCardsSettled = obj2.usePIPCardsSettled(pipHandoff);
-  const obj3 = transitionState(11684);
+  const obj3 = transitionState(11692);
   const pIPPanelLayoutCommitted = obj3.usePIPPanelLayoutCommitted(pipHandoff);
   const items = [transitionState, pIPPanelLayoutCommitted, transitionCleanUp];
   const effect = react.useEffect(() => {

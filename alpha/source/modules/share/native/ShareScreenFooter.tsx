@@ -1,14 +1,14 @@
-// Module ID: 15367
-// Function ID: 15368
+// Module ID: 15380
+// Function ID: 15381
 // Name: ShareScreenFooter
-// Dependencies: [19, 21, 14749, 14750, 5775, 14761, 2]
+// Dependencies: [19, 21, 14760, 14761, 5776, 14772, 2]
 // Exports: default
 
-// Module 15367 (ShareScreenFooter)
+// Module 15380 (ShareScreenFooter)
 import Fragment from "Fragment" /* 21 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 14749 */;
-import ShareFooterLayoutDefault from "ShareFooterLayout" /* 14750 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 14760 */;
+import ShareFooterLayoutDefault from "ShareFooterLayout" /* 14761 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

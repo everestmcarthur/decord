@@ -1,8 +1,8 @@
-// Module ID: 12360
-// Function ID: 12361
+// Module ID: 12370
+// Function ID: 12371
 // Dependencies: [2]
 
-// Module 12360
+// Module 12370
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/HighFiveSpotIllustration-1x.png.js");

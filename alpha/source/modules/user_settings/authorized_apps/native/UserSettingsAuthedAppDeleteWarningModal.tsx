@@ -1,14 +1,14 @@
-// Module ID: 13619
-// Function ID: 13620
+// Module ID: 13629
+// Function ID: 13630
 // Name: UserSettingsAuthedAppDeleteWarningModal
-// Dependencies: [21, 13620, 1113, 13621, 11859, 5687, 2]
+// Dependencies: [21, 13630, 1113, 13631, 11867, 5688, 2]
 // Exports: default
 
-// Module 13619 (UserSettingsAuthedAppDeleteWarningModal)
+// Module 13629 (UserSettingsAuthedAppDeleteWarningModal)
 import intl7 from "intl" /* 1113 */;
-import InfoBox from "InfoBox" /* 11859 */;
-import isSocialLayerApplication from "isSocialLayerApplication" /* 13620 */;
-import shouldWarnAuthorizedAppTwoWayDefault from "shouldWarnAuthorizedAppTwoWay" /* 13621 */;
+import InfoBox from "InfoBox" /* 11867 */;
+import isSocialLayerApplication from "isSocialLayerApplication" /* 13630 */;
+import shouldWarnAuthorizedAppTwoWayDefault from "shouldWarnAuthorizedAppTwoWay" /* 13631 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -72,13 +72,13 @@ export default function UserSettingsAuthedAppDeleteWarningModal(application) {
   items[1] = tmp12;
   const obj8 = { title: formatToPlainStringResult, content: formatToPlainStringResult1, extraContent: hasOwnProperty(React3, { children: items }), actions: hasOwnProperty(React3, obj9) };
   obj9 = { children: items1 };
-  const AlertModal = tmp(5687).AlertModal;
+  const AlertModal = tmp(5688).AlertModal;
   const obj10 = { variant: "destructive", text: intl5.string(intl7.t.xUqheM), onPress: onDelete };
-  const AlertActionButton = tmp(5687).AlertActionButton;
+  const AlertActionButton = tmp(5688).AlertActionButton;
   intl5 = tmp(1113).intl;
   items1 = [_false(AlertActionButton, obj10, "confirm"), ];
   const obj11 = { variant: "secondary", text: intl6.string(intl7.t["ETE/oC"]) };
-  const AlertActionButton2 = tmp(5687).AlertActionButton;
+  const AlertActionButton2 = tmp(5688).AlertActionButton;
   intl6 = tmp(1113).intl;
   items1[1] = _false(AlertActionButton2, obj11, "cancel");
   return _false(AlertModal, obj8);

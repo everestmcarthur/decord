@@ -1,23 +1,23 @@
-// Module ID: 13832
-// Function ID: 13833
+// Module ID: 13842
+// Function ID: 13843
 // Name: ThreadBrowserHooks
-// Dependencies: [32, 19, 13833, 5093, 5176, 5432, 6164, 8278, 5178, 1082, 8315, 504, 12, 1257, 11, 8277, 9122, 2]
+// Dependencies: [32, 19, 13843, 5093, 5176, 5432, 6165, 8279, 5178, 1082, 8316, 504, 12, 1257, 11, 8278, 9123, 2]
 // Exports: useActiveGuildThreads, useActiveThreadIds, useActiveThreads, useArchivedThreads, useTrackThreadBrowserTab
 
-// Module 13832 (ThreadBrowserHooks)
+// Module 13842 (ThreadBrowserHooks)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1082 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8277 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9122 */;
-import ReportToModChannelStore from "ReportToModChannelStore" /* 13833 */;
+import ThreadActionCreatorsDefault from "ThreadActionCreators" /* 8278 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9123 */;
+import ReportToModChannelStore from "ReportToModChannelStore" /* 13843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6164 */;
-import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8278 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
+import ArchivedThreadsStore from "ArchivedThreadsStore" /* 8279 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
 import size from "module_2" /* 2 */;
 

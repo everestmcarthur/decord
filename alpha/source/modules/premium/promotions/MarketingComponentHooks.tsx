@@ -1,13 +1,13 @@
-// Module ID: 10509
-// Function ID: 10510
+// Module ID: 10510
+// Function ID: 10511
 // Name: MarketingComponentHooks
-// Dependencies: [5245, 6049, 504, 5266, 2]
+// Dependencies: [5245, 6050, 504, 5266, 2]
 // Exports: getThemeAndReducedMotionAwareAssetUrl, useThemeAndReducedMotionAwareAssetUrl
 
-// Module 10509 (MarketingComponentHooks)
+// Module 10510 (MarketingComponentHooks)
 import get_initialized from "get initialized" /* 504 */;
 import themes from "themes" /* 5266 */;
-import useThemeDefault from "useTheme" /* 6049 */;
+import useThemeDefault from "useTheme" /* 6050 */;
 import AccessibilityStore from "AccessibilityStore" /* 5245 */;
 import size from "module_2" /* 2 */;
 

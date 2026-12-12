@@ -1,16 +1,16 @@
-// Module ID: 5991
-// Function ID: 5992
+// Module ID: 5992
+// Function ID: 5993
 // Name: StoreUtils
-// Dependencies: [5, 502, 2181, 2182, 2185, 1071, 5652, 5555, 1450, 5992, 5455, 1287, 1381, 1113, 2]
+// Dependencies: [5, 502, 2181, 2182, 2185, 1071, 5653, 5556, 1450, 5993, 5455, 1287, 1381, 1113, 2]
 // Exports: getAssetURL, getPrimarySKUForApplication, httpGetWithCountryCodeQuery, nativePlatformTypeToSKUOperatingSystem, skuOperatingSystemToText
 
-// Module 5991 (StoreUtils)
+// Module 5992 (StoreUtils)
 import intl4 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import BrowserUtils from "BrowserUtils" /* 5555 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5652 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5992 */;
+import BrowserUtils from "BrowserUtils" /* 5556 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5653 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import BillingInfoStore from "BillingInfoStore" /* 2181 */;
@@ -37,7 +37,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -88,7 +88,7 @@ let obj = function _waitForSubscriptionsToBeFetched() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp13) {
         c2 = 3;
         throw tmp13;
@@ -134,7 +134,7 @@ obj = function _httpGetWithCountryCodeQuery() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {

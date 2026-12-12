@@ -1,23 +1,23 @@
-// Module ID: 10788
-// Function ID: 10789
+// Module ID: 10789
+// Function ID: 10790
 // Name: InstantInviteFriendsList
-// Dependencies: [19, 1071, 21, 5244, 5845, 575, 1188, 1113, 6865, 5670, 5416, 5761, 10789, 7352, 7626, 2]
+// Dependencies: [19, 1071, 21, 5244, 5846, 575, 1188, 1113, 6866, 5671, 5416, 5762, 10790, 7353, 7627, 2]
 // Exports: default
 
-// Module 10788 (InstantInviteFriendsList)
+// Module 10789 (InstantInviteFriendsList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import Pressables from "Pressables" /* 6865 */;
-import InstantInviteRowDefault from "InstantInviteRow" /* 10789 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import Pressables from "Pressables" /* 6866 */;
+import InstantInviteRowDefault from "InstantInviteRow" /* 10790 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
-import TextStyles_mod from "TextStyles" /* 5845 */;
+import TextStyles_mod from "TextStyles" /* 5846 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

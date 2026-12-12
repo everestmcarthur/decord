@@ -1,25 +1,25 @@
-// Module ID: 12357
-// Function ID: 12358
+// Module ID: 12367
+// Function ID: 12368
 // Name: GameOrganizationJoinOutcomeModal
-// Dependencies: [19, 17, 11572, 21, 5244, 5808, 12358, 8046, 8048, 5760, 575, 12359, 5761, 12363, 12354, 5775, 12345, 12347, 1266, 7368, 6884, 12150, 2]
+// Dependencies: [19, 17, 11582, 21, 5244, 5809, 12368, 8047, 8049, 5761, 575, 12369, 5762, 12373, 12364, 5776, 12355, 12357, 1266, 7369, 6885, 12161, 2]
 // Exports: default
 
-// Module 12357 (GameOrganizationJoinOutcomeModal)
+// Module 12367 (GameOrganizationJoinOutcomeModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5760 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import components_Button_Button from "components/Button/Button" /* 5775 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
-import NavigatorHeader from "NavigatorHeader" /* 6884 */;
-import ModalScreen2 from "ModalScreen" /* 8046 */;
-import ModalContent2 from "ModalContent" /* 8048 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12345 */;
-import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12347 */;
-import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12358 */;
-import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12359 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import components_Button_Button from "components/Button/Button" /* 5776 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import NavigatorHeader from "NavigatorHeader" /* 6885 */;
+import ModalScreen2 from "ModalScreen" /* 8047 */;
+import ModalContent2 from "ModalContent" /* 8049 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12355 */;
+import useTrackGameOrganizationInviteJoinImpressionDefault from "useTrackGameOrganizationInviteJoinImpression" /* 12357 */;
+import useGameOrganizationJoinOutcomeDefault from "useGameOrganizationJoinOutcome" /* 12368 */;
+import HighFiveSpotIllustration from "HighFiveSpotIllustration" /* 12369 */;
 import react from "react" /* 19 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11572 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11582 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
@@ -31,7 +31,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const GameOrganizationJoinOutcomeChecklistDefault = tmp2(12363);
+const GameOrganizationJoinOutcomeChecklistDefault = tmp2(12373);
 function closeGameOrganizationJoinOutcomeModal() {
   const obj = ModalActionCreatorsDefault;
   obj.popWithKey(hasOwnProperty);
@@ -74,7 +74,7 @@ function GameOrganizationJoinOutcomeScreen(arg0) {
   items[1] = metroImportDefault(Stack2, obj3);
   items2 = [metroRequire(ModalContent, obj7), ];
   const obj8 = { children: metroRequire(components_Button_Button.Button, obj9) };
-  const ModalFooter = tmp6(12354).ModalFooter;
+  const ModalFooter = tmp6(12364).ModalFooter;
   obj9 = { text: cta.text, size: "lg", onPress: cta.action, disabled: isWaitingForGuild, loading: isWaitingForGuild };
   items2[1] = metroRequire(ModalFooter, obj8);
   return metroImportDefault(ModalScreen, obj6);
@@ -94,7 +94,7 @@ export default function GameOrganizationJoinOutcomeModal(code) {
   useResolvedGameOrganizationInviteDefault(code);
   const tmp2 = useTrackGameOrganizationInviteJoinImpressionDefault;
   tmp2(obj);
-  let obj2 = code(7368);
+  let obj2 = code(7369);
   const items = [code, result];
   const navigatorScreens = obj2.useNavigatorScreens(() => {
     let obj3;
@@ -115,5 +115,5 @@ export default function GameOrganizationJoinOutcomeModal(code) {
     return obj;
   }, items);
   let obj3 = { screens: navigatorScreens, initialRouteName: constants2.OUTCOME, gradientColor: "purple" };
-  return closure_6(code(12150).Modal, obj3);
+  return closure_6(code(12161).Modal, obj3);
 };

@@ -1,13 +1,13 @@
-// Module ID: 8032
-// Function ID: 8033
+// Module ID: 8033
+// Function ID: 8034
 // Name: useCanRing
-// Dependencies: [502, 8033, 5093, 5186, 1071, 504, 2]
+// Dependencies: [502, 8034, 5093, 5186, 1071, 504, 2]
 // Exports: canRingUsersInChannel, useCanRing
 
-// Module 8032 (useCanRing)
+// Module 8033 (useCanRing)
 import Constants from "Constants" /* 1071 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8033 */;
+import CallStore from "CallStore" /* 8034 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import size from "module_2" /* 2 */;

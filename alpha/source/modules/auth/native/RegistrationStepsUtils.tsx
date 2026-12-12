@@ -1,35 +1,35 @@
-// Module ID: 18206
-// Function ID: 18207
+// Module ID: 18225
+// Function ID: 18226
 // Name: RegistrationStepsUtils
-// Dependencies: [5, 19, 16748, 5910, 18207, 18208, 1071, 21, 1266, 18209, 18214, 18215, 18227, 18228, 18234, 7322, 18236, 18237, 7418, 7415, 18241, 18242, 18248, 18249, 1507, 2159, 18217, 5914, 7328, 18256, 2]
+// Dependencies: [5, 19, 16767, 5911, 18226, 18227, 1071, 21, 1266, 18228, 18233, 18234, 18246, 18247, 18253, 7323, 18255, 18256, 7419, 7416, 18260, 18261, 18267, 18268, 1507, 2159, 18236, 5915, 7329, 18275, 2]
 // Exports: getAllAuthScreens, getNextRegistrationTransitionStep, getPreviousAuthState, getPreviousRegistrationTransitionStep, getRegistrationSteps, handleNextOrSubmitRegistration
 
-// Module 18206 (RegistrationStepsUtils)
+// Module 18225 (RegistrationStepsUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import Link from "Link" /* 1507 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5910 */;
-import LoginDefault from "Login" /* 7322 */;
-import WelcomeDefault from "Welcome" /* 18209 */;
-import RegistrationUtils from "RegistrationUtils" /* 18214 */;
-import RegisterIdentity from "RegisterIdentity" /* 18215 */;
-import register from "register" /* 18217 */;
-import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18227 */;
-import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18228 */;
-import VerifyPhoneDefault from "VerifyPhone" /* 18234 */;
-import components_MFADefault from "components/MFA" /* 18236 */;
-import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18237 */;
-import ExternalLinkDefault from "ExternalLink" /* 18241 */;
-import RegisterAgeGateDefault from "RegisterAgeGate" /* 18242 */;
-import AgeGateUnderageDefault from "AgeGateUnderage" /* 18248 */;
-import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18249 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5911 */;
+import LoginDefault from "Login" /* 7323 */;
+import WelcomeDefault from "Welcome" /* 18228 */;
+import RegistrationUtils from "RegistrationUtils" /* 18233 */;
+import RegisterIdentity from "RegisterIdentity" /* 18234 */;
+import register from "register" /* 18236 */;
+import RegisterDisplayNameDefault from "RegisterDisplayName" /* 18246 */;
+import RegisterAccountInformationDefault from "RegisterAccountInformation" /* 18247 */;
+import VerifyPhoneDefault from "VerifyPhone" /* 18253 */;
+import components_MFADefault from "components/MFA" /* 18255 */;
+import AccountDisabledOrDeletionScheduledDefault from "AccountDisabledOrDeletionScheduled" /* 18256 */;
+import ExternalLinkDefault from "ExternalLink" /* 18260 */;
+import RegisterAgeGateDefault from "RegisterAgeGate" /* 18261 */;
+import AgeGateUnderageDefault from "AgeGateUnderage" /* 18267 */;
+import CompanionRemoteAuth from "CompanionRemoteAuth" /* 18268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16748 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18207 */;
-import RegistrationConstants from "RegistrationConstants" /* 18208 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16767 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18226 */;
+import RegistrationConstants from "RegistrationConstants" /* 18227 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c7, c8, state;
@@ -68,7 +68,7 @@ let obj = function _handleNextOrSubmitRegistration() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let obj = function _handleNextOrSubmitRegistration() {
           return obj;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp11) {
         c3 = 3;
         throw tmp11;
@@ -136,7 +136,7 @@ obj = function _handleRegistrationSubmit() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c6;
@@ -195,7 +195,7 @@ obj = function _handleRegistrationSubmit() {
               }
             } else {
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } else if (arg0 === 1) {
             c8 = 3;
@@ -213,7 +213,7 @@ obj = function _handleRegistrationSubmit() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } catch (tmp46) {
         closure_5 = tmp46;

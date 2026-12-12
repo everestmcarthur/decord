@@ -1,15 +1,15 @@
-// Module ID: 11586
-// Function ID: 11587
+// Module ID: 11596
+// Function ID: 11597
 // Name: useReactionPermissions
-// Dependencies: [32, 5177, 5156, 6075, 5176, 1071, 504, 5182, 8486, 7774, 11587, 2]
+// Dependencies: [32, 5177, 5156, 6076, 5176, 1071, 504, 5182, 8487, 7775, 11597, 2]
 // Exports: default
 
-// Module 11586 (useReactionPermissions)
+// Module 11596 (useReactionPermissions)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import LurkingStore from "LurkingStore" /* 5177 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6075 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
 import size from "module_2" /* 2 */;
 

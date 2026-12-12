@@ -1,22 +1,22 @@
-// Module ID: 19693
-// Function ID: 19694
+// Module ID: 19715
+// Function ID: 19716
 // Name: FriendsNavigator
-// Dependencies: [19, 21, 10693, 5244, 575, 9098, 9088, 13618, 1113, 9758, 7368, 19694, 19700, 19703, 19704, 19705, 19716, 19717, 19718, 19720, 19723, 19724, 5411, 7325, 5201, 5304, 11985, 2]
+// Dependencies: [19, 21, 10694, 5244, 575, 9099, 9089, 13628, 1113, 9759, 7369, 19716, 19722, 19725, 19726, 19727, 19738, 19739, 19740, 19742, 19745, 19746, 5411, 7326, 5201, 5304, 11996, 2]
 // Exports: default
 
-// Module 19693 (FriendsNavigator)
+// Module 19715 (FriendsNavigator)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1113 */;
 import DeviceUtils from "DeviceUtils" /* 5201 */;
 import native from "native" /* 5304 */;
 import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7325 */;
-import HeaderShared from "HeaderShared" /* 9088 */;
-import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9098 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13618 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
+import HeaderShared from "HeaderShared" /* 9089 */;
+import PressableNavigatorButtonWrapperDefault from "PressableNavigatorButtonWrapper" /* 9099 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13628 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10693 */;
+import NativeStackView from "NativeStackView" /* 10694 */;
 import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
@@ -27,7 +27,7 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp;
-const AppFrameContainerDefault = tmp(11985);
+const AppFrameContainerDefault = tmp(11996);
 function RequestsSettingsModalButton(onPress) {
   let HeaderIconButton;
   let intl;

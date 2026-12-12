@@ -1,9 +1,9 @@
-// Module ID: 17432
-// Function ID: 17433
+// Module ID: 17451
+// Function ID: 17452
 // Name: SettingsAppearanceConstants
 // Dependencies: [2]
 
-// Module 17432 (SettingsAppearanceConstants)
+// Module 17451 (SettingsAppearanceConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceConstants.tsx");

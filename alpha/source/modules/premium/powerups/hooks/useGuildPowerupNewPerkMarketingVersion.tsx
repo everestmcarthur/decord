@@ -1,16 +1,16 @@
-// Module ID: 13517
-// Function ID: 13518
+// Module ID: 13527
+// Function ID: 13528
 // Name: useGuildPowerupNewPerkMarketingVersion
-// Dependencies: [19, 5115, 5176, 8524, 1071, 7771, 504, 8443, 9253, 2]
+// Dependencies: [19, 5115, 5176, 8525, 1071, 7772, 504, 8444, 9254, 2]
 // Exports: default
 
-// Module 13517 (useGuildPowerupNewPerkMarketingVersion)
-import Powerups from "Powerups" /* 8443 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9253 */;
+// Module 13527 (useGuildPowerupNewPerkMarketingVersion)
+import Powerups from "Powerups" /* 8444 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9254 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5115 */;
 import PermissionStore from "PermissionStore" /* 5176 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8524 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8525 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

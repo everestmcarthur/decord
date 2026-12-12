@@ -1,12 +1,12 @@
-// Module ID: 18408
-// Function ID: 18409
+// Module ID: 18427
+// Function ID: 18428
 // Name: useStickyServerHeaderSubtitle
-// Dependencies: [5621, 1071, 504, 2]
+// Dependencies: [5622, 1071, 504, 2]
 // Exports: default
 
-// Module 18408 (useStickyServerHeaderSubtitle)
+// Module 18427 (useStickyServerHeaderSubtitle)
 import Constants from "Constants" /* 1071 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5621 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

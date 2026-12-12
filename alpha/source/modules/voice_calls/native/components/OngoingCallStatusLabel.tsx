@@ -1,14 +1,14 @@
-// Module ID: 14696
-// Function ID: 14697
+// Module ID: 14707
+// Function ID: 14708
 // Name: OngoingCallStatusLabel
-// Dependencies: [19, 502, 8033, 5445, 21, 504, 1113, 14695, 1188, 2]
+// Dependencies: [19, 502, 8034, 5445, 21, 504, 1113, 14706, 1188, 2]
 // Exports: default
 
-// Module 14696 (OngoingCallStatusLabel)
+// Module 14707 (OngoingCallStatusLabel)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8033 */;
+import CallStore from "CallStore" /* 8034 */;
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 

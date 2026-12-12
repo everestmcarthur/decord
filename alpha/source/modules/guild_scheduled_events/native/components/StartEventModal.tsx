@@ -1,20 +1,20 @@
-// Module ID: 14670
-// Function ID: 14671
+// Module ID: 14681
+// Function ID: 14682
 // Name: StartEventModal
-// Dependencies: [5, 32, 19, 17, 5093, 5115, 5099, 9153, 21, 5244, 575, 5808, 6865, 1113, 1188, 7458, 5761, 14669, 504, 9150, 14671, 7624, 8037, 14674, 5775, 2]
+// Dependencies: [5, 32, 19, 17, 5093, 5115, 5099, 9154, 21, 5244, 575, 5809, 6866, 1113, 1188, 7459, 5762, 14680, 504, 9151, 14682, 7625, 8038, 14685, 5776, 2]
 // Exports: default
 
-// Module 14670 (StartEventModal)
+// Module 14681 (StartEventModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5808 */;
-import Pressables from "Pressables" /* 6865 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7458 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9153 */;
-import GuildEventCardDefault from "GuildEventCard" /* 14669 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+import Pressables from "Pressables" /* 6866 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7459 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9154 */;
+import GuildEventCardDefault from "GuildEventCard" /* 14680 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -137,7 +137,7 @@ export default function StartEventModal(event) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ export default function StartEventModal(event) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp10) {
           c0 = 3;
           throw tmp10;

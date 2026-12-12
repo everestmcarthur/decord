@@ -1,25 +1,25 @@
-// Module ID: 16743
-// Function ID: 16744
+// Module ID: 16762
+// Function ID: 16763
 // Name: AccountUsernameSetting
-// Dependencies: [19, 1389, 8484, 1071, 21, 504, 5299, 12555, 5761, 11874, 1113, 16744, 2]
+// Dependencies: [19, 1389, 8485, 1071, 21, 504, 5299, 12565, 5762, 11882, 1113, 16763, 2]
 
-// Module 16743 (AccountUsernameSetting)
+// Module 16762 (AccountUsernameSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
-import SettingsConstants from "SettingsConstants" /* 8484 */;
-import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 12555 */;
+import SettingsConstants from "SettingsConstants" /* 8485 */;
+import AutomodQuarantineUtils from "AutomodQuarantineUtils" /* 12565 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SettingBuilders from "SettingBuilders" /* 11874 */;
+import SettingBuilders from "SettingBuilders" /* 11882 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const Text_Text = tmp(5761);
+const Text_Text = tmp(5762);
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const UserSettingsSections = Constants.UserSettingsSections;
 const jsx = Fragment.jsx;

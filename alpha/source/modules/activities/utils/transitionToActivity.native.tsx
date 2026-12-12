@@ -1,22 +1,22 @@
-// Module ID: 9923
-// Function ID: 9924
+// Module ID: 9924
+// Function ID: 9925
 // Name: transitionToActivity
-// Dependencies: [9924, 5092, 5437, 9925, 5165, 5415, 9930, 11827, 12291, 5804, 9934, 5670, 9969, 2]
+// Dependencies: [9925, 5092, 5437, 9926, 5165, 5415, 9931, 11835, 12302, 5805, 9935, 5671, 9970, 2]
 // Exports: default
 
-// Module 9923 (transitionToActivity)
+// Module 9924 (transitionToActivity)
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5165 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5670 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5804 */;
-import ChannelCallStore from "ChannelCallStore" /* 9924 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9925 */;
-import ChannelCallModalDefault from "ChannelCallModal" /* 9930 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9934 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9969 */;
-import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11827 */;
-import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12291 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
+import ChannelCallStore from "ChannelCallStore" /* 9925 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 9926 */;
+import ChannelCallModalDefault from "ChannelCallModal" /* 9931 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 9935 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 9970 */;
+import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11835 */;
+import openChannelCallModalForChannelIdDefault from "openChannelCallModalForChannelId" /* 12302 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
 import size from "module_2" /* 2 */;
 

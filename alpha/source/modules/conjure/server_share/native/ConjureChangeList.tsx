@@ -1,26 +1,26 @@
-// Module ID: 19433
-// Function ID: 19434
+// Module ID: 19455
+// Function ID: 19456
 // Name: ConjureChangeList
-// Dependencies: [19, 17, 21, 12130, 6830, 17761, 8083, 7923, 10876, 6813, 12423, 10878, 10798, 10749, 5244, 575, 5760, 5761, 1113, 4381, 2]
+// Dependencies: [19, 17, 21, 12141, 6831, 17780, 8084, 7924, 10886, 6814, 12433, 10888, 10799, 10750, 5244, 575, 5761, 5762, 1113, 4381, 2]
 // Exports: default
 
-// Module 19433 (ConjureChangeList)
+// Module 19455 (ConjureChangeList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import Stack_Stack from "Stack/Stack" /* 5760 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import GroupIcon from "GroupIcon" /* 6813 */;
-import AppsIcon from "AppsIcon" /* 6830 */;
-import GameControllerIcon from "GameControllerIcon" /* 7923 */;
-import IdCardIcon from "IdCardIcon" /* 8083 */;
-import SettingsIcon from "SettingsIcon" /* 10749 */;
-import ServerIcon from "ServerIcon" /* 10798 */;
-import ShieldIcon from "ShieldIcon" /* 10876 */;
-import MagicWandIcon from "MagicWandIcon" /* 10878 */;
-import RobotIcon from "RobotIcon" /* 12130 */;
-import UserIcon from "UserIcon" /* 12423 */;
-import BeakerIcon from "BeakerIcon" /* 17761 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import GroupIcon from "GroupIcon" /* 6814 */;
+import AppsIcon from "AppsIcon" /* 6831 */;
+import GameControllerIcon from "GameControllerIcon" /* 7924 */;
+import IdCardIcon from "IdCardIcon" /* 8084 */;
+import SettingsIcon from "SettingsIcon" /* 10750 */;
+import ServerIcon from "ServerIcon" /* 10799 */;
+import ShieldIcon from "ShieldIcon" /* 10886 */;
+import MagicWandIcon from "MagicWandIcon" /* 10888 */;
+import RobotIcon from "RobotIcon" /* 12141 */;
+import UserIcon from "UserIcon" /* 12433 */;
+import BeakerIcon from "BeakerIcon" /* 17780 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

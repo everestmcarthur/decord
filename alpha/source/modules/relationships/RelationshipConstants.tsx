@@ -1,9 +1,9 @@
-// Module ID: 8020
-// Function ID: 8021
+// Module ID: 8021
+// Function ID: 8022
 // Name: RelationshipConstants
 // Dependencies: [2]
 
-// Module 8020 (RelationshipConstants)
+// Module 8021 (RelationshipConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/relationships/RelationshipConstants.tsx");

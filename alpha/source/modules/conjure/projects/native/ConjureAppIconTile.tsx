@@ -1,14 +1,14 @@
-// Module ID: 11806
-// Function ID: 11807
+// Module ID: 11814
+// Function ID: 11815
 // Name: ConjureAppIconTile
-// Dependencies: [19, 17, 21, 5244, 11807, 11809, 5761, 6830, 2]
+// Dependencies: [19, 17, 21, 5244, 11815, 11817, 5762, 6831, 2]
 // Exports: default
 
-// Module 11806 (ConjureAppIconTile)
+// Module 11814 (ConjureAppIconTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11807 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11809 */;
+import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11815 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11817 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5244 */;
 import size_mod from "module_2" /* 2 */;
@@ -39,10 +39,10 @@ export default function ConjureAppIconTile(size) {
   const tmp4 = closure_5(size, obj.conjureProjectIconMetrics(size).glyphSize, backgroundColor, foregroundColor);
   if (null != character) {
     const obj3 = { variant: "heading-sm/semibold", color: "none", style: tmp4.character, allowFontScaling: false, children: character };
-    tmp5Result = tmp5(tmp3(5761).Text, obj3);
+    tmp5Result = tmp5(tmp3(5762).Text, obj3);
   } else {
     const obj4 = { size: "custom", style: tmp4.glyph, color: foregroundColor };
-    tmp5Result = tmp5(tmp3(6830).AppsIcon, obj4);
+    tmp5Result = tmp5(tmp3(6831).AppsIcon, obj4);
   }
   return <tmp6 style={tmp4.tile} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">{tmp5Result}</tmp6>;
 };

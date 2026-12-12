@@ -1,14 +1,14 @@
-// Module ID: 20671
-// Function ID: 20672
+// Module ID: 20693
+// Function ID: 20694
 // Name: SoundboardWaveformTrimFrame
-// Dependencies: [19, 17, 21, 575, 20663, 5244, 1659, 7023, 1113, 2]
+// Dependencies: [19, 17, 21, 575, 20685, 5244, 1659, 7024, 1113, 2]
 // Exports: default, getTrimInMs, getTrimWindowLimits
 
-// Module 20671 (SoundboardWaveformTrimFrame)
+// Module 20693 (SoundboardWaveformTrimFrame)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7023 */;
-import SoundboardAudioNative from "SoundboardAudioNative" /* 20663 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import SoundboardAudioNative from "SoundboardAudioNative" /* 20685 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;

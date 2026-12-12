@@ -1,20 +1,20 @@
-// Module ID: 16635
-// Function ID: 16636
+// Module ID: 16654
+// Function ID: 16655
 // Name: usePremiumTryItOutPresetShuffle
-// Dependencies: [19, 8715, 1071, 6049, 5251, 16636, 8722, 16551, 7359, 1258, 1113, 2]
+// Dependencies: [19, 8716, 1071, 6050, 5251, 16655, 8723, 16570, 7360, 1258, 1113, 2]
 // Exports: default
 
-// Module 16635 (usePremiumTryItOutPresetShuffle)
+// Module 16654 (usePremiumTryItOutPresetShuffle)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import shared from "shared" /* 5251 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7359 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8722 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16551 */;
-import TryItOutPresets from "TryItOutPresets" /* 16636 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 8723 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16570 */;
+import TryItOutPresets from "TryItOutPresets" /* 16655 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8715 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8716 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -22,7 +22,7 @@ const result = size.fileFinishedImporting("modules/user_profile/hooks/usePremium
 
 export default function usePremiumTryItOutPresetShuffle() {
   let callback;
-  const tmp = callback(6049)();
+  const tmp = callback(6050)();
   let obj = shared;
   const isThemeLightResult = obj.isThemeLight(tmp);
   require = isThemeLightResult;

@@ -1,15 +1,15 @@
-// Module ID: 8459
-// Function ID: 8460
+// Module ID: 8460
+// Function ID: 8461
 // Name: GuildSpaceSystemMessageUtils
-// Dependencies: [5187, 1389, 8460, 8461, 5856, 1113, 5164, 8462, 2]
+// Dependencies: [5187, 1389, 8461, 8462, 5857, 1113, 5164, 8463, 2]
 // Exports: stringifyGuildSpaceSystemMessage
 
-// Module 8459 (GuildSpaceSystemMessageUtils)
+// Module 8460 (GuildSpaceSystemMessageUtils)
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5164 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
-import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8460 */;
-import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8461 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8462 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import PopularMusicSystemMessageTypes from "PopularMusicSystemMessageTypes" /* 8461 */;
+import PopularMusicSystemMessageCopy from "PopularMusicSystemMessageCopy" /* 8462 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8463 */;
 import MessageRecord from "MessageRecord" /* 5187 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
@@ -110,7 +110,7 @@ export function stringifyGuildSpaceSystemMessage(message5, channel) {
       obj6 = NicknameUtilsDefault;
       const tmp31 = importDefault;
       if (guildSpaceLeaderboardMessage.data.event === GuildLeaderboardTypes.GuildSpaceLeaderboardEvent.LEADER_CHANGED) {
-        const tmp31Result = tmp31(5856);
+        const tmp31Result = tmp31(5857);
         str = tmp31Result.getName(guildId, channel_id, guildSpaceLeaderboardMessage.previousLeader);
       }
       const leaderboardSystemMessage = getLeaderboardSystemMessage(data, obj2);

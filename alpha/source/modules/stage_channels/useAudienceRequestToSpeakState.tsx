@@ -1,10 +1,10 @@
-// Module ID: 5850
-// Function ID: 5851
+// Module ID: 5851
+// Function ID: 5852
 // Name: useAudienceRequestToSpeakState
 // Dependencies: [5445, 504, 2]
 // Exports: default, getAudienceRequestToSpeakState
 
-// Module 5850 (useAudienceRequestToSpeakState)
+// Module 5851 (useAudienceRequestToSpeakState)
 import VoiceStateStore from "VoiceStateStore" /* 5445 */;
 import size from "module_2" /* 2 */;
 

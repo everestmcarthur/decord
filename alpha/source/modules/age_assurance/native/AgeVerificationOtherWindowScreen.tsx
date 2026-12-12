@@ -1,18 +1,18 @@
-// Module ID: 8096
-// Function ID: 8097
+// Module ID: 8097
+// Function ID: 8098
 // Name: AgeVerificationOtherWindowScreen
-// Dependencies: [19, 21, 5244, 1113, 3603, 8046, 8048, 5760, 7340, 575, 5761, 2]
+// Dependencies: [19, 21, 5244, 1113, 3603, 8047, 8049, 5761, 7341, 575, 5762, 2]
 // Exports: default
 
-// Module 8096 (AgeVerificationOtherWindowScreen)
+// Module 8097 (AgeVerificationOtherWindowScreen)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef3603 from "module_3603" /* 3603 */;
-import Stack_Stack from "Stack/Stack" /* 5760 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import MobilePhoneIcon2 from "MobilePhoneIcon" /* 7340 */;
-import ModalScreen2 from "ModalScreen" /* 8046 */;
-import ModalContent2 from "ModalContent" /* 8048 */;
+import Stack_Stack from "Stack/Stack" /* 5761 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import MobilePhoneIcon2 from "MobilePhoneIcon" /* 7341 */;
+import ModalScreen2 from "ModalScreen" /* 8047 */;
+import ModalContent2 from "ModalContent" /* 8049 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;

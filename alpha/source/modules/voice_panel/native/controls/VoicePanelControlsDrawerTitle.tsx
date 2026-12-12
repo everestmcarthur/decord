@@ -1,15 +1,15 @@
-// Module ID: 13254
-// Function ID: 13255
+// Module ID: 13264
+// Function ID: 13265
 // Name: VoicePanelControlsDrawerTitle
-// Dependencies: [19, 17, 11674, 21, 5244, 575, 1659, 6710, 13255, 5761, 2]
+// Dependencies: [19, 17, 11682, 21, 5244, 575, 1659, 6711, 13265, 5762, 2]
 
-// Module 13254 (VoicePanelControlsDrawerTitle)
+// Module 13264 (VoicePanelControlsDrawerTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import NativeViewDefault from "NativeView" /* 6710 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11674 */;
-import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13255 */;
+import NativeViewDefault from "NativeView" /* 6711 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11682 */;
+import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13265 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5244 */;
@@ -24,7 +24,7 @@ let obj3;
 let tmp12;
 let tmp2;
 const _modDef1659 = tmp12(1659);
-const Text_Text = tmp2(5761);
+const Text_Text = tmp2(5762);
 const StyleSheet = react_native.StyleSheet;
 const CONTROLS_DRAWER_HEADER_SIZE = VoicePanelControlsConstants.CONTROLS_DRAWER_HEADER_SIZE;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);

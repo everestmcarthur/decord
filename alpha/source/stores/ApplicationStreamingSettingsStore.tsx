@@ -1,9 +1,9 @@
-// Module ID: 5640
-// Function ID: 5641
+// Module ID: 5641
+// Function ID: 5642
 // Name: ApplicationStreamingSettingsStore
 // Dependencies: [5546, 5451, 504, 572, 2]
 
-// Module 5640 (ApplicationStreamingSettingsStore)
+// Module 5641 (ApplicationStreamingSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 5451 */;

@@ -1,12 +1,12 @@
-// Module ID: 11913
-// Function ID: 11914
+// Module ID: 11921
+// Function ID: 11922
 // Name: ConjureSharedProjectStore
-// Dependencies: [504, 5883, 572, 2]
+// Dependencies: [504, 5884, 572, 2]
 
-// Module 11913 (ConjureSharedProjectStore)
+// Module 11921 (ConjureSharedProjectStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectLink from "conjureProjectLink" /* 5883 */;
+import conjureProjectLink from "conjureProjectLink" /* 5884 */;
 import size from "module_2" /* 2 */;
 
 const map = new Map();

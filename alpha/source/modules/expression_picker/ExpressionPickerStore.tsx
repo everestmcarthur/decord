@@ -1,14 +1,14 @@
-// Module ID: 18825
-// Function ID: 18826
+// Module ID: 18844
+// Function ID: 18845
 // Name: ExpressionPickerStore
-// Dependencies: [1229, 5769, 1260, 5831, 1265, 11093, 2]
+// Dependencies: [1229, 5770, 1260, 5832, 1265, 11103, 2]
 // Exports: closeExpressionPicker, openExpressionPicker, setExpressionPickerView, setSearchQuery, setShowEmojiPacks, toggleExpressionPicker, toggleMultiExpressionPicker
 
-// Module 18825 (ExpressionPickerStore)
+// Module 18844 (ExpressionPickerStore)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import uniqueIdDefault from "uniqueId" /* 5769 */;
+import uniqueIdDefault from "uniqueId" /* 5770 */;
 import module_1260_mod from "module_1260" /* 1260 */;
-import combine from "combine" /* 5831 */;
+import combine from "combine" /* 5832 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -66,7 +66,7 @@ export function closeExpressionPicker(arg0, arg1, toggle) {
   if (!tmp2) {
     if (null !== state.activeView) {
       if (null != toggle) {
-        const obj = state(11093);
+        const obj = state(11103);
         const result = obj.setExpressionPickerCloseReason(toggle);
       }
       const obj2 = state(1265);

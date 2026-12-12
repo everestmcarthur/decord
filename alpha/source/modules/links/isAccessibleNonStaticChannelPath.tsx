@@ -1,11 +1,11 @@
-// Module ID: 15206
-// Function ID: 15207
+// Module ID: 15218
+// Function ID: 15219
 // Name: isAccessibleNonStaticChannelPath
-// Dependencies: [5148, 5805, 2]
+// Dependencies: [5148, 5806, 2]
 // Exports: default
 
-// Module 15206 (isAccessibleNonStaticChannelPath)
-import LinkUtils from "LinkUtils" /* 5805 */;
+// Module 15218 (isAccessibleNonStaticChannelPath)
+import LinkUtils from "LinkUtils" /* 5806 */;
 import GatedChannelStore from "GatedChannelStore" /* 5148 */;
 import size from "module_2" /* 2 */;
 

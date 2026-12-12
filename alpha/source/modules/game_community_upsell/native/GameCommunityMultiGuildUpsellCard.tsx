@@ -1,18 +1,18 @@
-// Module ID: 18559
-// Function ID: 18560
+// Module ID: 18578
+// Function ID: 18579
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5245, 5177, 5115, 1071, 21, 5244, 575, 504, 1416, 1450, 1500, 9011, 9010, 6634, 6638, 1113, 8841, 5957, 9393, 1188, 5761, 5775, 10051, 8104, 7912, 2]
+// Dependencies: [5, 32, 19, 17, 5245, 5177, 5115, 1071, 21, 5244, 575, 504, 1416, 1450, 1500, 9012, 9011, 6635, 6639, 1113, 8842, 5958, 9394, 1188, 5762, 5776, 10052, 8105, 7913, 2]
 // Exports: default
 
-// Module 18559 (GameCommunityMultiGuildUpsellCard)
+// Module 18578 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7912 */;
-import IconButton2 from "IconButton" /* 8104 */;
-import transitionToGuild from "transitionToGuild" /* 9011 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7913 */;
+import IconButton2 from "IconButton" /* 8105 */;
+import transitionToGuild from "transitionToGuild" /* 9012 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -50,7 +50,7 @@ let obj = { card: obj2, bannerContainer: obj3, banner: { flex: 1 }, content: obj
 obj2 = { backgroundColor: nativeDefault.colors.BG_SURFACE_RAISED, borderColor: nativeDefault.colors.BORDER_MUTED, borderWidth: 1, borderRadius: nativeDefault.radii.lg, overflow: "hidden", flex: 1, marginBottom: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { height: 88, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT };
-obj4 = { flex: 1, justifyContent: "space-between", marginTop: 32, marginBottom: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_12 };
+obj4 = { flexGrow: 1, justifyContent: "space-between", marginTop: 32, marginBottom: nativeDefault.space.PX_12, marginHorizontal: nativeDefault.space.PX_12 };
 size = { width: 56, height: 56, borderRadius: nativeDefault.radii.lg };
 obj5 = { flexDirection: "row", alignItems: "center", marginBottom: nativeDefault.space.PX_4 };
 obj6 = { marginRight: nativeDefault.space.PX_8 };
@@ -191,7 +191,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       }
     } else {
       let c3;
@@ -262,7 +262,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
           closure_129_4(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "JSON", done: "JSON" };
       } catch (tmp37) {
         onDismiss = tmp37;
         if (0 === c3) {

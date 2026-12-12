@@ -1,12 +1,12 @@
-// Module ID: 11060
-// Function ID: 11061
+// Module ID: 11070
+// Function ID: 11071
 // Name: ForegroundServiceManager
-// Dependencies: [17, 11061, 1346, 2127, 2]
+// Dependencies: [17, 11071, 1346, 2127, 2]
 
-// Module 11060 (ForegroundServiceManager)
+// Module 11070 (ForegroundServiceManager)
 import react_native from "react-native" /* 17 */;
 import _modDef1346 from "module_1346" /* 1346 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11061 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11071 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 10828
-// Function ID: 10829
+// Module ID: 10829
+// Function ID: 10830
 // Name: useConjureRemixPermissions
-// Dependencies: [5, 32, 19, 2171, 5423, 504, 10829, 7667, 7813, 7816, 2]
+// Dependencies: [5, 32, 19, 2171, 5423, 504, 10830, 7668, 7814, 7817, 2]
 // Exports: default
 
-// Module 10828 (useConjureRemixPermissions)
-import conjureBotPermissions from "conjureBotPermissions" /* 7816 */;
-import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10829 */;
+// Module 10829 (useConjureRemixPermissions)
+import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
+import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 10830 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -58,7 +58,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c3;
@@ -102,7 +102,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp14) {
             if (0 === c3) {
@@ -160,7 +160,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "JSON", done: "JSON" };
           }
         } else {
           let c2;
@@ -202,7 +202,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "JSON", done: "JSON" };
             }
           } catch (tmp13) {
             if (0 === c2) {

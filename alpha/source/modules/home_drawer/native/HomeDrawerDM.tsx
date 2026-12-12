@@ -1,22 +1,22 @@
-// Module ID: 18695
-// Function ID: 18696
+// Module ID: 18714
+// Function ID: 18715
 // Name: HomeDrawerDM
-// Dependencies: [19, 17, 5097, 5186, 6099, 1389, 1082, 21, 5244, 504, 5857, 18696, 17480, 11614, 10895, 5761, 10945, 9111, 18663, 15985, 5418, 2]
+// Dependencies: [19, 17, 5097, 5186, 6100, 1389, 1082, 21, 5244, 504, 5858, 18715, 17499, 11624, 10905, 5762, 10955, 9112, 18682, 16003, 5418, 2]
 // Exports: default
 
-// Module 18695 (HomeDrawerDM)
+// Module 18714 (HomeDrawerDM)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import ChannelRecord from "ChannelRecord" /* 5097 */;
-import Text_Text from "Text/Text" /* 5761 */;
-import useChannelName from "useChannelName" /* 5857 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9111 */;
-import ChannelRowPreview2 from "ChannelRowPreview" /* 10945 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 15985 */;
-import useMessagePreviewsDefault from "useMessagePreviews" /* 17480 */;
+import Text_Text from "Text/Text" /* 5762 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
+import ChannelRowPreview2 from "ChannelRowPreview" /* 10955 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16003 */;
+import useMessagePreviewsDefault from "useMessagePreviews" /* 17499 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -52,7 +52,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   });
-  const obj3 = channel(18696);
+  const obj3 = channel(18715);
   let tmp3 = useMessagePreviewsDefault(channel, { unread: obj3.useBaseChannelUnreadBadgeState(channel, false).unread });
   let closure_4 = tmp3;
   const items2 = [UserGuildSettingsStore];
@@ -97,9 +97,9 @@ function HomeDrawerDMExpandedChildren(channel) {
         isTemporary = tmp.isTemporary;
       }
       if (isTemporary) {
-        BellSlashIcon = tmp5(11614).BellZIcon;
+        BellSlashIcon = tmp5(11624).BellZIcon;
       } else {
-        BellSlashIcon = tmp5(10895).BellSlashIcon;
+        BellSlashIcon = tmp5(10905).BellSlashIcon;
       }
       tmp3 = BellSlashIcon;
     } else {
@@ -121,7 +121,7 @@ function HomeDrawerDMExpandedChildren(channel) {
     }
     return tmp2;
   }, items5);
-  return closure_10(channel(18663).HomeDrawerSharedItem, { title, subtitle });
+  return closure_10(channel(18682).HomeDrawerSharedItem, { title, subtitle });
 }
 const View = react_native.View;
 const isMultiUserDM = ChannelRecord.isMultiUserDM;

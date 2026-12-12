@@ -1,20 +1,13 @@
 // Module ID: 16270
 // Function ID: 16271
-// Dependencies: [16255]
+// Dependencies: []
 
 // Module 16270
-import _mod16255 from "module_16255" /* 16255 */;
 
-let _window = 0;
-let closure_1 = Math.random();
-let closure_2 = _mod16255((1).toString);
-
-export default (arg0) => {
-  let _window;
-  let str = "";
-  if (undefined !== arg0) {
-    str = arg0;
+export default (fn) => {
+  try {
+    return fn();
+  } catch (err) {
+    return true;
   }
-  _window = _window + 1;
-  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
 };

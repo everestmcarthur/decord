@@ -1,8 +1,8 @@
-// Module ID: 12800
-// Function ID: 12801
+// Module ID: 12810
+// Function ID: 12811
 // Dependencies: [2]
 
-// Module 12800
+// Module 12810
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_11_mage_wildwood.webp.js");

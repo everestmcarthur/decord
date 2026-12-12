@@ -1,12 +1,12 @@
-// Module ID: 5937
-// Function ID: 5938
+// Module ID: 5938
+// Function ID: 5939
 // Name: VideoStreamStats
-// Dependencies: [5640, 1071, 5087, 5455, 2]
+// Dependencies: [5641, 1071, 5087, 5455, 2]
 
-// Module 5937 (VideoStreamStats)
+// Module 5938 (VideoStreamStats)
 import Constants from "Constants" /* 1071 */;
 import TimeUtils from "TimeUtils" /* 5455 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5640 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
 import size from "module_2" /* 2 */;
 
 const StreamLayouts = Constants.StreamLayouts;

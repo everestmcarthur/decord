@@ -1,18 +1,18 @@
-// Module ID: 19100
-// Function ID: 19101
+// Module ID: 19121
+// Function ID: 19122
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7862, 7872, 5423, 21, 4381, 5244, 575, 5670, 8876, 504, 19101, 19113, 19140, 19142, 5775, 1113, 7708, 7651, 19118, 7709, 5761, 7624, 5760, 19143, 19146, 19153, 19154, 6701, 9285, 13636, 9286, 2]
+// Dependencies: [5, 32, 19, 17, 7863, 7873, 5423, 21, 4381, 5244, 575, 5671, 8877, 504, 19122, 19134, 19166, 19168, 5776, 1113, 7709, 7652, 19139, 7710, 5762, 7625, 5761, 19169, 19172, 19179, 19180, 6702, 9286, 13646, 9287, 2]
 
-// Module 19100 (ConjureSettingsSheet)
+// Module 19121 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5670 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7862 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7872 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7873 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5423 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -214,7 +214,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         }
       } else {
         try {
@@ -307,7 +307,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "JSON", done: "JSON" };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

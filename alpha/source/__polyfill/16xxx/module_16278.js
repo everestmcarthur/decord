@@ -1,17 +1,17 @@
 // Module ID: 16278
 // Function ID: 16279
-// Dependencies: [16259, 16279]
+// Dependencies: [16279, 16293]
 
 // Module 16278
-import _mod16259 from "module_16259" /* 16259 */;
+import _mod16279 from "module_16279" /* 16279 */;
+import _mod16293 from "module_16293" /* 16293 */;
 
-let tmp2;
-const _mod16279 = tmp2(16279);
 
-export default (arg0, arg1) => {
-  let tmp4;
-  if (!_mod16259(arg0[arg1])) {
-    tmp4 = _mod16279(tmp);
+export default (arg0) => {
+  const tmp = _mod16279(arg0, "string");
+  let text = tmp;
+  if (!_mod16293(tmp)) {
+    text = `${tmp}`;
   }
-  return tmp4;
+  return text;
 };

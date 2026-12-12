@@ -1,10 +1,10 @@
-// Module ID: 15729
-// Function ID: 15730
+// Module ID: 15747
+// Function ID: 15748
 // Name: PinotReadyLazy
-// Dependencies: [2, 15730]
+// Dependencies: [2, 15748]
 
-// Module 15729 (PinotReadyLazy)
-import getPinotReadyAction from "getPinotReadyAction" /* 15730 */;
+// Module 15747 (PinotReadyLazy)
+import getPinotReadyAction from "getPinotReadyAction" /* 15748 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/PinotReadyLazy.tsx");

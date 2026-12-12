@@ -1,11 +1,11 @@
-// Module ID: 16482
-// Function ID: 16483
+// Module ID: 16500
+// Function ID: 16501
 // Name: getNativeDiscordCustomTheme
-// Dependencies: [5268, 15986, 1243, 5409, 5251, 5241, 2]
+// Dependencies: [5268, 16004, 1243, 5409, 5251, 5241, 2]
 // Exports: default
 
-// Module 16482 (getNativeDiscordCustomTheme)
-import MobileThemesUtils from "MobileThemesUtils" /* 15986 */;
+// Module 16500 (getNativeDiscordCustomTheme)
+import MobileThemesUtils from "MobileThemesUtils" /* 16004 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
 import size from "module_2" /* 2 */;
 

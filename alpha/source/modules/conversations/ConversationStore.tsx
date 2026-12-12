@@ -1,13 +1,13 @@
-// Module ID: 8438
-// Function ID: 8439
+// Module ID: 8439
+// Function ID: 8440
 // Name: ConversationStore
-// Dependencies: [32, 502, 5093, 5186, 1389, 8439, 8440, 6169, 504, 572, 2]
+// Dependencies: [32, 502, 5093, 5186, 1389, 8440, 8441, 6170, 504, 572, 2]
 
-// Module 8438 (ConversationStore)
+// Module 8439 (ConversationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6169 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8439 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8440 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5093 */;

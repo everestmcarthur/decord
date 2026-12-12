@@ -1,10 +1,10 @@
-// Module ID: 8648
-// Function ID: 8649
+// Module ID: 8649
+// Function ID: 8650
 // Name: MessageParser
-// Dependencies: [6117, 6163, 5093, 5174, 5156, 5150, 5115, 5176, 5186, 5300, 1389, 1071, 6730, 1392, 5857, 2074, 6728, 8649, 8650, 5068, 5190, 8651, 6735, 5299, 5856, 12, 6741, 1113, 8652, 6103, 1257, 5194, 2]
+// Dependencies: [6118, 6164, 5093, 5174, 5156, 5150, 5115, 5176, 5186, 5300, 1389, 1071, 6731, 1392, 5858, 2074, 6729, 8650, 8651, 5068, 5190, 8652, 6736, 5299, 5857, 12, 6742, 1113, 8653, 6104, 1257, 5194, 2]
 // Exports: parseAndRebuild
 
-// Module 8648 (MessageParser)
+// Module 8649 (MessageParser)
 import _modDef12 from "module_12" /* 12 */;
 import intl2 from "intl" /* 1113 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
@@ -12,17 +12,17 @@ import UserSettings from "UserSettings" /* 5068 */;
 import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
 import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
 import UserUtilsDefault from "UserUtils" /* 5299 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5856 */;
-import useChannelName from "useChannelName" /* 5857 */;
-import MarkupRulesDefault from "MarkupRules" /* 6728 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6730 */;
-import MarkupTextRule2 from "MarkupTextRule" /* 6735 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6741 */;
-import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8649 */;
-import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8650 */;
-import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8651 */;
-import EmojiStore from "EmojiStore" /* 6117 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6163 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
+import useChannelName from "useChannelName" /* 5858 */;
+import MarkupRulesDefault from "MarkupRules" /* 6729 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
+import MarkupTextRule2 from "MarkupTextRule" /* 6736 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6742 */;
+import AutocompleteBoundaryUtils from "AutocompleteBoundaryUtils" /* 8650 */;
+import parseContentForSuppressNotifications from "parseContentForSuppressNotifications" /* 8651 */;
+import getGuildOrPackEmojiByNameDefault from "getGuildOrPackEmojiByName" /* 8652 */;
+import EmojiStore from "EmojiStore" /* 6118 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildRoleStore from "GuildRoleStore" /* 5150 */;
@@ -96,7 +96,7 @@ function parse(arg0, arg1, arg2) {
   }
   return obj;
 }
-const f95749 = (text) => -text.text.length;
+const f95842 = (text) => -text.text.length;
 const parse2 = function parse(content) {
   return { type: str7.type, content: content[0] };
 };
@@ -112,10 +112,10 @@ function rebuild(arr, arg1, arg2, arg3) {
   const items = [];
   const item = arr.forEach((content) => {
     let regex;
-    function handleEmoji(emojiContext, type, f95769) {
-      if (null != f95769) {
+    function handleEmoji(emojiContext, type, f95862) {
+      if (null != f95862) {
         if ("customEmoticon" === type.type) {
-          f95769(type.emoji, false);
+          f95862(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           obj = closure_1_1(closure_1_2[20]);
@@ -132,7 +132,7 @@ function rebuild(arr, arg1, arg2, arg3) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f95769(byId, tmp11);
+                    let tmp12 = f95862(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -147,8 +147,8 @@ function rebuild(arr, arg1, arg2, arg3) {
         }
       }
     }
-    handleEmoji(channel, content, f95769);
-    const tmp2 = f95769;
+    handleEmoji(channel, content, f95862);
+    const tmp2 = f95862;
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
@@ -263,7 +263,7 @@ function createParserState(getGuildId, arr) {
   const mapped3 = tmp9ResultResult.map((id) => ({ id: id.id, text: id.name }));
   if (null != guildId) {
     const tmp9Result3 = _modDef12;
-    const tmp9Result1Result = tmp9Result3(guildId(6103).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
+    const tmp9Result1Result = tmp9Result3(guildId(6104).COMMAND_SUPPORTED_CHANNEL_TYPE_KEYS);
     const found1 = tmp9Result1Result.filter((item) => item !== closure_1_7);
     const flatMapResult = found1.flatMap((item) => {
       const arr = GuildChannelStore.getChannels(guildId)[item];
@@ -350,10 +350,10 @@ function unparseWithMeta(content1, id, isNotification) {
   const arr = obj4.parserFor(omitResult)(content1, obj);
   const item = arr.forEach((content) => {
     let regex;
-    function handleEmoji(emojiContext, type, f95769) {
-      if (null != f95769) {
+    function handleEmoji(emojiContext, type, f95862) {
+      if (null != f95862) {
         if ("customEmoticon" === type.type) {
-          f95769(type.emoji, false);
+          f95862(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           obj = closure_1_1(closure_1_2[20]);
@@ -370,7 +370,7 @@ function unparseWithMeta(content1, id, isNotification) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f95769(byId, tmp11);
+                    let tmp12 = f95862(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -385,8 +385,8 @@ function unparseWithMeta(content1, id, isNotification) {
         }
       }
     }
-    handleEmoji(channel, content, f95769);
-    const tmp2 = f95769;
+    handleEmoji(channel, content, f95862);
+    const tmp2 = f95862;
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {
@@ -475,7 +475,7 @@ let obj = {
       let firstResult;
       if (str[0] === GAME_MENTION_SENTINEL) {
         closure_3 = str.substring(arr.length);
-        const sortByResult = games.sortBy(f95749);
+        const sortByResult = games.sortBy(f95842);
         const found = sortByResult.filter((text) => {
           const str = text.text;
           const formatted = closure_1.toLowerCase();
@@ -505,7 +505,7 @@ let obj = {
         let firstResult1;
         if (str[0] === "@") {
           closure_3 = str.substring("@".length);
-          const sortByResult2 = users.sortBy(f95749);
+          const sortByResult2 = users.sortBy(f95842);
           const found1 = sortByResult2.filter((text) => {
             const str = text.text;
             const formatted = closure_1.toLowerCase();
@@ -535,7 +535,7 @@ let obj = {
           let firstResult2;
           if (str[0] === "@") {
             closure_3 = str.substring("@".length);
-            const sortByResult4 = mentionableRoles.sortBy(f95749);
+            const sortByResult4 = mentionableRoles.sortBy(f95842);
             const found2 = sortByResult4.filter((text) => {
               const str = text.text;
               const formatted = closure_1.toLowerCase();
@@ -570,7 +570,7 @@ let obj = {
             let firstResult3;
             if (str[0] === "@") {
               closure_3 = str.substring("@".length);
-              const sortByResult6 = mapped3.sortBy(f95749);
+              const sortByResult6 = mapped3.sortBy(f95842);
               const found3 = sortByResult6.filter((text) => {
                 const str = text.text;
                 const formatted = closure_1.toLowerCase();
@@ -648,7 +648,7 @@ let obj = {
           let firstResult;
           if (str[0] === "#") {
             let closure_3 = str.substring("#".length);
-            const sortByResult = channels.sortBy(f95749);
+            const sortByResult = channels.sortBy(f95842);
             const found = sortByResult.filter((text) => {
               const str = text.text;
               const formatted = closure_1.toLowerCase();
@@ -1032,7 +1032,7 @@ const obj19 = {
     closure_0 = tmp;
     arr = closure_21(obj.content, tmp);
     let closure_1 = obj(5190).translateInlineEmojiToSurrogates;
-    const f95769 = (emoji, arg1) => {
+    const f95862 = (emoji, arg1) => {
       obj = obj(dependencyMap[31]);
       const obj2 = { emoji, channel, intention: constants.CHAT };
       if (obj.isEmojiPremiumLocked(obj2)) {
@@ -1050,10 +1050,10 @@ const obj19 = {
     let closure_4 = [];
     const item = arr.forEach((content) => {
       let regex;
-      function handleEmoji(emojiContext, type, f95769) {
-        if (null != f95769) {
+      function handleEmoji(emojiContext, type, f95862) {
+        if (null != f95862) {
           if ("customEmoticon" === type.type) {
-            f95769(type.emoji, false);
+            f95862(type.emoji, false);
           }
           if ("emoticon" === type.type) {
             obj = closure_1_1(closure_1_2[20]);
@@ -1070,7 +1070,7 @@ const obj19 = {
                     }
                     if (byId) {
                       let tmp11 = type.isShortcut || false;
-                      let tmp12 = f95769(byId, tmp11);
+                      let tmp12 = f95862(byId, tmp11);
                     }
                     match = regex.exec(result);
                     if (null === match) {
@@ -1085,8 +1085,8 @@ const obj19 = {
           }
         }
       }
-      handleEmoji(channel, content, f95769);
-      const tmp2 = f95769;
+      handleEmoji(channel, content, f95862);
+      const tmp2 = f95862;
       if (typeof content.content === "string") {
         const type = content.type;
         if ("emoji" === type) {
@@ -1160,10 +1160,10 @@ export function parseAndRebuild(arg0, arg1, arg2) {
   let closure_4 = [];
   const item = arr.forEach((content) => {
     let regex;
-    function handleEmoji(emojiContext, type, f95769) {
-      if (null != f95769) {
+    function handleEmoji(emojiContext, type, f95862) {
+      if (null != f95862) {
         if ("customEmoticon" === type.type) {
-          f95769(type.emoji, false);
+          f95862(type.emoji, false);
         }
         if ("emoticon" === type.type) {
           obj = closure_1_1(closure_1_2[20]);
@@ -1180,7 +1180,7 @@ export function parseAndRebuild(arg0, arg1, arg2) {
                   }
                   if (byId) {
                     let tmp11 = type.isShortcut || false;
-                    let tmp12 = f95769(byId, tmp11);
+                    let tmp12 = f95862(byId, tmp11);
                   }
                   match = regex.exec(result);
                   if (null === match) {
@@ -1195,8 +1195,8 @@ export function parseAndRebuild(arg0, arg1, arg2) {
         }
       }
     }
-    handleEmoji(channel, content, f95769);
-    const tmp2 = f95769;
+    handleEmoji(channel, content, f95862);
+    const tmp2 = f95862;
     if (typeof content.content === "string") {
       const type = content.type;
       if ("emoji" === type) {

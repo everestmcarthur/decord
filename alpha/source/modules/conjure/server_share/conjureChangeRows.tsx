@@ -1,10 +1,10 @@
-// Module ID: 19164
-// Function ID: 19165
+// Module ID: 19190
+// Function ID: 19191
 // Name: conjureChangeRows
 // Dependencies: [1113, 4381, 5424, 2]
 // Exports: conjureMakePersonalRows, conjureMoveRows, conjureShareRows
 
-// Module 19164 (conjureChangeRows)
+// Module 19190 (conjureChangeRows)
 import intl8 from "intl" /* 1113 */;
 import _modDef4381 from "module_4381" /* 4381 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;

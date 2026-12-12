@@ -1,10 +1,10 @@
-// Module ID: 6550
-// Function ID: 6551
+// Module ID: 6551
+// Function ID: 6552
 // Name: isMessageMentioned
 // Dependencies: [5093, 5156, 5115, 2]
 // Exports: default, isRawMessageMentioned
 
-// Module 6550 (isMessageMentioned)
+// Module 6551 (isMessageMentioned)
 import ChannelStore from "ChannelStore" /* 5093 */;
 import GuildMemberStore from "GuildMemberStore" /* 5156 */;
 import GuildStore from "GuildStore" /* 5115 */;

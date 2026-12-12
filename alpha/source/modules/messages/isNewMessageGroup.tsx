@@ -1,13 +1,13 @@
-// Module ID: 12003
-// Function ID: 12004
+// Module ID: 12014
+// Function ID: 12015
 // Name: isNewMessageGroup
-// Dependencies: [1071, 1088, 6626, 11, 5065, 2]
+// Dependencies: [1071, 1088, 6627, 11, 5065, 2]
 // Exports: isNewGroupItem
 
-// Module 12003 (isNewMessageGroup)
+// Module 12014 (isNewMessageGroup)
 import DurationsDefault from "Durations" /* 1088 */;
 import DateUtils from "DateUtils" /* 5065 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6626 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6627 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

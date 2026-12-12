@@ -1,26 +1,26 @@
-// Module ID: 17197
-// Function ID: 17198
+// Module ID: 17216
+// Function ID: 17217
 // Name: GameTrophySpotIllustration
-// Dependencies: [19, 21, 17198, 17199, 17200, 6956, 5957, 2]
+// Dependencies: [19, 21, 17217, 17218, 17219, 6957, 5958, 2]
 // Exports: GameTrophySpotIllustration
 
-// Module 17197 (GameTrophySpotIllustration)
+// Module 17216 (GameTrophySpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6956 */;
-import _modDef17198 from "module_17198" /* 17198 */;
-import _modDef17199 from "module_17199" /* 17199 */;
-import _modDef17200 from "module_17200" /* 17200 */;
+import react_native from "react-native" /* 6957 */;
+import _modDef17217 from "module_17217" /* 17217 */;
+import _modDef17218 from "module_17218" /* 17218 */;
+import _modDef17219 from "module_17219" /* 17219 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17198 };
+let obj2 = { uri: _modDef17217 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17199 };
+let obj3 = { uri: _modDef17218 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef17200 };
-({ uri: _modDef17200 });
+obj[3] = { uri: _modDef17219 };
+({ uri: _modDef17219 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GameTrophySpotIllustration.native.tsx");
 

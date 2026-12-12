@@ -1,21 +1,21 @@
-// Module ID: 18307
-// Function ID: 18308
+// Module ID: 18326
+// Function ID: 18327
 // Name: MessagesItemChannelBase
-// Dependencies: [19, 17, 5622, 5432, 5186, 5147, 6099, 1389, 21, 5244, 575, 504, 18308, 10654, 1381, 8016, 5801, 10681, 6865, 9261, 1113, 8846, 18309, 9111, 8842, 18310, 8902, 18311, 5623, 2]
+// Dependencies: [19, 17, 5623, 5432, 5186, 5147, 6100, 1389, 21, 5244, 575, 504, 18327, 10655, 1381, 8017, 5802, 10682, 6866, 9262, 1113, 8847, 18328, 9112, 8843, 18329, 8903, 18330, 5624, 2]
 
-// Module 18307 (MessagesItemChannelBase)
+// Module 18326 (MessagesItemChannelBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import transitionToChannel from "transitionToChannel" /* 5801 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8016 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10681 */;
+import transitionToChannel from "transitionToChannel" /* 5802 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5622 */;
+import PresenceStore from "PresenceStore" /* 5623 */;
 import ReadStateStore from "ReadStateStore" /* 5432 */;
 import RelationshipStore from "RelationshipStore" /* 5186 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6099 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5244 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function MessagesItemChannelBase(channel) {
       obj3 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
       const obj2 = { status: PresenceStore.getStatus(channel.getRecipientId()), activities };
     } else {
-      obj3 = { status: "isArray", activities: "backgroundColor" };
+      obj3 = { status: "t", activities: "formatToPlainString" };
     }
     return obj3;
   });
