@@ -1,10 +1,10 @@
-// Module ID: 16428
-// Function ID: 16429
+// Module ID: 16504
+// Function ID: 16505
 // Name: _asyncToGenerator
 // Dependencies: [5, 2]
 // Exports: default
 
-// Module 16428 (_asyncToGenerator)
+// Module 16504 (_asyncToGenerator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

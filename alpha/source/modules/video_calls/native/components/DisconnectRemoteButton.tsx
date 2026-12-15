@@ -1,16 +1,16 @@
-// Module ID: 14530
-// Function ID: 14531
+// Module ID: 14606
+// Function ID: 14607
 // Name: DisconnectRemoteButton
-// Dependencies: [19, 5443, 21, 504, 9956, 7920, 14464, 1113, 14513, 9305, 2]
+// Dependencies: [19, 5506, 21, 504, 10027, 7986, 14538, 1113, 14589, 9376, 2]
 // Exports: DisconnectRemoteButton
 
-// Module 14530 (DisconnectRemoteButton)
+// Module 14606 (DisconnectRemoteButton)
 import Fragment from "Fragment" /* 21 */;
-import CallsUtils from "CallsUtils" /* 9305 */;
-import CallBarActionAll from "CallBarAction" /* 9956 */;
-import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14513 */;
+import CallsUtils from "CallsUtils" /* 9376 */;
+import CallBarActionAll from "CallBarAction" /* 10027 */;
+import GameConsoleActionCreators from "GameConsoleActionCreators" /* 14589 */;
 import react from "react" /* 19 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import GameConsoleStore from "GameConsoleStore" /* 5506 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -30,7 +30,7 @@ export function DisconnectRemoteButton(channel) {
   const awaitingRemote = stateFromStoresObject.awaitingRemote;
   const PrimaryActionButton = CallBarActionAll.PrimaryActionButton;
   const intl = tmp(1113).intl;
-  return <PrimaryActionButton source={remoteSessionId(awaitingRemote ? 7920 : 14464)} accessibilityLabel={intl.string(tmp(1113).t["6vrfgt"])} isSmallSize={isSmallSize} onPress={function onPress() {
+  return <PrimaryActionButton source={remoteSessionId(awaitingRemote ? 7986 : 14538)} accessibilityLabel={intl.string(tmp(1113).t["6vrfgt"])} isSmallSize={isSmallSize} onPress={function onPress() {
     if (null != remoteSessionId) {
       const obj2 = GameConsoleActionCreators;
       obj2.remoteDisconnect(tmp);

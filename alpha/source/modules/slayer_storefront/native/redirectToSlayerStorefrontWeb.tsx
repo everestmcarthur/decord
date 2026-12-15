@@ -1,10 +1,10 @@
-// Module ID: 10560
-// Function ID: 10561
+// Module ID: 10631
+// Function ID: 10632
 // Name: redirectToSlayerStorefrontWeb
-// Dependencies: [5, 1071, 3, 5953, 1113, 9612, 5056, 2]
+// Dependencies: [5, 1071, 3, 6017, 1113, 9683, 5118, 2]
 // Exports: default
 
-// Module 10560 (redirectToSlayerStorefrontWeb)
+// Module 10631 (redirectToSlayerStorefrontWeb)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

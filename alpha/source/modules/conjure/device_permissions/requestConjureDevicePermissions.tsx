@@ -1,17 +1,17 @@
-// Module ID: 10840
-// Function ID: 10841
+// Module ID: 10911
+// Function ID: 10912
 // Name: requestConjureDevicePermissions
-// Dependencies: [5, 2171, 5434, 10841, 5435, 1088, 10842, 5455, 10843, 572, 2]
+// Dependencies: [5, 2171, 5497, 10912, 5498, 1088, 10913, 5519, 10914, 572, 2]
 // Exports: default, getConjureDevicePermissionStatus
 
-// Module 10840 (requestConjureDevicePermissions)
+// Module 10911 (requestConjureDevicePermissions)
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10842 */;
+import FramesConstants from "FramesConstants" /* 5498 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10913 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FramesStore from "FramesStore" /* 5434 */;
-import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10841 */;
+import FramesStore from "FramesStore" /* 5497 */;
+import ConjureDevicePermissionStore from "ConjureDevicePermissionStore" /* 10912 */;
 import size from "module_2" /* 2 */;
 
 let application, c1, c5, c6, closure_3, frameByIframeId;

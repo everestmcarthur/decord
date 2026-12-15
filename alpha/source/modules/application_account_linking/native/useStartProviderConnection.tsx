@@ -1,11 +1,11 @@
-// Module ID: 7688
-// Function ID: 7689
+// Module ID: 7752
+// Function ID: 7753
 // Name: useStartProviderConnection
-// Dependencies: [5, 19, 7689, 5950, 2]
+// Dependencies: [5, 19, 7753, 6014, 2]
 // Exports: useStartProviderConnection
 
-// Module 7688 (useStartProviderConnection)
-import LinkingDefault from "Linking" /* 5950 */;
+// Module 7752 (useStartProviderConnection)
+import LinkingDefault from "Linking" /* 6014 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ export function useStartProviderConnection(provider_id) {
   let hasConnection;
   let loading;
   let startConnection;
-  let obj = startConnection(7689);
+  let obj = startConnection(7753);
   const providerConnection = obj.useProviderConnection(provider_id);
   startConnection = providerConnection.startConnection;
   ({ loading, hasConnection, canConnect, account } = providerConnection);

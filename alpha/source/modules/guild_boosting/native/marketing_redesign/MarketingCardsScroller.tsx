@@ -1,20 +1,20 @@
-// Module ID: 13597
-// Function ID: 13598
+// Module ID: 13669
+// Function ID: 13670
 // Name: MarketingCardsScroller
-// Dependencies: [32, 19, 17, 5245, 21, 5244, 5241, 575, 504, 5745, 1113, 1361, 1659, 6866, 11213, 13366, 2]
+// Dependencies: [32, 19, 17, 5308, 21, 5307, 5304, 575, 504, 5809, 1113, 1361, 1659, 6930, 11283, 13438, 2]
 // Exports: MarketingCardsScroller
 
-// Module 13597 (MarketingCardsScroller)
+// Module 13669 (MarketingCardsScroller)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import createStyles_mod from "createStyles" /* 5307 */;
+import ColorUtils_mod from "ColorUtils" /* 5304 */;
 import size_mod from "module_2" /* 2 */;
 
 let ColorUtils;

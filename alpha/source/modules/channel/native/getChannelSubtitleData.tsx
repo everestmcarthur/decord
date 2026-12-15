@@ -1,10 +1,10 @@
-// Module ID: 18529
-// Function ID: 18530
+// Module ID: 18614
+// Function ID: 18615
 // Name: getChannelSubtitleData
 // Dependencies: [1113, 2]
 // Exports: getChannelSubtitleData
 
-// Module 18529 (getChannelSubtitleData)
+// Module 18614 (getChannelSubtitleData)
 import intl2 from "intl" /* 1113 */;
 import size from "module_2" /* 2 */;
 

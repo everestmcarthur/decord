@@ -1,12 +1,12 @@
-// Module ID: 12694
-// Function ID: 12695
+// Module ID: 12766
+// Function ID: 12767
 // Name: CheckpointCharacterTextureUtils
-// Dependencies: [2028, 12695, 2]
+// Dependencies: [2028, 12767, 2]
 // Exports: getCheckpointCharacterTextureRole, getCheckpointCharacterTextureScale, getCheckpointCharacterTextureUrl
 
-// Module 12694 (CheckpointCharacterTextureUtils)
+// Module 12766 (CheckpointCharacterTextureUtils)
 import react_nativeDefault from "react-native" /* 2028 */;
-import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12695 */;
+import CheckpointCharacterTextureAssets from "CheckpointCharacterTextureAssets" /* 12767 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointCharacterTextureType = { SLOT: "slot", TRAIT: "trait", LAYOUT: "layout", ALWAYS: "always" };

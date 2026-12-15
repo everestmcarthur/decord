@@ -1,18 +1,18 @@
-// Module ID: 16763
-// Function ID: 16764
+// Module ID: 16839
+// Function ID: 16840
 // Name: SettingsSearchEmptyState
-// Dependencies: [19, 17, 21, 5244, 5253, 1113, 9243, 5761, 5762, 2]
+// Dependencies: [19, 17, 21, 5307, 5316, 1113, 9314, 5825, 5826, 2]
 
-// Module 16763 (SettingsSearchEmptyState)
+// Module 16839 (SettingsSearchEmptyState)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import NoResultsAlt from "NoResultsAlt" /* 9243 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import NoResultsAlt from "NoResultsAlt" /* 9314 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

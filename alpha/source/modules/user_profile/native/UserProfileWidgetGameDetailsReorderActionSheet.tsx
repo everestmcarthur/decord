@@ -1,19 +1,19 @@
-// Module ID: 15013
-// Function ID: 15014
+// Module ID: 15089
+// Function ID: 15090
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [32, 19, 17, 502, 21, 15007, 15014, 15015, 15027, 1113, 1659, 15001, 15030, 15031, 15032, 575, 15033, 15034, 504, 14997, 7854, 15039, 2]
+// Dependencies: [32, 19, 17, 502, 21, 15083, 15090, 15091, 15103, 1113, 1659, 15077, 15106, 15107, 15108, 575, 15109, 15110, 504, 15073, 7919, 15115, 2]
 // Exports: default
 
-// Module 15013 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 15089 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import WidgetUtils from "WidgetUtils" /* 15001 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15007 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15015 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15027 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15030 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15033 */;
+import WidgetUtils from "WidgetUtils" /* 15077 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15083 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15091 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15103 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15106 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -24,7 +24,7 @@ const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
 let importDefault, map;
 
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(15014);
+const UserProfileGameDetailsRowDefault = tmp(15090);
 function getGameMovedAnnouncement(from, to) {
   const intl = intl2.intl;
   const obj = { from, to };

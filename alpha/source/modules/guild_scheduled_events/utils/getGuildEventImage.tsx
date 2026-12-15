@@ -1,10 +1,10 @@
-// Module ID: 9272
-// Function ID: 9273
+// Module ID: 9343
+// Function ID: 9344
 // Name: getGuildEventImage
 // Dependencies: [1071, 1450, 2]
 // Exports: default
 
-// Module 9272 (getGuildEventImage)
+// Module 9343 (getGuildEventImage)
 import Constants from "Constants" /* 1071 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
 import size from "module_2" /* 2 */;

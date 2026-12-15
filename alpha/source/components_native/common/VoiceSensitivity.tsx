@@ -1,26 +1,26 @@
-// Module ID: 14476
-// Function ID: 14477
+// Module ID: 14550
+// Function ID: 14551
 // Name: VoiceSensitivity
-// Dependencies: [5, 32, 19, 17, 2137, 6081, 2124, 1071, 6582, 21, 5244, 575, 5241, 1500, 504, 6589, 5472, 5253, 1113, 1188, 8253, 8933, 1381, 2]
+// Dependencies: [5, 32, 19, 17, 2137, 6145, 2124, 1071, 6646, 21, 5307, 575, 5304, 1500, 504, 6653, 5536, 5316, 1113, 1188, 8319, 9002, 1381, 2]
 // Exports: default
 
-// Module 14476 (VoiceSensitivity)
+// Module 14550 (VoiceSensitivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5536 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6646 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SpeakingStore from "SpeakingStore" /* 6081 */;
+import SpeakingStore from "SpeakingStore" /* 6145 */;
 import AppStateStore from "AppStateStore" /* 2124 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import createStyles_mod from "createStyles" /* 5307 */;
+import ColorUtils_mod from "ColorUtils" /* 5304 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;

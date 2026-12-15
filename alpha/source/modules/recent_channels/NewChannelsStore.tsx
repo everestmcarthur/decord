@@ -1,24 +1,24 @@
-// Module ID: 9800
-// Function ID: 9801
+// Module ID: 9872
+// Function ID: 9873
 // Name: NewChannelsStore
-// Dependencies: [1233, 502, 5093, 5174, 5156, 5115, 5432, 6100, 1071, 1088, 8311, 7612, 11, 504, 5932, 572, 2]
+// Dependencies: [1233, 502, 5155, 5238, 5220, 5167, 5495, 6164, 1071, 1088, 8377, 7676, 11, 504, 5996, 572, 2]
 
-// Module 9800 (NewChannelsStore)
+// Module 9872 (NewChannelsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
-import NSFWContentGate from "NSFWContentGate" /* 5932 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7612 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8311 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5238 */;
+import NSFWContentGate from "NSFWContentGate" /* 5996 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7676 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8377 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import ReadStateStore from "ReadStateStore" /* 5495 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -142,11 +142,11 @@ function pruneNewChannels() {
   const obj = SnowflakeUtilsDefault;
   const keys = obj.keys(closure_16);
   const item = keys.forEach((item) => {
-    const f130564 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
+    const f131072 = (item) => !channelOrParentOptedIn.isChannelOrParentOptedIn(item, item);
     let closure_0 = item;
     const items = [...closure_16[item]];
-    closure_16[item] = new Set(items.filter(f130564));
-    new Set(items.filter(f130564));
+    closure_16[item] = new Set(items.filter(f131072));
+    new Set(items.filter(f131072));
   });
 }
 let closure_7 = GuildChannelStore2.GUILD_SELECTABLE_CHANNELS_KEY;

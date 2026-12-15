@@ -1,19 +1,19 @@
-// Module ID: 14689
-// Function ID: 14690
+// Module ID: 14765
+// Function ID: 14766
 // Name: StartEventPlatformUtils
-// Dependencies: [5, 5093, 5449, 5276, 5099, 1071, 38, 8003, 8009, 6074, 1099, 2]
+// Dependencies: [5, 5155, 5512, 5339, 5160, 1071, 38, 8069, 8075, 6138, 1099, 2]
 // Exports: navigateToEvent, postStartActions
 
-// Module 14689 (StartEventPlatformUtils)
+// Module 14765 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1099 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8003 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5160 */;
+import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8069 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;

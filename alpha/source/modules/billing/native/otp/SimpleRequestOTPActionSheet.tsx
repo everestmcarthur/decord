@@ -1,24 +1,24 @@
-// Module ID: 17908
-// Function ID: 17909
+// Module ID: 17982
+// Function ID: 17983
 // Name: SimpleRequestOTPActionSheet
-// Dependencies: [5, 32, 19, 17, 1389, 6629, 1071, 1391, 21, 3, 1634, 10481, 504, 11861, 8351, 2114, 10133, 13957, 5671, 5670, 8364, 5761, 5762, 6859, 5776, 10580, 1271, 10292, 7653, 10573, 2]
+// Dependencies: [5, 32, 19, 17, 1389, 6693, 1071, 1391, 21, 3, 1634, 10552, 504, 11931, 8418, 2114, 10204, 14031, 5735, 5734, 8431, 5825, 5826, 6923, 5840, 10651, 1271, 10363, 7717, 10644, 2]
 // Exports: default
 
-// Module 17908 (SimpleRequestOTPActionSheet)
+// Module 17982 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
-import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10292 */;
-import NativePaymentContext from "NativePaymentContext" /* 10573 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8431 */;
+import PremiumAnalyticsUtils from "PremiumAnalyticsUtils" /* 10363 */;
+import NativePaymentContext from "NativePaymentContext" /* 10644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import SKUStore from "SKUStore" /* 6629 */;
+import SKUStore from "SKUStore" /* 6693 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f115303 = () => {
+  const f115703 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -124,12 +124,12 @@ function GiftPurchaseSKUView(selectedSkuId) {
   [first, dependencyMap] = react.useState(false);
   const currentUser = memo1.getCurrentUser();
   _slicedToArray = react.useRef({});
-  let obj2 = selectedSkuId(10481);
+  let obj2 = selectedSkuId(10552);
   const giftStyle = obj2.useNativeGiftContext().giftStyle;
   let obj3 = selectedSkuId(504);
   let items = [closure_8];
   const stateFromStores = obj3.useStateFromStores(items, () => SKUStore.get(selectedSkuId));
-  let obj4 = selectedSkuId(11861);
+  let obj4 = selectedSkuId(11931);
   const fetchCollectiblesProduct = obj4.useFetchCollectiblesProduct(selectedSkuId);
   const product = fetchCollectiblesProduct.product;
   react = product;
@@ -279,10 +279,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
     giftParams: obj7
   };
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
-  closure_8 = tmp(13957)(obj6);
+  closure_8 = tmp(14031)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f115303, items5), 2);
-  tmp3(obj.useMemo(f115303, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f115703, items5), 2);
+  tmp3(obj.useMemo(f115703, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }
@@ -290,9 +290,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
     isFetching = null == product;
   }
   const obj8 = { spacing: 24, style: { paddingTop: rect.top, paddingBottom: rect.bottom, paddingHorizontal: 12 }, children: items7 };
-  const Stack = tmp7(5761).Stack;
+  const Stack = tmp7(5825).Stack;
   let name;
-  const Text = tmp7(5762).Text;
+  const Text = tmp7(5826).Text;
   if (stateFromStores != null) {
     name = stateFromStores.name;
   }
@@ -307,9 +307,9 @@ function GiftPurchaseSKUView(selectedSkuId) {
   }
   items6[14] = str;
   items7 = [tmp18(Text, { variant: "body-md/medium", color: "text-overlay-light", children: items6 }), , ];
-  const Card = tmp7(6859).Card;
+  const Card = tmp7(6923).Card;
   let str4 = "Send Gift";
-  const Button = tmp7(5776).Button;
+  const Button = tmp7(5840).Button;
   if (isFetching) {
     str4 = "Loading...";
   }
@@ -324,10 +324,10 @@ function GiftPurchaseSKUView(selectedSkuId) {
   };
   items7[1] = closure_12(Card, obj9);
   const obj11 = { children: items9 };
-  const Card2 = tmp7(6859).Card;
+  const Card2 = tmp7(6923).Card;
   const obj12 = { variant: "body-md/medium", color: "text-overlay-light", children: items8 };
   items8 = ["Select style: ", giftStyle];
-  items9 = [tmp18(tmp7(5762).Text, obj12), tmp21(tmp(10580), {})];
+  items9 = [tmp18(tmp7(5826).Text, obj12), tmp21(tmp(10651), {})];
   items7[2] = closure_11(Card2, obj11);
   return closure_11(Stack, obj8);
 }
@@ -361,7 +361,7 @@ function SimpleRequestOTPActionSheet(giftMessage) {
           children: closure_12(GiftPurchaseSKUView, obj3)
         };
         obj3 = { selectedSkuId, giftRecipientId, giftMessage };
-        const NativeGiftContextProvider = tmp(10481).NativeGiftContextProvider;
+        const NativeGiftContextProvider = tmp(10552).NativeGiftContextProvider;
         tmp6Result = closure_12(NativeGiftContextProvider, obj2);
         tmp8 = closure_12;
       }
@@ -372,7 +372,7 @@ function SimpleRequestOTPActionSheet(giftMessage) {
   tmp8 = closure_12;
   const items = [closure_12(require("Text/Text").Text, { variant: "body-lg/semibold", color: "text-feedback-warning", children: "Gift purchasing is the only supported feature on Android in this version." }), ];
   let str = "none";
-  const Text = tmp(5762).Text;
+  const Text = tmp(5826).Text;
   const tmp7 = View;
   if (null != requestType) {
     str = requestType;

@@ -1,8 +1,8 @@
-// Module ID: 16700
-// Function ID: 16701
+// Module ID: 16776
+// Function ID: 16777
 // Dependencies: [2]
 
-// Module 16700
+// Module 16776
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/user_profile/sample_banner-2x.png.js");

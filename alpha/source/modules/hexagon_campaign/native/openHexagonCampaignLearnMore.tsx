@@ -1,12 +1,12 @@
-// Module ID: 16712
-// Function ID: 16713
+// Module ID: 16788
+// Function ID: 16789
 // Name: openHexagonCampaignLearnMore
-// Dependencies: [5269, 5950, 2]
+// Dependencies: [5332, 6014, 2]
 // Exports: openHexagonCampaignLearnMore
 
-// Module 16712 (openHexagonCampaignLearnMore)
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
-import LinkingDefault from "Linking" /* 5950 */;
+// Module 16788 (openHexagonCampaignLearnMore)
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5332 */;
+import LinkingDefault from "Linking" /* 6014 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = HexagonCampaignConstants.HEXAGON_CAMPAIGN_LEARN_MORE_URL;

@@ -1,15 +1,15 @@
-// Module ID: 14520
-// Function ID: 14521
+// Module ID: 14596
+// Function ID: 14597
 // Name: trackVoiceCallTransfer
-// Dependencies: [5093, 5449, 5444, 1071, 1258, 2]
+// Dependencies: [5155, 5512, 5507, 1071, 1258, 2]
 // Exports: default
 
-// Module 14520 (trackVoiceCallTransfer)
+// Module 14596 (trackVoiceCallTransfer)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SessionsStore from "SessionsStore" /* 5444 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import SessionsStore from "SessionsStore" /* 5507 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

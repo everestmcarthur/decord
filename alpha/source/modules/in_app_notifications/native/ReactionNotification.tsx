@@ -1,10 +1,10 @@
-// Module ID: 11055
-// Function ID: 11056
+// Module ID: 11126
+// Function ID: 11127
 // Name: ReactionNotification
-// Dependencies: [19, 17, 5245, 10943, 1071, 1082, 21, 5244, 1361, 575, 5068, 10981, 5762, 1416, 11056, 7633, 1113, 6628, 10942, 10961, 10962, 10987, 10058, 1188, 6708, 12, 6546, 504, 5809, 5802, 10944, 10989, 2125, 10998, 11002, 2]
+// Dependencies: [19, 17, 5308, 11014, 1071, 1082, 21, 5307, 1361, 575, 5130, 11052, 5826, 1416, 11127, 7697, 1113, 6692, 11013, 11032, 11033, 11058, 10129, 1188, 6772, 12, 6610, 504, 5873, 5866, 11015, 11060, 2125, 11069, 11073, 2]
 // Exports: default
 
-// Module 11055 (ReactionNotification)
+// Module 11126 (ReactionNotification)
 import _mod12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,24 +13,24 @@ import intl13 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import transitionToChannel from "transitionToChannel" /* 5802 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6628 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import EmojiDefault from "Emoji" /* 7633 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10058 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10942 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 10944 */;
-import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 10961 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 10981 */;
-import ForumPostReactionButton from "ForumPostReactionButton" /* 11056 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import transitionToChannel from "transitionToChannel" /* 5866 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6692 */;
+import GuildIcon from "GuildIcon" /* 6772 */;
+import EmojiDefault from "Emoji" /* 7697 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10129 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11013 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11015 */;
+import useTruncatedGradientColorsDefault from "useTruncatedGradientColors" /* 11032 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11052 */;
+import ForumPostReactionButton from "ForumPostReactionButton" /* 11127 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10943 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11014 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import PlatformUtils_mod from "utils/PlatformUtils" /* 1361 */;
 import size from "module_2" /* 2 */;
 
@@ -69,7 +69,7 @@ function ReactionNotificationBody(arg0) {
   const tmp7 = unpackModuleId;
   if (null != secondaryText) {
     const obj3 = { variant: "heading-sm/medium", color: "text-link", lineClamp: metroImportDefault, children: secondaryText };
-    tmp8Result = tmp8(tmp2(5762).Text, obj3);
+    tmp8Result = tmp8(tmp2(5826).Text, obj3);
   }
   children[1] = tmp8Result;
   let tmp8Result2 = null;
@@ -77,7 +77,7 @@ function ReactionNotificationBody(arg0) {
     tmp8Result2 = null;
     if (null != messagePreview) {
       const obj4 = { message: messagePreview, lineClamp: 1, maxHeight: metroRequire, textColor: "text-subtle", gradientStyles, gradientColors };
-      tmp8Result2 = tmp8(tmp2(10962).NativeChannelRowPreview, obj4);
+      tmp8Result2 = tmp8(tmp2(11033).NativeChannelRowPreview, obj4);
     }
   }
   children[2] = tmp8Result2;
@@ -112,9 +112,9 @@ function ReactionNotificationBodyWrapper(arg0) {
   dependencyMap = tmp3;
   const tmp4 = closure_13();
   react = tmp4;
-  const AnimateEmoji = message(5068).AnimateEmoji;
+  const AnimateEmoji = message(5130).AnimateEmoji;
   const setting = AnimateEmoji.useSetting();
-  let obj = message(10981);
+  let obj = message(11052);
   const previewableMedia = obj.usePreviewableMedia(message);
   const items = [setting, reaction, , , ];
   ({ imageEmoji: arr[2], textEmoji: arr[3], italic: arr[4] } = tmp4);
@@ -244,9 +244,9 @@ function ReactionNotificationBodyWrapper(arg0) {
     return { text, secondaryText: null };
   }, items1);
   ({ secondaryText, text } = memo);
-  let obj2 = message(10942);
+  let obj2 = message(11013);
   const hasPreviewableMedia = obj2.useHasPreviewableMedia(message);
-  let obj3 = message(10987);
+  let obj3 = message(11058);
   if (hasPreviewableMedia) {
     message = obj3.useGetInitialMessagePreview({ message });
   }
@@ -444,7 +444,7 @@ export default function ReactionNotification(notification) {
   const callback1 = obj.useCallback(() => {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { channelId: id };
-    return obj.pushLazy(asyncRequire(10989, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
+    return obj.pushLazy(asyncRequire(11060, dependencyMap.paths), obj2, "in-app-notification-settings-modal");
   }, items4);
   let obj3 = { icon: closure_10(ReactorNotificationIcon, { notification, isMilestone: result }), accessoryLabelNode: tmp14Result, header: memo1, onPress: callback, onSettingsPress: callback1, notification, rightAccessory: closure_10(notification(guild[34]).MediaPreviewRightAccessory, { message }), children: closure_10(id1, obj4) };
   const NotificationPressable = tmp3(tmp4[33]).NotificationPressable;

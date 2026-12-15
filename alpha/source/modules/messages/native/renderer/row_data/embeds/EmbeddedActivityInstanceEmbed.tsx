@@ -1,25 +1,25 @@
-// Module ID: 14958
-// Function ID: 14959
+// Module ID: 15034
+// Function ID: 15035
 // Name: EmbeddedActivityInstanceEmbed
-// Dependencies: [5092, 2171, 502, 5093, 5623, 1389, 12961, 12962, 1113, 12963, 14941, 14959, 12964, 12966, 7668, 13130, 2]
+// Dependencies: [5154, 2171, 502, 5155, 5687, 1389, 13033, 13034, 1113, 13035, 15017, 15035, 13036, 13038, 7732, 13202, 2]
 // Exports: createActivityInstanceEmbed
 
-// Module 14958 (EmbeddedActivityInstanceEmbed)
+// Module 15034 (EmbeddedActivityInstanceEmbed)
 import intl10 from "intl" /* 1113 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12961 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12962 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12963 */;
-import getPlayInContext from "getPlayInContext" /* 12964 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12966 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13130 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 14941 */;
-import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 14959 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7732 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13033 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13034 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13035 */;
+import getPlayInContext from "getPlayInContext" /* 13036 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13038 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13202 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15017 */;
+import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 15035 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PresenceStore from "PresenceStore" /* 5687 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

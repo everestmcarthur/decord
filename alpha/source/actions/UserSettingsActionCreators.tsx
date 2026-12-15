@@ -1,17 +1,17 @@
-// Module ID: 5630
-// Function ID: 5631
+// Module ID: 5694
+// Function ID: 5695
 // Name: UserSettingsActionCreators
-// Dependencies: [5, 5268, 1194, 1193, 1071, 1196, 5073, 1197, 1228, 572, 5303, 5068, 2]
+// Dependencies: [5, 5331, 1194, 1193, 1071, 1196, 5135, 1197, 1228, 572, 5366, 5130, 2]
 // Exports: saveClientTheme, saveGuildFolders
 
-// Module 5630 (UserSettingsActionCreators)
+// Module 5694 (UserSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
 import wrappers from "wrappers" /* 1228 */;
-import UserSettings from "UserSettings" /* 5068 */;
+import UserSettings from "UserSettings" /* 5130 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;

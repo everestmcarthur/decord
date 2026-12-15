@@ -1,13 +1,13 @@
-// Module ID: 6551
-// Function ID: 6552
+// Module ID: 6615
+// Function ID: 6616
 // Name: isMessageMentioned
-// Dependencies: [5093, 5156, 5115, 2]
+// Dependencies: [5155, 5220, 5167, 2]
 // Exports: default, isRawMessageMentioned
 
-// Module 6551 (isMessageMentioned)
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 6615 (isMessageMentioned)
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 function isMentioned(suppressRoles) {

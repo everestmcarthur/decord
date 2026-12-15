@@ -1,9 +1,9 @@
-// Module ID: 20006
-// Function ID: 20007
+// Module ID: 20111
+// Function ID: 20112
 // Name: MainViewTooltipActionSheetsDisabledExperiment
 // Dependencies: [1453, 2]
 
-// Module 20006 (MainViewTooltipActionSheetsDisabledExperiment)
+// Module 20111 (MainViewTooltipActionSheetsDisabledExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

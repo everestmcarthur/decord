@@ -1,23 +1,23 @@
-// Module ID: 14572
-// Function ID: 14573
+// Module ID: 14648
+// Function ID: 14649
 // Name: StreamPreview
-// Dependencies: [19, 17, 1193, 21, 5244, 575, 5304, 5958, 5251, 14573, 14574, 1113, 6866, 14575, 504, 2]
+// Dependencies: [19, 17, 1193, 21, 5307, 575, 5367, 6022, 5314, 14649, 14650, 1113, 6930, 14651, 504, 2]
 // Exports: default
 
-// Module 14572 (StreamPreview)
+// Module 14648 (StreamPreview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import native from "native" /* 5304 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import Pressables from "Pressables" /* 6866 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14575 */;
+import shared from "shared" /* 5314 */;
+import native from "native" /* 5367 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import Pressables from "Pressables" /* 6930 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14651 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -50,9 +50,9 @@ class DefaultFallback extends PureComponent {
     const obj3 = shared;
     const tmp3 = _false;
     if (obj3.isThemeDark(theme)) {
-      tmp4Result = tmp4(14573);
+      tmp4Result = tmp4(14649);
     } else {
-      tmp4Result = tmp4(14574);
+      tmp4Result = tmp4(14650);
     }
     return hasOwnProperty(tmp3, obj);
   }

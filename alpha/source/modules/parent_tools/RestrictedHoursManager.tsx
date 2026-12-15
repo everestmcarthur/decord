@@ -1,20 +1,20 @@
-// Module ID: 21107
-// Function ID: 21108
+// Module ID: 21234
+// Function ID: 21235
 // Name: RestrictedHoursManager
-// Dependencies: [10925, 1389, 8347, 1113, 2881, 1414, 10927, 572, 20318, 7620, 2]
+// Dependencies: [10996, 1389, 8413, 1113, 2881, 1414, 10998, 572, 20423, 7684, 2]
 // Exports: getCurrentRestrictedHoursState
 
-// Module 21107 (RestrictedHoursManager)
+// Module 21234 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import FamilyCenterModels from "FamilyCenterModels" /* 1414 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10927 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20318 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10998 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20423 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 10996 */;
 import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 let isInRestrictedHours, map;

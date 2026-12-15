@@ -1,18 +1,19 @@
-// Module ID: 14486
-// Function ID: 14487
+// Module ID: 14560
+// Function ID: 14561
 // Name: trackSoundPlayed
-// Dependencies: [2145, 5093, 5449, 5147, 6745, 1071, 1391, 6747, 1258, 2]
+// Dependencies: [2145, 5155, 5512, 5211, 6809, 1071, 1391, 14561, 6811, 1258, 2]
 // Exports: default
 
-// Module 14486 (trackSoundPlayed)
+// Module 14560 (trackSoundPlayed)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SoundboardConstants from "SoundboardConstants" /* 6745 */;
-import SoundboardTypes from "SoundboardTypes" /* 6747 */;
+import SoundboardConstants from "SoundboardConstants" /* 6809 */;
+import SoundboardTypes from "SoundboardTypes" /* 6811 */;
+import isKnownNitroPremiumSoundDefault from "isKnownNitroPremiumSound" /* 14561 */;
 import RunningGameStore from "RunningGameStore" /* 2145 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
@@ -38,20 +39,24 @@ export default function trackSoundPlayed(location_stack, in_overlay, guildId, so
   if (currentGameForAnalytics != null) {
     name = currentGameForAnalytics.name;
   }
-  let tmp6 = guildId !== guildId.guildId && guildId.guildId !== DEFAULT_SOUND_GUILD_ID;
+  let tmp9 = guildId !== guildId.guildId;
+  const tmp8 = isKnownNitroPremiumSoundDefault(guildId);
+  if (tmp9) {
+    tmp9 = guildId.guildId !== DEFAULT_SOUND_GUILD_ID;
+  }
   let str = "default";
   if (guildId.guildId !== DEFAULT_SOUND_GUILD_ID) {
     let str2 = "custom";
-    if (tmp6) {
+    if (tmp9) {
       str2 = "custom-external";
     }
     str = str2;
   }
-  if (tmp6) {
-    tmp6 = sound_type !== SoundboardTypes.AnalyticsSoundType.ECHO;
+  if (tmp9) {
+    tmp9 = sound_type !== SoundboardTypes.AnalyticsSoundType.ECHO;
   }
-  const obj = { feature_name: constants.SOUNDBOARD_PLAY, feature_tier: tmp6 ? authStore.PREMIUM_STANDARD : authStore.FREE, guild_id: guildId, home_guild_id: guildId.guildId, location_stack, rtc_connection_id: rTCConnectionId, media_session_id: mediaSessionId, in_overlay, application_name: name, emoji_count: num, feature_selection: str, feature_selection_id: guildId.soundId, sound_type, sequence_number: sum };
-  const track = AnalyticsUtilsDefault.track;
+  const obj = { feature_name: constants.SOUNDBOARD_PLAY, feature_tier: tmp9 ? authStore.PREMIUM_STANDARD : authStore.FREE, guild_id: guildId, home_guild_id: guildId.guildId, location_stack, rtc_connection_id: rTCConnectionId, media_session_id: mediaSessionId, in_overlay, application_name: name, emoji_count: num, feature_selection: str, feature_selection_id: guildId.soundId, sound_type, sequence_number: sum, is_premium_default: tmp8 };
+  const track = tmp6(1258).track;
   const PREMIUM_FEATURE_USAGE = AnalyticEvents.PREMIUM_FEATURE_USAGE;
   AnalyticsUtilsDefault;
   if (null != guildId.emojiId) {

@@ -1,11 +1,11 @@
-// Module ID: 20559
-// Function ID: 20560
+// Module ID: 20664
+// Function ID: 20665
 // Name: StaffMemberPreloaderManager
-// Dependencies: [7620, 20560, 2]
+// Dependencies: [7684, 20665, 2]
 
-// Module 20559 (StaffMemberPreloaderManager)
-import StaffMemberPreloader from "StaffMemberPreloader" /* 20560 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20664 (StaffMemberPreloaderManager)
+import StaffMemberPreloader from "StaffMemberPreloader" /* 20665 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 class StaffMemberPreloaderManager extends AutomaticLifecycleManager {

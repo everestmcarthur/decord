@@ -1,12 +1,12 @@
-// Module ID: 8015
-// Function ID: 8016
+// Module ID: 8081
+// Function ID: 8082
 // Name: SafetyToastsActionCreators
-// Dependencies: [8010, 5952, 8016, 2]
+// Dependencies: [8076, 6016, 8082, 2]
 
-// Module 8015 (SafetyToastsActionCreators)
-import ToastUtils from "ToastUtils" /* 5952 */;
-import Constants from "Constants" /* 8010 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8016 */;
+// Module 8081 (SafetyToastsActionCreators)
+import ToastUtils from "ToastUtils" /* 6016 */;
+import Constants from "Constants" /* 8076 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8082 */;
 import size from "module_2" /* 2 */;
 
 const SafetyToastType = Constants.SafetyToastType;
@@ -72,7 +72,7 @@ let obj = {
     ToastUtils;
     if (rateLimitToastMessage == null) {
       let GENERIC_ERROR = AGE_VERIFICATION_ERROR;
-      const getSafetyToastTypeContent = tmp2(8016).getSafetyToastTypeContent;
+      const getSafetyToastTypeContent = tmp2(8082).getSafetyToastTypeContent;
       SafetyToastsUtils;
       if (AGE_VERIFICATION_ERROR == null) {
         GENERIC_ERROR = SafetyToastType.GENERIC_ERROR;

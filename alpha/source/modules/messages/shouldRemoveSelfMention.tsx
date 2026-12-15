@@ -1,10 +1,10 @@
-// Module ID: 9094
-// Function ID: 9095
+// Module ID: 9165
+// Function ID: 9166
 // Name: shouldRemoveSelfMention
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 9094 (shouldRemoveSelfMention)
+// Module 9165 (shouldRemoveSelfMention)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

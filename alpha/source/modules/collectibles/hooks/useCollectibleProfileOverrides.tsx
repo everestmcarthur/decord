@@ -1,15 +1,15 @@
-// Module ID: 8755
-// Function ID: 8756
+// Module ID: 8824
+// Function ID: 8825
 // Name: useCollectibleProfileOverrides
-// Dependencies: [19, 8357, 8358, 8359, 8728, 2118, 2]
+// Dependencies: [19, 8424, 8425, 8426, 8797, 2118, 2]
 // Exports: useCollectibleProfileOverrides
 
-// Module 8755 (useCollectibleProfileOverrides)
+// Module 8824 (useCollectibleProfileOverrides)
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8357 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8358 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8359 */;
-import useShopProductItems from "useShopProductItems" /* 8728 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8424 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8425 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8426 */;
+import useShopProductItems from "useShopProductItems" /* 8797 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

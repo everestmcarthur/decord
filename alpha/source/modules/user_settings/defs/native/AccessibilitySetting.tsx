@@ -1,26 +1,26 @@
-// Module ID: 17514
-// Function ID: 17515
+// Module ID: 17588
+// Function ID: 17589
 // Name: AccessibilitySetting
-// Dependencies: [32, 19, 1071, 5090, 21, 5076, 9720, 6873, 11884, 1113, 17515, 17517, 2]
+// Dependencies: [32, 19, 1071, 5152, 21, 5138, 9791, 6937, 11954, 1113, 17589, 17591, 2]
 
-// Module 17514 (AccessibilitySetting)
+// Module 17588 (AccessibilitySetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
-import AccessibilityIcon from "AccessibilityIcon" /* 17515 */;
+import dismissible_content from "dismissible_content" /* 5138 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9791 */;
+import AccessibilityIcon from "AccessibilityIcon" /* 17589 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let dependencyMap;
 
 let tmp;
-const Badge_Badge = tmp(6873);
+const Badge_Badge = tmp(6937);
 const UserSettingsSections = Constants.UserSettingsSections;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const jsx = Fragment.jsx;
@@ -53,7 +53,7 @@ let obj = {
   usePreNavigationAction() {
     let closure_1;
     let first;
-    let obj = first(9720);
+    let obj = first(9791);
     const tmp = _slicedToArray(obj.useSelectedDismissibleContent(items), 2);
     first = tmp[0];
     dependencyMap = tmp3;

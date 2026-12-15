@@ -1,11 +1,11 @@
-// Module ID: 8865
-// Function ID: 8866
+// Module ID: 8934
+// Function ID: 8935
 // Name: useProfileFrameLayerAsset
-// Dependencies: [32, 19, 17, 7719, 2112, 2]
+// Dependencies: [32, 19, 17, 7783, 2112, 2]
 // Exports: default, isProfileFrameLayerShown
 
-// Module 8865 (useProfileFrameLayerAsset)
-import Constants from "Constants" /* 7719 */;
+// Module 8934 (useProfileFrameLayerAsset)
+import Constants from "Constants" /* 7783 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

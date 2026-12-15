@@ -1,18 +1,18 @@
-// Module ID: 17695
-// Function ID: 17696
+// Module ID: 17769
+// Function ID: 17770
 // Name: AndroidNotificationVibrationsSetting
-// Dependencies: [17674, 8486, 1381, 17676, 1113, 11884, 16391, 3279, 17680, 2]
+// Dependencies: [17748, 8555, 1381, 17750, 1113, 11954, 16467, 3341, 17754, 2]
 
-// Module 17695 (AndroidNotificationVibrationsSetting)
+// Module 17769 (AndroidNotificationVibrationsSetting)
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef3279 from "module_3279" /* 3279 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16391 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17676 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17680 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17674 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
+import _modDef3341 from "module_3341" /* 3341 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16467 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17750 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17754 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17748 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -63,7 +63,7 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3279.KHzigZ);
+    return intl.string(_modDef3341.KHzigZ);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

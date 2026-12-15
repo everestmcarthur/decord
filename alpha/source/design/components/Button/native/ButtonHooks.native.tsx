@@ -1,22 +1,22 @@
-// Module ID: 5782
-// Function ID: 5783
+// Module ID: 5846
+// Function ID: 5847
 // Name: ButtonHooks
-// Dependencies: [19, 5244, 5304, 575, 5251, 5753, 1659, 5773, 5779, 5781, 5783, 5778, 5762, 1381, 2]
+// Dependencies: [19, 5307, 5367, 575, 5314, 5817, 1659, 5837, 5843, 5845, 5847, 5842, 5826, 1381, 2]
 // Exports: useButtonPillStyles, useButtonPressAnimationProps, useButtonTextColorStyles, useForegroundColor, useGradientPillStyles, useIconSizeStyles, useIconTintStyles, useProfileThemedButtonStyles
 
-// Module 5782 (ButtonHooks)
+// Module 5846 (ButtonHooks)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import shared from "shared" /* 5251 */;
-import native from "native" /* 5304 */;
-import useToken from "useToken" /* 5753 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import Icon from "Icon" /* 5778 */;
-import springPresets from "springPresets" /* 5779 */;
-import ButtonConstants from "ButtonConstants" /* 5781 */;
+import shared from "shared" /* 5314 */;
+import native from "native" /* 5367 */;
+import useToken from "useToken" /* 5817 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import Icon from "Icon" /* 5842 */;
+import springPresets from "springPresets" /* 5843 */;
+import ButtonConstants from "ButtonConstants" /* 5845 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -250,7 +250,7 @@ export function useProfileThemedButtonStyles(arg0) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === variant) {
+    } else if ("primary" === secondary) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -262,7 +262,7 @@ export function useProfileThemedButtonStyles(arg0) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === variant) {
+    } else if ("secondary" === secondary) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -289,7 +289,7 @@ export function useProfileThemedButtonStyles(arg0) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === variant) {
+    } else if ("tertiary" === secondary) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -340,7 +340,7 @@ export function useButtonTextColorStyles(primary) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === variant) {
+    } else if ("primary" === secondary) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -352,7 +352,7 @@ export function useButtonTextColorStyles(primary) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === variant) {
+    } else if ("secondary" === secondary) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -379,7 +379,7 @@ export function useButtonTextColorStyles(primary) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === variant) {
+    } else if ("tertiary" === secondary) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -440,7 +440,7 @@ export function useIconTintStyles(variant, sharedValue) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === variant) {
+    } else if ("primary" === secondary) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -452,7 +452,7 @@ export function useIconTintStyles(variant, sharedValue) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === variant) {
+    } else if ("secondary" === secondary) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -479,7 +479,7 @@ export function useIconTintStyles(variant, sharedValue) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === variant) {
+    } else if ("tertiary" === secondary) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -551,19 +551,19 @@ export function useGradientPillStyles(variant) {
   const obj = { borderColor: styleProperties(variant).borderInactive };
   return obj;
 }
-export function useButtonPillStyles(variant, pressed) {
+export function useButtonPillStyles(secondary, pressed) {
   let theme;
   let tmp5;
   let tmp6;
   let tmp7;
   let tmp8;
   let tmp9;
-  _require = variant;
+  _require = secondary;
   let obj = require("native");
   const themeContext = obj.useThemeContext();
   const primaryColor = themeContext.primaryColor;
   theme = themeContext.theme;
-  let items = [theme, primaryColor, variant];
+  let items = [theme, primaryColor, secondary];
   const memo = react.useMemo(() => {
     let items;
     let items1;
@@ -571,7 +571,7 @@ export function useButtonPillStyles(variant, pressed) {
     let items5;
     if (null == primaryColor) {
       return null;
-    } else if ("primary" === variant) {
+    } else if ("primary" === secondary) {
       const WHITE = nativeDefault.unsafe_rawColors.WHITE;
       const obj4 = { base: WHITE, contrastRatio: native.WCAGContrastRatios.HighContrastText };
       const getContrastingColor = native.getContrastingColor;
@@ -583,7 +583,7 @@ export function useButtonPillStyles(variant, pressed) {
       items = [contrastingColor, darkenColorResult];
       items1 = [contrastingColor, darkenColorResult];
       return obj7;
-    } else if ("secondary" === variant) {
+    } else if ("secondary" === secondary) {
       let setColorOpacity2Result;
       let setColorOpacity3Result;
       const obj5 = shared;
@@ -610,7 +610,7 @@ export function useButtonPillStyles(variant, pressed) {
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
-    } else if ("tertiary" === variant) {
+    } else if ("tertiary" === secondary) {
       let setColorOpacityResult;
       let darkenColorResult1;
       const obj = shared;
@@ -640,7 +640,7 @@ export function useButtonPillStyles(variant, pressed) {
       return null;
     }
   }, items);
-  const tmp3 = styleProperties(variant);
+  const tmp3 = styleProperties(secondary);
   let tmp4 = require("module_1659");
   let items1 = [closure_10, memo, tmp3, , ];
   const useAnimatedStyle = tmp4.useAnimatedStyle;
@@ -744,19 +744,19 @@ export const useIconSizeStyles = (arg0) => {
     Icon;
     if ("sm" === closure_0) {
       const tmpResult = Icon;
-      iconSize = tmpResult.getIconSize(tmp(5781).SMALL_BUTTON_ICON_SIZE);
+      iconSize = tmpResult.getIconSize(tmp(5845).SMALL_BUTTON_ICON_SIZE);
     } else {
       iconSize = tmp4;
       if ("lg" === closure_0) {
         const tmpResult4 = Icon;
-        iconSize = tmpResult4.getIconSize(tmp(5781).LARGE_BUTTON_ICON_SIZE);
+        iconSize = tmpResult4.getIconSize(tmp(5845).LARGE_BUTTON_ICON_SIZE);
       }
     }
     let width = iconSize;
     if (flag) {
       width = iconSize;
       if (fontScale > 1) {
-        const TextStyleSheet = tmp(5762).TextStyleSheet;
+        const TextStyleSheet = tmp(5826).TextStyleSheet;
         const tmpResult5 = ButtonConstants;
         const tmp13 = TextStyleSheet[tmpResult5.getButtonDefaultTextVariant(tmpResult5, closure_0)];
         const tmpResult6 = PlatformUtils;

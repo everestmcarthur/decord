@@ -1,14 +1,14 @@
-// Module ID: 10939
-// Function ID: 10940
+// Module ID: 11010
+// Function ID: 11011
 // Name: setUserStatus
-// Dependencies: [5, 7617, 7802, 1071, 5299, 1113, 10940, 5073, 1228, 5252, 1258, 2]
+// Dependencies: [5, 7681, 7866, 1071, 5362, 1113, 11011, 5135, 1228, 5315, 1258, 2]
 // Exports: default
 
-// Module 10939 (setUserStatus)
+// Module 11010 (setUserStatus)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7617 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7681 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7866 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, prev_status, statusCreatedAtMs;

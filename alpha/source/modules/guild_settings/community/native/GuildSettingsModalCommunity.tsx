@@ -1,27 +1,27 @@
-// Module ID: 20826
-// Function ID: 20827
+// Module ID: 20953
+// Function ID: 20954
 // Name: GuildSettingsModalCommunity
-// Dependencies: [19, 5093, 5174, 5176, 5186, 1389, 9252, 18963, 1071, 21, 5244, 575, 5753, 1506, 504, 9251, 1113, 7919, 6885, 5858, 5671, 9178, 2125, 8253, 5761, 6948, 6857, 2]
+// Dependencies: [19, 5155, 5238, 5239, 5249, 1389, 9323, 19049, 1071, 21, 5307, 575, 5817, 1506, 504, 9322, 1113, 7985, 6949, 5922, 5735, 9249, 2125, 8319, 5825, 7012, 6921, 2]
 // Exports: default
 
-// Module 20826 (GuildSettingsModalCommunity)
+// Module 20953 (GuildSettingsModalCommunity)
 import nativeDefault from "native" /* 575 */;
 import intl15 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 18963 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5238 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7985 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
+import GuildSettingsDiscoveryConstants from "GuildSettingsDiscoveryConstants" /* 19049 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9323 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelStore = GuildChannelStore2;
@@ -269,7 +269,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       hasIcons: false
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(9178, dependencyMap.paths);
+    const tmp2 = asyncRequire(9249, dependencyMap.paths);
     intl = intl15.intl;
     let obj2 = { value: null, label: intl2.string(intl15.t.PoWNfe) };
     intl2 = intl15.intl;
@@ -304,7 +304,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       hasIcons: false
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(9178, dependencyMap.paths);
+    const tmp2 = asyncRequire(9249, dependencyMap.paths);
     intl = intl15.intl;
     let obj2 = { value: null, label: intl2.string(intl15.t.PoWNfe) };
     intl2 = intl15.intl;
@@ -337,7 +337,7 @@ export default function GuildSettingsModalCommunity(guildId) {
       hasIcons: false
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(9178, dependencyMap.paths);
+    const tmp2 = asyncRequire(9249, dependencyMap.paths);
     intl = intl15.intl;
     id = undefined;
     if (safetyAlertsChannel != null) {

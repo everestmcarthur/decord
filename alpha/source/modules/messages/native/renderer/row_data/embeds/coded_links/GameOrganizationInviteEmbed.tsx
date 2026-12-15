@@ -1,30 +1,30 @@
-// Module ID: 14957
-// Function ID: 14958
+// Module ID: 15033
+// Function ID: 15034
 // Name: GameOrganizationInviteEmbed
-// Dependencies: [11588, 11592, 11842, 5115, 12961, 11589, 5873, 8446, 1113, 2685, 8420, 575, 8448, 7452, 11595, 11596, 11597, 12215, 12209, 6761, 5241, 2]
+// Dependencies: [11658, 11662, 11912, 5167, 13033, 11659, 5937, 8515, 1113, 2685, 8489, 575, 8517, 7516, 11665, 11666, 11667, 12285, 12279, 6825, 5304, 2]
 // Exports: createGameOrganizationInviteEmbed
 
-// Module 14957 (GameOrganizationInviteEmbed)
+// Module 15033 (GameOrganizationInviteEmbed)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import Constants from "Constants" /* 5873 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6761 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7452 */;
-import react_native from "react-native" /* 8420 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11595 */;
-import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11596 */;
-import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11597 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12209 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12961 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11588 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11842 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
+import ColorUtils from "ColorUtils" /* 5304 */;
+import Constants from "Constants" /* 5937 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6825 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7516 */;
+import react_native from "react-native" /* 8489 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8515 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
+import getGameOrganizationInviteCtaStateDefault from "getGameOrganizationInviteCtaState" /* 11665 */;
+import canGoToGameOrganizationGuildDefault from "canGoToGameOrganizationGuild" /* 11666 */;
+import isGameOrganizationFullDefault from "isGameOrganizationFull" /* 11667 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12279 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13033 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11658 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11662 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11912 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11659 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -99,7 +99,7 @@ export function createGameOrganizationInviteEmbed(code, theme, id1) {
         obj9 = { displayNoun };
         ({ name: obj13.titleText, iconUrl } = organization);
         if (iconUrl == null) {
-          iconUrl = tmp(12215);
+          iconUrl = tmp(12285);
         }
         tmp29Result = getGameOrganizationGameDisplay;
         const tmp29Result5 = getGameOrganizationGameDisplay;

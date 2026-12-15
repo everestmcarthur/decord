@@ -1,19 +1,28 @@
 // Module ID: 7141
 // Function ID: 7142
-// Dependencies: [7140, 7086]
-// Exports: useExclusiveGestures
+// Dependencies: [19, 7124, 7136]
+// Exports: useViewRefHandler
 
 // Module 7141
-import ComposedGestureName from "ComposedGestureName" /* 7086 */;
-import _mod7140 from "module_7140" /* 7140 */;
+import react from "react" /* 19 */;
+import react_nativeDefault from "react-native" /* 7124 */;
+import assignRef from "assignRef" /* 7136 */;
 
+const useCallback = react.useCallback;
 
-export function useExclusiveGestures() {
-  const items = [...arguments];
-  const useComposedGesture = _mod7140.useComposedGesture;
-  _mod7140;
-  const items1 = [ComposedGestureName.ComposedGestureName.Exclusive, ...items];
-  const applyResult = useComposedGesture.apply(items1);
-  applyResult.type = ComposedGestureName.ComposedGestureName.Exclusive;
-  return applyResult;
+export function useViewRefHandler(current, detectorUpdater) {
+  const items = [current, detectorUpdater];
+  return useCallback((viewRef) => {
+    if (null !== viewRef) {
+      current.viewRef = viewRef;
+      if (-1 === current.previousViewTag) {
+        const tmp4 = react_nativeDefault;
+        const obj = assignRef;
+        current.previousViewTag = tmp4(obj.resolveHostInstance(current.viewRef));
+      }
+      if (!current.firstRender) {
+        detectorUpdater(true);
+      }
+    }
+  }, items);
 }

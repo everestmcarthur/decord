@@ -1,27 +1,27 @@
-// Module ID: 19056
-// Function ID: 19057
+// Module ID: 19142
+// Function ID: 19143
 // Name: GuildOnboardingNewMemberActions
-// Dependencies: [19, 17, 6118, 5093, 5156, 5115, 5176, 7765, 8299, 1071, 1392, 5162, 21, 5244, 575, 5305, 504, 5858, 1416, 13274, 1113, 5958, 5190, 5762, 1188, 12342, 6866, 13278, 19057, 1407, 19058, 2]
+// Dependencies: [19, 17, 6182, 5155, 5220, 5167, 5239, 7829, 8365, 1071, 1392, 5226, 21, 5307, 575, 5368, 504, 5922, 1416, 13346, 1113, 6022, 5253, 5826, 1188, 12412, 6930, 13350, 19143, 1407, 19144, 2]
 // Exports: default
 
-// Module 19056 (GuildOnboardingNewMemberActions)
+// Module 19142 (GuildOnboardingNewMemberActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13274 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5226 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13346 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8299 */;
+import EmojiStore from "EmojiStore" /* 6182 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7829 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8365 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_15;

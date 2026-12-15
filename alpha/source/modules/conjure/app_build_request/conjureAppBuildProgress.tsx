@@ -1,13 +1,13 @@
-// Module ID: 19300
-// Function ID: 19301
+// Module ID: 19407
+// Function ID: 19408
 // Name: conjureAppBuildProgress
-// Dependencies: [32, 5, 19, 10860, 572, 1113, 4381, 2]
+// Dependencies: [32, 5, 19, 10931, 572, 1113, 4443, 2]
 // Exports: dismissConjureAppBuildProgress, formatConjureAppBuildProgress, getConjureAppBuildProgress, startConjureAppBuildProgress, useConjureAppBuildProgress
 
-// Module 19300 (conjureAppBuildProgress)
+// Module 19407 (conjureAppBuildProgress)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl5 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+import _modDef4443 from "module_4443" /* 4443 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 
 let c10, c2, c9, set2;
 
-const f119376 = (name) => name.name;
+const f119873 = (name) => name.name;
 function notify() {
   for (const item10005 of set) {
     let item10005Result = item10005();
@@ -434,7 +434,7 @@ export function getConjureAppBuildProgress(arg0) {
   const value = map.get(arg0);
   let tmp2 = null;
   if (null != value) {
-    obj = { phase: null, targetNames: targets.map(f119376) };
+    obj = { phase: null, targetNames: targets.map(f119873) };
     ({ phase: obj.phase, targets } = value);
     tmp2 = obj;
   }
@@ -447,18 +447,18 @@ export function formatConjureAppBuildProgress(conjureAppBuildProgress) {
   if ("updating" === phase) {
     const intl4 = intl5.intl;
     const obj2 = { names: joined };
-    return intl4.formatToPlainString(_modDef4381.OMUkXO, obj2);
+    return intl4.formatToPlainString(_modDef4443.OMUkXO, obj2);
   } else if ("publishing" === phase) {
     const intl3 = intl5.intl;
     const obj3 = { names: joined };
-    return intl3.formatToPlainString(_modDef4381.sKTdqC, obj3);
+    return intl3.formatToPlainString(_modDef4443.sKTdqC, obj3);
   } else if ("connecting" === phase) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4381.DP2PAp);
+    return intl2.string(_modDef4443.DP2PAp);
   } else if ("publish_failed" === phase) {
     const intl = intl5.intl;
     obj = { names: joined };
-    return intl.formatToPlainString(_modDef4381.lIpyky, obj);
+    return intl.formatToPlainString(_modDef4443.lIpyky, obj);
   }
 }
 export function useConjureAppBuildProgress(projectId) {
@@ -470,7 +470,7 @@ export function useConjureAppBuildProgress(projectId) {
     const value = map.get(projectId);
     let tmp2 = null;
     if (null != value) {
-      obj = { phase: null, targetNames: targets.map(f119376) };
+      obj = { phase: null, targetNames: targets.map(f119873) };
       ({ phase: obj.phase, targets } = value);
       tmp2 = obj;
     }
@@ -485,7 +485,7 @@ export function useConjureAppBuildProgress(projectId) {
       let tmp3 = null;
       const tmp = closure_1_1;
       if (null != value) {
-        obj = { phase: null, targetNames: targets.map(f119376) };
+        obj = { phase: null, targetNames: targets.map(f119873) };
         ({ phase: obj.phase, targets } = value);
         tmp3 = obj;
       }
@@ -495,7 +495,7 @@ export function useConjureAppBuildProgress(projectId) {
     let value = map.get(sync);
     let tmp3 = null;
     if (null != value) {
-      obj = { phase: null, targetNames: targets.map(f119376) };
+      obj = { phase: null, targetNames: targets.map(f119873) };
       ({ phase: obj.phase, targets } = value);
       tmp3 = obj;
     }

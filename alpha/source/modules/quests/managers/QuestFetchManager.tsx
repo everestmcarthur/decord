@@ -1,17 +1,17 @@
-// Module ID: 21033
-// Function ID: 21034
+// Module ID: 21160
+// Function ID: 21161
 // Name: QuestFetchManager
-// Dependencies: [5, 9702, 1088, 7620, 9727, 1244, 9738, 1381, 9867, 21034, 2]
+// Dependencies: [5, 9773, 1088, 7684, 9798, 1244, 9809, 1381, 9938, 21161, 2]
 
-// Module 21033 (QuestFetchManager)
+// Module 21160 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import QuestsEligibility from "QuestsEligibility" /* 9727 */;
-import QuestActionCreators from "QuestActionCreators" /* 9738 */;
+import QuestsEligibility from "QuestsEligibility" /* 9798 */;
+import QuestActionCreators from "QuestActionCreators" /* 9809 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9702 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import QuestStore from "QuestStore" /* 9773 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -159,7 +159,7 @@ class QuestFetchManager extends AutomaticLifecycleManager {
       const tmp6 = importDefault;
       const tmpResult2 = PlatformUtils;
       if (tmpResult2.isMac()) {
-        const tmp6Result = tmp6(9867);
+        const tmp6Result = tmp6(9938);
         const state = tmp6Result.getState();
       }
     }

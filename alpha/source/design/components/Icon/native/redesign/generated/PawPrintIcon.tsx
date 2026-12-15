@@ -1,14 +1,14 @@
-// Module ID: 17810
-// Function ID: 17811
+// Module ID: 17884
+// Function ID: 17885
 // Name: PawPrintIcon
-// Dependencies: [19, 21, 575, 5957, 17811, 2]
+// Dependencies: [19, 21, 575, 6021, 17885, 2]
 // Exports: PawPrintIcon
 
-// Module 17810 (PawPrintIcon)
+// Module 17884 (PawPrintIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17811 */;
+import BaseIconImage2 from "BaseIconImage" /* 6021 */;
+import AssetRegistry from "AssetRegistry" /* 17885 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 20050
-// Function ID: 20051
+// Module ID: 20155
+// Function ID: 20156
 // Name: useIsOnMainSurface
-// Dependencies: [32, 19, 5416, 2]
+// Dependencies: [32, 19, 5479, 2]
 // Exports: useIsOnMainSurface
 
-// Module 20050 (useIsOnMainSurface)
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
+// Module 20155 (useIsOnMainSurface)
+import RootNavigationRef from "RootNavigationRef" /* 5479 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

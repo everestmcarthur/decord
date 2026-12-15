@@ -1,11 +1,11 @@
-// Module ID: 12028
-// Function ID: 12029
+// Module ID: 12098
+// Function ID: 12099
 // Name: GuildRoomActionCreators
-// Dependencies: [5, 12029, 2]
+// Dependencies: [5, 12099, 2]
 // Exports: guildRoomConnect, guildRoomUpdate
 
-// Module 12028 (GuildRoomActionCreators)
-import guildRoomConnect2 from "guildRoomConnect" /* 12029 */;
+// Module 12098 (GuildRoomActionCreators)
+import guildRoomConnect2 from "guildRoomConnect" /* 12099 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

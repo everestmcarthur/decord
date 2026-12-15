@@ -1,14 +1,14 @@
-// Module ID: 8766
-// Function ID: 8767
+// Module ID: 8835
+// Function ID: 8836
 // Name: DiceIcon
-// Dependencies: [19, 21, 575, 5957, 8767, 2]
+// Dependencies: [19, 21, 575, 6021, 8836, 2]
 // Exports: DiceIcon
 
-// Module 8766 (DiceIcon)
+// Module 8835 (DiceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 8767 */;
+import BaseIconImage2 from "BaseIconImage" /* 6021 */;
+import AssetRegistry from "AssetRegistry" /* 8836 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

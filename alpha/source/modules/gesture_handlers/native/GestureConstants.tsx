@@ -1,9 +1,9 @@
-// Module ID: 11716
-// Function ID: 11717
+// Module ID: 11786
+// Function ID: 11787
 // Name: GestureConstants
 // Dependencies: [1659, 2]
 
-// Module 11716 (GestureConstants)
+// Module 11786 (GestureConstants)
 import _mod1659 from "module_1659" /* 1659 */;
 import size from "module_2" /* 2 */;
 

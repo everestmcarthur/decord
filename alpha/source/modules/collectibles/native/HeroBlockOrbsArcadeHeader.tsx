@@ -1,29 +1,29 @@
-// Module ID: 18089
-// Function ID: 18090
+// Module ID: 18163
+// Function ID: 18164
 // Name: HeroBlockOrbsArcadeHeader
-// Dependencies: [32, 19, 17, 5245, 9733, 1071, 21, 575, 9851, 18090, 5244, 9732, 6111, 8109, 5753, 671, 5241, 504, 17185, 1507, 5783, 8953, 5958, 18091, 5789, 5762, 1113, 5776, 6050, 5251, 5304, 2]
+// Dependencies: [32, 19, 17, 5308, 9804, 1071, 21, 575, 9922, 18164, 5307, 9803, 6175, 8175, 5817, 671, 5304, 504, 17259, 1507, 5847, 9023, 6022, 18165, 5853, 5826, 1113, 5840, 6114, 5314, 5367, 2]
 // Exports: default
 
-// Module 18089 (HeroBlockOrbsArcadeHeader)
+// Module 18163 (HeroBlockOrbsArcadeHeader)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import shared from "shared" /* 5251 */;
-import native from "native" /* 5304 */;
-import useToken from "useToken" /* 5753 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import QuestContent from "QuestContent" /* 6111 */;
-import inlineStyles from "inlineStyles" /* 8109 */;
-import QuestUtils from "QuestUtils" /* 9732 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9733 */;
-import _modDef18090 from "module_18090" /* 18090 */;
+import shared from "shared" /* 5314 */;
+import native from "native" /* 5367 */;
+import useToken from "useToken" /* 5817 */;
+import useThemeDefault from "useTheme" /* 6114 */;
+import QuestContent from "QuestContent" /* 6175 */;
+import inlineStyles from "inlineStyles" /* 8175 */;
+import QuestUtils from "QuestUtils" /* 9803 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9804 */;
+import _modDef18164 from "module_18164" /* 18164 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import AssetUtils from "AssetUtils" /* 9851 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import AssetUtils from "AssetUtils" /* 9922 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,7 +42,7 @@ let obj5;
 let obj6;
 let tmp4;
 let unpackModuleId;
-const Text_Text = tmp4(5762);
+const Text_Text = tmp4(5826);
 function handleVisitArcade() {
   const obj = QuestUtils;
   const obj2 = { mergeExistingRoutes: true, fromContent: QuestContent.QuestContent.ORBS_SHOP_HERO_CTA, scrollToSection: QuestHomeSection.ORBS_ARCADE };
@@ -104,7 +104,7 @@ function RadialGradientLayer(color) {
       items1 = [authStore(Defs, obj4), ];
       const size2 = { width: "100%", height: "100%", fill: "url(#" + id + ")" };
       const _HermesInternal3 = HermesInternal;
-      const Rect = tmp11(8109).Rect;
+      const Rect = tmp11(8175).Rect;
       items1[1] = authStore(Rect, size2);
       tmp6Result = tmp6(tmp9, size1);
     }
@@ -218,7 +218,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
         preventsDisplaySleepDuringVideoPlayback: false,
         importantForAccessibility: "no-hide-descendants"
       };
-      obj9 = { uri: require("module_18090") };
+      obj9 = { uri: require("module_18164") };
       const VideoComponent = tmp2(tmp3[21]).VideoComponent;
       tmp28 = !isInView;
       if (isInView) {
@@ -278,7 +278,7 @@ function HeroBlockOrbsArcadeHeaderContent(bleedsOntoPage) {
     return closure_11(fontScale, obj5);
   }
   const obj21 = { source: obj22, style: tmp.image, accessible: false };
-  obj22 = { uri: require("module_18091") };
+  obj22 = { uri: require("module_18165") };
   const tmp4Result = require("FastImage");
   tmp26Result = tmp26(tmp4Result, obj21);
 }
@@ -290,7 +290,7 @@ const QuestHomeSection = QuestHomeNavigationStore.QuestHomeSection;
 ({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
 let c13 = 289;
 const PX_16 = nativeDefault.space.PX_16;
-const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18090);
+const metadata = AssetUtils.convertVideoToFirstFrameImageWithMediaProxy(_modDef18164);
 const PX_48 = nativeDefault.space.PX_48;
 const ellipse = { cx: 85.5, cy: 267.5, rx: 329, ry: 217, rotation: 63 };
 const ellipse2 = { cx: 67, cy: 231, rx: 185, ry: 155 };

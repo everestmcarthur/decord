@@ -1,22 +1,22 @@
-// Module ID: 11557
-// Function ID: 11558
+// Module ID: 11627
+// Function ID: 11628
 // Name: BurstReactionToggle
-// Dependencies: [19, 17, 5245, 5090, 21, 1659, 504, 5753, 575, 5788, 5773, 5244, 11558, 1113, 10142, 2]
+// Dependencies: [19, 17, 5308, 5152, 21, 1659, 504, 5817, 575, 5852, 5837, 5307, 11628, 1113, 10213, 2]
 // Exports: default
 
-// Module 11557 (BurstReactionToggle)
+// Module 11627 (BurstReactionToggle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import useToken2 from "useToken" /* 5753 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
+import useToken2 from "useToken" /* 5817 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import timing_timing from "timing/timing" /* 5852 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import createStyles from "createStyles" /* 5244 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,7 +64,7 @@ export default function BurstReactionToggle(arg0) {
   }
   obj = react;
   const ref = react.useRef(null);
-  importDefault = tmp7(11558)(ref);
+  importDefault = tmp7(11628)(ref);
   let num;
   let sharedValue;
   let sharedValue1;

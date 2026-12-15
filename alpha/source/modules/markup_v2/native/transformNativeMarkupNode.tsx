@@ -1,10 +1,10 @@
-// Module ID: 8602
-// Function ID: 8603
+// Module ID: 8671
+// Function ID: 8672
 // Name: transformNativeMarkupNode
-// Dependencies: [32, 5796, 6850, 6849, 8603, 8604, 8605, 8607, 2]
+// Dependencies: [32, 5860, 6914, 6913, 8672, 8673, 8674, 8676, 2]
 
-// Module 8602 (transformNativeMarkupNode)
-import MarkupTypes from "MarkupTypes" /* 5796 */;
+// Module 8671 (transformNativeMarkupNode)
+import MarkupTypes from "MarkupTypes" /* 5860 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -104,9 +104,9 @@ function transformNode(type, channelId) {
         arr2 = transformNativeBlocks(value2, obj18, "quote");
         const tmp52 = _require;
         if (arr2.length <= 0) {
-          const items1 = [{ type: tmp52(5796).AST_KEY.TEXT, content: " " }];
+          const items1 = [{ type: tmp52(5860).AST_KEY.TEXT, content: " " }];
           arr2 = items1;
-          const obj19 = { type: tmp52(5796).AST_KEY.TEXT, content: " " };
+          const obj19 = { type: tmp52(5860).AST_KEY.TEXT, content: " " };
         }
       }
       return obj17;

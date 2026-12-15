@@ -1,18 +1,18 @@
-// Module ID: 10862
-// Function ID: 10863
+// Module ID: 10933
+// Function ID: 10934
 // Name: conjureMoveSettling
-// Dependencies: [32, 5, 109, 19, 7807, 510, 7814, 7808, 7810, 2]
+// Dependencies: [32, 5, 109, 19, 7871, 510, 7878, 7872, 7874, 2]
 // Exports: cancelConjureMoveSettling, getConjureMoveSettlingState, startConjureMoveSettling, useConjureMoveSettlingState, watchConjureMoveTurn
 
-// Module 10862 (conjureMoveSettling)
+// Module 10933 (conjureMoveSettling)
 import Storage8 from "Storage" /* 510 */;
-import conjureChatTurns from "conjureChatTurns" /* 7808 */;
-import conjureChatHistory from "conjureChatHistory" /* 7810 */;
+import conjureChatTurns from "conjureChatTurns" /* 7872 */;
+import conjureChatHistory from "conjureChatHistory" /* 7874 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjureChatStore from "ConjureChatStore" /* 7871 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -361,7 +361,7 @@ function turnId(role) {
         turn_id = null;
         if (id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const id1 = role.id;
-          turn_id = id1.slice(tmp3(7810).TURN_ENTRY_PREFIX.length);
+          turn_id = id1.slice(tmp3(7874).TURN_ENTRY_PREFIX.length);
         }
       }
       tmp = turn_id;
@@ -403,9 +403,9 @@ function checkTurn(id, replaced) {
                 } else {
                   id = tmp5.id;
                   turn_id = null;
-                  if (id.startsWith(tmp27(7810).TURN_ENTRY_PREFIX)) {
+                  if (id.startsWith(tmp27(7874).TURN_ENTRY_PREFIX)) {
                     let id1 = tmp5.id;
-                    turn_id = id1.slice(tmp27(7810).TURN_ENTRY_PREFIX.length);
+                    turn_id = id1.slice(tmp27(7874).TURN_ENTRY_PREFIX.length);
                   }
                 }
                 tmp7 = turn_id;

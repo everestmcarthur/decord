@@ -1,26 +1,26 @@
-// Module ID: 20704
-// Function ID: 20705
+// Module ID: 20813
+// Function ID: 20814
 // Name: GuildSettingsModalSoundboard
-// Dependencies: [5, 19, 17, 5448, 5115, 1389, 1071, 21, 1113, 8515, 20692, 10144, 14202, 5244, 575, 504, 6857, 7633, 12632, 6812, 5762, 1188, 5857, 6870, 5776, 20705, 1634, 11863, 7862, 9151, 20706, 7409, 20701, 20717, 2]
+// Dependencies: [5, 19, 17, 5511, 5167, 1389, 1071, 21, 1113, 8584, 20801, 10215, 14276, 5307, 575, 504, 6921, 7697, 12704, 6876, 5826, 1188, 5921, 6934, 5840, 20814, 1634, 11933, 7927, 9222, 20815, 7473, 20810, 20826, 2]
 
-// Module 20704 (GuildSettingsModalSoundboard)
+// Module 20813 (GuildSettingsModalSoundboard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1113 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import EmojiDefault from "Emoji" /* 7633 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8515 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12632 */;
-import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20705 */;
-import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20717 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
+import EmojiDefault from "Emoji" /* 7697 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8584 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12704 */;
+import SoundboardCreationUtils from "SoundboardCreationUtils" /* 20814 */;
+import showGuildSettingsModalSoundboardSoundInfoActionSheet from "showGuildSettingsModalSoundboardSoundInfoActionSheet" /* 20826 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardStore from "SoundboardStore" /* 5448 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import SoundboardStore from "SoundboardStore" /* 5511 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2, set;
@@ -55,12 +55,12 @@ function SoundboardSoundRow(arg0) {
   if (null == sound.emojiId) {
     let tmp5Result;
     if (null == sound.emojiName) {
-      tmp5Result = tmp5(tmp2(6812).ImageIcon, { size: "lg", color: "icon-subtle" });
+      tmp5Result = tmp5(tmp2(6876).ImageIcon, { size: "lg", color: "icon-subtle" });
     }
     obj2.children = tmp5Result;
     const obj3 = { icon: closure_11(closure_6, obj2), label: closure_12(closure_6, obj8), trailing: tmp5Result2, onPress };
     const obj4 = { variant: "heading-xs/semibold", color: "text-strong", style: tmp.name, children: sound.name };
-    const items2 = [closure_11(sound(5762).Text, obj4), ];
+    const items2 = [closure_11(sound(5826).Text, obj4), ];
     let tmp12Result = null;
     if (null != stateFromStores) {
       const obj5 = { style: tmp.userRow, children: items3 };
@@ -68,7 +68,7 @@ function SoundboardSoundRow(arg0) {
       const Avatar = tmp2(1188).Avatar;
       items3 = [closure_11(Avatar, obj6), ];
       const obj7 = { variant: "body-sm/medium", color: "text-subtle", children: obj9.getName(guildId, undefined, stateFromStores) };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5826).Text;
       obj9 = NicknameUtilsDefault;
       items3[1] = closure_11(Text, obj7);
       tmp12Result = tmp12(tmp7, obj5);
@@ -77,7 +77,7 @@ function SoundboardSoundRow(arg0) {
     items2[1] = tmp12Result;
     tmp5Result2 = undefined;
     if (canManage) {
-      tmp5Result2 = tmp5(tmp2(6870).TableRowArrow, {});
+      tmp5Result2 = tmp5(tmp2(6934).TableRowArrow, {});
     }
     return closure_11(tmp6, obj3);
   }
@@ -104,7 +104,7 @@ function AddSoundButton(guildId) {
       return obj.showAddSoundboardSoundOptions(guildId);
     }
   };
-  Button = guildId(5776).Button;
+  Button = guildId(5840).Button;
   intl = guildId(1113).intl;
   return closure_11(closure_6, obj);
 }

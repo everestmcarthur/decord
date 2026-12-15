@@ -1,23 +1,23 @@
-// Module ID: 14001
-// Function ID: 14002
+// Module ID: 14075
+// Function ID: 14076
 // Name: GiftingPostPurchaseBadgeSection
-// Dependencies: [32, 19, 17, 8907, 21, 5244, 575, 14002, 1113, 2977, 10506, 5762, 2983, 13995, 5776, 8655, 2]
+// Dependencies: [32, 19, 17, 8976, 21, 5307, 575, 14076, 1113, 2977, 10577, 5826, 2983, 14069, 5840, 8724, 2]
 // Exports: default
 
-// Module 14001 (GiftingPostPurchaseBadgeSection)
+// Module 14075 (GiftingPostPurchaseBadgeSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2977 from "module_2977" /* 2977 */;
 import _modDef2983 from "module_2983" /* 2983 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8655 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
-import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 13995 */;
-import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14002 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8724 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
+import GiftingPostPurchaseSection from "GiftingPostPurchaseSection" /* 14069 */;
+import useGiftingPostPurchaseBadge from "useGiftingPostPurchaseBadge" /* 14076 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const GiftingPostPurchaseSectionDefault = GiftingPostPurchaseSection;
@@ -36,7 +36,7 @@ let obj7;
 let obj9;
 let size;
 let tmp4;
-const GiftingBadgeIconDefault = tmp4(10506);
+const GiftingBadgeIconDefault = tmp4(10577);
 function TierConnector(arg0) {
   let fill;
   let isHidden;
@@ -109,14 +109,14 @@ function GiftingBadgeTier(tier) {
   items1[2] = metroImportAll(tmp9, { fill: outgoingFill, isHidden: isLast, isIncoming: false });
   items3 = [React4(metroRequire, obj3), , ];
   let str = "text-default";
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5826).Text;
   if (state === LOCKED) {
     str = "text-muted";
   }
   const obj6 = { variant: "body-xs/semibold", color: str, style: tmp.tierLabel, lineClamp: 1, children: tier2.name };
   items3[1] = metroImportAll(Text, obj6);
   let str2 = "text-subtle";
-  const Text2 = tmp2(5762).Text;
+  const Text2 = tmp2(5826).Text;
   if (state === LOCKED) {
     str2 = "text-muted";
   }
@@ -234,7 +234,7 @@ export default function GiftingPostPurchaseBadgeSection(isExpanded) {
     if (tmp9Result) {
       const obj5 = { style: tmp.footer, children: metroImportAll(Button, obj9) };
       obj9 = { variant: "primary", size: "sm", grow: true, icon: AssetRegistryDefault, text: intl.string(_modDef2983.pDCIPB), onPress: onSendGift };
-      Button = tmp2(5776).Button;
+      Button = tmp2(5840).Button;
       intl = tmp2(1113).intl;
       tmp9Result = tmp9(metroRequire, obj5);
     }

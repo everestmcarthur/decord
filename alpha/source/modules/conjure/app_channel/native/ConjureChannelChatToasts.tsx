@@ -1,19 +1,19 @@
-// Module ID: 19577
-// Function ID: 19578
+// Module ID: 19682
+// Function ID: 19683
 // Name: ConjureChannelChatToasts
-// Dependencies: [19, 17, 21, 5244, 575, 1113, 5299, 6859, 1188, 5762, 19578, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 1113, 5362, 6923, 1188, 5826, 19683, 2]
 // Exports: default
 
-// Module 19577 (ConjureChannelChatToasts)
+// Module 19682 (ConjureChannelChatToasts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import UserUtils from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19578 */;
+import UserUtils from "UserUtils" /* 5362 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19683 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,7 +49,7 @@ function ChatToast(message) {
   const obj2 = { style: tmp.opaque, children: metroRequire(Card, obj3) };
   const callback = react.useCallback(() => onOpenChat(message), items);
   obj3 = { variant: "primary", shadow: "high", border: "subtle", style: tmp.card, onPress: callback, children: items1 };
-  Card = tmp2(6859).Card;
+  Card = tmp2(6923).Card;
   const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "t" };
   const Avatar = tmp2(1188).Avatar;
   items1 = [hasOwnProperty(Avatar, obj4), ];

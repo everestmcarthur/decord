@@ -1,18 +1,18 @@
-// Module ID: 18202
-// Function ID: 18203
+// Module ID: 18287
+// Function ID: 18288
 // Name: RedesignSettingsNotificationScreen
-// Dependencies: [19, 17674, 8486, 21, 18203, 1113, 3279, 11884, 5771, 18204, 2]
+// Dependencies: [19, 17748, 8555, 21, 18288, 1113, 3341, 11954, 5835, 18289, 2]
 
-// Module 18202 (RedesignSettingsNotificationScreen)
+// Module 18287 (RedesignSettingsNotificationScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef3279 from "module_3279" /* 3279 */;
-import useMountEffectDefault from "useMountEffect" /* 5771 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17674 */;
-import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18203 */;
-import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18204 */;
+import _modDef3341 from "module_3341" /* 3341 */;
+import useMountEffectDefault from "useMountEffect" /* 5835 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17748 */;
+import MobileNotifSettingsRouteBuilders from "MobileNotifSettingsRouteBuilders" /* 18288 */;
+import SystemNotifPermissionLayoutDefault from "SystemNotifPermissionLayout" /* 18289 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ const memoResult = react.memo(function RedesignSettingsNotificationsScreen() {
     items = [, , ];
     const obj2 = MobileNotifSettingsRouteBuilders;
     items[0] = obj2.buildOverviewCategoriesSection();
-    const obj3 = { label: intl.string(_modDef3279.nvBHcD), settings: items1 };
+    const obj3 = { label: intl.string(_modDef3341.nvBHcD), settings: items1 };
     intl = intl2.intl;
     items1 = [, , , , , , ];
     ({ REDESIGN_IN_APP_NOTIFICATIONS: arr2[0], REDESIGN_IN_APP_MESSAGE_SOUNDS: arr2[1], REDESIGN_ANDROID_MESSAGE_NOTIFICATIONS: arr2[2], REDESIGN_IOS_NATIVE_PHONE_INTEGRATION: arr2[3], REDESIGN_ANDROID_NOTIFICATION_LIGHTS: arr2[4], REDESIGN_ANDROID_NOTIFICATION_VIBRATIONS: arr2[5], REDESIGN_ANDROID_NOTIFICATION_SOUNDS: arr2[6] } = constants);

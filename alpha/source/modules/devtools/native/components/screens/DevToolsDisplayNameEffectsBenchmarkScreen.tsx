@@ -1,27 +1,27 @@
-// Module ID: 17946
-// Function ID: 17947
+// Module ID: 18020
+// Function ID: 18021
 // Name: DevToolsDisplayNameEffectsBenchmarkScreen
-// Dependencies: [32, 19, 17, 1389, 1398, 21, 1400, 10477, 1113, 10473, 3375, 5244, 575, 5761, 5762, 5776, 10470, 10471, 504, 17947, 6948, 6857, 12502, 6549, 2]
+// Dependencies: [32, 19, 17, 1389, 1398, 21, 1400, 10548, 1113, 10544, 3437, 5307, 575, 5825, 5826, 5840, 10541, 10542, 504, 18021, 7012, 6921, 12574, 6613, 2]
 // Exports: default
 
-// Module 17946 (DevToolsDisplayNameEffectsBenchmarkScreen)
+// Module 18020 (DevToolsDisplayNameEffectsBenchmarkScreen)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import _modDef3375 from "module_3375" /* 3375 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10470 */;
-import types from "types" /* 10471 */;
-import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10473 */;
-import _mod10477 from "module_10477" /* 10477 */;
+import _modDef3437 from "module_3437" /* 3437 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10541 */;
+import types from "types" /* 10542 */;
+import useDisplayNameStylesEffectConfigs from "useDisplayNameStylesEffectConfigs" /* 10544 */;
+import _mod10548 from "module_10548" /* 10548 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ function effectName(arg0) {
   const string = intl.string;
   let OpWJ3f = useDisplayNameStylesEffectConfigs.DISPLAY_NAME_STYLES_EFFECT_NAMES[arg0];
   if (OpWJ3f == null) {
-    OpWJ3f = _modDef3375.OpWJ3f;
+    OpWJ3f = _modDef3437.OpWJ3f;
   }
   return string(OpWJ3f);
 }
@@ -169,7 +169,7 @@ export default function DevToolsDisplayNameEffectsBenchmarkScreen() {
   const memo = first1.useMemo(() => items.find((key) => key.key === first2).name, items2);
   const items3 = [memo];
   const memo1 = first1.useMemo(() => {
-    const obj = _mod10477;
+    const obj = _mod10548;
     return obj.splitGraphemes(memo).length;
   }, items3);
   const items4 = [first];
@@ -296,7 +296,7 @@ export default function DevToolsDisplayNameEffectsBenchmarkScreen() {
               const length = String(Math.max(run.params.rowCount - 1, 0)).length;
               const StringResult = String(arg1);
               const padStartResult = StringResult.padStart(length, "0");
-              const obj3 = _mod10477;
+              const obj3 = _mod10548;
               const splitGraphemesResult = obj3.splitGraphemes(name);
               sum = padStartResult;
               const tmp = metroImportAll;

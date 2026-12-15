@@ -1,25 +1,25 @@
-// Module ID: 15620
-// Function ID: 15621
+// Module ID: 15696
+// Function ID: 15697
 // Name: LocalVoiceStateManager
-// Dependencies: [5817, 5641, 502, 5093, 5115, 2137, 5545, 1071, 5819, 15618, 5068, 1407, 15564, 5823, 15621, 15623, 2]
+// Dependencies: [5881, 5705, 502, 5155, 5167, 2137, 5609, 1071, 5883, 15694, 5130, 1407, 15640, 5887, 15697, 15699, 2]
 
-// Module 15620 (LocalVoiceStateManager)
+// Module 15696 (LocalVoiceStateManager)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import Constants2 from "Constants" /* 5819 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import isClipsEnabled from "isClipsEnabled" /* 15564 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15621 */;
-import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15623 */;
-import PassTheControllerStore from "PassTheControllerStore" /* 5817 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import Constants2 from "Constants" /* 5883 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
+import isClipsEnabled from "isClipsEnabled" /* 15640 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15697 */;
+import StreamDrawingExperiment from "StreamDrawingExperiment" /* 15699 */;
+import PassTheControllerStore from "PassTheControllerStore" /* 5881 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5705 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCRegionStore from "RTCRegionStore" /* 5545 */;
+import RTCRegionStore from "RTCRegionStore" /* 5609 */;
 import Constants from "Constants" /* 1071 */;
-import StateManager from "StateManager" /* 15618 */;
+import StateManager from "StateManager" /* 15694 */;
 import size from "module_2" /* 2 */;
 
 let c10;

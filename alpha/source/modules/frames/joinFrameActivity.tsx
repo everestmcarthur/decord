@@ -1,18 +1,18 @@
-// Module ID: 12301
-// Function ID: 12302
+// Module ID: 12371
+// Function ID: 12372
 // Name: joinFrameActivity
-// Dependencies: [5, 2171, 5093, 5445, 5435, 1071, 12281, 572, 12270, 5436, 12302, 9923, 1113, 12298, 12303, 11888, 9918, 5916, 12305, 10835, 7782, 8017, 12258, 2]
+// Dependencies: [5, 2171, 5155, 5508, 5498, 1071, 12351, 572, 12340, 5499, 12372, 9994, 1113, 12368, 12373, 11958, 9989, 5980, 12375, 10906, 7846, 8083, 12328, 2]
 // Exports: default
 
-// Module 12301 (joinFrameActivity)
-import FramesConstants from "FramesConstants" /* 5435 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12258 */;
-import Constants2 from "Constants" /* 12281 */;
+// Module 12371 (joinFrameActivity)
+import FramesConstants from "FramesConstants" /* 5498 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 12328 */;
+import Constants2 from "Constants" /* 12351 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

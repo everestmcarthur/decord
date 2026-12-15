@@ -1,15 +1,15 @@
-// Module ID: 13284
-// Function ID: 13285
+// Module ID: 13356
+// Function ID: 13357
 // Name: Divider
-// Dependencies: [19, 17, 21, 5244, 575, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 2]
 // Exports: default
 
-// Module 13284 (Divider)
+// Module 13356 (Divider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

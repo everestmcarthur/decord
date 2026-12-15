@@ -1,12 +1,12 @@
-// Module ID: 5543
-// Function ID: 5544
+// Module ID: 5607
+// Function ID: 5608
 // Name: Devices
-// Dependencies: [5474, 1357, 2139, 2]
+// Dependencies: [5538, 1357, 2139, 2]
 // Exports: getAudioInputDevices, getAudioOutputDevices, getVideoInputDevices, sanitizeDevices
 
-// Module 5543 (Devices)
+// Module 5607 (Devices)
 import _modDef1357 from "module_1357" /* 1357 */;
-import Constants from "Constants" /* 5474 */;
+import Constants from "Constants" /* 5538 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

@@ -1,14 +1,14 @@
-// Module ID: 16625
-// Function ID: 16626
+// Module ID: 16701
+// Function ID: 16702
 // Name: UserProfileEditableTileBannerImageButton
-// Dependencies: [19, 8717, 7852, 21, 8810, 504, 16619, 7667, 7694, 16571, 8723, 16626, 2]
+// Dependencies: [19, 8786, 7917, 21, 8879, 504, 16695, 7731, 7758, 16647, 8792, 16702, 2]
 // Exports: default
 
-// Module 16625 (UserProfileEditableTileBannerImageButton)
+// Module 16701 (UserProfileEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
+import UserProfileStore from "UserProfileStore" /* 7917 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -24,9 +24,9 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
   let tmp = guildId;
   disabled = disabled.disabled;
   const id = user.id;
-  const tmp3 = guildId(7667);
-  const analyticsLocations = tmp3(guildId(7694).EDIT_BANNER).analyticsLocations;
-  let obj = guildId(8810)(id, guildId);
+  const tmp3 = guildId(7731);
+  const analyticsLocations = tmp3(guildId(7758).EDIT_BANNER).analyticsLocations;
+  let obj = guildId(8879)(id, guildId);
   const items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [guildId, id];
   const obj2 = id(504);
@@ -63,12 +63,12 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     tmp7 = flag;
   }
   if (null === pendingBanner) {
-    const tmp4Result = id(16619);
+    const tmp4Result = id(16695);
     const bannerAccessibleValue = tmp4Result.getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = { user, guildId, analyticsLocations, showRemoveBanner: tmp4Result2.showRemoveBanner(pendingBanner, currentProfileBanner) };
-    const tmpResult = tmp(16571);
-    tmp4Result2 = id(8723);
+    const tmpResult = tmp(16647);
+    tmp4Result2 = id(8792);
     tmpResult(obj3);
-    return jsx(tmp(16626), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
+    return jsx(tmp(16702), { displayProfile: obj, bannerChange: pendingBanner, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
   }
 };

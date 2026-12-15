@@ -1,10 +1,10 @@
-// Module ID: 17307
-// Function ID: 17308
+// Module ID: 17381
+// Function ID: 17382
 // Name: SystemCaptionPreference
 // Dependencies: [2]
 // Exports: addAlwaysOnCaptionsEnabledListener, getIsAlwaysOnCaptionsEnabled
 
-// Module 17307 (SystemCaptionPreference)
+// Module 17381 (SystemCaptionPreference)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/a11y/native/SystemCaptionPreference.tsx");

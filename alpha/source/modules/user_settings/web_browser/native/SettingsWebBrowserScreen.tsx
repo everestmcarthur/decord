@@ -1,13 +1,13 @@
-// Module ID: 17670
-// Function ID: 17671
+// Module ID: 17744
+// Function ID: 17745
 // Name: SettingsWebBrowserScreen
-// Dependencies: [19, 8486, 21, 11884, 16750, 2]
+// Dependencies: [19, 8555, 21, 11954, 16826, 2]
 
-// Module 17670 (SettingsWebBrowserScreen)
+// Module 17744 (SettingsWebBrowserScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
-import SettingLayoutDefault from "SettingLayout" /* 16750 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
+import SettingLayoutDefault from "SettingLayout" /* 16826 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

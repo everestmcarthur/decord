@@ -1,19 +1,19 @@
-// Module ID: 18605
-// Function ID: 18606
+// Module ID: 18690
+// Function ID: 18691
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5095, 21, 5244, 575, 504, 6658, 5279, 8895, 18606, 1113, 2689, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 5157, 21, 5307, 575, 504, 6722, 5342, 8964, 18691, 1113, 2689, 5840, 2]
 // Exports: default
 
-// Module 18605 (InterestGuildJoinButton)
+// Module 18690 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import reactDefault from "react" /* 8895 */;
+import reactDefault from "react" /* 8964 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5095 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5157 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -141,13 +141,13 @@ export default function InterestGuildJoinButton(guildId) {
   const items = [closure_7];
   const items1 = [guildId];
   let stateFromStores = obj.useStateFromStores(items, () => GuildMembershipStore.isMember(guildId), items1);
-  let obj2 = guildId(6658);
+  let obj2 = guildId(6722);
   const currentUserGuildJoinRequest = obj2.useCurrentUserGuildJoinRequest(guildId);
   let applicationStatus;
   if (currentUserGuildJoinRequest != null) {
     applicationStatus = currentUserGuildJoinRequest.applicationStatus;
   }
-  const tmp7 = applicationStatus === guildId(5279).GuildJoinRequestApplicationStatuses.SUBMITTED;
+  const tmp7 = applicationStatus === guildId(5342).GuildJoinRequestApplicationStatuses.SUBMITTED;
   _slicedToArray = tmp7;
   [loading, closure_6] = loading.useState(false);
   closure_7 = reactDefault();
@@ -177,7 +177,7 @@ export default function InterestGuildJoinButton(guildId) {
   }
   let str = "sm";
   const obj6 = { style: button, children: obj(Button, obj7) };
-  Button = tmp2(5776).Button;
+  Button = tmp2(5840).Button;
   if (fullWidth) {
     str = "lg";
   }

@@ -1,14 +1,14 @@
-// Module ID: 18309
-// Function ID: 18310
+// Module ID: 18394
+// Function ID: 18395
 // Name: JankSlidingSurfaceReporter
-// Dependencies: [19, 18307, 18310, 18311, 1659, 1712, 2]
+// Dependencies: [19, 18392, 18395, 18396, 1659, 1712, 2]
 // Exports: default
 
-// Module 18309 (JankSlidingSurfaceReporter)
-import react_nativeDefault from "react-native" /* 18310 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18311 */;
+// Module 18394 (JankSlidingSurfaceReporter)
+import react_nativeDefault from "react-native" /* 18395 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18396 */;
 import react_mod from "react" /* 19 */;
-import JankScreenConstants from "JankScreenConstants" /* 18307 */;
+import JankScreenConstants from "JankScreenConstants" /* 18392 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

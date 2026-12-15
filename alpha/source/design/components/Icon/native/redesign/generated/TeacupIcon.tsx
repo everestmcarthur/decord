@@ -1,14 +1,14 @@
-// Module ID: 17802
-// Function ID: 17803
+// Module ID: 17876
+// Function ID: 17877
 // Name: TeacupIcon
-// Dependencies: [19, 21, 575, 5957, 17803, 2]
+// Dependencies: [19, 21, 575, 6021, 17877, 2]
 // Exports: TeacupIcon
 
-// Module 17802 (TeacupIcon)
+// Module 17876 (TeacupIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17803 */;
+import BaseIconImage2 from "BaseIconImage" /* 6021 */;
+import AssetRegistry from "AssetRegistry" /* 17877 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

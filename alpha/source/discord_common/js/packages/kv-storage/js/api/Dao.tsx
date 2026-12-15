@@ -1,11 +1,11 @@
-// Module ID: 5126
-// Function ID: 5127
+// Module ID: 5190
+// Function ID: 5191
 // Name: Dao
-// Dependencies: [5127, 5129, 2]
+// Dependencies: [5191, 5193, 2]
 
-// Module 5126 (Dao)
-import Table from "Table" /* 5127 */;
-import TableId from "TableId" /* 5129 */;
+// Module 5190 (Dao)
+import Table from "Table" /* 5191 */;
+import TableId from "TableId" /* 5193 */;
 import size from "module_2" /* 2 */;
 
 class Dao {

@@ -1,20 +1,20 @@
-// Module ID: 20013
-// Function ID: 20014
+// Module ID: 20118
+// Function ID: 20119
 // Name: useHexagonCampaignExpirySheetEligibility
-// Dependencies: [32, 19, 5268, 5816, 1193, 1389, 16368, 5269, 1196, 5272, 5274, 504, 14106, 5302, 19997, 5275, 5076, 19998, 2]
+// Dependencies: [32, 19, 5331, 5880, 1193, 1389, 16444, 5332, 1196, 5335, 5337, 504, 14180, 5365, 20102, 5338, 5138, 20103, 2]
 // Exports: useHexagonCampaignExpirySheetEligibility
 
-// Module 20013 (useHexagonCampaignExpirySheetEligibility)
+// Module 20118 (useHexagonCampaignExpirySheetEligibility)
 import ThemeConstants from "ThemeConstants" /* 1196 */;
-import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 19997 */;
+import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 20102 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16368 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16444 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5332 */;
 import size from "module_2" /* 2 */;
 
 let gradientPreset, syncedClientTheme;

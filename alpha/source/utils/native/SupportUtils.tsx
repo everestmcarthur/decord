@@ -1,12 +1,12 @@
-// Module ID: 17738
-// Function ID: 17739
+// Module ID: 17812
+// Function ID: 17813
 // Name: SupportUtils
-// Dependencies: [5, 2196, 1380, 5201, 5950, 2195, 2]
+// Dependencies: [5, 2196, 1380, 5264, 6014, 2195, 2]
 // Exports: emailSupport
 
-// Module 17738 (SupportUtils)
+// Module 17812 (SupportUtils)
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import LinkingDefault from "Linking" /* 5950 */;
+import LinkingDefault from "Linking" /* 6014 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import size from "module_2" /* 2 */;

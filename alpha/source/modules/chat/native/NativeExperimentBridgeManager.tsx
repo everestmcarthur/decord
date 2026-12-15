@@ -1,29 +1,29 @@
-// Module ID: 21037
-// Function ID: 21038
+// Module ID: 21164
+// Function ID: 21165
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1248, 2196, 502, 8955, 1381, 11655, 9838, 504, 9837, 1258, 21038, 1287, 7620, 2]
+// Dependencies: [5, 17, 1248, 2196, 502, 9025, 1381, 11725, 9909, 504, 9908, 1258, 21165, 1287, 7684, 2]
 
-// Module 21037 (NativeExperimentBridgeManager)
+// Module 21164 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9837 */;
-import react_nativeDefault from "react-native" /* 9838 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21038 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9908 */;
+import react_nativeDefault from "react-native" /* 9909 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21165 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8955 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 9025 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(11655);
+const YYTextReplacementExperiment = tmp(11725);
 function initializeExperiments() {
   return obj(...arguments);
 }
@@ -40,7 +40,7 @@ function syncYYTextReplacementExperiment() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9838);
+        const tmp5Result = tmp5(9909);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }
@@ -112,7 +112,7 @@ function updateIOSExperiments() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9838);
+        const tmp5Result = tmp5(9909);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }

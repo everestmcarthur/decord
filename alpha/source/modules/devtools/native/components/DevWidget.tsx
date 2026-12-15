@@ -1,26 +1,26 @@
-// Module ID: 18220
-// Function ID: 18221
+// Module ID: 18305
+// Function ID: 18306
 // Name: DevWidget
-// Dependencies: [19, 9742, 573, 21, 5244, 575, 1659, 11722, 13020, 7024, 1712, 5773, 5779, 6866, 16563, 17780, 18221, 17779, 2]
+// Dependencies: [19, 9813, 573, 21, 5307, 575, 1659, 11792, 13092, 7088, 1712, 5837, 5843, 6930, 16639, 17854, 18306, 17853, 2]
 // Exports: default
 
-// Module 18220 (DevWidget)
+// Module 18305 (DevWidget)
 import Constants from "Constants" /* 573 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import springPresets from "springPresets" /* 5779 */;
-import Pressables from "Pressables" /* 6866 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11722 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13020 */;
-import StaffBadgeIcon from "StaffBadgeIcon" /* 17780 */;
-import VEVOODefault from "VEVOO" /* 18221 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import springPresets from "springPresets" /* 5843 */;
+import Pressables from "Pressables" /* 6930 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11792 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13092 */;
+import StaffBadgeIcon from "StaffBadgeIcon" /* 17854 */;
+import VEVOODefault from "VEVOO" /* 18306 */;
 import react from "react" /* 19 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9742 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9813 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -205,7 +205,7 @@ function DraggableContainer(arg0) {
   DevWidgetTsx5.__initData = tmp37;
   const animatedStyle = useAnimatedStyle(DevWidgetTsx5);
   const obj4 = { gesture: panGesture, children: metroRequire(_modDef1659.View, obj5) };
-  const GestureDetector = tmp2(7024).GestureDetector;
+  const GestureDetector = tmp2(7088).GestureDetector;
   obj5 = { style: items11, children };
   items11 = [tmp.widgetContainer, animatedStyle];
   return metroRequire(GestureDetector, obj4);

@@ -1,10 +1,10 @@
-// Module ID: 7835
-// Function ID: 7836
+// Module ID: 7899
+// Function ID: 7900
 // Name: EmbeddedAppFramePolicyExperiment
 // Dependencies: [1453, 2]
 // Exports: getIsEmbeddedAppFramePolicyEnabled, useIsEmbeddedAppFramePolicyEnabled
 
-// Module 7835 (EmbeddedAppFramePolicyExperiment)
+// Module 7899 (EmbeddedAppFramePolicyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ export function useIsEmbeddedAppFramePolicyEnabled(useEmbeddedAppCSP) {
   const obj = { location: useEmbeddedAppCSP };
   return closure_0.useConfig(obj).enabled;
 }
-export function getIsEmbeddedAppFramePolicyEnabled(loadEmbeddedAppCSPForLaunch) {
+export function getIsEmbeddedAppFramePolicyEnabled(loadEmbeddedAppCSPForLaunch, arg1) {
   const obj = { location: loadEmbeddedAppCSPForLaunch };
-  return closure_0.getConfig(obj).enabled;
+  return closure_0.getConfig(obj, arg1).enabled;
 }

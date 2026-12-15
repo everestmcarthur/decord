@@ -1,14 +1,14 @@
-// Module ID: 5455
-// Function ID: 5456
+// Module ID: 5519
+// Function ID: 5520
 // Name: TimeUtils
-// Dependencies: [5, 5456, 569, 5457, 2]
+// Dependencies: [5, 5520, 569, 5521, 2]
 // Exports: convertMinutesToGivenTimeUnit, getTimeAndUnit, getTimeUnit
 
-// Module 5455 (TimeUtils)
+// Module 5519 (TimeUtils)
 import navigationStart from "navigationStart" /* 569 */;
-import createFindDefault from "createFind" /* 5457 */;
+import createFindDefault from "createFind" /* 5521 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_5456 from "module_5456" /* 5456 */;
+import module_5520 from "module_5520" /* 5520 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, importDefault, max;
@@ -590,12 +590,12 @@ export function getTimeUnit(arg0, arg1) {
     max = max.max;
     return max.unit === obj.NONE && rounded === max || rounded < max;
   });
-  const tmp2 = createFindDefault(items, (unit) => f90457(unit.unit), findIndexResult);
+  const tmp2 = createFindDefault(items, (unit) => f90830(unit.unit), findIndexResult);
   const arr = items;
   if (null != tmp2) {
     return tmp2.unit;
   } else {
-    const found = arr.find((unit) => f90457(unit.unit));
+    const found = arr.find((unit) => f90830(unit.unit));
     let unit = null;
     if (null != found) {
       unit = found.unit;
@@ -611,17 +611,17 @@ export function getTimeAndUnit(rounded, items) {
   } else {
     let unit;
     closure_0 = rounded;
-    const f90457 = (dependencyMap) => closure_0.includes(dependencyMap);
+    const f90830 = (dependencyMap) => closure_0.includes(dependencyMap);
     const findIndexResult = items.findIndex((max) => {
       max = max.max;
       return max.unit === obj.NONE && rounded === max || rounded < max;
     });
-    const tmp11 = f90457(5457)(items, (unit) => f90457(unit.unit), findIndexResult);
+    const tmp11 = f90830(5521)(items, (unit) => f90830(unit.unit), findIndexResult);
     const arr = items;
     if (null != tmp11) {
       unit = tmp11.unit;
     } else {
-      const found = arr.find((unit) => f90457(unit.unit));
+      const found = arr.find((unit) => f90830(unit.unit));
       unit = null;
       if (null != found) {
         unit = found.unit;

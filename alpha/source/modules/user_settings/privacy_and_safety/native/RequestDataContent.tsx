@@ -1,18 +1,18 @@
-// Module ID: 16934
-// Function ID: 16935
+// Module ID: 17010
+// Function ID: 17011
 // Name: RequestDataContent
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 1506, 1113, 6856, 5762, 2195, 6948, 5776, 5669, 16935, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5307, 1506, 1113, 6920, 5826, 2195, 7012, 5840, 5733, 17011, 2]
 
-// Module 16934 (RequestDataContent)
+// Module 17010 (RequestDataContent)
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import DataHarvestActionCreators from "DataHarvestActionCreators" /* 16935 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
+import DataHarvestActionCreators from "DataHarvestActionCreators" /* 17011 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

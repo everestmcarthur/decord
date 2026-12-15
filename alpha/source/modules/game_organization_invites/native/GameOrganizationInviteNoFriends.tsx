@@ -1,21 +1,21 @@
-// Module ID: 15451
-// Function ID: 15452
+// Module ID: 15527
+// Function ID: 15528
 // Name: GameOrganizationInviteNoFriends
-// Dependencies: [19, 21, 5244, 575, 5671, 5416, 5761, 5762, 1113, 2685, 5776, 2]
+// Dependencies: [19, 21, 5307, 575, 5735, 5479, 5825, 5826, 1113, 2685, 5840, 2]
 // Exports: default
 
-// Module 15451 (GameOrganizationInviteNoFriends)
+// Module 15527 (GameOrganizationInviteNoFriends)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import _modDef2685 from "module_2685" /* 2685 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
+import RootNavigationRef from "RootNavigationRef" /* 5479 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let c3;

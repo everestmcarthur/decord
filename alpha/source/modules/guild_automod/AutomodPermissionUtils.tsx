@@ -1,13 +1,13 @@
-// Module ID: 5182
-// Function ID: 5183
+// Module ID: 5245
+// Function ID: 5246
 // Name: AutomodPermissionUtils
-// Dependencies: [5156, 5162, 1407, 504, 2]
+// Dependencies: [5220, 5226, 1407, 504, 2]
 // Exports: getAutomodQuarantinedGuildMemberFlags, getAutomodQuarantinedProfileFlags, getAutomodReason, hasAutomodQuarantinedProfile, useCurrentUserAutomodQuaratinedProfile
 
-// Module 5182 (AutomodPermissionUtils)
+// Module 5245 (AutomodPermissionUtils)
 import FlagUtils from "FlagUtils" /* 1407 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5226 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

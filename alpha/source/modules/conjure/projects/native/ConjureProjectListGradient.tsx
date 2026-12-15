@@ -1,17 +1,17 @@
-// Module ID: 19531
-// Function ID: 19532
+// Module ID: 19635
+// Function ID: 19636
 // Name: ConjureProjectListGradient
-// Dependencies: [19, 17, 21, 575, 5244, 5753, 5789, 8109, 2]
+// Dependencies: [19, 17, 21, 575, 5307, 5817, 5853, 8175, 2]
 
-// Module 19531 (ConjureProjectListGradient)
+// Module 19635 (ConjureProjectListGradient)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5753 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import inlineStyles from "inlineStyles" /* 8109 */;
+import useToken from "useToken" /* 5817 */;
+import LinearGradientDefault from "LinearGradient" /* 5853 */;
+import inlineStyles from "inlineStyles" /* 8175 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const inlineStylesDefault = inlineStyles;

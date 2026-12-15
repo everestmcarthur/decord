@@ -1,18 +1,18 @@
-// Module ID: 20245
-// Function ID: 20246
+// Module ID: 20350
+// Function ID: 20351
 // Name: VoicePanelConnectButton
-// Dependencies: [32, 19, 5093, 5449, 21, 5244, 575, 11690, 504, 11717, 1113, 3535, 18843, 20244, 5762, 2]
+// Dependencies: [32, 19, 5155, 5512, 21, 5307, 575, 11760, 504, 11787, 1113, 3597, 18928, 20349, 5826, 2]
 // Exports: default
 
-// Module 20245 (VoicePanelConnectButton)
+// Module 20350 (VoicePanelConnectButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5826 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import createStyles from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,14 +33,14 @@ export default function ConnectButton(props) {
   let connectText;
   let stringResult;
   let tmp7;
-  const f122036 = () => _undefined(true);
+  const f122526 = () => _undefined(true);
   let channelId;
   dependencyMap = undefined;
   _slicedToArray = undefined;
   props = props.props;
   const tmp = closure_8();
   _require = tmp;
-  channelId = react.useContext(channelId(11690)).channelId;
+  channelId = react.useContext(channelId(11760)).channelId;
   const items = [ChannelStore];
   const obj2 = require("get initialized");
   const stateFromStores = obj2.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
@@ -53,11 +53,11 @@ export default function ConnectButton(props) {
   if (!isHeldElsewhere) {
     if (tmp7) {
       _slicedToArray = stringResult;
-      const tmp2Result = channelId(18843);
+      const tmp2Result = channelId(18928);
       const items2 = [stringResult, tmp.connectText];
-      tmp2Result(channelId, react.useCallback(f122036, []));
-      channelId(20244);
-      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f122036, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
+      tmp2Result(channelId, react.useCallback(f122526, []));
+      channelId(20349);
+      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f122526, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
     }
     const intl = tmp4(1113).intl;
     let isGuildStageVoiceResult;
@@ -69,5 +69,5 @@ export default function ConnectButton(props) {
     stringResult = string(isGuildStageVoiceResult ? t["7vb2cc"] : t["96ANUN"]);
   }
   const intl2 = tmp4(1113).intl;
-  stringResult = intl2.string(tmp2(3535)["4nIedb"]);
+  stringResult = intl2.string(tmp2(3597)["4nIedb"]);
 };

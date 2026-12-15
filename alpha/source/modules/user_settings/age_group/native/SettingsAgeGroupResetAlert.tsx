@@ -1,10 +1,10 @@
-// Module ID: 16797
-// Function ID: 16798
+// Module ID: 16873
+// Function ID: 16874
 // Name: SettingsAgeGroupResetAlert
-// Dependencies: [5, 21, 1506, 5903, 5684, 5952, 1113, 5688, 3603, 5688, 2]
+// Dependencies: [5, 21, 1506, 5967, 5748, 6016, 1113, 5752, 3665, 5752, 2]
 // Exports: default
 
-// Module 16797 (SettingsAgeGroupResetAlert)
+// Module 16873 (SettingsAgeGroupResetAlert)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ export default function SettingsAgeGroupResetAlert() {
   };
   obj = require("useNavigation");
   _require = obj.useNavigation();
-  let obj2 = { title: intl.string(obj(3603)["bD//cU"]), content: intl2.string(obj(3603).FbTAmI), actions: closure_5(AlertActions, obj3) };
+  let obj2 = { title: intl.string(obj(3665)["bD//cU"]), content: intl2.string(obj(3665).FbTAmI), actions: closure_5(AlertActions, obj3) };
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   intl2 = require("intl").intl;
@@ -114,7 +114,7 @@ export default function SettingsAgeGroupResetAlert() {
     onPress: function handleConfirm() {
       return obj(...arguments);
     },
-    text: intl3.string(obj(3603).V822Mp)
+    text: intl3.string(obj(3665).V822Mp)
   };
   const AlertActionButton = require("AlertModal").AlertActionButton;
   intl3 = require("intl").intl;

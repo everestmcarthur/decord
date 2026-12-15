@@ -1,13 +1,13 @@
-// Module ID: 13170
-// Function ID: 13171
+// Module ID: 13242
+// Function ID: 13243
 // Name: useOptionAnimations
-// Dependencies: [32, 19, 5788, 1659, 1712, 2]
+// Dependencies: [32, 19, 5852, 1659, 1712, 2]
 // Exports: useOptionEnteringAnimation
 
-// Module 13170 (useOptionAnimations)
+// Module 13242 (useOptionAnimations)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import timing_timing from "timing/timing" /* 5852 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

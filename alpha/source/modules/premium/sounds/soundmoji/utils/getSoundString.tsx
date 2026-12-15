@@ -1,10 +1,10 @@
-// Module ID: 6749
-// Function ID: 6750
+// Module ID: 6813
+// Function ID: 6814
 // Name: getSoundString
 // Dependencies: [2]
 // Exports: default
 
-// Module 6749 (getSoundString)
+// Module 6813 (getSoundString)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/sounds/soundmoji/utils/getSoundString.tsx");

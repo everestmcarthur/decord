@@ -1,13 +1,13 @@
-// Module ID: 16447
-// Function ID: 16448
+// Module ID: 16523
+// Function ID: 16524
 // Name: getFrameChannelId
-// Dependencies: [5093, 1071, 5442, 2]
+// Dependencies: [5155, 1071, 5505, 2]
 // Exports: default
 
-// Module 16447 (getFrameChannelId)
+// Module 16523 (getFrameChannelId)
 import Constants from "Constants" /* 1071 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5505 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

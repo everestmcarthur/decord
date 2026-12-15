@@ -1,16 +1,16 @@
-// Module ID: 19972
-// Function ID: 19973
+// Module ID: 20077
+// Function ID: 20078
 // Name: NitroFileUploadAnnouncementPromoSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 5771, 10808, 19973, 1113, 2985, 5776, 2]
+// Dependencies: [19, 17, 5152, 21, 5307, 575, 5835, 10879, 20078, 1113, 2985, 5840, 2]
 // Exports: default
 
-// Module 19972 (NitroFileUploadAnnouncementPromoSheet)
+// Module 20077 (NitroFileUploadAnnouncementPromoSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

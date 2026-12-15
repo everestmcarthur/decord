@@ -1,10 +1,10 @@
-// Module ID: 18927
-// Function ID: 18928
+// Module ID: 19013
+// Function ID: 19014
 // Name: ForYouShowAllRow
-// Dependencies: [19, 17, 1071, 13739, 21, 5244, 10967, 575, 1381, 1506, 1258, 1188, 5783, 18922, 6866, 18923, 15558, 5762, 1113, 7645, 2]
+// Dependencies: [19, 17, 1071, 13811, 21, 5307, 11038, 575, 1381, 1506, 1258, 1188, 5847, 19008, 6930, 19009, 15634, 5826, 1113, 7709, 2]
 // Exports: ForYouSuggestedFriendShowAllRow
 
-// Module 18927 (ForYouShowAllRow)
+// Module 19013 (ForYouShowAllRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,17 +12,17 @@ import intl2 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useFontScale from "useFontScale" /* 5783 */;
-import Pressables from "Pressables" /* 6866 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7645 */;
-import ChannelListLayout from "ChannelListLayout" /* 10967 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 13739 */;
-import AvatarDuoPile2 from "AvatarDuoPile" /* 15558 */;
-import ChannelPressableWrapper from "ChannelPressableWrapper" /* 18922 */;
-import ChannelWrapper from "ChannelWrapper" /* 18923 */;
+import useFontScale from "useFontScale" /* 5847 */;
+import Pressables from "Pressables" /* 6930 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7709 */;
+import ChannelListLayout from "ChannelListLayout" /* 11038 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 13811 */;
+import AvatarDuoPile2 from "AvatarDuoPile" /* 15634 */;
+import ChannelPressableWrapper from "ChannelPressableWrapper" /* 19008 */;
+import ChannelWrapper from "ChannelWrapper" /* 19009 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -70,7 +70,7 @@ function ForYouShowAllRow(panelVariant) {
   items1 = [metroImportDefault(View, obj5), , ];
   const obj9 = { style: tmp4.textContainer, children: metroImportDefault(Text, obj10) };
   obj10 = { lineClamp: 1, variant: layoutStyles.channelName.text.variant, color: "text-brand", style: tmp4.nameText, children: intl.format(intl2.t.NrzztX, { count }) };
-  Text = tmp(5762).Text;
+  Text = tmp(5826).Text;
   intl = tmp(1113).intl;
   items1[1] = metroImportDefault(View, obj9);
   const obj11 = { style: tmp4.icon, color: tmp4.iconColor.color, source: AssetRegistryDefault, size: native.IconSizes.CUSTOM };

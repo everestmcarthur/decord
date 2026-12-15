@@ -1,9 +1,9 @@
-// Module ID: 11153
-// Function ID: 11154
+// Module ID: 11223
+// Function ID: 11224
 // Name: EmojiPickerNativeComponent
 // Dependencies: [17, 106, 65, 114, 2]
 
-// Module 11153 (EmojiPickerNativeComponent)
+// Module 11223 (EmojiPickerNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;

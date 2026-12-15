@@ -1,11 +1,11 @@
-// Module ID: 12208
-// Function ID: 12209
+// Module ID: 12278
+// Function ID: 12279
 // Name: useGameOrganizationGame
-// Dependencies: [11842, 504, 2]
+// Dependencies: [11912, 504, 2]
 // Exports: default
 
-// Module 12208 (useGameOrganizationGame)
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11842 */;
+// Module 12278 (useGameOrganizationGame)
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 11912 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

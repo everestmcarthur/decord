@@ -1,22 +1,22 @@
-// Module ID: 15231
-// Function ID: 15232
+// Module ID: 15307
+// Function ID: 15308
 // Name: GuildPowerupsMarketingHeader
-// Dependencies: [19, 17, 8525, 21, 5244, 575, 671, 5762, 15232, 13520, 13541, 1113, 2913, 15233, 2]
+// Dependencies: [19, 17, 8594, 21, 5307, 575, 671, 5826, 15308, 13592, 13613, 1113, 2913, 15309, 2]
 // Exports: default
 
-// Module 15231 (GuildPowerupsMarketingHeader)
+// Module 15307 (GuildPowerupsMarketingHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13520 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13541 */;
-import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15232 */;
-import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15233 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13592 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13613 */;
+import useMarketablePowerupPerksDefault from "useMarketablePowerupPerks" /* 15308 */;
+import orderMarketablePerksForDisplayDefault from "orderMarketablePerksForDisplay" /* 15309 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8594 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let alphaResult;
@@ -64,7 +64,7 @@ export default function GuildPowerupsMarketingHeader(guild) {
     }
     if (0 !== num) {
       ({ style: tmp.text, variant: "body-sm/semibold", children: format(v7lwpzR, obj7) });
-      const Text = guild(5762).Text;
+      const Text = guild(5826).Text;
       const intl = guild(1113).intl;
       format = intl.format;
       let str2 = "";

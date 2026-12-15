@@ -1,10 +1,10 @@
-// Module ID: 12864
-// Function ID: 12865
+// Module ID: 12936
+// Function ID: 12937
 // Name: useCheckpointCharacterLoadedTextureNames
 // Dependencies: [32, 19, 2]
 // Exports: useCheckpointCharacterLoadedTextureNames
 
-// Module 12864 (useCheckpointCharacterLoadedTextureNames)
+// Module 12936 (useCheckpointCharacterLoadedTextureNames)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

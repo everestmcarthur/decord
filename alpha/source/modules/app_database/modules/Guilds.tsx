@@ -1,20 +1,20 @@
-// Module ID: 9813
-// Function ID: 9814
+// Module ID: 9885
+// Function ID: 9886
 // Name: Guilds
-// Dependencies: [5, 5111, 502, 5156, 5150, 5115, 3, 5122, 5154, 5152, 5107, 2]
+// Dependencies: [5, 5173, 502, 5220, 5214, 5167, 3, 5186, 5218, 5216, 5179, 2]
 
-// Module 9813 (Guilds)
+// Module 9885 (Guilds)
 import LoggerDefault from "Logger" /* 3 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5107 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
-import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5152 */;
-import GuildRoleUtilsAll from "GuildRoleUtils" /* 5154 */;
+import GuildRecord from "GuildRecord" /* 5173 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5179 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5186 */;
+import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5216 */;
+import GuildRoleUtilsAll from "GuildRoleUtils" /* 5218 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2, c3;
@@ -201,11 +201,11 @@ class Guilds {
             tmp7 = importAll;
           }
           let put = self.put;
-          let tmp7Result = tmp7(5107);
+          let tmp7Result = tmp7(5179);
           let attachSerializedData = tmp7Result.attachSerializedData;
-          let tmp7Result3 = tmp7(5107);
+          let tmp7Result3 = tmp7(5179);
           let fromBackgroundSyncResult = tmp7Result3.fromBackgroundSync(tmp2, tmp23);
-          let tmp7Result4 = tmp7(5152);
+          let tmp7Result4 = tmp7(5216);
           let result = tmp7Result4.toSerializedPartition(filterRoleDeletesResult);
           let putResult = put(attachSerializedData(fromBackgroundSyncResult, result, GuildMemberStore.getSelfMember(tmp2.id)), arg1);
         }

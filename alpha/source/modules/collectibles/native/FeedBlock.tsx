@@ -1,25 +1,25 @@
-// Module ID: 18103
-// Function ID: 18104
+// Module ID: 18177
+// Function ID: 18178
 // Name: FeedBlock
-// Dependencies: [19, 17, 5245, 1193, 1073, 1071, 21, 5244, 575, 504, 5251, 9568, 18094, 18075, 9578, 15688, 8351, 9552, 10132, 17178, 7694, 7667, 8751, 1113, 5762, 6866, 5671, 18104, 2125, 5975, 5776, 1258, 18098, 5958, 18105, 18106, 18107, 18108, 2]
+// Dependencies: [19, 17, 5308, 1193, 1073, 1071, 21, 5307, 575, 504, 5314, 9639, 18168, 18149, 9649, 15764, 8418, 9623, 10203, 17252, 7758, 7731, 8820, 1113, 5826, 6930, 5735, 18178, 2125, 6039, 5840, 1258, 18172, 6022, 18179, 18180, 18181, 18182, 2]
 // Exports: default
 
-// Module 18103 (FeedBlock)
+// Module 18177 (FeedBlock)
 import react_native from "react-native" /* 17 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
-import uniqByDefault from "uniqBy" /* 15688 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9623 */;
+import uniqByDefault from "uniqBy" /* 15764 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -81,17 +81,17 @@ export default function _default(screen) {
     const obj = screen(closure_2[10]);
     return obj.isThemeDark(memo.theme);
   });
-  let obj2 = screen(9568);
+  let obj2 = screen(9639);
   const isInImprovedMobileShopLoading = obj2.useIsInImprovedMobileShopLoading();
-  let tmp7 = isInImprovedMobileShopLoading(18094)();
+  let tmp7 = isInImprovedMobileShopLoading(18168)();
   dependencyMap = tmp7;
-  const tmp8 = isInImprovedMobileShopLoading(18075)(feedBlock);
+  const tmp8 = isInImprovedMobileShopLoading(18149)(feedBlock);
   const shownSkuIds = tmp8.shownSkuIds;
   ({ resolvedSkuIds, isPersonalized } = tmp8);
   if (!isInImprovedMobileShopLoading) {
     resolvedSkuIds = closure_11;
   }
-  const tmp2Result = screen(9578);
+  const tmp2Result = screen(9649);
   collectiblesShopProducts = tmp2Result.useCollectiblesShopProducts(resolvedSkuIds);
   const items1 = [isInImprovedMobileShopLoading, tmp7, shownSkuIds, resolvedSkuIds, collectiblesShopProducts];
   memo = shownSkuIds.useMemo(() => {
@@ -132,7 +132,7 @@ export default function _default(screen) {
     }
     return googleSkuIds;
   }, items3);
-  const tmp6Result = isInImprovedMobileShopLoading(10132);
+  const tmp6Result = isInImprovedMobileShopLoading(10203);
   loadedGoogleSkuIds = tmp6Result.useLoadedGoogleSkuIds(memo1);
   const items4 = [isInImprovedMobileShopLoading, memo, loadedGoogleSkuIds];
   const memo2 = shownSkuIds.useMemo(() => {
@@ -149,16 +149,16 @@ export default function _default(screen) {
     }
     return found;
   }, items4);
-  const tmp2Result4 = screen(17178);
-  const obj3 = { products: memo2, maxProducts: screen(18075).MAX_FEED_PRODUCTS, screen };
+  const tmp2Result4 = screen(17252);
+  const obj3 = { products: memo2, maxProducts: screen(18149).MAX_FEED_PRODUCTS, screen };
   const filteredAndSortedProducts = tmp2Result4.useFilteredAndSortedProducts(obj3);
   const ORBS = loadedGoogleSkuIds.ORBS;
   const items5 = [collectiblesShopProducts];
   const tmp2Result5 = screen(504);
   const stateFromStores1 = tmp2Result5.useStateFromStores(items5, () => collectiblesShopProducts.useReducedMotion);
-  const tmp6Result4 = isInImprovedMobileShopLoading(7667);
-  analyticsLocations = tmp6Result4(tmp6(7694).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
-  const tmp2Result6 = screen(8751);
+  const tmp6Result4 = isInImprovedMobileShopLoading(7731);
+  analyticsLocations = tmp6Result4(tmp6(7758).COLLECTIBLES_SHOP_POPULAR_PICKS).analyticsLocations;
+  const tmp2Result6 = screen(8820);
   closure_9 = tmp2Result6.useCollectiblesAnalyticsContext();
   const intl = tmp2(1113).intl;
   const string = intl.string;
@@ -172,8 +172,8 @@ export default function _default(screen) {
   obj5 = { style: tmp.feedContainer, children: items8 };
   const obj6 = { style: tmp.feedHeader, children: items7 };
   const obj7 = { style: tmp.feedTitle, children: items6 };
-  const AnalyticsLocationProvider = tmp2(7667).AnalyticsLocationProvider;
-  items6 = [closure_9(tmp2(5762).Heading, { variant: "heading-lg/semibold", children: stringResult }), ];
+  const AnalyticsLocationProvider = tmp2(7731).AnalyticsLocationProvider;
+  items6 = [closure_9(tmp2(5826).Heading, { variant: "heading-lg/semibold", children: stringResult }), ];
   if (isPersonalized) {
     const obj8 = {
       onPress() {
@@ -182,9 +182,9 @@ export default function _default(screen) {
         },
       hitSlop: 14,
       "aria-label": intl2.string(screen(1113).t.hvVgAZ),
-      children: closure_9(screen(5975).CircleInformationIcon, { size: "xs" })
+      children: closure_9(screen(6039).CircleInformationIcon, { size: "xs" })
     };
-    const PressableOpacity = tmp2(6866).PressableOpacity;
+    const PressableOpacity = tmp2(6930).PressableOpacity;
     intl2 = tmp2(1113).intl;
     isPersonalized = tmp19(PressableOpacity, obj8);
   }
@@ -225,18 +225,18 @@ export default function _default(screen) {
       variant: "primary",
       size: "sm"
     };
-    const Button = tmp2(5776).Button;
+    const Button = tmp2(5840).Button;
     intl3 = tmp2(1113).intl;
     tmp19Result = tmp19(Button, obj9);
   }
   items7[1] = tmp19Result;
   items8 = [closure_10(resolvedSkuIds, obj6), , ];
-  const obj10 = { products: filteredAndSortedProducts, loadingCardsNum: screen(18075).MAX_FEED_PRODUCTS, preferVCPrice, accessibilityLabel: stringResult, disableBundleStaticBackground };
-  const tmp6Result5 = isInImprovedMobileShopLoading(18098);
+  const obj10 = { products: filteredAndSortedProducts, loadingCardsNum: screen(18149).MAX_FEED_PRODUCTS, preferVCPrice, accessibilityLabel: stringResult, disableBundleStaticBackground };
+  const tmp6Result5 = isInImprovedMobileShopLoading(18172);
   items8[1] = closure_9(tmp6Result5, obj10);
   const obj11 = { style: tmp.feedFooter, children: items9 };
   const obj12 = { variant: "heading-lg/semibold", accessibilityRole: "header", children: intl4.string(screen(1113).t.Yr70c4) };
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5826).Text;
   intl4 = tmp2(1113).intl;
   items9 = [closure_9(Text, obj12), , ];
   const obj13 = {
@@ -272,22 +272,22 @@ export default function _default(screen) {
     variant: "primary",
     size: "md"
   };
-  const Button2 = tmp2(5776).Button;
+  const Button2 = tmp2(5840).Button;
   intl5 = tmp2(1113).intl;
   items9[1] = closure_9(Button2, obj13);
-  const tmp6Result6 = isInImprovedMobileShopLoading(5958);
+  const tmp6Result6 = isInImprovedMobileShopLoading(6022);
   if (screen === ORBS) {
     const obj14 = { source: obj15, enableAnimation: !stateFromStores1, resizeMode: "contain", style: tmp.feedFooterOrbImage, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
     tmp26 = obj14;
-    obj15 = { uri: isInImprovedMobileShopLoading(stateFromStores1 ? 18105 : 18106) };
+    obj15 = { uri: isInImprovedMobileShopLoading(stateFromStores1 ? 18179 : 18180) };
   } else {
     const obj16 = { source: null, style: null, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
     if (stateFromStores) {
-      obj16.source = screen(18107);
+      obj16.source = screen(18181);
       obj16.style = tmp.feedFooterImage;
       tmp26 = obj16;
     } else {
-      obj16.source = screen(18108);
+      obj16.source = screen(18182);
       obj16.style = tmp.feedFooterImage;
       tmp26 = obj16;
     }

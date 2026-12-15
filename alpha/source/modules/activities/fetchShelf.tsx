@@ -1,15 +1,15 @@
-// Module ID: 9963
-// Function ID: 9964
+// Module ID: 10034
+// Function ID: 10035
 // Name: fetchShelf
-// Dependencies: [5, 2171, 2148, 5092, 1071, 1257, 572, 5914, 1266, 2]
+// Dependencies: [5, 2171, 2148, 5154, 1071, 1257, 572, 5978, 1266, 2]
 // Exports: fetchShelf
 
-// Module 9963 (fetchShelf)
+// Module 10034 (fetchShelf)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9, closure_4;

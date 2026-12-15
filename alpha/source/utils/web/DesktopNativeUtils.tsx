@@ -1,17 +1,17 @@
-// Module ID: 6673
-// Function ID: 6674
+// Module ID: 6737
+// Function ID: 6738
 // Name: DesktopNativeUtils
-// Dependencies: [32, 5, 1071, 38, 1381, 510, 6674, 6675, 6676, 4, 6677, 6678, 1382, 1287, 6559, 5452, 2]
+// Dependencies: [32, 5, 1071, 38, 1381, 510, 6738, 6739, 6740, 4, 6741, 6742, 1382, 1287, 6623, 5516, 2]
 
-// Module 6673 (DesktopNativeUtils)
+// Module 6737 (DesktopNativeUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5452 */;
-import flow_Client from "flow/Client" /* 6559 */;
-import DomainMigrationUtils from "DomainMigrationUtils" /* 6674 */;
-import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6676 */;
-import IPCEvents from "IPCEvents" /* 6677 */;
+import discord_common_DiscordNative from "discord_common/DiscordNative" /* 5516 */;
+import flow_Client from "flow/Client" /* 6623 */;
+import DomainMigrationUtils from "DomainMigrationUtils" /* 6738 */;
+import GameDetectionDebugLevel from "GameDetectionDebugLevel" /* 6740 */;
+import IPCEvents from "IPCEvents" /* 6741 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ const require = globalThis.__r;
 let _require, c10, c9, closeResult;
 
 let tmp2;
-const FileExtensionUtils = tmp2(6678);
+const FileExtensionUtils = tmp2(6742);
 function sanitizeFilename(str) {
   try {
     const _decodeURIComponent = decodeURIComponent;
@@ -981,7 +981,7 @@ let obj2 = {
     if (null != uri) {
       const tmp = require;
       if (require("PlatformUtils").isPlatformEmbedded) {
-        const tmpResult = tmp(6678);
+        const tmpResult = tmp(6742);
         const decideFileExtensionResult = tmpResult.decideFileExtension(uri, contentType);
         const hasItem = null == decideFileExtensionResult || set2.has(decideFileExtensionResult);
         return hasItem;
@@ -1806,13 +1806,13 @@ let obj2 = {
     }
     return typeof prop === "function";
   },
-  beginDistributionSwitch(arg0) {
+  beginDistributionSwitch(arg0, arg1) {
     let result;
     if (DiscordNative != null) {
       const app = DiscordNative.app;
       const beginDistributionSwitch = app.beginDistributionSwitch;
       if (beginDistributionSwitch != null) {
-        result = beginDistributionSwitch(arg0);
+        result = beginDistributionSwitch(arg0, arg1);
       }
     }
     if (result == null) {

@@ -1,14 +1,14 @@
-// Module ID: 18785
-// Function ID: 18786
+// Module ID: 18870
+// Function ID: 18871
 // Name: ConnectionUnknownIcon
-// Dependencies: [19, 21, 575, 5957, 18786, 2]
+// Dependencies: [19, 21, 575, 6021, 18871, 2]
 // Exports: ConnectionUnknownIcon
 
-// Module 18785 (ConnectionUnknownIcon)
+// Module 18870 (ConnectionUnknownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 18786 */;
+import BaseIconImage2 from "BaseIconImage" /* 6021 */;
+import AssetRegistry from "AssetRegistry" /* 18871 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

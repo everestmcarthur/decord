@@ -1,11 +1,11 @@
-// Module ID: 19610
-// Function ID: 19611
+// Module ID: 19715
+// Function ID: 19716
 // Name: useSearchMediaSize
-// Dependencies: [9111, 2]
+// Dependencies: [9182, 2]
 // Exports: default
 
-// Module 19610 (useSearchMediaSize)
-import SearchConstants from "SearchConstants" /* 9111 */;
+// Module 19715 (useSearchMediaSize)
+import SearchConstants from "SearchConstants" /* 9182 */;
 import size from "module_2" /* 2 */;
 
 let _window;

@@ -1,8 +1,8 @@
-// Module ID: 12831
-// Function ID: 12832
+// Module ID: 12903
+// Function ID: 12904
 // Dependencies: [2]
 
-// Module 12831
+// Module 12903
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_shoes_03_wumpusSlippers.webp.js");

@@ -1,9 +1,9 @@
-// Module ID: 5598
-// Function ID: 5599
+// Module ID: 5662
+// Function ID: 5663
 // Name: ServerLadderExperiment
 // Dependencies: [1453, 2]
 
-// Module 5598 (ServerLadderExperiment)
+// Module 5662 (ServerLadderExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

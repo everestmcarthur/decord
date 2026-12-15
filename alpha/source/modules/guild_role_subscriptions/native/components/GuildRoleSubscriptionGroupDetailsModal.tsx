@@ -1,28 +1,28 @@
-// Module ID: 20949
-// Function ID: 20950
+// Module ID: 21076
+// Function ID: 21077
 // Name: GuildRoleSubscriptionGroupDetailsModal
-// Dependencies: [32, 19, 17, 20950, 17385, 1071, 21, 5244, 575, 20951, 20946, 6948, 1113, 20952, 5762, 17397, 7455, 20953, 2]
+// Dependencies: [32, 19, 17, 21077, 17459, 1071, 21, 5307, 575, 21078, 21073, 7012, 1113, 21079, 5826, 17471, 7519, 21080, 2]
 // Exports: default
 
-// Module 20949 (GuildRoleSubscriptionGroupDetailsModal)
+// Module 21076 (GuildRoleSubscriptionGroupDetailsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import TableRowGroup from "TableRowGroup" /* 6948 */;
-import TextArea2 from "TextArea" /* 7455 */;
-import FormSeparatorDefault from "FormSeparator" /* 17397 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20946 */;
-import FormStylesDefault from "FormStyles" /* 20951 */;
-import FormImagePicker from "FormImagePicker" /* 20952 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20953 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import TableRowGroup from "TableRowGroup" /* 7012 */;
+import TextArea2 from "TextArea" /* 7519 */;
+import FormSeparatorDefault from "FormSeparator" /* 17471 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21073 */;
+import FormStylesDefault from "FormStyles" /* 21078 */;
+import FormImagePicker from "FormImagePicker" /* 21079 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21080 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 20950 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17385 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21077 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17459 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let c10;

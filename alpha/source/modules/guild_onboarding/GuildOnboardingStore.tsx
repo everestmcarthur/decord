@@ -1,14 +1,14 @@
-// Module ID: 5428
-// Function ID: 5429
+// Module ID: 5491
+// Function ID: 5492
 // Name: GuildOnboardingStore
-// Dependencies: [1071, 504, 5118, 572, 2]
+// Dependencies: [1071, 504, 5175, 572, 2]
 // Exports: isOnboarding
 
-// Module 5428 (GuildOnboardingStore)
+// Module 5491 (GuildOnboardingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
 import size from "module_2" /* 2 */;
 
 let closure_4, closure_5;
@@ -23,8 +23,8 @@ class GuildOnboardingStore extends Store {
     let obj;
     let tmp = c0 !== ME;
     if (tmp) {
-      obj = FavoritesUtils;
-      tmp = !obj.isFavoritesGuildId(c0);
+      obj = PseudoGuildRegistry;
+      tmp = !obj.isPseudoGuildViewId(c0);
     }
     if (tmp) {
       let hasItem = null != tmp5;

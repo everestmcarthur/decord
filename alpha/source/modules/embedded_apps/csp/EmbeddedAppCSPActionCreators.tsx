@@ -1,12 +1,12 @@
-// Module ID: 7836
-// Function ID: 7837
+// Module ID: 7900
+// Function ID: 7901
 // Name: EmbeddedAppCSPActionCreators
-// Dependencies: [5, 1287, 7837, 572, 1244, 2]
+// Dependencies: [5, 1287, 7901, 572, 1244, 2]
 // Exports: fetchEmbeddedAppCSP, isEmbeddedAppCSPReadInFlight
 
-// Module 7836 (EmbeddedAppCSPActionCreators)
+// Module 7900 (EmbeddedAppCSPActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import withTraceGrant from "withTraceGrant" /* 7837 */;
+import withTraceGrant from "withTraceGrant" /* 7901 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ let obj = function _readPolicy() {
               c4 = 2;
               const HTTP = HTTPUtils.HTTP;
               const get = HTTP.get;
-              const obj5 = { url: obj9.withTraceGrant(getEmbeddedAppCSPURL(routerOrigin)), rejectWithError: true };
+              const obj5 = { url: obj9.withTraceGrant(getEmbeddedAppCSPURL(routerOrigin)), rejectWithError: true, timeout: 5000 };
               c5 = 3;
               c6 = 1;
               obj9 = withTraceGrant;
@@ -105,9 +105,10 @@ let obj = function _readPolicy() {
 const map = new Map();
 let result = size.fileFinishedImporting("modules/embedded_apps/csp/EmbeddedAppCSPActionCreators.tsx");
 
+export const EMBEDDED_APP_CSP_READ_TIMEOUT_MS = 5000;
 export { getEmbeddedAppCSPURL };
-export function isEmbeddedAppCSPReadInFlight(arg0) {
-  return map.has(arg0);
+export function isEmbeddedAppCSPReadInFlight(applicationRouterOrigin) {
+  return map.has(applicationRouterOrigin);
 }
 export function fetchEmbeddedAppCSP(arg0) {
   function readPolicy() {

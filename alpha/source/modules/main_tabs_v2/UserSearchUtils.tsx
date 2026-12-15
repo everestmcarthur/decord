@@ -1,16 +1,16 @@
-// Module ID: 9822
-// Function ID: 9823
+// Module ID: 9894
+// Function ID: 9895
 // Name: UserSearchUtils
-// Dependencies: [9823, 5156, 5186, 1071, 2159, 5299, 2]
+// Dependencies: [9895, 5220, 5249, 1071, 2159, 5362, 2]
 // Exports: cleanString, getNames, getRelationshipType
 
-// Module 9822 (UserSearchUtils)
+// Module 9894 (UserSearchUtils)
 import Constants from "Constants" /* 1071 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9823 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9895 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import size from "module_2" /* 2 */;
 
 const RelationshipTypes = Constants.RelationshipTypes;

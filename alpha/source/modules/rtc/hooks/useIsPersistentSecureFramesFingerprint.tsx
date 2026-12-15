@@ -1,11 +1,11 @@
-// Module ID: 9358
-// Function ID: 9359
+// Module ID: 9429
+// Function ID: 9430
 // Name: useIsPersistentSecureFramesFingerprint
-// Dependencies: [5, 32, 19, 9350, 9349, 2]
+// Dependencies: [5, 32, 19, 9421, 9420, 2]
 // Exports: useIsPersistentSecureFramesFingerprint
 
-// Module 9358 (useIsPersistentSecureFramesFingerprint)
-import SecureFramesConstants from "SecureFramesConstants" /* 9350 */;
+// Module 9429 (useIsPersistentSecureFramesFingerprint)
+import SecureFramesConstants from "SecureFramesConstants" /* 9421 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

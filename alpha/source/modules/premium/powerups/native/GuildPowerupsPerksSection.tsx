@@ -1,20 +1,20 @@
-// Module ID: 13602
-// Function ID: 13603
+// Module ID: 13674
+// Function ID: 13675
 // Name: GuildPowerupsPerksSection
-// Dependencies: [17, 21, 5244, 575, 13585, 1113, 2913, 13603, 13605, 13607, 2]
+// Dependencies: [17, 21, 5307, 575, 13657, 1113, 2913, 13675, 13677, 13679, 2]
 // Exports: default
 
-// Module 13602 (GuildPowerupsPerksSection)
+// Module 13674 (GuildPowerupsPerksSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13585 */;
-import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13603 */;
-import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13605 */;
-import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13607 */;
+import GuildPowerupsSectionHeaderDefault from "GuildPowerupsSectionHeader" /* 13657 */;
+import GuildPowerupsSinglePerkCardDefault from "GuildPowerupsSinglePerkCard" /* 13675 */;
+import GuildPowerupsMultiPerkCardDefault from "GuildPowerupsMultiPerkCard" /* 13677 */;
+import GuildPowerupsGameServerCardDefault from "GuildPowerupsGameServerCard" /* 13679 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let type;

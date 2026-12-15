@@ -1,8 +1,8 @@
-// Module ID: 10165
-// Function ID: 10166
+// Module ID: 10236
+// Function ID: 10237
 // Dependencies: [2]
 
-// Module 10165
+// Module 10236
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_boost_hands-2x.png.js");

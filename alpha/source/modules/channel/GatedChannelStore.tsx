@@ -1,21 +1,21 @@
-// Module ID: 5148
-// Function ID: 5149
+// Module ID: 5212
+// Function ID: 5213
 // Name: GatedChannelStore
-// Dependencies: [5149, 5097, 5151, 5093, 5156, 5150, 5115, 1389, 1071, 5166, 5167, 5168, 504, 572, 2]
+// Dependencies: [5213, 5158, 5215, 5155, 5220, 5214, 5167, 1389, 1071, 5230, 5231, 5232, 504, 572, 2]
 
-// Module 5148 (GatedChannelStore)
+// Module 5212 (GatedChannelStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5151 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5166 */;
-import RolePermissionUtils from "RolePermissionUtils" /* 5167 */;
-import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5168 */;
-import ImpersonateStore from "ImpersonateStore" /* 5149 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import ChannelRecord from "ChannelRecord" /* 5158 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5215 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5230 */;
+import RolePermissionUtils from "RolePermissionUtils" /* 5231 */;
+import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5232 */;
+import ImpersonateStore from "ImpersonateStore" /* 5213 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ function isSubscriptionGated(role) {
   if (isSubscriptionRoleResult) {
     let tmp4 = isPreviewingRoles;
     if (!tmp4) {
-      const isSubscriptionRoleAvailableForPurchase = tmp(5166).isSubscriptionRoleAvailableForPurchase;
+      const isSubscriptionRoleAvailableForPurchase = tmp(5230).isSubscriptionRoleAvailableForPurchase;
       PremiumRoleUtils;
       let result = isSubscriptionRoleAvailableForPurchase(role);
       if (!result) {

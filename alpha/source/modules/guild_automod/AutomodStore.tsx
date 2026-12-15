@@ -1,14 +1,14 @@
-// Module ID: 20610
-// Function ID: 20611
+// Module ID: 20716
+// Function ID: 20717
 // Name: AutomodStore
-// Dependencies: [32, 5, 19, 12558, 1071, 1260, 20611, 1265, 12563, 5915, 5159, 2]
+// Dependencies: [32, 5, 19, 12630, 1071, 1260, 20717, 1265, 12635, 5979, 5223, 2]
 // Exports: getRuleCountByTriggerType, useAutomodRulesList, useSyncAutomodRules, useSyncAutomodRulesEffect
 
-// Module 20610 (AutomodStore)
+// Module 20716 (AutomodStore)
 import Constants from "Constants" /* 1071 */;
-import _slicedToArray2 from "_slicedToArray" /* 5159 */;
-import Constants2 from "Constants" /* 12558 */;
-import SystemRulesUtils from "SystemRulesUtils" /* 20611 */;
+import _slicedToArray2 from "_slicedToArray" /* 5223 */;
+import Constants2 from "Constants" /* 12630 */;
+import SystemRulesUtils from "SystemRulesUtils" /* 20717 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c0, c1, c6, c7, closure_5;
 
-const f122982 = (arg0) => {
+const f123473 = (arg0) => {
   const items = [, ];
   ({ syncRules: arr[0], fetching: arr[1] } = arg0);
   return items;
@@ -242,7 +242,7 @@ export function useSyncAutomodRules(arg0) {
   let first;
   let closure_0 = arg0;
   [first, closure_1] = react.useState(false);
-  const tmp3 = _slicedToArray(withEqualityFn(f122982, _slicedToArray2.shallow), 2);
+  const tmp3 = _slicedToArray(withEqualityFn(f123473, _slicedToArray2.shallow), 2);
   const first1 = tmp3[0];
   let closure_3 = tmp5;
   const items = [first, ];
@@ -327,7 +327,7 @@ export function useSyncAutomodRulesEffect(arg0) {
   let tmp8;
   _require = arg0;
   [first, closure_1] = react.useState(false);
-  [first1, tmp5] = withEqualityFn(f122982, require("_slicedToArray").shallow);
+  [first1, tmp5] = withEqualityFn(f123473, require("_slicedToArray").shallow);
   let closure_3 = tmp5;
   let items = [first, ];
   const items1 = [arg0, tmp5, first1];

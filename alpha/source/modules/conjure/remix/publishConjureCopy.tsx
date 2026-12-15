@@ -1,20 +1,20 @@
-// Module ID: 10866
-// Function ID: 10867
+// Module ID: 10937
+// Function ID: 10938
 // Name: publishConjureCopy
-// Dependencies: [5, 502, 5115, 5176, 5423, 1071, 10867, 7814, 7817, 10830, 10869, 10839, 10871, 1113, 4381, 572, 10849, 10882, 10831, 2]
+// Dependencies: [5, 502, 5167, 5239, 5486, 1071, 10938, 7878, 7881, 10901, 10940, 10910, 10942, 1113, 4443, 572, 10920, 10953, 10902, 2]
 // Exports: publishConjureCopy, resolveConjureCopyDestination
 
-// Module 10866 (publishConjureCopy)
+// Module 10937 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import openConjureDestination from "openConjureDestination" /* 10831 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 10867 */;
-import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 10882 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+import openConjureDestination from "openConjureDestination" /* 10902 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 10938 */;
+import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 10953 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 import size from "module_2" /* 2 */;
 
 let c1, c3, c5, c6, closure_6, message, ok;

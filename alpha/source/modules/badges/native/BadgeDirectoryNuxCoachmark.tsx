@@ -1,20 +1,20 @@
-// Module ID: 15880
-// Function ID: 15881
+// Module ID: 15956
+// Function ID: 15957
 // Name: BadgeDirectoryNuxCoachmark
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 14015, 15881, 15882, 15883, 15878, 15884, 15888, 15892, 1113, 14035, 14011, 11559, 2]
+// Dependencies: [19, 17, 5152, 21, 5307, 575, 14089, 15957, 15958, 15959, 15954, 15960, 15964, 15968, 1113, 14109, 14085, 11629, 2]
 // Exports: default
 
-// Module 15880 (BadgeDirectoryNuxCoachmark)
+// Module 15956 (BadgeDirectoryNuxCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14015 */;
-import _modDef15881 from "module_15881" /* 15881 */;
-import _modDef15882 from "module_15882" /* 15882 */;
-import _modDef15883 from "module_15883" /* 15883 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14089 */;
+import _modDef15957 from "module_15957" /* 15957 */;
+import _modDef15958 from "module_15958" /* 15958 */;
+import _modDef15959 from "module_15959" /* 15959 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,14 +30,14 @@ function NoProgressGraphic() {
   const obj = { style: items, children: items1 };
   items = [, ];
   ({ graphicRow: arr[0], badgeGraphicRow: arr[1] } = closure_9());
-  const obj2 = { url: _modDef15881, height: 44 };
+  const obj2 = { url: _modDef15957, height: 44 };
   closure_9();
   const tmp2 = BadgeArtImageDefault;
   items1 = [metroRequire(tmp2, obj2), , ];
-  const obj3 = { url: _modDef15882, height: 72 };
+  const obj3 = { url: _modDef15958, height: 72 };
   const tmp3 = BadgeArtImageDefault;
   items1[1] = metroRequire(tmp3, obj3);
-  const obj4 = { url: _modDef15883, height: 44 };
+  const obj4 = { url: _modDef15959, height: 44 };
   const tmp4 = BadgeArtImageDefault;
   items1[2] = metroRequire(tmp4, obj4);
   return metroImportDefault(View, obj);

@@ -1,10 +1,10 @@
-// Module ID: 14673
-// Function ID: 14674
+// Module ID: 14749
+// Function ID: 14750
 // Name: GuildTagAnalytics
 // Dependencies: [1071, 1258, 2]
 // Exports: trackServerTagCreateClicked
 
-// Module 14673 (GuildTagAnalytics)
+// Module 14749 (GuildTagAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import size from "module_2" /* 2 */;

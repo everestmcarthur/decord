@@ -1,16 +1,16 @@
-// Module ID: 19829
-// Function ID: 19830
+// Module ID: 19934
+// Function ID: 19935
 // Name: useGetOrFetchChannelOverwriteUsers
-// Dependencies: [32, 19, 5156, 1389, 2123, 504, 19830, 6635, 1257, 2]
+// Dependencies: [32, 19, 5220, 1389, 2123, 504, 19935, 6699, 1257, 2]
 // Exports: default
 
-// Module 19829 (useGetOrFetchChannelOverwriteUsers)
+// Module 19934 (useGetOrFetchChannelOverwriteUsers)
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import createAggregatorDefault from "createAggregator" /* 19830 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
+import createAggregatorDefault from "createAggregator" /* 19935 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

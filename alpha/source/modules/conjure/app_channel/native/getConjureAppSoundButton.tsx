@@ -1,12 +1,12 @@
-// Module ID: 13870
-// Function ID: 13871
+// Module ID: 13942
+// Function ID: 13943
 // Name: getConjureAppSoundButton
-// Dependencies: [1113, 4381, 6826, 12937, 9913, 2]
+// Dependencies: [1113, 4443, 6890, 13009, 9984, 2]
 // Exports: default
 
-// Module 13870 (getConjureAppSoundButton)
-import _modDef4381 from "module_4381" /* 4381 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
+// Module 13942 (getConjureAppSoundButton)
+import _modDef4443 from "module_4443" /* 4443 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9984 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ export default function getConjureAppSoundButton(arg0, arg1) {
   importDefault = arg1;
   const intl = require("intl").intl;
   const string = intl.string;
-  const tmp3 = _modDef4381;
+  const tmp3 = _modDef4443;
   let obj = {
     label: string(arg1 ? tmp3.bd0Ufh : tmp3.dxBzpe),
     IconComponent: VoiceXIcon,
@@ -32,9 +32,9 @@ export default function getConjureAppSoundButton(arg0, arg1) {
     }
   };
   if (arg1) {
-    VoiceXIcon = tmp(6826).VoiceNormalIcon;
+    VoiceXIcon = tmp(6890).VoiceNormalIcon;
   } else {
-    VoiceXIcon = tmp(12937).VoiceXIcon;
+    VoiceXIcon = tmp(13009).VoiceXIcon;
   }
   return obj;
 };

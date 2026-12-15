@@ -1,15 +1,15 @@
-// Module ID: 16393
-// Function ID: 16394
+// Module ID: 16469
+// Function ID: 16470
 // Name: NotifSettingsUtils
-// Dependencies: [16387, 1113, 16391, 16394, 1244, 2]
+// Dependencies: [16463, 1113, 16467, 16470, 1244, 2]
 
-// Module 16393 (NotifSettingsUtils)
+// Module 16469 (NotifSettingsUtils)
 import intl2 from "intl" /* 1113 */;
-import react_nativeDefault from "react-native" /* 16394 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16387 */;
+import react_nativeDefault from "react-native" /* 16470 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16463 */;
 import size from "module_2" /* 2 */;
 
-let map, map1, set, set2;
+let map, map1, map2, set, set2;
 
 let c3;
 let closure_4;
@@ -89,7 +89,7 @@ function buildChannelsAndMapping() {
       ({ channelId: arr[0], importance: arr[1] } = item);
       return items;
     }));
-    const map2 = new Map(set2.map((id) => {
+    map2 = new Map(set2.map((id) => {
       items = [id.id, id];
       return items;
     }));

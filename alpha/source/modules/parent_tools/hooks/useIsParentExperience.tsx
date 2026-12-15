@@ -1,12 +1,12 @@
-// Module ID: 12613
-// Function ID: 12614
+// Module ID: 12685
+// Function ID: 12686
 // Name: useIsParentExperience
-// Dependencies: [8409, 8346, 2]
+// Dependencies: [8476, 8412, 2]
 // Exports: default
 
-// Module 12613 (useIsParentExperience)
-import useUserLinks from "useUserLinks" /* 8346 */;
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8409 */;
+// Module 12685 (useIsParentExperience)
+import useUserLinks from "useUserLinks" /* 8412 */;
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8476 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useIsParentExperience.tsx");

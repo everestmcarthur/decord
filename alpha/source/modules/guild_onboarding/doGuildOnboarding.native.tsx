@@ -1,24 +1,24 @@
-// Module ID: 7465
-// Function ID: 7466
+// Module ID: 7529
+// Function ID: 7530
 // Name: doGuildOnboarding
-// Dependencies: [32, 5, 17, 5276, 5428, 7466, 1071, 1117, 7467, 5671, 5809, 6635, 7468, 1416, 2028, 2029, 7472, 7473, 7474, 7623, 2125, 1099, 2]
+// Dependencies: [32, 5, 17, 5339, 5491, 7530, 1071, 1117, 7531, 5735, 5873, 6699, 7532, 1416, 2028, 2029, 7536, 7537, 7538, 7687, 2125, 1099, 2]
 // Exports: default, discardOnboardingPromise, isOnboardingActiveForGuild
 
-// Module 7465 (doGuildOnboarding)
+// Module 7529 (doGuildOnboarding)
 import react_native from "react-native" /* 17 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1117 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import react_nativeDefault from "react-native" /* 2028 */;
 import react_nativeDefault2 from "react-native" /* 2029 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7466 */;
-import AssetRegistry from "AssetRegistry" /* 7467 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7474 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7530 */;
+import AssetRegistry from "AssetRegistry" /* 7531 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7538 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5428 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5491 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -304,7 +304,7 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: closure_13[guildId],
       isFirstOpen: true
     };
-    const pushLazyResult = obj.pushLazy(asyncRequire(7623, dependencyMap.paths), obj2, closure_8);
+    const pushLazyResult = obj.pushLazy(asyncRequire(7687, dependencyMap.paths), obj2, closure_8);
     pushLazyResult.then(() => {
       if (guildId.getGuildId() !== closure_1_0) {
         obj = closure_0(dependencyMap[21]);

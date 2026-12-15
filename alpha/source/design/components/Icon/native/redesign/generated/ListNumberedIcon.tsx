@@ -1,14 +1,14 @@
-// Module ID: 19560
-// Function ID: 19561
+// Module ID: 19665
+// Function ID: 19666
 // Name: ListNumberedIcon
-// Dependencies: [19, 21, 575, 5957, 19561, 2]
+// Dependencies: [19, 21, 575, 6021, 19666, 2]
 // Exports: ListNumberedIcon
 
-// Module 19560 (ListNumberedIcon)
+// Module 19665 (ListNumberedIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 19561 */;
+import BaseIconImage2 from "BaseIconImage" /* 6021 */;
+import AssetRegistry from "AssetRegistry" /* 19666 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

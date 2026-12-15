@@ -1,102 +1,56 @@
 // Module ID: 7135
 // Function ID: 7136
-// Dependencies: [5, 32, 19, 17]
-// Exports: useIsScreenReaderEnabled
+// Dependencies: [19, 7112, 7124, 7136, 7137, 7138, 7139, 7140]
+// Exports: useDetectorUpdater
 
 // Module 7135
-import react_native from "react-native" /* 17 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
+import react_nativeDefault from "react-native" /* 7124 */;
+import assignRef from "assignRef" /* 7136 */;
+import needsToReattach from "needsToReattach" /* 7137 */;
+import dropHandlers from "dropHandlers" /* 7138 */;
+import attachHandlers from "attachHandlers" /* 7139 */;
+import _mod7140 from "module_7140" /* 7140 */;
 
-let c4, c5;
+const require = globalThis.__r;
+let _require, dependencyMap;
 
-let c2;
-let c3;
-({ useEffect: c2, useState: c3 } = react);
-const AccessibilityInfo = react_native.AccessibilityInfo;
+react.useCallback;
 
-export function useIsScreenReaderEnabled() {
-  let closure_0;
-  let first;
-  [first, closure_0] = closure_3(false);
-  const tmp3 = closure_2(() => {
-    function checkStatus() {
-      return closure_0(...arguments);
-    }
-    closure_0(function*(arg0, value) {
-      if (c5 === 2) {
-        c5 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: "JSON" };
-        }
-      } else {
-        let c3;
-        try {
-          c5 = 2;
-          if (0 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              let closure_1 = tmp;
-              closure_0 = undefined;
-              c3 = 1;
-              c4 = 2;
-              c5 = 1;
-              const obj4 = { value: screenReaderEnabled.isScreenReaderEnabled(), done: false };
-              return obj4;
-            }
-          } else {
-            if (1 === c4) {
-              c3 = 0;
-              const _console = console;
-              console.warn("Could not read accessibility info: defaulting to false");
-            } else if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 0;
-              c5 = 3;
-              const obj = { value, done: true };
-              return obj;
-            } else {
-              closure_0 = value;
-              closure_0(closure_0);
-              c3 = 0;
-            }
-            c5 = 3;
-            return { value: "JSON", done: "JSON" };
-          }
-        } catch (tmp13) {
-          let closure_2 = tmp13;
-          if (0 === c3) {
-            c5 = 3;
-            throw tmp13;
-          } else {
-            c4 = 1;
-          }
+export function useDetectorUpdater(current, current2, gesturesToAttach, gesture, webEventHandlers) {
+  let gestureConfig;
+  _require = current;
+  const preparedGesture = current2;
+  dependencyMap = gesturesToAttach;
+  const webEventHandlersRef = webEventHandlers;
+  let obj = require("ALLOWED_PROPS");
+  const forceRender = obj.useForceRender();
+  const items = [forceRender, gesture, gesturesToAttach, current2, current, webEventHandlers];
+  return gesture((arg0) => {
+    const tmp2 = react_nativeDefault;
+    const obj = assignRef;
+    const tmp2Result = tmp2(obj.resolveHostInstance(current.viewRef));
+    if (tmp2Result === current.previousViewTag) {
+      const tmp3Result = needsToReattach;
+      const tmp7 = preparedGesture;
+      const tmp8 = gesturesToAttach;
+      if (!tmp3Result.needsToReattach(preparedGesture, gesturesToAttach)) {
+        const tmp9 = arg0;
+        if (!tmp9) {
+          const tmp3Result4 = _mod7140;
+          tmp3Result4.updateHandlers(tmp7, gestureConfig, tmp8);
         }
       }
-    });
-    const tmp = checkStatus();
-    closure_0 = AccessibilityInfo.addEventListener("screenReaderChanged", (event) => {
-      closure_0(event);
-    });
-    return () => {
-      closure_0.remove();
-    };
-  }, []);
-  return first;
+    }
+    const tmp3Result5 = dropHandlers;
+    tmp3Result5.dropHandlers(preparedGesture);
+    const obj2 = { preparedGesture, gestureConfig, gesturesToAttach, webEventHandlersRef, viewTag: tmp2Result };
+    const tmp3Result6 = attachHandlers;
+    tmp3Result6.attachHandlers(obj2);
+    if (tmp2Result !== current.previousViewTag) {
+      current.previousViewTag = tmp2Result;
+      current.forceRebuildReanimatedEvent = true;
+      forceRender();
+    }
+  }, items);
 }

@@ -1,15 +1,15 @@
-// Module ID: 8256
-// Function ID: 8257
+// Module ID: 8322
+// Function ID: 8323
 // Name: BackgroundBlurView
-// Dependencies: [19, 17, 21, 5244, 8257, 2]
+// Dependencies: [19, 17, 21, 5307, 8323, 2]
 // Exports: BackgroundBlurView
 
-// Module 8256 (BackgroundBlurView)
+// Module 8322 (BackgroundBlurView)
 import react_native from "react-native" /* 17 */;
-import BackgroundBlurFill from "BackgroundBlurFill" /* 8257 */;
+import BackgroundBlurFill from "BackgroundBlurFill" /* 8323 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let c3;

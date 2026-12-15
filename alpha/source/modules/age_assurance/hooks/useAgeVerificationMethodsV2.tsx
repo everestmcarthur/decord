@@ -1,14 +1,14 @@
-// Module ID: 8094
-// Function ID: 8095
+// Module ID: 8160
+// Function ID: 8161
 // Name: useAgeVerificationMethodsV2
-// Dependencies: [5, 32, 19, 5896, 8077, 2]
+// Dependencies: [5, 32, 19, 5960, 8143, 2]
 // Exports: useAgeVerificationMethodsV2
 
-// Module 8094 (useAgeVerificationMethodsV2)
+// Module 8160 (useAgeVerificationMethodsV2)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AgeVerificationStore from "AgeVerificationStore" /* 5896 */;
+import AgeVerificationStore from "AgeVerificationStore" /* 5960 */;
 import size from "module_2" /* 2 */;
 
 let c4, c6;
@@ -24,7 +24,7 @@ export function useAgeVerificationMethodsV2() {
   let tmp2;
   let tmp4;
   let tmp6;
-  const f94895 = () => closure_5.methodsV2OutageBannerMessage;
+  const f95278 = () => closure_5.methodsV2OutageBannerMessage;
   const tmp = _slicedToArray(react.useState(() => {
     let methodsV2 = closure_5.methodsV2;
     if (methodsV2 == null) {
@@ -35,8 +35,8 @@ export function useAgeVerificationMethodsV2() {
   [tmp2, require] = tmp;
   const tmp3 = _slicedToArray(react.useState(() => closure_5.methodsV2FooterMessage), 2);
   [tmp4, dependencyMap] = tmp3;
-  [tmp6, _asyncToGenerator] = _slicedToArray(react.useState(f94895), 2);
-  const tmp5 = _slicedToArray(react.useState(f94895), 2);
+  [tmp6, _asyncToGenerator] = _slicedToArray(react.useState(f95278), 2);
+  const tmp5 = _slicedToArray(react.useState(f95278), 2);
   [first, _slicedToArray] = react.useState(() => null == closure_5.methodsV2);
   [first1, react] = react.useState(false);
   let closure_5 = react.useRef(true);

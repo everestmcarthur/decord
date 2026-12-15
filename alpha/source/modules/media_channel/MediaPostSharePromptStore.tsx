@@ -1,16 +1,16 @@
-// Module ID: 8437
-// Function ID: 8438
+// Module ID: 8506
+// Function ID: 8507
 // Name: MediaPostSharePromptStore
-// Dependencies: [5148, 502, 5093, 8438, 11, 504, 572, 2]
+// Dependencies: [5212, 502, 5155, 8507, 11, 504, 572, 2]
 
-// Module 8437 (MediaPostSharePromptStore)
+// Module 8506 (MediaPostSharePromptStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import useIsFirstMessageInMediaPost from "useIsFirstMessageInMediaPost" /* 8438 */;
-import GatedChannelStore from "GatedChannelStore" /* 5148 */;
+import useIsFirstMessageInMediaPost from "useIsFirstMessageInMediaPost" /* 8507 */;
+import GatedChannelStore from "GatedChannelStore" /* 5212 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import size from "module_2" /* 2 */;
 
 let set = new Set();

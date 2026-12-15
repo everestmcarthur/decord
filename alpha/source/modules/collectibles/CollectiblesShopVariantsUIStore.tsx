@@ -1,12 +1,12 @@
-// Module ID: 9539
-// Function ID: 9540
+// Module ID: 9610
+// Function ID: 9611
 // Name: CollectiblesShopVariantsUIStore
-// Dependencies: [1260, 5159, 9536, 8363, 2]
+// Dependencies: [1260, 5223, 9607, 8430, 2]
 // Exports: setSelectedVariantIndex, useSelectedVariantIndex
 
-// Module 9539 (CollectiblesShopVariantsUIStore)
-import _slicedToArray from "_slicedToArray" /* 5159 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
+// Module 9610 (CollectiblesShopVariantsUIStore)
+import _slicedToArray from "_slicedToArray" /* 5223 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8430 */;
 import module_1260 from "module_1260" /* 1260 */;
 import size from "module_2" /* 2 */;
 

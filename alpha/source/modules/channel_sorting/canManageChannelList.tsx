@@ -1,13 +1,13 @@
-// Module ID: 13898
-// Function ID: 13899
+// Module ID: 13970
+// Function ID: 13971
 // Name: canManageChannelList
-// Dependencies: [5093, 5176, 1071, 2]
+// Dependencies: [5155, 5239, 1071, 2]
 // Exports: canViewChannelList, default, getContainingCategory
 
-// Module 13898 (canManageChannelList)
+// Module 13970 (canManageChannelList)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

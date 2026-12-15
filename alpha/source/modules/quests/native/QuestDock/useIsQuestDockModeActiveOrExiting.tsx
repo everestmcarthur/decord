@@ -1,21 +1,21 @@
-// Module ID: 17366
-// Function ID: 17367
+// Module ID: 17440
+// Function ID: 17441
 // Name: useIsQuestDockModeActiveOrExiting
-// Dependencies: [19, 17241, 17242, 1659, 5773, 8923, 2]
+// Dependencies: [19, 17315, 17316, 1659, 5837, 8992, 2]
 // Exports: default
 
-// Module 17366 (useIsQuestDockModeActiveOrExiting)
+// Module 17440 (useIsQuestDockModeActiveOrExiting)
 import _mod1659 from "module_1659" /* 1659 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8923 */;
-import QuestDockConstants from "QuestDockConstants" /* 17241 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17242 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8992 */;
+import QuestDockConstants from "QuestDockConstants" /* 17315 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17316 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, _undefined2, _undefined3;
 
 let tmp;
-const spring_spring = tmp(5773);
+const spring_spring = tmp(5837);
 let closure_4 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;
 let closure_5 = { code: "(function useIsQuestDockModeActiveOrExitingTsx1(){let[activeQuestDockMode,mode]=this.__closure;return activeQuestDockMode.get()===mode;})" };
 let closure_6 = { code: "(function useIsQuestDockModeActiveOrExitingTsx2(finished){let[activeQuestDockMode,mode,isActiveOrExiting]=this.__closure;if(finished===true&&activeQuestDockMode.get()!==mode){isActiveOrExiting.set(false);}})" };

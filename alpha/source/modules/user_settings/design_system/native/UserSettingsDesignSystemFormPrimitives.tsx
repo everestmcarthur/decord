@@ -1,29 +1,29 @@
-// Module ID: 18043
-// Function ID: 18044
+// Module ID: 18117
+// Function ID: 18118
 // Name: UserSettingsDesignSystemFormPrimitives
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 5762, 6946, 6949, 6948, 7712, 12502, 6856, 6857, 14479, 12937, 6826, 15532, 5761, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5307, 5826, 7010, 7013, 7012, 7776, 12574, 6920, 6921, 14553, 13009, 6890, 15608, 5825, 2]
 // Exports: default
 
-// Module 18043 (UserSettingsDesignSystemFormPrimitives)
+// Module 18117 (UserSettingsDesignSystemFormPrimitives)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6826 */;
-import TableCheckboxRow from "TableCheckboxRow" /* 6856 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import TableRadioGroup2 from "TableRadioGroup" /* 6946 */;
-import TableRowGroup3 from "TableRowGroup" /* 6948 */;
-import TableRadioRow from "TableRadioRow" /* 6949 */;
-import TableSwitchRow5 from "TableSwitchRow" /* 7712 */;
-import Checkbox from "Checkbox" /* 12502 */;
-import VoiceXIcon from "VoiceXIcon" /* 12937 */;
-import Slider2 from "Slider" /* 14479 */;
-import TableSliderRow from "TableSliderRow" /* 15532 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6890 */;
+import TableCheckboxRow from "TableCheckboxRow" /* 6920 */;
+import TableRow2 from "TableRow" /* 6921 */;
+import TableRadioGroup2 from "TableRadioGroup" /* 7010 */;
+import TableRowGroup3 from "TableRowGroup" /* 7012 */;
+import TableRadioRow from "TableRadioRow" /* 7013 */;
+import TableSwitchRow5 from "TableSwitchRow" /* 7776 */;
+import Checkbox from "Checkbox" /* 12574 */;
+import VoiceXIcon from "VoiceXIcon" /* 13009 */;
+import Slider2 from "Slider" /* 14553 */;
+import TableSliderRow from "TableSliderRow" /* 15608 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -51,24 +51,24 @@ function Switch() {
   let tmp4;
   let tmp6;
   let tmp8;
-  const f115696 = (arg0) => {
+  const f116097 = (arg0) => {
     _undefined(arg0);
   };
   [tmp2, closure_129_0] = _slicedToArray(react.useState(true), 2);
   const tmp = _slicedToArray(react.useState(true), 2);
-  const obj = { value: tmp2, onValueChange: react.useCallback(f115696, []) };
+  const obj = { value: tmp2, onValueChange: react.useCallback(f116097, []) };
   [tmp4, c0] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
-  const obj2 = { value: tmp4, onValueChange: react.useCallback(f115696, []) };
+  const obj2 = { value: tmp4, onValueChange: react.useCallback(f116097, []) };
   [tmp6, c0] = react.useState(true);
   _slicedToArray(react.useState(true), 2);
   c0 = undefined;
-  const obj3 = { value: tmp6, onValueChange: react.useCallback(f115696, []) };
+  const obj3 = { value: tmp6, onValueChange: react.useCallback(f116097, []) };
   [tmp8, c0] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const obj5 = { children: items };
   items = [, , , ];
-  const obj4 = { value: tmp8, onValueChange: react.useCallback(f115696, []) };
+  const obj4 = { value: tmp8, onValueChange: react.useCallback(f116097, []) };
   items[0] = metroRequire(Text_Text.Text, { variant: "heading-lg/semibold", children: "Switch" });
   items[1] = metroRequire(Text_Text.Text, { variant: "body-md/normal", children: "Toggle the state of a single setting on or off, immediately" });
   const obj6 = { title: "Emoji", hasIcons: false, children: metroRequire(TableSwitchRow, obj7) };

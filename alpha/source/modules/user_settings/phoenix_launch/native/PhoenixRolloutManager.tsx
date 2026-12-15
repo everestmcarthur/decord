@@ -1,18 +1,18 @@
-// Module ID: 20531
-// Function ID: 20532
+// Module ID: 20636
+// Function ID: 20637
 // Name: PhoenixRolloutManager
-// Dependencies: [5, 13428, 502, 3, 17961, 17959, 20532, 17962, 20533, 7620, 2]
+// Dependencies: [5, 13500, 502, 3, 18035, 18033, 20637, 18036, 20638, 7684, 2]
 
-// Module 20531 (PhoenixRolloutManager)
+// Module 20636 (PhoenixRolloutManager)
 import LoggerDefault from "Logger" /* 3 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 17959 */;
-import LaunchClient from "LaunchClient" /* 17961 */;
-import PhoenixInstallRollout from "PhoenixInstallRollout" /* 17962 */;
-import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20532 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 18033 */;
+import LaunchClient from "LaunchClient" /* 18035 */;
+import PhoenixInstallRollout from "PhoenixInstallRollout" /* 18036 */;
+import PhoenixRolloutExperiment from "PhoenixRolloutExperiment" /* 20637 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13428 */;
+import MultiAccountStore from "MultiAccountStore" /* 13500 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 const PhoenixRolloutExperimentDefault = PhoenixRolloutExperiment;

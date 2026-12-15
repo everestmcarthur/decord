@@ -1,12 +1,12 @@
-// Module ID: 12971
-// Function ID: 12972
+// Module ID: 13043
+// Function ID: 13044
 // Name: sharedClientThemeViewed
-// Dependencies: [5769, 1266, 2]
+// Dependencies: [5833, 1266, 2]
 // Exports: handleSharedClientThemeViewed
 
-// Module 12971 (sharedClientThemeViewed)
+// Module 13043 (sharedClientThemeViewed)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import useTrackImpression from "useTrackImpression" /* 5769 */;
+import useTrackImpression from "useTrackImpression" /* 5833 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/client_themes/native/chat/sharedClientThemeViewed.tsx");

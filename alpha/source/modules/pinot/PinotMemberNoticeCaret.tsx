@@ -1,9 +1,9 @@
-// Module ID: 11822
-// Function ID: 11823
+// Module ID: 11892
+// Function ID: 11893
 // Name: PinotMemberNoticeCaret
 // Dependencies: [2]
 
-// Module 11822 (PinotMemberNoticeCaret)
+// Module 11892 (PinotMemberNoticeCaret)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/pinot/PinotMemberNoticeCaret.tsx");

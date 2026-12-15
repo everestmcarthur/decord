@@ -1,15 +1,15 @@
-// Module ID: 15031
-// Function ID: 15032
+// Module ID: 15107
+// Function ID: 15108
 // Name: UserProfileCustomDragReorderActionSheet
-// Dependencies: [19, 21, 5244, 575, 1634, 5755, 7653, 6996, 5762, 1113, 2]
+// Dependencies: [19, 21, 5307, 575, 1634, 5819, 7717, 7060, 5826, 1113, 2]
 // Exports: default
 
-// Module 15031 (UserProfileCustomDragReorderActionSheet)
+// Module 15107 (UserProfileCustomDragReorderActionSheet)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -44,12 +44,12 @@ export default function UserProfileCustomDragReorderActionSheet(returnFocusRef) 
     };
   }, items);
   let obj = { scrollable: true, startExpanded: true, dismissAccessibilityLabel, children: closure_5(BottomSheetScrollView, obj2) };
-  const BottomSheet = returnFocusRef(7653).BottomSheet;
+  const BottomSheet = returnFocusRef(7717).BottomSheet;
   obj2 = { ref: scrollRef, contentContainerStyle: items1, children: items2 };
   items1 = [tmp.content, { paddingBottom: bottom }];
-  BottomSheetScrollView = returnFocusRef(6996).BottomSheetScrollView;
+  BottomSheetScrollView = returnFocusRef(7060).BottomSheetScrollView;
   const obj3 = { variant: "body-sm/medium", color: "text-subtle", children: intl.string(returnFocusRef(1113).t["S7X7/T"]) };
-  const Text = returnFocusRef(5762).Text;
+  const Text = returnFocusRef(5826).Text;
   intl = returnFocusRef(1113).intl;
   items2 = [closure_4(Text, obj3), children];
   return closure_4(BottomSheet, obj);

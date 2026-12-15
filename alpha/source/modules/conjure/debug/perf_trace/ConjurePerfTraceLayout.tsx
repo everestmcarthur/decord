@@ -1,18 +1,18 @@
-// Module ID: 7884
-// Function ID: 7885
+// Module ID: 7950
+// Function ID: 7951
 // Name: ConjurePerfTraceLayout
-// Dependencies: [32, 7885, 2]
+// Dependencies: [32, 7951, 2]
 // Exports: collapsedView, expandSubtree, expandedView, extendView, findPerfTraceNode, formatSpanAttrs, overviewView, perfSpanSelfTimes, perfTimelineTicks, perfTraceExtent, perfTraceFinished, perfTraceInterrupted, perfTraceKeys, perfTraceRoot, perfTraceStatus, perfTraceTree, toggleNode, visiblePerfTraceRows
 
-// Module 7884 (ConjurePerfTraceLayout)
+// Module 7950 (ConjurePerfTraceLayout)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 let map, marker, set, set2;
 
-const f94460 = (parent) => null == parent.parent;
-const f94461 = (end) => null != end.end;
-const f944622 = (depth) => {
+const f94843 = (parent) => null == parent.parent;
+const f94844 = (end) => null != end.end;
+const f948452 = (depth) => {
   let tmp = depth.depth > 0;
   if (tmp) {
     const children = depth.children;
@@ -20,7 +20,7 @@ const f944622 = (depth) => {
   }
   return tmp;
 };
-const f94463 = (item) => {
+const f94846 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -80,6 +80,14 @@ function describePerfSpan(nextResult) {
     }
     cmd = label;
   }
+  if (cmd == null) {
+    const attrs4 = nextResult.attrs;
+    let summary;
+    if (attrs4 != null) {
+      summary = attrs4.summary;
+    }
+    cmd = summary;
+  }
   const obj = { service: substr, operation: combined };
   combined = formatted;
   if (typeof cmd === "string") {
@@ -98,7 +106,7 @@ function foldKey(attrs) {
   if (null != attrs) {
     const _Object = Object;
     const entries = Object.entries(attrs);
-    const mapped = entries.map(f94463);
+    const mapped = entries.map(f94846);
     str = mapped.join(" ");
   }
   return "" + name + " " + str;
@@ -167,7 +175,7 @@ let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/Conjur
 
 export function perfTraceRoot(spans) {
   spans = spans.spans;
-  let found = spans.find(f94460);
+  let found = spans.find(f94843);
   if (found == null) {
     found = null;
   }
@@ -192,7 +200,7 @@ export function perfTraceStatus(trace) {
   let str = "error";
   if (!spans.some((error) => null != error.error)) {
     const spans1 = trace.spans;
-    let found = spans1.find(f94460);
+    let found = spans1.find(f94843);
     if (found == null) {
       found = null;
     }
@@ -208,13 +216,13 @@ export function perfTraceStatus(trace) {
       let tmp4 = !trace.live;
       if (tmp4) {
         const spans2 = trace.spans;
-        tmp4 = !spans2.every(f94461);
+        tmp4 = !spans2.every(f94844);
       }
       str = "error";
       if (!tmp4) {
         const spans3 = trace.spans;
         let str2 = "running";
-        if (spans3.every(f94461)) {
+        if (spans3.every(f94844)) {
           str2 = "ok";
         }
         str = str2;
@@ -225,13 +233,13 @@ export function perfTraceStatus(trace) {
 }
 export function perfTraceFinished(timingTrace) {
   const spans = timingTrace.spans;
-  return spans.every(f94461);
+  return spans.every(f94844);
 }
 export function perfTraceInterrupted(live) {
   let tmp = !live.live;
   if (tmp) {
     const spans = live.spans;
-    tmp = !spans.every(f94461);
+    tmp = !spans.every(f94844);
   }
   return tmp;
 }
@@ -243,7 +251,7 @@ export function perfTraceTree(spans, arg1) {
   }
   map = childrenByParent(spans);
   spans = spans.spans;
-  let found = spans.find(f94460);
+  let found = spans.find(f94843);
   if (found == null) {
     found = null;
   }
@@ -489,10 +497,10 @@ export function visiblePerfTraceRows(key, arg1) {
   return items;
 }
 export function overviewView(children) {
-  const f94462 = f944622;
+  const f94845 = f948452;
   const obj = { collapsed: set, revealed: new Set() };
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94861(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -508,9 +516,9 @@ export function overviewView(children) {
   return obj;
 }
 export function extendView(collapsed, memo, current) {
-  const f94462 = f944622;
+  const f94845 = f948452;
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94861(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -547,12 +555,12 @@ export function perfTraceKeys(memo) {
 }
 export function expandedView(children) {
   let set1;
-  const f94477 = () => true;
+  const f94860 = () => true;
   const obj = { collapsed: new Set(), revealed: set1 };
   new Set();
   set1 = new Set();
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94861(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -566,11 +574,11 @@ export function expandedView(children) {
   return obj;
 }
 export function collapsedView(children) {
-  const f94478 = (depth) => depth.depth > 0;
+  const f94861 = (depth) => depth.depth > 0;
   const obj = { collapsed: set, revealed: new Set() };
   set = new Set();
   function walk(children) {
-    const tmp = children.children.length > 0 && f94478(children);
+    const tmp = children.children.length > 0 && f94861(children);
     if (tmp) {
       set.add(children.key);
     }
@@ -685,7 +693,7 @@ export function formatSpanAttrs(attrs) {
   if (null != attrs) {
     const _Object = Object;
     const entries = Object.entries(attrs);
-    const mapped = entries.map(f94463);
+    const mapped = entries.map(f94846);
     str = mapped.join(" ");
   }
   return str;

@@ -1,19 +1,19 @@
-// Module ID: 16710
-// Function ID: 16711
+// Module ID: 16786
+// Function ID: 16787
 // Name: HexagonCampaignPromoGradient
-// Dependencies: [32, 19, 17, 21, 16711, 5244, 575, 5753, 5789, 2]
+// Dependencies: [32, 19, 17, 21, 16787, 5307, 575, 5817, 5853, 2]
 // Exports: default
 
-// Module 16710 (HexagonCampaignPromoGradient)
+// Module 16786 (HexagonCampaignPromoGradient)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5753 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import HexagonCampaignPromoGradient2 from "HexagonCampaignPromoGradient" /* 16711 */;
+import useToken from "useToken" /* 5817 */;
+import LinearGradientDefault from "LinearGradient" /* 5853 */;
+import HexagonCampaignPromoGradient2 from "HexagonCampaignPromoGradient" /* 16787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let c10;

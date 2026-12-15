@@ -1,10 +1,10 @@
-// Module ID: 15583
-// Function ID: 15584
+// Module ID: 15659
+// Function ID: 15660
 // Name: GatewaySocket
-// Dependencies: [32, 5, 1363, 1071, 3, 15584, 15586, 1088, 15587, 559, 15588, 15594, 15596, 15615, 10, 9, 5250, 15593, 1381, 1287, 1258, 38, 504, 9812, 9816, 9819, 9817, 500, 15616, 15599, 1355, 5998, 6003, 1244, 572, 2]
+// Dependencies: [32, 5, 1363, 1071, 3, 15660, 15662, 1088, 15663, 559, 15664, 15670, 15672, 15691, 10, 9, 5313, 15669, 1381, 1287, 1258, 38, 504, 9884, 9888, 9891, 9889, 500, 15692, 15675, 1355, 6062, 6067, 1244, 572, 2]
 // Exports: setAccountSwitchUserId
 
-// Module 15583 (GatewaySocket)
+// Module 15659 (GatewaySocket)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -15,16 +15,16 @@ import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1355 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import GatewayEncodingDefault from "GatewayEncoding" /* 15584 */;
-import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15587 */;
-import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15588 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15593 */;
-import ConnectionStateDefault from "ConnectionState" /* 15594 */;
-import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15596 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15615 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5313 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
+import GatewayEncodingDefault from "GatewayEncoding" /* 15660 */;
+import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15663 */;
+import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15664 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15669 */;
+import ConnectionStateDefault from "ConnectionState" /* 15670 */;
+import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15672 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15691 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
@@ -50,7 +50,7 @@ function byteSize(byteLength) {
 ({ AnalyticEvents: metroImportDefault, Endpoints: metroImportAll } = Constants);
 let tmp3 = new LoggerDefault("GatewaySocket");
 const React4 = tmp3;
-const tmp4 = new GatewayEncodingDefault();
+let tmp4 = new GatewayEncodingDefault();
 const authStore = tmp4;
 let c11 = null;
 let c13 = 4004;
@@ -187,15 +187,121 @@ class GatewaySocket extends GatewaySocketOpCodes {
   _connect() {
     let _handleClose;
     let compressionHandler2;
-    let length;
+    function newOrTakeoverWebSocket(arg0) {
+      let gatewayURL;
+      let length;
+      let newCallback;
+      let onClose;
+      let onError;
+      let onMessage;
+      let onOpen;
+      ({ gatewayURL, onOpen } = arg0);
+      let obj = closure_1_9;
+      ({ newCallback, onMessage, onError, onClose } = arg0);
+      closure_1_9.enableNativeLogger(true);
+      let identify = false;
+      let clientState = null;
+      window._ws = null;
+      let tmp2 = null;
+      let messages2 = null;
+      let flag = false;
+      let flag2 = false;
+      let tmp4;
+      if (null != _ws) {
+        const ws = _ws.ws;
+        const userId = _ws.state.userId;
+        const tmp5 = null != userId && null != closure_1_11 && userId !== closure_1_11;
+        if (_ws.state.gateway !== gatewayURL) {
+          const _HermesInternal2 = HermesInternal;
+          obj.verbose("[FAST CONNECT] gatewayURL mismatch: " + _ws.state.gateway + " !== " + gatewayURL);
+          ws.close(1000);
+          tmp2 = null;
+          messages2 = null;
+          flag = false;
+          flag2 = false;
+          tmp4 = null;
+        } else if (tmp5) {
+          const _HermesInternal = HermesInternal;
+          obj.log("[FAST CONNECT] refusing to adopt socket: identified user " + userId + " does not match switch target " + closure_1_11);
+          ws.close(1000);
+          tmp2 = null;
+          messages2 = null;
+          flag = false;
+          flag2 = false;
+          tmp4 = null;
+        } else {
+          const obj2 = {};
+          let merged = Object.assign(_ws.state);
+          if (null != obj2.messages) {
+            const messages = obj2.messages;
+            obj2.messages = messages.map((data) => {
+              let str;
+              let tmp = data;
+              if (null != data.data) {
+                tmp = data;
+                if (typeof data.data === "string") {
+                  const obj = { data: str.substring(0, 100) };
+                  const merged = Object.assign(data);
+                  tmp = obj;
+                  str = data.data;
+                }
+              }
+              return tmp;
+            });
+          }
+          const log = obj.log;
+          const obj3 = { messages: length };
+          const merged1 = Object.assign(obj2);
+          const messages1 = obj2.messages;
+          length = undefined;
+          if (messages1 != null) {
+            length = messages1.length;
+          }
+          let str = "[FAST CONNECT] successfully took over websocket, state:";
+          log("[FAST CONNECT] successfully took over websocket, state:", obj3);
+          flag2 = _ws.state.open;
+          identify = _ws.state.identify;
+          messages2 = _ws.state.messages;
+          clientState = _ws.state.clientState;
+          tmp2 = clientState;
+          flag = identify;
+          tmp4 = ws;
+        }
+      }
+      if (null == tmp4) {
+        const tmp22 = self(dependencyMap[6])(gatewayURL);
+        tmp22.binaryType = "arraybuffer";
+        tmp4 = tmp22;
+      }
+      newCallback(tmp4);
+      tmp4.onopen = () => onOpen(identify, clientState);
+      tmp4.onmessage = onMessage;
+      tmp4.onclose = onClose;
+      tmp4.onerror = onError;
+      if (flag2) {
+        onOpen(flag, tmp2);
+      }
+      if (null != messages2) {
+        for (const item10093 of messages2) {
+          let onmessage = tmp4.onmessage;
+          if (onmessage != null) {
+            let onmessageResult = onmessage(tmp27);
+          }
+          continue;
+        }
+      }
+    }
     const self = this;
     if (this.willReconnect()) {
+      let tmp4 = dependencyMap;
       let obj = PauseGatewaySocketAll;
       if (obj.getIsPaused()) {
-        logger.info("Skipping _connect because socket is paused");
+        let tmp28 = closure_9;
+        closure_9.info("Skipping _connect because socket is paused");
       } else {
-        const tmp5 = self;
-        self.connectionState = self(15594).CONNECTING;
+        let tmp5 = self;
+        self.connectionState = self(15670).CONNECTING;
+        let flag = false;
         self.nextReconnectIsImmediate = false;
         let compressionHandler = self.compressionHandler;
         const algorithm = compressionHandler.getAlgorithm();
@@ -206,9 +312,9 @@ class GatewaySocket extends GatewaySocketOpCodes {
         self.receivedHelloThisAttempt = false;
         let obj2 = self(10);
         obj2.mark("\u{1F310}", "Socket._connect");
-        let obj3 = logger;
+        let obj3 = closure_9;
         let str5 = algorithm;
-        const info = logger.info;
+        const info = closure_9.info;
         if (algorithm == null) {
           str5 = "none";
         }
@@ -232,6 +338,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         const self2 = this;
         const self3 = this;
         const str11 = new URL(_getGatewayUrlResult);
+        let tmp22 = str11;
         const searchParams = str11.searchParams;
         searchParams.append("encoding", name);
         const searchParams2 = str11.searchParams;
@@ -240,10 +347,56 @@ class GatewaySocket extends GatewaySocketOpCodes {
           const searchParams3 = str11.searchParams;
           searchParams3.append("compress", algorithm);
         }
-        const str1 = str11.toString();
+        let obj4 = {
+          gatewayURL: str11.toString(),
+          newCallback(webSocket) {
+                self.webSocket = webSocket;
+                const compressionHandler = self.compressionHandler;
+                compressionHandler.bindWebSocket(webSocket);
+              },
+          onOpen(isFastConnect) {
+                const obj = AppStartPerformanceDefault;
+                obj.mark("\u{1F310}", "GatewaySocket.onOpen " + isFastConnect);
+                const diff = Date.now() - self.connectionStartTime;
+                closure_9.info("[CONNECTED] " + str11.toString() + " in " + diff + " ms");
+                self.isFastConnect = isFastConnect;
+                if (isFastConnect) {
+                  const result = obj2._doFastConnectIdentify();
+                } else {
+                  self._doResumeOrIdentify();
+                }
+              },
+          onMessage: (data) => {
+                data = data.data;
+                if (null != data.raw_length) {
+                  closure_3 = closure_3 + data.raw_length;
+                } else {
+                  closure_3 = closure_3 + byteSize(data);
+                }
+                try {
+                  compressionHandler2.feed(data);
+                } catch (tmp6) {
+                  const tmp7 = c4;
+                  if (!tmp7) {
+                    c4 = true;
+                    closure_1(false, 0, "A decompression error occurred");
+                  }
+                  throw tmp6;
+                }
+              },
+          onError() {
+                self.setResumeUrl(null);
+                const obj = CrossPlatformNativeUtilsDefault;
+                obj.flushDNSCache();
+                self._handleClose(false, 0, "An error with the websocket occurred");
+              },
+          onClose(wasClean) {
+                return self._handleClose(wasClean.wasClean, wasClean.code, wasClean.reason);
+              }
+        };
         ({ compressionHandler: compressionHandler2, _handleClose } = self);
         let closure_1 = _handleClose.bind(self);
-        const f110498 = (byteLength, compressed_byte_size) => {
+        const f110898 = (byteLength, compressed_byte_size) => {
           let compressionHandler;
           let d;
           let num3;
@@ -265,10 +418,10 @@ class GatewaySocket extends GatewaySocketOpCodes {
               items.push(t);
             }
             items.push(d);
-            const verboseDangerously = logger.verboseDangerously;
+            const verboseDangerously = closure_2_9.verboseDangerously;
             const items1 = ["<~"];
             HermesBuiltin.arraySpread(items1, items, 1);
-            HermesBuiltin.apply(verboseDangerously, items1, logger);
+            HermesBuiltin.apply(verboseDangerously, items1, closure_2_9);
           }
           const diff = Date.now() - timestamp;
           if ("READY" === t) {
@@ -311,14 +464,14 @@ class GatewaySocket extends GatewaySocketOpCodes {
             _handleDispatch(d, t, tmp30);
           } else {
             const _HermesInternal2 = HermesInternal;
-            logger.info("Unhandled op " + op);
+            closure_2_9.info("Unhandled op " + op);
           }
           closure_1._sendHeartbeatIfDue();
         };
         let closure_3 = 0;
         compressionHandler2.dataReady((arg0) => {
           try {
-            f110498(arg0, closure_3);
+            f110898(arg0, closure_3);
             closure_3 = 0;
           } catch (tmp5) {
             closure_3 = 0;
@@ -326,167 +479,37 @@ class GatewaySocket extends GatewaySocketOpCodes {
           }
         });
         let c4 = false;
-        function onOpen(arg0) {
-
-        }
-        obj3.enableNativeLogger(true);
-        const _window2 = window;
-        let identify = false;
-        const _window3 = window;
-        window._ws = null;
-        let messages2 = null;
-        let flag3 = false;
-        let flag4 = false;
-        let tmp30;
-        if (null != _ws) {
-          const ws = _ws.ws;
-          const userId = _ws.state.userId;
-          let tmp31 = null != userId && null != c11;
-          if (tmp31) {
-            tmp31 = userId !== c11;
-          }
-          if (_ws.state.gateway !== str1) {
-            const _HermesInternal3 = HermesInternal;
-            obj3.verbose("[FAST CONNECT] gatewayURL mismatch: " + _ws.state.gateway + " !== " + str1);
-            let num3 = 1000;
-            ws.close(1000);
-            messages2 = null;
-            flag3 = false;
-            flag4 = false;
-            tmp30 = null;
-          } else if (tmp31) {
-            let _HermesInternal2 = HermesInternal;
-            obj3.log("[FAST CONNECT] refusing to adopt socket: identified user " + userId + " does not match switch target " + c11);
-            ws.close(1000);
-            messages2 = null;
-            flag3 = false;
-            flag4 = false;
-            tmp30 = null;
-          } else {
-            let obj4 = {};
-            let merged = Object.assign(_ws.state);
-            if (null != obj4.messages) {
-              const messages = obj4.messages;
-              obj4.messages = messages.map((data) => {
-                let str;
-                let tmp = data;
-                if (null != data.data) {
-                  tmp = data;
-                  if (typeof data.data === "string") {
-                    const obj = { data: str.substring(0, 100) };
-                    const merged = Object.assign(data);
-                    tmp = obj;
-                    str = data.data;
-                  }
-                }
-                return tmp;
-              });
-            }
-            const log = obj3.log;
-            const obj5 = { messages: length };
-            const merged1 = Object.assign(obj4);
-            const messages1 = obj4.messages;
-            length = undefined;
-            if (messages1 != null) {
-              length = messages1.length;
-            }
-            log("[FAST CONNECT] successfully took over websocket, state:", obj5);
-            flag4 = _ws.state.open;
-            identify = _ws.state.identify;
-            messages2 = _ws.state.messages;
-            const clientState = _ws.state.clientState;
-            flag3 = identify;
-            tmp30 = ws;
-          }
-        }
-        if (null == tmp30) {
-          const tmp46 = tmp5(15586)(str1);
-          tmp46.binaryType = "arraybuffer";
-          tmp30 = tmp46;
-        }
-        self.webSocket = tmp30;
-        const compressionHandler3 = self.compressionHandler;
-        compressionHandler3.bindWebSocket(tmp30);
-        if (flag4) {
-          const _HermesInternal4 = HermesInternal;
-          const tmp5Result = tmp5(10);
-          tmp5Result.mark("\u{1F310}", "GatewaySocket.onOpen " + flag3);
-          const _Date2 = Date;
-          let diff = Date.now() - self.connectionStartTime;
-          const _HermesInternal5 = HermesInternal;
-          obj3.info("[CONNECTED] " + str11.toString() + " in " + diff + " ms");
-          self.isFastConnect = flag3;
-          if (flag3) {
-            let result = self._doFastConnectIdentify();
-          } else {
-            self._doResumeOrIdentify();
-          }
-        }
-        const fn = (data) => {
-          data = data.data;
-          if (null != data.raw_length) {
-            closure_3 = closure_3 + data.raw_length;
-          } else {
-            closure_3 = closure_3 + byteSize(data);
-          }
-          try {
-            compressionHandler2.feed(data);
-          } catch (tmp6) {
-            const tmp7 = c4;
-            if (!tmp7) {
-              c4 = true;
-              closure_1(false, 0, "A decompression error occurred");
-            }
-            throw tmp6;
-          }
-        };
-        if (null != messages2) {
-          const item = messages2.forEach(fn);
-        }
-        tmp30.onopen = () => {
-          const obj = identify(closure_1_3[14]);
-          obj.mark("\u{1F310}", "GatewaySocket.onOpen " + identify);
-          const diff = Date.now() - self.connectionStartTime;
-          logger.info("[CONNECTED] " + str11.toString() + " in " + diff + " ms");
-          self.isFastConnect = identify;
-          if (identify) {
-            const result = obj2._doFastConnectIdentify();
-          } else {
-            self._doResumeOrIdentify();
-          }
-        };
-        tmp30.onmessage = fn;
-        tmp30.onclose = function onClose(wasClean) {
-          return self._handleClose(wasClean.wasClean, wasClean.code, wasClean.reason);
-        };
-        tmp30.onerror = function onError() {
-          self.setResumeUrl(null);
-          const obj = CrossPlatformNativeUtilsDefault;
-          obj.flushDNSCache();
-          self._handleClose(false, 0, "An error with the websocket occurred");
-        };
+        const tmp27 = newOrTakeoverWebSocket(obj4);
       }
     } else {
-      let tmp = logger;
+      let tmp = closure_9;
       let str = "Skipping _connect because willReconnect is false";
-      logger.verbose("Skipping _connect because willReconnect is false");
+      closure_9.verbose("Skipping _connect because willReconnect is false");
     }
   }
   _handleHello(d) {
-    const heartbeat_interval = d.heartbeat_interval;
-    this.heartbeatInterval = heartbeat_interval;
-    const timestamp = Date.now();
-    const diff = timestamp - this.connectionStartTime;
-    const verbose = closure_9.verbose;
-    const obj = GatewaySocketAnalytics;
-    verbose("[HELLO] via " + obj.getConnectionPath(d) + ", heartbeat interval: " + heartbeat_interval + ", took " + diff + " ms");
-    const obj2 = GatewaySocketAnalytics;
-    const obj3 = { socket: this, gatewayUrl: this._getGatewayUrl(), now: timestamp };
-    obj2.logGatewayConnected(obj3);
-    this.receivedHelloThisAttempt = true;
-    this.failedConnectAttempts = 0;
-    this.firstConnectAttemptStartTime = 0;
-    this._startHeartbeater();
+    const self = this;
+    if (!this.isClosed()) {
+      if (null != self.webSocket) {
+        const heartbeat_interval = d.heartbeat_interval;
+        self.heartbeatInterval = heartbeat_interval;
+        const _Date = Date;
+        const timestamp = Date.now();
+        const diff = timestamp - self.connectionStartTime;
+        const verbose = closure_9.verbose;
+        const _HermesInternal = HermesInternal;
+        const obj = GatewaySocketAnalytics;
+        verbose("[HELLO] via " + obj.getConnectionPath(d) + ", heartbeat interval: " + heartbeat_interval + ", took " + diff + " ms");
+        const obj2 = { socket: self, gatewayUrl: self._getGatewayUrl(), now: timestamp };
+        const logGatewayConnected = GatewaySocketAnalytics.logGatewayConnected;
+        GatewaySocketAnalytics;
+        logGatewayConnected(obj2);
+        self.receivedHelloThisAttempt = true;
+        self.failedConnectAttempts = 0;
+        self.firstConnectAttemptStartTime = 0;
+        self._startHeartbeater();
+      }
+    }
   }
   _handleReconnect() {
     closure_9.verbose("[RECONNECT] gateway requested I reconnect.");
@@ -1029,7 +1052,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
   }
   isConnected() {
     const self = this;
-    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(15594).RESUMING || self.connectionState === tmp(15594).SESSION_ESTABLISHED;
+    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(15670).RESUMING || self.connectionState === tmp(15670).SESSION_ESTABLISHED;
     return tmp3;
   }
   connect() {

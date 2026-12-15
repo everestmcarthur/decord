@@ -1,20 +1,20 @@
-// Module ID: 18791
-// Function ID: 18792
+// Module ID: 18876
+// Function ID: 18877
 // Name: SurveyModalScreen
-// Dependencies: [19, 17, 7654, 21, 5244, 575, 6885, 17862, 7353, 5755, 7636, 5762, 1113, 5776, 2199, 5761, 2]
+// Dependencies: [19, 17, 7718, 21, 5307, 575, 6949, 17936, 7417, 5819, 7700, 5826, 1113, 5840, 2199, 5825, 2]
 // Exports: SurveyModalHeader, default
 
-// Module 18791 (SurveyModalScreen)
+// Module 18876 (SurveyModalScreen)
 import nativeDefault from "native" /* 575 */;
-import react_native from "react-native" /* 5755 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6885 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 17862 */;
+import react_native from "react-native" /* 5819 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6949 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7417 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7718 */;
+import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 17936 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -108,17 +108,17 @@ export default function SurveyModalScreen(arg0) {
   if (null == question) {
     obj5.style = tmp3.successIcon;
     const obj6 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const CheckmarkSmallIcon = ref(7636).CheckmarkSmallIcon;
+    const CheckmarkSmallIcon = ref(7700).CheckmarkSmallIcon;
     obj5.children = closure_8(CheckmarkSmallIcon, obj6);
     const items2 = [closure_8(closure_6, obj5), , , ];
     const obj7 = { ref, variant: "heading-lg/semibold", children: intl2.string(ref(1113).t.kZbFIO) };
-    const Heading = ref(5762).Heading;
+    const Heading = ref(5826).Heading;
     intl2 = ref(1113).intl;
     items2[1] = closure_8(Heading, obj7);
     const obj8 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.thanksBody, children: thanksBody };
-    items2[2] = closure_8(ref(5762).Text, obj8);
+    items2[2] = closure_8(ref(5826).Text, obj8);
     const obj9 = { text: intl3.string(ref(1113).t.cpT0Cq), variant: "secondary", onPress: onClose };
-    const Button = ref(5776).Button;
+    const Button = ref(5840).Button;
     intl3 = ref(1113).intl;
     items2[3] = closure_8(Button, obj9);
     obj4.children = items2;
@@ -127,7 +127,7 @@ export default function SurveyModalScreen(arg0) {
   } else {
     obj5.style = tmp3.progress;
     const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: intl.format(_modDef2199.oVt9CC, obj11) };
-    const Text = ref(5762).Text;
+    const Text = ref(5826).Text;
     intl = ref(1113).intl;
     obj11 = { step: question };
     const items3 = [closure_8(Text, obj10), ];
@@ -147,7 +147,7 @@ export default function SurveyModalScreen(arg0) {
     if (null != footer) {
       const obj14 = { style: tmp3.footer, children: closure_8(Stack, obj15) };
       obj15 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, style: tmp3.actions, children: footer };
-      Stack = tmp13(5761).Stack;
+      Stack = tmp13(5825).Stack;
       tmp9Result = tmp9(tmp8, obj14);
     }
   }

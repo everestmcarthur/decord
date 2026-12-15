@@ -1,24 +1,24 @@
-// Module ID: 11253
-// Function ID: 11254
+// Module ID: 11323
+// Function ID: 11324
 // Name: StickerPickerEmptyState
-// Dependencies: [32, 19, 17, 6159, 5071, 1071, 1391, 21, 5244, 11225, 11004, 7667, 7694, 504, 1258, 5762, 1113, 6866, 5673, 5674, 5776, 5958, 10128, 11247, 2]
+// Dependencies: [32, 19, 17, 6223, 5133, 1071, 1391, 21, 5307, 11295, 11075, 7731, 7758, 504, 1258, 5826, 1113, 6930, 5737, 5738, 5840, 6022, 10199, 11317, 2]
 // Exports: default
 
-// Module 11253 (StickerPickerEmptyState)
+// Module 11323 (StickerPickerEmptyState)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import StickersConstants from "StickersConstants" /* 5071 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import StickerDefault from "Sticker" /* 11004 */;
-import StickersHooks from "StickersHooks" /* 11225 */;
+import StickersConstants from "StickersConstants" /* 5133 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5738 */;
+import StickerDefault from "Sticker" /* 11075 */;
+import StickersHooks from "StickersHooks" /* 11295 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StickersStore from "StickersStore" /* 6159 */;
+import StickersStore from "StickersStore" /* 6223 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,8 +64,8 @@ export default function _default() {
   _require = tmp;
   let obj = require("StickersHooks");
   const fetchStickerPacks = obj.useFetchStickerPacks();
-  const tmp3 = analyticsLocations(7667);
-  analyticsLocations = tmp3(analyticsLocations(7694).EMPTY_STATE).analyticsLocations;
+  const tmp3 = analyticsLocations(7731);
+  analyticsLocations = tmp3(analyticsLocations(7758).EMPTY_STATE).analyticsLocations;
   let obj2 = require("get initialized");
   const items = [StickersStore];
   const stateFromStoresArray = obj2.useStateFromStoresArray(items, () => {
@@ -129,8 +129,8 @@ export default function _default() {
     }
   };
   Button = require("components/Button/Button").Button;
-  obj9 = { source: analyticsLocations(10128), style: tmp.nitroWheel, resizeMode: "contain" };
-  tmp6 = analyticsLocations(5958);
+  obj9 = { source: analyticsLocations(10199), style: tmp.nitroWheel, resizeMode: "contain" };
+  tmp6 = analyticsLocations(6022);
   intl3 = require("intl").intl;
   items2[3] = closure_11(View, obj7);
   return closure_12(View, obj3);

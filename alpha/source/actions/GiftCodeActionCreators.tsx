@@ -1,20 +1,20 @@
-// Module ID: 11850
-// Function ID: 11851
+// Module ID: 11920
+// Function ID: 11921
 // Name: GiftCodeActionCreators
-// Dependencies: [5, 2171, 8352, 8360, 1071, 1391, 572, 5990, 7668, 8351, 5915, 5064, 1244, 1287, 11851, 11852, 2]
+// Dependencies: [5, 2171, 8419, 8427, 1071, 1391, 572, 6054, 7732, 8418, 5979, 5126, 1244, 1287, 11921, 11922, 2]
 // Exports: deliverGiftCodes, reportUnexpectedGiftCodeError, resolveGiftCode
 
-// Module 11850 (GiftCodeActionCreators)
+// Module 11920 (GiftCodeActionCreators)
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5064 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8360 */;
-import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11851 */;
-import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11852 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5126 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8427 */;
+import CodedLinkActionCreatorsDefault from "CodedLinkActionCreators" /* 11921 */;
+import actions_GiftCodeActionCreators from "actions/GiftCodeActionCreators" /* 11922 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

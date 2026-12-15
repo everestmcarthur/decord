@@ -1,19 +1,19 @@
-// Module ID: 12518
-// Function ID: 12519
+// Module ID: 12590
+// Function ID: 12591
 // Name: GuildAntiRaidActionCreators
-// Dependencies: [5, 5115, 8540, 1071, 1258, 5621, 9251, 2175, 1287, 10947, 2]
+// Dependencies: [5, 5167, 8609, 1071, 1258, 5685, 9322, 2175, 1287, 11018, 2]
 // Exports: handleReportRaid, handleResolveRaid, setGuildIncidentActions, setGuildRaidAlerts, trackReportRaidViewed
 
-// Module 12518 (GuildAntiRaidActionCreators)
+// Module 12590 (GuildAntiRaidActionCreators)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8540 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 10947 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
+import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8609 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
+import getGuildSafetyAlertsChannelIdDefault from "getGuildSafetyAlertsChannelId" /* 11018 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

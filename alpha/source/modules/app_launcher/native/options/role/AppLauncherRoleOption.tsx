@@ -1,17 +1,17 @@
-// Module ID: 13192
-// Function ID: 13193
+// Module ID: 13264
+// Function ID: 13265
 // Name: AppLauncherRoleOption
-// Dependencies: [32, 19, 5150, 21, 563, 13185, 5671, 13190, 2125, 13190, 2]
+// Dependencies: [32, 19, 5214, 21, 563, 13257, 5735, 13262, 2125, 13262, 2]
 // Exports: default
 
-// Module 13192 (AppLauncherRoleOption)
+// Module 13264 (AppLauncherRoleOption)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13190 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import AppLauncherRoleListActionSheet from "AppLauncherRoleListActionSheet" /* 13262 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -87,7 +87,7 @@ export default function AppLauncherRoleOption(option) {
         },
         onActionSheetDismiss: _slicedToArray
       };
-      const tmp4 = asyncRequire(13190, dependencyMap.paths);
+      const tmp4 = asyncRequire(13262, dependencyMap.paths);
       openLazy(tmp4, AppLauncherRoleListActionSheet.APP_LAUNCHER_ROLE_LIST_ACTION_SHEET_KEY, obj);
     },
     leading: guild_id(tmp3(tmp4[9]).RoleIcon, { role: stateFromStores }),

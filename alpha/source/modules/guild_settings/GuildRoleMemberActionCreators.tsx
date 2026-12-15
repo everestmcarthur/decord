@@ -1,16 +1,16 @@
-// Module ID: 7632
-// Function ID: 7633
+// Module ID: 7696
+// Function ID: 7697
 // Name: GuildRoleMemberActionCreators
-// Dependencies: [5, 7631, 1071, 572, 1287, 1457, 6635, 2]
+// Dependencies: [5, 7695, 1071, 572, 1287, 1457, 6699, 2]
 // Exports: fetchMemberCounts, requestMembersForRole
 
-// Module 7632 (GuildRoleMemberActionCreators)
+// Module 7696 (GuildRoleMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import LRUCacheDefault from "LRUCache" /* 1457 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7631 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7695 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

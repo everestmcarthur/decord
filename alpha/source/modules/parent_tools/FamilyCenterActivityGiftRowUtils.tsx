@@ -1,14 +1,14 @@
-// Module ID: 16983
-// Function ID: 16984
+// Module ID: 17059
+// Function ID: 17060
 // Name: FamilyCenterActivityGiftRowUtils
-// Dependencies: [1113, 2175, 6030, 2881, 2]
+// Dependencies: [1113, 2175, 6094, 2881, 2]
 // Exports: formatGiftDate, getGiftRowDisplayInfo, getGiftSubtext
 
-// Module 16983 (FamilyCenterActivityGiftRowUtils)
+// Module 17059 (FamilyCenterActivityGiftRowUtils)
 import intl3 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import PriceUtils from "PriceUtils" /* 6030 */;
+import PriceUtils from "PriceUtils" /* 6094 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityGiftRowUtils.tsx");

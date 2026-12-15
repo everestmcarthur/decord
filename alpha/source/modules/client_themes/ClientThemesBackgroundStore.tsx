@@ -1,25 +1,25 @@
-// Module ID: 5268
-// Function ID: 5269
+// Module ID: 5331
+// Function ID: 5332
 // Name: ClientThemesBackgroundStore
-// Dependencies: [1194, 1193, 1195, 1233, 5097, 5093, 1389, 1242, 5269, 1196, 5272, 5273, 5068, 5275, 5076, 5299, 2180, 5302, 5303, 504, 1241, 572, 2]
+// Dependencies: [1194, 1193, 1195, 1233, 5158, 5155, 1389, 1242, 5332, 1196, 5335, 5336, 5130, 5338, 5138, 5362, 2180, 5365, 5366, 504, 1241, 572, 2]
 
-// Module 5268 (ClientThemesBackgroundStore)
+// Module 5331 (ClientThemesBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1242 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5303 */;
+import dismissible_content from "dismissible_content" /* 5138 */;
+import ChannelRecord from "ChannelRecord" /* 5158 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5332 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5338 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5366 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -77,7 +77,7 @@ function handleUserStoreChange() {
         tmp6 = null == UserStore.getCurrentUser();
       }
       if (!tmp6) {
-        const tmp3Result = tmp3(5273);
+        const tmp3Result = tmp3(5336);
         tmp6 = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       if (!tmp6) {
@@ -234,7 +234,7 @@ class ClientThemesBackgroundStore extends PersistedStore {
             tmp7 = null == UserStore.getCurrentUser();
           }
           if (!tmp7) {
-            const tmp4Result = tmp4(5273);
+            const tmp4Result = tmp4(5336);
             tmp7 = !tmp4Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
           }
           if (tmp7) {
@@ -404,7 +404,7 @@ let obj = {
       let result = obj.isHexagonCampaignClientThemePreset(presetId);
       const tmp3 = require;
       if (result) {
-        const tmp3Result = tmp3(5273);
+        const tmp3Result = tmp3(5336);
         result = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       tmp = !result;
@@ -441,7 +441,7 @@ let obj = {
         const obj2 = DismissibleContentUnsafeUtils;
         const tmp6 = require;
         if (!obj2.UNSAFE_isDismissibleContentDismissed(dismissible_content.DismissibleContent.CLIENT_THEMES_COACHMARK)) {
-          const tmp6Result = tmp6(5299);
+          const tmp6Result = tmp6(5362);
           if (tmp6Result.ageEligibleForPremiumUpsell(tmp)) {
             const channel = ChannelStore.getChannel(channelId);
             const tmp4 = null != channel && isGuildTextChannelType(channel.type);

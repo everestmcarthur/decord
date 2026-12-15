@@ -1,10 +1,10 @@
-// Module ID: 16565
-// Function ID: 16566
+// Module ID: 16641
+// Function ID: 16642
 // Name: SettingBlocklistStore
-// Dependencies: [5831, 2]
+// Dependencies: [5895, 2]
 
-// Module 16565 (SettingBlocklistStore)
-import ZustandStore from "ZustandStore" /* 5831 */;
+// Module 16641 (SettingBlocklistStore)
+import ZustandStore from "ZustandStore" /* 5895 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => {

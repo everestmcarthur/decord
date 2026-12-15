@@ -1,10 +1,10 @@
-// Module ID: 19262
-// Function ID: 19263
+// Module ID: 19348
+// Function ID: 19349
 // Name: ConjureDesignFeedback
 // Dependencies: [2]
 // Exports: conjureDesignAnchorFor, describeConjureDesignTarget, formatConjureDesignRemark, hitTestConjureDesignTargets, isConjureDesignCommentUsable, parseConjureDesignRemark
 
-// Module 19262 (ConjureDesignFeedback)
+// Module 19348 (ConjureDesignFeedback)
 import size from "module_2" /* 2 */;
 
 function labelConjureDesignTarget(target) {

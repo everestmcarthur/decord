@@ -1,19 +1,19 @@
-// Module ID: 14110
-// Function ID: 14111
+// Module ID: 14184
+// Function ID: 14185
 // Name: useGiftCardMobileConsumptionHalfsheet
-// Dependencies: [32, 19, 14111, 2182, 5090, 1082, 14112, 504, 5076, 9720, 5993, 572, 14113, 2125, 5671, 2]
+// Dependencies: [32, 19, 14185, 2182, 5152, 1082, 14186, 504, 5138, 9791, 6057, 572, 14187, 2125, 5735, 2]
 // Exports: useGiftCardMobileConsumptionHalfsheet
 
-// Module 14110 (useGiftCardMobileConsumptionHalfsheet)
+// Module 14184 (useGiftCardMobileConsumptionHalfsheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
+import dismissible_content from "dismissible_content" /* 5138 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6057 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import WalletBalanceStore from "WalletBalanceStore" /* 14111 */;
+import WalletBalanceStore from "WalletBalanceStore" /* 14185 */;
 import PaymentSourceStore from "PaymentSourceStore" /* 2182 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
   let ref;
   let tmp = enabled;
   let tmp2 = dependencyMap;
-  obj = enabled(14112);
+  obj = enabled(14186);
   enabled = obj.useGiftCardsExperimentConfig({ location: "useGiftCardMobileConsumptionHalfsheet" }).enabled;
   let obj2 = enabled(504);
   let items = [markAsDismissed];
@@ -105,7 +105,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
     }
     return items1;
   }, items6);
-  const tmpResult = tmp(9720);
+  const tmpResult = tmp(9791);
   let tmp10 = first(tmpResult.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true }), 2);
   first = tmp10[0];
   react = tmp12;
@@ -148,7 +148,7 @@ export function useGiftCardMobileConsumptionHalfsheet() {
         let c0 = false;
         obj = DispatcherDefault;
         const subscription = obj.subscribe("SHOW_ACTION_SHEET", handleShow);
-        const promise = asyncRequire(14113, tmp2.paths);
+        const promise = asyncRequire(14187, tmp2.paths);
         promise.catch(() => {
           const tmp = c0 || Idle !== closure_2_10.Opening;
           if (!tmp) {

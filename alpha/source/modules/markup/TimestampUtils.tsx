@@ -1,13 +1,13 @@
-// Module ID: 6750
-// Function ID: 6751
+// Module ID: 6814
+// Function ID: 6815
 // Name: TimestampUtils
-// Dependencies: [5065, 2175, 1088, 2]
+// Dependencies: [5127, 2175, 1088, 2]
 // Exports: formatTimestampMention, parseTimestamp, unparseTimestamp
 
-// Module 6750 (TimestampUtils)
+// Module 6814 (TimestampUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import DateUtils from "DateUtils" /* 5065 */;
+import DateUtils from "DateUtils" /* 5127 */;
 import size from "module_2" /* 2 */;
 
 const TIMESTAMP_FORMATS = {

@@ -1,10 +1,10 @@
-// Module ID: 14387
-// Function ID: 14388
+// Module ID: 14461
+// Function ID: 14462
 // Name: allowPopups
 // Dependencies: [2150, 2]
 // Exports: allowPopups
 
-// Module 14387 (allowPopups)
+// Module 14461 (allowPopups)
 import Constants from "Constants" /* 2150 */;
 import size from "module_2" /* 2 */;
 

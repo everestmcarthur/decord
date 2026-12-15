@@ -1,13 +1,13 @@
-// Module ID: 16850
-// Function ID: 16851
+// Module ID: 16926
+// Function ID: 16927
 // Name: AccountWebAuthnRegisterSetting
-// Dependencies: [8486, 1071, 11884, 1113, 16851, 2]
+// Dependencies: [8555, 1071, 11954, 1113, 16927, 2]
 
-// Module 16850 (AccountWebAuthnRegisterSetting)
+// Module 16926 (AccountWebAuthnRegisterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

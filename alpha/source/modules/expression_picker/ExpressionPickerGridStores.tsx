@@ -1,22 +1,21 @@
-// Module ID: 11116
-// Function ID: 11117
+// Module ID: 11187
+// Function ID: 11188
 // Name: ExpressionPickerGridStores
-// Dependencies: [1260, 5832, 1265, 11117, 2]
+// Dependencies: [1260, 5896, 1265, 2]
 // Exports: default
 
-// Module 11116 (ExpressionPickerGridStores)
+// Module 11187 (ExpressionPickerGridStores)
 import react_native from "react-native" /* 1265 */;
-import ExpressionPickerTypes from "ExpressionPickerTypes" /* 11117 */;
 import module_1260_mod from "module_1260" /* 1260 */;
-import combine_mod from "combine" /* 5832 */;
+import combine_mod from "combine" /* 5896 */;
 import size from "module_2" /* 2 */;
 
-const f100924 = () => closure_1_2;
+const f101308 = () => closure_1_2;
 let closure_2 = Object.freeze({ inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0 }, hasInteracted: false, activeCategoryIndex: 0, searchPlaceholder: null, bottomPosition: null, analyticsId: null });
 let module_1260 = module_1260_mod;
 module_1260 = module_1260.createWithEqualityFn();
 let combine = combine_mod;
-let withEqualityFnResult = module_1260(combine.subscribeWithSelector(f100924));
+let withEqualityFnResult = module_1260(combine.subscribeWithSelector(f101308));
 let store = {
   useStore: withEqualityFnResult,
   getState() {
@@ -34,15 +33,6 @@ let store = {
       return require.setState(obj);
     });
   },
-  setInitialExpressionPosition() {
-    let state;
-    let obj = react_native;
-    obj.batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS } };
-      ({ rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS });
-      return state.setState(obj);
-    });
-  },
   setActiveCategoryIndex(activeCategoryIndex) {
     let obj = react_native;
     obj.batchUpdates(() => {
@@ -84,7 +74,7 @@ let store = {
 module_1260 = module_1260_mod;
 module_1260 = module_1260.createWithEqualityFn();
 combine = combine_mod;
-const withEqualityFn1Result = module_1260(combine.subscribeWithSelector(f100924));
+const withEqualityFn1Result = module_1260(combine.subscribeWithSelector(f101308));
 const store1 = {
   useStore: withEqualityFn1Result,
   getState() {
@@ -102,15 +92,6 @@ const store1 = {
       return require.setState(obj);
     });
   },
-  setInitialExpressionPosition() {
-    let state;
-    let obj = react_native;
-    obj.batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS } };
-      ({ rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS });
-      return state.setState(obj);
-    });
-  },
   setActiveCategoryIndex(activeCategoryIndex) {
     let obj = react_native;
     obj.batchUpdates(() => {
@@ -152,7 +133,7 @@ const store1 = {
 module_1260 = module_1260_mod;
 module_1260 = module_1260.createWithEqualityFn();
 combine = combine_mod;
-const withEqualityFn2Result = module_1260(combine.subscribeWithSelector(f100924));
+const withEqualityFn2Result = module_1260(combine.subscribeWithSelector(f101308));
 const store2 = {
   useStore: withEqualityFn2Result,
   getState() {
@@ -170,15 +151,6 @@ const store2 = {
       return require.setState(obj);
     });
   },
-  setInitialExpressionPosition() {
-    let state;
-    let obj = react_native;
-    obj.batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS } };
-      ({ rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS });
-      return state.setState(obj);
-    });
-  },
   setActiveCategoryIndex(activeCategoryIndex) {
     let obj = react_native;
     obj.batchUpdates(() => {
@@ -220,7 +192,7 @@ const store2 = {
 module_1260 = module_1260_mod;
 module_1260 = module_1260.createWithEqualityFn();
 combine = combine_mod;
-const withEqualityFn3Result = module_1260(combine.subscribeWithSelector(f100924));
+const withEqualityFn3Result = module_1260(combine.subscribeWithSelector(f101308));
 let c0 = withEqualityFn3Result;
 const store3 = {
   useStore: withEqualityFn3Result,
@@ -237,15 +209,6 @@ const store3 = {
       const obj = { inspectedExpressionPosition: obj2, hasInteracted: true };
       obj2 = { rowIndex, columnIndex, source };
       return require.setState(obj);
-    });
-  },
-  setInitialExpressionPosition() {
-    let state;
-    let obj = react_native;
-    obj.batchUpdates(() => {
-      const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS } };
-      ({ rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS });
-      return state.setState(obj);
     });
   },
   setActiveCategoryIndex(activeCategoryIndex) {
@@ -292,7 +255,7 @@ export default function createStore() {
   let obj = module_1260;
   const withEqualityFn = obj.createWithEqualityFn();
   let obj2 = combine;
-  const withEqualityFnResult = withEqualityFn(obj2.subscribeWithSelector(f100924));
+  const withEqualityFnResult = withEqualityFn(obj2.subscribeWithSelector(f101308));
   require = withEqualityFnResult;
   const store = {
     useStore: withEqualityFnResult,
@@ -309,15 +272,6 @@ export default function createStore() {
         const obj = { inspectedExpressionPosition: obj2, hasInteracted: true };
         obj2 = { rowIndex, columnIndex, source };
         return require.setState(obj);
-      });
-    },
-    setInitialExpressionPosition() {
-      let state;
-      let obj = react_native;
-      obj.batchUpdates(() => {
-        const obj = { inspectedExpressionPosition: { rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS } };
-        ({ rowIndex: 0, columnIndex: 0, source: ExpressionPickerTypes.InspectedExpressionChangeSource.INITIAL_FOCUS });
-        return state.setState(obj);
       });
     },
     setActiveCategoryIndex(activeCategoryIndex) {

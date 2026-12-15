@@ -1,17 +1,17 @@
-// Module ID: 14819
-// Function ID: 14820
+// Module ID: 14895
+// Function ID: 14896
 // Name: ZoomLayoutGesture
-// Dependencies: [19, 17, 21, 5775, 5773, 1659, 5244, 7024, 1712, 2]
+// Dependencies: [19, 17, 21, 5839, 5837, 1659, 5307, 7088, 1712, 2]
 
-// Module 14819 (ZoomLayoutGesture)
+// Module 14895 (ZoomLayoutGesture)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5775 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5839 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, _undefined2, activateResult, diff, diff1, point2, point3, result3, result4, result5, set, set2, set2Result, set3, set3Result, value1;

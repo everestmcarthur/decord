@@ -1,26 +1,26 @@
-// Module ID: 6084
-// Function ID: 6085
+// Module ID: 6148
+// Function ID: 6149
 // Name: StageChannelParticipants
-// Dependencies: [5822, 5093, 6085, 5156, 5186, 1389, 5445, 5450, 6082, 5098, 6087, 5851, 5171, 5857, 6088, 5823, 2]
+// Dependencies: [5886, 5155, 6149, 5220, 5249, 1389, 5508, 5513, 6146, 5159, 6151, 5915, 5235, 5921, 6152, 5887, 2]
 // Exports: isRequestedToSpeakAll
 
-// Module 6084 (StageChannelParticipants)
-import SecondaryIndexMap from "SecondaryIndexMap" /* 5171 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5851 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6087 */;
-import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 6088 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+// Module 6148 (StageChannelParticipants)
+import SecondaryIndexMap from "SecondaryIndexMap" /* 5235 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5915 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
+import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6151 */;
+import useGuildMemberDisplayRole from "useGuildMemberDisplayRole" /* 6152 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6149 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6146 */;
+import StageInstanceStore from "StageInstanceStore" /* 5159 */;
 import size from "module_2" /* 2 */;
 
 let set;

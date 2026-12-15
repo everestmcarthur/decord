@@ -1,20 +1,20 @@
-// Module ID: 17769
-// Function ID: 17770
+// Module ID: 17843
+// Function ID: 17844
 // Name: UserSettingsPushNotificationLogs
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5244, 575, 6991, 510, 11016, 1634, 7421, 6866, 1113, 9014, 11018, 12893, 7627, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5307, 575, 7055, 510, 11087, 1634, 7485, 6930, 1113, 9084, 11089, 12965, 7691, 5826, 2]
 // Exports: default
 
-// Module 17769 (UserSettingsPushNotificationLogs)
+// Module 17843 (UserSettingsPushNotificationLogs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import InputTypes from "InputTypes" /* 6991 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import InputTypes from "InputTypes" /* 7055 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, c3;
@@ -178,7 +178,7 @@ export default function UserSettingsPushNotificationLogs() {
   let obj = { style: tmp10.wrap, children: items2 };
   let obj2 = { style: tmp10.searchWrap, children: items1 };
   const bottom = first1(1634)().bottom;
-  items1 = [closure_7(defaultValue(7421).SearchBar, { size: "md", placeholder: "Filter (regex)", onChange: tmp3, defaultValue }), ];
+  items1 = [closure_7(defaultValue(7485).SearchBar, { size: "md", placeholder: "Filter (regex)", onChange: tmp3, defaultValue }), ];
   let obj3 = {
     style: tmp10.shareButton,
     accessibilityLabel: intl.string(defaultValue(1113).t.leICvh),
@@ -238,9 +238,9 @@ export default function UserSettingsPushNotificationLogs() {
         }
       }
     }),
-    children: closure_7(defaultValue(12893).ShareIcon, {})
+    children: closure_7(defaultValue(12965).ShareIcon, {})
   };
-  const PressableOpacity = defaultValue(6866).PressableOpacity;
+  const PressableOpacity = defaultValue(6930).PressableOpacity;
   intl = defaultValue(1113).intl;
   items1[1] = closure_7(PressableOpacity, obj3);
   items2 = [closure_8(View, obj2), ];
@@ -273,7 +273,7 @@ export default function UserSettingsPushNotificationLogs() {
     }
   };
   obj5 = { paddingBottom: bottom + first1(575).space.PX_16 };
-  const FlashList = defaultValue(7627).FlashList;
+  const FlashList = defaultValue(7691).FlashList;
   const merged = Object.assign(tmp10.list);
   items2[1] = closure_7(FlashList, obj4);
   return closure_8(View, obj);

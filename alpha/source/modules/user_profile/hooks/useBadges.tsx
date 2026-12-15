@@ -1,14 +1,14 @@
-// Module ID: 8891
-// Function ID: 8892
+// Module ID: 8960
+// Function ID: 8961
 // Name: useBadges
-// Dependencies: [5300, 1389, 5068, 563, 1113, 2]
+// Dependencies: [5363, 1389, 5130, 563, 1113, 2]
 // Exports: default
 
-// Module 8891 (useBadges)
+// Module 8960 (useBadges)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import StreamerModeStore from "StreamerModeStore" /* 5363 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

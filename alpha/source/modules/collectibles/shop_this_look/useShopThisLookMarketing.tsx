@@ -1,17 +1,17 @@
-// Module ID: 15782
-// Function ID: 15783
+// Module ID: 15858
+// Function ID: 15859
 // Name: useShopThisLookMarketing
-// Dependencies: [32, 14006, 9720, 5076, 2]
+// Dependencies: [32, 14080, 9791, 5138, 2]
 // Exports: useShopThisLookMarketing
 
-// Module 15782 (useShopThisLookMarketing)
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9720 */;
-import useMaybeFetchEquippedCollectibleProducts from "useMaybeFetchEquippedCollectibleProducts" /* 14006 */;
+// Module 15858 (useShopThisLookMarketing)
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9791 */;
+import useMaybeFetchEquippedCollectibleProducts from "useMaybeFetchEquippedCollectibleProducts" /* 14080 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const dismissible_content = tmp(5076);
+const dismissible_content = tmp(5138);
 const result = size.fileFinishedImporting("modules/collectibles/shop_this_look/useShopThisLookMarketing.tsx");
 
 export function useShopThisLookMarketing(id, guildId, isShopThisLookMobileEnabled) {

@@ -1,28 +1,28 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 14045
+// Function ID: 14046
 // Name: GiftBadgePostPurchase
-// Dependencies: [19, 17, 8907, 13972, 5090, 21, 5244, 575, 1634, 5809, 5416, 5776, 12616, 1113, 2977, 13973, 5762, 10505, 504, 8792, 13974, 5673, 5674, 8912, 10506, 13975, 5275, 5076, 2]
+// Dependencies: [19, 17, 8976, 14046, 5152, 21, 5307, 575, 1634, 5873, 5479, 5840, 12688, 1113, 2977, 14047, 5826, 10576, 504, 8861, 14048, 5737, 5738, 8981, 10577, 14049, 5338, 5138, 2]
 // Exports: default
 
-// Module 13971 (GiftBadgePostPurchase)
+// Module 14045 (GiftBadgePostPurchase)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef2977 from "module_2977" /* 2977 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5275 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import BadgeId from "BadgeId" /* 8792 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
-import GiftingBadgeProgressDefault from "GiftingBadgeProgress" /* 13973 */;
+import dismissible_content from "dismissible_content" /* 5138 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 5338 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import BadgeId from "BadgeId" /* 8861 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8981 */;
+import GiftingBadgeProgressDefault from "GiftingBadgeProgress" /* 14047 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
-import GiftingBadgeConstants from "GiftingBadgeConstants" /* 13972 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
+import GiftingBadgeConstants from "GiftingBadgeConstants" /* 14046 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -33,8 +33,8 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const GiftingBadgeIconDefault = tmp(10506);
-const GiftingBadgeLevelUpProgressDefault = tmp(13975);
+const GiftingBadgeIconDefault = tmp(10577);
+const GiftingBadgeLevelUpProgressDefault = tmp(14049);
 function PostPurchaseFooter(onSendGift) {
   let GiftIcon;
   let intl;
@@ -60,13 +60,13 @@ function PostPurchaseFooter(onSendGift) {
     }
   }, []);
   const obj2 = { grow: true, variant: "primary", icon: closure_10(GiftIcon, obj3), text: intl.string(_modDef2977.g86YiI), onPress: callback };
-  const Button = onSendGift(5776).Button;
+  const Button = onSendGift(5840).Button;
   obj3 = { size: "sm", color: nativeDefault.colors.CONTROL_PRIMARY_TEXT_DEFAULT };
-  GiftIcon = onSendGift(12616).GiftIcon;
+  GiftIcon = onSendGift(12688).GiftIcon;
   intl = onSendGift(1113).intl;
   items1 = [closure_10(Button, obj2), ];
   const obj4 = { grow: true, variant: "secondary", text: intl2.string(_modDef2977["sa/cfM"]), onPress: callback1 };
-  const Button2 = onSendGift(5776).Button;
+  const Button2 = onSendGift(5840).Button;
   intl2 = onSendGift(1113).intl;
   items1[1] = closure_10(Button2, obj4);
   return closure_11(View, obj);
@@ -124,7 +124,7 @@ function LevelUpScreen(newTier) {
   let tmp = importDefault;
   ({ simulatedProgress, currentTier, onSendGift } = newTier);
   const tmp3 = closure_12(useSafeAreaInsetsDefault().bottom);
-  let obj = newTier(10505);
+  let obj = newTier(10576);
   const giftingBadgeTierIconUrl = obj.getGiftingBadgeTierIconUrl(newTier);
   const items = [BadgeDirectoryStore];
   const items1 = [newTier.key];
@@ -137,7 +137,7 @@ function LevelUpScreen(newTier) {
     }
     return true === has_updates && badgeById.current_tier === newTier.key;
   }, items1);
-  const obj3 = newTier(13974);
+  const obj3 = newTier(14048);
   const tmp7 = stateFromStores && obj3.useIsBadgeUnreadStateEnabled({ location: "GiftBadgePostPurchase", hasUnread: stateFromStores });
   importDefault = tmp7;
   const effect = react.useEffect(() => {
@@ -167,7 +167,7 @@ function LevelUpScreen(newTier) {
   items4[0] = closure_10(GiftingBadgeLevelUpProgressDefault, obj9);
   const obj10 = { style: tmp3.messageSection, children: items5 };
   const obj11 = { variant: "heading-xxl/semibold", style: tmp3.centerText, children: format(k8MmO8, { tierName: str }) };
-  const Text = tmp4(5762).Text;
+  const Text = tmp4(5826).Text;
   const intl = tmp4(1113).intl;
   format = intl.format;
   str = newTier.name;
@@ -179,7 +179,7 @@ function LevelUpScreen(newTier) {
   let tmp12Result2 = null != nextTier && null != giftsToNextTier && giftsToNextTier > 0;
   if (tmp12Result2) {
     const obj12 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.centerText, children: format2(v6QVlxw, obj13) };
-    const Text2 = tmp4(5762).Text;
+    const Text2 = tmp4(5826).Text;
     const intl2 = tmp4(1113).intl;
     format2 = intl2.format;
     obj13 = { count: giftsToNextTier, nextTierName: str2 };

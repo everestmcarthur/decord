@@ -1,22 +1,22 @@
-// Module ID: 12539
-// Function ID: 12540
+// Module ID: 12611
+// Function ID: 12612
 // Name: conjureServerAppRemoval
-// Dependencies: [5, 19, 2171, 5174, 5156, 5115, 5176, 5186, 1389, 1071, 7851, 5858, 504, 12, 6635, 7737, 7668, 2]
+// Dependencies: [5, 19, 2171, 5238, 5220, 5167, 5239, 5249, 1389, 1071, 7916, 5922, 504, 12, 6699, 7801, 7732, 2]
 // Exports: conjureDeleteAppChannelItems, loadConjureServerApp, useConjureServerApp
 
-// Module 12539 (conjureServerAppRemoval)
+// Module 12611 (conjureServerAppRemoval)
 import Constants from "Constants" /* 1071 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
-import ConjureUtils from "ConjureUtils" /* 7737 */;
-import conjureAppInServer from "conjureAppInServer" /* 7851 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5238 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7732 */;
+import ConjureUtils from "ConjureUtils" /* 7801 */;
+import conjureAppInServer from "conjureAppInServer" /* 7916 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ const require = globalThis.__r;
 const GuildChannelStore = GuildChannelStore2;
 let _require, c1, c2, c4, set, user;
 
-const f104461 = () => {
+const f104845 = () => {
 
 };
 function conjureApplicationIdForBot(userId) {
@@ -42,7 +42,7 @@ function readConjureServerApp(arg0, arg1) {
   let obj4;
   let tmp22;
   let tmp31;
-  const f104459 = (item) => {
+  const f104843 = (item) => {
     obj = guild(conjureProjectId[11]);
     return obj.computeChannelName(item, user, RelationshipStore);
   };
@@ -148,7 +148,7 @@ function readConjureServerApp(arg0, arg1) {
           });
         }
         ({ id: obj2.guildId, name: obj2.guildName } = guild);
-        const obj3 = { projectId: conjureProjectId, guildId: null, guildName: null, targetAppName: application.name, targetIsPreview: endsWithResult, deletableChannelNames: found3.map(f104459), keptChannelNames: found4.map(f104459), previewApp: tmp22, rest: tmp31 };
+        const obj3 = { projectId: conjureProjectId, guildId: null, guildName: null, targetAppName: application.name, targetIsPreview: endsWithResult, deletableChannelNames: found3.map(f104843), keptChannelNames: found4.map(f104843), previewApp: tmp22, rest: tmp31 };
         found3 = items.filter(canDeleteChannel);
         found4 = items.filter((item) => !PermissionStore.can(constants.MANAGE_CHANNELS, item));
         tmp22 = null;
@@ -273,7 +273,7 @@ function fetchMissingApplication(item10010) {
   if (!tmp) {
     const obj2 = ApplicationActionCreators;
     const application = obj2.fetchApplication(item10010);
-    application.catch(f104461);
+    application.catch(f104845);
   }
 }
 function loadMissingApplication() {
@@ -371,7 +371,7 @@ export function useConjureServerApp(guildId, applicationId) {
       if (!tmp2) {
         const obj2 = ApplicationActionCreators;
         application = obj2.fetchApplication(tmp);
-        application.catch(f104461);
+        application.catch(f104845);
       }
     }
   }, items2);

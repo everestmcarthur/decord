@@ -1,19 +1,19 @@
-// Module ID: 11997
-// Function ID: 11998
+// Module ID: 12067
+// Function ID: 12068
 // Name: ConversationNavigator
-// Dependencies: [32, 19, 11908, 21, 10694, 7369, 11907, 11998, 12000, 12001, 575, 12007, 12013, 5416, 11991, 2]
+// Dependencies: [32, 19, 11978, 21, 10765, 7433, 11977, 12068, 12070, 12071, 575, 12077, 12083, 5479, 12061, 2]
 // Exports: default, openConversationNavigator
 
-// Module 11997 (ConversationNavigator)
+// Module 12067 (ConversationNavigator)
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import useSelectedConversationDefault from "useSelectedConversation" /* 11907 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 11998 */;
+import RootNavigationRef from "RootNavigationRef" /* 5479 */;
+import useSelectedConversationDefault from "useSelectedConversation" /* 11977 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12068 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11908 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11978 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10694 */;
+import NativeStackView from "NativeStackView" /* 10765 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ let _require;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const ConversationsActionCreators = tmp(11991);
+const ConversationsActionCreators = tmp(12061);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let Navigator = NativeStackView.createNativeStackNavigator();
 const result = size.fileFinishedImporting("modules/conversations/components/native/ConversationNavigator.tsx");
@@ -59,14 +59,14 @@ export default function ConversationNavigator(route) {
   const tmp6 = AppFrameContainerDefault;
   const tmp7 = closure_7;
   if (null != first) {
-    LIST = tmp(12000).ConversationNavigatorScreens.FOCUS;
+    LIST = tmp(12070).ConversationNavigatorScreens.FOCUS;
   } else {
-    LIST = tmp(12000).ConversationNavigatorScreens.LIST;
+    LIST = tmp(12070).ConversationNavigatorScreens.LIST;
   }
   items = [, ];
   const obj3 = {
     initialParams: { channelId, guildId },
-    name: tmp(12000).ConversationNavigatorScreens.LIST,
+    name: tmp(12070).ConversationNavigatorScreens.LIST,
     options(arg0) {
       let route;
       ({ route, navigation } = arg0);
@@ -81,7 +81,7 @@ export default function ConversationNavigator(route) {
   items[0] = closure_6(Navigator.Screen, obj3);
   const Screen = tmp8.Screen;
   const obj4 = {
-    name: tmp(12000).ConversationNavigatorScreens.FOCUS,
+    name: tmp(12070).ConversationNavigatorScreens.FOCUS,
     initialParams: tmp9,
     options(arg0) {
       let route;

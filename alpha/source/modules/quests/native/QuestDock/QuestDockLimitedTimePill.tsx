@@ -1,17 +1,17 @@
-// Module ID: 17375
-// Function ID: 17376
+// Module ID: 17449
+// Function ID: 17450
 // Name: QuestDockLimitedTimePill
-// Dependencies: [19, 17, 21, 5244, 575, 12197, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 12267, 5826, 1113, 2]
 
-// Module 17375 (QuestDockLimitedTimePill)
+// Module 17449 (QuestDockLimitedTimePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import TimerIcon2 from "TimerIcon" /* 12197 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import TimerIcon2 from "TimerIcon" /* 12267 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

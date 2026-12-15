@@ -1,13 +1,13 @@
-// Module ID: 10157
-// Function ID: 10158
+// Module ID: 10228
+// Function ID: 10229
 // Name: PremiumImage
-// Dependencies: [19, 21, 5958, 6957, 2]
+// Dependencies: [19, 21, 6022, 7021, 2]
 // Exports: PremiumImage, remoteImage
 
-// Module 10157 (PremiumImage)
+// Module 10228 (PremiumImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import react_native from "react-native" /* 6957 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import react_native from "react-native" /* 7021 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

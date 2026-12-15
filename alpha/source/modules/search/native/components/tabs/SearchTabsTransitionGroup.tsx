@@ -1,12 +1,12 @@
-// Module ID: 19707
-// Function ID: 19708
+// Module ID: 19812
+// Function ID: 19813
 // Name: SearchTabsTransitionGroup
-// Dependencies: [19, 21, 5068, 13652, 1659, 5304, 5773, 5779, 1712, 13450, 2]
+// Dependencies: [19, 21, 5130, 13724, 1659, 5367, 5837, 5843, 1712, 13522, 2]
 // Exports: default
 
-// Module 19707 (SearchTabsTransitionGroup)
+// Module 19812 (SearchTabsTransitionGroup)
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 5304 */;
+import native from "native" /* 5367 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -43,19 +43,19 @@ function AnimatedTabs(cleanUp) {
   let tmp3 = transitionState(1659);
   const useSharedValue = tmp3.useSharedValue;
   let num = 0;
-  if (transitionState === transitionState(5304).TransitionStates.MOUNTED) {
+  if (transitionState === transitionState(5367).TransitionStates.MOUNTED) {
     num = 1;
   }
   sharedValue = useSharedValue(num);
   let items = [closure_7, , , , , , , , ];
   const useAnimatedStyle = tmp(1659).useAnimatedStyle;
   tmp(1659);
-  items[1] = tmp(5773).withSpring;
+  items[1] = tmp(5837).withSpring;
   items[2] = sharedValue;
-  items[3] = tmp(5779).springStandard;
+  items[3] = tmp(5843).springStandard;
   items[4] = closure_6;
   items[5] = transitionState;
-  items[6] = tmp(5304).TransitionStates;
+  items[6] = tmp(5367).TransitionStates;
   items[7] = tmp(1712).scheduleOnRN;
   items[8] = cleanUp;
   let c0;
@@ -128,7 +128,7 @@ function AnimatedTabs(cleanUp) {
     }
     const result = set(num);
   }, items2);
-  const SearchResultExactCountEnabled = tmp(5068).SearchResultExactCountEnabled;
+  const SearchResultExactCountEnabled = tmp(5130).SearchResultExactCountEnabled;
   const setting = SearchResultExactCountEnabled.useSetting();
   const items3 = [setting];
   const callback = react.useCallback((toLocaleString) => {
@@ -145,7 +145,7 @@ function AnimatedTabs(cleanUp) {
     const obj2 = transitionState(dependencyMap[3]);
     combined = "(" + obj2.defaultCountFormatter(toLocaleString) + ")";
   }, items3);
-  const context = react.useContext(tmp(13450).SwipeForMemberListContext);
+  const context = react.useContext(tmp(13522).SwipeForMemberListContext);
   const items4 = [closure_8, context];
   c0 = undefined;
   [tmp21, tmp22] = items4;
@@ -198,7 +198,7 @@ function AnimatedTabs(cleanUp) {
   const View = sharedValue(1659).View;
   let obj2 = { state, grow: false, formatCount: callback, simultaneousHandlers: gesture, onEndDrag: tmp31 };
   gesture = undefined;
-  const Tabs = tmp(13652).Tabs;
+  const Tabs = tmp(13724).Tabs;
   if (context != null) {
     gesture = context.gesture;
   }

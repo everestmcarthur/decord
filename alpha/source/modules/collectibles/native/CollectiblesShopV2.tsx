@@ -1,34 +1,34 @@
-// Module ID: 18070
-// Function ID: 18071
+// Module ID: 18144
+// Function ID: 18145
 // Name: CollectiblesShopV2
-// Dependencies: [32, 19, 17, 5765, 1193, 1389, 8352, 8394, 8388, 1073, 1071, 21, 5244, 7694, 14108, 18071, 8737, 8738, 504, 6719, 1271, 10498, 18072, 18074, 18075, 9582, 1381, 9552, 10132, 8735, 8797, 5251, 7667, 1506, 18077, 2193, 18079, 1258, 8404, 8807, 18080, 18081, 18083, 18110, 1244, 8751, 10573, 9568, 18113, 18114, 18092, 18115, 18117, 5999, 1631, 2]
+// Dependencies: [32, 19, 17, 5829, 1193, 1389, 8419, 8461, 8455, 1073, 1071, 21, 5307, 7758, 14182, 18145, 8806, 8807, 504, 6783, 1271, 10569, 18146, 18148, 18149, 9653, 1381, 9623, 10203, 8804, 8866, 5314, 7731, 1506, 18151, 2193, 18153, 1258, 8471, 8876, 18154, 18155, 18157, 18184, 1244, 8820, 10644, 9639, 18188, 18189, 18166, 18190, 18192, 6063, 1631, 2]
 
-// Module 18070 (CollectiblesShopV2)
+// Module 18144 (CollectiblesShopV2)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
-import FeedBlockRecord2 from "FeedBlockRecord" /* 8388 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8404 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9552 */;
-import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9568 */;
-import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9582 */;
-import NativePaymentHooksDefault from "NativePaymentHooks" /* 10132 */;
-import takeWhileDefault from "takeWhile" /* 18077 */;
-import ShopCategory from "ShopCategory" /* 18081 */;
-import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18083 */;
+import FeedBlockRecord2 from "FeedBlockRecord" /* 8455 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8471 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8876 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9623 */;
+import ImprovedMobileShopLoadingExperiment from "ImprovedMobileShopLoadingExperiment" /* 9639 */;
+import CollectiblesShopManager2 from "CollectiblesShopManager" /* 9653 */;
+import NativePaymentHooksDefault from "NativePaymentHooks" /* 10203 */;
+import takeWhileDefault from "takeWhile" /* 18151 */;
+import ShopCategory from "ShopCategory" /* 18155 */;
+import CollectiblesShopFeaturedPageDefault from "CollectiblesShopFeaturedPage" /* 18157 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
+import DevSettingsStore from "DevSettingsStore" /* 5829 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import UserStore from "UserStore" /* 1389 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8394 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8461 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let kind, map, navigation;
@@ -93,7 +93,7 @@ class CollectiblesShopV2 {
       }
     }, items1);
     const tmp5Result = nativePaymentsConnected(1381);
-    const tmp11 = tmp5Result.isIOS() && !nativePaymentsConnected(5999).isStable && isStaffResult;
+    const tmp11 = tmp5Result.isIOS() && !nativePaymentsConnected(6063).isStable && isStaffResult;
     if (!nativePaymentsConnected) {
       if (!tmp11) {
         if (!tmp9) {
@@ -108,7 +108,7 @@ class CollectiblesShopV2 {
       SentryUtilsDefault;
       nativePaymentsConnected(1381);
       const text = `collectibles mobile shop failed to connect to native payments isIOS: ${obj6.isIOS()}`;
-      captureMessage(`${`collectibles mobile shop failed to connect to native payments isIOS: ${obj6.isIOS()}`} isStable: ${nativePaymentsConnected(5999).isStable}`);
+      captureMessage(`${`collectibles mobile shop failed to connect to native payments isIOS: ${obj6.isIOS()}`} isStable: ${nativePaymentsConnected(6063).isStable}`);
     }
     if (screen.screen !== constants.ORBS) {
       let tmp23;
@@ -301,7 +301,7 @@ function CollectiblesShopInternal(analyticsSource) {
       if (true !== isFetchingCategories) {
         const obj = PlatformUtils;
         if (false !== obj.isAndroid()) {
-          const getGoogleSkuIds = tmp4(9552).getGoogleSkuIds;
+          const getGoogleSkuIds = tmp4(9623).getGoogleSkuIds;
           const items = [];
           collectibles_CollectiblesUtils;
           HermesBuiltin.arraySpread(items, categories.values(), 0);

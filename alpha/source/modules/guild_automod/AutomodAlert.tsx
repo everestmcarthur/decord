@@ -1,10 +1,10 @@
-// Module ID: 8433
-// Function ID: 8434
+// Module ID: 8502
+// Function ID: 8503
 // Name: AutomodAlert
 // Dependencies: [2]
 // Exports: parseAlertActionsExecution
 
-// Module 8433 (AutomodAlert)
+// Module 8502 (AutomodAlert)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/AutomodAlert.tsx");

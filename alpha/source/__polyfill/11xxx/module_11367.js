@@ -1,9 +1,9 @@
 // Module ID: 11367
 // Function ID: 11368
-// Dependencies: [41, 42, 93, 95, 98, 11299]
+// Dependencies: [41, 42, 93, 95, 98, 11362]
 
 // Module 11367
-import AbstractTimeExpressionParser from "AbstractTimeExpressionParser" /* 11299 */;
+import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11362 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import map from "_possibleConstructorReturn" /* 93 */;
@@ -25,12 +25,13 @@ function _isNativeReflectConstruct() {
   } catch (err) {
   }
 }
-class PTTimeExpressionParser {
+const regExp = new RegExp("([0-9]|0[1-9]|1[012])/([0-9]{4})", "i");
+class ENSlashMonthFormatParser {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, PTTimeExpressionParser);
-    const obj = _getPrototypeOf(PTTimeExpressionParser);
+    _classCallCheck(this, ENSlashMonthFormatParser);
+    const obj = _getPrototypeOf(ENSlashMonthFormatParser);
     const tmp2 = _getPrototypeOf;
     const tmp3 = map;
     if (_isNativeReflectConstruct()) {
@@ -42,21 +43,26 @@ class PTTimeExpressionParser {
     return tmp3(self, constructResult);
   }
 }
-_inherits(PTTimeExpressionParser, AbstractTimeExpressionParser.AbstractTimeExpressionParser);
+_inherits(ENSlashMonthFormatParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
 const entry = {
-  key: "primaryPrefix",
-  value: function primaryPrefix() {
-    return "(?:(?:ao?|\u00E0s?|das|da|de|do)\\s*)?";
+  key: "innerPattern",
+  value: function innerPattern() {
+    return regExp;
   }
 };
 const items = [
   entry,
   {
-    key: "followingPhase",
-    value: function followingPhase() {
-      return "\\s*(?:\\-|\\\u2013|\\~|\\\u301C|a(?:o)?|\\?)\\s*";
+    key: "innerExtract",
+    value: function innerExtract(createParsingComponents, arg1) {
+      const parsed = parseInt(arg1[2]);
+      const parsed1 = parseInt(arg1[1]);
+      const parsingComponents = createParsingComponents.createParsingComponents();
+      const implyResult = parsingComponents.imply("day", 1);
+      const obj = implyResult.assign("month", parsed1);
+      return obj.assign("year", parsed);
     }
   }
 ];
 
-export default _createClass(PTTimeExpressionParser, items);
+export default _createClass(ENSlashMonthFormatParser, items);

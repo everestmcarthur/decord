@@ -1,12 +1,12 @@
-// Module ID: 12910
-// Function ID: 12911
+// Module ID: 12982
+// Function ID: 12983
 // Name: CheckpointDisplayText
-// Dependencies: [19, 21, 12874, 2]
+// Dependencies: [19, 21, 12946, 2]
 // Exports: default
 
-// Module 12910 (CheckpointDisplayText)
+// Module 12982 (CheckpointDisplayText)
 import Fragment from "Fragment" /* 21 */;
-import CheckpointTextDefault from "CheckpointText" /* 12874 */;
+import CheckpointTextDefault from "CheckpointText" /* 12946 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

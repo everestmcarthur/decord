@@ -1,22 +1,22 @@
-// Module ID: 9976
-// Function ID: 9977
+// Module ID: 10047
+// Function ID: 10048
 // Name: CommandPermissionContext
-// Dependencies: [19, 5149, 5097, 5111, 502, 5093, 5156, 5115, 5176, 1389, 1071, 7731, 504, 1083, 2123, 2]
+// Dependencies: [19, 5213, 5158, 5173, 502, 5155, 5220, 5167, 5239, 1389, 1071, 7795, 504, 1083, 2123, 2]
 // Exports: buildPermissionContext, computeCommandContextType, getContextGuildId, usePermissionContext
 
-// Module 9976 (CommandPermissionContext)
+// Module 10047 (CommandPermissionContext)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2123 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7731 */;
+import ChannelRecord from "ChannelRecord" /* 5158 */;
+import GuildRecord from "GuildRecord" /* 5173 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7795 */;
 import react_mod from "react" /* 19 */;
-import ImpersonateStore from "ImpersonateStore" /* 5149 */;
+import ImpersonateStore from "ImpersonateStore" /* 5213 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

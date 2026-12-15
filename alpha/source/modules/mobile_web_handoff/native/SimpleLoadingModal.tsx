@@ -1,11 +1,11 @@
-// Module ID: 9613
-// Function ID: 9614
+// Module ID: 9684
+// Function ID: 9685
 // Name: SimpleLoadingModal
-// Dependencies: [5809, 9614, 2125, 2]
+// Dependencies: [5873, 9685, 2125, 2]
 // Exports: showSimpleLoadingModal
 
-// Module 9613 (SimpleLoadingModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+// Module 9684 (SimpleLoadingModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ export function showSimpleLoadingModal(c3, arg1) {
       }
     }
   };
-  const tmp2 = require("asyncRequire")(9614, dependencyMap.paths);
+  const tmp2 = require("asyncRequire")(9685, dependencyMap.paths);
   const merged = Object.assign(arg1);
   pushLazy(tmp2, obj, c3, { animation: "none" });
 }

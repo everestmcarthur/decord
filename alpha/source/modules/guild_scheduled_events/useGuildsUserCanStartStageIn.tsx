@@ -1,12 +1,12 @@
-// Module ID: 9180
-// Function ID: 9181
+// Module ID: 9251
+// Function ID: 9252
 // Name: useGuildsUserCanStartStageIn
-// Dependencies: [5174, 5176, 5101, 504, 2]
+// Dependencies: [5238, 5239, 5162, 504, 2]
 // Exports: useChannelsUserCanStartStageIn
 
-// Module 9180 (useGuildsUserCanStartStageIn)
-import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+// Module 9251 (useGuildsUserCanStartStageIn)
+import GuildChannelStore2 from "GuildChannelStore" /* 5238 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelStore = GuildChannelStore2;

@@ -1,21 +1,21 @@
-// Module ID: 20977
-// Function ID: 20978
+// Module ID: 21104
+// Function ID: 21105
 // Name: GuildRoleSubscriptionEmojiEditorModal
-// Dependencies: [5, 32, 19, 17, 5199, 21, 5244, 575, 20969, 504, 5958, 1416, 20975, 1113, 5669, 5794, 6856, 20965, 5762, 2]
+// Dependencies: [5, 32, 19, 17, 5262, 21, 5307, 575, 21096, 504, 6022, 1416, 21102, 1113, 5733, 5858, 6920, 21092, 5826, 2]
 // Exports: default
 
-// Module 20977 (GuildRoleSubscriptionEmojiEditorModal)
+// Module 21104 (GuildRoleSubscriptionEmojiEditorModal)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import AlertDefault from "Alert" /* 5794 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
+import AlertDefault from "Alert" /* 5858 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5199 */;
+import SubscriptionRoleStore from "SubscriptionRoleStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, roles, set;

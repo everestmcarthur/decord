@@ -1,15 +1,15 @@
-// Module ID: 5467
-// Function ID: 5468
+// Module ID: 5531
+// Function ID: 5532
 // Name: AudioRouteStore
-// Dependencies: [17, 5449, 5468, 5469, 504, 572, 2]
+// Dependencies: [17, 5512, 5532, 5533, 504, 572, 2]
 
-// Module 5467 (AudioRouteStore)
+// Module 5531 (AudioRouteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import VoiceCallTypes from "VoiceCallTypes" /* 5468 */;
-import react_nativeDefault from "react-native" /* 5469 */;
+import VoiceCallTypes from "VoiceCallTypes" /* 5532 */;
+import react_nativeDefault from "react-native" /* 5533 */;
 import react_native from "react-native" /* 17 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
 import size from "module_2" /* 2 */;
 
 let AudioRoutePicker, _null;

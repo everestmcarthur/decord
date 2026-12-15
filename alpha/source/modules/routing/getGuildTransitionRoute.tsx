@@ -1,36 +1,35 @@
-// Module ID: 5421
-// Function ID: 5422
+// Module ID: 5484
+// Function ID: 5485
 // Name: getGuildTransitionRoute
-// Dependencies: [5422, 5096, 5428, 5093, 5174, 5115, 5147, 5429, 1071, 5100, 7764, 10660, 7751, 5118, 7737, 2]
+// Dependencies: [5485, 5491, 5155, 5238, 5167, 5211, 5492, 1071, 5161, 7828, 10731, 7815, 5175, 7801, 2]
 // Exports: getGuildTransitionRoute
 
-// Module 5421 (getGuildTransitionRoute)
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import ConjureUtils from "ConjureUtils" /* 7737 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7751 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7764 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10660 */;
-import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5422 */;
-import FavoriteStore from "FavoriteStore" /* 5096 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5428 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5429 */;
+// Module 5484 (getGuildTransitionRoute)
+import ChannelConstants from "ChannelConstants" /* 5161 */;
+import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+import ConjureUtils from "ConjureUtils" /* 7801 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7815 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7828 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10731 */;
+import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5485 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5491 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildChannelStore from "GuildChannelStore" /* 5238 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5492 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 let c10;
-let unpackModuleId;
-({ ME: c10, WATERWHEELS: unpackModuleId } = Constants);
+let c9;
+({ ME: c9, WATERWHEELS: c10 } = Constants);
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");
 
 export function getGuildTransitionRoute(id) {
-  if (id === unpackModuleId) {
+  if (id === authStore) {
     return [null, null];
   } else {
     const channelId = SelectedChannelStore.getChannelId(id);
@@ -41,7 +40,7 @@ export function getGuildTransitionRoute(id) {
     }
     if (id == null) {
       let tmp3;
-      if (id === authStore) {
+      if (id === React4) {
         const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
         let first;
         if (privateChannelIds.length > 0) {
@@ -65,19 +64,19 @@ export function getGuildTransitionRoute(id) {
       }
     }
     if (channelId === StaticChannelRoute.GUILD_SPACE) {
-      let tmp27;
+      let tmp25;
       const items2 = [, ];
       const obj6 = canUseGuildSpace;
       if (obj6.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
         items2[0] = channelId;
         items2[1] = null;
-        tmp27 = items2;
+        tmp25 = items2;
       } else {
         items2[0] = id;
         items2[1] = null;
-        tmp27 = items2;
+        tmp25 = items2;
       }
-      return tmp27;
+      return tmp25;
     } else {
       if (channelId === StaticChannelRoute.GAME_SHOP) {
         const obj2 = SlayerStorefrontUtils;
@@ -90,15 +89,22 @@ export function getGuildTransitionRoute(id) {
         if (channelId !== StaticChannelRoute.CONJURE_PROJECT) {
           const channel = ChannelStore.getChannel(channelId);
           if (null != channel) {
-            let items4;
             if (!channel.isGuildVocal()) {
-              FavoritesUtils;
-              items4 = [channelId, null];
+              const obj3 = PseudoGuildRegistry;
+              const pseudoGuild = obj3.getPseudoGuild(id);
+              if (null != pseudoGuild) {
+                let items4;
+                if (!pseudoGuild.containsChannel(channel)) {
+                  items4 = [id, null];
+                }
+                return items4;
+              }
+              const items5 = [channelId, null];
+              items4 = items5;
             }
-            return items4;
           }
-          const items5 = [id, null];
-          items4 = items5;
+          const items6 = [id, null];
+          return items6;
         }
       }
       const guild = GuildStore.getGuild(id);
@@ -108,21 +114,21 @@ export function getGuildTransitionRoute(id) {
         canAccessConjureResult = obj5.canAccessConjure(guild, "getChannelIdForGuildTransition");
       }
       if (canAccessConjureResult) {
-        let items7;
+        let items8;
         let returnProjectId = null;
         if (channelId === StaticChannelRoute.CONJURE_PROJECT) {
           returnProjectId = ConjureServerProjectRouteStore.getReturnProjectId(id);
         }
         if (null != returnProjectId) {
-          const items6 = [StaticChannelRoute.CONJURE_PROJECT, returnProjectId];
-          items7 = items6;
+          const items7 = [StaticChannelRoute.CONJURE_PROJECT, returnProjectId];
+          items8 = items7;
         } else {
-          items7 = [CONJURE_PROJECT, null];
+          items8 = [CONJURE_PROJECT, null];
         }
-        return items7;
-      } else {
-        const items8 = [id, null];
         return items8;
+      } else {
+        const items9 = [id, null];
+        return items9;
       }
     }
   }

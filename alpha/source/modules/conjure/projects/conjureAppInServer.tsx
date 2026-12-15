@@ -1,27 +1,27 @@
-// Module ID: 7851
-// Function ID: 7852
+// Module ID: 7916
+// Function ID: 7917
 // Name: conjureAppInServer
-// Dependencies: [5, 2171, 7852, 5174, 5150, 5115, 5176, 1071, 7862, 1083, 7817, 7737, 5424, 2]
+// Dependencies: [5, 2171, 7917, 5238, 5214, 5167, 5239, 1071, 7927, 1083, 7881, 7801, 5487, 2]
 // Exports: canRemoveConjureBot, conjureAllowableBotPermissions, conjureChangeableBotPermissions, fetchConjureAppInGuild, findConjureAppChannels, readConjureAppServerPresence, readConjureBotInGuild
 
-// Module 7851 (conjureAppInServer)
+// Module 7916 (conjureAppInServer)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildChannelStore2 from "GuildChannelStore" /* 5174 */;
-import ConjureUtils from "ConjureUtils" /* 7737 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
+import GuildChannelStore2 from "GuildChannelStore" /* 5238 */;
+import ConjureUtils from "ConjureUtils" /* 7801 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7881 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import UserProfileStore from "UserProfileStore" /* 7917 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 const GuildChannelStore = GuildChannelStore2;
 let c3, c5;
 
-const f94403 = (channel) => channel.channel;
+const f94781 = (channel) => channel.channel;
 function conjureProductionBotUserId(project) {
   const application = ApplicationStore.getApplication(project.application_id);
   let id;
@@ -168,7 +168,7 @@ let obj = function _fetchConjureAppInGuild() {
   return obj(...arguments);
 };
 function canEditConjureProjectRole(project, guild) {
-  const f141812 = (tags) => {
+  const f142381 = (tags) => {
     tags = tags.tags;
     let bot_id;
     if (tags != null) {
@@ -194,7 +194,7 @@ function canEditConjureProjectRole(project, guild) {
       }
       let found;
       if (null != id) {
-        found = sortedRoles.find(f141812);
+        found = sortedRoles.find(f142381);
       }
       if (found == null) {
         const preview_application_id = project.preview_application_id;
@@ -216,7 +216,7 @@ function canEditConjureProjectRole(project, guild) {
         id1 = tmp8;
         let found1;
         if (null != tmp8) {
-          found1 = sortedRoles.find(f141812);
+          found1 = sortedRoles.find(f142381);
         }
         found = found1;
       }
@@ -301,7 +301,7 @@ export function conjureAllowableBotPermissions(project, guild, integrationStatus
 export function findConjureAppChannels(id, application_id) {
   let closure_0 = application_id;
   const arr = GuildChannelStore.getChannels(id)[closure_7];
-  const mapped = arr.map(f94403);
+  const mapped = arr.map(f94781);
   return mapped.filter((item) => {
     obj = ConjureUtils;
     return obj.conjureChannelAppId(item) === application_id;
@@ -339,7 +339,7 @@ export function readConjureAppServerPresence(install_scope) {
         if (true !== tmp6) {
           const application_id = install_scope.application_id;
           const arr2 = GuildChannelStore.getChannels(install_scope.guild_id)[closure_7];
-          const mapped = arr2.map(f94403);
+          const mapped = arr2.map(f94781);
           str2 = "in_server";
           if (mapped.filter((item) => {
             obj = ConjureUtils;
@@ -355,7 +355,7 @@ export function readConjureAppServerPresence(install_scope) {
             }
             let tmp7 = null;
             if (num > 0) {
-              const obj2 = application_id(5424);
+              const obj2 = application_id(5487);
               if (obj2.projectUsesAppChannels(install_scope)) {
                 tmp7 = "not_in_server";
               } else {

@@ -1,11 +1,11 @@
-// Module ID: 8917
-// Function ID: 8918
+// Module ID: 8986
+// Function ID: 8987
 // Name: MediaViewerAnalyticsManager
-// Dependencies: [5093, 1071, 560, 1258, 2]
+// Dependencies: [5155, 1071, 560, 1258, 2]
 
-// Module 8917 (MediaViewerAnalyticsManager)
+// Module 8986 (MediaViewerAnalyticsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import Constants from "Constants" /* 1071 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -22,7 +22,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "code",
-  source: "IFRAME_UNMOUNT",
+  source: null,
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

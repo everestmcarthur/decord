@@ -1,13 +1,13 @@
-// Module ID: 16946
-// Function ID: 16947
+// Module ID: 17022
+// Function ID: 17023
 // Name: useShowParentAgeLockout
-// Dependencies: [16944, 12613, 8409, 2]
+// Dependencies: [17020, 12685, 8476, 2]
 // Exports: default
 
-// Module 16946 (useShowParentAgeLockout)
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8409 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12613 */;
-import ParentAgeAssuranceExperimentDefault from "ParentAgeAssuranceExperiment" /* 16944 */;
+// Module 17022 (useShowParentAgeLockout)
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8476 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12685 */;
+import ParentAgeAssuranceExperimentDefault from "ParentAgeAssuranceExperiment" /* 17020 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useShowParentAgeLockout.tsx");

@@ -1,28 +1,28 @@
-// Module ID: 11508
-// Function ID: 11509
+// Module ID: 11578
+// Function ID: 11579
 // Name: MediaKeyboardItem
-// Dependencies: [19, 17, 8289, 11509, 21, 1659, 5244, 575, 5241, 1188, 11237, 5762, 504, 6579, 11510, 1113, 6613, 6581, 11511, 11512, 5788, 1500, 11513, 6812, 10064, 2]
+// Dependencies: [19, 17, 8355, 11579, 21, 1659, 5307, 575, 5304, 1188, 11307, 5826, 504, 6643, 11580, 1113, 6677, 6645, 11581, 11582, 5852, 1500, 11583, 6876, 10135, 2]
 // Exports: isAttachFilesNode, isMediaCameraNode, isSpecialMediaGridNode, isViewAllPhotosNode
 
-// Module 11508 (MediaKeyboardItem)
+// Module 11578 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ImageIcon from "ImageIcon" /* 6812 */;
-import AttachmentIcon from "AttachmentIcon" /* 10064 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11237 */;
-import CameraIcon from "CameraIcon" /* 11513 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import ImageIcon from "ImageIcon" /* 6876 */;
+import AttachmentIcon from "AttachmentIcon" /* 10135 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11307 */;
+import CameraIcon from "CameraIcon" /* 11583 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
-import DeviceConstants from "DeviceConstants" /* 11509 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8355 */;
+import DeviceConstants from "DeviceConstants" /* 11579 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import createStyles_mod from "createStyles" /* 5307 */;
+import ColorUtils_mod from "ColorUtils" /* 5304 */;
 import size_mod from "module_2" /* 2 */;
 
 const module_1659 = _mod1659;

@@ -1,30 +1,30 @@
-// Module ID: 12565
-// Function ID: 12566
+// Module ID: 12637
+// Function ID: 12638
 // Name: AutomodUserProfileQuarantineAlert
-// Dependencies: [32, 109, 19, 17, 502, 5156, 5115, 12558, 1071, 5162, 21, 5244, 575, 5794, 1113, 1188, 12566, 5762, 12567, 8274, 563, 5182, 5771, 1258, 2]
+// Dependencies: [32, 109, 19, 17, 502, 5220, 5167, 12630, 1071, 5226, 21, 5307, 575, 5858, 1113, 1188, 12638, 5826, 12639, 8340, 563, 5245, 5835, 1258, 2]
 // Exports: default
 
-// Module 12565 (AutomodUserProfileQuarantineAlert)
+// Module 12637 (AutomodUserProfileQuarantineAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5182 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AlertDefault from "Alert" /* 5794 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import Constants2 from "Constants" /* 12558 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5226 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5245 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import AlertDefault from "Alert" /* 5858 */;
+import openUserSettings from "openUserSettings" /* 8340 */;
+import Constants2 from "Constants" /* 12630 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_14;
@@ -33,7 +33,7 @@ let closure_17;
 let map1;
 let size;
 let tmp4;
-const AssetRegistryDefault = tmp4(12566);
+const AssetRegistryDefault = tmp4(12638);
 function ChatBlockedAlert(arg0) {
   let buttonCta;
   let description;
@@ -85,7 +85,7 @@ function PerServerProfileAlert(arg0) {
     const intl = intl6.intl;
     stringResult = intl.string(intl6.t.TBeZmG);
   }
-  const tmp2Result = tmp2(12567);
+  const tmp2Result = tmp2(12639);
   [closure_129_0, tmp8] = tmp2Result.useOpenFixQuarantinedProfileModal({ guildId });
   _slicedToArray(tmp2Result.useOpenFixQuarantinedProfileModal({ guildId }), 2);
   if (!tmp8) {
@@ -178,7 +178,7 @@ export default function AutomodUserProfileQuarantineAlert(guildId) {
       return obj2.getAutomodReason(automodQuarantinedGuildMemberFlags);
     }
   }, items4);
-  stateFromStores(5771)(() => {
+  stateFromStores(5835)(() => {
     const obj = AnalyticsUtilsDefault;
     const obj2 = { type: QUARANTINE_USER_ALERT_KEY, guild_id: guildId, other_user_id: stateFromStores };
     obj.track(map1.OPEN_MODAL, obj2);

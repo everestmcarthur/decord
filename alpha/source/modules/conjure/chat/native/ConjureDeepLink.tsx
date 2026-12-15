@@ -1,18 +1,18 @@
-// Module ID: 19157
-// Function ID: 19158
+// Module ID: 19225
+// Function ID: 19226
 // Name: ConjureDeepLink
-// Dependencies: [19, 21, 19158, 19159, 5762, 2]
+// Dependencies: [19, 21, 19226, 19227, 5826, 2]
 // Exports: default
 
-// Module 19157 (ConjureDeepLink)
+// Module 19225 (ConjureDeepLink)
 import Fragment from "Fragment" /* 21 */;
-import conjureFileMentions from "conjureFileMentions" /* 19158 */;
-import useConjureDeepLinkActionDefault from "useConjureDeepLinkAction" /* 19159 */;
+import conjureFileMentions from "conjureFileMentions" /* 19226 */;
+import useConjureDeepLinkActionDefault from "useConjureDeepLinkAction" /* 19227 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const Text_Text = tmp(5762);
+const Text_Text = tmp(5826);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureDeepLink.tsx");
 

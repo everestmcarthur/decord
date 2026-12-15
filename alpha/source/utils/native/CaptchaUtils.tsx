@@ -1,20 +1,20 @@
-// Module ID: 20313
-// Function ID: 20314
+// Module ID: 20418
+// Function ID: 20419
 // Name: CaptchaUtils
-// Dependencies: [19, 17, 2196, 1193, 1071, 21, 1258, 5998, 6003, 504, 1271, 1340, 20314, 5996, 20315, 5809, 20316, 2125, 2]
+// Dependencies: [19, 17, 2196, 1193, 1071, 21, 1258, 6062, 6067, 504, 1271, 1340, 20419, 6060, 20420, 5873, 20421, 2125, 2]
 // Exports: InlineHcaptcha
 
-// Module 20313 (CaptchaUtils)
+// Module 20418 (CaptchaUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import V8APIError from "V8APIError" /* 1340 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import SharedCaptchaUtils from "SharedCaptchaUtils" /* 5996 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import _modDef20314 from "module_20314" /* 20314 */;
-import react_nativeDefault from "react-native" /* 20315 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6060 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6062 */;
+import MetricEvents from "MetricEvents" /* 6067 */;
+import _modDef20419 from "module_20419" /* 20419 */;
+import react_nativeDefault from "react-native" /* 20420 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
@@ -212,7 +212,7 @@ export function InlineHcaptcha(siteKey) {
     items = ["event_name:" + "initial-load", "captcha_service:" + HCAPTCHA];
     increment(obj3);
   }, items1);
-  _modDef20314;
+  _modDef20419;
   const merged1 = Object.assign(merged);
   return <tmp5 siteKey={siteKey} onMessage={function onMessage(nativeEvent) {
     let items;

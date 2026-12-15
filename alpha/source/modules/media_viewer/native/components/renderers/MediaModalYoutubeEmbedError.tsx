@@ -1,15 +1,15 @@
-// Module ID: 14800
-// Function ID: 14801
+// Module ID: 14876
+// Function ID: 14877
 // Name: MediaModalYoutubeEmbedError
-// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 5776, 5950, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 5826, 1113, 5840, 6014, 2]
 
-// Module 14800 (MediaModalYoutubeEmbedError)
+// Module 14876 (MediaModalYoutubeEmbedError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5950 */;
+import LinkingDefault from "Linking" /* 6014 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -32,7 +32,7 @@ const memoResult = react.memo(function MediaModalYoutubeEmbedError(videoId) {
   const tmp = closure_6();
   let obj = { style: tmp.container, children: items };
   const obj2 = { style: tmp.text, variant: "body-md/semibold", color: "text-overlay-light", children: intl.string(videoId(1113).t.u7vKPs) };
-  const Text = videoId(5762).Text;
+  const Text = videoId(5826).Text;
   intl = videoId(1113).intl;
   items = [closure_4(Text, obj2), ];
   const obj3 = {
@@ -46,7 +46,7 @@ const memoResult = react.memo(function MediaModalYoutubeEmbedError(videoId) {
       obj.openURL("https://youtube.com/watch?v=" + videoId);
     }
   };
-  const Button = videoId(5776).Button;
+  const Button = videoId(5840).Button;
   intl2 = videoId(1113).intl;
   items[1] = closure_4(Button, obj3);
   return closure_5(View, obj);

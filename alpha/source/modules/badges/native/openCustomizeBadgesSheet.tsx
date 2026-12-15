@@ -1,12 +1,12 @@
-// Module ID: 16643
-// Function ID: 16644
+// Module ID: 16719
+// Function ID: 16720
 // Name: openCustomizeBadgesSheet
-// Dependencies: [5671, 16644, 2125, 2]
+// Dependencies: [5735, 16720, 2125, 2]
 // Exports: openCustomizeBadgesSheet
 
-// Module 16643 (openCustomizeBadgesSheet)
+// Module 16719 (openCustomizeBadgesSheet)
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/badges/native/openCustomizeBadgesSheet.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/badges/native/openCustomizeBa
 export function openCustomizeBadgesSheet(analyticsLocations) {
   analyticsLocations = analyticsLocations.analyticsLocations;
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(16644, dependencyMap.paths), "Customize Badges", { analyticsLocations });
+  obj.openLazy(asyncRequire(16720, dependencyMap.paths), "Customize Badges", { analyticsLocations });
 }

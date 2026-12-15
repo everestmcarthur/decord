@@ -1,27 +1,27 @@
-// Module ID: 19120
-// Function ID: 19121
+// Module ID: 19332
+// Function ID: 19333
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9590, 6826, 6831, 5424, 12143, 18812, 19121, 10895, 13917, 5244, 575, 5953, 6830, 19123, 12502, 1113, 4381, 19124, 19126, 6970, 7455, 5958, 5762, 19130, 19105, 19131, 6873, 2]
+// Dependencies: [19, 17, 21, 9661, 6890, 6895, 5487, 12213, 18897, 19333, 10966, 13989, 5307, 575, 6017, 6894, 19335, 12574, 1113, 4443, 19203, 19205, 7034, 7519, 6022, 5826, 19336, 19321, 19337, 6937, 2]
 // Exports: default
 
-// Module 19120 (ConjurePublishReviewDetails)
+// Module 19332 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6826 */;
-import AppsLockIcon2 from "AppsLockIcon" /* 6830 */;
-import AppsIcon from "AppsIcon" /* 6831 */;
-import ScreenIcon from "ScreenIcon" /* 9590 */;
-import ShieldIcon from "ShieldIcon" /* 10895 */;
-import RobotIcon from "RobotIcon" /* 12143 */;
-import WindowTopIcon from "WindowTopIcon" /* 13917 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 18812 */;
-import BadgeIcon from "BadgeIcon" /* 19121 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19123 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6890 */;
+import AppsLockIcon2 from "AppsLockIcon" /* 6894 */;
+import AppsIcon from "AppsIcon" /* 6895 */;
+import ScreenIcon from "ScreenIcon" /* 9661 */;
+import ShieldIcon from "ShieldIcon" /* 10966 */;
+import RobotIcon from "RobotIcon" /* 12213 */;
+import WindowTopIcon from "WindowTopIcon" /* 13989 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 18897 */;
+import BadgeIcon from "BadgeIcon" /* 19333 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19335 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -32,7 +32,7 @@ let obj5;
 let obj6;
 let size;
 let tmp7;
-const Badge_Badge = tmp7(6873);
+const Badge_Badge = tmp7(6937);
 function RowSection(rows) {
   let items;
   rows = rows.rows;

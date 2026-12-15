@@ -1,18 +1,18 @@
-// Module ID: 10972
-// Function ID: 10973
+// Module ID: 11043
+// Function ID: 11044
 // Name: MessagePreviewMarkup
-// Dependencies: [5796, 6728, 6729, 10973, 2074, 6724, 9112, 1457, 2]
+// Dependencies: [5860, 6792, 6793, 11044, 2074, 6788, 9183, 1457, 2]
 // Exports: getMessagePreviewASTParser, renderASTToReact, renderMeasuredMessagePreviewMarkup, renderMessagePreviewMarkup
 
-// Module 10972 (MessagePreviewMarkup)
+// Module 11043 (MessagePreviewMarkup)
 import LRUCacheDefault from "LRUCache" /* 1457 */;
 import _modDef2074 from "module_2074" /* 2074 */;
-import MarkupTypes from "MarkupTypes" /* 5796 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6724 */;
-import combineMarkupRulesDefault from "combineMarkupRules" /* 6728 */;
-import MarkupRulesDefault from "MarkupRules" /* 6729 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9112 */;
-import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 10973 */;
+import MarkupTypes from "MarkupTypes" /* 5860 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6788 */;
+import combineMarkupRulesDefault from "combineMarkupRules" /* 6792 */;
+import MarkupRulesDefault from "MarkupRules" /* 6793 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9183 */;
+import MarkupMessagePreviewReactRulesDefault from "MarkupMessagePreviewReactRules" /* 11044 */;
 import size from "module_2" /* 2 */;
 
 function parseMessagePreviewMarkup(fontScale) {

@@ -1,9 +1,9 @@
-// Module ID: 8744
-// Function ID: 8745
+// Module ID: 8813
+// Function ID: 8814
 // Name: CollectiblesPromotionIcon
 // Dependencies: [2]
 
-// Module 8744 (CollectiblesPromotionIcon)
+// Module 8813 (CollectiblesPromotionIcon)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionIcon.tsx");

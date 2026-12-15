@@ -1,13 +1,13 @@
-// Module ID: 13589
-// Function ID: 13590
+// Module ID: 13661
+// Function ID: 13662
 // Name: useGuildPowerupTier3OverrideConfig
-// Dependencies: [5115, 1071, 504, 1113, 2913, 2]
+// Dependencies: [5167, 1071, 504, 1113, 2913, 2]
 // Exports: default
 
-// Module 13589 (useGuildPowerupTier3OverrideConfig)
+// Module 13661 (useGuildPowerupTier3OverrideConfig)
 import Constants from "Constants" /* 1071 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

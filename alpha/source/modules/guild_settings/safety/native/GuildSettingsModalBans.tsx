@@ -1,25 +1,25 @@
-// Module ID: 20821
-// Function ID: 20822
+// Module ID: 20945
+// Function ID: 20946
 // Name: GuildSettingsModalBans
-// Dependencies: [32, 19, 17, 5115, 5176, 1389, 9252, 1071, 21, 5244, 575, 504, 5068, 5753, 5800, 6632, 6635, 9251, 6857, 1188, 6870, 1113, 7701, 5952, 7706, 7409, 20822, 7421, 11569, 7426, 7410, 2]
+// Dependencies: [32, 19, 17, 5167, 5239, 1389, 9323, 1071, 21, 5307, 575, 504, 5130, 5817, 5864, 6696, 6699, 9322, 6921, 1188, 6934, 1113, 7765, 6016, 7770, 7473, 20946, 7485, 11639, 7490, 7474, 2]
 // Exports: default
 
-// Module 20821 (GuildSettingsModalBans)
+// Module 20945 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1113 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7706 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6696 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7770 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9323 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let bans, bansVersion, props;
@@ -285,7 +285,7 @@ export default function ConnectedGuildSettingsModalBans(guildId) {
     let str = "";
     if ("" === searchQuery) {
       if (0 === users.length) {
-        let obj4 = { Illustration: tmp(tmp2[26]).BansEmpty, title: intl2.string(tmp(tmp2[21]).t.ZEiY1D), body: intl3.string(tmp(tmp2[21]).t.zfCsAw) };
+        let obj4 = { Illustration: tmp(tmp2[26]).BansEmptyIllustration, title: intl2.string(tmp(tmp2[21]).t.ZEiY1D), body: intl3.string(tmp(tmp2[21]).t.zfCsAw) };
         const EmptyState2 = tmp(tmp2[19]).EmptyState;
         intl2 = tmp(tmp2[21]).intl;
         intl3 = tmp(tmp2[21]).intl;

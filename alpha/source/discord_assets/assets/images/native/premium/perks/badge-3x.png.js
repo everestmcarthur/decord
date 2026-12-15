@@ -1,8 +1,8 @@
-// Module ID: 10371
-// Function ID: 10372
+// Module ID: 10442
+// Function ID: 10443
 // Dependencies: [2]
 
-// Module 10371
+// Module 10442
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/badge-3x.png.js");

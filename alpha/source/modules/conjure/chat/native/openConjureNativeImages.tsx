@@ -1,10 +1,10 @@
-// Module ID: 19168
-// Function ID: 19169
+// Module ID: 19236
+// Function ID: 19237
 // Name: openConjureNativeImages
-// Dependencies: [5, 17, 19165, 8915, 2]
+// Dependencies: [5, 17, 19233, 8984, 2]
 // Exports: openConjureNativeImages
 
-// Module 19168 (openConjureNativeImages)
+// Module 19236 (openConjureNativeImages)
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;

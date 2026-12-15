@@ -1,19 +1,19 @@
-// Module ID: 18726
-// Function ID: 18727
+// Module ID: 18811
+// Function ID: 18812
 // Name: GuildsBarPendingGuild
-// Dependencies: [19, 5277, 5111, 5276, 6097, 21, 5244, 575, 18677, 5753, 504, 6708, 18708, 18680, 5279, 6641, 18627, 18715, 18669, 1659, 18697, 5958, 2]
+// Dependencies: [19, 5340, 5173, 5339, 6161, 21, 5307, 575, 18762, 5817, 504, 6772, 18793, 18765, 5342, 6705, 18712, 18800, 18754, 1659, 18782, 6022, 2]
 
-// Module 18726 (GuildsBarPendingGuild)
+// Module 18811 (GuildsBarPendingGuild)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18669 */;
+import GuildIcon from "GuildIcon" /* 6772 */;
+import getGuildsBarGuildMenuItemsDefault from "getGuildsBarGuildMenuItems" /* 18754 */;
 import react from "react" /* 19 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import createStyles from "createStyles" /* 5244 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5340 */;
+import GuildRecord from "GuildRecord" /* 5173 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import SortedGuildStore from "SortedGuildStore" /* 6161 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,15 +1,15 @@
-// Module ID: 19665
-// Function ID: 19666
+// Module ID: 19770
+// Function ID: 19771
 // Name: SuggestedSearchList
-// Dependencies: [19, 17, 21, 5244, 575, 19608, 5762, 1113, 4605, 19666, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 19713, 5826, 1113, 4667, 19771, 2]
 
-// Module 19665 (SuggestedSearchList)
+// Module 19770 (SuggestedSearchList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 19666 */;
+import SuggestedSearchRowDefault from "SuggestedSearchRow" /* 19771 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

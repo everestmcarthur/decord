@@ -1,17 +1,17 @@
-// Module ID: 9972
-// Function ID: 9973
+// Module ID: 10043
+// Function ID: 10044
 // Name: ApplicationFrecencyStore
-// Dependencies: [5092, 1233, 1366, 1081, 2123, 5463, 12, 504, 572, 2]
+// Dependencies: [5154, 1233, 1366, 1081, 2123, 5527, 12, 504, 572, 2]
 
-// Module 9972 (ApplicationFrecencyStore)
+// Module 10043 (ApplicationFrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ApplicationConstants from "ApplicationConstants" /* 1366 */;
 import Server from "Server" /* 2123 */;
-import FrecencyDefault from "Frecency" /* 5463 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import FrecencyDefault from "Frecency" /* 5527 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
 import size from "module_2" /* 2 */;
 

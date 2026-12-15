@@ -1,22 +1,22 @@
-// Module ID: 18736
-// Function ID: 18737
+// Module ID: 18821
+// Function ID: 18822
 // Name: GuildsBarUnreadBars
-// Dependencies: [32, 19, 17, 9092, 5276, 6097, 18665, 17244, 21, 5244, 7443, 1634, 17235, 17247, 551, 558, 504, 1659, 1712, 18737, 2]
+// Dependencies: [32, 19, 17, 9163, 5339, 6161, 18750, 17318, 21, 5307, 7507, 1634, 17309, 17321, 551, 558, 504, 1659, 1712, 18822, 2]
 
-// Module 18736 (GuildsBarUnreadBars)
+// Module 18821 (GuildsBarUnreadBars)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import FastList from "FastList" /* 7443 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6161 */;
+import FastList from "FastList" /* 7507 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18665 */;
-import YouBarConstants from "YouBarConstants" /* 17244 */;
-import createStyles from "createStyles" /* 5244 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9163 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 18750 */;
+import YouBarConstants from "YouBarConstants" /* 17318 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const SortedGuildStore = SortedGuildStore2;
@@ -143,7 +143,7 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, arg
               ({ section, item: item2 } = tmp4);
             }
             let type = tmp4.type;
-            if (tmp41(7443).FastListItemTypes.SECTION === type) {
+            if (tmp41(7507).FastListItemTypes.SECTION === type) {
               let node = guildsTree.getNode(tmp4.recyclerKey);
               let element = node;
               if (null != node) {
@@ -167,7 +167,7 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, arg
               }
               continue;
             } else {
-              if (tmp41(7443).FastListItemTypes.ITEM === type) {
+              if (tmp41(7507).FastListItemTypes.ITEM === type) {
                 let node1 = guildsTree.getNode(tmp4.recyclerKey);
                 let tmp12 = node1;
                 if (null != node1) {
@@ -227,7 +227,7 @@ function findFirstOrLastMentionedItem(scrollPosValue, arg1, selectedGuildId, arg
               }
               return tmp37;
             }
-            let obj6 = { beforeItem: obj7, afterItem: "isArray" };
+            let obj6 = { beforeItem: obj7, afterItem: "t" };
             obj7 = { section: sum, row: tmp32.item, mention: true };
             return obj6;
           }
@@ -246,7 +246,7 @@ const jsx = Fragment.jsx;
 let obj = { wrapper: { position: "absolute", top: 0, left: 0, bottom: 0, width: GUILD_LIST_WIDTH } };
 let closure_15 = createStyles.createStyles(obj);
 let closure_17 = { beforeItem: "t", afterItem: "formatToPlainString" };
-let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "isArray" };
+let closure_18 = { beforeItem: { section: 0, row: 0, mention: true }, afterItem: "t" };
 let closure_20 = { code: "(function GuildsBarUnreadBarsTsx1(){let[scrollPosValue]=this.__closure;return scrollPosValue.get();})" };
 let closure_21 = { code: "(function GuildsBarUnreadBarsTsx2(position,lastPosition){let[scheduleOnRN,debouncedUpdate]=this.__closure;if(position!==lastPosition){scheduleOnRN(debouncedUpdate);}})" };
 const memoResult = react.memo(function GuildsBarUnreadBars(fastList) {
@@ -354,11 +354,11 @@ const memoResult = react.memo(function GuildsBarUnreadBars(fastList) {
   const tmp16 = closure_15();
   _require = tmp16;
   const top2 = tmp(1634)().top;
-  const tmp8Result = fastList(17235);
+  const tmp8Result = fastList(17309);
   const mobileQuestDockHeight = tmp8Result.useMobileQuestDockHeight();
   let num = 8;
-  const useYouBarTotalHeight = fastList(17247).useYouBarTotalHeight;
-  fastList(17247);
+  const useYouBarTotalHeight = fastList(17321).useYouBarTotalHeight;
+  fastList(17321);
   if (mobileQuestDockHeight > 0) {
     num = 0;
   }

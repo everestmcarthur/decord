@@ -1,19 +1,19 @@
-// Module ID: 14685
-// Function ID: 14686
+// Module ID: 14761
+// Function ID: 14762
 // Name: GuildEventCard
-// Dependencies: [19, 17, 5449, 5872, 5099, 21, 5244, 575, 9264, 6092, 504, 9159, 6859, 8039, 9290, 2]
+// Dependencies: [19, 17, 5512, 5936, 5160, 21, 5307, 575, 9335, 6156, 504, 9230, 6923, 8105, 9361, 2]
 
-// Module 14685 (GuildEventCard)
+// Module 14761 (GuildEventCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
-import ButtonGroup2 from "ButtonGroup" /* 6092 */;
-import GuildEventCardComponents from "GuildEventCardComponents" /* 9264 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5160 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5936 */;
+import ButtonGroup2 from "ButtonGroup" /* 6156 */;
+import GuildEventCardComponents from "GuildEventCardComponents" /* 9335 */;
 import react from "react" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ function GuildEventCardControls(onCloseAction) {
   const tmp5 = metroImportAll;
   if (tmp6Result) {
     const obj3 = { event };
-    tmp6Result = tmp6(tmp2(9264).GuildEventCardRSVPAction, obj3);
+    tmp6Result = tmp6(tmp2(9335).GuildEventCardRSVPAction, obj3);
   }
   items[1] = tmp6Result;
   items[2] = metroImportDefault(GuildEventCardComponents.GuildEventShareAction, { event });

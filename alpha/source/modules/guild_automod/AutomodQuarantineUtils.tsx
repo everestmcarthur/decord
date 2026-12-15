@@ -1,23 +1,23 @@
-// Module ID: 12567
-// Function ID: 12568
+// Module ID: 12639
+// Function ID: 12640
 // Name: AutomodQuarantineUtils
-// Dependencies: [19, 10447, 502, 5156, 5115, 5176, 5276, 1071, 5162, 1081, 563, 5182, 1113, 10448, 8274, 2]
+// Dependencies: [19, 10518, 502, 5220, 5167, 5239, 5339, 1071, 5226, 1081, 563, 5245, 1113, 10519, 8340, 2]
 // Exports: useCurrentUserHasAutomodQuarantinedProfile, useGuildAutomodProfileQuarantineErrors, useOpenFixQuarantinedProfileModal
 
-// Module 12567 (AutomodQuarantineUtils)
+// Module 12639 (AutomodQuarantineUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1113 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5182 */;
-import openUserSettings2 from "openUserSettings" /* 8274 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10448 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5226 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5245 */;
+import openUserSettings2 from "openUserSettings" /* 8340 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10519 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10447 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10518 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

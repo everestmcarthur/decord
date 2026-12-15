@@ -1,16 +1,16 @@
-// Module ID: 11052
-// Function ID: 11053
+// Module ID: 11123
+// Function ID: 11124
 // Name: BugReportManager
-// Dependencies: [5, 17, 1363, 1071, 6582, 1381, 10942, 10944, 1271, 7620, 6596, 11053, 2]
+// Dependencies: [5, 17, 1363, 1071, 6646, 1381, 11013, 11015, 1271, 7684, 6660, 11124, 2]
 
-// Module 11052 (BugReportManager)
+// Module 11123 (BugReportManager)
 import Constants from "Constants" /* 1071 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import react_nativeDefault from "react-native" /* 6596 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6646 */;
+import react_nativeDefault from "react-native" /* 6660 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_3, duration;

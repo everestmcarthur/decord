@@ -1,8 +1,8 @@
-// Module ID: 15361
-// Function ID: 15362
+// Module ID: 15437
+// Function ID: 15438
 // Dependencies: [2]
 
-// Module 15361
+// Module 15437
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/consoles/mobile_background.jpg.js");

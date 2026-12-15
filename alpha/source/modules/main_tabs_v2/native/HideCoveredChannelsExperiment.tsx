@@ -1,9 +1,9 @@
-// Module ID: 19018
-// Function ID: 19019
+// Module ID: 19104
+// Function ID: 19105
 // Name: HideCoveredChannelsExperiment
 // Dependencies: [1453, 2]
 
-// Module 19018 (HideCoveredChannelsExperiment)
+// Module 19104 (HideCoveredChannelsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 18257
-// Function ID: 18258
+// Module ID: 18342
+// Function ID: 18343
 // Name: useUsernameRegistrationStep
-// Dependencies: [32, 19, 16771, 18233, 18234, 18230, 1506, 7338, 16769, 16768, 18232, 1507, 1113, 2]
+// Dependencies: [32, 19, 16847, 18318, 18319, 18315, 1506, 7402, 16845, 16844, 18317, 1507, 1113, 2]
 // Exports: useUsernameRegistrationStep
 
-// Module 18257 (useUsernameRegistrationStep)
+// Module 18342 (useUsernameRegistrationStep)
 import intl2 from "intl" /* 1113 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16768 */;
-import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18232 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18233 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 16844 */;
+import RegistrationStepsUtils from "RegistrationStepsUtils" /* 18317 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18318 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16771 */;
-import RegistrationConstants from "RegistrationConstants" /* 18234 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 16847 */;
+import RegistrationConstants from "RegistrationConstants" /* 18319 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

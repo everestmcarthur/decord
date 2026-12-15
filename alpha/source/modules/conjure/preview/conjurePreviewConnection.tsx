@@ -1,23 +1,23 @@
-// Module ID: 7891
-// Function ID: 7892
+// Module ID: 7957
+// Function ID: 7958
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1389, 5423, 7892, 7894, 15198, 15190, 572, 10849, 7826, 7879, 7814, 7846, 7823, 15195, 15199, 15200, 2]
+// Dependencies: [5, 1389, 5486, 7958, 7960, 15274, 15266, 572, 10920, 7890, 7945, 7878, 7911, 7887, 15271, 15275, 15276, 2]
 // Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
-// Module 7891 (conjurePreviewConnection)
+// Module 7957 (conjurePreviewConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7846 */;
-import conjureChatConnection from "conjureChatConnection" /* 7879 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7892 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7894 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10849 */;
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15190 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15198 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7887 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7911 */;
+import conjureChatConnection from "conjureChatConnection" /* 7945 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7958 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7960 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 10920 */;
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15266 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15274 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -789,7 +789,7 @@ let obj2 = {
       });
       const tmp4 = require;
       if (true === has_activity.has_activity) {
-        const tmp4Result = tmp4(7826);
+        const tmp4Result = tmp4(7890);
         const result1 = tmp4Result.prefetchConjurePreviewFrame(projectId, { known: true });
       }
     }
@@ -798,25 +798,15 @@ let obj2 = {
     projectId = projectId.projectId;
     obj = conjureChatConnection;
     obj.appendTurnStep(projectId, integration_installed);
-    let tmp4;
-    if (null != integration_installed.integration_installed) {
-      if (null != integration_installed.bot_permissions_changed) {
-        const obj4 = { integrationInstalled: null, botPermissionsChanged: null };
-        ({ integration_installed: obj2.integrationInstalled, bot_permissions_changed: obj2.botPermissionsChanged } = integration_installed);
-        tmp4 = obj4;
-      }
-    }
-    const tmp5 = null != tmp4 && null != integration_installed.project && null != integration_installed.has_activity;
-    if (tmp5) {
-      const obj6 = {};
-      const applyPublishedPreview = ConjureActionCreators.applyPublishedPreview;
-      ConjureActionCreators;
-      const merged = Object.assign(tmp4);
-      ({ project: obj3.project, has_activity: obj3.hasActivity } = integration_installed);
-      const result = applyPublishedPreview(projectId, obj6);
+    const tmp4 = null != integration_installed.integration_installed && null != integration_installed.bot_permissions_changed && null != integration_installed.project && null != integration_installed.has_activity;
+    if (tmp4) {
+      const obj2 = { integrationInstalled: null, botPermissionsChanged: null, project: null, hasActivity: null };
+      ({ integration_installed: obj3.integrationInstalled, bot_permissions_changed: obj3.botPermissionsChanged, project: obj3.project, has_activity: obj3.hasActivity } = integration_installed);
+      const tmpResult = ConjureActionCreators;
+      const result = tmpResult.applyPublishedPreview(projectId, obj2);
     }
     const tmpResult2 = ConjurePublishActionCreators;
-    const result1 = tmpResult2.refreshPublishedProject(projectId, { isPreview: true, install: tmp4 });
+    const result1 = tmpResult2.refreshPublishedProject(projectId, { isPreview: true });
     result1.catch(() => {
 
     });

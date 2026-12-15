@@ -1,11 +1,11 @@
-// Module ID: 5312
-// Function ID: 5313
+// Module ID: 5375
+// Function ID: 5376
 // Name: BaseRive
-// Dependencies: [5, 19, 17, 21, 5313, 5258, 5360, 5361, 5362, 5363, 2]
+// Dependencies: [5, 19, 17, 21, 5376, 5321, 5423, 5424, 5425, 5426, 2]
 // Exports: BaseRive, useArtboardBinding, useBooleanBinding, useColorBinding, useEnumBinding, useImageBinding, useNumberBinding, useStringBinding, useTriggerBinding
 
-// Module 5312 (BaseRive)
-import DataBindByName from "DataBindByName" /* 5313 */;
+// Module 5375 (BaseRive)
+import DataBindByName from "DataBindByName" /* 5376 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -22,11 +22,11 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const react2 = tmp(5258);
-const ManaContext = tmp(5360);
-const useRivePlayback2 = tmp(5361);
-const RiveTypes = tmp(5362);
-const f90079 = () => {
+const react2 = tmp(5321);
+const ManaContext = tmp(5423);
+const useRivePlayback2 = tmp(5424);
+const RiveTypes = tmp(5425);
+const f90452 = () => {
   ref.current = current;
 };
 function disposeRiveImageLater(arg0) {
@@ -254,7 +254,7 @@ export function useNumberBinding(chapterID, instance, chapterID2, chapterID1, pl
   let closure_1 = chapterID1;
   let closure_2 = react.useRef(chapterID1);
   const items1 = [chapterID1];
-  const effect1 = react.useEffect(f90079, items1);
+  const effect1 = react.useEffect(f90452, items1);
   const items2 = [value];
   const effect2 = react.useEffect(() => {
     if (undefined !== value) {
@@ -284,7 +284,7 @@ export function useStringBinding(LVL, instance, LVL2, LVL1, playIfNeeded) {
   let closure_1 = LVL1;
   let closure_2 = react.useRef(LVL1);
   const items1 = [LVL1];
-  const effect1 = react.useEffect(f90079, items1);
+  const effect1 = react.useEffect(f90452, items1);
   const items2 = [value];
   const effect2 = react.useEffect(() => {
     if (undefined !== value) {
@@ -314,7 +314,7 @@ export function useBooleanBinding(reducedMotion, instance, reducedMotionEnabled,
   let closure_1 = on1;
   let closure_2 = react.useRef(on1);
   const items1 = [on1];
-  const effect1 = react.useEffect(f90079, items1);
+  const effect1 = react.useEffect(f90452, items1);
   const items2 = [value];
   const effect2 = react.useEffect(() => {
     if (undefined !== value) {
@@ -378,7 +378,7 @@ export function useEnumBinding(device, instance, device2, device1, playIfNeeded)
   let closure_1 = device1;
   let closure_2 = react.useRef(device1);
   const items1 = [device1];
-  const effect1 = react.useEffect(f90079, items1);
+  const effect1 = react.useEffect(f90452, items1);
   const items2 = [value];
   const effect2 = react.useEffect(() => {
     if (undefined !== value) {

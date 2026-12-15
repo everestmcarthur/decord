@@ -1,20 +1,20 @@
-// Module ID: 17261
-// Function ID: 17262
+// Module ID: 17335
+// Function ID: 17336
 // Name: QuestDisclosureModal
-// Dependencies: [21, 7919, 7920, 17260, 1113, 5771, 5755, 6885, 17262, 7369, 2]
+// Dependencies: [21, 7985, 7986, 17334, 1113, 5835, 5819, 6949, 17336, 7433, 2]
 // Exports: default
 
-// Module 17261 (QuestDisclosureModal)
+// Module 17335 (QuestDisclosureModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import react_native from "react-native" /* 5755 */;
-import useMountEffect from "useMountEffect" /* 5771 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6885 */;
-import Navigator2 from "Navigator" /* 7369 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7920 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17260 */;
-import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17262 */;
+import react_native from "react-native" /* 5819 */;
+import useMountEffect from "useMountEffect" /* 5835 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 6949 */;
+import Navigator2 from "Navigator" /* 7433 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7985 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7986 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17334 */;
+import QuestDisclosureModalInnerDefault from "QuestDisclosureModalInner" /* 17336 */;
 import size from "module_2" /* 2 */;
 
 function CloseButton() {

@@ -1,18 +1,18 @@
-// Module ID: 13866
-// Function ID: 13867
+// Module ID: 13938
+// Function ID: 13939
 // Name: ActivitiesPrivateChannelCallTooltip
-// Dependencies: [19, 17, 5245, 2150, 21, 5244, 504, 1659, 5788, 1188, 1113, 5776, 2]
+// Dependencies: [19, 17, 5308, 2150, 21, 5307, 504, 1659, 5852, 1188, 1113, 5840, 2]
 // Exports: default
 
-// Module 13866 (ActivitiesPrivateChannelCallTooltip)
+// Module 13938 (ActivitiesPrivateChannelCallTooltip)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import _modDef1659 from "module_1659" /* 1659 */;
 import Constants from "Constants" /* 2150 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import createStyles from "createStyles" /* 5244 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -21,8 +21,8 @@ let tmp2;
 const intl4 = tmp2(1113);
 const native = tmp2(1188);
 const _mod1659 = tmp2(1659);
-const components_Button_Button = tmp2(5776);
-const timing_timing = tmp2(5788);
+const components_Button_Button = tmp2(5840);
+const timing_timing = tmp2(5852);
 let View = react_native.View;
 const helpdeskUrl = Constants.EMBEDDED_ACTIVITIES_BLOG_POST_URL;
 const jsx = Fragment.jsx;

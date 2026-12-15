@@ -1,10 +1,10 @@
-// Module ID: 8320
-// Function ID: 8321
+// Module ID: 8386
+// Function ID: 8387
 // Name: convertServerThreadMember
 // Dependencies: [2]
 // Exports: default
 
-// Module 8320 (convertServerThreadMember)
+// Module 8386 (convertServerThreadMember)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/threads/convertServerThreadMember.tsx");

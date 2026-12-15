@@ -1,29 +1,29 @@
-// Module ID: 6581
-// Function ID: 6582
+// Module ID: 6645
+// Function ID: 6646
 // Name: utils/UploadUtils
-// Dependencies: [109, 5, 17, 1195, 5588, 1389, 1071, 6582, 3, 6583, 6589, 6571, 6600, 1381, 5952, 1113, 1445, 2180, 6570, 1149, 6603, 6605, 6606, 6577, 5201, 38, 6607, 6608, 6609, 1257, 6610, 6611, 6612, 6180, 6613, 2]
+// Dependencies: [109, 5, 17, 1195, 5652, 1389, 1071, 6646, 3, 6647, 6653, 6635, 6664, 1381, 6016, 1113, 1445, 2180, 6634, 1149, 6667, 6669, 6670, 6641, 5264, 38, 6671, 6672, 6673, 1257, 6674, 6675, 6676, 6244, 6677, 2]
 // Exports: cancelGetFileInfo, getAppDir, getCaptionLabel, getFileFromUploadItem, getFileInfo, getFileSize, getImageCompressionQuality, getImageDimensionsIfMissing, getType, openImagePicker, resolveModeToVideoQualityForFreeUser, resolveModeToVideoQualityForUserWithFeature, shouldResolveToMediaFilePath
 
-// Module 6581 (utils/UploadUtils)
+// Module 6645 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import react_nativeDefault from "react-native" /* 1149 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react_nativeDefault2 from "react-native" /* 1445 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import UploadPlatform from "UploadPlatform" /* 6570 */;
-import FileUtils from "FileUtils" /* 6577 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import ImagePickerDefault from "ImagePicker" /* 6583 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6589 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6603 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6605 */;
-import UploadLimits from "UploadLimits" /* 6606 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6613 */;
+import UploadPlatform from "UploadPlatform" /* 6634 */;
+import FileUtils from "FileUtils" /* 6641 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6646 */;
+import ImagePickerDefault from "ImagePicker" /* 6647 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6653 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6667 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6669 */;
+import UploadLimits from "UploadLimits" /* 6670 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6677 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1195 */;
-import NetworkStore from "NetworkStore" /* 5588 */;
+import NetworkStore from "NetworkStore" /* 5652 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
@@ -41,8 +41,8 @@ let closure_17;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const DeviceUtils = tmp(5201);
-const UploadUtils = tmp(6571);
+const DeviceUtils = tmp(5264);
+const UploadUtils = tmp(6635);
 function openImagePickerUnhandled() {
   return obj(...arguments);
 }
@@ -1322,7 +1322,7 @@ function convertVideo(videoMetadata) {
               } else {
                 isVideo = null != str3.match(/^assets-library:\/\/.+&ext=(mov|qt)$/i);
                 if (isVideo) {
-                  const obj4 = { uri: require, overrideType: "isArray" };
+                  const obj4 = { uri: require, overrideType: "t" };
                   const tmp12Result8 = UploadUtils;
                   isVideo = tmp12Result8.getFile(obj4).isVideo;
                 }
@@ -1348,7 +1348,7 @@ function convertVideo(videoMetadata) {
                 } else {
                   isVideo2 = null != str3.match(/^assets-library:\/\/.+&ext=mp4$/i);
                   if (isVideo2) {
-                    obj6 = { uri: require, overrideType: "isArray" };
+                    obj6 = { uri: require, overrideType: "t" };
                     const tmp12Result11 = UploadUtils;
                     isVideo2 = tmp12Result11.getFile(obj6).isVideo;
                   }

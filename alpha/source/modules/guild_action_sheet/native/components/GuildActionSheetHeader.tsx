@@ -1,22 +1,22 @@
-// Module ID: 15459
-// Function ID: 15460
+// Module ID: 15535
+// Function ID: 15536
 // Name: GuildActionSheetHeader
-// Dependencies: [19, 17, 15460, 5115, 7777, 1071, 21, 5244, 575, 1361, 9392, 1113, 11814, 6866, 5953, 9395, 1188, 9399, 5762, 7326, 504, 5107, 15461, 15462, 1500, 6708, 1416, 5958, 1450, 9105, 5753, 9394, 11820, 2]
+// Dependencies: [19, 17, 15536, 5167, 7841, 1071, 21, 5307, 575, 1361, 9463, 1113, 11884, 6930, 6017, 9466, 1188, 9470, 5826, 7390, 504, 5179, 15537, 15538, 1500, 6772, 1416, 6022, 1450, 9176, 5817, 9465, 11890, 2]
 // Exports: default
 
-// Module 15459 (GuildActionSheetHeader)
+// Module 15535 (GuildActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15461 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5179 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
+import GuildPopoutActionCreators from "GuildPopoutActionCreators" /* 15537 */;
 import react from "react" /* 19 */;
-import GuildPopoutStore from "GuildPopoutStore" /* 15460 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7777 */;
+import GuildPopoutStore from "GuildPopoutStore" /* 15536 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import GuildSubscriptionsStore from "GuildSubscriptionsStore" /* 7841 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ function CommunityPill(guildVisibility) {
   _require = string(tmp4 ? t.op2cJ6 : t.TME4LJ);
   let ExperimentalWebIcon;
   if (tmp4) {
-    ExperimentalWebIcon = tmp2(11814).ExperimentalWebIcon;
+    ExperimentalWebIcon = tmp2(11884).ExperimentalWebIcon;
   }
   let obj = {
     style: tmp.communityPill,
@@ -58,22 +58,22 @@ function CommunityPill(guildVisibility) {
     },
     children: items
   };
-  const PressableOpacity = tmp2(6866).PressableOpacity;
+  const PressableOpacity = tmp2(6930).PressableOpacity;
   const tmp6 = closure_10;
   if (tmp4) {
     let obj2 = { size: "xs", color: ExperimentalWebIcon(575).colors.BADGE_INVERTED_BACKGROUND, secondaryColor: ExperimentalWebIcon(575).colors.BADGE_INVERTED_TEXT, style: tmp.communityPillIcon };
-    const ExperimentalWebBadgeIcon = tmp2(9395).ExperimentalWebBadgeIcon;
+    const ExperimentalWebBadgeIcon = tmp2(9466).ExperimentalWebBadgeIcon;
     tmp7Result = tmp7(ExperimentalWebBadgeIcon, obj2);
     tmp10 = tmp7;
   } else {
-    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9399), disableColor: true };
+    const obj3 = { style: tmp.communityPillIcon, source: ExperimentalWebIcon(9470), disableColor: true };
     const Icon = tmp2(1188).Icon;
     tmp7Result = tmp7(Icon, obj3);
     tmp10 = tmp7;
   }
   items = [tmp7Result, ];
   const obj4 = { variant: "body-xs/medium", color: "text-default", style: tmp.communityPillText, children: string2(tmp4 ? t2.SiZQ0N : t2.K7iRig) };
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5826).Text;
   const intl2 = tmp2(1113).intl;
   string2 = intl2.string;
   t2 = tmp2(1113).t;

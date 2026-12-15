@@ -1,20 +1,19 @@
-// Module ID: 7844
-// Function ID: 7845
+// Module ID: 7909
+// Function ID: 7910
 // Name: createProxyTicket
-// Dependencies: [5, 7838, 502, 1071, 7839, 1287, 5438, 5363, 7837, 2]
+// Dependencies: [5, 502, 1071, 7902, 1287, 7903, 5501, 5426, 7901, 2]
 // Exports: createProxyTicket, getProxyTicketURL, prefetchProxyTicket, rememberProxyTicket
 
-// Module 7844 (createProxyTicket)
+// Module 7909 (createProxyTicket)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5438 */;
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7839 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5501 */;
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 7902 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
-let c7, channel_id, closure_5, closure_6, closure_7, grant, set, surface, value2;
+let c7, channel_id, closure_5, closure_6, closure_7, set, surface, value2;
 
 let obj = function _createProxyTicket() {
   obj = _asyncToGenerator(async (arg0, arg1, arg2, arg3) => {
@@ -135,7 +134,7 @@ obj = function _takeProxyTicket() {
           value = {};
           c9 = 3;
           c10 = 1;
-          const obj12 = { value: closure_135_14(closure_0, closure_1, closure_2), done: false };
+          const obj12 = { value: closure_135_13(closure_0, closure_1, closure_2), done: false };
           return obj12;
         } catch (tmp24) {
           if (0 === c8) {
@@ -212,8 +211,8 @@ obj = function _prefetchProxyTicket() {
         } else if (1 === c7) {
           c6 = 0;
           closure_2 = closure_5;
-          if (closure_132_8.get(closure_0) === obj5) {
-            closure_132_8.delete(closure_0);
+          if (closure_132_7.get(closure_0) === obj5) {
+            closure_132_7.delete(closure_0);
           }
           throw closure_2;
         } else if (arg0 === 1) {
@@ -267,7 +266,7 @@ obj = function _mintProxyTicket() {
     let closure_1;
     let closure_2;
     function prewarmApplication(arg0) {
-      const tmp = closure_1_16(arg0);
+      const tmp = closure_1_15(arg0);
       if (null != tmp) {
         const _fetch = fetch;
         const ignoreErrors = closure_1_0(closure_1_2[7]).ignoreErrors;
@@ -277,11 +276,12 @@ obj = function _mintProxyTicket() {
       }
     }
     function getTraceGrantHeaders() {
-      grant = grant.getGrant();
-      if (null != grant) {
-        obj = {};
-        obj[closure_1_7] = grant;
-        return obj;
+      obj = closure_1_0(closure_1_2[5]);
+      const launchTraceGrant = obj.getLaunchTraceGrant();
+      if (null != launchTraceGrant) {
+        const obj2 = {};
+        obj2[closure_1_6] = launchTraceGrant;
+        return obj2;
       }
     }
     let closure_0 = arg0;

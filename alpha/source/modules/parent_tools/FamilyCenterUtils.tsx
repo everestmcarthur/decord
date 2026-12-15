@@ -1,16 +1,16 @@
-// Module ID: 8411
-// Function ID: 8412
+// Module ID: 8480
+// Function ID: 8481
 // Name: FamilyCenterUtils
-// Dependencies: [8347, 8348, 1113, 2881, 2175, 8349, 2]
+// Dependencies: [8413, 8414, 1113, 2881, 2175, 8416, 2]
 // Exports: formatLinkTimestamp, formatTotalTime, formatUserActivityTimestamp, getActivityTypeTextConfigs, getActivityWindowTimestampFormatter, getEmptyActivityFormatter, getFailureCodeForAPIError, getOrFetchLinkedUsers, getSortedActivityTypeConfigs, getTopUserOrGuildDescription, hasActiveParentLinks, isGift, isGuildAction, isParentallyControlled, isPurchase, isUserAction
 
-// Module 8411 (FamilyCenterUtils)
+// Module 8480 (FamilyCenterUtils)
 import intl5 from "intl" /* 1113 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8349 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8416 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8413 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8414 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -21,7 +21,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f95700 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
+const f96086 = (link_status) => link_status.link_status === constants.ACTIVE && link_status.link_type === constants2.PARENT;
 ({ ACTION_TO_TEXT: closure_4, FAMILY_CENTER_ERROR_CODE_TO_FAILURE: hasOwnProperty, FamilyCenterFailureCode: metroRequire, TeenActionDisplayType: metroImportDefault, UserLinkStatus: metroImportAll, UserLinkType: c9 } = FamilyCenterConstants);
 let c10 = 86400;
 let c11 = 172800;
@@ -57,7 +57,7 @@ export function getActivityWindowTimestampFormatter(arg0) {
   }
   return tmp6;
 }
-export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
+export function formatUserActivityTimestamp(time, timestampFormatter, ACTIVITY_WINDOW_DAYS) {
   let yesterday;
   const obj = _modDef2175();
   const diffResult = obj.diff(_modDef2175(time), "s");
@@ -69,14 +69,14 @@ export function formatUserActivityTimestamp(time, timestampFormatter, arg2) {
   } else if (diffResult < c11) {
     yesterday = tmp3.yesterday;
   } else {
-    let num = arg2;
+    let num = ACTIVITY_WINDOW_DAYS;
     const intl = intl5.intl;
     const _Math2 = Math;
     const formatToPlainString = intl.formatToPlainString;
     const days = tmp3.days;
     const _Math = Math;
     const rounded = Math.floor(diffResult / tmp5);
-    if (arg2 == null) {
+    if (ACTIVITY_WINDOW_DAYS == null) {
       num = 999;
     }
     const obj3 = { days: min(rounded, num) };
@@ -153,6 +153,7 @@ export function getSortedActivityTypeConfigs() {
   }
   return items;
 }
+export const ACTIVITY_WINDOW_DAYS = 35;
 export function getActivityTypeTextConfigs() {
   map = new Map(React3);
   return map;
@@ -181,11 +182,11 @@ export function getOrFetchLinkedUsers() {
 }
 export function hasActiveParentLinks() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f95700);
+  return values.some(f96086);
 }
 export function isParentallyControlled() {
   const values = Object.values(FamilyCenterStore.getLinkedUsers());
-  return values.some(f95700);
+  return values.some(f96086);
 }
 export function getTopUserOrGuildDescription(dms_sent, call_count) {
   let formatToPlainStringResult;

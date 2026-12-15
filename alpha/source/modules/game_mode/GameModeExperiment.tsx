@@ -1,10 +1,10 @@
-// Module ID: 5248
-// Function ID: 5249
+// Module ID: 5311
+// Function ID: 5312
 // Name: GameModeExperiment
 // Dependencies: [1453, 2]
 // Exports: getGameModeExperimentConfig, useGameModeExperimentConfig
 
-// Module 5248 (GameModeExperiment)
+// Module 5311 (GameModeExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

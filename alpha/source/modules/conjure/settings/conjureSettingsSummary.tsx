@@ -1,12 +1,12 @@
-// Module ID: 19290
-// Function ID: 19291
+// Module ID: 19396
+// Function ID: 19397
 // Name: conjureSettingsSummary
-// Dependencies: [1113, 4381, 19149, 15204, 2]
+// Dependencies: [1113, 4443, 19217, 15280, 2]
 // Exports: conjureSavedKeysSummary, conjureSettingsSummary
 
-// Module 19290 (conjureSettingsSummary)
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 19149 */;
+// Module 19396 (conjureSettingsSummary)
+import _modDef4443 from "module_4443" /* 4443 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 19217 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -14,7 +14,7 @@ let _require;
 
 let tmp;
 const intl7 = tmp(1113);
-const conjureSettingValues = tmp(15204);
+const conjureSettingValues = tmp(15280);
 let result = size.fileFinishedImporting("modules/conjure/settings/conjureSettingsSummary.tsx");
 
 export function conjureSettingsSummary(request2, settings, arg2) {
@@ -38,7 +38,7 @@ export function conjureSettingsSummary(request2, settings, arg2) {
         formatToPlainString = intl.formatToPlainString;
         const def = result.def;
         let label;
-        prop = _modDef4381["Z+FC3j"];
+        prop = _modDef4443["Z+FC3j"];
         if (def != null) {
           label = def.label;
         }
@@ -48,7 +48,7 @@ export function conjureSettingsSummary(request2, settings, arg2) {
         obj3 = { label, value: stringResult };
         if ("secret" === result.kind) {
           const intl6 = intl7.intl;
-          stringResult = intl6.string(tmp6(4381)["w0Pnu+"]);
+          stringResult = intl6.string(tmp6(4443)["w0Pnu+"]);
         } else {
           let mapped;
           const def2 = result.def;
@@ -68,9 +68,9 @@ export function conjureSettingsSummary(request2, settings, arg2) {
             const intl5 = intl7.intl;
             const string = intl5.string;
             if (true === result1) {
-              nXtpn3 = tmp6(4381).nXtpn3;
+              nXtpn3 = tmp6(4443).nXtpn3;
             } else {
-              nXtpn3 = tmp6(4381)["0vfaMW"];
+              nXtpn3 = tmp6(4443)["0vfaMW"];
             }
             stringResult = string(nXtpn3);
           } else if ("select" === type) {
@@ -108,10 +108,10 @@ export function conjureSettingsSummary(request2, settings, arg2) {
             let stringResult1;
             if (0 === mapped.length) {
               const intl4 = intl7.intl;
-              stringResult1 = intl4.string(tmp6(4381).nEv677);
+              stringResult1 = intl4.string(tmp6(4443).nEv677);
             } else {
               const intl3 = intl7.intl;
-              stringResult1 = intl3.string(tmp6(4381).Fw9G9A);
+              stringResult1 = intl3.string(tmp6(4443).Fw9G9A);
             }
             stringResult = stringResult1;
           } else {
@@ -121,7 +121,7 @@ export function conjureSettingsSummary(request2, settings, arg2) {
               }
             }
             const intl2 = intl7.intl;
-            stringResult = intl2.string(tmp6(4381).Fw9G9A);
+            stringResult = intl2.string(tmp6(4443).Fw9G9A);
           }
         }
         const items = [obj2];
@@ -135,8 +135,8 @@ export function conjureSavedKeysSummary(arr) {
     let intl2;
     const intl = require("intl").intl;
     const formatToPlainString = intl.formatToPlainString;
-    const obj = { label, value: intl2.string(_modDef4381["w0Pnu+"]) };
-    const prop = _modDef4381["Z+FC3j"];
+    const obj = { label, value: intl2.string(_modDef4443["w0Pnu+"]) };
+    const prop = _modDef4443["Z+FC3j"];
     intl2 = require("intl").intl;
     return formatToPlainString(prop, obj);
   });

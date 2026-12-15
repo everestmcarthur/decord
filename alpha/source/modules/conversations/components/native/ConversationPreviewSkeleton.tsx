@@ -1,18 +1,18 @@
-// Module ID: 12009
-// Function ID: 12010
+// Module ID: 12079
+// Function ID: 12080
 // Name: ConversationPreviewSkeleton
-// Dependencies: [19, 17, 5807, 21, 5244, 575, 1659, 5788, 2]
+// Dependencies: [19, 17, 5871, 21, 5307, 575, 1659, 5852, 2]
 // Exports: default
 
-// Module 12009 (ConversationPreviewSkeleton)
+// Module 12079 (ConversationPreviewSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ConversationConstants from "ConversationConstants" /* 5807 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import ConversationConstants from "ConversationConstants" /* 5871 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

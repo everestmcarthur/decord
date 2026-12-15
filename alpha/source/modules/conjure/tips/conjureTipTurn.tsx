@@ -1,11 +1,11 @@
-// Module ID: 19317
-// Function ID: 19318
+// Module ID: 19424
+// Function ID: 19425
 // Name: conjureTipTurn
-// Dependencies: [7808, 2]
+// Dependencies: [7872, 2]
 // Exports: countSettledTurns, entryActivityAt, hasBlockingAsk, hasOpenAsk, hasRunningTurn, newestSettledTurn
 
-// Module 19317 (conjureTipTurn)
-import conjureChatTurns from "conjureChatTurns" /* 7808 */;
+// Module 19424 (conjureTipTurn)
+import conjureChatTurns from "conjureChatTurns" /* 7872 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -36,7 +36,7 @@ export function newestSettledTurn(arr) {
           if (obj.turnSettled(tmp2)) {
             return tmp2;
           } else {
-            let tmp5Result = tmp5(7808);
+            let tmp5Result = tmp5(7872);
             if (!tmp5Result.isStrandedSegment(arr, diff)) {
               return null;
             }

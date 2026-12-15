@@ -1,18 +1,18 @@
-// Module ID: 16628
-// Function ID: 16629
+// Module ID: 16704
+// Function ID: 16705
 // Name: UserProfileEditableTileProfileEffectButton
-// Dependencies: [19, 17, 8829, 21, 575, 5244, 5304, 8795, 5753, 8723, 11861, 5671, 16629, 2125, 16618, 1113, 16619, 9567, 5958, 8831, 8832, 2]
+// Dependencies: [19, 17, 8898, 21, 575, 5307, 5367, 8864, 5817, 8792, 11931, 5735, 16705, 2125, 16694, 1113, 16695, 9638, 6022, 8900, 8901, 2]
 // Exports: default
 
-// Module 16628 (UserProfileEditableTileProfileEffectButton)
+// Module 16704 (UserProfileEditableTileProfileEffectButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8829 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8898 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -88,7 +88,7 @@ export default function UserProfileEditableTileProfileEffectButton(user) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileEffect: pendingProfileEffect, guildId };
-    obj.openLazy(asyncRequire(16629, dependencyMap.paths), "Profile Effect", obj2);
+    obj.openLazy(asyncRequire(16705, dependencyMap.paths), "Profile Effect", obj2);
   }, items);
   const obj4 = { onPress: callback, disabled, accessibilityLabel: intl.string(user(pendingProfileEffect[15]).t.wR5wOo), accessibilityValue: getProfileEffectAccessibleValue(obj5), children: items1 };
   const tmp5Result = guildId(pendingProfileEffect[14]);

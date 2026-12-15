@@ -1,17 +1,17 @@
-// Module ID: 9898
-// Function ID: 9899
+// Module ID: 9969
+// Function ID: 9970
 // Name: AppStoreOverlayAboutSection
-// Dependencies: [32, 19, 17, 21, 575, 5244, 9477, 1113, 5762, 9506, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5307, 9548, 1113, 5826, 9577, 2]
 // Exports: default
 
-// Module 9898 (AppStoreOverlayAboutSection)
+// Module 9969 (AppStoreOverlayAboutSection)
 import nativeDefault from "native" /* 575 */;
-import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 9477 */;
+import DEFAULT_MAX_HTML_LENGTH from "DEFAULT_MAX_HTML_LENGTH" /* 9548 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

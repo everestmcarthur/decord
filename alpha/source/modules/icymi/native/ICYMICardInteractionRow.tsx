@@ -1,38 +1,38 @@
-// Module ID: 18985
-// Function ID: 18986
+// Module ID: 19071
+// Function ID: 19072
 // Name: ICYMICardInteractionRow
-// Dependencies: [32, 19, 17, 8288, 5093, 6076, 5176, 1071, 1392, 21, 5188, 8457, 5244, 575, 1381, 5241, 504, 8017, 6063, 11553, 6866, 1113, 9528, 5762, 11565, 1089, 5068, 1416, 11540, 5958, 10651, 11605, 9085, 12133, 18977, 6796, 8458, 8483, 12092, 8998, 9023, 12099, 5753, 5789, 671, 7720, 2]
+// Dependencies: [32, 19, 17, 8354, 5155, 6140, 5239, 1071, 1392, 21, 5251, 8526, 5307, 575, 1381, 5304, 504, 8083, 6127, 11623, 6930, 1113, 9599, 5826, 11635, 1089, 5130, 1416, 11610, 6022, 10722, 11675, 9156, 12203, 19063, 6860, 8527, 8552, 12162, 9068, 9093, 12169, 5817, 5853, 671, 7784, 2]
 // Exports: default, onAddReaction, useThread
 
-// Module 18985 (ICYMICardInteractionRow)
+// Module 19071 (ICYMICardInteractionRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ReactionUtils from "ReactionUtils" /* 5188 */;
-import Pressables from "Pressables" /* 6866 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8457 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
-import canAddNewReactionsDefault from "canAddNewReactions" /* 8483 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9023 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9085 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11540 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11553 */;
-import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12099 */;
-import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12133 */;
-import ICYMIShared from "ICYMIShared" /* 18977 */;
+import ReactionUtils from "ReactionUtils" /* 5251 */;
+import Pressables from "Pressables" /* 6930 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8526 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8527 */;
+import canAddNewReactionsDefault from "canAddNewReactions" /* 8552 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9068 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9093 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9156 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11610 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11623 */;
+import PendingReplyActionCreators from "PendingReplyActionCreators" /* 12169 */;
+import ArrowAngleLeftUpIcon from "ArrowAngleLeftUpIcon" /* 12203 */;
+import ICYMIShared from "ICYMIShared" /* 19063 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6076 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8354 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6140 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ let map1;
 let metroRequire;
 let tmp4;
 let unpackModuleId;
-const ColorUtils = tmp4(5241);
+const ColorUtils = tmp4(5304);
 function AddEmojiButton(channel) {
   let disabled;
   let handleItemInteracted;

@@ -1,21 +1,21 @@
-// Module ID: 10855
-// Function ID: 10856
+// Module ID: 10926
+// Function ID: 10927
 // Name: useConjureRemixFlow
-// Dependencies: [32, 5, 19, 5245, 502, 5115, 5423, 7875, 1113, 4381, 10825, 7814, 10856, 5363, 7845, 10857, 10865, 10866, 2]
+// Dependencies: [32, 5, 19, 5308, 502, 5167, 5486, 7941, 1113, 4443, 10896, 7878, 10927, 5426, 7910, 10928, 10936, 10937, 2]
 // Exports: default
 
-// Module 10855 (useConjureRemixFlow)
+// Module 10926 (useConjureRemixFlow)
 import intl6 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7875 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7941 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -24,14 +24,14 @@ function progressSubtitle(arg0, server) {
   let stringResult;
   if ("customize" === arg0) {
     const intl3 = intl6.intl;
-    stringResult = intl3.string(_modDef4381.nPHAZU);
+    stringResult = intl3.string(_modDef4443.nPHAZU);
   } else if (null != server) {
     const intl2 = intl6.intl;
     obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4381["4PdfX/"], obj);
+    stringResult = intl2.formatToPlainString(_modDef4443["4PdfX/"], obj);
   } else {
     const intl = intl6.intl;
-    stringResult = intl.string(_modDef4381.JdEug0);
+    stringResult = intl.string(_modDef4443.JdEug0);
   }
   return stringResult;
 }
@@ -41,20 +41,20 @@ function stepLabels(arg0, server, arg2) {
   let tmp9;
   if ("customize" === arg0) {
     const intl3 = intl6.intl;
-    stringResult = intl3.string(_modDef4381.f18FQe);
+    stringResult = intl3.string(_modDef4443.f18FQe);
     tmp7 = importDefault;
     tmp9 = require;
   } else if (null != server) {
     const intl2 = intl6.intl;
     obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4381.kixDyu, obj);
+    stringResult = intl2.formatToPlainString(_modDef4443.kixDyu, obj);
     tmp7 = importDefault;
     tmp9 = require;
   } else {
     let FUZyEf;
     const intl = intl6.intl;
     const string = intl.string;
-    const tmp5 = _modDef4381;
+    const tmp5 = _modDef4443;
     const tmp2 = require;
     if (arg2) {
       FUZyEf = tmp5.FUZyEf;
@@ -67,9 +67,9 @@ function stepLabels(arg0, server, arg2) {
     tmp9 = tmp2;
   }
   const intl4 = tmp9(1113).intl;
-  const items = [intl4.string(tmp7(4381).hnnqud), , ];
+  const items = [intl4.string(tmp7(4443).hnnqud), , ];
   const intl5 = tmp9(1113).intl;
-  items[1] = intl5.string(tmp7(4381).b4zSWD);
+  items[1] = intl5.string(tmp7(4443).b4zSWD);
   items[2] = stringResult;
   return items;
 }

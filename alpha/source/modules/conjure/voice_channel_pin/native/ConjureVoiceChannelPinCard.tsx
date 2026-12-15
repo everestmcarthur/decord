@@ -1,25 +1,25 @@
-// Module ID: 19352
-// Function ID: 19353
+// Module ID: 19458
+// Function ID: 19459
 // Name: ConjureVoiceChannelPinCard
-// Dependencies: [19, 17, 5115, 5186, 1389, 21, 5244, 575, 19353, 5762, 1113, 4381, 19144, 6755, 6948, 6857, 5858, 6869, 5671, 10853, 5776, 2]
+// Dependencies: [19, 17, 5167, 5249, 1389, 21, 5307, 575, 19459, 5826, 1113, 4443, 19213, 6819, 7012, 6921, 5922, 6933, 5735, 10924, 5840, 2]
 // Exports: default
 
-// Module 19352 (ConjureVoiceChannelPinCard)
+// Module 19458 (ConjureVoiceChannelPinCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10853 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19144 */;
-import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19353 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import ChannelPickerActionSheetDefault from "ChannelPickerActionSheet" /* 10924 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 19213 */;
+import useConjureVoiceChannelPin from "useConjureVoiceChannelPin" /* 19459 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -52,7 +52,7 @@ function ConjureVoiceChannelPinForm(projectId) {
   projectId = projectId.projectId;
   let tmp2 = channels;
   const tmp = closure_10();
-  let obj = channels(19353);
+  let obj = channels(19459);
   const conjureVoiceChannelPinForm = obj.useConjureVoiceChannelPinForm(projectId);
   ({ guildId, channels } = conjureVoiceChannelPinForm);
   const selected = conjureVoiceChannelPinForm.selected;
@@ -64,24 +64,24 @@ function ConjureVoiceChannelPinForm(projectId) {
   }
   let channelIconWithGuild = null;
   if (null != selected) {
-    const tmp2Result = tmp2(6755);
+    const tmp2Result = tmp2(6819);
     channelIconWithGuild = tmp2Result.getChannelIconWithGuild(selected, guild);
   }
-  let obj2 = { variant: "body-sm/normal", color: "text-default", children: intl.string(selected(4381)["1vVBAw"]) };
-  const Text = tmp2(5762).Text;
+  let obj2 = { variant: "body-sm/normal", color: "text-default", children: intl.string(selected(4443)["1vVBAw"]) };
+  const Text = tmp2(5826).Text;
   intl = tmp2(1113).intl;
   const items = [closure_7(Text, obj2), , , ];
   const tmp9 = closure_9;
   if (channels.length > 0) {
     let stringResult;
     let obj3 = { hasIcons: null != channelIconWithGuild, children: closure_7(TableRow, obj4) };
-    const TableRowGroup = tmp2(6948).TableRowGroup;
-    TableRow = tmp2(6857).TableRow;
+    const TableRowGroup = tmp2(7012).TableRowGroup;
+    TableRow = tmp2(6921).TableRow;
     if (null == selected) {
       const intl3 = tmp2(1113).intl;
-      stringResult = intl3.string(tmp11(4381)["9+dfPT"]);
+      stringResult = intl3.string(tmp11(4443)["9+dfPT"]);
     } else {
-      const tmp2Result2 = tmp2(5858);
+      const tmp2Result2 = tmp2(5922);
       stringResult = tmp2Result2.computeChannelName(selected, UserStore, RelationshipStore);
     }
     obj4 = {
@@ -105,7 +105,7 @@ function ConjureVoiceChannelPinForm(projectId) {
               return closure_1_2(id.id);
             }
           };
-          obj3 = { title: intl.string(_modDef4381.peOi1H) };
+          obj3 = { title: intl.string(_modDef4443.peOi1H) };
           ActionSheetActionCreators;
           tmp2 = ChannelPickerActionSheetDefault;
           intl = intl7.intl;
@@ -115,34 +115,34 @@ function ConjureVoiceChannelPinForm(projectId) {
     tmp10Result = undefined;
     if (null != channelIconWithGuild) {
       const obj5 = { source: channelIconWithGuild };
-      tmp10Result = tmp10(tmp2(6869).TableRowIcon, obj5);
+      tmp10Result = tmp10(tmp2(6933).TableRowIcon, obj5);
     }
     tmp10Result4 = tmp10(TableRowGroup, obj3);
   } else {
-    const obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(selected(4381).JVUsIY) };
-    const Text2 = tmp2(5762).Text;
+    const obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(selected(4443).JVUsIY) };
+    const Text2 = tmp2(5826).Text;
     intl2 = tmp2(1113).intl;
     tmp10Result4 = tmp10(Text2, obj6);
   }
   items[1] = tmp10Result4;
   let tmp10Result5 = null;
   if (failed) {
-    const obj7 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl4.string(selected(4381).d7EeAm) };
-    const Text3 = tmp2(5762).Text;
+    const obj7 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl4.string(selected(4443).d7EeAm) };
+    const Text3 = tmp2(5826).Text;
     intl4 = tmp2(1113).intl;
     tmp10Result5 = tmp10(Text3, obj7);
   }
   items[2] = tmp10Result5;
   const obj8 = { style: tmp.actions, children: items1 };
-  const obj9 = { variant: "secondary", size: "sm", text: intl5.string(selected(4381).Iw0l8o), disabled: pinning, onPress: skip };
-  const Button = tmp2(5776).Button;
+  const obj9 = { variant: "secondary", size: "sm", text: intl5.string(selected(4443).Iw0l8o), disabled: pinning, onPress: skip };
+  const Button = tmp2(5840).Button;
   intl5 = tmp2(1113).intl;
   items1 = [closure_7(Button, obj9), ];
   let tmp10Result6 = null;
   const tmp18 = guild;
   if (channels.length > 0) {
-    const obj10 = { variant: "primary", size: "sm", text: intl6.string(selected(4381).FYI3qr), disabled: null == selected, loading: pinning, onPress: pin };
-    const Button2 = tmp2(5776).Button;
+    const obj10 = { variant: "primary", size: "sm", text: intl6.string(selected(4443).FYI3qr), disabled: null == selected, loading: pinning, onPress: pin };
+    const Button2 = tmp2(5840).Button;
     intl6 = tmp2(1113).intl;
     tmp10Result6 = tmp10(Button2, obj10);
   }
@@ -173,7 +173,7 @@ export default function ConjureVoiceChannelPinCard(projectId) {
   const obj = useConjureVoiceChannelPin;
   const conjureVoiceChannelPinOutcome = obj.useConjureVoiceChannelPinOutcome(projectId);
   ({ outcome, pinnedName } = conjureVoiceChannelPinOutcome);
-  const obj2 = { variant: "body-xs/semibold", color: "text-muted", children: intl.string(_modDef4381.UGAfl9) };
+  const obj2 = { variant: "body-xs/semibold", color: "text-muted", children: intl.string(_modDef4443.UGAfl9) };
   const Text = Text_Text.Text;
   intl = intl7.intl;
   const tmp7 = metroImportDefault(Text, obj2);
@@ -183,11 +183,11 @@ export default function ConjureVoiceChannelPinCard(projectId) {
     let formatToPlainStringResult;
     const obj3 = { style: tmp.card, children: items };
     items = [tmp7, ];
-    const Text2 = tmp2(5762).Text;
+    const Text2 = tmp2(5826).Text;
     if ("pinned" === outcome.status) {
       const intl3 = tmp2(1113).intl;
       const formatToPlainString = intl3.formatToPlainString;
-      const gKe6Lw = tmp6(4381).gKe6Lw;
+      const gKe6Lw = tmp6(4443).gKe6Lw;
       if (pinnedName == null) {
         pinnedName = "";
       }
@@ -195,7 +195,7 @@ export default function ConjureVoiceChannelPinCard(projectId) {
       formatToPlainStringResult = formatToPlainString(gKe6Lw, obj4);
     } else {
       const intl2 = tmp2(1113).intl;
-      formatToPlainStringResult = intl2.string(tmp6(4381)["+kpQ3v"]);
+      formatToPlainStringResult = intl2.string(tmp6(4443)["+kpQ3v"]);
     }
     const obj5 = { variant: "body-sm/normal", color: "text-default", children: formatToPlainStringResult };
     items[1] = metroImportDefault(Text2, obj5);

@@ -1,31 +1,71 @@
 // Module ID: 7372
 // Function ID: 7373
-// Dependencies: [7373, 7380, 7374, 7387, 7379, 7385, 7386, 7397, 7377, 7403, 7404]
+// Dependencies: [19, 17, 21, 7065, 7373, 7061]
 
 // Module 7372
-import _mod7373 from "module_7373" /* 7373 */;
-import StackView from "StackView" /* 7374 */;
-import react from "react" /* 7377 */;
-import react_nativeAll from "react-native" /* 7379 */;
-import _mod7380 from "module_7380" /* 7380 */;
-import SlideFromRightIOSAll from "SlideFromRightIOS" /* 7385 */;
-import TransitionIOSSpecAll from "TransitionIOSSpec" /* 7386 */;
-import forHorizontalIOSAll from "forHorizontalIOS" /* 7387 */;
-import react2 from "react" /* 7397 */;
-import react3 from "react" /* 7403 */;
-import react4 from "react" /* 7404 */;
+import react_native from "react-native" /* 17 */;
+import Fragment from "Fragment" /* 21 */;
+import GESTURE_SOURCE from "GESTURE_SOURCE" /* 7061 */;
+import react_native2 from "react-native" /* 7373 */;
+import react_mod from "react" /* 19 */;
 
-const StackView_export = StackView.StackView;
+let c2;
+let c3;
+let closure_4;
+let react = react_mod;
+({ useEffect: c2, useCallback: c3, useMemo: closure_4 } = react);
+const memo = react.memo;
+react = react_mod;
+const View = react_native.View;
+const jsx = Fragment.jsx;
+const memoResult = memo(function BottomSheetViewComponent(focusHook) {
+  let animatedScrollableType;
+  let children;
+  let style;
+  focusHook = focusHook.focusHook;
+  if (focusHook === undefined) {
+    focusHook = animatedScrollableType;
+  }
+  let flag = focusHook.enableFooterMarginAdjustment;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const onLayout = focusHook.onLayout;
+  ({ style, children } = focusHook);
+  const merged = Object.assign(focusHook, Object.assign({ focusHook: 0, enableFooterMarginAdjustment: 0, onLayout: 0, style: 0, children: 0 }));
+  let animatedScrollableContentOffsetY;
+  const obj = onLayout(animatedScrollableContentOffsetY[3]);
+  const bottomSheetInternal = obj.useBottomSheetInternal();
+  animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
+  animatedScrollableType = bottomSheetInternal.animatedScrollableType;
+  const enableDynamicSizing = bottomSheetInternal.enableDynamicSizing;
+  const animatedContentHeight = bottomSheetInternal.animatedContentHeight;
+  const obj2 = onLayout(animatedScrollableContentOffsetY[3]);
+  const bottomSheetContentContainerStyle = obj2.useBottomSheetContentContainerStyle(flag, style);
+  let items = [bottomSheetContentContainerStyle];
+  const items1 = [animatedScrollableContentOffsetY, animatedScrollableType];
+  const tmp4 = animatedContentHeight(() => {
+    const items = [bottomSheetContentContainerStyle, react_native2.styles.container];
+    return items;
+  }, items);
+  const items2 = [onLayout, animatedContentHeight, enableDynamicSizing];
+  const tmp5 = enableDynamicSizing(() => {
+    animatedScrollableContentOffsetY.value = 0;
+    animatedScrollableType.value = GESTURE_SOURCE.SCROLLABLE_TYPE.VIEW;
+  }, items1);
+  const tmp6 = enableDynamicSizing((nativeEvent) => {
+    const tmp = enableDynamicSizing;
+    if (tmp) {
+      const result = animatedContentHeight.set(nativeEvent.nativeEvent.layout.height);
+    }
+    if (onLayout) {
+      tmp4(nativeEvent);
+    }
+  }, items2);
+  focusHook(tmp5);
+  const merged1 = Object.assign(merged);
+  return <bottomSheetContentContainerStyle onLayout={tmp6} style={tmp4}>{children}</bottomSheetContentContainerStyle>;
+});
+memoResult.displayName = "BottomSheetView";
 
-export const createStackNavigator = _mod7373.createStackNavigator;
-export const createStackScreen = _mod7373.createStackScreen;
-export const Header = _mod7380.Header;
-export { StackView_export as StackView };
-export const CardStyleInterpolators = forHorizontalIOSAll;
-export const HeaderStyleInterpolators = react_nativeAll;
-export const TransitionPresets = SlideFromRightIOSAll;
-export const TransitionSpecs = TransitionIOSSpecAll;
-export const CardAnimationContext = react2.CardAnimationContext;
-export const GestureHandlerRefContext = react.GestureHandlerRefContext;
-export const useCardAnimation = react3.useCardAnimation;
-export const useGestureHandlerRef = react4.useGestureHandlerRef;
+export default memoResult;

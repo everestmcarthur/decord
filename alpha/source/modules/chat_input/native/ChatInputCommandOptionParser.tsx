@@ -1,25 +1,25 @@
-// Module ID: 12459
-// Function ID: 12460
+// Module ID: 12531
+// Function ID: 12532
 // Name: ChatInputCommandOptionParser
-// Dependencies: [32, 17, 5245, 6118, 5150, 5176, 1071, 6731, 1392, 12460, 5194, 12461, 2158, 2159, 8224, 6750, 11091, 5068, 575, 5858, 2]
+// Dependencies: [32, 17, 5308, 6182, 5214, 5239, 1071, 6795, 1392, 12532, 5257, 12533, 2158, 2159, 8290, 6814, 11162, 5130, 575, 5922, 2]
 // Exports: formatTimestampPillText, getChannelHighlightNodes, getCommandOptionValueEnd, getEmojiHighlightNodes, getGameHighlightNodes, getGameMentionInputNodes, getMatchedOptionsWithValue, getRoleHighlightNodes, getSilentHighlightNodes, getTextBeforeFirstOption, getTimestampHighlightNodes, getTimestampMentionInputNodes, getUsernameHighlightNodes, serializeComposerGameMentions, serializeComposerTimestampMentions, uniqueTimestampPillText
 
-// Module 12459 (ChatInputCommandOptionParser)
+// Module 12531 (ChatInputCommandOptionParser)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5194 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import ChatInputParser from "ChatInputParser" /* 12460 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12461 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5257 */;
+import useChannelName from "useChannelName" /* 5922 */;
+import ChatInputParser from "ChatInputParser" /* 12532 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12533 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import EmojiStore from "EmojiStore" /* 6182 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6795 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ let closure_12;
 let map1;
 let tmp;
 let unpackModuleId;
-const AssetRegistryDefault = tmp(8224);
+const AssetRegistryDefault = tmp(8290);
 function findTokenLocations(arr, arg1, fn) {
   const items = [];
   let index = arr.indexOf(arg1);
@@ -351,32 +351,32 @@ export function getEmojiHighlightNodes(channel, arg1) {
   }
 }
 export function getUsernameHighlightNodes(channel, arg1) {
-  const f142933 = (text) => _require(text.text) === closure_0;
+  const f143505 = (text) => _require(text.text) === closure_0;
   const items = [];
   const obj = ApplicationCommandOptionValueParser;
   const users = obj.getUsers(channel);
-  const f104235 = (arg0) => arg0;
+  const f104619 = (arg0) => arg0;
   let match = re17.exec(arg1);
   const obj2 = re17;
   if (null != match) {
     do {
       let str = match[1];
       let closure_0 = str.trim();
-      if (null != users.find(f142933)) {
+      if (null != users.find(f143505)) {
         let obj3 = { location: match.index, length: match[0].length };
         let arr = items.push(obj3);
       }
       match = obj2.exec(arg1);
     } while (null != match);
   }
-  const f104236 = (arg0) => arg0.split("#")[0];
+  const f104620 = (arg0) => arg0.split("#")[0];
   let match1 = re18.exec(arg1);
   const obj4 = re18;
   if (null != match1) {
     do {
       let str2 = match1[1];
       closure_0 = str2.trim();
-      if (null != users.find(f142933)) {
+      if (null != users.find(f143505)) {
         let obj5 = { location: match1.index, length: match1[0].length };
         let arr2 = items.push(obj5);
       }

@@ -1,10 +1,10 @@
-// Module ID: 17896
-// Function ID: 17897
+// Module ID: 17970
+// Function ID: 17971
 // Name: CaptchaTestActionCreators
 // Dependencies: [5, 1071, 1287, 2]
 // Exports: testCaptcha
 
-// Module 17896 (CaptchaTestActionCreators)
+// Module 17970 (CaptchaTestActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

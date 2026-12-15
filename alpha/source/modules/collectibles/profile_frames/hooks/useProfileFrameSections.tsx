@@ -1,16 +1,16 @@
-// Module ID: 16724
-// Function ID: 16725
+// Module ID: 16800
+// Function ID: 16801
 // Name: useProfileFrameSections
-// Dependencies: [32, 19, 8352, 8368, 563, 8364, 1113, 14888, 2]
+// Dependencies: [32, 19, 8419, 8435, 563, 8431, 1113, 14964, 2]
 // Exports: default
 
-// Module 16724 (useProfileFrameSections)
+// Module 16800 (useProfileFrameSections)
 import react from "react" /* 19 */;
 import intl4 from "intl" /* 1113 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8431 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8435 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, premium_purchase;
@@ -79,7 +79,7 @@ export default function useProfileFrameSections() {
     items1[2] = obj3;
     return items1.filter((items) => items.items.length > 0);
   }, items2);
-  return first(14888)(tmp5, obj.PREVIEW);
+  return first(14964)(tmp5, obj.PREVIEW);
 };
 export { Section };
 export const NONE_ITEM = obj2;

@@ -1,27 +1,27 @@
-// Module ID: 13775
-// Function ID: 13776
+// Module ID: 13847
+// Function ID: 13848
 // Name: LeafIllocon
-// Dependencies: [19, 21, 13776, 13777, 13778, 6957, 5958, 2]
+// Dependencies: [19, 21, 13848, 13849, 13850, 7021, 6022, 2]
 // Exports: LeafIllocon
 
-// Module 13775 (LeafIllocon)
+// Module 13847 (LeafIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef13776 from "module_13776" /* 13776 */;
-import _modDef13777 from "module_13777" /* 13777 */;
-import _modDef13778 from "module_13778" /* 13778 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import react_native from "react-native" /* 7021 */;
+import _modDef13848 from "module_13848" /* 13848 */;
+import _modDef13849 from "module_13849" /* 13849 */;
+import _modDef13850 from "module_13850" /* 13850 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13776 };
+let obj2 = { uri: _modDef13848 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13777 };
-({ uri: _modDef13777 });
-obj[3] = { uri: _modDef13778 };
-({ uri: _modDef13778 });
+obj[2] = { uri: _modDef13849 };
+({ uri: _modDef13849 });
+obj[3] = { uri: _modDef13850 };
+({ uri: _modDef13850 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LeafIllocon.native.tsx");
 
@@ -43,6 +43,6 @@ export function LeafIllocon(size) {
   }, items);
   obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
   FastImageDefault;
-  obj2 = num(6957);
+  obj2 = num(7021);
   return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
 }

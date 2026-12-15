@@ -1,21 +1,21 @@
-// Module ID: 8694
-// Function ID: 8695
+// Module ID: 8763
+// Function ID: 8764
 // Name: NativeSearchableSelectActionComponentUtils
-// Dependencies: [5093, 5150, 5115, 1389, 1071, 6181, 1257, 1418, 7700, 8695, 1089, 575, 8696, 6755, 2]
+// Dependencies: [5155, 5214, 5167, 1389, 1071, 6245, 1257, 1418, 7764, 8764, 1089, 575, 8765, 6819, 2]
 // Exports: getChannelIconData, transformSearchableSelectOptions
 
-// Module 8694 (NativeSearchableSelectActionComponentUtils)
+// Module 8763 (NativeSearchableSelectActionComponentUtils)
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6181 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
-import RoleIconUtils from "RoleIconUtils" /* 7700 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8695 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8696 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6245 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6819 */;
+import RoleIconUtils from "RoleIconUtils" /* 7764 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8764 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8765 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

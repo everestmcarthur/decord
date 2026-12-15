@@ -1,8 +1,8 @@
-// Module ID: 8867
-// Function ID: 8868
+// Module ID: 8936
+// Function ID: 8937
 // Dependencies: [2]
 
-// Module 8867
+// Module 8936
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/collectibles/previews/sample_profile_small-2x.png.js");

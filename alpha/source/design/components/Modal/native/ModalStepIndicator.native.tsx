@@ -1,17 +1,17 @@
-// Module ID: 12395
-// Function ID: 12396
+// Module ID: 12465
+// Function ID: 12466
 // Name: ModalStepIndicator
-// Dependencies: [19, 17, 21, 5244, 575, 1659, 5753, 5773, 1113, 2265, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 1659, 5817, 5837, 1113, 2265, 2]
 // Exports: ModalStepIndicator
 
-// Module 12395 (ModalStepIndicator)
+// Module 12465 (ModalStepIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2265 from "module_2265" /* 2265 */;
-import spring_spring from "spring/spring" /* 5773 */;
+import spring_spring from "spring/spring" /* 5837 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -49,10 +49,10 @@ function StepPill(isActive) {
     num2 = 1;
   }
   sharedValue = useSharedValue(num2);
-  const tmp6Result = isActive(5753);
+  const tmp6Result = isActive(5817);
   const token = tmp6Result.useToken(TEXT_BRAND);
   let items = [isActive, sharedValue];
-  const tmp6Result3 = isActive(5753);
+  const tmp6Result3 = isActive(5817);
   const token1 = tmp6Result3.useToken(BACKGROUND_MOD_STRONG);
   const effect = react.useEffect(() => {
     let num = 0;

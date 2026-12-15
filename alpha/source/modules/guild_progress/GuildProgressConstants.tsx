@@ -1,9 +1,9 @@
-// Module ID: 13497
-// Function ID: 13498
+// Module ID: 13569
+// Function ID: 13570
 // Name: GuildProgressConstants
 // Dependencies: [2]
 
-// Module 13497 (GuildProgressConstants)
+// Module 13569 (GuildProgressConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_progress/GuildProgressConstants.tsx");

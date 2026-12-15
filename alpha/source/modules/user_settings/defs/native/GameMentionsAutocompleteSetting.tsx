@@ -1,13 +1,13 @@
-// Module ID: 17511
-// Function ID: 17512
+// Module ID: 17585
+// Function ID: 17586
 // Name: GameMentionsAutocompleteSetting
-// Dependencies: [8486, 11884, 1113, 5068, 2]
+// Dependencies: [8555, 11954, 1113, 5130, 2]
 
-// Module 17511 (GameMentionsAutocompleteSetting)
+// Module 17585 (GameMentionsAutocompleteSetting)
 import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

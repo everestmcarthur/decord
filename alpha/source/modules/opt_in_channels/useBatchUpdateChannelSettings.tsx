@@ -1,16 +1,16 @@
-// Module ID: 11961
-// Function ID: 11962
+// Module ID: 12031
+// Function ID: 12032
 // Name: useBatchUpdateChannelSettings
-// Dependencies: [19, 7619, 6100, 1071, 572, 504, 7615, 11962, 11959, 2]
+// Dependencies: [19, 7683, 6164, 1071, 572, 504, 7679, 12032, 12029, 2]
 // Exports: default
 
-// Module 11961 (useBatchUpdateChannelSettings)
+// Module 12031 (useBatchUpdateChannelSettings)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7615 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7679 */;
 import react from "react" /* 19 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7683 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

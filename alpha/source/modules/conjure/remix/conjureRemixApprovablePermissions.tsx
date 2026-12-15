@@ -1,14 +1,14 @@
-// Module ID: 10830
-// Function ID: 10831
+// Module ID: 10901
+// Function ID: 10902
 // Name: conjureRemixApprovablePermissions
-// Dependencies: [2171, 5423, 5424, 7896, 2]
+// Dependencies: [2171, 5486, 5487, 7962, 2]
 // Exports: conjureRemixPublicApplicationId, default
 
-// Module 10830 (conjureRemixApprovablePermissions)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
+// Module 10901 (conjureRemixApprovablePermissions)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7962 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/remix/conjureRemixApprovablePermissions.tsx");

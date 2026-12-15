@@ -1,10 +1,10 @@
-// Module ID: 9920
-// Function ID: 9921
+// Module ID: 9991
+// Function ID: 9992
 // Name: fetchDeveloperApplications
 // Dependencies: [5, 2148, 1071, 572, 1287, 2]
 // Exports: fetchDeveloperApplications
 
-// Module 9920 (fetchDeveloperApplications)
+// Module 9991 (fetchDeveloperApplications)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;

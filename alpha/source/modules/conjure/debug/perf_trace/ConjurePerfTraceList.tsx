@@ -1,10 +1,10 @@
-// Module ID: 19546
-// Function ID: 19547
+// Module ID: 19650
+// Function ID: 19651
 // Name: ConjurePerfTraceList
 // Dependencies: [2]
 // Exports: filterPerfTraces, perfTraceExport
 
-// Module 19546 (ConjurePerfTraceList)
+// Module 19650 (ConjurePerfTraceList)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceList.tsx");

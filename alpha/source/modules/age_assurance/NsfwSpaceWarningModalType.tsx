@@ -1,9 +1,9 @@
-// Module ID: 5899
-// Function ID: 5900
+// Module ID: 5963
+// Function ID: 5964
 // Name: NsfwSpaceWarningModalType
 // Dependencies: [2]
 
-// Module 5899 (NsfwSpaceWarningModalType)
+// Module 5963 (NsfwSpaceWarningModalType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/NsfwSpaceWarningModalType.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 5805
-// Function ID: 5806
+// Module ID: 5869
+// Function ID: 5870
 // Name: ChannelRTCActionCreators
-// Dependencies: [1071, 572, 1258, 5621, 1108, 2]
+// Dependencies: [1071, 572, 1258, 5685, 1108, 2]
 
-// Module 5805 (ChannelRTCActionCreators)
+// Module 5869 (ChannelRTCActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

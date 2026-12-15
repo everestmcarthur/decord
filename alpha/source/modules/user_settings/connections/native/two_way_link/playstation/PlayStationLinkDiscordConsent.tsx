@@ -1,14 +1,14 @@
-// Module ID: 7958
-// Function ID: 7959
+// Module ID: 8024
+// Function ID: 8025
 // Name: PlayStationLinkDiscordConsent
-// Dependencies: [19, 7953, 1071, 7935, 21, 1506, 7938, 7959, 7937, 2]
+// Dependencies: [19, 8019, 1071, 8001, 21, 1506, 8004, 8025, 8003, 2]
 // Exports: PlayStationLinkDiscordConsent
 
-// Module 7958 (PlayStationLinkDiscordConsent)
+// Module 8024 (PlayStationLinkDiscordConsent)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import GameConsoleConstants from "GameConsoleConstants" /* 7935 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 7953 */;
+import GameConsoleConstants from "GameConsoleConstants" /* 8001 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8019 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -42,14 +42,14 @@ export function PlayStationLinkDiscordConsent(platformType) {
   }, items1);
   const tmp6 = PlatformTypes;
   if (platformType === PlatformTypes.PLAYSTATION_STAGING) {
-    PLAYSTATION_APPLICATION_ID = tmp(7938).ConsoleOAuthApplications.PLAYSTATION_STAGING_APPLICATION_ID;
+    PLAYSTATION_APPLICATION_ID = tmp(8004).ConsoleOAuthApplications.PLAYSTATION_STAGING_APPLICATION_ID;
   } else {
-    PLAYSTATION_APPLICATION_ID = tmp(7938).ConsoleOAuthApplications.PLAYSTATION_APPLICATION_ID;
+    PLAYSTATION_APPLICATION_ID = tmp(8004).ConsoleOAuthApplications.PLAYSTATION_APPLICATION_ID;
   }
   if (platformType === tmp6.PLAYSTATION_STAGING) {
-    PLAYSTATION = tmp(7959).ConsoleAuthorizationRedirectURIs.PLAYSTATION_STAGING;
+    PLAYSTATION = tmp(8025).ConsoleAuthorizationRedirectURIs.PLAYSTATION_STAGING;
   } else {
-    PLAYSTATION = tmp(7959).ConsoleAuthorizationRedirectURIs.PLAYSTATION;
+    PLAYSTATION = tmp(8025).ConsoleAuthorizationRedirectURIs.PLAYSTATION;
   }
-  return jsx(navigation(7937).TwoWayLinkDiscordConsent, { platformType, callbackCode, callbackState, clientId: PLAYSTATION_APPLICATION_ID, scopes: PLAYSTATION_CLIENT_SCOPES, onNext: callback, onError: callback1, redirectUri: PLAYSTATION });
+  return jsx(navigation(8003).TwoWayLinkDiscordConsent, { platformType, callbackCode, callbackState, clientId: PLAYSTATION_APPLICATION_ID, scopes: PLAYSTATION_CLIENT_SCOPES, onNext: callback, onError: callback1, redirectUri: PLAYSTATION });
 }

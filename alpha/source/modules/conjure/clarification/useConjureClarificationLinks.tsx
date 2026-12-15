@@ -1,16 +1,16 @@
-// Module ID: 19451
-// Function ID: 19452
+// Module ID: 19555
+// Function ID: 19556
 // Name: useConjureClarificationLinks
-// Dependencies: [5, 32, 19, 5423, 19283, 19180, 504, 5424, 19207, 2]
+// Dependencies: [5, 32, 19, 5486, 19390, 19248, 504, 5487, 19275, 2]
 // Exports: default
 
-// Module 19451 (useConjureClarificationLinks)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import conjureLinkedAppData from "conjureLinkedAppData" /* 19207 */;
+// Module 19555 (useConjureClarificationLinks)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
+import conjureLinkedAppData from "conjureLinkedAppData" /* 19275 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

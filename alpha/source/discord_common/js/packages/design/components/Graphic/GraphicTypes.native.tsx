@@ -1,10 +1,10 @@
-// Module ID: 5402
-// Function ID: 5403
+// Module ID: 5465
+// Function ID: 5466
 // Name: GraphicTypes
 // Dependencies: [2]
 // Exports: isAnimatedAsset, isImage, isRive
 
-// Module 5402 (GraphicTypes)
+// Module 5465 (GraphicTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Graphic/GraphicTypes.native.tsx");

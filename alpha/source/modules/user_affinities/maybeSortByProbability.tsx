@@ -1,11 +1,11 @@
-// Module ID: 8640
-// Function ID: 8641
+// Module ID: 8709
+// Function ID: 8710
 // Name: maybeSortByProbability
-// Dependencies: [8641, 2]
+// Dependencies: [8710, 2]
 // Exports: maybeSortByProbability
 
-// Module 8640 (maybeSortByProbability)
-import VoiceUserAffinityExperiment from "VoiceUserAffinityExperiment" /* 8641 */;
+// Module 8709 (maybeSortByProbability)
+import VoiceUserAffinityExperiment from "VoiceUserAffinityExperiment" /* 8710 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_affinities/maybeSortByProbability.tsx");

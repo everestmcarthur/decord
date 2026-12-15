@@ -1,33 +1,33 @@
-// Module ID: 8286
-// Function ID: 8287
+// Module ID: 8352
+// Function ID: 8353
 // Name: TrackingUtils
-// Dependencies: [6165, 5178, 8287, 8288, 5093, 8282, 5176, 8289, 8284, 1071, 5100, 1112, 8290, 5102, 8291, 11, 8292, 2]
+// Dependencies: [6229, 5241, 8353, 8354, 5155, 8348, 5239, 8355, 8350, 1071, 5161, 1112, 8356, 5163, 8357, 11, 8358, 2]
 // Exports: collectForumPostAnalyticsMetadata, convertSortOrderToReadableString, getForumChannelSessionId, getForumPostAttachmentMimetypes, getForumPostDraftAppliedTagIds, getForumPostDraftNumAttachments, getNumActiveThreads
 
-// Module 8286 (TrackingUtils)
+// Module 8352 (TrackingUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
-import DraftStore2 from "DraftStore" /* 8282 */;
-import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8290 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8291 */;
-import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8292 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
-import ThreadMembersStore from "ThreadMembersStore" /* 8287 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8288 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8284 */;
+import ChannelConstants from "ChannelConstants" /* 5161 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5163 */;
+import DraftStore2 from "DraftStore" /* 8348 */;
+import ForumSessionAnalyticsManagerDefault from "ForumSessionAnalyticsManager" /* 8356 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8357 */;
+import ForumPostAnalyticsManagerDefault from "ForumPostAnalyticsManager" /* 8358 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6229 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
+import ThreadMembersStore from "ThreadMembersStore" /* 8353 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8354 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8355 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8350 */;
 import size from "module_2" /* 2 */;
 
 const DraftStore = DraftStore2;
 let set;
 
-const f95359 = (content_type) => {
+const f95742 = (content_type) => {
   let str = content_type.content_type;
   if (str == null) {
     str = "unknown";
@@ -163,7 +163,7 @@ export function getForumPostAttachmentMimetypes(arg0) {
     items = [];
   } else {
     const attachments = firstMessage.attachments;
-    items = attachments.map(f95359);
+    items = attachments.map(f95742);
   }
   return items;
 }
@@ -284,7 +284,7 @@ export function collectForumPostAnalyticsMetadata(channelId) {
             items1 = [];
           } else {
             const attachments = firstMessage2.attachments;
-            items1 = attachments.map(f95359);
+            items1 = attachments.map(f95742);
           }
           tmp = obj2;
         }

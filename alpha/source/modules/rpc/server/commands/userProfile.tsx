@@ -1,17 +1,17 @@
-// Module ID: 16463
-// Function ID: 16464
+// Module ID: 16539
+// Function ID: 16540
 // Name: commands/userProfile
-// Dependencies: [5, 5920, 1071, 16428, 16403, 16464, 16429, 16465, 16411, 2]
+// Dependencies: [5, 5984, 1071, 16504, 16479, 16540, 16505, 16541, 16487, 2]
 
-// Module 16463 (commands/userProfile)
+// Module 16539 (commands/userProfile)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5920 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16403 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16428 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16429 */;
-import getFrameProfileContextDefault from "getFrameProfileContext" /* 16464 */;
+import Constants2 from "Constants" /* 5984 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16479 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16504 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16505 */;
+import getFrameProfileContextDefault from "getFrameProfileContext" /* 16540 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16411 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16487 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, userId;

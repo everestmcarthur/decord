@@ -1,14 +1,14 @@
-// Module ID: 18698
-// Function ID: 18699
+// Module ID: 18783
+// Function ID: 18784
 // Name: isHomeDrawerChannelMuted
-// Dependencies: [5178, 5097, 6100, 504, 2]
+// Dependencies: [5241, 5158, 6164, 504, 2]
 // Exports: useIsHomeDrawerChannelMuted
 
-// Module 18698 (isHomeDrawerChannelMuted)
+// Module 18783 (isHomeDrawerChannelMuted)
 import get_initialized from "get initialized" /* 504 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import ChannelRecord from "ChannelRecord" /* 5158 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const isThread = ChannelRecord.isThread;

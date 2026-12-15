@@ -1,34 +1,34 @@
-// Module ID: 15759
-// Function ID: 15760
+// Module ID: 15835
+// Function ID: 15836
 // Name: UserProfileActionSheet
-// Dependencies: [32, 19, 17, 5093, 5156, 1389, 8717, 7719, 1071, 7654, 21, 5244, 6996, 1659, 1634, 504, 8810, 7667, 7694, 8727, 5068, 8905, 9966, 8888, 15760, 15761, 14006, 8854, 8859, 8839, 8884, 15762, 1500, 6943, 8853, 6050, 5753, 575, 15758, 15763, 7862, 5145, 8807, 1258, 5416, 5418, 15764, 5671, 1506, 5813, 7653, 1188, 11569, 1113, 5304, 15765, 15766, 8274, 15767, 15770, 15871, 8832, 7658, 15992, 1197, 2]
+// Dependencies: [32, 19, 17, 5155, 5220, 1389, 8786, 7783, 1071, 7718, 21, 5307, 7060, 1659, 1634, 504, 8879, 7731, 7758, 8796, 5130, 8974, 10037, 8957, 15836, 15837, 14080, 8923, 8928, 8908, 8953, 15838, 1500, 7007, 8922, 6114, 5817, 575, 15834, 15839, 7927, 5209, 8876, 1258, 5479, 5481, 15840, 5735, 1506, 5877, 7717, 1188, 11639, 1113, 5367, 15841, 15842, 8340, 15843, 15846, 15947, 8901, 7722, 16068, 1197, 2]
 
-// Module 15759 (UserProfileActionSheet)
+// Module 15835 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import isChangelogUserDefault from "isChangelogUser" /* 5145 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import Constants2 from "Constants" /* 7719 */;
-import UserActionCreators from "UserActionCreators" /* 7862 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8807 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 8853 */;
-import ProfileFrameDefault from "ProfileFrame" /* 8854 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8859 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15763 */;
+import isChangelogUserDefault from "isChangelogUser" /* 5209 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
+import BottomSheetModal from "BottomSheetModal" /* 7060 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7718 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import Constants2 from "Constants" /* 7783 */;
+import UserActionCreators from "UserActionCreators" /* 7927 */;
+import openUserSettings from "openUserSettings" /* 8340 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8876 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 8922 */;
+import ProfileFrameDefault from "ProfileFrame" /* 8923 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 8928 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 15839 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 import UserStore from "UserStore" /* 1389 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

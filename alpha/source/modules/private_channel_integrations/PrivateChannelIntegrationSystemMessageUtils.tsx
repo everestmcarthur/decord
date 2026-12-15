@@ -1,10 +1,10 @@
-// Module ID: 8505
-// Function ID: 8506
+// Module ID: 8574
+// Function ID: 8575
 // Name: PrivateChannelIntegrationSystemMessageUtils
 // Dependencies: [1071, 1113, 2195, 2]
 // Exports: getPrivateChannelIntegrationAddedSystemMessageASTContent, getPrivateChannelIntegrationAddedSystemMessageContent, getPrivateChannelIntegrationRemovedSystemMessageASTContent, getPrivateChannelIntegrationRemovedSystemMessageContent
 
-// Module 8505 (PrivateChannelIntegrationSystemMessageUtils)
+// Module 8574 (PrivateChannelIntegrationSystemMessageUtils)
 import intl3 from "intl" /* 1113 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
 import Constants from "Constants" /* 1071 */;

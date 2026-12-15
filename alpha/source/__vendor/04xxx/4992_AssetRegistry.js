@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1119 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_settings/native", scales: [1], hash: "8a8aa97e2b0a4ed939bd5b20d425f15b", name: "ChannelReorder.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "067c5351d09e790cad0cc18b139636dc", name: "el.messages.067c5351d09e790cad0cc18b139636dc.compiled.messages", type: "jsona" });

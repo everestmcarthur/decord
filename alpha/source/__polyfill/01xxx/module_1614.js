@@ -27,11 +27,11 @@ export function useLinking(ref, enabled) {
   let current = enabled.getInitialURL;
   if (current === undefined) {
     current = function f() {
-      const f126114 = (arg0) => {
+      const f126617 = (arg0) => {
         const timerId = setTimeout(arg0, 150);
       };
-      const items = [filter.getInitialURL(), new Promise(f126114)];
-      new Promise(f126114);
+      const items = [filter.getInitialURL(), new Promise(f126617)];
+      new Promise(f126617);
       return race(items);
     };
   }

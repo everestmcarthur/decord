@@ -1,10 +1,10 @@
-// Module ID: 17175
-// Function ID: 17176
+// Module ID: 17249
+// Function ID: 17250
 // Name: useRecentOrbShopProducts
-// Dependencies: [5, 32, 19, 1073, 1088, 17176, 17177, 1076, 1077, 9578, 17178, 2]
+// Dependencies: [5, 32, 19, 1073, 1088, 17250, 17251, 1076, 1077, 9649, 17252, 2]
 // Exports: useRecentOrbShopProducts
 
-// Module 17175 (useRecentOrbShopProducts)
+// Module 17249 (useRecentOrbShopProducts)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

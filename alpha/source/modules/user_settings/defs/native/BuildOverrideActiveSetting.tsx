@@ -1,26 +1,26 @@
-// Module ID: 17981
-// Function ID: 17982
+// Module ID: 18055
+// Function ID: 18056
 // Name: BuildOverrideActiveSetting
-// Dependencies: [19, 11840, 21, 17785, 504, 12344, 16914, 5761, 17975, 1113, 2390, 5776, 8106, 10750, 11884, 13932, 2]
+// Dependencies: [19, 11910, 21, 17859, 504, 12414, 16990, 5825, 18049, 1113, 2390, 5840, 8172, 10821, 11954, 14006, 2]
 
-// Module 17981 (BuildOverrideActiveSetting)
+// Module 18055 (BuildOverrideActiveSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2390 from "module_2390" /* 2390 */;
-import SettingsIcon from "SettingsIcon" /* 10750 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12344 */;
-import RefreshIcon from "RefreshIcon" /* 13932 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16914 */;
-import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17785 */;
+import SettingsIcon from "SettingsIcon" /* 10821 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12414 */;
+import RefreshIcon from "RefreshIcon" /* 14006 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16990 */;
+import openBuildOverridesSettings from "openBuildOverridesSettings" /* 17859 */;
 import react from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 11840 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 11910 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
-const f115550 = () => {
+const f115951 = () => {
   const overrides = currentBuildOverride.getCurrentBuildOverride().overrides;
   let tmp;
   if (overrides != null) {
@@ -45,26 +45,26 @@ let obj = {
     let intl2;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    const stateFromStores = obj.useStateFromStores(items, f115550);
+    const stateFromStores = obj.useStateFromStores(items, f115951);
     const obj2 = useIsStaffOrDeveloperSettingPredicate;
     const staffOrDeveloperSettingPredicate = obj2.useStaffOrDeveloperSettingPredicate();
     let tmp6Result;
     if (null != stateFromStores) {
-      const Stack = tmp(5761).Stack;
+      const Stack = tmp(5825).Stack;
       const obj3 = { label: "" + intl.string(_modDef2390.d11XdP) + " ", value: stateFromStores.id };
-      const DevToolsContentSubLabel = tmp(17975).DevToolsContentSubLabel;
+      const DevToolsContentSubLabel = tmp(18049).DevToolsContentSubLabel;
       intl = tmp(1113).intl;
       const _HermesInternal = HermesInternal;
       const items1 = [React3(DevToolsContentSubLabel, obj3), ];
-      const Stack2 = tmp(5761).Stack;
+      const Stack2 = tmp(5825).Stack;
       const obj4 = { text: intl2.string(intl3.t.tX4xrt), variant: "secondary", onPress: build_overrides_BuildOverrideUtils.clearBuildOverride, grow: true, shrink: true };
-      const Button = tmp(5776).Button;
+      const Button = tmp(5840).Button;
       intl2 = tmp(1113).intl;
       const items2 = [React3(Button, obj4), ];
       let tmp7Result = staffOrDeveloperSettingPredicate;
       if (tmp7Result) {
         const obj5 = { icon: React3(SettingsIcon.SettingsIcon, {}), accessibilityLabel: "Build Overrides", variant: "secondary", onPress: handleBuildOverrideActivePress };
-        const IconButton = tmp(8106).IconButton;
+        const IconButton = tmp(8172).IconButton;
         tmp7Result = tmp7(IconButton, obj5);
       }
       const obj6 = { spacing: 4, children: items1 };
@@ -79,7 +79,7 @@ let obj = {
     let currentBuildOverride;
     const items = [BuildOverrideStore];
     const obj = get_initialized;
-    return null != obj.useStateFromStores(items, f115550);
+    return null != obj.useStateFromStores(items, f115951);
   }
 };
 const createStaticResult = SettingBuilders.createStatic(obj);

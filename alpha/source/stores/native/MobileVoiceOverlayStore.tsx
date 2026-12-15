@@ -1,10 +1,10 @@
-// Module ID: 14470
-// Function ID: 14471
+// Module ID: 14544
+// Function ID: 14545
 // Name: MobileVoiceOverlayStore
 // Dependencies: [1071, 1258, 1381, 1631, 504, 572, 2]
 // Exports: isMobileOverlaySupported
 
-// Module 14470 (MobileVoiceOverlayStore)
+// Module 14544 (MobileVoiceOverlayStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

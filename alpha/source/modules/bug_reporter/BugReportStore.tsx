@@ -1,10 +1,10 @@
-// Module ID: 11010
-// Function ID: 11011
+// Module ID: 11081
+// Function ID: 11082
 // Name: BugReportStore
-// Dependencies: [5831, 2]
+// Dependencies: [5895, 2]
 
-// Module 11010 (BugReportStore)
-import ZustandStore from "ZustandStore" /* 5831 */;
+// Module 11081 (BugReportStore)
+import ZustandStore from "ZustandStore" /* 5895 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ isReportOpen: false }));

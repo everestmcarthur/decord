@@ -1,9 +1,9 @@
-// Module ID: 20330
-// Function ID: 20331
+// Module ID: 20435
+// Function ID: 20436
 // Name: ExistingUserAgeGateConstants
 // Dependencies: [2]
 
-// Module 20330 (ExistingUserAgeGateConstants)
+// Module 20435 (ExistingUserAgeGateConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/native/ExistingUserAgeGateConstants.tsx");

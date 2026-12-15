@@ -1,12 +1,12 @@
-// Module ID: 8791
-// Function ID: 8792
+// Module ID: 8860
+// Function ID: 8861
 // Name: Constants
-// Dependencies: [1071, 8792, 2]
+// Dependencies: [1071, 8861, 2]
 // Exports: getBadgeAssetFromCDN, getBadgeName
 
-// Module 8791 (Constants)
+// Module 8860 (Constants)
 import Constants from "Constants" /* 1071 */;
-import BadgeId from "BadgeId" /* 8792 */;
+import BadgeId from "BadgeId" /* 8861 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;

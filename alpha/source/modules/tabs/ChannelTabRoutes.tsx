@@ -1,26 +1,26 @@
-// Module ID: 13886
-// Function ID: 13887
+// Module ID: 13958
+// Function ID: 13959
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 5100, 1072, 5294, 1113, 2881, 4381, 2913, 3439, 1100, 5281, 2]
+// Dependencies: [1071, 5161, 1072, 5357, 1113, 2881, 4443, 2913, 3501, 1100, 5344, 2]
 // Exports: getChannelTabPage, getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 13886 (ChannelTabRoutes)
+// Module 13958 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import _mod1100 from "module_1100" /* 1100 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import _modDef2913 from "module_2913" /* 2913 */;
-import _modDef3439 from "module_3439" /* 3439 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import RouteUtils from "RouteUtils" /* 5294 */;
+import _modDef3501 from "module_3501" /* 3501 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import RouteUtils from "RouteUtils" /* 5357 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ChannelConstants from "ChannelConstants" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
 let c3;
 let tmp;
-const matchPathCompat = tmp(5281);
+const matchPathCompat = tmp(5344);
 function getRouteTabForLocation(location) {
   let pathname;
   let search;
@@ -157,7 +157,7 @@ let obj3 = {
   },
   my_projects() {
     const intl = intl2.intl;
-    return intl.string(_modDef4381.uk6jhJ);
+    return intl.string(_modDef4443.uk6jhJ);
   },
   notifications() {
     const intl = intl2.intl;
@@ -166,11 +166,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4443.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4443.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = intl2.intl;
@@ -210,7 +210,7 @@ obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef3439.vCzwM7);
+  return intl.string(_modDef3501.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = intl2.intl;

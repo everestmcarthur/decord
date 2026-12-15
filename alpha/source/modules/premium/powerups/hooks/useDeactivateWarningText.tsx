@@ -1,16 +1,16 @@
-// Module ID: 13575
-// Function ID: 13576
+// Module ID: 13647
+// Function ID: 13648
 // Name: useDeactivateWarningText
-// Dependencies: [19, 5622, 5150, 5115, 504, 7630, 8445, 1113, 2913, 2]
+// Dependencies: [19, 5686, 5214, 5167, 504, 7694, 8514, 1113, 2913, 2]
 // Exports: default
 
-// Module 13575 (useDeactivateWarningText)
+// Module 13647 (useDeactivateWarningText)
 import _modDef2913 from "module_2913" /* 2913 */;
-import Powerups from "Powerups" /* 8445 */;
+import Powerups from "Powerups" /* 8514 */;
 import react_mod from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5686 */;
+import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -137,7 +137,7 @@ export default function useDeactivateWarningText(arg0, skuId) {
     let tmp19 = stateFromStores1;
     ({ text: formatToPlainStringResult1, critical: skuId.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID });
     if (tmp19) {
-      tmp19 = tmp.skuId === tmp2(8445).GUILD_POWERUP_LEVEL_3_SKU_ID;
+      tmp19 = tmp.skuId === tmp2(8514).GUILD_POWERUP_LEVEL_3_SKU_ID;
     }
     if (tmp19) {
       const push = items.push;

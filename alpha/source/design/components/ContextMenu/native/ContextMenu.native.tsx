@@ -1,18 +1,18 @@
-// Module ID: 10052
-// Function ID: 10053
+// Module ID: 10123
+// Function ID: 10124
 // Name: ContextMenu
-// Dependencies: [19, 21, 1381, 1659, 5800, 10053, 5762, 1500, 10054, 5783, 5755, 10055, 5251, 1113, 10056, 1712, 7024, 5673, 5745, 2]
+// Dependencies: [19, 21, 1381, 1659, 5864, 10124, 5826, 1500, 10125, 5847, 5819, 10126, 5314, 1113, 10127, 1712, 7088, 5737, 5809, 2]
 // Exports: ContextMenu
 
-// Module 10052 (ContextMenu)
+// Module 10123 (ContextMenu)
 import intl2 from "intl" /* 1113 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import react_native from "react-native" /* 5755 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
-import ContextMenuState from "ContextMenuState" /* 10054 */;
-import UID from "UID" /* 10055 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5809 */;
+import react_native from "react-native" /* 5819 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10124 */;
+import ContextMenuState from "ContextMenuState" /* 10125 */;
+import UID from "UID" /* 10126 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
@@ -161,17 +161,17 @@ export function ContextMenu(triggerOnLongPress) {
         const result = 2 * ContextMenuConstants.CONTEXT_MENU_ITEM_PADDING;
         const sum = result + ContextMenuConstants.CONTEXT_MENU_ITEM_GAP;
         if (null != tmp) {
-          num = tmp11(10053).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num = tmp11(10124).CONTEXT_MENU_ITEM_ICON_SIZE;
         } else {
           num = 0;
         }
         let num2 = 0;
         const sum1 = sum + num;
         if (null != tmp3) {
-          num2 = tmp11(10053).CONTEXT_MENU_ITEM_GAP + tmp11(10053).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num2 = tmp11(10124).CONTEXT_MENU_ITEM_GAP + tmp11(10124).CONTEXT_MENU_ITEM_ICON_SIZE;
         }
         const sum2 = sum1 + num2;
-        const match = str.match(tmp11(10053).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
+        const match = str.match(tmp11(10124).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
         let num3;
         if (match != null) {
           num3 = match.length;
@@ -249,7 +249,7 @@ export function ContextMenu(triggerOnLongPress) {
     obj3.showContextMenu(size);
     const obj4 = PlatformUtils;
     if (obj4.isAndroid()) {
-      const AccessibilityAnnouncer = tmp3(5251).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp3(5314).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp3(1113).intl;
       announce(intl.string(intl2.t.ZqK0uI));
@@ -606,7 +606,7 @@ export function ContextMenu(triggerOnLongPress) {
     onPanGestureEnd.__initData = tmp4;
     const tmp8 = flag;
     if (tmp8) {
-      const Gesture2 = tmp2(7024).Gesture;
+      const Gesture2 = tmp2(7088).Gesture;
       const PanResult = Gesture2.Pan();
       const items2 = [closure_12, , ];
       const onUpdate2 = PanResult.enabled(flag5).onUpdate;
@@ -628,7 +628,7 @@ export function ContextMenu(triggerOnLongPress) {
       ContextMenuNativeTsx6.__initData = tmp36;
       const onUpdate2Result = onUpdate2(ContextMenuNativeTsx6);
       const onEndResult = onUpdate2Result.onEnd(onPanGestureEnd);
-      const Gesture3 = tmp2(7024).Gesture;
+      const Gesture3 = tmp2(7088).Gesture;
       const LongPressResult = Gesture3.LongPress();
       const enabledResult1 = LongPressResult.enabled(tmp32);
       const minDurationResult = enabledResult1.minDuration(ContextMenuConstants.CONTEXT_MENU_LONG_PRESS_DURATION_MS);
@@ -655,11 +655,11 @@ export function ContextMenu(triggerOnLongPress) {
       ContextMenuNativeTsx7.__workletHash = 8112947832354;
       ContextMenuNativeTsx7.__initData = tmp44;
       const onStartResult = onStart(ContextMenuNativeTsx7);
-      const Gesture4 = tmp2(7024).Gesture;
+      const Gesture4 = tmp2(7088).Gesture;
       return Gesture4.Simultaneous(onStartResult, onEndResult);
     } else {
       let onStartResult1;
-      const Gesture = tmp2(7024).Gesture;
+      const Gesture = tmp2(7088).Gesture;
       if (flag2) {
         const items6 = [length, callback3];
         c0 = undefined;

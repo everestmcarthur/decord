@@ -1,23 +1,23 @@
-// Module ID: 10504
-// Function ID: 10505
+// Module ID: 10575
+// Function ID: 10576
 // Name: GiftingBadgeInfoActionSheet
-// Dependencies: [19, 17, 5245, 8907, 1071, 21, 5244, 575, 1634, 504, 8792, 1258, 7653, 5762, 1113, 2977, 10505, 10506, 2]
+// Dependencies: [19, 17, 5308, 8976, 1071, 21, 5307, 575, 1634, 504, 8861, 1258, 7717, 5826, 1113, 2977, 10576, 10577, 2]
 // Exports: default
 
-// Module 10504 (GiftingBadgeInfoActionSheet)
+// Module 10575 (GiftingBadgeInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
 import _modDef2977 from "module_2977" /* 2977 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8907 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10505 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10506 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 8976 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10576 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10577 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -139,7 +139,7 @@ export default function GiftingBadgeInfoActionSheet() {
         const tmp13 = React4;
         if (tmp13Result) {
           const obj6 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef2977.qvx9E4, obj7) };
-          const Text = tmp8(5762).Text;
+          const Text = tmp8(5826).Text;
           intl = tmp8(1113).intl;
           obj7 = { count: tmp4 };
           tmp13Result = tmp13(Text, obj6);

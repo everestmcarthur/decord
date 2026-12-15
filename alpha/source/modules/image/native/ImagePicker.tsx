@@ -1,20 +1,20 @@
-// Module ID: 6583
-// Function ID: 6584
+// Module ID: 6647
+// Function ID: 6648
 // Name: ImagePicker
-// Dependencies: [1193, 1082, 1381, 6584, 6585, 575, 6587, 1113, 2]
+// Dependencies: [1193, 1082, 1381, 6648, 6649, 575, 6651, 1113, 2]
 
-// Module 6583 (ImagePicker)
+// Module 6647 (ImagePicker)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl7 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import launchCameraAll from "launchCamera" /* 6585 */;
-import react_nativeDefault from "react-native" /* 6587 */;
+import launchCameraAll from "launchCamera" /* 6649 */;
+import react_nativeDefault from "react-native" /* 6651 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
 import size_mod from "module_2" /* 2 */;
 
 let tmp5;
-const ImagePickerUtils = tmp5(6584);
+const ImagePickerUtils = tmp5(6648);
 const ThemeTypes = Constants.ThemeTypes;
 let obj = {
   launchImageLibrary(mediaType, arg1) {

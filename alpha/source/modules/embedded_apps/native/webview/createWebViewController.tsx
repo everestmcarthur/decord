@@ -1,18 +1,18 @@
-// Module ID: 14348
-// Function ID: 14349
+// Module ID: 14422
+// Function ID: 14423
 // Name: createWebViewController
-// Dependencies: [5, 14349, 1071, 5920, 8056, 14350, 1244, 14351, 14354, 14353, 1108, 2]
+// Dependencies: [5, 14423, 1071, 5984, 8122, 14424, 1244, 14425, 14428, 14427, 1108, 2]
 // Exports: default
 
-// Module 14348 (createWebViewController)
+// Module 14422 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import bridgeProtocol from "bridgeProtocol" /* 14353 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14354 */;
+import bridgeProtocol from "bridgeProtocol" /* 14427 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14428 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14349 */;
-import Constants from "Constants" /* 5920 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14423 */;
+import Constants from "Constants" /* 5984 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

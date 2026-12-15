@@ -1,22 +1,22 @@
-// Module ID: 9823
-// Function ID: 9824
+// Module ID: 9895
+// Function ID: 9896
 // Name: FriendSuggestionStore
-// Dependencies: [1408, 1389, 12, 9824, 9825, 504, 572, 2]
+// Dependencies: [1408, 1389, 12, 9896, 9897, 504, 572, 2]
 // Exports: transformFriendSuggestions
 
-// Module 9823 (FriendSuggestionStore)
+// Module 9895 (FriendSuggestionStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9824 */;
-import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9825 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9896 */;
+import maybeDispatchDevOnlyDummyFriendSuggestionsDefault from "maybeDispatchDevOnlyDummyFriendSuggestions" /* 9897 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 
-const f99014 = function(contact_names) {
+const f99400 = function(contact_names) {
   let name;
   let tmp7;
   if (null != contact_names.contact_names) {
@@ -37,7 +37,7 @@ const f99014 = function(contact_names) {
     return obj;
   }
 };
-const f99015 = (key) => key.key;
+const f99401 = (key) => key.key;
 const React3 = {};
 let friendSuggestionCount = 0;
 let c6 = false;
@@ -121,8 +121,8 @@ let obj = {
     suggestions = suggestions.suggestions;
     let obj = _modDef12;
     const chainResult = obj.chain(suggestions);
-    const mapped = chainResult.map(f99014);
-    const iter = mapped.keyBy(f99015);
+    const mapped = chainResult.map(f99400);
+    const iter = mapped.keyBy(f99401);
     closure_4 = iter.value();
     const obj3 = _modDef12;
     friendSuggestionCount = obj3.keys(closure_4).length;
@@ -139,7 +139,7 @@ export default friendSuggestionStore;
 export function transformFriendSuggestions(arg0) {
   const obj = _modDef12;
   const chainResult = obj.chain(arg0);
-  const mapped = chainResult.map(f99014);
-  const iter = mapped.keyBy(f99015);
+  const mapped = chainResult.map(f99400);
+  const iter = mapped.keyBy(f99401);
   return iter.value();
 }

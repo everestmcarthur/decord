@@ -1,13 +1,13 @@
-// Module ID: 10838
-// Function ID: 10839
+// Module ID: 10909
+// Function ID: 10910
 // Name: ConjurePatchNotesChannel
-// Dependencies: [1113, 4381, 510, 2]
+// Dependencies: [1113, 4443, 510, 2]
 // Exports: formatPlaySuffix, lastPatchNotesChannel, rememberPatchNotesChannel
 
-// Module 10838 (ConjurePatchNotesChannel)
+// Module 10909 (ConjurePatchNotesChannel)
 import Storage3 from "Storage" /* 510 */;
 import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+import _modDef4443 from "module_4443" /* 4443 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -20,7 +20,7 @@ export const PLAY_LINE_CHANNEL_PLACEHOLDER = combined;
 export function formatPlaySuffix(PLAY_LINE_CHANNEL_PLACEHOLDER) {
   const intl = intl2.intl;
   const obj = { channel: PLAY_LINE_CHANNEL_PLACEHOLDER };
-  return "\n\n" + intl.formatToPlainString(_modDef4381["2ECgBx"], obj);
+  return "\n\n" + intl.formatToPlainString(_modDef4443["2ECgBx"], obj);
 }
 export function lastPatchNotesChannel(applicationId) {
   const Storage = Storage3.Storage;

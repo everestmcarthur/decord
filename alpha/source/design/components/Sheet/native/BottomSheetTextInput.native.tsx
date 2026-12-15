@@ -1,14 +1,14 @@
-// Module ID: 9239
-// Function ID: 9240
+// Module ID: 9310
+// Function ID: 9311
 // Name: Sheet/BottomSheetTextInput
-// Dependencies: [19, 21, 6995, 6993, 9240, 2]
+// Dependencies: [19, 21, 7059, 7057, 9311, 2]
 // Exports: BottomSheetTextInput
 
-// Module 9239 (Sheet/BottomSheetTextInput)
+// Module 9310 (Sheet/BottomSheetTextInput)
 import Fragment from "Fragment" /* 21 */;
-import NativeTextInput from "NativeTextInput" /* 6993 */;
-import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 6995 */;
-import void_TextInput_TextInputDefault from "void/TextInput/TextInput" /* 9240 */;
+import NativeTextInput from "NativeTextInput" /* 7057 */;
+import useBottomSheetKeyboardHandlingDefault from "useBottomSheetKeyboardHandling" /* 7059 */;
+import void_TextInput_TextInputDefault from "void/TextInput/TextInput" /* 9311 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

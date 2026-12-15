@@ -1,24 +1,24 @@
-// Module ID: 15767
-// Function ID: 15768
+// Module ID: 15843
+// Function ID: 15844
 // Name: NonUserBotProfileContent
-// Dependencies: [19, 17, 7719, 7654, 21, 8886, 8905, 5857, 5299, 8891, 15762, 15768, 1634, 8884, 8795, 7701, 5952, 15769, 1659, 8901, 14836, 1113, 14846, 2]
+// Dependencies: [19, 17, 7783, 7718, 21, 8955, 8974, 5921, 5362, 8960, 15838, 15844, 1634, 8953, 8864, 7765, 6016, 15845, 1659, 8970, 14912, 1113, 14922, 2]
 
-// Module 15767 (NonUserBotProfileContent)
+// Module 15843 (NonUserBotProfileContent)
 import react_native from "react-native" /* 17 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import useProfileThemeDefault from "useProfileTheme" /* 8884 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8886 */;
-import useBadgesDefault from "useBadges" /* 8891 */;
-import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14836 */;
-import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14846 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15762 */;
-import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15768 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 5921 */;
+import ToastUtils from "ToastUtils" /* 6016 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7718 */;
+import ClipboardUtils from "ClipboardUtils" /* 7765 */;
+import useProfileThemeDefault from "useProfileTheme" /* 8953 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8955 */;
+import useBadgesDefault from "useBadges" /* 8960 */;
+import UserProfilePrimaryInfoDefault from "UserProfilePrimaryInfo" /* 14912 */;
+import UserProfileAboutMeCardDefault from "UserProfileAboutMeCard" /* 14922 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 15838 */;
+import useUserProfileOverscrollStylesDefault from "useUserProfileOverscrollStyles" /* 15844 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7719 */;
+import Constants from "Constants" /* 7783 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ const memoResult = react.memo(function NonUserBotProfileContent(scrollPosition) 
   importDefault = undefined;
   scrollPosition = scrollPosition.scrollPosition;
   const tmp3 = UserProfileSharedStylesDefault();
-  let obj = trackUserProfileAction(8905);
+  let obj = trackUserProfileAction(8974);
   trackUserProfileAction = obj.useUserProfileAnalyticsContext().trackUserProfileAction;
   let guild_id;
   const useName = NicknameUtilsDefault.useName;
@@ -84,18 +84,18 @@ const memoResult = react.memo(function NonUserBotProfileContent(scrollPosition) 
   const bottom = tmp(1634)().bottom;
   ({ theme, primaryColor, secondaryColor } = useProfileThemeDefault({ user, displayProfile }));
   useProfileThemeDefault({ user, displayProfile });
-  const tmp4Result = trackUserProfileAction(8795);
+  const tmp4Result = trackUserProfileAction(8864);
   const userProfileColors = tmp4Result.useUserProfileColors({ theme, primaryColor, secondaryColor });
   if (null == user) {
     return null;
   } else {
     let obj2 = { user, displayProfile, bannerHeight: tmp10, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-    const items = [closure_7(tmp(15769), obj2), ];
+    const items = [closure_7(tmp(15845), obj2), ];
     const obj3 = { style: contentAnimatedStyle, children: items1 };
     View = tmp(1659).View;
     const obj4 = { user, guildId, backgroundColor: tmp14, disableStatus: true };
     guildId = undefined;
-    const OpenableUserProfileAvatar = tmp4(8901).OpenableUserProfileAvatar;
+    const OpenableUserProfileAvatar = tmp4(8970).OpenableUserProfileAvatar;
     const tmp24 = closure_9;
     if (displayProfile != null) {
       guildId = displayProfile.guildId;

@@ -1,16 +1,16 @@
-// Module ID: 16385
-// Function ID: 16386
+// Module ID: 16461
+// Function ID: 16462
 // Name: AccessibilityCallManager
-// Dependencies: [502, 5093, 5186, 1389, 1381, 5068, 5858, 5251, 1113, 2127, 572, 2]
+// Dependencies: [502, 5155, 5249, 1389, 1381, 5130, 5922, 5314, 1113, 2127, 572, 2]
 
-// Module 16385 (AccessibilityCallManager)
+// Module 16461 (AccessibilityCallManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useChannelName from "useChannelName" /* 5858 */;
+import useChannelName from "useChannelName" /* 5922 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 import LifecycleManager from "LifecycleManager" /* 2127 */;
 import size from "module_2" /* 2 */;

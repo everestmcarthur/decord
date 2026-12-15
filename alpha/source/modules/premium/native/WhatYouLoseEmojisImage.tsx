@@ -1,27 +1,27 @@
-// Module ID: 10332
-// Function ID: 10333
+// Module ID: 10403
+// Function ID: 10404
 // Name: WhatYouLoseEmojisImage
-// Dependencies: [19, 21, 10333, 10334, 5958, 6957, 2]
+// Dependencies: [19, 21, 10404, 10405, 6022, 7021, 2]
 // Exports: WhatYouLoseEmojisImage
 
-// Module 10332 (WhatYouLoseEmojisImage)
+// Module 10403 (WhatYouLoseEmojisImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef10333 from "module_10333" /* 10333 */;
-import _modDef10334 from "module_10334" /* 10334 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import react_native from "react-native" /* 7021 */;
+import _modDef10404 from "module_10404" /* 10404 */;
+import _modDef10405 from "module_10405" /* 10405 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10333 };
+let obj2 = { uri: _modDef10404 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef10333 };
-({ uri: _modDef10333 });
-obj[3] = { uri: _modDef10334 };
+obj[2] = { uri: _modDef10404 };
+({ uri: _modDef10404 });
+obj[3] = { uri: _modDef10405 };
 let closure_5 = { width: 180.5, height: 88 };
-({ uri: _modDef10334 });
+({ uri: _modDef10405 });
 const result = size.fileFinishedImporting("modules/premium/native/WhatYouLoseEmojisImage.tsx");
 
 export function WhatYouLoseEmojisImage(style) {

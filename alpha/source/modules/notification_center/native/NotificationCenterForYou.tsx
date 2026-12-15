@@ -1,30 +1,30 @@
-// Module ID: 18895
-// Function ID: 18896
+// Module ID: 18981
+// Function ID: 18982
 // Name: NotificationCenterForYou
-// Dependencies: [32, 19, 17, 9092, 5432, 1389, 9095, 18896, 1071, 10440, 6101, 21, 9096, 1507, 5415, 5068, 1500, 9112, 18897, 504, 18899, 18347, 5887, 11, 9097, 5986, 1091, 5904, 12, 1258, 18898, 18900, 5769, 1266, 18901, 18902, 2]
+// Dependencies: [32, 19, 17, 9163, 5495, 1389, 9166, 18982, 1071, 10511, 6165, 21, 9167, 1507, 5478, 5130, 1500, 9183, 18983, 504, 18985, 18432, 5951, 11, 9168, 6050, 1091, 5968, 12, 1258, 18984, 18986, 5833, 1266, 18987, 18988, 2]
 // Exports: NotificationCenterForYou
 
-// Module 18895 (NotificationCenterForYou)
+// Module 18981 (NotificationCenterForYou)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import parseURLDefault from "parseURL" /* 5986 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9096 */;
-import NotificationCenterUtils from "NotificationCenterUtils" /* 9097 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18898 */;
-import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18900 */;
+import parseURLDefault from "parseURL" /* 6050 */;
+import ReadStateConstants from "ReadStateConstants" /* 6165 */;
+import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9167 */;
+import NotificationCenterUtils from "NotificationCenterUtils" /* 9168 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 18984 */;
+import NotificationCenterStoreActions from "NotificationCenterStoreActions" /* 18986 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9163 */;
+import ReadStateStore from "ReadStateStore" /* 5495 */;
 import UserStore from "UserStore" /* 1389 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9095 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 18896 */;
-import MainTabsConstants from "MainTabsConstants" /* 10440 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9166 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 18982 */;
+import MainTabsConstants from "MainTabsConstants" /* 10511 */;
 import size from "module_2" /* 2 */;
 
 let set2;
@@ -189,7 +189,7 @@ export const NotificationCenterForYou = (panelVariant) => {
     let arr7;
     let arr8;
     let ref2;
-    const f144266 = (id, id2) => {
+    const f144844 = (id, id2) => {
       const obj = arr8(items2[23]);
       return -1 * obj.compare(id.id, id2.id);
     };
@@ -287,9 +287,9 @@ export const NotificationCenterForYou = (panelVariant) => {
           current3.add(kind.id);
         }
       });
-      const sorted = items1.sort(f144266);
-      const sorted1 = items2.sort(f144266);
-      const sorted2 = items3.sort(f144266);
+      const sorted = items1.sort(f144844);
+      const sorted1 = items2.sort(f144844);
+      const sorted2 = items3.sort(f144844);
       let obj = currentNavigationRouteName(setting[28]);
       const tmp20 = memo(obj.partition(items1, (type) => {
         const tmp = type.type === id(items2[12]).NotificationCenterLocalItems.INCOMING_FRIEND_REQUESTS && type.acked;

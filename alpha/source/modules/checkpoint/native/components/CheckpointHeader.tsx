@@ -1,27 +1,27 @@
-// Module ID: 12936
-// Function ID: 12937
+// Module ID: 13008
+// Function ID: 13009
 // Name: CheckpointHeader
-// Dependencies: [17, 12639, 6173, 21, 5244, 575, 5673, 5809, 6203, 6204, 1634, 504, 12937, 6826, 12876, 12667, 12647, 1113, 6941, 2]
+// Dependencies: [17, 12711, 6237, 21, 5307, 575, 5737, 5873, 6267, 6268, 1634, 504, 13009, 6890, 12948, 12739, 12719, 1113, 7005, 2]
 // Exports: default
 
-// Module 12936 (CheckpointHeader)
+// Module 13008 (CheckpointHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import _modDef6203 from "module_6203" /* 6203 */;
-import _modDef6204 from "module_6204" /* 6204 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 12647 */;
-import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12667 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12876 */;
-import CheckpointStore from "CheckpointStore" /* 12639 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import _modDef6267 from "module_6267" /* 6267 */;
+import _modDef6268 from "module_6268" /* 6268 */;
+import XSmallIcon from "XSmallIcon" /* 7005 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 12719 */;
+import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 12739 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 12948 */;
+import CheckpointStore from "CheckpointStore" /* 12711 */;
+import CheckpointConstants from "CheckpointConstants" /* 6237 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let CHECKPOINT_LOGO_SIZE;
@@ -62,11 +62,11 @@ export default function CheckpointHeader(logoAnimatedUri) {
   let t;
   logoAnimatedUri = logoAnimatedUri.logoAnimatedUri;
   if (logoAnimatedUri === undefined) {
-    logoAnimatedUri = _modDef6203;
+    logoAnimatedUri = _modDef6267;
   }
   let logoStaticUri = logoAnimatedUri.logoStaticUri;
   if (logoStaticUri === undefined) {
-    logoStaticUri = _modDef6204;
+    logoStaticUri = _modDef6268;
   }
   let color = logoAnimatedUri.color;
   if (color === undefined) {
@@ -78,9 +78,9 @@ export default function CheckpointHeader(logoAnimatedUri) {
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => isMuted.isMuted);
   if (stateFromStores) {
-    VoiceNormalIcon = tmp8(12937).VoiceXIcon;
+    VoiceNormalIcon = tmp8(13009).VoiceXIcon;
   } else {
-    VoiceNormalIcon = tmp8(6826).VoiceNormalIcon;
+    VoiceNormalIcon = tmp8(6890).VoiceNormalIcon;
   }
   const obj2 = { style: items1, children: items2 };
   items1 = [tmp5.nav, { marginTop: rect.top, marginLeft: rect.left, marginRight: rect.right }];

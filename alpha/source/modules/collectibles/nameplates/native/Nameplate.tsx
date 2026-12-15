@@ -1,16 +1,16 @@
-// Module ID: 8848
-// Function ID: 8849
+// Module ID: 8917
+// Function ID: 8918
 // Name: Nameplate
-// Dependencies: [19, 5245, 21, 5244, 504, 6050, 1659, 5788, 2115, 8849, 5789, 5958, 2]
+// Dependencies: [19, 5308, 21, 5307, 504, 6114, 1659, 5852, 2115, 8918, 5853, 6022, 2]
 // Exports: default
 
-// Module 8848 (Nameplate)
+// Module 8917 (Nameplate)
 import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import timing_timing from "timing/timing" /* 5852 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -68,7 +68,7 @@ function NameplateInner(isFocused) {
   const tmp4 = closure_7(flag3, isPressed, flag, flag2, flag5);
   const tmp5 = sharedValue;
   let num = 1;
-  const tmp6 = sharedValue(6050)();
+  const tmp6 = sharedValue(6114)();
   const useSharedValue = flag6(1659).useSharedValue;
   flag6(1659);
   if (flag6) {
@@ -105,7 +105,7 @@ function NameplateInner(isFocused) {
   const animatedStyle = tmpResult.useAnimatedStyle(NameplateTsx1);
   const tmpResult3 = tmp(2115);
   const backgroundGradientColors = tmpResult3.getBackgroundGradientColors(nameplate.palette, tmp6);
-  const tmpResult4 = tmp(8849);
+  const tmpResult4 = tmp(8918);
   const nameplateAssets = tmpResult4.getNameplateAssets(nameplate);
   let str = nameplateAssets.staticImageUrl;
   let tmp15 = true === flag7;
@@ -131,7 +131,7 @@ function NameplateInner(isFocused) {
     let num2 = 0;
     const obj3 = { style: tmp4.gradient, start: point, end: { x: 1, y: 0 }, colors: items5 };
     const tmp18 = closure_5;
-    const tmp5Result = tmp5(5789);
+    const tmp5Result = tmp5(5853);
     if (flag4) {
       num2 = -2;
     }
@@ -142,7 +142,7 @@ function NameplateInner(isFocused) {
   }
   items6 = [tmp18Result, ];
   const obj4 = { source: { uri: str }, style: tmp4.img, accessibilityRole: "image", enableAnimation: tmp15 };
-  items6[1] = closure_5(tmp5(5958), obj4);
+  items6[1] = closure_5(tmp5(6022), obj4);
   return tmp16(View, obj2);
 }
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

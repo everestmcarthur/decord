@@ -1,16 +1,16 @@
-// Module ID: 17019
-// Function ID: 17020
+// Module ID: 17093
+// Function ID: 17094
 // Name: FamilyCenterParentalControlsScreenTime
-// Dependencies: [17, 1071, 21, 5244, 575, 10927, 6857, 5762, 1113, 2881, 16972, 1506, 6948, 2]
+// Dependencies: [17, 1071, 21, 5307, 575, 10998, 6921, 5826, 1113, 2881, 17048, 1506, 7012, 2]
 // Exports: default
 
-// Module 17019 (FamilyCenterParentalControlsScreenTime)
+// Module 17093 (FamilyCenterParentalControlsScreenTime)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,12 +31,12 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  let obj = rule(10927);
+  let obj = rule(10998);
   const scheduleRuleDateRange = obj.getScheduleRuleDateRange(rule);
-  let obj2 = rule(10927);
+  let obj2 = rule(10998);
   const obj3 = { label: scheduleRuleDateRange, subLabel: obj2.formatDays(rule.days), trailing: closure_5(Text, { variant: "body-sm/medium", color: "text-subtle", children: stringResult }), arrow: !readOnly, onPress: fn };
-  const TableRow = rule(6857).TableRow;
-  Text = rule(5762).Text;
+  const TableRow = rule(6921).TableRow;
+  Text = rule(5826).Text;
   const enabled = rule.enabled;
   const intl = rule(1113).intl;
   const string = intl.string;

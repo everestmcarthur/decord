@@ -1,19 +1,22 @@
-// Module ID: 16981
-// Function ID: 16982
+// Module ID: 17057
+// Function ID: 17058
 // Name: FamilyCenterActivityPurchaseRowUtils
-// Dependencies: [8357, 8358, 1391, 2118, 1113, 2881, 1416, 2]
+// Dependencies: [8424, 8425, 1391, 2118, 1113, 2881, 1416, 2180, 2]
 // Exports: getAvatarDecorationPreviewUrl, getProfileEffectPreviewUrl, getPurchaseDisplayInfo, isGuildBoostSubscription
 
-// Module 16981 (FamilyCenterActivityPurchaseRowUtils)
+// Module 17057 (FamilyCenterActivityPurchaseRowUtils)
 import AvatarUtils from "AvatarUtils" /* 1416 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+import PremiumUtils from "PremiumUtils" /* 2180 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8357 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8358 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8424 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8425 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
+let metroImportAll;
+let metroImportDefault;
 let metroRequire;
 function getCollectibleTypeName(type) {
   if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
@@ -37,7 +40,7 @@ function getCollectibleTypeName(type) {
 }
 const isAvatarDecorationRecord = AvatarDecorationRecord.isAvatarDecorationRecord;
 const isProfileEffectRecord = ProfileEffectRecord.isProfileEffectRecord;
-({ PremiumSubscriptionSKUs: hasOwnProperty, SubscriptionPlanInfo: metroRequire } = PremiumConstants);
+({ PREMIUM_GUILD_SUBSCRIPTION_PLANS: hasOwnProperty, PREMIUM_PLANS: metroRequire, PremiumSubscriptionSKUs: metroImportDefault, SubscriptionPlanInfo: metroImportAll } = PremiumConstants);
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityPurchaseRowUtils.tsx");
 
 export const PREVIEW_SIZE = 40;
@@ -76,27 +79,33 @@ export function isGuildBoostSubscription(subscriptionPlanId) {
     return false;
   } else {
     let skuId;
-    if (metroRequire[subscriptionPlanId] != null) {
+    if (metroImportAll[subscriptionPlanId] != null) {
       skuId = tmp2.skuId;
     }
-    return skuId === hasOwnProperty.GUILD;
+    return skuId === metroImportDefault.GUILD;
   }
 }
 export function getPurchaseDisplayInfo(name, subscriptionPlanId) {
-  let displayName;
+  let displayName2;
   let typeName;
   const isSubscription = null != subscriptionPlanId;
   if (null != name) {
-    displayName = name.name;
+    displayName2 = name.name;
     typeName = getCollectibleTypeName(name.type);
-  } else if (isSubscription) {
-    if (null != subscriptionPlanId) {
+  } else {
+    const tmp2 = isSubscription && null != subscriptionPlanId;
+    if (tmp2) {
+      if (metroRequire.has(subscriptionPlanId)) {
+        const obj = PremiumUtils;
+        let displayName = obj.getDisplayName(subscriptionPlanId);
+        displayName2 = displayName;
+      }
       let name1;
-      if (metroRequire[subscriptionPlanId] != null) {
-        name1 = tmp4.name;
+      if (metroImportAll[subscriptionPlanId] != null) {
+        name1 = tmp10.name;
       }
       displayName = name1;
     }
   }
-  return { displayName, typeName, isSubscription };
+  return { displayName: displayName2, typeName, isSubscription };
 }

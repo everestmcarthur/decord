@@ -1,10 +1,10 @@
-// Module ID: 9859
-// Function ID: 9860
+// Module ID: 9930
+// Function ID: 9931
 // Name: QuestOrbMultiplierUtils
 // Dependencies: [2180, 1395, 1402, 2]
 // Exports: getQuestOrbMultiplierSource, shouldReceiveQuestOrbMultiplier
 
-// Module 9859 (QuestOrbMultiplierUtils)
+// Module 9930 (QuestOrbMultiplierUtils)
 import PerksStateUtils from "PerksStateUtils" /* 1395 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
 import size from "module_2" /* 2 */;

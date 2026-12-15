@@ -1,13 +1,13 @@
-// Module ID: 11205
-// Function ID: 11206
+// Module ID: 11275
+// Function ID: 11276
 // Name: FavoriteGIFCategoryUtils
-// Dependencies: [12, 11206, 1234, 2]
+// Dependencies: [12, 11276, 1234, 2]
 // Exports: addFavoriteGIFCategory, deleteFavoriteGIFCategory, getFavoriteGIFCategoryTiles, pickFavoriteGIFCategoryCover, renameFavoriteGIFCategory, reorderFavoriteGIFCategories, setFavoriteGIFInCategory
 
-// Module 11205 (FavoriteGIFCategoryUtils)
+// Module 11275 (FavoriteGIFCategoryUtils)
 import _modDef12 from "module_12" /* 12 */;
 import frecency_user_settings from "frecency_user_settings" /* 1234 */;
-import GifPickerUtils from "GifPickerUtils" /* 11206 */;
+import GifPickerUtils from "GifPickerUtils" /* 11276 */;
 import size from "module_2" /* 2 */;
 
 let map;

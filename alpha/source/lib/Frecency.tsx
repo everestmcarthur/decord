@@ -1,9 +1,9 @@
-// Module ID: 5463
-// Function ID: 5464
+// Module ID: 5527
+// Function ID: 5528
 // Name: Frecency
 // Dependencies: [12, 2175, 2]
 
-// Module 5463 (Frecency)
+// Module 5527 (Frecency)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef2175 from "module_2175" /* 2175 */;
 import size from "module_2" /* 2 */;

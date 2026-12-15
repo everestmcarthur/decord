@@ -1,12 +1,12 @@
-// Module ID: 11897
-// Function ID: 11898
+// Module ID: 11967
+// Function ID: 11968
 // Name: useShouldShowMutualInfo
-// Dependencies: [1389, 504, 11896, 2]
+// Dependencies: [1389, 504, 11966, 2]
 // Exports: default, getShouldShowMutualInfo
 
-// Module 11897 (useShouldShowMutualInfo)
+// Module 11967 (useShouldShowMutualInfo)
 import get_initialized from "get initialized" /* 504 */;
-import useIsUserProfileObfuscatedDefault from "useIsUserProfileObfuscated" /* 11896 */;
+import useIsUserProfileObfuscatedDefault from "useIsUserProfileObfuscated" /* 11966 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

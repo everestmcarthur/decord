@@ -1,17 +1,17 @@
-// Module ID: 18058
-// Function ID: 18059
+// Module ID: 18132
+// Function ID: 18133
 // Name: UserSettingsDesignSystemAnimatedAssetPicker
-// Dependencies: [32, 19, 17, 21, 5244, 575, 7709, 7652, 7421, 6996, 5762, 6946, 5671, 6949, 2]
+// Dependencies: [32, 19, 17, 21, 5307, 575, 7773, 7716, 7485, 7060, 5826, 7010, 5735, 7013, 2]
 // Exports: default
 
-// Module 18058 (UserSettingsDesignSystemAnimatedAssetPicker)
+// Module 18132 (UserSettingsDesignSystemAnimatedAssetPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

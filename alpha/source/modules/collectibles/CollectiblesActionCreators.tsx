@@ -1,37 +1,37 @@
-// Module ID: 8351
-// Function ID: 8352
+// Module ID: 8418
+// Function ID: 8419
 // Name: CollectiblesActionCreators
-// Dependencies: [5, 5765, 2196, 1389, 8352, 8366, 8367, 8368, 8369, 8373, 8354, 8379, 8380, 1073, 1071, 8394, 8395, 5416, 572, 8396, 8397, 8404, 1287, 5915, 8405, 8398, 8364, 8406, 8407, 1088, 8408, 2]
+// Dependencies: [5, 5829, 2196, 1389, 8419, 8433, 8434, 8435, 8436, 8440, 8421, 8446, 8447, 1073, 1071, 8461, 8462, 5479, 572, 8463, 8464, 8471, 1287, 5979, 8472, 8465, 8431, 8473, 8474, 1088, 8475, 2]
 // Exports: areRequestOptionsEqual, claimPremiumCollectiblesProduct, closeCollectiblesShop, dispatchOpenCollectiblesShop, fetchCollectiblesCategories, fetchCollectiblesMarketings, fetchCollectiblesPurchases, fetchCollectiblesSequencedOffers, fetchCollectiblesShopHome, isCollectiblesShopOpen, maybeFetchCollectiblesProduct, openCollectiblesShop, productDetailsOpened, restoreCollectiblesMarketingsFromCache, revealCollectiblesSequencedOffer, seedCollectiblesProductFromStandaloneLoad, setShopHomeConfigOverride, setSkipNumCategories, validateCollectiblesRecipient, validateCollectiblesRecipientsBatch
 
-// Module 8351 (CollectiblesActionCreators)
+// Module 8418 (CollectiblesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
-import CollectiblesDebugStore from "CollectiblesDebugStore" /* 8366 */;
-import CollectiblesCategoriesRecord from "CollectiblesCategoriesRecord" /* 8369 */;
-import CollectiblesShopHomeRecord from "CollectiblesShopHomeRecord" /* 8380 */;
-import LayerActionCreators from "LayerActionCreators" /* 8396 */;
-import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8397 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8398 */;
-import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8404 */;
-import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8406 */;
+import RootNavigationRef from "RootNavigationRef" /* 5479 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8431 */;
+import CollectiblesDebugStore from "CollectiblesDebugStore" /* 8433 */;
+import CollectiblesCategoriesRecord from "CollectiblesCategoriesRecord" /* 8436 */;
+import CollectiblesShopHomeRecord from "CollectiblesShopHomeRecord" /* 8447 */;
+import LayerActionCreators from "LayerActionCreators" /* 8463 */;
+import utils_CollectiblesUtils from "utils/CollectiblesUtils" /* 8464 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8465 */;
+import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8471 */;
+import CollectiblesMarketingReleaseType from "CollectiblesMarketingReleaseType" /* 8473 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
+import DevSettingsStore from "DevSettingsStore" /* 5829 */;
 import LocaleStore from "LocaleStore" /* 2196 */;
 import UserStore from "UserStore" /* 1389 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8367 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
-import CollectiblesMarketingRecord from "CollectiblesMarketingRecord" /* 8373 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8354 */;
-import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8379 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8434 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8435 */;
+import CollectiblesMarketingRecord from "CollectiblesMarketingRecord" /* 8440 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8421 */;
+import CollectiblesPurchaseRecord from "CollectiblesPurchaseRecord" /* 8446 */;
 import Constants from "Constants" /* 1071 */;
-import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8394 */;
-import CollectiblesShopStore from "CollectiblesShopStore" /* 8395 */;
+import CollectiblesShopHomeStore from "CollectiblesShopHomeStore" /* 8461 */;
+import CollectiblesShopStore from "CollectiblesShopStore" /* 8462 */;
 import size from "module_2" /* 2 */;
 
 let c2, closure_4, closure_5, closure_6, options, recipient_id;
@@ -1128,7 +1128,7 @@ export { openCollectiblesShop };
 export { openCollectiblesShopMobile };
 export function isCollectiblesShopOpen() {
   let isCollectiblesShopRoute;
-  obj = isCollectiblesShopRoute(5416);
+  obj = isCollectiblesShopRoute(5479);
   const rootNavigationRef = obj.getRootNavigationRef();
   let tmp2 = !(null == rootNavigationRef || !rootNavigationRef.isReady());
   const tmp = null == rootNavigationRef || !rootNavigationRef.isReady();

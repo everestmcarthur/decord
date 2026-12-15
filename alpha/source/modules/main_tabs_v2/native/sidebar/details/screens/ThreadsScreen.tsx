@@ -1,20 +1,20 @@
-// Module ID: 19693
-// Function ID: 19694
+// Module ID: 19798
+// Function ID: 19799
 // Name: ThreadsScreen
-// Dependencies: [19, 17, 5093, 1071, 1112, 21, 5244, 575, 7775, 7353, 11521, 5802, 19694, 563, 1507, 2]
+// Dependencies: [19, 17, 5155, 1071, 1112, 21, 5307, 575, 7839, 7417, 11591, 5866, 19799, 563, 1507, 2]
 
-// Module 19693 (ThreadsScreen)
+// Module 19798 (ThreadsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11521 */;
-import ThreadListDefault from "ThreadList" /* 19694 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7417 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11591 */;
+import ThreadListDefault from "ThreadList" /* 19799 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import createStyles from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -24,7 +24,7 @@ function ThreadsScreen(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(7775);
+  let obj = channel(7839);
   const canStartThread = obj.useCanStartThread(channel);
   const items = [channel];
   const insets = useSafeAreaInsetsKeyboardAwareDefault({ includeKeyboardHeight: true }).insets;

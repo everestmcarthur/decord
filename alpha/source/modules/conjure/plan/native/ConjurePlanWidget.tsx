@@ -1,18 +1,18 @@
-// Module ID: 19444
-// Function ID: 19445
+// Module ID: 19548
+// Function ID: 19549
 // Name: ConjurePlanWidget
-// Dependencies: [19, 502, 21, 5244, 575, 8886, 504, 7856, 15051, 2]
+// Dependencies: [19, 502, 21, 5307, 575, 8955, 504, 7921, 15127, 2]
 // Exports: default
 
-// Module 19444 (ConjurePlanWidget)
+// Module 19548 (ConjurePlanWidget)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7856 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8886 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15051 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 7921 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 8955 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15127 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

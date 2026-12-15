@@ -1,15 +1,15 @@
-// Module ID: 19537
-// Function ID: 19538
+// Module ID: 19641
+// Function ID: 19642
 // Name: ConjurePerfTraceFormat
-// Dependencies: [32, 19538, 1113, 4381, 7884, 19539, 2]
+// Dependencies: [32, 19642, 1113, 4443, 7950, 19643, 2]
 // Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
 
-// Module 19537 (ConjurePerfTraceFormat)
+// Module 19641 (ConjurePerfTraceFormat)
 import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7884 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19538 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19539 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7950 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19642 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19643 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -174,7 +174,7 @@ export function perfNodeTimeLabel(marker) {
 export function perfSmallerLabel(row) {
   const intl = intl2.intl;
   const obj = { count: row.count };
-  return intl.formatToPlainString(_modDef4381.nGUkob, obj);
+  return intl.formatToPlainString(_modDef4443.nGUkob, obj);
 }
 export function perfTickLabel(totalMs) {
   let str = "0";
@@ -323,25 +323,33 @@ export function perfCategoryTotal(stats, id) {
 }
 export { formatUsd };
 export function perfTraceDuration(trace) {
-  let str;
-  const obj = ConjurePerfTraceLayout;
-  const perfTraceRootResult = obj.perfTraceRoot(trace);
-  let end;
-  if (perfTraceRootResult != null) {
-    end = perfTraceRootResult.end;
-  }
-  if (null != end) {
-    const result = end / 1000;
-    const _HermesInternal = HermesInternal;
-    str = "" + result.toFixed(2) + "s";
+  if (null != trace.headline) {
+    const label = trace.headline.label;
+    const result = trace.headline.ms / 1000;
+    const _HermesInternal2 = HermesInternal;
+    return "" + label + " " + result.toFixed(2) + "s";
   } else {
-    str = "still running";
-    const tmpResult = ConjurePerfTraceLayout;
-    if (tmpResult.perfTraceInterrupted(trace)) {
-      str = "interrupted";
+    let str;
+    const obj4 = ConjurePerfTraceLayout;
+    const perfTraceRootResult = obj4.perfTraceRoot(trace);
+    let end;
+    const tmp5 = require;
+    if (perfTraceRootResult != null) {
+      end = perfTraceRootResult.end;
     }
+    if (null != end) {
+      const result1 = end / 1000;
+      const _HermesInternal = HermesInternal;
+      str = "" + result1.toFixed(2) + "s";
+    } else {
+      str = "still running";
+      const tmp5Result = tmp5(7950);
+      if (tmp5Result.perfTraceInterrupted(trace)) {
+        str = "interrupted";
+      }
+    }
+    return str;
   }
-  return str;
 }
 export function perfTraceSummary(trace) {
   const formatClockTime = ConjureTimeFormat.formatClockTime;

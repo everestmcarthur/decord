@@ -1,14 +1,14 @@
-// Module ID: 20597
-// Function ID: 20598
+// Module ID: 20703
+// Function ID: 20704
 // Name: WalletIcon
-// Dependencies: [19, 21, 575, 5957, 20598, 2]
+// Dependencies: [19, 21, 575, 6021, 20704, 2]
 // Exports: WalletIcon
 
-// Module 20597 (WalletIcon)
+// Module 20703 (WalletIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 20598 */;
+import BaseIconImage2 from "BaseIconImage" /* 6021 */;
+import AssetRegistry from "AssetRegistry" /* 20704 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

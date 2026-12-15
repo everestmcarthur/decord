@@ -1,12 +1,12 @@
-// Module ID: 9959
-// Function ID: 9960
+// Module ID: 10030
+// Function ID: 10031
 // Name: useIsFiveButtonLayout
-// Dependencies: [5093, 5115, 504, 9929, 9960, 9962, 9964, 2]
+// Dependencies: [5155, 5167, 504, 10000, 10031, 10033, 10035, 2]
 // Exports: useIsFiveButtonLayout
 
-// Module 9959 (useIsFiveButtonLayout)
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 10030 (useIsFiveButtonLayout)
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export function useIsFiveButtonLayout(id) {
     guild_id = null;
   }
   let guild_id1;
-  const tmp6 = guild_id(9960);
+  const tmp6 = guild_id(10031);
   if (stateFromStores != null) {
     guild_id1 = stateFromStores.guild_id;
   }
@@ -58,12 +58,12 @@ export function useIsFiveButtonLayout(id) {
     flag = false;
   }
   let id1;
-  const tmp5Result = guild_id(9962);
+  const tmp5Result = guild_id(10033);
   if (stateFromStores != null) {
     id1 = stateFromStores.id;
   }
   const tmp5ResultResult = tmp5Result(id1);
-  const tmp14 = guild_id(9964)();
+  const tmp14 = guild_id(10035)();
   if (isConnectedToVoiceChannel) {
     isConnectedToVoiceChannel = tmp6Result;
   }

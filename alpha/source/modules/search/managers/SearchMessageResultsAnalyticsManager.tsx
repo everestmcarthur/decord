@@ -1,12 +1,12 @@
-// Module ID: 13353
-// Function ID: 13354
+// Module ID: 13425
+// Function ID: 13426
 // Name: SearchMessageResultsAnalyticsManager
-// Dependencies: [1071, 13336, 5621, 2]
+// Dependencies: [1071, 13408, 5685, 2]
 
-// Module 13353 (SearchMessageResultsAnalyticsManager)
+// Module 13425 (SearchMessageResultsAnalyticsManager)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import SearchUtils from "SearchUtils" /* 13336 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
+import SearchUtils from "SearchUtils" /* 13408 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

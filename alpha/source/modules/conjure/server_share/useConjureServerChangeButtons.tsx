@@ -1,14 +1,14 @@
-// Module ID: 19473
-// Function ID: 19474
+// Module ID: 19577
+// Function ID: 19578
 // Name: useConjureServerChangeButtons
-// Dependencies: [5115, 7807, 5423, 4381, 504, 1113, 5425, 19221, 2]
+// Dependencies: [5167, 7871, 5486, 4443, 504, 1113, 5488, 19289, 2]
 // Exports: default
 
-// Module 19473 (useConjureServerChangeButtons)
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+// Module 19577 (useConjureServerChangeButtons)
+import _modDef4443 from "module_4443" /* 4443 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5486 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import ConjureChatStore from "ConjureChatStore" /* 7871 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -16,8 +16,8 @@ const ConjureProjectStore = ConjureProjectStore2;
 let _require, closure_0, dependencyMap, guild, importDefault;
 
 const isProjectOwner = ConjureProjectStore2.isProjectOwner;
-let obj = { add_to_server: _modDef4381["7SD3ul"], remove_from_server: _modDef4381.ErhKil, change_server: _modDef4381["1E5/ay"] };
-let obj2 = { add_to_server: _modDef4381["Wy+mGW"], remove_from_server: _modDef4381.vUWHZe, change_server: _modDef4381.MfnSEe };
+let obj = { add_to_server: _modDef4443["7SD3ul"], remove_from_server: _modDef4443.ErhKil, change_server: _modDef4443["1E5/ay"] };
+let obj2 = { add_to_server: _modDef4443["Wy+mGW"], remove_from_server: _modDef4443.vUWHZe, change_server: _modDef4443.MfnSEe };
 let result = size.fileFinishedImporting("modules/conjure/server_share/useConjureServerChangeButtons.tsx");
 
 export default function useConjureServerChangeButtons(arg0, action) {
@@ -54,7 +54,7 @@ export default function useConjureServerChangeButtons(arg0, action) {
   }, items3);
   if (stateFromStores1 == null) {
     const intl = tmp(1113).intl;
-    stateFromStores1 = intl.string(_modDef4381["6bhivN"]);
+    stateFromStores1 = intl.string(_modDef4443["6bhivN"]);
   }
   const tmpResult4 = require("useConjureProjectServerChange");
   let tmp8 = tmpResult4.useConjureProjectServerCandidates(arg0).length > 0;
@@ -217,7 +217,7 @@ export default function useConjureServerChangeButtons(arg0, action) {
   if (tmp14) {
     if (!tmp16) {
       const intl3 = tmp(1113).intl;
-      stringResult = intl3.string(_modDef4381.Kt9exT);
+      stringResult = intl3.string(_modDef4443.Kt9exT);
     }
     const obj4 = { project: stateFromStores, action: tmp19, latest: stateFromStores2, done: formatToPlainStringResult, note: stringResult };
     formatToPlainStringResult = null;
@@ -235,6 +235,6 @@ export default function useConjureServerChangeButtons(arg0, action) {
   stringResult = null;
   if (true === disabled) {
     const intl4 = tmp(1113).intl;
-    stringResult = intl4.string(_modDef4381.NXvmoQ);
+    stringResult = intl4.string(_modDef4443.NXvmoQ);
   }
 };

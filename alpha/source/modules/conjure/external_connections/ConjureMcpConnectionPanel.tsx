@@ -1,10 +1,10 @@
-// Module ID: 19228
-// Function ID: 19229
+// Module ID: 19296
+// Function ID: 19297
 // Name: ConjureMcpConnectionPanel
-// Dependencies: [32, 5, 19, 19229, 2]
+// Dependencies: [32, 5, 19, 19297, 2]
 // Exports: useMcpConnectionPanel
 
-// Module 19228 (ConjureMcpConnectionPanel)
+// Module 19296 (ConjureMcpConnectionPanel)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -40,8 +40,8 @@ class McpConnectionPanel {
   getState() {
     return this.state;
   }
-  mint(dependencyMap) {
-    let closure_0 = dependencyMap;
+  mint(arg0) {
+    let closure_0 = arg0;
     const self = this;
     return (async (arg0, value) => {
       if (c4 === 2) {
@@ -230,10 +230,10 @@ export function useMcpConnectionPanel(projectId) {
     }
   }, items);
   let obj = {
-    mint: react.useCallback((dependencyMap) => {
+    mint: react.useCallback((arg0) => {
       const current = ref.current;
       if (current != null) {
-        const mintResult = current.mint(dependencyMap);
+        const mintResult = current.mint(arg0);
         mintResult.catch(() => {
 
         });

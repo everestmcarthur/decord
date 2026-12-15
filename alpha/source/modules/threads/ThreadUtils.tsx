@@ -1,22 +1,22 @@
-// Module ID: 8317
-// Function ID: 8318
+// Module ID: 8383
+// Function ID: 8384
 // Name: ThreadUtils
-// Dependencies: [109, 5432, 6100, 5178, 1112, 1071, 1113, 8318, 5621, 1258, 8295, 7616, 1407, 504, 11, 2175, 2]
+// Dependencies: [109, 5495, 6164, 5241, 1112, 1071, 1113, 8384, 5685, 1258, 8361, 7680, 1407, 504, 11, 2175, 2]
 // Exports: getTimestampAccessibilityLabel, trackActiveThreadsPopoutOpened, trackThreadBrowserOpened, trackThreadBrowserTab, trackThreadNotificationSettingsUpdated, useLastMessageTimestamp
 
-// Module 8317 (ThreadUtils)
+// Module 8383 (ThreadUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import ThreadConstants from "ThreadConstants" /* 1112 */;
 import intl2 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import _modDef2175 from "module_2175" /* 2175 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8295 */;
-import getTimestampStringDefault from "getTimestampString" /* 8318 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8361 */;
+import getTimestampStringDefault from "getTimestampString" /* 8384 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
+import ReadStateStore from "ReadStateStore" /* 5495 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let _require;
 let c10;
 let c9;
 let tmp;
-const NotificationSettingsUtils = tmp(7616);
+const NotificationSettingsUtils = tmp(7680);
 function getAccessibilityLabelFormatter() {
   let intl;
   const time = { minutes: intl2.t["1Rcf/h"], hours: intl2.t.vgnx51, days: intl2.t.fNvE50, month: intl.string(intl2.t.P7Gygz) };

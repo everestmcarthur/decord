@@ -1,16 +1,16 @@
-// Module ID: 16410
-// Function ID: 16411
+// Module ID: 16486
+// Function ID: 16487
 // Name: activityInstanceConnectedParticipants
-// Dependencies: [5092, 1389, 5920, 1071, 5165, 5857, 7789, 1257, 16411, 12, 2]
+// Dependencies: [5154, 1389, 5984, 1071, 5229, 5921, 7853, 1257, 16487, 12, 2]
 // Exports: activityInstanceConnectedParticipants
 
-// Module 16410 (activityInstanceConnectedParticipants)
+// Module 16486 (activityInstanceConnectedParticipants)
 import Constants2 from "Constants" /* 1071 */;
-import transformUserDefault from "transformUser" /* 7789 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
+import transformUserDefault from "transformUser" /* 7853 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 5920 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16411 */;
+import Constants from "Constants" /* 5984 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16487 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

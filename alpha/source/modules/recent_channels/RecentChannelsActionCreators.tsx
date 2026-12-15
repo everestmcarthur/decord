@@ -1,12 +1,12 @@
-// Module ID: 11964
-// Function ID: 11965
+// Module ID: 12034
+// Function ID: 12035
 // Name: RecentChannelsActionCreators
-// Dependencies: [5, 1071, 5073, 1227, 572, 1258, 2]
+// Dependencies: [5, 1071, 5135, 1227, 572, 1258, 2]
 // Exports: bulkClearRecents
 
-// Module 11964 (RecentChannelsActionCreators)
+// Module 12034 (RecentChannelsActionCreators)
 import Constants from "Constants" /* 1071 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5135 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

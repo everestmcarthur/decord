@@ -1,9 +1,9 @@
-// Module ID: 9683
-// Function ID: 9684
+// Module ID: 9754
+// Function ID: 9755
 // Name: shop_gift_icon
 // Dependencies: [32, 1198, 2]
 
-// Module 9683 (shop_gift_icon)
+// Module 9754 (shop_gift_icon)
 import _mod1198 from "module_1198" /* 1198 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
-// Module ID: 19142
-// Function ID: 19143
+// Module ID: 19211
+// Function ID: 19212
 // Name: openConjureUnpublishUserAppAlert
-// Dependencies: [5, 32, 19, 2171, 21, 504, 10849, 1113, 4381, 5953, 5688, 5762, 5684, 2]
+// Dependencies: [5, 32, 19, 2171, 21, 504, 10920, 1113, 4443, 6017, 5752, 12616, 5826, 5748, 2]
 // Exports: default
 
-// Module 19142 (openConjureUnpublishUserAppAlert)
-import useAlertStore from "useAlertStore" /* 5684 */;
+// Module 19211 (openConjureUnpublishUserAppAlert)
+import useAlertStore from "useAlertStore" /* 5748 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -23,14 +23,13 @@ function ConjureUnpublishUserAppAlert(project) {
   let _undefined;
   let c1;
   let intl;
+  let intl2;
   let intl3;
-  let intl4;
   let items2;
-  let obj4;
-  let string;
+  let obj3;
+  let obj5;
   let tmp2;
   let tmp6Result;
-  let wve4kB;
   project = project.project;
   importDefault = undefined;
   let stateFromStores;
@@ -127,36 +126,31 @@ function ConjureUnpublishUserAppAlert(project) {
     }
     return name;
   }, items1);
-  let obj2 = { title: intl.formatToPlainString(require("module_4381").m8KWic, { app: stateFromStores }), content: string(wve4kB), extraContent: tmp6Result, actions: closure_9(closure_8, obj4) };
+  let obj2 = { title: intl.formatToPlainString(require("module_4443").m8KWic, { app: stateFromStores }), content: obj3.conjureUnpublishAppBody(project), extraContent: tmp6Result, actions: closure_9(closure_8, obj5) };
   const AlertModal = project(stateFromStores[10]).AlertModal;
   intl = project(stateFromStores[7]).intl;
-  let intl2 = project(stateFromStores[7]).intl;
-  string = intl2.string;
-  if ("guild" === project.install_scope) {
-    wve4kB = tmp7(tmp4[8])["6upWvS"];
-  } else {
-    wve4kB = tmp7(tmp4[8]).wve4kB;
-  }
+  obj3 = project(stateFromStores[11]);
   tmp6Result = undefined;
+  const tmp7 = importDefault;
   if (null != tmp2) {
-    let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", children: tmp2 };
-    tmp6Result = tmp6(tmp3(tmp4[11]).Text, obj3);
+    let obj4 = { variant: "body-sm/medium", color: "text-feedback-critical", children: tmp2 };
+    tmp6Result = tmp6(tmp3(tmp4[12]).Text, obj4);
   }
-  obj4 = { children: items2 };
-  let obj5 = {
+  obj5 = { children: items2 };
+  let obj6 = {
     variant: "destructive",
-    text: intl3.string(tmp7(tmp4[8]).GqcQyH),
+    text: intl2.string(tmp7(tmp4[8]).GqcQyH),
     onPress: function submit() {
       return obj(...arguments);
     }
   };
   const AlertActionButton = tmp3(tmp4[10]).AlertActionButton;
-  intl3 = tmp3(tmp4[7]).intl;
-  items2 = [tmp6(AlertActionButton, obj5), ];
-  let obj6 = { variant: "secondary", text: intl4.string(tmp3(tmp4[7]).t["ETE/oC"]) };
+  intl2 = tmp3(tmp4[7]).intl;
+  items2 = [tmp6(AlertActionButton, obj6), ];
+  let obj7 = { variant: "secondary", text: intl3.string(tmp3(tmp4[7]).t["ETE/oC"]) };
   const AlertActionButton2 = tmp3(tmp4[10]).AlertActionButton;
-  intl4 = tmp3(tmp4[7]).intl;
-  items2[1] = closure_7(AlertActionButton2, obj6);
+  intl3 = tmp3(tmp4[7]).intl;
+  items2[1] = closure_7(AlertActionButton2, obj7);
   return closure_7(AlertModal, obj2);
 }
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);

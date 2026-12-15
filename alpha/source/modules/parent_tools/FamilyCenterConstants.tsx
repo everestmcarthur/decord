@@ -1,16 +1,37 @@
-// Module ID: 8348
-// Function ID: 8349
+// Module ID: 8414
+// Function ID: 8415
 // Name: FamilyCenterConstants
 // Dependencies: [1088, 1080, 1113, 2881, 2]
 // Exports: ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER, FAMILY_CENTER_REQUEST_QR_CODE_URL, PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER
 
-// Module 8348 (FamilyCenterConstants)
+// Module 8414 (FamilyCenterConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
 import PathUtils from "utils/PathUtils" /* 1080 */;
 import size from "module_2" /* 2 */;
 
+function getPurchasesDescription(arg0, arg1) {
+  let stringResult1;
+  const intl = intl3.intl;
+  const string = intl.string;
+  const tmp = _modDef2881;
+  const tmp2 = arg1;
+  if (tmp2) {
+    let stringResult;
+    if (arg0) {
+      stringResult = string(tmp.MEIjba);
+    } else {
+      stringResult = string(tmp["6T6kjM"]);
+    }
+    stringResult1 = stringResult;
+  } else if (arg0) {
+    stringResult1 = string(tmp.cqIdqZ);
+  } else {
+    stringResult1 = string(tmp["85PtWu"]);
+  }
+  return stringResult1;
+}
 const result = 30 * DurationsDefault.Millis.SECOND;
 const result1 = 5 * DurationsDefault.Millis.MINUTE;
 const result2 = 5 * DurationsDefault.Millis.MINUTE;
@@ -281,36 +302,16 @@ const items7 = [
       const intl = intl3.intl;
       return intl.string(_modDef2881.NMYKsh);
     },
-    tooltipDescription(arg0) {
-      let stringResult;
-      const intl = intl3.intl;
-      const string = intl.string;
-      const tmp = _modDef2881;
-      const tmp2 = arg0;
-      if (tmp2) {
-        stringResult = string(tmp.cqIdqZ);
-      } else {
-        stringResult = string(tmp["85PtWu"]);
-      }
-      return stringResult;
+    tooltipDescription(arg0, arg1) {
+      return getPurchasesDescription(arg0, arg1);
     },
     sectionHeader(amount) {
       const intl = intl3.intl;
       const obj = { amount };
       return intl.formatToPlainString(_modDef2881.FPViWL, obj);
     },
-    sectionDescription(arg0) {
-      let stringResult;
-      const intl = intl3.intl;
-      const string = intl.string;
-      const tmp = _modDef2881;
-      const tmp2 = arg0;
-      if (tmp2) {
-        stringResult = string(tmp.cqIdqZ);
-      } else {
-        stringResult = string(tmp["85PtWu"]);
-      }
-      return stringResult;
+    sectionDescription(arg0, arg1) {
+      return getPurchasesDescription(arg0, arg1);
     }
   }
 ];
@@ -323,18 +324,36 @@ const items8 = [
       const intl = intl3.intl;
       return intl.string(_modDef2881.ULUspo);
     },
-    tooltipDescription() {
+    tooltipDescription(arg0, arg1) {
+      let stringResult;
       const intl = intl3.intl;
-      return intl.string(_modDef2881.nH8vlc);
+      const string = intl.string;
+      const tmp = _modDef2881;
+      const tmp2 = arg1;
+      if (tmp2) {
+        stringResult = string(tmp.KHROXa);
+      } else {
+        stringResult = string(tmp.nH8vlc);
+      }
+      return stringResult;
     },
     sectionHeader(amount) {
       const intl = intl3.intl;
       const obj = { amount };
       return intl.formatToPlainString(_modDef2881["0R6I/b"], obj);
     },
-    sectionDescription() {
+    sectionDescription(arg0, arg1) {
+      let stringResult;
       const intl = intl3.intl;
-      return intl.string(_modDef2881.nH8vlc);
+      const string = intl.string;
+      const tmp = _modDef2881;
+      const tmp2 = arg1;
+      if (tmp2) {
+        stringResult = string(tmp.KHROXa);
+      } else {
+        stringResult = string(tmp.nH8vlc);
+      }
+      return stringResult;
     }
   }
 ];

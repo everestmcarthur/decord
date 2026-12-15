@@ -1,19 +1,19 @@
-// Module ID: 11165
-// Function ID: 11166
+// Module ID: 11235
+// Function ID: 11236
 // Name: useTrackOpenPopout
-// Dependencies: [19, 5093, 5147, 1392, 1071, 5621, 5771, 11166, 1258, 2]
+// Dependencies: [19, 5155, 5211, 1392, 1071, 5685, 5835, 11236, 1258, 2]
 // Exports: useTrackOpenPopout
 
-// Module 11165 (useTrackOpenPopout)
+// Module 11235 (useTrackOpenPopout)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import useMountEffectDefault from "useMountEffect" /* 5771 */;
-import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 11166 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
+import useMountEffectDefault from "useMountEffect" /* 5835 */;
+import emojis_EmojiActionCreators from "emojis/EmojiActionCreators" /* 11236 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
 import size from "module_2" /* 2 */;
 
 const EmojiInteractionPoint = EmojiConstants.EmojiInteractionPoint;

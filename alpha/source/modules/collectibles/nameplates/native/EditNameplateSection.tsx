@@ -1,19 +1,19 @@
-// Module ID: 16617
-// Function ID: 16618
+// Module ID: 16693
+// Function ID: 16694
 // Name: EditNameplateSection
-// Dependencies: [19, 17, 2116, 21, 5244, 14893, 16616, 14894, 7694, 2115, 8848, 2]
+// Dependencies: [19, 17, 2116, 21, 5307, 14969, 16692, 14970, 7758, 2115, 8917, 2]
 
-// Module 16617 (EditNameplateSection)
+// Module 16693 (EditNameplateSection)
 import react_native from "react-native" /* 17 */;
 import utils from "utils" /* 2115 */;
 import NameplateRecord from "NameplateRecord" /* 2116 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 14893 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14894 */;
-import useNameplateSections from "useNameplateSections" /* 16616 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 14969 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 14970 */;
+import useNameplateSections from "useNameplateSections" /* 16692 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let nameplate;
@@ -53,7 +53,7 @@ const memoResult = react.memo((arg0) => {
         return metroRequire(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (nameplate === useNameplateSections.SHOP_ITEM) {
         const obj3 = { size: width, analyticsSource: AnalyticsLocationDefault.EDIT_NAMEPLATE_SHEET };
-        const EditCollectiblesListItemShop = tmp(14894).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(14970).EditCollectiblesListItemShop;
         return metroRequire(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isNameplateRecord(nameplate)) {
         const obj4 = { nameplate, isSelected: require === nameplate.skuId, setSelectedNameplate, size: width };
@@ -90,8 +90,8 @@ const memoResult1 = react.memo((nameplate) => {
   const callback = react.useCallback(() => {
     setSelectedNameplate(nameplate);
   }, items1);
-  let obj = { skuId: nameplate.skuId, isSelected, onPress: callback, size, accessibilityLabel: nameplate.label, children: closure_6(setSelectedNameplate(8848), obj2) };
-  const EditCollectiblesListItemProduct = nameplate(14894).EditCollectiblesListItemProduct;
+  let obj = { skuId: nameplate.skuId, isSelected, onPress: callback, size, accessibilityLabel: nameplate.label, children: closure_6(setSelectedNameplate(8917), obj2) };
+  const EditCollectiblesListItemProduct = nameplate(14970).EditCollectiblesListItemProduct;
   obj2 = { nameplate: memo, fullOpacity: true, isSquarePreview: true, style: items2 };
   items2 = [tmp.nameplate, { borderRadius: 6 }];
   return closure_6(EditCollectiblesListItemProduct, obj);

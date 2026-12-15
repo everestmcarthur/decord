@@ -1,10 +1,10 @@
-// Module ID: 12987
-// Function ID: 12988
+// Module ID: 13059
+// Function ID: 13060
 // Name: MobileEmojiSuggestionsExperiment
 // Dependencies: [1453, 2]
 // Exports: trackMobileEmojiSuggestionsExposure, useMobileEmojiSuggestionsConfig
 
-// Module 12987 (MobileEmojiSuggestionsExperiment)
+// Module 13059 (MobileEmojiSuggestionsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

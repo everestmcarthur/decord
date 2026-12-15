@@ -1,13 +1,13 @@
-// Module ID: 17879
-// Function ID: 17880
+// Module ID: 17953
+// Function ID: 17954
 // Name: BackButton
-// Dependencies: [21, 1506, 17880, 1113, 17874, 2]
+// Dependencies: [21, 1506, 17954, 1113, 17948, 2]
 // Exports: default
 
-// Module 17879 (BackButton)
+// Module 17953 (BackButton)
 import Fragment from "Fragment" /* 21 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17874 */;
-import buttonDefault from "button" /* 17880 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 17948 */;
+import buttonDefault from "button" /* 17954 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

@@ -1,18 +1,18 @@
-// Module ID: 11170
-// Function ID: 11171
+// Module ID: 11240
+// Function ID: 11241
 // Name: useEmojiAndSource
-// Dependencies: [5, 32, 19, 5115, 6118, 6709, 1071, 5193, 563, 2]
+// Dependencies: [5, 32, 19, 5167, 6182, 6773, 1071, 5256, 563, 2]
 // Exports: useEmojiAndSource
 
-// Module 11170 (useEmojiAndSource)
+// Module 11240 (useEmojiAndSource)
 import Constants from "Constants" /* 1071 */;
-import EmojiTypes from "EmojiTypes" /* 5193 */;
+import EmojiTypes from "EmojiTypes" /* 5256 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
-import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6709 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import EmojiStore from "EmojiStore" /* 6182 */;
+import ExpressionSourceRecord from "ExpressionSourceRecord" /* 6773 */;
 import size from "module_2" /* 2 */;
 
 let c2;

@@ -1,22 +1,22 @@
-// Module ID: 18287
-// Function ID: 18288
+// Module ID: 18372
+// Function ID: 18373
 // Name: RedesignNotificationModal
-// Dependencies: [19, 17, 13420, 13425, 1071, 21, 5244, 575, 13426, 1258, 13427, 13727, 18288, 1113, 2]
+// Dependencies: [19, 17, 13492, 13497, 1071, 21, 5307, 575, 13498, 1258, 13499, 13799, 18373, 1113, 2]
 // Exports: RedesignNotificationScreen
 
-// Module 18287 (RedesignNotificationModal)
+// Module 18372 (RedesignNotificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13420 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13426 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13427 */;
-import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13727 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13492 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13498 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13499 */;
+import NewUserPermissionsOnboardingDefault from "NewUserPermissionsOnboarding" /* 13799 */;
 import react from "react" /* 19 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13425 */;
-import createStyles from "createStyles" /* 5244 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13497 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

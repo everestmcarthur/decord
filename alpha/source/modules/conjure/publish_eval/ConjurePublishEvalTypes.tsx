@@ -1,10 +1,10 @@
-// Module ID: 10875
-// Function ID: 10876
+// Module ID: 10946
+// Function ID: 10947
 // Name: ConjurePublishEvalTypes
 // Dependencies: [2]
 // Exports: conjurePublishEvalShowAfter, conjurePublishEvalShowAt, isConjurePublishEvalExpired
 
-// Module 10875 (ConjurePublishEvalTypes)
+// Module 10946 (ConjurePublishEvalTypes)
 import size from "module_2" /* 2 */;
 
 let c0 = 120000;

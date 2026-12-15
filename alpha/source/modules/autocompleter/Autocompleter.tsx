@@ -1,24 +1,24 @@
-// Module ID: 9032
-// Function ID: 9033
+// Module ID: 9102
+// Function ID: 9103
 // Name: Autocompleter
-// Dependencies: [7776, 9033, 5174, 5186, 1389, 6630, 6104, 9034, 5073, 6634, 9036, 9040, 2159, 5859, 5863, 2074, 1382, 12, 6633, 2]
+// Dependencies: [7840, 9103, 5238, 5249, 1389, 6694, 6168, 9104, 5135, 6698, 9106, 9110, 2159, 5923, 5927, 2074, 1382, 12, 6697, 2]
 
-// Module 9032 (Autocompleter)
+// Module 9102 (Autocompleter)
 import _modDef12 from "module_12" /* 12 */;
 import URLUtilsDefault from "URLUtils" /* 1382 */;
 import _modDef2074 from "module_2074" /* 2074 */;
 import StringUtils from "StringUtils" /* 2159 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import findCodedLinks from "findCodedLinks" /* 5859 */;
-import CodedLink from "CodedLink" /* 5863 */;
-import AutocompleteUtils from "AutocompleteUtils" /* 6104 */;
-import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6630 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 6633 */;
-import GuildUtilsDefault from "GuildUtils" /* 6634 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9034 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7776 */;
-import LinkRecord from "LinkRecord" /* 9033 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import GuildChannelStore from "GuildChannelStore" /* 5238 */;
+import findCodedLinks from "findCodedLinks" /* 5923 */;
+import CodedLink from "CodedLink" /* 5927 */;
+import AutocompleteUtils from "AutocompleteUtils" /* 6168 */;
+import autocompleter_AutocompleterConstants from "autocompleter/AutocompleterConstants" /* 6694 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 6697 */;
+import GuildUtilsDefault from "GuildUtils" /* 6698 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9104 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7840 */;
+import LinkRecord from "LinkRecord" /* 9103 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

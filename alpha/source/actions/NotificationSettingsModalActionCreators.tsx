@@ -1,20 +1,20 @@
-// Module ID: 7621
-// Function ID: 7622
+// Module ID: 7685
+// Function ID: 7686
 // Name: NotificationSettingsModalActionCreators
-// Dependencies: [5, 6100, 1071, 5189, 1081, 572, 7616, 7618, 5251, 1113, 11, 1407, 1287, 2]
+// Dependencies: [5, 6164, 1071, 5252, 1081, 572, 7680, 7682, 5314, 1113, 11, 1407, 1287, 2]
 
-// Module 7621 (NotificationSettingsModalActionCreators)
+// Module 7685 (NotificationSettingsModalActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1113 */;
-import NotificationConstants from "NotificationConstants" /* 5189 */;
-import shared from "shared" /* 5251 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
-import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7618 */;
+import NotificationConstants from "NotificationConstants" /* 5252 */;
+import shared from "shared" /* 5314 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7680 */;
+import UserGuildSettingsManagerDefault from "UserGuildSettingsManager" /* 7682 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,7 +59,7 @@ let obj = {
       tmp12 = isMutedResult !== currentGuildSettings.guild_is_muted;
     }
     if (tmp12) {
-      const AccessibilityAnnouncer = tmp(5251).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp(5314).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
       const intl = tmp(1113).intl;
       const string = intl.string;

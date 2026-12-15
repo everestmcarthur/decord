@@ -1,14 +1,14 @@
-// Module ID: 9879
-// Function ID: 9880
+// Module ID: 9950
+// Function ID: 9951
 // Name: AppStoreOverlayTelemetryManager
-// Dependencies: [1071, 7620, 1381, 1091, 2]
+// Dependencies: [1071, 7684, 1381, 1091, 2]
 // Exports: clearAppStoreOverlayOpen, setAppStoreOverlayOpen
 
-// Module 9879 (AppStoreOverlayTelemetryManager)
+// Module 9950 (AppStoreOverlayTelemetryManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

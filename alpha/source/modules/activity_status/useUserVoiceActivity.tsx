@@ -1,14 +1,14 @@
-// Module ID: 10634
-// Function ID: 10635
+// Module ID: 10705
+// Function ID: 10706
 // Name: useUserVoiceActivity
-// Dependencies: [5093, 5176, 5445, 1082, 504, 2]
+// Dependencies: [5155, 5239, 5508, 1082, 504, 2]
 // Exports: canViewUserVoiceChannel, default, getUserVoiceState
 
-// Module 10634 (useUserVoiceActivity)
+// Module 10705 (useUserVoiceActivity)
 import Constants from "Constants" /* 1082 */;
-import ChannelStore_mod from "ChannelStore" /* 5093 */;
-import PermissionStore_mod from "PermissionStore" /* 5176 */;
-import VoiceStateStore_mod from "VoiceStateStore" /* 5445 */;
+import ChannelStore_mod from "ChannelStore" /* 5155 */;
+import PermissionStore_mod from "PermissionStore" /* 5239 */;
+import VoiceStateStore_mod from "VoiceStateStore" /* 5508 */;
 import size from "module_2" /* 2 */;
 
 function getVisibleUserVoiceActivity(arg0, arg1) {

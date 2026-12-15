@@ -1,15 +1,15 @@
-// Module ID: 19030
-// Function ID: 19031
+// Module ID: 19116
+// Function ID: 19117
 // Name: useTrackRoleSubscriptionUpsellAnalytics
-// Dependencies: [19, 5169, 1071, 17393, 19031, 504, 7667, 1099, 1258, 5621, 2]
+// Dependencies: [19, 5233, 1071, 17467, 19117, 504, 7731, 1099, 1258, 5685, 2]
 // Exports: default
 
-// Module 19030 (useTrackRoleSubscriptionUpsellAnalytics)
+// Module 19116 (useTrackRoleSubscriptionUpsellAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
 import react from "react" /* 19 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5169 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5233 */;
 import size from "module_2" /* 2 */;
 
 let subscriptionListing;

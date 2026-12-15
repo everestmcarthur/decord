@@ -1,18 +1,18 @@
-// Module ID: 18828
-// Function ID: 18829
+// Module ID: 18913
+// Function ID: 18914
 // Name: VoicePanelDockBadgedIcon
-// Dependencies: [19, 17, 11715, 21, 1188, 18711, 5244, 5304, 5788, 1712, 1659, 8843, 2]
+// Dependencies: [19, 17, 11785, 21, 1188, 18796, 5307, 5367, 5852, 1712, 1659, 8912, 2]
 // Exports: default
 
-// Module 18828 (VoicePanelDockBadgedIcon)
+// Module 18913 (VoicePanelDockBadgedIcon)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1188 */;
-import native2 from "native" /* 5304 */;
+import native2 from "native" /* 5367 */;
 import react from "react" /* 19 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11715 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11785 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18711 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18796 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, tmp2;
@@ -26,7 +26,7 @@ let obj2;
 let size;
 let tmp;
 const _mod1712 = tmp(1712);
-const timing_timing = tmp(5788);
+const timing_timing = tmp(5852);
 function StreamBadge(progress) {
   let items1;
   let tmp3Result;
@@ -180,7 +180,7 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   items2[4] = sharedValue(1659).Extrapolation;
   items2[5] = 0.8;
   items2[6] = sum2;
-  items2[7] = sharedValue(8843).CutoutShape;
+  items2[7] = sharedValue(8912).CutoutShape;
   items2[8] = closure_10;
   items2[9] = closure_11;
   items2[10] = closure_9;
@@ -225,8 +225,8 @@ export default function VoicePanelDockBadgedIcon(streaming) {
     return hasOwnProperty(StreamBadge, obj, arg0);
   }, items4);
   let obj = { style: tmp.clip, animatedProps, children };
-  const items5 = [closure_5(tmp2(8843).ClipViewAnimated, obj), ];
-  const TransitionItem = tmp2(5304).TransitionItem;
+  const items5 = [closure_5(tmp2(8912).ClipViewAnimated, obj), ];
+  const TransitionItem = tmp2(5367).TransitionItem;
   let obj2 = { children: items5 };
   items5[1] = closure_5(TransitionItem, { item: streaming, renderItem: callback });
   return closure_7(RoundedRect, obj2);

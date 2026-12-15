@@ -1,106 +1,18 @@
 // Module ID: 7191
 // Function ID: 7192
-// Dependencies: [19, 17, 21, 7192, 7001, 6997]
+// Dependencies: [17, 26, 106, 65]
 
 // Module 7191
-import Fragment from "Fragment" /* 21 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 6997 */;
-import _mod7001 from "module_7001" /* 7001 */;
-import react_native from "react-native" /* 7192 */;
-import react_mod from "react" /* 19 */;
-import react_native2 from "react-native" /* 17 */;
+import react_native from "react-native" /* 17 */;
+import _mod26 from "module_26" /* 26 */;
+import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
+import module_65 from "module_65" /* 65 */;
 
-let c2;
-let c3;
-let closure_4;
-let hasOwnProperty;
-let react = react_mod;
-({ useMemo: c2, useRef: c3 } = react);
-const memo = react.memo;
-react = react_mod;
-({ StatusBar: closure_4, View: hasOwnProperty } = react_native2);
-const jsx = Fragment.jsx;
-const memoResult = memo(function BottomSheetHostingContainerComponent(bottomInset) {
-  let stableCallback;
-  let topInset;
-  let value;
-  ({ containerHeight: require, containerOffset: dependencyMap, topInset } = bottomInset);
-  if (topInset === undefined) {
-    topInset = 0;
-  }
-  let num = bottomInset.bottomInset;
-  if (num === undefined) {
-    num = 0;
-  }
-  let flag = bottomInset.shouldCalculateHeight;
-  if (flag === undefined) {
-    flag = true;
-  }
-  const detached = bottomInset.detached;
-  const style = bottomInset.style;
-  const children = bottomInset.children;
-  const tmp = num(null);
-  const ref = tmp;
-  let items = [style, detached, topInset, num];
-  const obj2 = {
-    ref: tmp,
-    pointerEvents: "box-none",
-    onLayout: stableCallback,
-    style: topInset(() => {
-      let str;
-      const items = [style, react_native.styles.container, ];
-      const rect = { top: topInset, bottom: num, overflow: str };
-      str = "hidden";
-      if (detached) {
-        str = "visible";
-      }
-      items[2] = rect;
-      return items;
-    }, items),
-    collapsable: true,
-    children
-  };
-  stableCallback = undefined;
-  const obj = _mod7001;
-  const tmp3 = ref;
-  const tmp4 = style;
-  if (flag) {
-    stableCallback = obj.useStableCallback(function handleLayoutEvent(nativeEvent) {
-      const height = nativeEvent.nativeEvent.layout.height;
-      height.value = height;
-      const current = ref.current;
-      if (current != null) {
-        current.measure((arg0, arg1, arg2, arg3, arg4, arg5) => {
-          let WINDOW_HEIGHT;
-          let max;
-          let num3;
-          let sum;
-          if (dependencyMap.value) {
-            num = arg5;
-            let num2 = arg5;
-            if (arg5 == null) {
-              num2 = 0;
-            }
-            const rect = { top: num2, left: 0, right: 0, bottom: max(0, WINDOW_HEIGHT - (sum + num3)) };
-            const _Math = Math;
-            max = Math.max;
-            WINDOW_HEIGHT = GESTURE_SOURCE.WINDOW_HEIGHT;
-            if (num == null) {
-              num = 0;
-            }
-            num3 = currentHeight.currentHeight;
-            sum = num + height;
-            if (num3 == null) {
-              num3 = 0;
-            }
-            tmp.value = rect;
-          }
-        });
-      }
-    });
-  }
-  return tmp3(tmp4, obj2);
-});
-memoResult.displayName = "BottomSheetHostingContainer";
+let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerButton", directEventTypes: { topButtonPress: { registrationName: "onButtonPress" }, topButtonPressIn: { registrationName: "onButtonPressIn" }, topButtonPressOut: { registrationName: "onButtonPressOut" }, topButtonLongPress: { registrationName: "onButtonLongPress" }, topButtonHoverIn: { registrationName: "onButtonHoverIn" }, topButtonHoverOut: { registrationName: "onButtonHoverOut" }, topButtonInteractionFinished: { registrationName: "onButtonInteractionFinished" } }, validAttributes: obj2 };
+obj2 = { hasLongPressHandler: true, moduleId: true, handlerTag: true, cancelOnLeave: true, gestureTestID: true, gestureHitSlop: true, exclusive: true, foreground: true, borderless: true, enabled: true, rippleColor: _mod26.colorAttribute, rippleRadius: true, touchSoundDisabled: true, pointerEvents: true, tapAnimationInDuration: true, tapAnimationOutDuration: true, longPressDuration: true, immediatePressOut: true, longPressAnimationOutDuration: true, needsOffscreenAlphaCompositing: true, activeOpacity: true, activeScale: true, activeUnderlayOpacity: true, hoverOpacity: true, hoverScale: true, hoverUnderlayOpacity: true, hoverAnimationInDuration: true, hoverAnimationOutDuration: true, defaultOpacity: true, defaultScale: true, defaultUnderlayOpacity: true, underlayColor: _mod26.colorAttribute, borderWidth: true, borderColor: _mod26.colorAttribute, borderStyle: true, overflow: true, borderLeftWidth: true, borderRightWidth: true, borderTopWidth: true, borderBottomWidth: true, borderStartWidth: true, borderEndWidth: true, borderLeftColor: _mod26.colorAttribute, borderRightColor: _mod26.colorAttribute, borderTopColor: _mod26.colorAttribute, borderBottomColor: _mod26.colorAttribute, borderStartColor: _mod26.colorAttribute, borderEndColor: _mod26.colorAttribute, borderBlockColor: _mod26.colorAttribute, borderBlockEndColor: _mod26.colorAttribute, borderBlockStartColor: _mod26.colorAttribute, borderRadius: true, borderTopLeftRadius: true, borderTopRightRadius: true, borderBottomLeftRadius: true, borderBottomRightRadius: true, borderTopStartRadius: true, borderTopEndRadius: true, borderBottomStartRadius: true, borderBottomEndRadius: true, borderEndEndRadius: true, borderEndStartRadius: true, borderStartEndRadius: true, borderStartStartRadius: true };
+const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onButtonPress: true, onButtonPressIn: true, onButtonPressOut: true, onButtonLongPress: true, onButtonHoverIn: true, onButtonHoverOut: true, onButtonInteractionFinished: true }));
 
-export const BottomSheetHostingContainer = memoResult;
+export default module_65.get("RNGestureHandlerButton", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

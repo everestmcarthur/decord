@@ -1,8 +1,8 @@
-// Module ID: 5367
-// Function ID: 5368
+// Module ID: 5430
+// Function ID: 5431
 // Dependencies: [2]
 
-// Module 5367
+// Module 5430
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BadgeUnlockPulse.riv.js");

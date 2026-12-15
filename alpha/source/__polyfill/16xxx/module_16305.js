@@ -1,20 +1,25 @@
 // Module ID: 16305
 // Function ID: 16306
-// Dependencies: [16273, 16274, 16306]
+// Dependencies: [1160]
+// Exports: isMissingLocaleDataError
 
 // Module 16305
-import _mod16274 from "module_16274" /* 16274 */;
-import _mod16306 from "module_16306" /* 16306 */;
-import getOwnPropertyDescriptor from "module_16273" /* 16273 */;
+import module_1160 from "module_1160" /* 1160 */;
 
-const f68135 = () => {
-  const obj = {
-    get() {
-      return 7;
-    }
-  };
-  return 7 !== Object.defineProperty(_mod16306("div"), "a", obj).a;
-};
-!getOwnPropertyDescriptor && !_mod16274(f68135);
+module_1160.__extends(function MissingLocaleDataError() {
+  const self = this;
+  let applyResult = null !== Error;
+  const obj = Error;
+  if (applyResult) {
+    applyResult = obj(...arguments);
+  }
+  if (!applyResult) {
+    applyResult = self;
+  }
+  applyResult.type = "MISSING_LOCALE_DATA";
+  return applyResult;
+}, Error);
 
-export default !getOwnPropertyDescriptor && !_mod16274(f68135);
+export function isMissingLocaleDataError(type) {
+  return "MISSING_LOCALE_DATA" === type.type;
+}

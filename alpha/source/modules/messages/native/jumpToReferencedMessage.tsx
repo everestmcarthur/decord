@@ -1,11 +1,11 @@
-// Module ID: 12627
-// Function ID: 12628
+// Module ID: 12699
+// Function ID: 12700
 // Name: jumpToReferencedMessage
-// Dependencies: [5, 6063, 5952, 2]
+// Dependencies: [5, 6127, 6016, 2]
 // Exports: default
 
-// Module 12627 (jumpToReferencedMessage)
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
+// Module 12699 (jumpToReferencedMessage)
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6127 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

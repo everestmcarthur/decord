@@ -1,14 +1,14 @@
-// Module ID: 20661
-// Function ID: 20662
+// Module ID: 20767
+// Function ID: 20768
 // Name: EmptyServerSettingsAuditLog
-// Dependencies: [19, 21, 9244, 20662, 20663, 20664, 5251, 5958, 2]
+// Dependencies: [19, 21, 9315, 20768, 20769, 20770, 5314, 6022, 2]
 // Exports: EmptyServerSettingsAuditLog, getEmptyServerSettingsAuditLogSource, useEmptyServerSettingsAuditLogSource
 
-// Module 20661 (EmptyServerSettingsAuditLog)
+// Module 20767 (EmptyServerSettingsAuditLog)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5251 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import _mod9244 from "module_9244" /* 9244 */;
+import shared from "shared" /* 5314 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import _mod9315 from "module_9315" /* 9315 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/EmptyServerSettingsAuditLog.tsx");
 
 export function getEmptyServerSettingsAuditLogSource(theme) {
-  const obj = _mod9244;
+  const obj = _mod9315;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useEmptyServerSettingsAuditLogSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9244;
+  const obj2 = _mod9315;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function EmptyServerSettingsAuditLog(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9244;
+  const obj2 = _mod9315;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

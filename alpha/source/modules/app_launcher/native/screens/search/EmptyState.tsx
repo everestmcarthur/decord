@@ -1,16 +1,16 @@
-// Module ID: 13106
-// Function ID: 13107
+// Module ID: 13178
+// Function ID: 13179
 // Name: EmptyState
-// Dependencies: [19, 17, 21, 5244, 13038, 12242, 1113, 5253, 5762, 2]
+// Dependencies: [19, 17, 21, 5307, 13110, 12312, 1113, 5316, 5826, 2]
 // Exports: default
 
-// Module 13106 (EmptyState)
+// Module 13178 (EmptyState)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -25,8 +25,8 @@ export default function EmptyState(showsGenericMessage) {
     flag = false;
   }
   const tmp = closure_5();
-  const obj = flag(13038);
-  const logAppLauncherEmptyStateView = obj.useLogAppLauncherEmptyStateView(flag(12242).AppLauncherEmptyStateType.SEARCH_EMPTY, query);
+  const obj = flag(13110);
+  const logAppLauncherEmptyStateView = obj.useLogAppLauncherEmptyStateView(flag(12312).AppLauncherEmptyStateType.SEARCH_EMPTY, query);
   const items = [flag];
   const effect = react.useEffect(() => {
     let stringResult;
@@ -41,7 +41,7 @@ export default function EmptyState(showsGenericMessage) {
     const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
     AccessibilityAnnouncer.announce(stringResult, "polite");
   }, items);
-  const Text = flag(5762).Text;
+  const Text = flag(5826).Text;
   let intl = flag(1113).intl;
   let string = intl.string;
   let t = flag(1113).t;

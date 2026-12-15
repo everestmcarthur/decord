@@ -1,23 +1,23 @@
-// Module ID: 5473
-// Function ID: 5474
+// Module ID: 5537
+// Function ID: 5538
 // Name: MediaEngineNative
-// Dependencies: [109, 32, 5, 5451, 5474, 5475, 5476, 5480, 4, 2139, 5481, 5482, 1357, 1361, 5484, 5489, 5543, 2]
+// Dependencies: [109, 32, 5, 5515, 5538, 5539, 5540, 5544, 4, 2139, 5545, 5546, 1357, 1361, 5548, 5553, 5607, 2]
 
-// Module 5473 (MediaEngineNative)
+// Module 5537 (MediaEngineNative)
 import _modDef1357 from "module_1357" /* 1357 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1361 */;
 import inject from "inject" /* 2139 */;
-import VideoDefault from "Video" /* 5476 */;
-import CameraDefault from "Camera" /* 5480 */;
-import MediaEngineEvent from "MediaEngineEvent" /* 5481 */;
-import ConnectionDefault from "Connection" /* 5484 */;
-import Devices from "Devices" /* 5543 */;
+import VideoDefault from "Video" /* 5540 */;
+import CameraDefault from "Camera" /* 5544 */;
+import MediaEngineEvent from "MediaEngineEvent" /* 5545 */;
+import ConnectionDefault from "Connection" /* 5548 */;
+import Devices from "Devices" /* 5607 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5451 */;
-import Constants_mod2 from "Constants" /* 5474 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
+import Constants_mod from "Constants" /* 5515 */;
+import Constants_mod2 from "Constants" /* 5538 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5539 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let metroImportAll;
 let metroImportDefault;
 let tmp10;
 let unpackModuleId;
-const pollConnectionStatsDefault = tmp10(5482);
+const pollConnectionStatsDefault = tmp10(5546);
 let closure_3 = ["id", "useGraphicsCapture", "useGraphicsCaptureApiLevel"];
 let Constants = Constants_mod2;
 ({ QUEUE_METRICS_INTERVAL_MS: metroImportDefault, SIDECHAIN_COMPRESSION_MAX_RATIO: metroImportAll, SIDECHAIN_COMPRESSION_MAX_THRESHOLD: c9, SIDECHAIN_COMPRESSION_MIN_RATIO: c10, SIDECHAIN_COMPRESSION_MIN_THRESHOLD: unpackModuleId, ProcessPriority: closure_12 } = Constants);
@@ -331,7 +331,7 @@ class MediaEngineNative extends TypedEventEmitter {
       return obj(...arguments);
     };
     let c1 = false;
-    obj.on(obj(5481).MediaEngineEvent.Destroy, () => {
+    obj.on(obj(5545).MediaEngineEvent.Destroy, () => {
       c1 = true;
       return true;
     });
@@ -575,8 +575,8 @@ class MediaEngineNative extends TypedEventEmitter {
       videoSupported.experiments = undefined;
     }
     let flag = videoSupported.videoSupported;
-    const create = self(5484).create;
-    const tmp3 = self(5484);
+    const create = self(5548).create;
+    const tmp3 = self(5548);
     if (flag == null) {
       flag = true;
     }
@@ -584,7 +584,7 @@ class MediaEngineNative extends TypedEventEmitter {
       flag = self.supports(constants3.VIDEO);
     }
     obj2 = create(arg0, arg1, videoSupported, flag);
-    obj2.on(obj2(5489).BaseConnectionEvent.Destroy, (arg0) => {
+    obj2.on(obj2(5553).BaseConnectionEvent.Destroy, (arg0) => {
       const connections = self.connections;
       connections.delete(arg0);
       if (self.connectionsEmpty()) {
@@ -598,10 +598,10 @@ class MediaEngineNative extends TypedEventEmitter {
         }
       }
     });
-    obj2.on(obj2(5489).BaseConnectionEvent.Connected, () => {
+    obj2.on(obj2(5553).BaseConnectionEvent.Connected, () => {
       obj2.setVideoBroadcast(self.shouldConnectionBroadcastVideo(obj2));
     });
-    obj2.on(obj2(5489).BaseConnectionEvent.Silence, (arg0) => {
+    obj2.on(obj2(5553).BaseConnectionEvent.Silence, (arg0) => {
       self.emit(MediaEngineEvent.MediaEngineEvent.Silence, arg0);
     });
     let connections = self.connections;
@@ -621,7 +621,7 @@ class MediaEngineNative extends TypedEventEmitter {
         let result = setNativeThreadsPriority(videoSupported.threadPriorityConfiguration);
       }
     }
-    self.emit(tmp(5481).MediaEngineEvent.Connection, obj2);
+    self.emit(tmp(5545).MediaEngineEvent.Connection, obj2);
     return obj2;
   }
   shouldConnectionBroadcastVideo(context) {
@@ -1921,7 +1921,7 @@ class MediaEngineNative extends TypedEventEmitter {
       const voiceEngine1 = tmp2Result5.getVoiceEngine();
       const setEmitVADLevel2 = voiceEngine1.setEmitVADLevel2;
       if (!tmp) {
-        tmp = self.listenerCount(tmp2(5481).MediaEngineEvent.VoiceActivity) > 0;
+        tmp = self.listenerCount(tmp2(5545).MediaEngineEvent.VoiceActivity) > 0;
       }
       setEmitVADLevel2(tmp);
     } else {
@@ -1930,7 +1930,7 @@ class MediaEngineNative extends TypedEventEmitter {
       let tmp7 = tmp;
       const setEmitVADLevel = voiceEngine2.setEmitVADLevel;
       if (!tmp) {
-        tmp7 = self.listenerCount(tmp2(5481).MediaEngineEvent.VoiceActivity) > 0;
+        tmp7 = self.listenerCount(tmp2(5545).MediaEngineEvent.VoiceActivity) > 0;
       }
       const obj4 = { echoCancellation: null, noiseSuppression: null, automaticGainControl: enabled1, noiseCancellation: null, noiseCancellationDuringProcessing: null };
       ({ echoCancellation: obj5.echoCancellation, noiseSuppression: obj5.noiseSuppression, automaticGainControlConfig: automaticGainControlConfig2 } = arg1);
@@ -2060,7 +2060,7 @@ class MediaEngineNative extends TypedEventEmitter {
     const replay = obj.createReplay(arg0, arg1);
     let tmp2 = null;
     if (null != replay) {
-      replay.on(self(5489).BaseConnectionEvent.Destroy, (arg0) => {
+      replay.on(self(5553).BaseConnectionEvent.Destroy, (arg0) => {
         const connections = self.connections;
         connections.delete(arg0);
         if (self.connectionsEmpty()) {
@@ -2072,7 +2072,7 @@ class MediaEngineNative extends TypedEventEmitter {
       connections.add(replay);
       const obj3 = self(2139);
       obj3.setProcessPriority(constants.HIGH);
-      self.emit(self(5481).MediaEngineEvent.Connection, replay);
+      self.emit(self(5545).MediaEngineEvent.Connection, replay);
       tmp2 = replay;
     }
     return tmp2;
@@ -2150,7 +2150,7 @@ class MediaEngineNative extends TypedEventEmitter {
         closure_0(arg0, arg1);
       });
     }
-    let tmp5 = this.listenerCount(tmp(5481).MediaEngineEvent.VoiceActivity) > 0;
+    let tmp5 = this.listenerCount(tmp(5545).MediaEngineEvent.VoiceActivity) > 0;
     if (tmp5) {
       const tmpResult = inject;
       tmp5 = null != tmpResult.getVoiceEngine().setEmitVADLevel2;

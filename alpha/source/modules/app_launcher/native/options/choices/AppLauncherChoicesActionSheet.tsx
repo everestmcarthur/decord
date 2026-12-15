@@ -1,14 +1,14 @@
-// Module ID: 13174
-// Function ID: 13175
+// Module ID: 13246
+// Function ID: 13247
 // Name: AppLauncherChoicesActionSheet
-// Dependencies: [32, 19, 1505, 21, 7627, 1634, 1381, 6104, 6949, 5671, 7326, 13175, 13176, 2]
+// Dependencies: [32, 19, 1505, 21, 7691, 1634, 1381, 6168, 7013, 5735, 7390, 13247, 13248, 2]
 // Exports: default
 
-// Module 13174 (AppLauncherChoicesActionSheet)
+// Module 13246 (AppLauncherChoicesActionSheet)
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6104 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7627 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6168 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7691 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

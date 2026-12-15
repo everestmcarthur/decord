@@ -1,13 +1,13 @@
-// Module ID: 17111
-// Function ID: 17112
+// Module ID: 17185
+// Function ID: 17186
 // Name: useVisibilityTransition
-// Dependencies: [32, 19, 1659, 5788, 1712, 2]
+// Dependencies: [32, 19, 1659, 5852, 1712, 2]
 // Exports: useVisibilityTransition
 
-// Module 17111 (useVisibilityTransition)
+// Module 17185 (useVisibilityTransition)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import timing_timing from "timing/timing" /* 5852 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

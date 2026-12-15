@@ -1,13 +1,13 @@
-// Module ID: 15478
-// Function ID: 15479
+// Module ID: 15554
+// Function ID: 15555
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2185, 1071, 8274, 15479, 5671, 1113, 1258, 5993, 2]
+// Dependencies: [5, 2185, 1071, 8340, 15555, 5735, 1113, 1258, 6057, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15478 (subscriptionSettingsDeepLink)
+// Module 15554 (subscriptionSettingsDeepLink)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6057 */;
+import openUserSettings from "openUserSettings" /* 8340 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SubscriptionStore from "SubscriptionStore" /* 2185 */;
 import Constants from "Constants" /* 1071 */;

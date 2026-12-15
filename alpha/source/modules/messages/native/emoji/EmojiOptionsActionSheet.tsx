@@ -1,14 +1,14 @@
-// Module ID: 11173
-// Function ID: 11174
+// Module ID: 11243
+// Function ID: 11244
 // Name: EmojiOptionsActionSheet
-// Dependencies: [19, 21, 7701, 5952, 5671, 7709, 6948, 6857, 5967, 1113, 2]
+// Dependencies: [19, 21, 7765, 6016, 5735, 7773, 7012, 6921, 6031, 1113, 2]
 // Exports: default
 
-// Module 11173 (EmojiOptionsActionSheet)
+// Module 11243 (EmojiOptionsActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import ToastUtils from "ToastUtils" /* 6016 */;
+import ClipboardUtils from "ClipboardUtils" /* 7765 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,11 +27,11 @@ export default function EmojiOptionsActionSheet(emojiSrc) {
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideActionSheet();
   }, items);
-  const ActionSheet = emojiSrc(7709).ActionSheet;
+  const ActionSheet = emojiSrc(7773).ActionSheet;
   let obj2 = { hasIcons: true, children: null };
-  const TableRowGroup = emojiSrc(6948).TableRowGroup;
+  const TableRowGroup = emojiSrc(7012).TableRowGroup;
   let obj3 = { icon: null, label: intl.string(emojiSrc(1113).t.cIoudn), onPress: callback };
-  const TableRow = emojiSrc(6857).TableRow;
+  const TableRow = emojiSrc(6921).TableRow;
   intl = emojiSrc(1113).intl;
   return <ActionSheet>{null}</ActionSheet>;
 };

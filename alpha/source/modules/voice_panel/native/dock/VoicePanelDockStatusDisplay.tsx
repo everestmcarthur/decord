@@ -1,25 +1,25 @@
-// Module ID: 18824
-// Function ID: 18825
+// Module ID: 18909
+// Function ID: 18910
 // Name: VoicePanelDockStatusDisplay
-// Dependencies: [32, 19, 17, 8035, 5093, 5445, 18825, 11715, 21, 5762, 5244, 575, 1659, 1113, 3503, 18826, 5788, 5773, 5304, 1712, 18830, 18851, 11690, 504, 2]
+// Dependencies: [32, 19, 17, 8101, 5155, 5508, 18910, 11785, 21, 5826, 5307, 575, 1659, 1113, 3565, 18911, 5852, 5837, 5367, 1712, 18915, 18936, 11760, 504, 2]
 
-// Module 18824 (VoicePanelDockStatusDisplay)
+// Module 18909 (VoicePanelDockStatusDisplay)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18826 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 18911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CallStore from "CallStore" /* 8035 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18825 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11715 */;
+import CallStore from "CallStore" /* 8101 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18910 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11785 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -712,7 +712,7 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   let tmp13;
   let tmp14;
   let tmp19;
-  const f117675 = () => {
+  const f118127 = () => {
     let items;
     if ("channel" === obj6.kind) {
       items = [];
@@ -811,8 +811,8 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   }
   const tmp15 = first(obj.useState(() => ({ status: obj6, enter: null })), 2);
   first = tmp15[0];
-  [arr7, tmp19] = first(obj.useState(f117675), 2);
-  first(obj.useState(f117675), 2);
+  [arr7, tmp19] = first(obj.useState(f118127), 2);
+  first(obj.useState(f118127), 2);
   const tmp20 = first(obj.useState(() => {
     map = new Map();
     return map;

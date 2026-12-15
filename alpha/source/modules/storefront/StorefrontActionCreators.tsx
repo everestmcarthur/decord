@@ -1,20 +1,20 @@
-// Module ID: 8739
-// Function ID: 8740
+// Module ID: 8808
+// Function ID: 8809
 // Name: StorefrontActionCreators
-// Dependencies: [5, 2181, 7757, 8740, 8741, 8742, 1071, 1088, 572, 1287, 5916, 7756, 2]
+// Dependencies: [5, 2181, 7821, 8809, 8810, 8811, 1071, 1088, 572, 1287, 5980, 7820, 2]
 // Exports: claimStorefrontPromotion, fetchStorefrontPricesForApplicationId, fetchStorefrontPricesForSkuIds, maybeFetchStorefrontPromotions, setStorefrontPromotionIdOverride
 
-// Module 8739 (StorefrontActionCreators)
+// Module 8808 (StorefrontActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import BillingInfoStore from "BillingInfoStore" /* 2181 */;
-import SKUPricesStore from "SKUPricesStore" /* 7757 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8740 */;
-import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8741 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8742 */;
+import SKUPricesStore from "SKUPricesStore" /* 7821 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8809 */;
+import StorefrontPromotionStore from "StorefrontPromotionStore" /* 8810 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8811 */;
 import size from "module_2" /* 2 */;
 
 let apiError, c1, closure_4, promotions;

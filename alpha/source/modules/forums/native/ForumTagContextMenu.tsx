@@ -1,13 +1,13 @@
-// Module ID: 11484
-// Function ID: 11485
+// Module ID: 11554
+// Function ID: 11555
 // Name: ForumTagContextMenu
-// Dependencies: [21, 5068, 1113, 11485, 7701, 5952, 10052, 2]
+// Dependencies: [21, 5130, 1113, 11555, 7765, 6016, 10123, 2]
 // Exports: default
 
-// Module 11484 (ForumTagContextMenu)
+// Module 11554 (ForumTagContextMenu)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
+import ToastUtils from "ToastUtils" /* 6016 */;
+import ClipboardUtils from "ClipboardUtils" /* 7765 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -17,10 +17,10 @@ export default function ForumTagContextMenu(tagId) {
   let intl;
   tagId = tagId.tagId;
   const children = tagId.children;
-  const DeveloperMode = tagId(5068).DeveloperMode;
+  const DeveloperMode = tagId(5130).DeveloperMode;
   let obj = {
     label: intl.string(tagId(1113).t["8VG6IY"]),
-    IconComponent: tagId(11485).IdIcon,
+    IconComponent: tagId(11555).IdIcon,
     action() {
       const obj = ClipboardUtils;
       obj.copy(tagId);
@@ -31,5 +31,5 @@ export default function ForumTagContextMenu(tagId) {
   const enabled = DeveloperMode.useSetting();
   intl = tagId(1113).intl;
   const items = [obj];
-  return jsx(tagId(10052).ContextMenu, { triggerOnLongPress: true, items, enabled, children });
+  return jsx(tagId(10123).ContextMenu, { triggerOnLongPress: true, items, enabled, children });
 };

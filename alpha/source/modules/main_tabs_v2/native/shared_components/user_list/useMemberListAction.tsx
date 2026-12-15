@@ -1,25 +1,25 @@
-// Module ID: 12168
-// Function ID: 12169
+// Module ID: 12238
+// Function ID: 12239
 // Name: useMemberListAction
-// Dependencies: [32, 19, 17, 11592, 5093, 5176, 5186, 1389, 10619, 1071, 11589, 21, 5244, 563, 12169, 12170, 9205, 12172, 12177, 7420, 12178, 12189, 12190, 1113, 10898, 10897, 5275, 5076, 12192, 12199, 10750, 12200, 2024, 10728, 5761, 8255, 12204, 12206, 2685, 2]
+// Dependencies: [32, 19, 17, 11662, 5155, 5239, 5249, 1389, 10690, 1071, 11659, 21, 5307, 563, 12239, 12240, 9276, 12242, 12247, 7484, 12248, 12259, 12260, 1113, 10969, 10968, 5338, 5138, 12262, 12269, 10821, 12270, 2024, 10799, 5825, 8321, 12274, 12276, 2685, 2]
 // Exports: default
 
-// Module 12168 (useMemberListAction)
+// Module 12238 (useMemberListAction)
 import react_native from "react-native" /* 17 */;
-import UsersFastListConstants from "UsersFastListConstants" /* 10619 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12169 */;
-import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12178 */;
+import UsersFastListConstants from "UsersFastListConstants" /* 10690 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11659 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12239 */;
+import openGroupDMAddMembersDefault from "openGroupDMAddMembers" /* 12248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11592 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore_mod from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11662 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PermissionStore_mod from "PermissionStore" /* 5239 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

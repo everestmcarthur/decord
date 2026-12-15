@@ -1,11 +1,11 @@
-// Module ID: 19279
-// Function ID: 19280
+// Module ID: 19386
+// Function ID: 19387
 // Name: conjurePublishCard
-// Dependencies: [4381, 2]
+// Dependencies: [4443, 2]
 // Exports: isConjurePublishCtaVisible, isPublishCardLive, livePublishCardMessageId, publishNoticeMessage, withLivePublishCard
 
-// Module 19279 (conjurePublishCard)
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 19386 (conjurePublishCard)
+import _modDef4443 from "module_4443" /* 4443 */;
 import size from "module_2" /* 2 */;
 
 const weakMap = new WeakMap();
@@ -81,14 +81,14 @@ export function livePublishCardMessageId(arg0, newUiUnpublished) {
 export function publishNoticeMessage(notice, name, automod) {
   let KORRGl;
   if (true === notice.commands_failed) {
-    const tmp11 = _modDef4381;
+    const tmp11 = _modDef4443;
     KORRGl = tmp ? tmp11.ESu5eZ : tmp11["PrQg+B"];
   } else if (true === notice.channel_skipped) {
-    const tmp8 = _modDef4381;
+    const tmp8 = _modDef4443;
     KORRGl = tmp ? tmp8.ZnQW4S : tmp8.ev23Cw;
   } else {
     const update = notice.update;
-    const tmp4 = _modDef4381;
+    const tmp4 = _modDef4443;
     if (update) {
       KORRGl = tmp ? tmp4["LuS8a/"] : tmp4.gQzuLC;
     } else {

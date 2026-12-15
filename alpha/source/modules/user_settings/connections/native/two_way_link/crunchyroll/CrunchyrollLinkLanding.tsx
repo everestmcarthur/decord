@@ -1,17 +1,17 @@
-// Module ID: 7965
-// Function ID: 7966
+// Module ID: 8031
+// Function ID: 8032
 // Name: CrunchyrollLinkLanding
-// Dependencies: [19, 7964, 1071, 21, 5244, 1113, 7966, 1506, 7927, 7968, 2195, 2]
+// Dependencies: [19, 8030, 1071, 21, 5307, 1113, 8032, 1506, 7993, 8034, 2195, 2]
 // Exports: default
 
-// Module 7965 (CrunchyrollLinkLanding)
+// Module 8031 (CrunchyrollLinkLanding)
 import Fragment from "Fragment" /* 21 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7964 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7968 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 8030 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8034 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -39,7 +39,7 @@ export default function CrunchyrollLinkLanding() {
   const callback = react.useCallback(() => {
     navigation.push(constants.PRE_CONNECT);
   }, items);
-  const TwoWayLinkLanding = navigation(7927).TwoWayLinkLanding;
+  const TwoWayLinkLanding = navigation(7993).TwoWayLinkLanding;
   let intl = navigation(1113).intl;
   const intl2 = navigation(1113).intl;
   const obj3 = HelpdeskUtilsDefault;

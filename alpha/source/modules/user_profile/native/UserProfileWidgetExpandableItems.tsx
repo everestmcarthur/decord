@@ -1,18 +1,18 @@
-// Module ID: 15045
-// Function ID: 15046
+// Module ID: 15121
+// Function ID: 15122
 // Name: UserProfileWidgetExpandableItems
-// Dependencies: [32, 19, 17, 21, 5244, 575, 5762, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5307, 575, 5826, 1113, 2]
 // Exports: WidgetViewMoreButton, useExpandableItems
 
-// Module 15045 (UserProfileWidgetExpandableItems)
+// Module 15121 (UserProfileWidgetExpandableItems)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5826 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

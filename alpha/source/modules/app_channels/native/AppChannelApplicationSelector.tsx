@@ -1,14 +1,14 @@
-// Module ID: 9213
-// Function ID: 9214
+// Module ID: 9284
+// Function ID: 9285
 // Name: AppChannelApplicationSelector
-// Dependencies: [19, 21, 9214, 1113, 6948, 6857, 9216, 5671, 9217, 2125, 9217, 2]
+// Dependencies: [19, 21, 9285, 1113, 7012, 6921, 9287, 5735, 9288, 2125, 9288, 2]
 // Exports: default
 
-// Module 9213 (AppChannelApplicationSelector)
+// Module 9284 (AppChannelApplicationSelector)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9217 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9288 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ export default function AppChannelApplicationSelector(guildId) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { guildId, channelId, selectedApplicationId, onChange: jsx };
-      const tmp2 = asyncRequire(9217, dependencyMap.paths);
+      const tmp2 = asyncRequire(9288, dependencyMap.paths);
       openLazy(tmp2, AppChannelApplicationActionSheet.APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY, obj);
     };
   }

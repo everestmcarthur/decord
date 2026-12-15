@@ -1,10 +1,10 @@
-// Module ID: 7862
-// Function ID: 7863
+// Module ID: 7927
+// Function ID: 7928
 // Name: UserActionCreators
-// Dependencies: [5, 1408, 1389, 1071, 1072, 3, 1287, 572, 5914, 1350, 38, 5915, 2]
+// Dependencies: [5, 1408, 1389, 1071, 1072, 3, 1287, 572, 5978, 1350, 38, 5979, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
-// Module 7862 (UserActionCreators)
+// Module 7927 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,7 +12,7 @@ import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import AnalyticsSchema from "AnalyticsSchema" /* 1350 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRecord from "UserRecord" /* 1408 */;
 import UserStore from "UserStore" /* 1389 */;

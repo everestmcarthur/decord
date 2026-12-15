@@ -1,10 +1,10 @@
-// Module ID: 13795
-// Function ID: 13796
+// Module ID: 13867
+// Function ID: 13868
 // Name: RoleSubscriptionsLinkingUtil
-// Dependencies: [5, 1071, 5100, 9612, 2125, 3, 9616, 2]
+// Dependencies: [5, 1071, 5161, 9683, 2125, 3, 9687, 2]
 
-// Module 13795 (RoleSubscriptionsLinkingUtil)
-import ChannelConstants from "ChannelConstants" /* 5100 */;
+// Module 13867 (RoleSubscriptionsLinkingUtil)
+import ChannelConstants from "ChannelConstants" /* 5161 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 5416
-// Function ID: 5417
+// Module ID: 5479
+// Function ID: 5480
 // Name: RootNavigationRef
 // Dependencies: [1507, 2]
 // Exports: getRootNavigationRef, runWhenRootNavigationReady
 
-// Module 5416 (RootNavigationRef)
+// Module 5479 (RootNavigationRef)
 import Link from "Link" /* 1507 */;
 import size from "module_2" /* 2 */;
 

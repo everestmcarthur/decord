@@ -1,12 +1,12 @@
-// Module ID: 12402
-// Function ID: 12403
+// Module ID: 12474
+// Function ID: 12475
 // Name: conjureMakeYourOwnServerId
-// Dependencies: [5115, 7737, 2]
+// Dependencies: [5167, 7801, 2]
 // Exports: default
 
-// Module 12402 (conjureMakeYourOwnServerId)
-import ConjureUtils from "ConjureUtils" /* 7737 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 12474 (conjureMakeYourOwnServerId)
+import ConjureUtils from "ConjureUtils" /* 7801 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/create/conjureMakeYourOwnServerId.tsx");

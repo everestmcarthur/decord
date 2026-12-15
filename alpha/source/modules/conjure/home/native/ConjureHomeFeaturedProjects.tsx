@@ -1,20 +1,20 @@
-// Module ID: 19532
-// Function ID: 19533
+// Module ID: 19636
+// Function ID: 19637
 // Name: ConjureHomeFeaturedProjects
-// Dependencies: [19, 17, 21, 5244, 575, 19499, 17088, 19503, 5762, 6859, 1113, 4381, 12, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 19604, 17162, 19608, 5826, 6923, 1113, 4443, 12, 2]
 
-// Module 19532 (ConjureHomeFeaturedProjects)
+// Module 19636 (ConjureHomeFeaturedProjects)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import Card_Card from "Card/Card" /* 6859 */;
-import LocalSvgDefault from "LocalSvg" /* 17088 */;
-import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19499 */;
-import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19503 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import Card_Card from "Card/Card" /* 6923 */;
+import LocalSvgDefault from "LocalSvg" /* 17162 */;
+import conjureHomeCategoryIconsDefault from "conjureHomeCategoryIcons" /* 19604 */;
+import conjureHomeInspirationArt from "conjureHomeInspirationArt" /* 19608 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const conjureHomeInspirationArtDefault = conjureHomeInspirationArt;
@@ -32,7 +32,7 @@ let size;
 let tmp2;
 let tmp7;
 const intl2 = tmp7(1113);
-const _modDef4381 = tmp2(4381);
+const _modDef4443 = tmp2(4443);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
@@ -93,7 +93,7 @@ let closure_8 = react.memo(function FeaturedProject(inspiration) {
           return onCopyPrompt(inspiration.fullPrompt);
         },
       accessibilityLabel: "" + inspiration.name + ", " + inspiration.shortPrompt,
-      accessibilityHint: intl.string(_modDef4381["6CQjTy"]),
+      accessibilityHint: intl.string(_modDef4443["6CQjTy"]),
       children: tmp9
     };
     const _HermesInternal = HermesInternal;

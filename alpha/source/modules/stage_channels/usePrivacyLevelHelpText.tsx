@@ -1,17 +1,17 @@
-// Module ID: 14692
-// Function ID: 14693
+// Module ID: 14768
+// Function ID: 14769
 // Name: usePrivacyLevelHelpText
-// Dependencies: [5176, 1071, 5099, 1082, 504, 5181, 1083, 1113, 2195, 2]
+// Dependencies: [5239, 1071, 5160, 1082, 504, 5244, 1083, 1113, 2195, 2]
 // Exports: default
 
-// Module 14692 (usePrivacyLevelHelpText)
+// Module 14768 (usePrivacyLevelHelpText)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5160 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

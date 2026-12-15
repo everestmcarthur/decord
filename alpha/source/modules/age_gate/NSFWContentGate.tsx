@@ -1,12 +1,12 @@
-// Module ID: 5932
-// Function ID: 5933
+// Module ID: 5996
+// Function ID: 5997
 // Name: NSFWContentGate
-// Dependencies: [5111, 5115, 1389, 2]
+// Dependencies: [5173, 5167, 1389, 2]
 // Exports: currentUserCanSeeNSFW, isChannelOrGuildNSFW, isNSFWActivityVisible, userCannotSeeNSFWContent
 
-// Module 5932 (NSFWContentGate)
-import GuildRecord from "GuildRecord" /* 5111 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 5996 (NSFWContentGate)
+import GuildRecord from "GuildRecord" /* 5173 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

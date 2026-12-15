@@ -1,9 +1,9 @@
-// Module ID: 8046
-// Function ID: 8047
+// Module ID: 8112
+// Function ID: 8113
 // Name: SafetyHubConstants
 // Dependencies: [1071, 1266, 2]
 
-// Module 8046 (SafetyHubConstants)
+// Module 8112 (SafetyHubConstants)
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
 import size from "module_2" /* 2 */;

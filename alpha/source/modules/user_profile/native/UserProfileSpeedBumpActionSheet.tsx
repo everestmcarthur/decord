@@ -1,27 +1,27 @@
-// Module ID: 15757
-// Function ID: 15758
+// Module ID: 15833
+// Function ID: 15834
 // Name: UserProfileSpeedBumpActionSheet
-// Dependencies: [32, 19, 17, 5093, 5156, 1389, 8791, 1071, 21, 5244, 575, 11766, 1113, 6948, 6857, 1188, 5251, 6050, 504, 8810, 7667, 7694, 8905, 15758, 1258, 7862, 5813, 7653, 6996, 11767, 6985, 5762, 5857, 5776, 6866, 5068, 2]
+// Dependencies: [32, 19, 17, 5155, 5220, 1389, 8860, 1071, 21, 5307, 575, 11836, 1113, 7012, 6921, 1188, 5314, 6114, 504, 8879, 7731, 7758, 8974, 15834, 1258, 7927, 5877, 7717, 7060, 11837, 7049, 5826, 5921, 5840, 6930, 5130, 2]
 
-// Module 15757 (UserProfileSpeedBumpActionSheet)
+// Module 15833 (UserProfileSpeedBumpActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import UserActionCreators from "UserActionCreators" /* 7862 */;
-import Constants2 from "Constants" /* 8791 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11766 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
+import TableRow2 from "TableRow" /* 6921 */;
+import UserActionCreators from "UserActionCreators" /* 7927 */;
+import Constants2 from "Constants" /* 8860 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -63,7 +63,7 @@ function InformationTable(speedBumpType) {
       return authStore2(TableRow, obj, index);
     })
   };
-  const TableRowGroup = tmp2(6948).TableRowGroup;
+  const TableRowGroup = tmp2(7012).TableRowGroup;
   return closure_12(TableRowGroup, obj3);
 }
 const View = react_native.View;

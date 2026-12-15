@@ -1,29 +1,29 @@
-// Module ID: 20804
-// Function ID: 20805
+// Module ID: 20913
+// Function ID: 20914
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 7692, 21, 5244, 575, 6050, 11967, 1188, 1416, 5251, 6857, 1113, 6866, 6941, 7712, 20805, 1381, 5762, 7478, 6948, 2]
+// Dependencies: [32, 19, 17, 1071, 7756, 21, 5307, 575, 6114, 12037, 1188, 1416, 5314, 6921, 1113, 6930, 7005, 7776, 20914, 1381, 5826, 7542, 7012, 2]
 // Exports: default
 
-// Module 20804 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 20913 (GuildSettingsRoleEditConnectionConfiguration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
 import AvatarUtils from "AvatarUtils" /* 1416 */;
-import shared from "shared" /* 5251 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import TableRowGroup3 from "TableRowGroup" /* 6948 */;
-import PlatformsDefault from "Platforms" /* 7478 */;
-import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 11967 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20805 */;
+import shared from "shared" /* 5314 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import useThemeDefault from "useTheme" /* 6114 */;
+import XSmallIcon from "XSmallIcon" /* 7005 */;
+import TableRowGroup3 from "TableRowGroup" /* 7012 */;
+import PlatformsDefault from "Platforms" /* 7542 */;
+import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12037 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 20914 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7692 */;
+import Constants from "Constants" /* 7756 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, map;
@@ -120,7 +120,7 @@ function Header(arg0) {
     tmp9Result = authStore2(Icon, obj3);
   }
   const obj4 = { icon: tmp9Result, label: format(Nj0a3j, { platformName: name2 }), trailing: authStore2(PressableOpacity, obj5) };
-  const TableRow = tmp3(6857).TableRow;
+  const TableRow = tmp3(6921).TableRow;
   const intl = tmp3(1113).intl;
   format = intl.format;
   name2 = undefined;
@@ -132,7 +132,7 @@ function Header(arg0) {
     name2 = name;
   }
   obj5 = { "aria-label": intl2.string(intl3.t.N86XcP), onPress: onRemove, disabled: locked, children: authStore2(XSmallIcon.XSmallIcon, {}) };
-  PressableOpacity = tmp3(6866).PressableOpacity;
+  PressableOpacity = tmp3(6930).PressableOpacity;
   intl2 = tmp3(1113).intl;
   return authStore2(TableRow, obj4);
 }
@@ -181,7 +181,7 @@ function BooleanConfigRule(metadataField) {
     }
   };
   value = undefined;
-  const TableSwitchRow = metadataField(7712).TableSwitchRow;
+  const TableSwitchRow = metadataField(7776).TableSwitchRow;
   const tmp2 = closure_12;
   if (existingPendingConfiguration != null) {
     value = existingPendingConfiguration.configuration.value;
@@ -244,7 +244,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   let tmp2 = metadataField;
   let tmp3 = dependencyMap;
-  let obj = metadataField(20805);
+  let obj = metadataField(20914);
   const realizedOperatorForResult = obj.realizedOperatorFor(operator);
   c7 = realizedOperatorForResult;
   value = undefined;
@@ -253,7 +253,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  const tmp2Result = tmp2(20805);
+  const tmp2Result = tmp2(20914);
   const str = tmp2Result.displayedValueFor(value, realizedOperatorForResult);
   str1 = str.toString();
   [value, tmp10] = react.useState(str1);
@@ -320,7 +320,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
     items[1] = numericalInputDisabled;
     items1 = [onInputValueChange(closure_5, obj5, "_numericalInputContainer"), ];
     const obj7 = { variant: "body-md/semibold", style: tmp.appNumericalInputText, children: fieldText };
-    items1[1] = onInputValueChange(tmp2(5762).Text, obj7);
+    items1[1] = onInputValueChange(tmp2(5826).Text, obj7);
     tmp19Result = tmp19(tmp20, obj4);
   }
   const obj8 = {
@@ -358,7 +358,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       tmp10(tmp3, num);
     }
   };
-  return onInputValueChange(tmp2(7712).TableSwitchRow, obj8, metadataField);
+  return onInputValueChange(tmp2(7776).TableSwitchRow, obj8, metadataField);
 }
 function BlueskyMetadataRules(arg0) {
   let configMetadataMap;

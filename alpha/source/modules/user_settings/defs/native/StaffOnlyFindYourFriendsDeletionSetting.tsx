@@ -1,23 +1,23 @@
-// Module ID: 16913
-// Function ID: 16914
+// Module ID: 16989
+// Function ID: 16990
 // Name: StaffOnlyFindYourFriendsDeletionSetting
-// Dependencies: [5, 17, 8486, 21, 1260, 1265, 5159, 13719, 1340, 5953, 11884, 16914, 2]
+// Dependencies: [5, 17, 8555, 21, 1260, 1265, 5223, 13791, 1340, 6017, 11954, 16990, 2]
 
-// Module 16913 (StaffOnlyFindYourFriendsDeletionSetting)
+// Module 16989 (StaffOnlyFindYourFriendsDeletionSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _slicedToArray from "_slicedToArray" /* 5159 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16914 */;
+import _slicedToArray from "_slicedToArray" /* 5223 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 16990 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1260 from "module_1260" /* 1260 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c4, c5, closure_2;
 
-const f113205 = (isLoading) => isLoading.isLoading;
+const f113605 = (isLoading) => isLoading.isLoading;
 function setFindYourFriendsDeletionIsLoading(isLoading) {
   let state;
   _require = isLoading;
@@ -131,7 +131,7 @@ obj = {
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6(f113205, _slicedToArray.shallow);
+    return closure_6(f113605, _slicedToArray.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     return obj(...arguments);
@@ -139,7 +139,7 @@ obj = {
   usePredicate: useIsStaffOrDeveloperSettingPredicate.useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6(f113205, _slicedToArray.shallow)) {
+    if (closure_6(f113605, _slicedToArray.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

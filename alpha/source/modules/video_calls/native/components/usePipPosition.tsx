@@ -1,10 +1,10 @@
-// Module ID: 9946
-// Function ID: 9947
+// Module ID: 10017
+// Function ID: 10018
 // Name: usePipPosition
-// Dependencies: [32, 19, 510, 9947, 2]
+// Dependencies: [32, 19, 510, 10018, 2]
 // Exports: default
 
-// Module 9946 (usePipPosition)
+// Module 10017 (usePipPosition)
 import Storage2 from "Storage" /* 510 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -1,16 +1,16 @@
-// Module ID: 10978
-// Function ID: 10979
+// Module ID: 11049
+// Function ID: 11050
 // Name: Timestamp
-// Dependencies: [19, 21, 5244, 575, 10979, 5953, 5762, 1188, 2]
+// Dependencies: [19, 21, 5307, 575, 11050, 6017, 5826, 1188, 2]
 // Exports: default
 
-// Module 10978 (Timestamp)
+// Module 11049 (Timestamp)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 10979 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11050 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -44,7 +44,7 @@ export default function Timestamp(node) {
   if (null != variant) {
     let obj2 = { variant, color: "none", style: timestamp2, onPress: fn, children: tmp3 };
     timestamp2 = tmp.timestamp;
-    const Text = node(5762).Text;
+    const Text = node(5826).Text;
     const tmp7 = jsx;
     if (timestamp2 == null) {
       timestamp2 = style;

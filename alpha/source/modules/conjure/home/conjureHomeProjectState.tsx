@@ -1,19 +1,19 @@
-// Module ID: 14631
-// Function ID: 14632
+// Module ID: 14707
+// Function ID: 14708
 // Name: conjureHomeProjectState
-// Dependencies: [1233, 5432, 7807, 5423, 7827, 6184, 4381, 7820, 7821, 504, 10852, 2]
+// Dependencies: [1233, 5495, 7871, 5486, 7891, 6248, 4443, 7884, 7885, 504, 10923, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectActivityTimeLabel, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 14631 (conjureHomeProjectState)
-import _modDef4381 from "module_4381" /* 4381 */;
-import getTimestampString from "getTimestampString" /* 6184 */;
-import conjureUnread from "conjureUnread" /* 7820 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10852 */;
+// Module 14707 (conjureHomeProjectState)
+import _modDef4443 from "module_4443" /* 4443 */;
+import getTimestampString from "getTimestampString" /* 6248 */;
+import conjureUnread from "conjureUnread" /* 7884 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10923 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import ConjureChatStore from "ConjureChatStore" /* 7807 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ReadStateStore from "ReadStateStore" /* 5495 */;
+import ConjureChatStore from "ConjureChatStore" /* 7871 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,9 +21,9 @@ const getTimestampStringDefault = getTimestampString;
 let _require, dependencyMap;
 
 let tmp3;
-const conjureProjectMute = tmp3(7821);
+const conjureProjectMute = tmp3(7885);
 function getFullFormatterWithWeeks() {
-  const obj = { weeks: _modDef4381["ArVv/D"] };
+  const obj = { weeks: _modDef4443["ArVv/D"] };
   const obj2 = getTimestampString;
   const merged = Object.assign(obj2.getFullFormatter());
   return obj;
@@ -170,7 +170,7 @@ export function useConjureProjectItemState(project) {
   }
   const tmp = num > 0;
   let closure_1 = tmp;
-  const obj = id(10852);
+  const obj = id(10923);
   const result = obj.conjureProjectHasBuild(project, null);
   dependencyMap = result;
   let obj2 = id(504);

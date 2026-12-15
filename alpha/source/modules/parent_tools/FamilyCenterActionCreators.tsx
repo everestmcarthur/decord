@@ -1,16 +1,16 @@
-// Module ID: 8349
-// Function ID: 8350
+// Module ID: 8416
+// Function ID: 8417
 // Name: FamilyCenterActionCreators
-// Dependencies: [5, 8350, 8348, 1071, 8010, 8351, 8015, 1287, 572, 1258, 5074, 1197, 1235, 2]
+// Dependencies: [5, 8417, 8414, 1071, 8076, 8415, 8418, 8081, 1287, 572, 1258, 5136, 1197, 1235, 2]
 // Exports: getLinkCodeForCurrentUser, removeLinkForUserId, shareIarWithParents, updateLinkForUserId
 
-// Module 8349 (FamilyCenterActionCreators)
+// Module 8416 (FamilyCenterActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants2 from "Constants" /* 8010 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
+import Constants2 from "Constants" /* 8076 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8081 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8414 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8350 */;
+import FamilyCenterControlledSettingsStore from "FamilyCenterControlledSettingsStore" /* 8417 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -55,13 +55,14 @@ let obj = function _maybeFetchCollectiblesForInvoices() {
             const self2 = this;
             set = new Set();
             const item = closure_0.forEach((invoice_items) => {
-              if (null != invoice_items.invoice_items) {
-                if (invoice_items.invoice_items.length > 0) {
-                  const first = invoice_items.invoice_items[0];
-                  if (null != first.sku_id) {
-                    set.add(first.sku_id);
-                  }
-                }
+              obj = closure_2_0(closure_2_2[5]);
+              const primaryInvoiceItem = obj.getPrimaryInvoiceItem(invoice_items.invoice_items);
+              let sku_id;
+              if (primaryInvoiceItem != null) {
+                sku_id = primaryInvoiceItem.sku_id;
+              }
+              if (null != sku_id) {
+                set.add(sku_id);
               }
             });
             const _Array = Array;
@@ -69,7 +70,7 @@ let obj = function _maybeFetchCollectiblesForInvoices() {
             c1 = 1;
             const obj4 = {
               value: all(arr.map((item) => {
-                        obj = closure_1_0(closure_1_2[5]);
+                        obj = closure_1_0(closure_1_2[6]);
                         return obj.maybeFetchCollectiblesProduct(item);
                       })),
               done: false
@@ -141,7 +142,7 @@ obj = function _maybeFetchCollectiblesForGifts() {
             c1 = 1;
             const obj4 = {
               value: all(arr.map((item) => {
-                        obj = closure_1_0(closure_1_2[5]);
+                        obj = closure_1_0(closure_1_2[6]);
                         return obj.maybeFetchCollectiblesProduct(item);
                       })),
               done: false
@@ -243,7 +244,7 @@ obj = function _requestTeenSettingsAndConsents() {
               settings = body.settings;
               consents = body.consents;
               const obj7 = { type: "FAMILY_CENTER_TEEN_SETTINGS_AND_CONSENTS_FETCH_SUCCESS", userId, settings, consents };
-              obj = closure_130_1(closure_130_2[8]);
+              obj = closure_130_1(closure_130_2[9]);
               obj.dispatch(obj7);
               c3 = 0;
             }
@@ -304,7 +305,7 @@ obj = function _updateLinkForUserId() {
               const obj5 = {
                 value: patchResult.then((body) => {
                           body = body.body;
-                          obj = link_status(closure_1_2[8]);
+                          obj = link_status(closure_1_2[9]);
                           obj.dispatch({ type: "FAMILY_CENTER_REQUEST_LINK_UPDATE_SUCCESS", linkedUsers: body });
                           return body;
                         }),
@@ -375,7 +376,7 @@ obj = function _removeLinkForUserId() {
               const obj5 = {
                 value: delResult.then((body) => {
                           body = body.body;
-                          obj = closure_2_1(closure_2_2[8]);
+                          obj = closure_2_1(closure_2_2[9]);
                           const obj2 = { type: "FAMILY_CENTER_REQUEST_LINK_REMOVE_SUCCESS", linkedUsers: body, deletedUserId };
                           obj.dispatch(obj2);
                           return body;
@@ -445,7 +446,7 @@ obj = function _getLinkCodeForCurrentUser() {
                         body = body.body;
                         const link_code = body.link_code;
                         const expires_at = body.expires_at;
-                        obj = closure_1_1(closure_1_2[8]);
+                        obj = closure_1_1(closure_1_2[9]);
                         obj.dispatch({ type: "FAMILY_CENTER_LINK_CODE_FETCH_SUCCESS", linkCode: link_code, expiresAt: expires_at });
                         return link_code;
                       }),
@@ -598,14 +599,14 @@ obj = {
               obj9 = undefined;
               const tmp109 = flag;
               if (tmp109) {
-                const obj13 = actions(users[8]);
+                const obj13 = actions(users[9]);
                 obj13.dispatch({ type: "FAMILY_CENTER_FETCH_START" });
               }
               c15 = 1;
-              const HTTP = totals(users[7]).HTTP;
+              const HTTP = totals(users[8]).HTTP;
               const obj5 = { url: totalSpendCurrency.FAMILY_CENTER_TEEN_ACTIVITY_ME, rejectWithError: obj15.rejectWithMigratedError() };
               const get = HTTP.get;
-              obj15 = totals(users[7]);
+              obj15 = totals(users[8]);
               c16 = 2;
               c17 = 1;
               const obj7 = { value: get(obj5), done: false };
@@ -613,7 +614,7 @@ obj = {
             }
           } else if (1 === c16) {
             c15 = 0;
-            const obj12 = actions(users[8]);
+            const obj12 = actions(users[9]);
             obj12.dispatch({ type: "FAMILY_CENTER_INITIAL_LOAD_FAILURE" });
             c17 = 3;
             return { value: null, done: true };
@@ -766,12 +767,12 @@ obj = {
                 return obj;
               }
               const obj14 = { type: "FAMILY_CENTER_INITIAL_LOAD", familyCenterTeenActivity: obj9, linkedUsers: linked_users, users, ageGroup: age_group };
-              const obj4 = actions(users[8]);
+              const obj4 = actions(users[9]);
               obj4.dispatch(obj14);
               const tmp67 = null != body.restricted_schedule && null != obj9.teenId;
               if (tmp67) {
                 const obj16 = { type: "USER_RESTRICTED_SCHEDULE_UPDATE", userId: obj9.teenId, restrictedSchedule: body.restricted_schedule };
-                const obj6 = actions(users[8]);
+                const obj6 = actions(users[9]);
                 obj6.dispatch(obj16);
               }
               c17 = 3;
@@ -813,8 +814,8 @@ obj = {
       const body = arg1.body;
       const obj7 = { linkedUsers: body.linked_users, users: body.users };
       const obj8 = { type: "FAMILY_CENTER_LINKED_USERS_FETCH_SUCCESS" };
-      const dispatch = closure_129_1(closure_129_2[8]).dispatch;
-      const tmp15 = closure_129_1(closure_129_2[8]);
+      const dispatch = closure_129_1(closure_129_2[9]).dispatch;
+      const tmp15 = closure_129_1(closure_129_2[9]);
       const merged = Object.assign(obj7);
       dispatch(obj8);
       return obj7;
@@ -824,7 +825,7 @@ obj = {
     let closure_1 = arg1;
     return (async () => {
       let obj4;
-      const HTTP = teen_id(dependencyMap[7]).HTTP;
+      const HTTP = teen_id(dependencyMap[8]).HTTP;
       const request = { url: constants.FAMILY_CENTER_CONNECTION_PREREQUISITES, query: obj4, rejectWithError: true };
       obj4 = { teen_id, link_code };
       await HTTP.get(request);
@@ -849,17 +850,17 @@ obj = {
       let obj4;
       const code = tmp;
       const recipient_id = tmp4;
-      const HTTP = recipient_id(c2[7]).HTTP;
+      const HTTP = recipient_id(c2[8]).HTTP;
       const request = { url: constants.FAMILY_CENTER_LINKED_USERS, body: obj4, rejectWithError: obj10.rejectWithMigratedError() };
       obj4 = { recipient_id, code };
       const post = HTTP.post;
-      obj10 = recipient_id(c2[7]);
+      obj10 = recipient_id(c2[8]);
       await post(request);
       const body = arg1.body;
       const obj7 = { linkedUsers: body.linked_users, users: body.users };
       const obj8 = { type: "FAMILY_CENTER_REQUEST_LINK_SUCCESS" };
-      const dispatch = code(c2[8]).dispatch;
-      const tmp15 = code(c2[8]);
+      const dispatch = code(c2[9]).dispatch;
+      const tmp15 = code(c2[9]);
       const merged = Object.assign(obj7);
       dispatch(obj8);
       return obj7;
@@ -914,14 +915,14 @@ obj = {
               body = undefined;
               teen_audit_log = undefined;
               obj9 = undefined;
-              const obj16 = topGuildActivities(totalSpendAmount[8]);
+              const obj16 = topGuildActivities(totalSpendAmount[9]);
               obj16.dispatch({ type: "FAMILY_CENTER_FETCH_START" });
               c12 = 1;
               const result = invoices.FAMILY_CENTER_TEEN_ACTIVITY(topUserActivities);
-              const HTTP = topUserActivities(totalSpendAmount[7]).HTTP;
+              const HTTP = topUserActivities(totalSpendAmount[8]).HTTP;
               const obj6 = { url: result, rejectWithError: obj18.rejectWithMigratedError() };
               const get = HTTP.get;
-              obj18 = topUserActivities(totalSpendAmount[7]);
+              obj18 = topUserActivities(totalSpendAmount[8]);
               c13 = 2;
               c14 = 1;
               const obj7 = { value: get(obj6), done: false };
@@ -930,7 +931,7 @@ obj = {
           } else if (1 === c13) {
             c12 = 0;
             let closure_4 = tmp69;
-            const obj11 = topGuildActivities(totalSpendAmount[8]);
+            const obj11 = topGuildActivities(totalSpendAmount[9]);
             obj11.dispatch({ type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_FAILURE" });
             throw closure_4;
           } else {
@@ -1039,11 +1040,11 @@ obj = {
                 return obj;
               }
               const obj13 = { type: "FAMILY_CENTER_TEEN_ACTIVITY_FETCH_SUCCESS", familyCenterTeenActivity: obj9 };
-              const obj3 = topGuildActivities(totalSpendAmount[8]);
+              const obj3 = topGuildActivities(totalSpendAmount[9]);
               obj3.dispatch(obj13);
               if (null != body.restricted_schedule) {
                 const obj14 = { type: "USER_RESTRICTED_SCHEDULE_UPDATE", userId: closure_138_0, restrictedSchedule: body.restricted_schedule };
-                const obj5 = topGuildActivities(totalSpendAmount[8]);
+                const obj5 = topGuildActivities(totalSpendAmount[9]);
                 obj5.dispatch(obj14);
               }
               c14 = 3;
@@ -1088,10 +1089,10 @@ obj = {
       let totalSpendAmount;
       let totalSpendCurrency;
       const constants = tmp4;
-      const HTTP = topUserActivities(totalSpendAmount[7]).HTTP;
+      const HTTP = topUserActivities(totalSpendAmount[8]).HTTP;
       const obj5 = { url: tmp.FAMILY_CENTER_TEEN_ACTIVITY_MORE(topUserActivities, topGuildActivities, closure_2, event_id), rejectWithError: obj12.rejectWithMigratedError() };
       const get = HTTP.get;
-      obj12 = topUserActivities(totalSpendAmount[7]);
+      obj12 = topUserActivities(totalSpendAmount[8]);
       await get(obj5);
       const teen_audit_log = arg1.body.teen_audit_log;
       const obj8 = { teenId: teen_audit_log.teen_user_id, rangeStartId: teen_audit_log.range_start_id, actions: teen_audit_log.actions, users: teen_audit_log.users, guilds: teen_audit_log.guilds, topUserActivities, topGuildActivities, totalSpendAmount, totalSpendCurrency, invoices, gifts };
@@ -1138,10 +1139,10 @@ obj = {
         gifts = [];
       }
       const obj9 = { action: gifts.LoadMore, selected_teen_id: closure_135_0, action_display_type: closure_135_1 };
-      obj = topGuildActivities(totalSpendAmount[9]);
+      obj = topGuildActivities(totalSpendAmount[10]);
       obj.track(constants.FAMILY_CENTER_ACTION, obj9);
       const obj10 = { type: "FAMILY_CENTER_TEEN_ACTIVITY_MORE_FETCH_SUCCESS", familyCenterTeenActivity: obj8 };
-      const obj3 = topGuildActivities(totalSpendAmount[8]);
+      const obj3 = topGuildActivities(totalSpendAmount[9]);
       obj3.dispatch(obj10);
       return teen_audit_log;
     })();
@@ -1284,22 +1285,22 @@ obj = {
               return obj3;
             } else {
               settings = undefined;
-              const obj12 = tmp4(c2[10]);
-              const protoFieldClass = obj12.getProtoFieldClass(tmp4(c2[11]).PreloadedUserSettings, tmp);
+              const obj12 = tmp4(c2[11]);
+              const protoFieldClass = obj12.getProtoFieldClass(tmp4(c2[12]).PreloadedUserSettings, tmp);
               settings = settings.getSettings(tmp4);
               let tmp12;
               if (settings != null) {
                 tmp12 = settings[tmp34];
               }
-              const tmp31Result = tmp4(c2[10]);
-              const modifiedProto = tmp31Result.createModifiedProto(tmp12, closure_2, protoFieldClass, tmp31(c2[11]).PreloadedUserSettings, tmp34);
+              const tmp31Result = tmp4(c2[11]);
+              const modifiedProto = tmp31Result.createModifiedProto(tmp12, closure_2, protoFieldClass, tmp31(c2[12]).PreloadedUserSettings, tmp34);
               if (null != modifiedProto) {
-                const HTTP = tmp31(c2[7]).HTTP;
+                const HTTP = tmp31(c2[8]).HTTP;
                 const request = { url: closure_1_7.FAMILY_CENTER_TEEN_SETTINGS(tmp4), body: obj4, rejectWithError: tmp31Result4.rejectWithMigratedError() };
                 const patch = HTTP.patch;
-                obj4 = { settings: tmp31Result3.protoToB64(tmp4(c2[11]).PreloadedUserSettings, modifiedProto) };
-                tmp31Result3 = tmp4(c2[12]);
-                tmp31Result4 = tmp4(c2[7]);
+                obj4 = { settings: tmp31Result3.protoToB64(tmp4(c2[12]).PreloadedUserSettings, modifiedProto) };
+                tmp31Result3 = tmp4(c2[13]);
+                tmp31Result4 = tmp4(c2[8]);
                 c2 = 1;
                 c3 = 1;
                 const obj5 = { value: patch(request), done: false };
@@ -1316,7 +1317,7 @@ obj = {
           } else {
             settings = value.body.settings;
             const obj7 = { type: "FAMILY_CENTER_TEEN_UPDATE_SETTINGS_SUCCESS", userId: closure_129_0, settings };
-            obj = tmp(c2[8]);
+            obj = tmp(c2[9]);
             obj.dispatch(obj7);
           }
           c3 = 3;

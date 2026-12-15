@@ -1,9 +1,9 @@
-// Module ID: 8736
-// Function ID: 8737
+// Module ID: 8805
+// Function ID: 8806
 // Name: ACOMExperiments
 // Dependencies: [1453, 2]
 
-// Module 8736 (ACOMExperiments)
+// Module 8805 (ACOMExperiments)
 import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

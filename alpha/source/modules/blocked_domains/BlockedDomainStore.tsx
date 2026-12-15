@@ -1,9 +1,9 @@
-// Module ID: 7981
-// Function ID: 7982
+// Module ID: 8047
+// Function ID: 8048
 // Name: BlockedDomainStore
 // Dependencies: [1071, 1367, 1258, 2]
 
-// Module 7981 (BlockedDomainStore)
+// Module 8047 (BlockedDomainStore)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import shim from "shim" /* 1367 */;

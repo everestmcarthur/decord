@@ -1,8 +1,8 @@
-// Module ID: 13965
-// Function ID: 13966
+// Module ID: 14039
+// Function ID: 14040
 // Dependencies: [2]
 
-// Module 13965
+// Module 14039
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/gifting/halloween-card-small.png.js");

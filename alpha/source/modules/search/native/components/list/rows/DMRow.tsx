@@ -1,27 +1,27 @@
-// Module ID: 19616
-// Function ID: 19617
+// Module ID: 19721
+// Function ID: 19722
 // Name: DMRow
-// Dependencies: [5, 32, 19, 17, 5245, 5623, 5186, 1071, 21, 5244, 575, 5762, 5299, 10631, 504, 9301, 1188, 9236, 14179, 19617, 2]
+// Dependencies: [5, 32, 19, 17, 5308, 5687, 5249, 1071, 21, 5307, 575, 5826, 5362, 10702, 504, 9372, 1188, 9307, 14253, 19722, 2]
 
-// Module 19616 (DMRow)
+// Module 19721 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1188 */;
-import UserUtils from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9236 */;
-import BotTagDefault from "BotTag" /* 9301 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10631 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14179 */;
+import UserUtils from "UserUtils" /* 5362 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9307 */;
+import BotTagDefault from "BotTag" /* 9372 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10702 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14253 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import PresenceStore from "PresenceStore" /* 5687 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const UserUtilsDefault = UserUtils;

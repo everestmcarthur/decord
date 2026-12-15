@@ -1,13 +1,13 @@
-// Module ID: 6967
-// Function ID: 6968
+// Module ID: 7031
+// Function ID: 7032
 // Name: ConfirmEmailChangeCode
-// Dependencies: [5, 19, 6884, 21, 1506, 1091, 6968, 6965, 1113, 2]
+// Dependencies: [5, 19, 6948, 21, 1506, 1091, 7032, 7029, 1113, 2]
 // Exports: default
 
-// Module 6967 (ConfirmEmailChangeCode)
+// Module 7031 (ConfirmEmailChangeCode)
 import Fragment from "Fragment" /* 21 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6884 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 6948 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ export default function ConfirmEmailChangeCode(isChangeEmail) {
       push(VerificationModalScenes.ENTER_EMAIL);
     }
   }, items);
-  navigation(6968);
+  navigation(7032);
   isChangeEmail = _asyncToGenerator(async (arg0) => {
     let c1;
     closure_0 = arg0;

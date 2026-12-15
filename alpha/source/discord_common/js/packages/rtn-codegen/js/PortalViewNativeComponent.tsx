@@ -1,9 +1,9 @@
-// Module ID: 8925
-// Function ID: 8926
+// Module ID: 8994
+// Function ID: 8995
 // Name: PortalViewNativeComponent
 // Dependencies: [17, 106, 65, 2]
 
-// Module 8925 (PortalViewNativeComponent)
+// Module 8994 (PortalViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
 import module_65 from "module_65" /* 65 */;

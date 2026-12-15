@@ -1,23 +1,23 @@
-// Module ID: 9736
-// Function ID: 9737
+// Module ID: 9807
+// Function ID: 9808
 // Name: AdDeliveryStore
-// Dependencies: [717, 1088, 9719, 559, 6112, 6113, 9711, 504, 572, 2]
+// Dependencies: [717, 1088, 9790, 559, 6176, 6177, 9782, 504, 572, 2]
 
-// Module 9736 (AdDeliveryStore)
+// Module 9807 (AdDeliveryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6112 */;
-import QuestServerUtils from "QuestServerUtils" /* 9711 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9719 */;
+import AdPlacement from "AdPlacement" /* 6176 */;
+import QuestServerUtils from "QuestServerUtils" /* 9782 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9790 */;
 import _toArray from "_toArray" /* 717 */;
 import size from "module_2" /* 2 */;
 
 let set2;
 
 let tmp;
-const AdCreativeType = tmp(6113);
+const AdCreativeType = tmp(6177);
 function updateQuestSeriesRewardUserStatus(fn, fn2) {
   let obj3;
   let obj4;
@@ -239,7 +239,7 @@ let obj = {
         const self = this;
         const self2 = this;
         obj6 = AdDecisionUtils;
-        const map2 = new Map(map1);
+        map2 = new Map(map1);
         map1 = map2;
         set2 = map2.set;
         if (adDecisions == null) {

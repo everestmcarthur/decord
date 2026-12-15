@@ -1,16 +1,16 @@
-// Module ID: 16920
-// Function ID: 16921
+// Module ID: 16996
+// Function ID: 16997
 // Name: DiscoveryByEmailSetting
-// Dependencies: [8486, 1071, 1113, 5068, 1407, 13723, 11884, 2]
+// Dependencies: [8555, 1071, 1113, 5130, 1407, 13795, 11954, 2]
 
-// Module 16920 (DiscoveryByEmailSetting)
+// Module 16996 (DiscoveryByEmailSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import FlagUtils from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13723 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import UserSettings from "UserSettings" /* 5130 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import ContactSyncActionCreatorsDefault from "ContactSyncActionCreators" /* 13795 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

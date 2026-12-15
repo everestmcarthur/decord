@@ -1,12 +1,12 @@
-// Module ID: 15351
-// Function ID: 15352
+// Module ID: 15427
+// Function ID: 15428
 // Name: ActivateDeviceUtils
-// Dependencies: [1071, 7938, 2]
+// Dependencies: [1071, 8004, 2]
 // Exports: clientIdToActivateDevicePlatform
 
-// Module 15351 (ActivateDeviceUtils)
+// Module 15427 (ActivateDeviceUtils)
 import Constants from "Constants" /* 1071 */;
-import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 7938 */;
+import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8004 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

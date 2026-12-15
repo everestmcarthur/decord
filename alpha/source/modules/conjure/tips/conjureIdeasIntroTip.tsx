@@ -1,12 +1,12 @@
-// Module ID: 19311
-// Function ID: 19312
+// Module ID: 19418
+// Function ID: 19419
 // Name: conjureIdeasIntroTip
-// Dependencies: [19, 19312, 19313, 2]
+// Dependencies: [19, 19419, 19420, 2]
 // Exports: resolveIdeasIntroTip, useRetireIdeasIntroTip
 
-// Module 19311 (conjureIdeasIntroTip)
-import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19312 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19313 */;
+// Module 19418 (conjureIdeasIntroTip)
+import conjureBotPermissionsTip from "conjureBotPermissionsTip" /* 19419 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19420 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,33 +1,33 @@
-// Module ID: 12025
-// Function ID: 12026
+// Module ID: 12095
+// Function ID: 12096
 // Name: StreamActionCreators
-// Dependencies: [5, 5443, 12026, 12027, 5641, 5822, 502, 5093, 5115, 5147, 5445, 1071, 5819, 572, 5823, 38, 5849, 12028, 5805, 12054, 1287, 1088, 5914, 1266, 5640, 6074, 8017, 8019, 2]
+// Dependencies: [5, 5506, 12096, 12097, 5705, 5886, 502, 5155, 5167, 5211, 5508, 1071, 5883, 572, 5887, 38, 5913, 12098, 5869, 12124, 1287, 1088, 5978, 1266, 5704, 6138, 8083, 8085, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 12025 (StreamActionCreators)
+// Module 12095 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5640 */;
-import Constants2 from "Constants" /* 5819 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import transitionToStreamDefault from "transitionToStream" /* 12054 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5704 */;
+import Constants2 from "Constants" /* 5883 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
+import ChannelUtils from "ChannelUtils" /* 5913 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5978 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6138 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8085 */;
+import transitionToStreamDefault from "transitionToStream" /* 12124 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12026 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12027 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import GameConsoleStore from "GameConsoleStore" /* 5506 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12096 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12097 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5705 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -66,7 +66,7 @@ function watchStream(streamForUser, forceMultiple) {
       }
       dispatch(obj3);
       if (null != guildId) {
-        const tmp12Result = tmp12(12028);
+        const tmp12Result = tmp12(12098);
         const result = tmp12Result.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
       }
       let forceFocus;
@@ -85,7 +85,7 @@ function watchStream(streamForUser, forceMultiple) {
         tmp24 = forceMultiple;
       }
       if (!tmp24) {
-        const tmp18Result = tmp18(5805);
+        const tmp18Result = tmp18(5869);
         const participant = tmp18Result.selectParticipant(streamForUser.channelId, encodeStreamKeyResult);
       }
     } else {

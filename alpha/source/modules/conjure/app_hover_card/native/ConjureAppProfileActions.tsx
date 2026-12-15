@@ -1,19 +1,19 @@
-// Module ID: 13919
-// Function ID: 13920
+// Module ID: 13991
+// Function ID: 13992
 // Name: ConjureAppProfileActions
-// Dependencies: [19, 17, 21, 5244, 575, 13910, 5627, 9730, 5776, 1113, 10864, 13920, 4381, 12404, 12401, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 13982, 5691, 9801, 5840, 1113, 10935, 13992, 4443, 12476, 12473, 2]
 // Exports: default
 
-// Module 13919 (ConjureAppProfileActions)
+// Module 13991 (ConjureAppProfileActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12401 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12404 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13920 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10935 */;
+import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12473 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12476 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13992 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -107,7 +107,7 @@ export default function ConjureAppProfileActions(arg0) {
           variant: "primary",
           size: "md",
           grow: true,
-          text: intl.string(require("module_4381").XWgAfc),
+          text: intl.string(require("module_4443").XWgAfc),
           onPress() {
                   importDefault();
                   openConjureSharedProjectRemixSheetDefault(copyProject, require, copyTicket);
@@ -123,7 +123,7 @@ export default function ConjureAppProfileActions(arg0) {
         variant: "secondary",
         size: "md",
         grow: true,
-        text: intl2.string(require("module_4381").ORN9V2),
+        text: intl2.string(require("module_4443").ORN9V2),
         onPress() {
               importDefault();
               openConjureMakeYourOwnDefault(require);

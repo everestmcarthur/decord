@@ -1,26 +1,26 @@
-// Module ID: 20167
-// Function ID: 20168
+// Module ID: 20272
+// Function ID: 20273
 // Name: VoicePanelCardView
-// Dependencies: [32, 19, 17, 5433, 5449, 11691, 11689, 20069, 11694, 5447, 21, 20168, 1659, 9954, 1712, 11690, 504, 5753, 575, 11697, 13080, 5773, 11727, 11701, 11700, 6710, 5713, 20129, 12, 5253, 1113, 5304, 2]
+// Dependencies: [32, 19, 17, 5496, 5512, 11761, 11759, 20174, 11764, 5510, 21, 20273, 1659, 10025, 1712, 11760, 504, 5817, 575, 11767, 13152, 5837, 11797, 11771, 11770, 6774, 5777, 20234, 12, 5316, 1113, 5367, 2]
 
-// Module 20167 (VoicePanelCardView)
+// Module 20272 (VoicePanelCardView)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1113 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import CallConstants from "CallConstants" /* 5447 */;
-import react2 from "react" /* 5713 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20069 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20168 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
+import CallConstants from "CallConstants" /* 5510 */;
+import react2 from "react" /* 5777 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11759 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11764 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20174 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20273 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11761 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

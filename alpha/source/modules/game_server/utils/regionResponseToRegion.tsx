@@ -1,10 +1,10 @@
-// Module ID: 13519
-// Function ID: 13520
+// Module ID: 13591
+// Function ID: 13592
 // Name: regionResponseToRegion
 // Dependencies: [2]
 // Exports: default
 
-// Module 13519 (regionResponseToRegion)
+// Module 13591 (regionResponseToRegion)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_server/utils/regionResponseToRegion.tsx");

@@ -1,8 +1,8 @@
-// Module ID: 10955
-// Function ID: 10956
+// Module ID: 11026
+// Function ID: 11027
 // Dependencies: [2]
 
-// Module 10955
+// Module 11026
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/sounds/stage_waiting.mp3.js");

@@ -1,26 +1,26 @@
-// Module ID: 11518
-// Function ID: 11519
+// Module ID: 11588
+// Function ID: 11589
 // Name: MediaKeyboardEmptyState
-// Dependencies: [19, 17, 6582, 21, 5244, 575, 6996, 1659, 5958, 5762, 5776, 10750, 1113, 11519, 11513, 11520, 2]
+// Dependencies: [19, 17, 6646, 21, 5307, 575, 7060, 1659, 6022, 5826, 5840, 10821, 1113, 11589, 11583, 11590, 2]
 // Exports: getMediaEmptyStateComponentOrNull
 
-// Module 11518 (MediaKeyboardEmptyState)
+// Module 11588 (MediaKeyboardEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import SettingsIcon from "SettingsIcon" /* 10750 */;
-import CameraIcon from "CameraIcon" /* 11513 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11519 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11520 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6646 */;
+import BottomSheetModal from "BottomSheetModal" /* 7060 */;
+import SettingsIcon from "SettingsIcon" /* 10821 */;
+import CameraIcon from "CameraIcon" /* 11583 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11589 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11590 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const _modDef1659 = _mod1659;

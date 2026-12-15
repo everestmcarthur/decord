@@ -1,12 +1,12 @@
-// Module ID: 11086
-// Function ID: 11087
+// Module ID: 11157
+// Function ID: 11158
 // Name: ChatRestrictions
-// Dependencies: [1071, 11087, 1113, 2]
+// Dependencies: [1071, 11158, 1113, 2]
 
-// Module 11086 (ChatRestrictions)
+// Module 11157 (ChatRestrictions)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1113 */;
-import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11087 */;
+import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11158 */;
 import size from "module_2" /* 2 */;
 
 const TOKEN_REGEX = Constants.TOKEN_REGEX;

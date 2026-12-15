@@ -1,9 +1,9 @@
-// Module ID: 10346
-// Function ID: 10347
+// Module ID: 10417
+// Function ID: 10418
 // Name: ApplePurchasesStore
 // Dependencies: [504, 572, 2]
 
-// Module 10346 (ApplePurchasesStore)
+// Module 10417 (ApplePurchasesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 6605
-// Function ID: 6606
+// Module ID: 6669
+// Function ID: 6670
 // Name: VideoUploadUtils
 // Dependencies: [1195, 3, 2]
 // Exports: calculateOptimalBitrate, calculateTargetDimensions, canSkipVideoTranscode, logEncoderSettings, logSourceMetadata
 
-// Module 6605 (VideoUploadUtils)
+// Module 6669 (VideoUploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
 import size_mod from "module_2" /* 2 */;

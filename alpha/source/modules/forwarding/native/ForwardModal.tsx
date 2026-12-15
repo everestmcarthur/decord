@@ -1,37 +1,37 @@
-// Module ID: 9026
-// Function ID: 9027
+// Module ID: 9096
+// Function ID: 9097
 // Name: ForwardModal
-// Dependencies: [5, 32, 19, 17, 8440, 8986, 5093, 6168, 9013, 9027, 9028, 21, 5244, 575, 1500, 9029, 504, 9024, 9023, 6891, 9046, 5953, 1113, 1257, 9049, 5684, 9050, 9051, 5802, 9084, 9085, 5849, 5673, 5674, 5952, 7701, 1381, 9088, 7919, 5967, 10621, 13882, 14764, 13892, 2]
+// Dependencies: [5, 32, 19, 17, 8509, 9056, 5155, 6232, 9083, 9097, 9098, 21, 5307, 575, 1500, 9099, 504, 9094, 9093, 6955, 9116, 6017, 1113, 1257, 9119, 5748, 9120, 9121, 5866, 9155, 9156, 5913, 5737, 5738, 6016, 7765, 1381, 9159, 7985, 6031, 10692, 13954, 14840, 13964, 2]
 // Exports: default
 
-// Module 9026 (ForwardModal)
+// Module 9096 (ForwardModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1113 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import LinkIcon from "LinkIcon" /* 5967 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9023 */;
-import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9024 */;
-import ForwardConstants from "ForwardConstants" /* 9027 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
-import formatResults from "formatResults" /* 9029 */;
-import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9046 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5738 */;
+import ChannelUtils from "ChannelUtils" /* 5913 */;
+import ToastUtils from "ToastUtils" /* 6016 */;
+import LinkIcon from "LinkIcon" /* 6031 */;
+import ClipboardUtils from "ClipboardUtils" /* 7765 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7985 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9093 */;
+import ForwardingAnalyticsUtils from "ForwardingAnalyticsUtils" /* 9094 */;
+import ForwardConstants from "ForwardConstants" /* 9097 */;
+import UserRowConstants from "UserRowConstants" /* 9098 */;
+import formatResults from "formatResults" /* 9099 */;
+import ForwardDestinationUtils from "ForwardDestinationUtils" /* 9116 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8440 */;
-import ICYMIStore from "ICYMIStore" /* 8986 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9013 */;
+import ConversationStore from "ConversationStore" /* 8509 */;
+import ICYMIStore from "ICYMIStore" /* 9056 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import MessageStore from "MessageStore" /* 6232 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9083 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let failedDestinations;

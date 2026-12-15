@@ -1,31 +1,31 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19676
+// Function ID: 19677
 // Name: AppChannel
-// Dependencies: [19, 17, 19572, 21, 5244, 575, 2027, 11714, 7353, 19254, 19573, 16487, 19253, 19255, 7737, 5802, 19258, 16496, 19576, 7892, 19577, 19580, 1113, 7668, 5958, 1416, 10889, 5776, 5436, 19581, 9114, 10937, 19582, 11680, 2]
+// Dependencies: [19, 17, 19677, 21, 5307, 575, 2027, 11784, 7417, 19340, 19678, 16563, 19339, 19341, 7801, 5866, 19344, 16572, 19681, 7958, 19682, 19685, 1113, 7732, 6022, 1416, 10960, 5840, 5499, 19686, 9185, 11008, 19687, 11750, 2]
 // Exports: default
 
-// Module 19571 (AppChannel)
+// Module 19676 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1113 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import transitionToChannel from "transitionToChannel" /* 5802 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7892 */;
-import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9114 */;
-import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10889 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 10937 */;
-import useChannelContentGate from "useChannelContentGate" /* 11680 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19254 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19572 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19580 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 19581 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19582 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+import transitionToChannel from "transitionToChannel" /* 5866 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7732 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 7958 */;
+import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9185 */;
+import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 10960 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11008 */;
+import useChannelContentGate from "useChannelContentGate" /* 11750 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19340 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19677 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19685 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 19686 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19687 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -105,7 +105,7 @@ function OpenAppChannel(applicationId) {
       const obj5 = {
         onReload() {
               const obj = ConjurePreviewActionCreators;
-              return obj.reloadConjureAppFrames(applicationId);
+              return obj.reloadConjureAppFrames(applicationId, { refresh: true });
             }
       };
       tmp27Result = tmp27(tmp4(tmp2[18]).ConjureFrameUpdateBarContent, obj5);
@@ -189,7 +189,7 @@ function ClosedAppChannel(arg0) {
     name = data.name;
   }
   obj15 = { text: intl.string(intl6.t.PPYvuv), onPress: onLaunch };
-  Button = tmp2(5776).Button;
+  Button = tmp2(5840).Button;
   intl = tmp2(1113).intl;
   return metroRequire(FrameSurfaceExplanation, obj14);
 }
@@ -256,7 +256,7 @@ export default function ConnectedAppChannel(channel) {
     result = tmpResult2.renderChannelContentGate(channelContentGate);
   } else if (null == application_id) {
     const obj2 = { heading: intl.string(intl6.t.tU5fiM), description: intl2.string(intl6.t.E94mJf) };
-    const FrameSurfaceExplanation = tmp(19580).FrameSurfaceExplanation;
+    const FrameSurfaceExplanation = tmp(19685).FrameSurfaceExplanation;
     intl = tmp(1113).intl;
     intl2 = tmp(1113).intl;
     result = metroRequire(FrameSurfaceExplanation, obj2);

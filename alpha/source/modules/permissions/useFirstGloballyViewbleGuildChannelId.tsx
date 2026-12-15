@@ -1,13 +1,13 @@
-// Module ID: 18366
-// Function ID: 18367
+// Module ID: 18451
+// Function ID: 18452
 // Name: useFirstGloballyViewbleGuildChannelId
-// Dependencies: [5174, 1082, 504, 5181, 2]
+// Dependencies: [5238, 1082, 504, 5244, 2]
 // Exports: useFirstGloballyViewbleGuildChannelId
 
-// Module 18366 (useFirstGloballyViewbleGuildChannelId)
+// Module 18451 (useFirstGloballyViewbleGuildChannelId)
 import Constants from "Constants" /* 1082 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
+import GuildChannelStore from "GuildChannelStore" /* 5238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

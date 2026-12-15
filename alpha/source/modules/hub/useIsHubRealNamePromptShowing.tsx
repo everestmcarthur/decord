@@ -1,17 +1,17 @@
-// Module ID: 13694
-// Function ID: 13695
+// Module ID: 13766
+// Function ID: 13767
 // Name: useIsHubRealNamePromptShowing
-// Dependencies: [19, 13695, 5156, 5115, 1389, 1071, 13696, 504, 13697, 2]
+// Dependencies: [19, 13767, 5220, 5167, 1389, 1071, 13768, 504, 13769, 2]
 // Exports: default
 
-// Module 13694 (useIsHubRealNamePromptShowing)
+// Module 13766 (useIsHubRealNamePromptShowing)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 13696 */;
-import GuildPromptsActionCreatorsDefault from "GuildPromptsActionCreators" /* 13697 */;
+import Constants2 from "Constants" /* 13768 */;
+import GuildPromptsActionCreatorsDefault from "GuildPromptsActionCreators" /* 13769 */;
 import react from "react" /* 19 */;
-import GuildPromptsStore from "GuildPromptsStore" /* 13695 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildPromptsStore from "GuildPromptsStore" /* 13767 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

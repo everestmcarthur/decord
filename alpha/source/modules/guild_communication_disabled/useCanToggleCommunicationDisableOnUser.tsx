@@ -1,15 +1,15 @@
-// Module ID: 12523
-// Function ID: 12524
+// Module ID: 12595
+// Function ID: 12596
 // Name: useCanToggleCommunicationDisableOnUser
-// Dependencies: [5111, 5115, 5176, 1389, 1071, 5181, 504, 2]
+// Dependencies: [5173, 5167, 5239, 1389, 1071, 5244, 504, 2]
 // Exports: default
 
-// Module 12523 (useCanToggleCommunicationDisableOnUser)
+// Module 12595 (useCanToggleCommunicationDisableOnUser)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildRecord from "GuildRecord" /* 5173 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import PermissionStore from "PermissionStore" /* 5239 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

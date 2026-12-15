@@ -1,13 +1,13 @@
-// Module ID: 15999
-// Function ID: 16000
+// Module ID: 16075
+// Function ID: 16076
 // Name: VoiceStateAnalytics
-// Dependencies: [5445, 5450, 5451, 12, 2]
+// Dependencies: [5508, 5513, 5515, 12, 2]
 
-// Module 15999 (VoiceStateAnalytics)
+// Module 16075 (VoiceStateAnalytics)
 import _mod12 from "module_12" /* 12 */;
-import Constants from "Constants" /* 5451 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import Constants from "Constants" /* 5515 */;
+import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5513 */;
 import size from "module_2" /* 2 */;
 
 let set;

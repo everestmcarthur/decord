@@ -1,19 +1,19 @@
-// Module ID: 14720
-// Function ID: 14721
+// Module ID: 14796
+// Function ID: 14797
 // Name: useConjureAppChannelSoundButton
-// Dependencies: [19, 5434, 5435, 7737, 5436, 14721, 504, 14722, 12937, 6826, 1113, 4381, 5953, 9913, 2]
+// Dependencies: [19, 5497, 5498, 7801, 5499, 14797, 504, 14798, 13009, 6890, 1113, 4443, 6017, 9984, 2]
 // Exports: default
 
-// Module 14720 (useConjureAppChannelSoundButton)
+// Module 14796 (useConjureAppChannelSoundButton)
 import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
-import VoiceXIcon from "VoiceXIcon" /* 12937 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import FramesConstants from "FramesConstants" /* 5498 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9984 */;
+import VoiceXIcon from "VoiceXIcon" /* 13009 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import FramesStore from "FramesStore" /* 5497 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function useConjureAppChannelSoundButton(application_id, arg1) {
           onPress() {
                   let intl;
                   if (stateFromStores) {
-                    const obj = { text: intl.string(_modDef4381.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
+                    const obj = { text: intl.string(_modDef4443.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
                     const open = ToastActionCreatorsDefault.open;
                     ToastActionCreatorsDefault;
                     intl = intl2.intl;

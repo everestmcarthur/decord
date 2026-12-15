@@ -1,13 +1,13 @@
 // Module ID: 7202
 // Function ID: 7203
-// Dependencies: [7203, 7205]
+// Dependencies: [7203, 7205, 7206]
 
 // Module 7202
-import BottomSheetFooter from "BottomSheetFooter" /* 7203 */;
-import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7205 */;
+import _mod7203 from "module_7203" /* 7203 */;
+import _mod7205 from "module_7205" /* 7205 */;
+import _mod7206 from "module_7206" /* 7206 */;
 
-const BottomSheetFooter_export = BottomSheetFooter.BottomSheetFooter;
-const BottomSheetFooterContainer_export = BottomSheetFooterContainer.BottomSheetFooterContainer;
 
-export { BottomSheetFooter_export as BottomSheetFooter };
-export { BottomSheetFooterContainer_export as BottomSheetFooterContainer };
+export const useCompetingGestures = _mod7203.useCompetingGestures;
+export const useExclusiveGestures = _mod7205.useExclusiveGestures;
+export const useSimultaneousGestures = _mod7206.useSimultaneousGestures;

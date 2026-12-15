@@ -1,30 +1,30 @@
-// Module ID: 13949
-// Function ID: 13950
+// Module ID: 14023
+// Function ID: 14024
 // Name: SocialLayerStorefrontPoductPurchaseSuccessModal
-// Dependencies: [32, 717, 19, 17, 5245, 6629, 7754, 1071, 21, 5244, 575, 1659, 5773, 5788, 5673, 1500, 504, 9966, 7751, 5762, 5776, 1113, 5958, 5789, 7625, 6892, 6941, 8869, 7673, 7670, 11862, 7694, 1258, 5771, 10555, 4251, 9514, 5299, 2]
+// Dependencies: [32, 717, 19, 17, 5308, 6693, 7818, 1071, 21, 5307, 575, 1659, 5837, 5852, 5737, 1500, 504, 10037, 7815, 5826, 5840, 1113, 6022, 5853, 7689, 6956, 7005, 8938, 7737, 7734, 11932, 7758, 1258, 5835, 10626, 4313, 9585, 5362, 2]
 // Exports: SocialLayerStorefrontProductGiftPurchaseSuccessModal, SocialLayerStorefrontProductSelfPurchaseSuccessModal
 
-// Module 13949 (SocialLayerStorefrontPoductPurchaseSuccessModal)
+// Module 14023 (SocialLayerStorefrontPoductPurchaseSuccessModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef4251 from "module_4251" /* 4251 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7751 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7754 */;
-import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10555 */;
+import _modDef4313 from "module_4313" /* 4313 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import XSmallIcon from "XSmallIcon" /* 7005 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7815 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7818 */;
+import SocialLayerStorefrontNativeActionCreators from "SocialLayerStorefrontNativeActionCreators" /* 10626 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import SKUStore from "SKUStore" /* 6629 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import SKUStore from "SKUStore" /* 6693 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -608,7 +608,7 @@ export function SocialLayerStorefrontProductSelfPurchaseSuccessModal(skuId) {
         formatToPlainString2Result = formatToPlainString(prop, obj3);
       } else {
         let str;
-        const eNNnIG = _modDef4251.eNNnIG;
+        const eNNnIG = _modDef4313.eNNnIG;
         if (getOrFetchApplication != null) {
           str = getOrFetchApplication.name;
         }

@@ -1,17 +1,17 @@
-// Module ID: 19217
-// Function ID: 19218
+// Module ID: 19285
+// Function ID: 19286
 // Name: useConjureLandingModelCatalog
-// Dependencies: [5, 19, 1389, 7873, 1071, 19218, 572, 1287, 504, 2]
+// Dependencies: [5, 19, 1389, 7938, 1071, 19286, 572, 1287, 504, 2]
 // Exports: default
 
-// Module 19217 (useConjureLandingModelCatalog)
+// Module 19285 (useConjureLandingModelCatalog)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1389 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7873 */;
-import ConjureLandingModelChoices_mod from "ConjureLandingModelChoices" /* 19218 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7938 */;
+import ConjureLandingModelChoices_mod from "ConjureLandingModelChoices" /* 19286 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

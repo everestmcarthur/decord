@@ -1,11 +1,11 @@
-// Module ID: 12305
-// Function ID: 12306
+// Module ID: 12375
+// Function ID: 12376
 // Name: voiceChannelAppSession
-// Dependencies: [5436, 2]
+// Dependencies: [5499, 2]
 // Exports: hasVoiceChannelAppSession, voiceChannelAppSurface
 
-// Module 12305 (voiceChannelAppSession)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+// Module 12375 (voiceChannelAppSession)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_channel_apps/voiceChannelAppSession.tsx");

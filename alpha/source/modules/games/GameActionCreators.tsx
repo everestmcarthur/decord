@@ -1,14 +1,14 @@
-// Module ID: 9380
-// Function ID: 9381
+// Module ID: 9451
+// Function ID: 9452
 // Name: GameActionCreators
-// Dependencies: [5, 2146, 1071, 1287, 572, 5087, 12, 2]
+// Dependencies: [5, 2146, 1071, 1287, 572, 5149, 12, 2]
 // Exports: fetchGamesWithSupplementalData
 
-// Module 9380 (GameActionCreators)
+// Module 9451 (GameActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Timers from "Timers" /* 5087 */;
+import Timers from "Timers" /* 5149 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameStore from "GameStore" /* 2146 */;
 import size from "module_2" /* 2 */;

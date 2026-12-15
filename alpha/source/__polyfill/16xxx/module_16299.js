@@ -1,9 +1,10 @@
 // Module ID: 16299
 // Function ID: 16300
-// Dependencies: [16277]
+// Dependencies: []
+// Exports: CanonicalizeLocaleList
 
 // Module 16299
-import _mod16277 from "module_16277" /* 16277 */;
 
-
-export default _mod16277({}.isPrototypeOf);
+export function CanonicalizeLocaleList(items) {
+  return Intl.getCanonicalLocales(items);
+}

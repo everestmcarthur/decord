@@ -1,12 +1,12 @@
-// Module ID: 19435
-// Function ID: 19436
+// Module ID: 19539
+// Function ID: 19540
 // Name: useConjureProjectGuild
-// Dependencies: [5115, 5423, 504, 2]
+// Dependencies: [5167, 5486, 504, 2]
 // Exports: default
 
-// Module 19435 (useConjureProjectGuild)
-import GuildStore from "GuildStore" /* 5115 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+// Module 19539 (useConjureProjectGuild)
+import GuildStore from "GuildStore" /* 5167 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

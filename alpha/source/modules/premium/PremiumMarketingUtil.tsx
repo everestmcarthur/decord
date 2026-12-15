@@ -1,13 +1,13 @@
-// Module ID: 12187
-// Function ID: 12188
+// Module ID: 12257
+// Function ID: 12258
 // Name: PremiumMarketingUtil
-// Dependencies: [1071, 8274, 8396, 1099, 2]
+// Dependencies: [1071, 8340, 8463, 1099, 2]
 // Exports: navigateToNitroHomePage, navigateToPremiumHomePage
 
-// Module 12187 (PremiumMarketingUtil)
+// Module 12257 (PremiumMarketingUtil)
 import router_utils from "router_utils" /* 1099 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import LayerActionCreators from "LayerActionCreators" /* 8396 */;
+import openUserSettings from "openUserSettings" /* 8340 */;
+import LayerActionCreators from "LayerActionCreators" /* 8463 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

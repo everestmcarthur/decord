@@ -1,15 +1,15 @@
-// Module ID: 13034
-// Function ID: 13035
+// Module ID: 13106
+// Function ID: 13107
 // Name: AppLauncherOnboardingLayer
-// Dependencies: [19, 17, 9944, 21, 5244, 575, 13035, 2]
+// Dependencies: [19, 17, 10015, 21, 5307, 575, 13107, 2]
 
-// Module 13034 (AppLauncherOnboardingLayer)
+// Module 13106 (AppLauncherOnboardingLayer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9944 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10015 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let rect;

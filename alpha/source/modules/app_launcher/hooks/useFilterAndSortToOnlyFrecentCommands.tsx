@@ -1,12 +1,12 @@
-// Module ID: 13153
-// Function ID: 13154
+// Module ID: 13225
+// Function ID: 13226
 // Name: useFilterAndSortToOnlyFrecentCommands
-// Dependencies: [19, 9973, 12498, 9978, 2]
+// Dependencies: [19, 10044, 12570, 10049, 2]
 // Exports: default
 
-// Module 13153 (useFilterAndSortToOnlyFrecentCommands)
+// Module 13225 (useFilterAndSortToOnlyFrecentCommands)
 import react from "react" /* 19 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 9973 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10044 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_launcher/hooks/useFilterAndSortToOnlyFrecentCommands.tsx");

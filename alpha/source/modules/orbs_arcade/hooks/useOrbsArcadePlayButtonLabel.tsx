@@ -1,11 +1,11 @@
-// Module ID: 17216
-// Function ID: 17217
+// Module ID: 17290
+// Function ID: 17291
 // Name: useOrbsArcadePlayButtonLabel
-// Dependencies: [17191, 504, 14873, 1113, 2]
+// Dependencies: [17265, 504, 14949, 1113, 2]
 // Exports: default
 
-// Module 17216 (useOrbsArcadePlayButtonLabel)
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17191 */;
+// Module 17290 (useOrbsArcadePlayButtonLabel)
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17265 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,17 +1,17 @@
-// Module ID: 13492
-// Function ID: 13493
+// Module ID: 13564
+// Function ID: 13565
 // Name: ChatInputGuardAutomodUserProfileQuarantine
-// Dependencies: [19, 502, 5156, 5162, 21, 504, 5182, 12557, 1113, 13476, 13493, 2]
+// Dependencies: [19, 502, 5220, 5226, 21, 504, 5245, 12629, 1113, 13548, 13565, 2]
 
-// Module 13492 (ChatInputGuardAutomodUserProfileQuarantine)
+// Module 13564 (ChatInputGuardAutomodUserProfileQuarantine)
 import Fragment from "Fragment" /* 21 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5162 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5182 */;
-import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12557 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13476 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5226 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5245 */;
+import GuildAutomodActionActionCreators from "GuildAutomodActionActionCreators" /* 12629 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13548 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -44,7 +44,7 @@ const memoResult = react.memo(function ChatInputGuardAutomodUserProfileQuarantin
     const obj = GuildAutomodActionActionCreators;
     const result = obj.openAutomodProfileQuarantineAlert(guildId);
   }, items2);
-  const obj2 = guildId(5182);
+  const obj2 = guildId(5245);
   const automodReason = obj2.getAutomodReason(stateFromStores);
   const tmp6 = GuildMemberFlags;
   if (automodReason === GuildMemberFlags.AUTOMOD_QUARANTINED_SERVER_TAG) {

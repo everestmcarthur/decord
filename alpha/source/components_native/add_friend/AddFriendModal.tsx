@@ -1,26 +1,26 @@
-// Module ID: 15324
-// Function ID: 15325
+// Module ID: 15400
+// Function ID: 15401
 // Name: AddFriendModal
-// Dependencies: [32, 19, 17, 1389, 1071, 13717, 21, 5244, 5846, 575, 13719, 5771, 1258, 1381, 1509, 5809, 5299, 1113, 9014, 7919, 15325, 6885, 5762, 15326, 15327, 1634, 7369, 2]
+// Dependencies: [32, 19, 17, 1389, 1071, 13789, 21, 5307, 5910, 575, 13791, 5835, 1258, 1381, 1509, 5873, 5362, 1113, 9084, 7985, 15401, 6949, 5826, 15402, 15403, 1634, 7433, 2]
 // Exports: default
 
-// Module 15324 (AddFriendModal)
+// Module 15400 (AddFriendModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1113 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 13717 */;
-import ContactSyncUtils from "ContactSyncUtils" /* 13719 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import NavigatorHeader from "NavigatorHeader" /* 6949 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 13789 */;
+import ContactSyncUtils from "ContactSyncUtils" /* 13791 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import TextStyles from "TextStyles" /* 5846 */;
+import createStyles_mod from "createStyles" /* 5307 */;
+import TextStyles from "TextStyles" /* 5910 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

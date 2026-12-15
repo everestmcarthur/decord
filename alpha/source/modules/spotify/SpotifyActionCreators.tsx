@@ -1,18 +1,18 @@
-// Module ID: 7780
-// Function ID: 7781
+// Module ID: 7844
+// Function ID: 7845
 // Name: SpotifyActionCreators
-// Dependencies: [5, 7781, 7779, 1071, 5087, 1287, 1088, 1492, 572, 1381, 7782, 2]
+// Dependencies: [5, 7845, 7843, 1071, 5149, 1287, 1088, 1492, 572, 1381, 7846, 2]
 // Exports: fetchIsSpotifyProtocolRegistered, getDevices, getProfile, pause, play, setActiveDevice, subscribePlayerStateNotifications
 
-// Module 7780 (SpotifyActionCreators)
+// Module 7844 (SpotifyActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1287 */;
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import retryAsyncDefault from "retryAsync" /* 1492 */;
-import GameUtilsDefault from "GameUtils" /* 7782 */;
+import GameUtilsDefault from "GameUtils" /* 7846 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7781 */;
-import SpotifyConstants from "SpotifyConstants" /* 7779 */;
+import SpotifyProtocolStore from "SpotifyProtocolStore" /* 7845 */;
+import SpotifyConstants from "SpotifyConstants" /* 7843 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,14 +25,14 @@ let metroImportDefault;
 let metroRequire;
 function apiRequest(fn, arg1, arg2, arg3) {
   let num;
-  const f94163 = (status) => {
+  const f94536 = (status) => {
     let rejectResult = status;
     if (202 === status.status) {
       rejectResult = Promise.reject(status);
     }
     return rejectResult;
   };
-  const f94164 = (error) => {
+  const f94537 = (error) => {
     let tmp = true !== obj.onlyRetryOnAuthorizationErrors;
     if (tmp) {
       let num = 202;
@@ -57,7 +57,7 @@ function apiRequest(fn, arg1, arg2, arg3) {
           timeoutPromiseResult = Promise.resolve();
         }
         let nextPromise = timeoutPromiseResult.then(() => closure_2_11(closure_1_1));
-        let nextPromise1 = nextPromise.then(f128905);
+        let nextPromise1 = nextPromise.then(f129409);
         nextPromise2 = nextPromise1.then((result) => {
           closure_0 = result;
           const promise = new Promise((arg0) => {
@@ -77,8 +77,8 @@ function apiRequest(fn, arg1, arg2, arg3) {
   const merged = Object.assign(arg3);
   ({ authorization: "Bearer " + arg2 });
   const promise = fn(obj);
-  const nextPromise = promise.then(f94163);
-  return nextPromise.catch(f94164);
+  const nextPromise = promise.then(f94536);
+  return nextPromise.catch(f94537);
 }
 function getAccessToken() {
   return obj(...arguments);

@@ -1,20 +1,20 @@
-// Module ID: 20710
-// Function ID: 20711
+// Module ID: 20819
+// Function ID: 20820
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 6745, 1392, 21, 5244, 575, 20711, 20712, 8895, 5771, 1149, 8857, 1506, 7345, 20705, 11863, 5916, 5952, 6885, 7919, 1113, 20713, 6970, 5762, 6866, 11553, 7633, 1416, 9528, 14479, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 6809, 1392, 21, 5307, 575, 20820, 20821, 8964, 5835, 1149, 8926, 1506, 7409, 20814, 11933, 5980, 6016, 6949, 7985, 1113, 20822, 7034, 5826, 6930, 11623, 7697, 1416, 9599, 14553, 5840, 2]
 // Exports: default
 
-// Module 20710 (SoundboardSoundEditModalRootScreen)
+// Module 20819 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11623 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardConstants from "SoundboardConstants" /* 6745 */;
+import SoundboardConstants from "SoundboardConstants" /* 6809 */;
 import EmojiConstants from "EmojiConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

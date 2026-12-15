@@ -1,12 +1,12 @@
-// Module ID: 18590
-// Function ID: 18591
+// Module ID: 18675
+// Function ID: 18676
 // Name: WaterwheelsJoinOutcome
-// Dependencies: [1071, 6639, 2]
+// Dependencies: [1071, 6703, 2]
 // Exports: classifyWaterwheelsJoinFailure
 
-// Module 18590 (WaterwheelsJoinOutcome)
+// Module 18675 (WaterwheelsJoinOutcome)
 import Constants from "Constants" /* 1071 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6639 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6703 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;

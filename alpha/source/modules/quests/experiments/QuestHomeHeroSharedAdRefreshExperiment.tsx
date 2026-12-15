@@ -1,9 +1,9 @@
-// Module ID: 9869
-// Function ID: 9870
+// Module ID: 9940
+// Function ID: 9941
 // Name: QuestHomeHeroSharedAdRefreshExperiment
 // Dependencies: [1453, 2]
 
-// Module 9869 (QuestHomeHeroSharedAdRefreshExperiment)
+// Module 9940 (QuestHomeHeroSharedAdRefreshExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

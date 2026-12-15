@@ -1,17 +1,17 @@
-// Module ID: 15706
-// Function ID: 15707
+// Module ID: 15782
+// Function ID: 15783
 // Name: message_previews/MessagePreviewStore
-// Dependencies: [32, 5093, 6168, 3, 504, 572, 15707, 6560, 2]
+// Dependencies: [32, 5155, 6232, 3, 504, 572, 15783, 6624, 2]
 
-// Module 15706 (message_previews/MessagePreviewStore)
+// Module 15782 (message_previews/MessagePreviewStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import requireSortedDescending from "requireSortedDescending" /* 6560 */;
-import PreviewData from "PreviewData" /* 15707 */;
+import requireSortedDescending from "requireSortedDescending" /* 6624 */;
+import PreviewData from "PreviewData" /* 15783 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import MessageStore from "MessageStore" /* 6232 */;
 import size from "module_2" /* 2 */;
 
 let set;

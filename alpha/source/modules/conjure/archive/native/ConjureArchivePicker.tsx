@@ -1,13 +1,13 @@
-// Module ID: 19244
-// Function ID: 19245
+// Module ID: 19312
+// Function ID: 19313
 // Name: ConjureArchivePicker
-// Dependencies: [5, 11024, 19127, 1113, 4381, 2]
+// Dependencies: [5, 11095, 19206, 1113, 4443, 2]
 // Exports: describeConjureArchiveRejection, pickConjureArchive
 
-// Module 19244 (ConjureArchivePicker)
-import _modDef4381 from "module_4381" /* 4381 */;
-import FilePickerUtils from "FilePickerUtils" /* 11024 */;
-import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19127 */;
+// Module 19312 (ConjureArchivePicker)
+import _modDef4443 from "module_4443" /* 4443 */;
+import FilePickerUtils from "FilePickerUtils" /* 11095 */;
+import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 19206 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -141,7 +141,7 @@ export function describeConjureArchiveRejection(bytes) {
     const intl = tmp(1113).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj2 = { size: formatConjureAttachmentLimit(tmpResult2.conjureAttachmentLimit(bytes.contentType)) };
-    const ThxcOX = _modDef4381.ThxcOX;
+    const ThxcOX = _modDef4443.ThxcOX;
     formatConjureAttachmentLimit = ConjureAttachmentTypes.formatConjureAttachmentLimit;
     ConjureAttachmentTypes;
     tmpResult2 = ConjureAttachmentTypes;

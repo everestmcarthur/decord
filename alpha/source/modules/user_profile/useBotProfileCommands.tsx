@@ -1,11 +1,11 @@
-// Module ID: 14849
-// Function ID: 14850
+// Module ID: 14925
+// Function ID: 14926
 // Name: useBotProfileCommands
-// Dependencies: [19, 11273, 2123, 2]
+// Dependencies: [19, 11343, 2123, 2]
 // Exports: default
 
-// Module 14849 (useBotProfileCommands)
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11273 */;
+// Module 14925 (useBotProfileCommands)
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11343 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

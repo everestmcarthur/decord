@@ -1,13 +1,13 @@
-// Module ID: 9367
-// Function ID: 9368
+// Module ID: 9438
+// Function ID: 9439
 // Name: useIsSecureFramesUIEnabled
-// Dependencies: [5093, 5449, 9350, 504, 2]
+// Dependencies: [5155, 5512, 9421, 504, 2]
 // Exports: useIsSecureFramesUIEnabled
 
-// Module 9367 (useIsSecureFramesUIEnabled)
-import SecureFramesConstants from "SecureFramesConstants" /* 9350 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+// Module 9438 (useIsSecureFramesUIEnabled)
+import SecureFramesConstants from "SecureFramesConstants" /* 9421 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = SecureFramesConstants.END_TO_END_ENCRYPTION_DISABLED;

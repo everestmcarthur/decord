@@ -1,11 +1,11 @@
-// Module ID: 6051
-// Function ID: 6052
+// Module ID: 6115
+// Function ID: 6116
 // Name: useCountdown
-// Dependencies: [32, 19, 5065, 6052, 2]
+// Dependencies: [32, 19, 5127, 6116, 2]
 // Exports: default
 
-// Module 6051 (useCountdown)
-import DateUtils from "DateUtils" /* 5065 */;
+// Module 6115 (useCountdown)
+import DateUtils from "DateUtils" /* 5127 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,28 +1,28 @@
-// Module ID: 16964
-// Function ID: 16965
+// Module ID: 17040
+// Function ID: 17041
 // Name: FamilyCenterFeatureRow
-// Dependencies: [19, 17, 21, 5244, 575, 12612, 1113, 2881, 16965, 16966, 13381, 6986, 10757, 16963, 5761, 5762, 6948, 6857, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 12684, 1113, 2881, 17041, 17042, 13453, 7050, 10828, 17039, 5825, 5826, 7012, 6921, 2]
 // Exports: default
 
-// Module 16964 (FamilyCenterFeatureRow)
+// Module 17040 (FamilyCenterFeatureRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl11 from "intl" /* 1113 */;
 import _modDef2881 from "module_2881" /* 2881 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import TableRowGroup2 from "TableRowGroup" /* 6948 */;
-import EyeIcon from "EyeIcon" /* 6986 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10757 */;
-import useAgeSpecificText4 from "useAgeSpecificText" /* 12612 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13381 */;
-import QrCodeIcon from "QrCodeIcon" /* 16963 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 16965 */;
-import ChatCheckIcon from "ChatCheckIcon" /* 16966 */;
+import Stack_Stack from "Stack/Stack" /* 5825 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import TableRow2 from "TableRow" /* 6921 */;
+import TableRowGroup2 from "TableRowGroup" /* 7012 */;
+import EyeIcon from "EyeIcon" /* 7050 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10828 */;
+import useAgeSpecificText4 from "useAgeSpecificText" /* 12684 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13453 */;
+import QrCodeIcon from "QrCodeIcon" /* 17039 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 17041 */;
+import ChatCheckIcon from "ChatCheckIcon" /* 17042 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let header;

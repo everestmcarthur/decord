@@ -1,27 +1,27 @@
-// Module ID: 20130
-// Function ID: 20131
+// Module ID: 20235
+// Function ID: 20236
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [11691, 11689, 11692, 1659, 19084, 20072, 5753, 575, 9954, 19931, 20073, 11697, 11695, 2]
+// Dependencies: [11761, 11759, 11762, 1659, 19170, 20177, 5817, 575, 10025, 20036, 20178, 11767, 11765, 2]
 // Exports: default
 
-// Module 20130 (usePIPAvoidanceSpecs)
+// Module 20235 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5753 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19084 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20072 */;
+import useToken from "useToken" /* 5817 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11759 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 11761 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 11762 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19170 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20177 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 let tmp4;
-const cheapWorkletShallowEqual = tmp(9954);
-const updateSharedValueIfChangedDefault = tmp4(11695);
-const calculateVoicePanelHeaderSpecsDefault = tmp4(11697);
-const getPIPBottomOffsetForPIPModeDefault = tmp4(19931);
-const getAdjustedBottomOffsetsDefault = tmp4(20073);
+const cheapWorkletShallowEqual = tmp(10025);
+const updateSharedValueIfChangedDefault = tmp4(11765);
+const calculateVoicePanelHeaderSpecsDefault = tmp4(11767);
+const getPIPBottomOffsetForPIPModeDefault = tmp4(20036);
+const getAdjustedBottomOffsetsDefault = tmp4(20178);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const PIP_WINDOW_OFFSET = MorphablePanelConstants.PIP_WINDOW_OFFSET;

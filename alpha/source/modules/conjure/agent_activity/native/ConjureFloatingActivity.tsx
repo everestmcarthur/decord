@@ -1,21 +1,21 @@
-// Module ID: 19482
-// Function ID: 19483
+// Module ID: 19586
+// Function ID: 19587
 // Name: ConjureFloatingActivity
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 5788, 19416, 6866, 1113, 4381, 10892, 5762, 15531, 6653, 2]
+// Dependencies: [32, 19, 17, 21, 5307, 575, 1659, 5852, 19520, 6930, 1113, 4443, 10963, 5826, 15607, 6717, 2]
 // Exports: default
 
-// Module 19482 (ConjureFloatingActivity)
+// Module 19586 (ConjureFloatingActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1659 from "module_1659" /* 1659 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6653 */;
-import ConjureTodoListDefault from "ConjureTodoList" /* 19416 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6717 */;
+import ConjureTodoListDefault from "ConjureTodoList" /* 19520 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -48,7 +48,7 @@ export default function ConjureFloatingActivity(agents) {
   let _undefined;
   let bottom;
   let c1;
-  let intl;
+  let formatToPlainString;
   let intl2;
   let items3;
   let items4;
@@ -58,12 +58,14 @@ export default function ConjureFloatingActivity(agents) {
   let obj12;
   let obj6;
   let onJumpToActivity;
+  let spokenLine;
   let tmp10;
   let tmp6;
   let tmp7;
   let todos;
   let todosLive;
-  ({ line, todos, todosLive } = agents);
+  let xuQfOT;
+  ({ line, spokenLine, todos, todosLive } = agents);
   ({ onJumpToActivity, bottom } = agents);
   if (todosLive === undefined) {
     todosLive = true;
@@ -116,20 +118,25 @@ export default function ConjureFloatingActivity(agents) {
   }
   items4 = [tmp14, ];
   const obj7 = { style: tmp.pill, children: items6 };
-  const obj8 = { style: tmp.pillMain, accessibilityRole: "button", accessibilityLabel: intl.formatToPlainString(_modDef4381.xuQfOT, { activity: line }), hitSlop: 8, onPress: onJumpToActivity, children: items5 };
-  const PressableOpacity = tmp2(6866).PressableOpacity;
-  intl = tmp2(1113).intl;
+  const obj8 = { style: tmp.pillMain, accessibilityRole: "button", accessibilityLabel: formatToPlainString(xuQfOT, { activity: spokenLine }), hitSlop: 8, onPress: onJumpToActivity, children: items5 };
+  const PressableOpacity = tmp2(6930).PressableOpacity;
+  const intl = tmp2(1113).intl;
+  formatToPlainString = intl.formatToPlainString;
+  xuQfOT = tmp13(4443).xuQfOT;
+  if (spokenLine == null) {
+    spokenLine = line;
+  }
   const obj9 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const MagicWandIcon = tmp2(10892).MagicWandIcon;
+  const MagicWandIcon = tmp2(10963).MagicWandIcon;
   items5 = [closure_6(MagicWandIcon, obj9), ];
-  const obj10 = { style: tmp.label, children: closure_6(sharedValue(5762).Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: line }) };
+  const obj10 = { style: tmp.label, children: closure_6(sharedValue(5826).Text, { variant: "body-sm/medium", color: "text-default", lineClamp: 1, children: line }) };
   items5[1] = closure_6(View, obj10);
   items6 = [closure_7(PressableOpacity, obj8), ];
   let tmp18Result = null;
   if (null != todos) {
     const obj11 = { style: tmp.checklistButton, children: closure_6(ToggleIconButton, obj12) };
-    obj12 = { variant: "default", size: "sm", icon: AssetRegistryDefault, pressed: tmp10, accessibilityLabel: intl2.string(_modDef4381.Qp2isI), onPress: callback };
-    ToggleIconButton = tmp2(15531).ToggleIconButton;
+    obj12 = { variant: "default", size: "sm", icon: AssetRegistryDefault, pressed: tmp10, accessibilityLabel: intl2.string(_modDef4443.Qp2isI), onPress: callback };
+    ToggleIconButton = tmp2(15607).ToggleIconButton;
     intl2 = tmp2(1113).intl;
     tmp18Result = tmp18(tmp17, obj11);
   }

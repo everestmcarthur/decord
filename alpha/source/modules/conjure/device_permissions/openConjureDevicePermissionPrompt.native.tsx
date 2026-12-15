@@ -1,14 +1,14 @@
-// Module ID: 10843
-// Function ID: 10844
+// Module ID: 10914
+// Function ID: 10915
 // Name: openConjureDevicePermissionPrompt
-// Dependencies: [5688, 10842, 1113, 4381, 2]
+// Dependencies: [5752, 10913, 1113, 4443, 2]
 // Exports: default
 
-// Module 10843 (openConjureDevicePermissionPrompt)
+// Module 10914 (openConjureDevicePermissionPrompt)
 import intl3 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import AlertModal from "AlertModal" /* 5688 */;
-import conjureDevicePermissions from "conjureDevicePermissions" /* 10842 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import AlertModal from "AlertModal" /* 5752 */;
+import conjureDevicePermissions from "conjureDevicePermissions" /* 10913 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/device_permissions/openConjureDevicePermissionPrompt.native.tsx");
@@ -25,8 +25,8 @@ export default function _default(arg0) {
       key: "conjure-device-permission",
       title: obj2.getConjureDevicePermissionPromptTitle(require),
       content: mapped.join("\n"),
-      confirmText: intl.string(_modDef4381.xbsXd9),
-      cancelText: intl2.string(_modDef4381.rDyl56),
+      confirmText: intl.string(_modDef4443.xbsXd9),
+      cancelText: intl2.string(_modDef4443.rDyl56),
       variant: "primary",
       onConfirm() {
         return closure_0(true);

@@ -1,21 +1,21 @@
-// Module ID: 14811
-// Function ID: 14812
+// Module ID: 14887
+// Function ID: 14888
 // Name: MediaViewer
-// Dependencies: [32, 19, 17, 21, 1381, 8918, 7667, 7694, 8948, 14812, 1659, 14796, 8983, 14814, 5756, 5788, 1712, 9940, 14815, 9942, 2]
+// Dependencies: [32, 19, 17, 21, 1381, 8987, 7731, 7758, 9018, 14888, 1659, 14872, 9053, 14890, 5820, 5852, 1712, 10011, 14891, 10013, 2]
 
-// Module 14811 (MediaViewer)
+// Module 14887 (MediaViewer)
 import _mod1659 from "module_1659" /* 1659 */;
 import _mod1712 from "module_1712" /* 1712 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5756 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7667 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import useVideoControls from "useVideoControls" /* 8918 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 8948 */;
-import DeviceOrientation from "DeviceOrientation" /* 8983 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14796 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14812 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 14814 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5820 */;
+import timing_timing from "timing/timing" /* 5852 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7731 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import useVideoControls from "useVideoControls" /* 8987 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9018 */;
+import DeviceOrientation from "DeviceOrientation" /* 9053 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 14872 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 14888 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 14890 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -34,9 +34,9 @@ let obj2;
 let obj3;
 let tmp;
 const _modDef1659 = tmp(1659);
-const StatusBarDefault = tmp(9940);
-const HomeIndicatorDefault = tmp(9942);
-const MediaViewerPagerDefault = tmp(14815);
+const StatusBarDefault = tmp(10011);
+const HomeIndicatorDefault = tmp(10013);
+const MediaViewerPagerDefault = tmp(14891);
 function handleOrientationChange() {
   const tmp = closure_9;
   if (tmp) {
@@ -45,6 +45,7 @@ function handleOrientationChange() {
   }
 }
 function MediaViewer(arg0) {
+  let getSource;
   let height;
   let index;
   let isClosing;
@@ -59,7 +60,6 @@ function MediaViewer(arg0) {
   let overlayEnabled;
   let renderMedia;
   let renderOverlay;
-  let sources;
   let str;
   let swipeVelocityThreshold;
   let syncer;
@@ -104,8 +104,8 @@ function MediaViewer(arg0) {
   let obj = MediaViewerDimensionsContext;
   const mediaViewerDimensions = obj.useMediaViewerDimensions();
   ({ width, height } = mediaViewerDimensions);
-  ({ index, sources } = syncer);
-  const tmp11 = useMediaViewerClosePositionDefault({ index, onClose, sources, windowHeight: height, windowWidth: width });
+  ({ index, getSource } = syncer);
+  const tmp11 = useMediaViewerClosePositionDefault({ index, onClose, getSource, windowHeight: height, windowWidth: width });
   let obj2 = _mod1659;
   const sharedValue = obj2.useSharedValue(0);
   const obj3 = MediaViewerEntranceJankExperiment;

@@ -1,24 +1,24 @@
-// Module ID: 12663
-// Function ID: 12664
+// Module ID: 12735
+// Function ID: 12736
 // Name: CheckpointShareCardStats
-// Dependencies: [19, 17, 21, 5244, 575, 8223, 5958, 12662, 5762, 9528, 2028, 1416, 12664, 6796, 10799, 7924, 2]
+// Dependencies: [19, 17, 21, 5307, 575, 8289, 6022, 12734, 5826, 9599, 2028, 1416, 12736, 6860, 10870, 7990, 2]
 // Exports: default
 
-// Module 12663 (CheckpointShareCardStats)
+// Module 12735 (CheckpointShareCardStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
 import react_nativeDefault from "react-native" /* 2028 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import ChatIcon from "ChatIcon" /* 6796 */;
-import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import UnknownGameIcon from "UnknownGameIcon" /* 8223 */;
-import ReactionIcon from "ReactionIcon" /* 9528 */;
-import ServerIcon from "ServerIcon" /* 10799 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 12664 */;
+import FastImageDefault from "FastImage" /* 6022 */;
+import ChatIcon from "ChatIcon" /* 6860 */;
+import GameControllerIcon from "GameControllerIcon" /* 7990 */;
+import UnknownGameIcon from "UnknownGameIcon" /* 8289 */;
+import ReactionIcon from "ReactionIcon" /* 9599 */;
+import ServerIcon from "ServerIcon" /* 10870 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 12736 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -27,7 +27,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const Text_Text = tmp2(5762);
+const Text_Text = tmp2(5826);
 function StatIcon(size) {
   size = size.size;
   const obj = { size: "custom", color: nativeDefault.colors.BLACK, style: { width: size, height: size } };

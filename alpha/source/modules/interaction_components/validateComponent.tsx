@@ -1,13 +1,13 @@
-// Module ID: 8690
-// Function ID: 8691
+// Module ID: 8759
+// Function ID: 8760
 // Name: validateComponent
-// Dependencies: [2123, 6172, 1113, 38, 2]
+// Dependencies: [2123, 6236, 1113, 38, 2]
 // Exports: default
 
-// Module 8690 (validateComponent)
+// Module 8759 (validateComponent)
 import _modDef38 from "module_38" /* 38 */;
 import Server from "Server" /* 2123 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6172 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6236 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/interaction_components/validateComponent.tsx");

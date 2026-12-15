@@ -1,9 +1,9 @@
-// Module ID: 5600
-// Function ID: 5601
+// Module ID: 5664
+// Function ID: 5665
 // Name: SingleCpuCopyExperiment
 // Dependencies: [1453, 2]
 
-// Module 5600 (SingleCpuCopyExperiment)
+// Module 5664 (SingleCpuCopyExperiment)
 import ApexExperiment from "ApexExperiment" /* 1453 */;
 import size from "module_2" /* 2 */;
 

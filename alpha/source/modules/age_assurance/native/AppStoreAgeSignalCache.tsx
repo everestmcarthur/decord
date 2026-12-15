@@ -1,16 +1,16 @@
-// Module ID: 8233
-// Function ID: 8234
+// Module ID: 8299
+// Function ID: 8300
 // Name: AppStoreAgeSignalCache
-// Dependencies: [1389, 8232, 1380, 8234, 8237, 510, 1244, 2]
+// Dependencies: [1389, 8298, 1380, 8300, 8303, 510, 1244, 2]
 // Exports: isAgeSignalCached, recordAgeSignalSubmitted
 
-// Module 8233 (AppStoreAgeSignalCache)
+// Module 8299 (AppStoreAgeSignalCache)
 import Storage2 from "Storage" /* 510 */;
 import SentryUtilsDefault from "SentryUtils" /* 1244 */;
 import react_native from "react-native" /* 1380 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8232 */;
-import u8 from "u8" /* 8234 */;
-import SHA256 from "SHA256" /* 8237 */;
+import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8298 */;
+import u8 from "u8" /* 8300 */;
+import SHA256 from "SHA256" /* 8303 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

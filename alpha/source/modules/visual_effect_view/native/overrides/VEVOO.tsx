@@ -1,25 +1,25 @@
-// Module ID: 18221
-// Function ID: 18222
+// Module ID: 18306
+// Function ID: 18307
 // Name: VEVOO
-// Dependencies: [19, 17, 5765, 573, 21, 5244, 575, 1659, 5773, 5779, 8253, 18222, 18224, 18225, 10652, 6941, 504, 17905, 2]
+// Dependencies: [19, 17, 5829, 573, 21, 5307, 575, 1659, 5837, 5843, 8319, 18307, 18309, 18310, 10723, 7005, 504, 17979, 2]
 
-// Module 18221 (VEVOO)
+// Module 18306 (VEVOO)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 573 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import springPresets from "springPresets" /* 5779 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
-import ActionButtonDefault from "ActionButton" /* 10652 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18222 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18224 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18225 */;
+import spring_spring from "spring/spring" /* 5837 */;
+import springPresets from "springPresets" /* 5843 */;
+import XSmallIcon from "XSmallIcon" /* 7005 */;
+import ActionButtonDefault from "ActionButton" /* 10723 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18307 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18309 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18310 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
+import DevSettingsStore from "DevSettingsStore" /* 5829 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ function VisualEffectViewOverrideOverlay_(arg0) {
   const obj2 = { style: tmp.scrollView, children: metroImportDefault(FormSection, obj3) };
   const View = tmp2(1659).View;
   obj3 = { title: "Blur View Global Overrides", sectionBodyStyle: tmp.scrollViewContent, children: items3 };
-  FormSection = tmp4(8253).FormSection;
+  FormSection = tmp4(8319).FormSection;
   items3 = [metroRequire(VEVOOPropBlurAmountDefault, {}), metroRequire(VEVOOPropTintColorDefault, {}), metroRequire(VEVOOPropBlurEffectNameDefault, {})];
   items4 = [metroRequire(ScrollView, obj2), ];
   const obj4 = { styles: tmp.close, type: "neutral", IconComponent: XSmallIcon.XSmallIcon, onPress: onClose, accessibilityLabel: "Close" };

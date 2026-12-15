@@ -1,17 +1,17 @@
-// Module ID: 17495
-// Function ID: 17496
+// Module ID: 17569
+// Function ID: 17570
 // Name: DarkModeThemeSetting
-// Dependencies: [1193, 1196, 8486, 1071, 504, 11884, 1113, 17493, 17496, 2]
+// Dependencies: [1193, 1196, 8555, 1071, 504, 11954, 1113, 17567, 17570, 2]
 
-// Module 17495 (DarkModeThemeSetting)
+// Module 17569 (DarkModeThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1113 */;
 import ThemeConstants from "ThemeConstants" /* 1196 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17493 */;
+import SettingsConstants from "SettingsConstants" /* 8555 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17567 */;
 import ThemeStore from "ThemeStore" /* 1193 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 11954 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

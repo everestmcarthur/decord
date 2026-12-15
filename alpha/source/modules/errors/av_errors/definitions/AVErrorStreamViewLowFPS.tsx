@@ -1,19 +1,19 @@
-// Module ID: 21054
-// Function ID: 21055
+// Module ID: 21181
+// Function ID: 21182
 // Name: AVErrorStreamViewLowFPS
-// Dependencies: [5433, 5822, 502, 5818, 1071, 21055, 5823, 5640, 5648, 21052, 2]
+// Dependencies: [5496, 5886, 502, 5882, 1071, 21182, 5887, 5704, 5712, 21179, 2]
 
-// Module 21054 (AVErrorStreamViewLowFPS)
+// Module 21181 (AVErrorStreamViewLowFPS)
 import Constants from "Constants" /* 1071 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5640 */;
-import AVError from "AVError" /* 5648 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import AVErrorContext from "AVErrorContext" /* 21052 */;
-import AVErrorUtils from "AVErrorUtils" /* 21055 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5704 */;
+import AVError from "AVError" /* 5712 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5887 */;
+import AVErrorContext from "AVErrorContext" /* 21179 */;
+import AVErrorUtils from "AVErrorUtils" /* 21182 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5886 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5818 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5882 */;
 import size from "module_2" /* 2 */;
 
 let getParticipant, getRTCConnection;

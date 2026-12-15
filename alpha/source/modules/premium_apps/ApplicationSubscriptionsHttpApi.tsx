@@ -1,13 +1,13 @@
-// Module ID: 12290
-// Function ID: 12291
+// Module ID: 12360
+// Function ID: 12361
 // Name: ApplicationSubscriptionsHttpApi
-// Dependencies: [5, 1071, 1287, 572, 5916, 2]
+// Dependencies: [5, 1071, 1287, 572, 5980, 2]
 // Exports: fetchApplication, fetchEligibleApplicationSubscriptionGuilds, getApplicationSubscriptionGroupListingsForApplication, getEntitlementsForGuild, getSubscriptionGroupForSubscriptionPlan
 
-// Module 12290 (ApplicationSubscriptionsHttpApi)
+// Module 12360 (ApplicationSubscriptionsHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import APIErrorDefault from "APIError" /* 5916 */;
+import APIErrorDefault from "APIError" /* 5980 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

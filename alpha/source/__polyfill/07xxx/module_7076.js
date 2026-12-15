@@ -1,93 +1,75 @@
 // Module ID: 7076
 // Function ID: 7077
-// Dependencies: [7048, 7057, 7053, 7055, 7027]
-// Exports: updateHandlers
+// Dependencies: [19, 1659, 7061, 7077]
+// Exports: useScrollable
 
 // Module 7076
-import handlerIDToTag from "handlerIDToTag" /* 7027 */;
-import ALLOWED_PROPS from "ALLOWED_PROPS" /* 7048 */;
-import react_nativeDefault from "react-native" /* 7053 */;
-import selectProperties from "selectProperties" /* 7055 */;
+import _mod7077 from "module_7077" /* 7077 */;
+import react from "react" /* 19 */;
 
 const require = globalThis.__r;
-let _require;
+let _require, dependencyMap;
 
+let c2;
+let c3;
+({ useCallback: c2, useRef: c3 } = react);
 
-export function updateHandlers(attachedGestures, prepare, arg2) {
-  let num;
-  _require = attachedGestures;
-  let closure_1 = arg2;
-  prepare.prepare();
-  for (let num = 0; num < arg2.length; num = num + 1) {
-    let tmp2 = attachedGestures.attachedGestures[num];
-    let tmp3 = _require;
-    let tmp4 = attachedGestures;
-    let obj = require("ALLOWED_PROPS");
-    let result = obj.checkGestureCallbacksForWorklets(tmp2);
-    let tmp6 = num;
-    if (arg2[num].handlerTag !== tmp2.handlerTag) {
-      ({ handlerTag: arg2[num].handlerTag, handlerTag: arg2[num].handlers.handlerTag } = tmp2);
+export const useScrollable = () => {
+  let ref;
+  let ref2;
+  const tmp = closure_3(null);
+  _require = tmp;
+  dependencyMap = closure_3(null);
+  let obj = require("module_1659");
+  const sharedValue = obj.useSharedValue(require("GESTURE_SOURCE").SCROLLABLE_TYPE.UNDETERMINED);
+  const obj2 = require("module_1659");
+  const sharedValue1 = obj2.useSharedValue(0);
+  const obj3 = require("module_1659");
+  const sharedValue2 = obj3.useSharedValue(require("GESTURE_SOURCE").SCROLLABLE_STATE.UNDETERMINED);
+  const obj4 = require("module_1659");
+  const sharedValue3 = obj4.useSharedValue(false);
+  let tmp6 = closure_2((id) => {
+    const current = ref.current;
+    id = undefined;
+    if (current != null) {
+      id = current.id;
     }
-  }
-  attachedGestures = attachedGestures.attachedGestures;
-  attachedGestures.hasExternalRelations = true;
-  let obj2 = require("ghQueueMicrotask");
-  obj2.ghQueueMicrotask(() => {
-    let arr2;
-    if (attachedGestures.isMounted) {
-      let arr = attachedGestures;
-      if (attachedGestures === tmp.attachedGestures) {
-        let tmp25 = closure_1;
-        let tmp23 = arr.length !== closure_1.length;
-        let num = 0;
-        let tmp24 = tmp23;
-        if (0 < closure_1.length) {
-          do {
-            let tmp3 = attachedGestures[num];
-            arr2 = closure_1;
-            let tmp4 = tmp3.handlers.gestureId !== closure_1[num].handlers.gestureId;
-            let flag = tmp23;
-            let tmp2 = attachedGestures;
-            if (tmp4) {
-              let tmp6 = arr2[num].shouldUseReanimated || tmp3.shouldUseReanimated;
-              tmp4 = tmp6;
-            }
-            if (tmp4) {
-              flag = true;
-            }
-            tmp3.config = arr2[num].config;
-            tmp3.handlers = arr2[num].handlers;
-            let tmp9 = react_nativeDefault;
-            let setGestureHandlerConfig = tmp9.setGestureHandlerConfig;
-            let handlerTag = tmp3.handlerTag;
-            let obj = selectProperties;
-            let result = setGestureHandlerConfig(handlerTag, obj.filterConfig(tmp3.config, ALLOWED_PROPS.ALLOWED_PROPS));
-            let tmp16 = react_nativeDefault;
-            let configureRelations = tmp16.configureRelations;
-            let handlerTag2 = tmp3.handlerTag;
-            let obj2 = ALLOWED_PROPS;
-            let configureRelationsResult = configureRelations(handlerTag2, obj2.extractGestureRelations(tmp3));
-            let obj3 = handlerIDToTag;
-            let registerHandlerResult = obj3.registerHandler(tmp3.handlerTag, tmp3, tmp3.config.testId);
-            num = num + 1;
-            tmp23 = flag;
-            tmp24 = flag;
-            tmp25 = arr2;
-            arr = tmp2;
-          } while (num < arr2.length);
-        }
-        const obj4 = ALLOWED_PROPS;
-        attachedGestures.hasExternalRelations = obj4.hasExternalRelations(tmp25);
-        const tmp26 = attachedGestures;
-        if (attachedGestures.animatedHandlers) {
-          if (tmp24) {
-            const found = arr.filter((shouldUseReanimated) => shouldUseReanimated.shouldUseReanimated);
-            tmp26.animatedHandlers.value = found.map((handlers) => handlers.handlers);
-          }
-        }
-        const obj5 = selectProperties;
-        const result1 = obj5.scheduleFlushOperations();
+    if (id == null) {
+      id = null;
+    }
+    if (id !== id.id) {
+      if (ref.current) {
+        ref2.current = ref.current;
       }
+      ref.current = id;
     }
-  });
-}
+  }, []);
+  const obj5 = {
+    scrollableRef: tmp,
+    animatedScrollableType: sharedValue,
+    animatedScrollableContentOffsetY: sharedValue1,
+    animatedScrollableOverrideState: sharedValue2,
+    isScrollableRefreshable: sharedValue3,
+    setScrollableRef: tmp6,
+    removeScrollableRef: closure_2((current) => {
+      try {
+        const obj = _mod7077;
+        current = ref.current;
+        let id;
+        const findNodeHandleResult = obj.findNodeHandle(current.current);
+        const tmp6 = ref;
+        if (current != null) {
+          id = current.id;
+        }
+        if (id == null) {
+          id = null;
+        }
+        if (findNodeHandleResult === id) {
+          tmp6.current = ref2.current;
+        }
+      } catch (err) {
+      }
+    }, [])
+  };
+  return obj5;
+};

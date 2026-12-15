@@ -1,25 +1,25 @@
-// Module ID: 19110
-// Function ID: 19111
+// Module ID: 19326
+// Function ID: 19327
 // Name: ConjurePublishSheet
-// Dependencies: [5, 32, 19, 17, 5423, 21, 5244, 575, 5671, 19109, 10869, 504, 8878, 19111, 5756, 7656, 10871, 5953, 19119, 1113, 4381, 7709, 5762, 7625, 5776, 19120, 6708, 1188, 2]
+// Dependencies: [5, 32, 19, 17, 5486, 21, 5307, 575, 5735, 19325, 10940, 504, 8947, 19327, 5820, 7720, 10942, 6017, 19331, 1113, 4443, 7773, 5826, 7689, 5840, 19332, 6772, 1188, 2]
 // Exports: default
 
-// Module 19110 (ConjurePublishSheet)
+// Module 19326 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1113 */;
 import native from "native" /* 1188 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10869 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19109 */;
+import _modDef4443 from "module_4443" /* 4443 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import GuildIcon from "GuildIcon" /* 6772 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10940 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19325 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -404,7 +404,7 @@ function PublishDestination(destination) {
     name = destination.guild.name;
   } else {
     const intl = intl3.intl;
-    name = intl.string(_modDef4381["11Xr/r"]);
+    name = intl.string(_modDef4443["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: items };
   if ("server" === destination.type) {
@@ -422,10 +422,10 @@ function PublishDestination(destination) {
   }
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
-  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4381.XHjO6t) };
-  const Text = tmp8(5762).Text;
+  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4443.XHjO6t) };
+  const Text = tmp8(5826).Text;
   intl2 = tmp8(1113).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5762).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5826).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = React4(View, obj4);
   return React4(View, obj);
 }

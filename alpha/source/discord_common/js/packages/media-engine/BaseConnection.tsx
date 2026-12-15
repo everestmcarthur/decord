@@ -1,16 +1,16 @@
-// Module ID: 5485
-// Function ID: 5486
+// Module ID: 5549
+// Function ID: 5550
 // Name: BaseConnection
-// Dependencies: [5, 5451, 5475, 5486, 5488, 5489, 5490, 5519, 2]
+// Dependencies: [5, 5515, 5539, 5550, 5552, 5553, 5554, 5583, 2]
 
-// Module 5485 (BaseConnection)
-import VideoQualityManager from "VideoQualityManager" /* 5486 */;
-import ConnectionEventFramerateReducer from "ConnectionEventFramerateReducer" /* 5488 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5489 */;
-import cloneDeepDefault from "cloneDeep" /* 5490 */;
+// Module 5549 (BaseConnection)
+import VideoQualityManager from "VideoQualityManager" /* 5550 */;
+import ConnectionEventFramerateReducer from "ConnectionEventFramerateReducer" /* 5552 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5553 */;
+import cloneDeepDefault from "cloneDeep" /* 5554 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants from "Constants" /* 5451 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5475 */;
+import Constants from "Constants" /* 5515 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5539 */;
 import size_mod from "module_2" /* 2 */;
 
 let logger, set;
@@ -23,7 +23,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp13;
-const flatRestDefault = tmp13(5519);
+const flatRestDefault = tmp13(5583);
 ({ ConnectionStates: closure_4, DEFAULT_VOICE_BITRATE: hasOwnProperty, MediaTypes: metroRequire, ResolutionTypes: metroImportDefault, MediaEngineContextTypes: metroImportAll, VIDEO_QUALITY_FRAMERATE: c9, SIMULCAST_HQ_QUALITY: c10 } = Constants);
 let closure_11 = 0;
 class BaseConnection extends TypedEventEmitter {

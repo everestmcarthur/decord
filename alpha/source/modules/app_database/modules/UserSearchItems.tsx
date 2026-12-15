@@ -1,17 +1,17 @@
-// Module ID: 9820
-// Function ID: 9821
+// Module ID: 9892
+// Function ID: 9893
 // Name: UserSearchItems
-// Dependencies: [5, 9821, 8638, 5186, 1389, 1071, 3, 5122, 9822, 2]
+// Dependencies: [5, 9893, 8707, 5249, 1389, 1071, 3, 5186, 9894, 2]
 
-// Module 9820 (UserSearchItems)
+// Module 9892 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5122 */;
-import UserSearchUtils from "UserSearchUtils" /* 9822 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5186 */;
+import UserSearchUtils from "UserSearchUtils" /* 9894 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 9893 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8707 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import UserStore from "UserStore" /* 1389 */;
 import size from "module_2" /* 2 */;
 

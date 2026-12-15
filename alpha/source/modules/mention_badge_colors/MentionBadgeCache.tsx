@@ -1,9 +1,9 @@
-// Module ID: 15704
-// Function ID: 15705
+// Module ID: 15780
+// Function ID: 15781
 // Name: _slicedToArray
 // Dependencies: [32, 2]
 
-// Module 15704 (_slicedToArray)
+// Module 15780 (_slicedToArray)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

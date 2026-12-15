@@ -1,13 +1,13 @@
-// Module ID: 12210
-// Function ID: 12211
+// Module ID: 12280
+// Function ID: 12281
 // Name: GameOrganizationInvitePickerRow
-// Dependencies: [19, 10791, 5873, 21, 12211, 5753, 575, 6857, 12212, 5761, 6814, 5762, 1113, 2685, 10793, 2]
+// Dependencies: [19, 10862, 5937, 21, 12281, 5817, 575, 6921, 12282, 5825, 6878, 5826, 1113, 2685, 10864, 2]
 
-// Module 12210 (GameOrganizationInvitePickerRow)
-import useToken from "useToken" /* 5753 */;
-import Constants from "Constants" /* 5873 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10791 */;
-import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12211 */;
+// Module 12280 (GameOrganizationInvitePickerRow)
+import useToken from "useToken" /* 5817 */;
+import Constants from "Constants" /* 5937 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10862 */;
+import getGameOrganizationInviteSendStateKey from "getGameOrganizationInviteSendStateKey" /* 12281 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -19,8 +19,8 @@ let metroRequire;
 let tmp;
 const nativeDefault = tmp(575);
 const _modDef2685 = tmp(2685);
-const InviteButtonDefault = tmp(10793);
-const GameOrganizationIconDefault = tmp(12212);
+const InviteButtonDefault = tmp(10864);
+const GameOrganizationIconDefault = tmp(12282);
 let closure_4 = InstantInviteSendStateStore.useInstantInviteSendStates;
 const InviteSendStates = Constants.InviteSendStates;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
@@ -64,18 +64,18 @@ const memoResult = react.memo(function GameOrganizationInvitePickerRow(organizat
   const tmp4Result = useToken;
   const token = tmp4Result.useToken(nativeDefault.modules.mobile.TABLE_ROW_ICON_SIZE);
   const obj2 = { icon: metroRequire(GameOrganizationIconDefault, obj3), label: organization.name, subLabel: tmp10, trailing: metroRequire(InviteButtonDefault, { sendState: tmp5, onPressSend: callback }), onPress: callback, disabled: null, accessibilityState: { disabled: tmp5 === InviteSendStates.SENDING || tmp5 === InviteSendStates.SENT } };
-  const TableRow = tmp4(6857).TableRow;
+  const TableRow = tmp4(6921).TableRow;
   tmp10 = undefined;
   obj3 = { iconUrl: organization.iconUrl, size: token, fallback: "guild" };
   if (null != memberCount) {
     if (null != maxMembers) {
       const obj4 = { direction: "horizontal", spacing: nativeDefault.space.PX_4, align: "center", children: items1 };
-      const Stack = tmp4(5761).Stack;
+      const Stack = tmp4(5825).Stack;
       const obj5 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-      const GroupIcon = tmp4(6814).GroupIcon;
+      const GroupIcon = tmp4(6878).GroupIcon;
       items1 = [metroRequire(GroupIcon, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-muted", children: intl.formatToPlainString(_modDef2685.VuENGl, obj7) };
-      const Text = tmp4(5762).Text;
+      const Text = tmp4(5826).Text;
       intl = tmp4(1113).intl;
       obj7 = { count: memberCount, max: maxMembers };
       items1[1] = metroRequire(Text, obj6);

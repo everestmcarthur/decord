@@ -1,22 +1,22 @@
-// Module ID: 18716
-// Function ID: 18717
+// Module ID: 18801
+// Function ID: 18802
 // Name: getGuildsBarGuildAccessibilityActions
-// Dependencies: [5115, 1113, 18717, 18718, 5251, 6635, 2]
+// Dependencies: [5167, 1113, 18802, 18803, 5314, 6699, 2]
 // Exports: default
 
-// Module 18716 (getGuildsBarGuildAccessibilityActions)
-import shared from "shared" /* 5251 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import getGuildBarNeighborsDefault from "getGuildBarNeighbors" /* 18717 */;
-import moveGuildNode from "moveGuildNode" /* 18718 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 18801 (getGuildsBarGuildAccessibilityActions)
+import shared from "shared" /* 5314 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
+import getGuildBarNeighborsDefault from "getGuildBarNeighbors" /* 18802 */;
+import moveGuildNode from "moveGuildNode" /* 18803 */;
+import GuildStore from "GuildStore" /* 5167 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, importDefault;
 
 let tmp3;
-const moveGuildNodeDefault = tmp3(18718);
+const moveGuildNodeDefault = tmp3(18803);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/utils/getGuildsBarGuildAccessibilityActions.tsx");
 
 export default function getGuildsBarGuildAccessibilityActions(arg0) {

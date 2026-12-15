@@ -1,10 +1,10 @@
-// Module ID: 5819
-// Function ID: 5820
+// Module ID: 5883
+// Function ID: 5884
 // Name: Constants
-// Dependencies: [5820, 2]
+// Dependencies: [5884, 2]
 
-// Module 5819 (Constants)
-import Notifications from "Notifications" /* 5820 */;
+// Module 5883 (Constants)
+import Notifications from "Notifications" /* 5884 */;
 import size from "module_2" /* 2 */;
 
 const StreamNotificationsGuildMaxSize = Notifications.Notifications.StreamNotificationsGuildMaxSize;

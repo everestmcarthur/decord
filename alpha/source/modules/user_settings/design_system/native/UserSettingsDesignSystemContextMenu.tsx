@@ -1,27 +1,27 @@
-// Module ID: 18011
-// Function ID: 18012
+// Module ID: 18085
+// Function ID: 18086
 // Name: UserSettingsDesignSystemContextMenu
-// Dependencies: [19, 17, 21, 13859, 7464, 8478, 11973, 5981, 18012, 18013, 11968, 5244, 575, 12, 10052, 5776, 6859, 5762, 2]
+// Dependencies: [19, 17, 21, 13931, 7528, 8547, 12043, 6045, 18086, 18087, 12038, 5307, 575, 12, 10123, 5840, 6923, 5826, 2]
 // Exports: default
 
-// Module 18011 (UserSettingsDesignSystemContextMenu)
+// Module 18085 (UserSettingsDesignSystemContextMenu)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import AssetRegistryDefault from "AssetRegistry" /* 5981 */;
-import Card_Card from "Card/Card" /* 6859 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7464 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 8478 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11968 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11973 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13859 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 18012 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 18013 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6045 */;
+import Card_Card from "Card/Card" /* 6923 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7528 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 8547 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 12038 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 12043 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13931 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 18086 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 18087 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

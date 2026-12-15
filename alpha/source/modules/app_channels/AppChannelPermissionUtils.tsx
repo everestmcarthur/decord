@@ -1,14 +1,14 @@
-// Module ID: 12202
-// Function ID: 12203
+// Module ID: 12272
+// Function ID: 12273
 // Name: AppChannelPermissionUtils
-// Dependencies: [2171, 1071, 7738, 1083, 5183, 2]
+// Dependencies: [2171, 1071, 7802, 1083, 5246, 2]
 // Exports: getAppChannelBotUserId, getAppChannelBotUserIdFromApplication, isAppChannelFloorPermission, useAppChannelBotUserId
 
-// Module 12202 (AppChannelPermissionUtils)
+// Module 12272 (AppChannelPermissionUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AppChannelPermissions from "AppChannelPermissions" /* 5183 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7738 */;
+import AppChannelPermissions from "AppChannelPermissions" /* 5246 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7802 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
 import size from "module_2" /* 2 */;
 

@@ -1,21 +1,21 @@
-// Module ID: 14372
-// Function ID: 14373
+// Module ID: 14446
+// Function ID: 14447
 // Name: useEmbeddedAppCSP
-// Dependencies: [5, 7834, 504, 7836, 7835, 5438, 2]
+// Dependencies: [5, 7898, 504, 7900, 7899, 5501, 2]
 // Exports: default
 
-// Module 14372 (useEmbeddedAppCSP)
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7835 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7836 */;
+// Module 14446 (useEmbeddedAppCSP)
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7899 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7900 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7834 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7898 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let tmp;
-const getURLForApplication = tmp(5438);
+const getURLForApplication = tmp(5501);
 let obj = {
   getQueryId(arg0) {
     let combined = null;
@@ -25,10 +25,10 @@ let obj = {
     }
     return combined;
   },
-  get(arg0) {
+  get(applicationRouterOrigin) {
     let policy = null;
-    if (null != arg0) {
-      policy = EmbeddedAppCSPStore.getPolicy(arg0);
+    if (null != applicationRouterOrigin) {
+      policy = EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
     }
     return policy;
   },

@@ -1,17 +1,17 @@
-// Module ID: 13676
-// Function ID: 13677
+// Module ID: 13748
+// Function ID: 13749
 // Name: useJoinRequestButtonActions
-// Dependencies: [5, 32, 19, 5093, 1071, 5953, 1113, 7734, 5671, 6655, 5279, 13677, 2125, 2]
+// Dependencies: [5, 32, 19, 5155, 1071, 6017, 1113, 7798, 5735, 6719, 5342, 13749, 2125, 2]
 // Exports: useJoinRequestButtonActions
 
-// Module 13676 (useJoinRequestButtonActions)
+// Module 13748 (useJoinRequestButtonActions)
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -157,7 +157,7 @@ export function useJoinRequestButtonActions(joinRequest, interviewChannelId, cal
         const _HermesInternal = HermesInternal;
         ActionSheetActionCreatorsDefault;
         const obj = { joinRequest: tmp, onError, onDismiss };
-        const tmp10 = asyncRequire(13677, dependencyMap.paths);
+        const tmp10 = asyncRequire(13749, dependencyMap.paths);
         openLazy(tmp10, "RejectionReason-" + joinRequestId, obj);
       }
     }, items2),

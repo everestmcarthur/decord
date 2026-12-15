@@ -1,24 +1,24 @@
-// Module ID: 19009
-// Function ID: 19010
+// Module ID: 19095
+// Function ID: 19096
 // Name: GuildOpenNotificationNudge
-// Dependencies: [32, 19, 5156, 5115, 5276, 6100, 13420, 13425, 1071, 21, 504, 19010, 1113, 17675, 13426, 7475, 5294, 9720, 5076, 13427, 5671, 19009, 2125, 2]
+// Dependencies: [32, 19, 5220, 5167, 5339, 6164, 13492, 13497, 1071, 21, 504, 19096, 1113, 17749, 13498, 7539, 5357, 9791, 5138, 13499, 5735, 19095, 2125, 2]
 // Exports: default, useGuildOpenNudge
 
-// Module 19009 (GuildOpenNotificationNudge)
+// Module 19095 (GuildOpenNotificationNudge)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7475 */;
-import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13420 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13427 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19010 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7539 */;
+import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13492 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13499 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19096 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13425 */;
+import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import GuildStore from "GuildStore" /* 5167 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13497 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -81,9 +81,9 @@ export function useGuildOpenNudge() {
     }
     return guildId;
   });
-  let obj2 = stateFromStores3(17675);
+  let obj2 = stateFromStores3(17749);
   const inHoldout = obj2.useConfig({ location: "useGuildOpenNudge" }).inHoldout;
-  let obj3 = stateFromStores(13426);
+  let obj3 = stateFromStores(13498);
   const canSeePushNotificationNudge = obj3.useCanSeePushNotificationNudge();
   const items1 = [UserGuildSettingsStore];
   const obj4 = stateFromStores(504);
@@ -148,7 +148,7 @@ export function useGuildOpenNudge() {
   });
   const obj7 = first1;
   if (tmp13) {
-    const tmpResult = tmp(5294);
+    const tmpResult = tmp(5357);
     tmp13 = !tmpResult.isPseudoGuildId(stateFromStores);
   }
   if (tmp13) {
@@ -170,10 +170,10 @@ export function useGuildOpenNudge() {
     tmp13 = stateFromStores4;
   }
   let prop = null;
-  const useSelectedTimeRecurringGuildDismissibleContent = tmp(9720).useSelectedTimeRecurringGuildDismissibleContent;
-  tmp(9720);
+  const useSelectedTimeRecurringGuildDismissibleContent = tmp(9791).useSelectedTimeRecurringGuildDismissibleContent;
+  tmp(9791);
   if (tmp13) {
-    prop = tmp(5076).DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD;
+    prop = tmp(5138).DismissibleContent.NOTIFICATION_NUDGE_GUILD_OPEN_PER_GUILD;
   }
   let tmp17 = stateFromStores;
   if (stateFromStores == null) {
@@ -194,7 +194,7 @@ export function useGuildOpenNudge() {
       const result = obj.setPushPermissionReactivationSeen(PermissionPromptType.GUILD_OPEN_BOTTOM_SHEET);
       const obj3 = { guildId: tmp, markAsDismissed };
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(19009, dependencyMap.paths), c16, obj3);
+      obj2.openLazy(asyncRequire(19095, dependencyMap.paths), c16, obj3);
     }
   }, items6);
 }

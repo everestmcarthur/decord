@@ -1,9 +1,9 @@
-// Module ID: 6570
-// Function ID: 6571
+// Module ID: 6634
+// Function ID: 6635
 // Name: UploadPlatform
 // Dependencies: [2]
 
-// Module 6570 (UploadPlatform)
+// Module 6634 (UploadPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/UploadPlatform.tsx");

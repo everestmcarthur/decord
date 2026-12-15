@@ -1,8 +1,8 @@
-// Module ID: 13786
-// Function ID: 13787
+// Module ID: 13858
+// Function ID: 13859
 // Dependencies: [2]
 
-// Module 13786
+// Module 13858
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/WorldIllocon-2x.png.js");

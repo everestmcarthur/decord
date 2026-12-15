@@ -1,45 +1,45 @@
-// Module ID: 10624
-// Function ID: 10625
+// Module ID: 10695
+// Function ID: 10696
 // Name: UserRow
-// Dependencies: [5, 19, 17, 5245, 2171, 9823, 5093, 5623, 5186, 9028, 1071, 21, 1361, 5244, 575, 8017, 38, 10625, 6637, 5952, 10626, 10627, 8020, 9824, 504, 1188, 5762, 5299, 10631, 7667, 9939, 1113, 10652, 10653, 6880, 5776, 2160, 9115, 6796, 5813, 2125, 10655, 10656, 10144, 6734, 8473, 6547, 9371, 10470, 9301, 10658, 9382, 10659, 6856, 10678, 6857, 2]
+// Dependencies: [5, 19, 17, 5308, 2171, 9895, 5155, 5687, 5249, 9098, 1071, 21, 1361, 5307, 575, 8083, 38, 10696, 6701, 6016, 10697, 10698, 8086, 9896, 504, 1188, 5826, 5362, 10702, 7731, 10010, 1113, 10723, 10724, 6944, 5840, 2160, 9186, 6860, 5877, 2125, 10726, 10727, 10215, 6798, 8542, 6611, 9442, 10541, 9372, 10729, 9453, 10730, 6920, 10749, 6921, 2]
 
-// Module 10624 (UserRow)
+// Module 10695 (UserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1113 */;
 import asyncRequire from "asyncRequire" /* 2125 */;
 import utils_StringUtils from "utils/StringUtils" /* 2160 */;
-import UserUtils from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ChatIcon from "ChatIcon" /* 6796 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6880 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9115 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9824 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10144 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10626 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10627 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10631 */;
-import ActionButtonDefault from "ActionButton" /* 10652 */;
-import XLargeIcon from "XLargeIcon" /* 10653 */;
-import CrownIcon2 from "CrownIcon" /* 10656 */;
+import UserUtils from "UserUtils" /* 5362 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import ToastUtils from "ToastUtils" /* 6016 */;
+import ChatIcon from "ChatIcon" /* 6860 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6944 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8086 */;
+import UserRowConstants from "UserRowConstants" /* 9098 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9186 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 9896 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10215 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10697 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10698 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10702 */;
+import ActionButtonDefault from "ActionButton" /* 10723 */;
+import XLargeIcon from "XLargeIcon" /* 10724 */;
+import CrownIcon2 from "CrownIcon" /* 10727 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5308 */;
 import ApplicationStore from "ApplicationStore" /* 2171 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 9823 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 9895 */;
+import ChannelStore from "ChannelStore" /* 5155 */;
+import PresenceStore from "PresenceStore" /* 5687 */;
+import RelationshipStore from "RelationshipStore" /* 5249 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const UserUtilsDefault = UserUtils;
@@ -225,7 +225,7 @@ function UserRowSubLabel(arg0) {
     tmp9 = tmp14Result;
   } else {
     const obj8 = { lineClamp: 1, variant: "body-xs/medium", color: "text-muted", children: tmp2Result.getUserTag(user) };
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5826).Text;
     tmp2Result = UserUtils;
     tmp9 = closure_16(Text, obj8);
   }
@@ -415,7 +415,7 @@ const memoResult = react.memo(function UserRow(type) {
     let zFfSFQ2;
     const items = [];
     if (NONE !== UserRowModes.ACTIONS) {
-      let obj2 = { accessibilityActions: items, actions: "isArray" };
+      let obj2 = { accessibilityActions: items, actions: "t" };
       return obj2;
     } else {
       let tmp9;
@@ -692,7 +692,7 @@ const memoResult = react.memo(function UserRow(type) {
     let localUser;
     let sourceAnalyticsLocations;
     if (null == onLongPress) {
-      const promise = asyncRequire(5813, dependencyMap.paths);
+      const promise = asyncRequire(5877, dependencyMap.paths);
       promise.then((result) => {
         obj = { userId: localUser.id, localUser, sourceAnalyticsLocations };
         return result.default(obj);

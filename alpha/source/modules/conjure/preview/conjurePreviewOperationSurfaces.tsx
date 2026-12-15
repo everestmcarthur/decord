@@ -1,11 +1,11 @@
-// Module ID: 15196
-// Function ID: 15197
+// Module ID: 15272
+// Function ID: 15273
 // Name: conjurePreviewOperationSurfaces
-// Dependencies: [15190, 2]
+// Dependencies: [15266, 2]
 // Exports: createPreviewOperationSurfaces
 
-// Module 15196 (conjurePreviewOperationSurfaces)
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15190 */;
+// Module 15272 (conjurePreviewOperationSurfaces)
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15266 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, map;

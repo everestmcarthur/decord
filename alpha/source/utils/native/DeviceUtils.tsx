@@ -1,10 +1,10 @@
-// Module ID: 5201
-// Function ID: 5202
+// Module ID: 5264
+// Function ID: 5265
 // Name: DeviceUtils
 // Dependencies: [1353, 1381, 510, 2]
 // Exports: getDevice, getDeviceBrand, getDeviceInfo, getDeviceManufacturer, getDeviceMediaPerformanceClass, getDeviceModel, getDeviceName, getDeviceProduct, getDeviceType, getIsRunningOnSimulator, getMaxCpuFreq, getRamSize, getSmallestScreenWidthDp, getSocName, getSystemVersion, getSystemVersionMajor, getSystemVersionMinor, getTimeZone, isDuo, isGestureNavigationEnabled, isIpadOS, isOrientationLockSupported
 
-// Module 5201 (DeviceUtils)
+// Module 5264 (DeviceUtils)
 import PlatformUtils from "PlatformUtils" /* 1381 */;
 import react_native from "react-native" /* 1353 */;
 import size from "module_2" /* 2 */;

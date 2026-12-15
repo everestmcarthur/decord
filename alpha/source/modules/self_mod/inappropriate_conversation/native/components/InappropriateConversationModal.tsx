@@ -1,30 +1,31 @@
-// Module ID: 17937
-// Function ID: 17938
+// Module ID: 18011
+// Function ID: 18012
 // Name: InappropriateConversationModal
-// Dependencies: [32, 19, 17, 1389, 11734, 21, 5244, 575, 504, 5299, 1506, 6953, 5762, 1113, 5776, 11747, 17938, 11753, 17939, 6885, 11779, 5809, 11748, 7369, 2]
+// Dependencies: [32, 19, 17, 1389, 11804, 21, 5307, 575, 504, 5362, 1506, 7017, 5826, 1113, 5840, 11817, 8117, 18012, 11823, 18013, 6949, 11849, 5873, 11818, 7433, 2]
 // Exports: default
 
-// Module 17937 (InappropriateConversationModal)
+// Module 18011 (InappropriateConversationModal)
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1113 */;
 import useNavigation from "useNavigation" /* 1506 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import TrafficConeSpotIllustration from "TrafficConeSpotIllustration" /* 6953 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11747 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11748 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11753 */;
-import TakeActionScreenDefault from "TakeActionScreen" /* 17938 */;
+import UserUtilsDefault from "UserUtils" /* 5362 */;
+import Text_Text from "Text/Text" /* 5826 */;
+import components_Button_Button from "components/Button/Button" /* 5840 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+import TrafficConeSpotIllustration from "TrafficConeSpotIllustration" /* 7017 */;
+import ShieldSpotIllustration from "ShieldSpotIllustration" /* 8117 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11817 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11818 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11823 */;
+import TakeActionScreenDefault from "TakeActionScreen" /* 18012 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 11734 */;
+import Constants from "Constants" /* 11804 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 const react_mod = react2;
@@ -114,17 +115,19 @@ function TakeActionScreen(arg0) {
   let trackAnalyticsEvent;
   ({ senderId, isReported, channelId, setReported, trackAnalyticsEvent } = arg0);
   const tmp = closure_15();
-  const obj = { style: tmp.container, children: items1 };
-  const obj2 = { style: tmp.warningText, children: items };
+  const obj = { style: tmp.container, children: items };
+  items = [map1(ShieldSpotIllustration.ShieldSpotIllustration, {}), , ];
+  const obj2 = { style: tmp.warningText, children: items1 };
   const obj3 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(intl5.t["mWO+ys"]) };
   const Text = Text_Text.Text;
   intl = intl5.intl;
-  items = [map1(Text, obj3), ];
+  items1 = [map1(Text, obj3), ];
   const obj4 = { variant: "body-md/medium", style: tmp.takeoverDescription, children: intl2.string(intl5.t.S0XtKF) };
   const Text2 = Text_Text.Text;
   intl2 = intl5.intl;
-  items[1] = map1(Text2, obj4);
-  items1 = [gesture(metroImportDefault, obj2), map1(TakeActionScreenDefault, { senderId, channelId, isReported, setReported, trackAnalyticsEvent })];
+  items1[1] = map1(Text2, obj4);
+  items[1] = gesture(metroImportDefault, obj2);
+  items[2] = map1(TakeActionScreenDefault, { senderId, channelId, isReported, setReported, trackAnalyticsEvent });
   return gesture(metroImportDefault, obj);
 }
 function SafetyTipsScreen() {
@@ -160,14 +163,14 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   const tmp = closure_15();
   const obj = { style: tmp.container, children: items };
-  items = [closure_13(trackAnalyticsEvent(17939).SafetyChatSpotIllustration, {}), , ];
+  items = [closure_13(trackAnalyticsEvent(18013).SafetyChatSpotIllustration, {}), , ];
   const obj2 = { style: tmp.warningText, children: items1 };
   const obj3 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(trackAnalyticsEvent(1113).t.NUMAsF) };
-  const Text = trackAnalyticsEvent(5762).Text;
+  const Text = trackAnalyticsEvent(5826).Text;
   intl = trackAnalyticsEvent(1113).intl;
   items1 = [closure_13(Text, obj3), ];
   const obj4 = { variant: "body-md/medium", style: tmp.takeoverDescription, children: intl2.string(trackAnalyticsEvent(1113).t.uicS5l) };
-  const Text2 = trackAnalyticsEvent(5762).Text;
+  const Text2 = trackAnalyticsEvent(5826).Text;
   intl2 = trackAnalyticsEvent(1113).intl;
   items1[1] = closure_13(Text2, obj4);
   items[1] = closure_14(closure_7, obj2);
@@ -182,7 +185,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_CTL_SMS);
     }
   };
-  const Button = trackAnalyticsEvent(5776).Button;
+  const Button = trackAnalyticsEvent(5840).Button;
   intl3 = trackAnalyticsEvent(1113).intl;
   items2 = [closure_13(Button, obj6), ];
   const obj7 = {
@@ -195,7 +198,7 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_CTL_WEB);
     }
   };
-  const Button2 = trackAnalyticsEvent(5776).Button;
+  const Button2 = trackAnalyticsEvent(5840).Button;
   intl4 = trackAnalyticsEvent(1113).intl;
   items2[1] = closure_13(Button2, obj7);
   items[2] = closure_14(closure_7, obj5);
@@ -233,7 +236,7 @@ export default function InappropriateConversationModal(channelId) {
   let memo;
   const tmp = senderId(memo(false), 2);
   [tmp2, tmp3] = tmp;
-  let obj = channelId(warningType[20]);
+  let obj = channelId(warningType[21]);
   const tmp4 = null != obj.useSafetyToolsButtonTooltipForChannel(channelId);
   react = tmp4;
   let items = [channelId, warningId, warningType, senderId, tmp4];
@@ -269,10 +272,10 @@ export default function InappropriateConversationModal(channelId) {
   let closure_3 = tmp2;
   react = tmp3;
   let obj3 = { title: "", fullscreen: true, headerRight: obj4.getHeaderCloseButton(() => callback()), headerLeft: obj5.getHeaderBackButton() };
-  const Navigator = channelId(warningType[23]).Navigator;
-  obj4 = channelId(warningType[19]);
+  const Navigator = channelId(warningType[24]).Navigator;
+  obj4 = channelId(warningType[20]);
   obj6 = { INTRO: obj7, TAKE_ACTION: obj8, SAFETY_TIPS: obj9, CRISIS_TEXT_LINE: obj10 };
-  obj5 = channelId(warningType[19]);
+  obj5 = channelId(warningType[20]);
   obj7 = {
     headerLeft() {
       return null;

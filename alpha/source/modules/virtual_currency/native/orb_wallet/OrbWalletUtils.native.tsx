@@ -1,19 +1,19 @@
-// Module ID: 17082
-// Function ID: 17083
+// Module ID: 17156
+// Function ID: 17157
 // Name: OrbWalletUtils
-// Dependencies: [19, 9733, 1073, 1391, 7694, 7667, 6024, 5671, 8351, 9732, 6111, 2]
+// Dependencies: [19, 9804, 1073, 1391, 7758, 7731, 6088, 5735, 8418, 9803, 6175, 2]
 // Exports: navigateToOrbsArcadeFromOrbWallet, navigateToShopFromOrbWallet, useOpenNitroCheckoutFromOrbWallet, useOrbWalletAnalyticsPage
 
-// Module 17082 (OrbWalletUtils)
+// Module 17156 (OrbWalletUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1391 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
-import QuestContent from "QuestContent" /* 6111 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
-import QuestUtils from "QuestUtils" /* 9732 */;
-import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9733 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6088 */;
+import QuestContent from "QuestContent" /* 6175 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
+import QuestUtils from "QuestUtils" /* 9803 */;
+import QuestHomeNavigationStore from "QuestHomeNavigationStore" /* 9804 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

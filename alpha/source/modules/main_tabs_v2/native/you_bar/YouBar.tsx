@@ -1,35 +1,35 @@
-// Module ID: 18745
-// Function ID: 18746
+// Module ID: 18830
+// Function ID: 18831
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5268, 18746, 5276, 1389, 17244, 1071, 5090, 21, 5244, 575, 17235, 11718, 11714, 11727, 11913, 17243, 17248, 1659, 5773, 8996, 9004, 9728, 18747, 16779, 504, 10655, 18756, 5416, 5673, 1257, 12, 18757, 2125, 5415, 12245, 9012, 5076, 1113, 8274, 11721, 7024, 1712, 1188, 18771, 18772, 18773, 18778, 18780, 18782, 13452, 5304, 18783, 18784, 2]
+// Dependencies: [5, 19, 17, 5331, 18831, 5339, 1389, 17318, 1071, 5152, 21, 5307, 575, 17309, 11788, 11784, 11797, 11983, 17317, 17322, 1659, 5837, 9066, 9074, 9799, 18832, 16855, 504, 10726, 18841, 5479, 5737, 1257, 12, 18842, 2125, 5478, 12315, 9082, 5138, 1113, 8340, 11791, 7088, 1712, 1188, 18856, 18857, 18858, 18863, 18865, 18867, 13524, 5367, 18868, 18869, 2]
 
-// Module 18745 (YouBar)
+// Module 18830 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1257 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import native from "native" /* 5304 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import transitionToGuild from "transitionToGuild" /* 9012 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12245 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 18746 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18783 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 18784 */;
+import dismissible_content from "dismissible_content" /* 5138 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
+import native from "native" /* 5367 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5478 */;
+import HapticUtils from "HapticUtils" /* 5737 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
+import openUserSettings from "openUserSettings" /* 8340 */;
+import transitionToGuild from "transitionToGuild" /* 9082 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12315 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 18831 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 18868 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 18869 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
 import UserStore from "UserStore" /* 1389 */;
-import YouBarConstants from "YouBarConstants" /* 17244 */;
+import YouBarConstants from "YouBarConstants" /* 17318 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5307 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -341,7 +341,7 @@ let closure_27 = react.memo(function YouBar() {
     const coerceGuildsRouteResult = obj.coerceGuildsRoute(getNavigatorCurrentRouteDefault());
     if (null != coerceGuildsRouteResult) {
       const tmpResult = HapticUtils;
-      const result = tmpResult.triggerHapticFeedback(tmp(5673).HapticFeedbackTypes.SOFT);
+      const result = tmpResult.triggerHapticFeedback(tmp(5737).HapticFeedbackTypes.SOFT);
       const params = coerceGuildsRouteResult.params;
       let guildId;
       if (params != null) {
