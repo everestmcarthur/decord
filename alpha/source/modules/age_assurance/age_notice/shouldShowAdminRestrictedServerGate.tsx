@@ -1,20 +1,20 @@
-// Module ID: 5994
-// Function ID: 5995
+// Module ID: 5999
+// Function ID: 6000
 // Name: shouldShowAdminRestrictedServerGate
-// Dependencies: [5158, 5173, 5239, 5971, 1071, 5995, 5972, 2]
+// Dependencies: [5165, 5180, 5242, 5976, 1071, 6000, 5977, 2]
 // Exports: getAdminRestrictedServerGateAgeGroup, isAdminRestrictedServerGateChannel, shouldReplaceAgeGateModalWithAdminRestrictedServerGate, shouldShowAdminRestrictedServerGate
 
-// Module 5994 (shouldShowAdminRestrictedServerGate)
+// Module 5999 (shouldShowAdminRestrictedServerGate)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5971 */;
-import AgeGroup from "AgeGroup" /* 5995 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5976 */;
+import AgeGroup from "AgeGroup" /* 6000 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const AgeNoticeExperiment = tmp(5972);
+const AgeNoticeExperiment = tmp(5977);
 const isGuildTextChannelType = ChannelRecord.isGuildTextChannelType;
 let closure_3 = GuildRecord.isGuildAgeRestrictedByDiscord;
 let closure_5 = AgeNoticeConstants.AGE_NOTICE_ADMIN_RESTRICTED_SERVER_LOCATION;
@@ -56,7 +56,7 @@ export function shouldShowAdminRestrictedServerGate(arg0) {
         tmp8 = null;
         if (closure_3(arg0)) {
           tmp8 = null;
-          const tmp2Result = tmp2(5972);
+          const tmp2Result = tmp2(5977);
           if (tmp2Result.isAgeNoticeEnabled(closure_5)) {
             tmp8 = ageGroup;
           }
@@ -90,7 +90,7 @@ export function shouldReplaceAgeGateModalWithAdminRestrictedServerGate(guild, ch
             tmp12 = null;
             if (closure_3(guild)) {
               tmp12 = null;
-              const tmp6Result = tmp6(5972);
+              const tmp6Result = tmp6(5977);
               if (tmp6Result.isAgeNoticeEnabled(closure_5)) {
                 tmp12 = ageGroup;
               }

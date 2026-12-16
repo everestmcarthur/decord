@@ -1,18 +1,18 @@
-// Module ID: 17355
-// Function ID: 17356
+// Module ID: 17368
+// Function ID: 17369
 // Name: QuestModalContentCloudBackground
-// Dependencies: [19, 17, 21, 5307, 5329, 6114, 5853, 6022, 17356, 17357, 2]
+// Dependencies: [19, 17, 21, 5310, 5332, 6120, 5858, 6027, 17369, 17370, 2]
 // Exports: default
 
-// Module 17355 (QuestModalContentCloudBackground)
-import themes from "themes" /* 5329 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import useTheme from "useTheme" /* 6114 */;
+// Module 17368 (QuestModalContentCloudBackground)
+import themes from "themes" /* 5332 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import useTheme from "useTheme" /* 6120 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -30,11 +30,11 @@ let closure_7 = createStyles.createStyles((arg0) => {
   const obj = { height: 380, zIndex: 1 };
   const merged = Object.assign(absoluteFillObject.absoluteFillObject);
   const obj2 = { wrapper: obj, cloudsImage: obj3, cloudsImageLight: obj5, gradient: obj6, solidBackground: obj7 };
-  const tmp3 = arg0 ? { top: "fileFinishedImporting" } : { bottom: "fileFinishedImporting" };
+  const tmp3 = arg0 ? { top: "fileBytes" } : { bottom: "fileBytes" };
   const merged1 = Object.assign(tmp3);
   obj3 = { width: "100%" };
   const merged2 = Object.assign(tmp.absoluteFillObject);
-  const tmp6 = arg0 ? { top: "fileFinishedImporting" } : { bottom: "fileFinishedImporting" };
+  const tmp6 = arg0 ? { top: "fileBytes" } : { bottom: "fileBytes" };
   const merged3 = Object.assign(tmp6);
   if (arg0) {
     obj4 = {};
@@ -92,7 +92,7 @@ export default function QuestModalContentCloudBackground(align) {
     tmp9 = tmp7;
   }
   items1 = [tmp7Result, ];
-  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17356 : 17357), resizeMode: str2 };
+  const obj5 = { style: items2, source: importDefault(isThemeDarkResult ? 17369 : 17370), resizeMode: str2 };
   items2 = [isThemeDarkResult ? tmp.cloudsImage : tmp.cloudsImageLight, imgStyle];
   const tmp12 = FastImageDefault;
   items1[1] = tmp9(tmp12, obj5);

@@ -1,26 +1,15 @@
 // Module ID: 16418
 // Function ID: 16419
-// Dependencies: [16419, 16423, 16426]
+// Dependencies: [16366, 16385, 16375]
 
 // Module 16418
-import _mod16419 from "module_16419" /* 16419 */;
-import _mod16423 from "module_16423" /* 16423 */;
-import _mod16426 from "module_16426" /* 16426 */;
+import _mod16366 from "module_16366" /* 16366 */;
+import _mod16375 from "module_16375" /* 16375 */;
+import module_16385 from "module_16385" /* 16385 */;
 
-const obj = {};
-const _URL = _mod16419.URL;
-_URL.install(obj);
-const _URLSearchParams = _mod16419.URLSearchParams;
-_URLSearchParams.install(obj);
-({ URL: exports.URL, URLSearchParams: exports.URLSearchParams } = obj);
+let closure_0 = _mod16366(Function.toString);
+if (!module_16385(_mod16375.inspectSource)) {
+  _mod16375.inspectSource = (arg0) => closure_0(arg0);
+}
 
-export const parseURL = _mod16423.parseURL;
-export const basicURLParse = _mod16423.basicURLParse;
-export const serializeURL = _mod16423.serializeURL;
-export const serializeHost = _mod16423.serializeHost;
-export const serializeInteger = _mod16423.serializeInteger;
-export const serializeURLOrigin = _mod16423.serializeURLOrigin;
-export const setTheUsername = _mod16423.setTheUsername;
-export const setThePassword = _mod16423.setThePassword;
-export const cannotHaveAUsernamePasswordPort = _mod16423.cannotHaveAUsernamePasswordPort;
-export const percentDecode = _mod16426.percentDecode;
+export default _mod16375.inspectSource;

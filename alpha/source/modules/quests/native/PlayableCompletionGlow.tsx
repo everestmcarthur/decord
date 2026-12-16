@@ -1,21 +1,21 @@
-// Module ID: 20025
-// Function ID: 20026
+// Module ID: 20045
+// Function ID: 20046
 // Name: PlayableCompletionGlow
-// Dependencies: [32, 19, 17, 5308, 21, 5307, 1381, 6022, 20026, 20022, 504, 2029, 2]
+// Dependencies: [32, 19, 17, 5311, 21, 5310, 1382, 6027, 20046, 20042, 504, 2030, 2]
 // Exports: default
 
-// Module 20025 (PlayableCompletionGlow)
+// Module 20045 (PlayableCompletionGlow)
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_nativeDefault from "react-native" /* 2029 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20022 */;
-import _modDef20026 from "module_20026" /* 20026 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import react_nativeDefault from "react-native" /* 2030 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import usePlayableRewardProgressDefault from "usePlayableRewardProgress" /* 20042 */;
+import _modDef20046 from "module_20046" /* 20046 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -41,7 +41,7 @@ function PlayableEdgeGlow(onFinished) {
   }, items);
   const obj2 = PlatformUtils;
   const obj3 = PlatformUtils;
-  const obj5 = { uri: _modDef20026 };
+  const obj5 = { uri: _modDef20046 };
   FastImageDefault;
   return <View style={tmp.glow} pointerEvents="none" needsOffscreenAlphaCompositing={obj2.isAndroid()} renderToHardwareTextureAndroid={obj3.isAndroid()}>{null}</View>;
 }
@@ -83,7 +83,7 @@ export default function PlayableCompletionGlow(playable) {
   const effect = obj.useEffect(() => {
     const tmp = closure_1;
     if (tmp) {
-      const obj = { uri: _modDef20026 };
+      const obj = { uri: _modDef20046 };
       const preload = react_nativeDefault.preload;
       react_nativeDefault;
       preload(obj);

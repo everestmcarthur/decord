@@ -1,10 +1,10 @@
-// Module ID: 5992
-// Function ID: 5993
+// Module ID: 5997
+// Function ID: 5998
 // Name: WebAuthnUtils
 // Dependencies: [2]
 // Exports: encodeUserIdForWebAuthn
 
-// Module 5992 (WebAuthnUtils)
+// Module 5997 (WebAuthnUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/webauthn/WebAuthnUtils.tsx");

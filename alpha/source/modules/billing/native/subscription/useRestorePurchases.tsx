@@ -1,10 +1,10 @@
-// Module ID: 17464
-// Function ID: 17465
+// Module ID: 17480
+// Function ID: 17481
 // Name: useRestorePurchases
-// Dependencies: [5, 32, 19, 3, 10331, 2]
+// Dependencies: [5, 32, 19, 3, 10337, 2]
 // Exports: default
 
-// Module 17464 (useRestorePurchases)
+// Module 17480 (useRestorePurchases)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -39,7 +39,7 @@ export default function useRestorePurchases() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -95,7 +95,7 @@ export default function useRestorePurchases() {
             closure_129_2(false);
             logger.log("isRestoring false");
             logger = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp39) {
           closure_2 = tmp39;

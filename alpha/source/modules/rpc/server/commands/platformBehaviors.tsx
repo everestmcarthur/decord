@@ -1,11 +1,11 @@
-// Module ID: 16544
-// Function ID: 16545
+// Module ID: 16557
+// Function ID: 16558
 // Name: platformBehaviors
-// Dependencies: [1082, 16487, 2]
+// Dependencies: [1082, 16500, 2]
 
-// Module 16544 (platformBehaviors)
+// Module 16557 (platformBehaviors)
 import Constants from "Constants" /* 1082 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16487 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16500 */;
 import size from "module_2" /* 2 */;
 
 const RPCCommands = Constants.RPCCommands;

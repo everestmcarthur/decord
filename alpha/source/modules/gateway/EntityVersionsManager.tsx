@@ -1,21 +1,21 @@
-// Module ID: 20497
-// Function ID: 20498
+// Module ID: 20517
+// Function ID: 20518
 // Name: EntityVersionsManager
-// Dependencies: [6182, 6223, 5155, 5214, 5167, 5880, 3, 7684, 572, 504, 9886, 1253, 11, 2]
+// Dependencies: [6188, 6229, 5162, 5217, 5174, 5885, 3, 7690, 572, 504, 9892, 1254, 11, 2]
 
-// Module 20497 (EntityVersionsManager)
+// Module 20517 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9886 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
-import StickersStore from "StickersStore" /* 6223 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9892 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
+import StickersStore from "StickersStore" /* 6229 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, set, set2, set3, socket, sortedRoles;

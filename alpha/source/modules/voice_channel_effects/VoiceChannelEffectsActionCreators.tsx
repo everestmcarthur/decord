@@ -1,16 +1,16 @@
-// Module ID: 14558
-// Function ID: 14559
+// Module ID: 14568
+// Function ID: 14569
 // Name: VoiceChannelEffectsActionCreators
-// Dependencies: [6182, 5211, 5508, 14559, 14382, 1071, 6809, 12, 14381, 1287, 14560, 7758, 6811, 2]
+// Dependencies: [6188, 5214, 5511, 14569, 14392, 1071, 6815, 12, 14391, 1288, 14570, 7764, 6817, 2]
 // Exports: sendVoiceChannelCustomCallSoundEffect, sendVoiceChannelSoundboardEcho, sendVoiceChannelSoundboardEffect
 
-// Module 14558 (VoiceChannelEffectsActionCreators)
-import SoundboardConstants from "SoundboardConstants" /* 6809 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14382 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
-import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14559 */;
+// Module 14568 (VoiceChannelEffectsActionCreators)
+import SoundboardConstants from "SoundboardConstants" /* 6815 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14392 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
+import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14569 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -42,15 +42,15 @@ export function sendVoiceChannelCustomCallSoundEffect(id, soundById, arg2) {
   }
   const obj2 = { animation_type: BASIC, animation_id: tmp2Result.sampleAnimationId(BASIC, require("VoiceChannelEffectsUtils").CUSTOM_CALL_SOUND_ANIMATION_RANGE) };
   tmp2Result = require("VoiceChannelEffectsUtils");
-  const HTTP = tmp2(1287).HTTP;
+  const HTTP = tmp2(1288).HTTP;
   const request = { url: closure_8.CUSTOM_CALL_SOUNDS(id), body: obj2, signal: abortController.signal, onRequestProgress: throttleResult, rejectWithError: true };
   const postResult = HTTP.post(request);
   postResult.then(closure_9, () => {
 
   });
   const items = [];
-  const tmp7 = abortController(14560);
-  items[0] = abortController(7758).CHANNEL_CALL;
+  const tmp7 = abortController(14570);
+  items[0] = abortController(7764).CHANNEL_CALL;
   tmp7(items, arg2, soundById, require("SoundboardTypes").AnalyticsSoundType.ENTRY);
 }
 export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4) {
@@ -82,13 +82,13 @@ export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4
     obj2.source_guild_id = emojiId.guildId;
   }
   let items = arg3;
-  const HTTP = tmp4(1287).HTTP;
+  const HTTP = tmp4(1288).HTTP;
   const request = { url: closure_8.SEND_SOUNDBOARD_SOUND(arg0), body: obj2, signal: abortController.signal, onRequestProgress: throttleResult, rejectWithError: true };
   const postResult = HTTP.post(request);
   postResult.then(closure_9, () => {
 
   });
-  const tmp9 = abortController(14560);
+  const tmp9 = abortController(14570);
   if (arg3 == null) {
     items = [];
   }
@@ -114,9 +114,9 @@ export function sendVoiceChannelSoundboardEcho(arg0, soundId, arg2, arg3) {
   postResult.then(closure_9, () => {
 
   });
-  const tmp6 = abortController(14560);
+  const tmp6 = abortController(14570);
   if (arg3 == null) {
     items = [];
   }
-  tmp6(items, arg2, soundId, tmp2(6811).AnalyticsSoundType.ECHO);
+  tmp6(items, arg2, soundId, tmp2(6817).AnalyticsSoundType.ECHO);
 }

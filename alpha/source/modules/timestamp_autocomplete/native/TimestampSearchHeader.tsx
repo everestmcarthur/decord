@@ -1,19 +1,19 @@
-// Module ID: 13471
-// Function ID: 13472
+// Module ID: 13480
+// Function ID: 13481
 // Name: TimestampSearchHeader
-// Dependencies: [19, 17, 21, 5864, 5307, 575, 6044, 5826, 1113, 8319, 2]
+// Dependencies: [19, 17, 21, 5869, 5310, 575, 6049, 5831, 1114, 8325, 2]
 // Exports: useTimestampSearchHeaderHeight
 
-// Module 13471 (TimestampSearchHeader)
+// Module 13480 (TimestampSearchHeader)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5864 */;
-import ClockIcon from "ClockIcon" /* 6044 */;
-import _mod8319 from "module_8319" /* 8319 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5869 */;
+import ClockIcon from "ClockIcon" /* 6049 */;
+import _mod8325 from "module_8325" /* 8325 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -54,14 +54,14 @@ const memoResult = react.memo(function TimestampSearchHeader(error) {
   if (error) {
     str = "text-feedback-critical";
   }
-  const intl = tmp5(1113).intl;
+  const intl = tmp5(1114).intl;
   string = intl.string;
-  t = tmp5(1113).t;
+  t = tmp5(1114).t;
   const obj6 = { accessible: true, accessibilityRole: "header", children: items1 };
   items1[1] = React3(Text, obj5);
   items2 = [hasOwnProperty(_false, obj6), ];
   const obj7 = { style: tmp.divider };
-  items2[1] = React3(_mod8319.FormDivider, obj7);
+  items2[1] = React3(_mod8325.FormDivider, obj7);
   return hasOwnProperty(_false, obj);
 });
 const result = size.fileFinishedImporting("modules/timestamp_autocomplete/native/TimestampSearchHeader.tsx");

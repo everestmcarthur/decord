@@ -1,22 +1,22 @@
-// Module ID: 8798
-// Function ID: 8799
+// Module ID: 8804
+// Function ID: 8805
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 5308, 1073, 1630, 21, 5307, 1634, 504, 8799, 1659, 5837, 2180, 8431, 8800, 1113, 5737, 8801, 8802, 8418, 5735, 5840, 2]
+// Dependencies: [19, 5311, 1073, 1631, 21, 5310, 1635, 504, 8805, 1660, 5842, 2181, 8437, 8806, 1114, 5742, 8807, 8808, 8424, 5740, 5845, 2]
 
-// Module 8798 (EditCollectiblesCTAButton)
+// Module 8804 (EditCollectiblesCTAButton)
 import Fragment from "Fragment" /* 21 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import intl4 from "intl" /* 1113 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import HapticUtils from "HapticUtils" /* 5737 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8801 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8802 */;
+import intl4 from "intl" /* 1114 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1631 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8807 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8808 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import createStyles from "createStyles" /* 5307 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = CollectiblesShopConstants.CollectiblesMobileShopScreen;

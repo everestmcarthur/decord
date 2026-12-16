@@ -1,19 +1,19 @@
-// Module ID: 13108
-// Function ID: 13109
+// Module ID: 13168
+// Function ID: 13169
 // Name: ActivitiesBanner
-// Dependencies: [32, 19, 21, 13097, 13109, 13123, 1113, 2]
+// Dependencies: [32, 19, 21, 13157, 13169, 13183, 1114, 2]
 // Exports: default
 
-// Module 13108 (ActivitiesBanner)
+// Module 13168 (ActivitiesBanner)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import useActivityApplications from "useActivityApplications" /* 13097 */;
+import intl2 from "intl" /* 1114 */;
+import useActivityApplications from "useActivityApplications" /* 13157 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp7;
-const BannerBaseDefault = tmp7(13123);
+const BannerBaseDefault = tmp7(13183);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/app_launcher/native/onboarding/banner/ActivitiesBanner.tsx");
 
@@ -34,7 +34,7 @@ export default function ActivitiesBanner(context) {
     if (null != tmp5) {
       const obj3 = { image: tmp8, text: intl.formatToPlainString(intl2.t.zHMWuV, obj4) };
       const tmp7Result = BannerBaseDefault;
-      intl = tmp(1113).intl;
+      intl = tmp(1114).intl;
       obj4 = { activityName: tmp4.name };
       tmp6Result = tmp6(tmp7Result, obj3);
     }

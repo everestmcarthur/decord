@@ -1,14 +1,14 @@
-// Module ID: 6810
-// Function ID: 6811
+// Module ID: 6816
+// Function ID: 6817
 // Name: getSoundFromMessage
-// Dependencies: [6232, 6809, 6811, 1094, 2]
+// Dependencies: [6238, 6815, 6817, 1094, 2]
 // Exports: default
 
-// Module 6810 (getSoundFromMessage)
+// Module 6816 (getSoundFromMessage)
 import MessageReferenceTypes from "MessageReferenceTypes" /* 1094 */;
-import SoundboardConstants from "SoundboardConstants" /* 6809 */;
-import SoundboardTypes from "SoundboardTypes" /* 6811 */;
-import MessageStore from "MessageStore" /* 6232 */;
+import SoundboardConstants from "SoundboardConstants" /* 6815 */;
+import SoundboardTypes from "SoundboardTypes" /* 6817 */;
+import MessageStore from "MessageStore" /* 6238 */;
 import size from "module_2" /* 2 */;
 
 function getSoundFromSounds(arr, arg1) {
@@ -96,7 +96,7 @@ export default function getSoundFromMessage(arg0, arg1, arg2, arr) {
         }
       }
       if (null != found1) {
-        let tmp3Result = tmp3(6811);
+        let tmp3Result = tmp3(6817);
         let guild_id = found1.guild_id;
         const soundboardSoundFromAPI = tmp3Result.soundboardSoundFromAPI;
         if (guild_id == null) {

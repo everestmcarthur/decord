@@ -1,16 +1,16 @@
-// Module ID: 15773
-// Function ID: 15774
+// Module ID: 15786
+// Function ID: 15787
 // Name: LocalAppDetectionStore
-// Dependencies: [32, 5976, 1071, 504, 572, 15774, 15775, 2]
+// Dependencies: [32, 5981, 1071, 504, 572, 15787, 15788, 2]
 
-// Module 15773 (LocalAppDetectionStore)
+// Module 15786 (LocalAppDetectionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15774 */;
-import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 15775 */;
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 15787 */;
+import LocalAppDetectionUtils from "LocalAppDetectionUtils" /* 15788 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConsentStore from "ConsentStore" /* 5976 */;
+import ConsentStore from "ConsentStore" /* 5981 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

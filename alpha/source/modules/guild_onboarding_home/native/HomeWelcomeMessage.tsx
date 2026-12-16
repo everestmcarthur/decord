@@ -1,19 +1,19 @@
-// Module ID: 19141
-// Function ID: 19142
+// Module ID: 19157
+// Function ID: 19158
 // Name: HomeWelcomeMessage
-// Dependencies: [19, 17, 5167, 1389, 7829, 21, 5307, 575, 563, 8879, 8953, 12563, 8876, 5362, 5367, 1089, 8971, 1188, 14897, 5826, 5921, 9307, 2]
+// Dependencies: [19, 17, 5174, 1390, 7835, 21, 5310, 575, 563, 8885, 8959, 12622, 8882, 5365, 5370, 1089, 8977, 1189, 14907, 5831, 5926, 9313, 2]
 // Exports: default
 
-// Module 19141 (HomeWelcomeMessage)
+// Module 19157 (HomeWelcomeMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8876 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8882 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7829 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;

@@ -1,16 +1,16 @@
-// Module ID: 19192
-// Function ID: 19193
+// Module ID: 19208
+// Function ID: 19209
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5486, 504, 19193, 19195, 7952, 13995, 5487, 7801, 13996, 13994, 19197, 7881, 7916, 10940, 1113, 4443, 19198, 7878, 10921, 19199, 2]
+// Dependencies: [5, 32, 19, 5489, 504, 19209, 19211, 7958, 14002, 5490, 7807, 14003, 14001, 19213, 7887, 7922, 10946, 1114, 4451, 19214, 7884, 10927, 19215, 2]
 // Exports: default
 
-// Module 19192 (useConjureProjectSettingsDraft)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
-import useConjureSharingMode from "useConjureSharingMode" /* 13994 */;
+// Module 19208 (useConjureProjectSettingsDraft)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+import useConjureSharingMode from "useConjureSharingMode" /* 14001 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -375,7 +375,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -520,7 +520,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -622,7 +622,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let tmp101;
@@ -668,7 +668,7 @@ export default function useConjureProjectSettingsDraft(arg0, value) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {

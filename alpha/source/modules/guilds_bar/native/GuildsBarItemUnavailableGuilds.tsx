@@ -1,19 +1,19 @@
-// Module ID: 18815
-// Function ID: 18816
+// Module ID: 18831
+// Function ID: 18832
 // Name: GuildsBarItemUnavailableGuilds
-// Dependencies: [19, 17, 6163, 21, 5307, 575, 5733, 1113, 504, 6022, 18804, 2]
+// Dependencies: [19, 17, 6169, 21, 5310, 575, 5738, 1114, 504, 6027, 18820, 2]
 
-// Module 18815 (GuildsBarItemUnavailableGuilds)
+// Module 18831 (GuildsBarItemUnavailableGuilds)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18804 */;
+import intl3 from "intl" /* 1114 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18820 */;
 import react from "react" /* 19 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -34,11 +34,11 @@ const memoResult = react.memo(function GuildsBarItemUnavailableGuilds() {
   stateFromStores = obj.useStateFromStores(items, () => GuildAvailabilityStore.totalUnavailableGuilds);
   let tmp5 = null;
   if (stateFromStores > 0) {
-    let intl = tmp2(1113).intl;
+    let intl = tmp2(1114).intl;
     const obj3 = { count: stateFromStores };
     ({ style: tmp.unavailableGuildsIcon, source: AssetRegistryDefault });
     FastImageDefault;
-    tmp5 = <Pressable accessibilityRole="button" accessibilityLabel={intl.formatToPlainString(stateFromStores(1113).t["MEpX+2"], obj3)} onPress={function onPress() {
+    tmp5 = <Pressable accessibilityRole="button" accessibilityLabel={intl.formatToPlainString(stateFromStores(1114).t["MEpX+2"], obj3)} onPress={function onPress() {
       let intl;
       let intl2;
       let obj2;

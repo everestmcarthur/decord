@@ -1,21 +1,21 @@
-// Module ID: 12090
-// Function ID: 12091
+// Module ID: 12149
+// Function ID: 12150
 // Name: handleNSFWGuildInvite
-// Dependencies: [5173, 5167, 1389, 1071, 5971, 7795, 1381, 12091, 5965, 5972, 12092, 2]
+// Dependencies: [5180, 5174, 1390, 1071, 5976, 7801, 1382, 12150, 5970, 5977, 12151, 2]
 // Exports: handleNSFWGuildInvite, isNSFWInvite
 
-// Module 12090 (handleNSFWGuildInvite)
+// Module 12149 (handleNSFWGuildInvite)
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5965 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5971 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5972 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7795 */;
-import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 12091 */;
-import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 12092 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5970 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5976 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5977 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7801 */;
+import NsfwGateGuildAlert from "NsfwGateGuildAlert" /* 12150 */;
+import NsfwServerInviteWarningAlert from "NsfwServerInviteWarningAlert" /* 12151 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const isGuildLurker = GuildRecord.isGuildLurker;

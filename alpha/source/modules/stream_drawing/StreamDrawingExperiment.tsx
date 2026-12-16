@@ -1,16 +1,16 @@
-// Module ID: 15699
-// Function ID: 15700
+// Module ID: 15712
+// Function ID: 15713
 // Name: StreamDrawingExperiment
-// Dependencies: [5155, 5167, 5512, 1071, 1453, 504, 15697, 2]
+// Dependencies: [5162, 5174, 5515, 1071, 1454, 504, 15710, 2]
 // Exports: getIsStreamDrawingEnabled, useIsStreamDrawingEnabled
 
-// Module 15699 (StreamDrawingExperiment)
+// Module 15712 (StreamDrawingExperiment)
 import Constants from "Constants" /* 1071 */;
-import StreamDrawingChannel from "StreamDrawingChannel" /* 15697 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
+import StreamDrawingChannel from "StreamDrawingChannel" /* 15710 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

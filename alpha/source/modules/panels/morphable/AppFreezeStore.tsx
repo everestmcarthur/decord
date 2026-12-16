@@ -1,9 +1,9 @@
-// Module ID: 9014
-// Function ID: 9015
+// Module ID: 9020
+// Function ID: 9021
 // Name: AppFreezeStore
-// Dependencies: [560, 1265, 2]
+// Dependencies: [560, 1266, 2]
 
-// Module 9014 (AppFreezeStore)
+// Module 9020 (AppFreezeStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

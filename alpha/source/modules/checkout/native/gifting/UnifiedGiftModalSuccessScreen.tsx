@@ -1,20 +1,20 @@
-// Module ID: 14032
-// Function ID: 14033
+// Module ID: 14039
+// Function ID: 14040
 // Name: UnifiedGiftModalSuccessScreen
-// Dependencies: [32, 19, 17, 1071, 21, 5307, 575, 14033, 5873, 14044, 2125, 8340, 5858, 6022, 5826, 1113, 5841, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 14040, 5878, 14051, 2126, 8346, 5863, 6027, 5831, 1114, 5846, 2]
 // Exports: default
 
-// Module 14032 (UnifiedGiftModalSuccessScreen)
+// Module 14039 (UnifiedGiftModalSuccessScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import openUserSettings from "openUserSettings" /* 8340 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -59,14 +59,14 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   const tmp = closure_9();
   const tmp2 = _slicedToArray(react.useState(false), 2);
   [tmp3, c2] = tmp2;
-  const tmp6 = giftBadgeProgress(14033).GIFT_STYLE_IMG[giftStyle];
+  const tmp6 = giftBadgeProgress(14040).GIFT_STYLE_IMG[giftStyle];
   const items = [giftBadgeProgress, onClose];
   const callback = react.useCallback(() => {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(14044, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
+      obj.pushLazy(asyncRequire(14051, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
     }
   }, items);
   const items1 = [onClose];
@@ -79,7 +79,7 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   let obj = { onClose: callback, noDefaultButtons: true, style: tmp.alertContainer, children: items4 };
   let tmp13Result = null != tmp6;
   const tmp10 = onClose;
-  const tmp11 = onClose(5858);
+  const tmp11 = onClose(5863);
   const tmp9 = closure_8;
   if (tmp13Result) {
     const items2 = [tmp.image, ];
@@ -100,7 +100,7 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     };
     items3 = [tmp.art, ];
     let artLoading = !tmp3;
-    tmp10Result = tmp10(6022);
+    tmp10Result = tmp10(6027);
     if (!tmp3) {
       artLoading = tmp.artLoading;
     }
@@ -108,23 +108,23 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     tmp13Result = tmp13(tmp14, obj2);
   }
   items4 = [tmp13Result, , , ];
-  const obj4 = { variant: "heading-lg/semibold", style: tmp.title, children: intl.string(giftBadgeProgress(1113).t.MqZXbv) };
-  const Text = tmp4(5826).Text;
-  intl = tmp4(1113).intl;
+  const obj4 = { variant: "heading-lg/semibold", style: tmp.title, children: intl.string(giftBadgeProgress(1114).t.MqZXbv) };
+  const Text = tmp4(5831).Text;
+  intl = tmp4(1114).intl;
   items4[1] = closure_7(Text, obj4);
-  const obj5 = { variant: "body-md/medium", style: tmp.description, children: intl2.format(giftBadgeProgress(1113).t.YS2J4S, { onClick: callback1 }) };
-  const Text2 = tmp4(5826).Text;
-  intl2 = tmp4(1113).intl;
+  const obj5 = { variant: "body-md/medium", style: tmp.description, children: intl2.format(giftBadgeProgress(1114).t.YS2J4S, { onClick: callback1 }) };
+  const Text2 = tmp4(5831).Text;
+  intl2 = tmp4(1114).intl;
   items4[2] = closure_7(Text2, obj5);
   const obj6 = { onPress: callback, text: string(cpT0Cq), textVariant: "body-md/semibold", grow: true };
-  const BaseTextButton = tmp4(5841).BaseTextButton;
-  const intl3 = tmp4(1113).intl;
+  const BaseTextButton = tmp4(5846).BaseTextButton;
+  const intl3 = tmp4(1114).intl;
   string = intl3.string;
   const tmp16 = closure_7;
   if (null != giftBadgeProgress) {
-    cpT0Cq = tmp4(1113).t.PDTjLN;
+    cpT0Cq = tmp4(1114).t.PDTjLN;
   } else {
-    cpT0Cq = tmp4(1113).t.cpT0Cq;
+    cpT0Cq = tmp4(1114).t.cpT0Cq;
   }
   items4[3] = tmp16(BaseTextButton, obj6);
   return tmp9(tmp11, obj);

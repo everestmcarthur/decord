@@ -1,43 +1,90 @@
 // Module ID: 7253
 // Function ID: 7254
-// Dependencies: [19, 21, 7065, 1659, 7061, 7071]
-// Exports: default
+// Dependencies: [19, 38, 7070]
+// Exports: usePropsValidator
 
 // Module 7253
-import react2 from "react" /* 19 */;
-import Fragment from "Fragment" /* 21 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 7061 */;
-import _mod7065 from "module_7065" /* 7065 */;
-import BottomSheetContext from "BottomSheetContext" /* 7071 */;
+import react from "react" /* 19 */;
+import _modDef38 from "module_38" /* 38 */;
 
-const useMemo = react2.useMemo;
-const jsx = Fragment.jsx;
+const useMemo = react.useMemo;
 
-export default function _default(gestureEventsHandlersHook) {
-  let animatedContentGestureState;
-  let animatedHandleGestureState;
-  let handleOnChange;
-  let handleOnEnd;
-  let handleOnFinalize;
-  let handleOnStart;
-  let useGestureEventsHandlersDefault = gestureEventsHandlersHook.gestureEventsHandlersHook;
-  if (useGestureEventsHandlersDefault === undefined) {
-    useGestureEventsHandlersDefault = _mod7065.useGestureEventsHandlersDefault;
-  }
-  const children = gestureEventsHandlersHook.children;
-  const obj = _mod1659;
-  const sharedValue = obj.useSharedValue(GESTURE_SOURCE.GESTURE_SOURCE.UNDETERMINED);
-  const obj2 = _mod7065;
-  const bottomSheetInternal = obj2.useBottomSheetInternal();
-  ({ animatedHandleGestureState, animatedContentGestureState } = bottomSheetInternal);
-  ({ handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize } = useGestureEventsHandlersDefault());
-  useGestureEventsHandlersDefault();
-  const obj3 = _mod7065;
-  const gestureHandler = obj3.useGestureHandler(GESTURE_SOURCE.GESTURE_SOURCE.CONTENT, animatedContentGestureState, sharedValue, handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize);
-  const obj4 = _mod7065;
-  const gestureHandler1 = obj4.useGestureHandler(GESTURE_SOURCE.GESTURE_SOURCE.HANDLE, animatedHandleGestureState, sharedValue, handleOnStart, handleOnChange, handleOnEnd, handleOnFinalize);
-  const items = [gestureHandler, gestureHandler1, sharedValue];
-  const value = useMemo(() => ({ contentPanGestureHandler: gestureHandler, handlePanGestureHandler: gestureHandler1, animatedGestureSource: sharedValue }), items);
-  return jsx(BottomSheetContext.BottomSheetGestureHandlersContext.Provider, { value, children });
+export const usePropsValidator = (index) => {
+  index = index.index;
+  const snapPoints = index.snapPoints;
+  const enableDynamicSizing = index.enableDynamicSizing;
+  const topInset = index.topInset;
+  const bottomInset = index.bottomInset;
+  let items = [index, snapPoints, topInset, bottomInset, enableDynamicSizing];
+  topInset(() => {
+    let items;
+    if (snapPoints) {
+      let value = obj;
+      if ("get" in snapPoints) {
+        value = obj.get();
+      }
+      items = value;
+    } else {
+      items = [];
+    }
+    let tmp2 = importDefault;
+    let tmp3 = dependencyMap;
+    let tmp5 = items;
+    let tmp4 = _modDef38;
+    if (!items) {
+      tmp5 = enableDynamicSizing;
+    }
+    tmp4(tmp5, "'snapPoints' was not provided! please provide at least one snap point.");
+    const mapped = items.map((item) => {
+      let parsed = item;
+      if (typeof item !== "number") {
+        const _Number = Number;
+        parsed = Number.parseInt(item.replace("%", ""), 10);
+      }
+      let tmp4 = parsed > 0;
+      const tmp2 = enableDynamicSizing;
+      const tmp3 = snapPoints(enableDynamicSizing[1]);
+      if (!tmp4) {
+        tmp4 = parsed === index(tmp2[2]).INITIAL_SNAP_POINT;
+      }
+      tmp3(tmp4, "Snap point '" + item + "' is invalid. if you want to allow user to close the sheet, Please use 'enablePanDownToClose' prop.");
+    });
+    let tmp9 = "value" in items;
+    const tmp2Result = _modDef38;
+    if (!tmp9) {
+      tmp9 = items.length > 0;
+    }
+    if (!tmp9) {
+      tmp9 = enableDynamicSizing;
+    }
+    tmp2Result(tmp9, "'snapPoints' was provided with no points! please provide at least one snap point.");
+    let tmp13 = typeof index === "number";
+    const tmp2Result5 = _modDef38;
+    if (typeof index !== "number") {
+      tmp13 = undefined === tmp12;
+    }
+    tmp2Result5(tmp13, "'index' was provided but with wrong type ! expected type is a number.");
+    let tmp16 = enableDynamicSizing;
+    const tmp2Result6 = _modDef38;
+    if (!enableDynamicSizing) {
+      tmp16 = typeof tmp12 !== "number";
+    }
+    if (!tmp16) {
+      tmp16 = tmp12 >= -1 && tmp12 <= items.length - 1;
+      const tmp17 = tmp12 >= -1 && tmp12 <= items.length - 1;
+    }
+    tmp2Result6(tmp16, `'index' was provided but out of the provided snap points range! expected value to be between -1, ${arr.length - 1}`);
+    let tmp20 = typeof topInset === "number";
+    const tmp2Result7 = _modDef38;
+    if (typeof topInset !== "number") {
+      tmp20 = undefined === topInset;
+    }
+    tmp2Result7(tmp20, "'topInset' was provided but with wrong type ! expected type is a number.");
+    let tmp23 = typeof bottomInset === "number";
+    const tmp2Result8 = _modDef38;
+    if (typeof bottomInset !== "number") {
+      tmp23 = undefined === bottomInset;
+    }
+    tmp2Result8(tmp23, "'bottomInset' was provided but with wrong type ! expected type is a number.");
+  }, items);
 };

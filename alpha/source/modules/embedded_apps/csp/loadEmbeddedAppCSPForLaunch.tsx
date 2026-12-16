@@ -1,15 +1,15 @@
-// Module ID: 7897
-// Function ID: 7898
+// Module ID: 7903
+// Function ID: 7904
 // Name: loadEmbeddedAppCSPForLaunch
-// Dependencies: [5, 7898, 7899, 7900, 7905, 5501, 2]
+// Dependencies: [5, 7904, 7905, 7906, 7911, 5504, 2]
 // Exports: default, getLaunchCSPURL, prefetchEmbeddedAppCSPOnHover
 
-// Module 7897 (loadEmbeddedAppCSPForLaunch)
-import getURLForApplication from "getURLForApplication" /* 5501 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7899 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7900 */;
+// Module 7903 (loadEmbeddedAppCSPForLaunch)
+import getURLForApplication from "getURLForApplication" /* 5504 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7905 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7906 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7898 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7904 */;
 import size from "module_2" /* 2 */;
 
 const getURLForApplicationDefault = getURLForApplication;
@@ -29,7 +29,7 @@ let obj = function _readForHover() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -77,7 +77,7 @@ let obj = function _readForHover() {
           c4 = 0;
           closure_130_7.delete(closure_0);
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp32) {
         closure_3 = tmp32;
@@ -109,7 +109,7 @@ obj = function _loadEmbeddedAppCSPForLaunch() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -263,7 +263,7 @@ obj = function _readPolicyForLaunch() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -304,7 +304,7 @@ obj = function _readPolicyForLaunch() {
         } else {
           c3 = 0;
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp15) {
         if (0 === c3) {
@@ -354,7 +354,7 @@ export function prefetchEmbeddedAppCSPOnHover(applicationId) {
     if (obj2.getIsEmbeddedAppFramePolicyEnabled("prefetchEmbeddedAppCSPOnHover", { autoTrackExposure: false })) {
       let result = null != EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
       if (!result) {
-        const tmp7Result = tmp7(7900);
+        const tmp7Result = tmp7(7906);
         result = tmp7Result.isEmbeddedAppCSPReadInFlight(applicationRouterOrigin);
       }
       if (!result) {

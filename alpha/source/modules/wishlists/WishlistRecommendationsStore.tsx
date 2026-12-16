@@ -1,12 +1,12 @@
-// Module ID: 10622
-// Function ID: 10623
+// Module ID: 10628
+// Function ID: 10629
 // Name: WishlistRecommendationsStore
-// Dependencies: [2196, 504, 572, 2]
+// Dependencies: [2197, 504, 572, 2]
 
-// Module 10622 (WishlistRecommendationsStore)
+// Module 10628 (WishlistRecommendationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
 import size from "module_2" /* 2 */;
 
 let locale;

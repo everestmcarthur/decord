@@ -1,13 +1,13 @@
-// Module ID: 7843
-// Function ID: 7844
+// Module ID: 7849
+// Function ID: 7850
 // Name: SpotifyConstants
-// Dependencies: [1071, 7542, 1381, 2]
+// Dependencies: [1071, 7548, 1382, 2]
 // Exports: getSpotifyResourceType, isSpotifyParty
 
-// Module 7843 (SpotifyConstants)
+// Module 7849 (SpotifyConstants)
 import Constants from "Constants" /* 1071 */;
-import Platforms from "Platforms" /* 7542 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import Platforms from "Platforms" /* 7548 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let str;

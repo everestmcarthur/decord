@@ -1,12 +1,12 @@
-// Module ID: 19120
-// Function ID: 19121
+// Module ID: 19136
+// Function ID: 19137
 // Name: GuildRoleSubscriptionSettingsUtils
-// Dependencies: [5233, 6056, 2]
+// Dependencies: [5236, 6061, 2]
 // Exports: getCoverImageURI
 
-// Module 19120 (GuildRoleSubscriptionSettingsUtils)
-import StoreUtils from "StoreUtils" /* 6056 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5233 */;
+// Module 19136 (GuildRoleSubscriptionSettingsUtils)
+import StoreUtils from "StoreUtils" /* 6061 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5236 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/native/components/listing_elements/GuildRoleSubscriptionSettingsUtils.tsx");

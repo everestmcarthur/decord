@@ -1,14 +1,14 @@
-// Module ID: 16697
-// Function ID: 16698
+// Module ID: 16710
+// Function ID: 16711
 // Name: UserProfileEditableTileAvatarButton
-// Dependencies: [19, 8786, 5220, 21, 504, 16695, 7731, 7758, 16698, 16699, 2]
+// Dependencies: [19, 8792, 5223, 21, 504, 16708, 7737, 7764, 16711, 16712, 2]
 // Exports: default
 
-// Module 16697 (UserProfileEditableTileAvatarButton)
+// Module 16710 (UserProfileEditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -21,8 +21,8 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
   let user;
   ({ user, guildId } = disabled);
   disabled = disabled.disabled;
-  let tmp = guildId(7731);
-  const analyticsLocations = tmp(guildId(7758).EDIT_AVATAR).analyticsLocations;
+  let tmp = guildId(7737);
+  const analyticsLocations = tmp(guildId(7764).EDIT_AVATAR).analyticsLocations;
   let obj = user(504);
   const items = [UserProfileSettingsStore, GuildMemberStore];
   const items1 = [guildId, user];
@@ -43,8 +43,8 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
     return obj;
   }, items1);
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
-  const obj2 = user(16695);
+  const obj2 = user(16708);
   const accessibilityValue = obj2.getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(16698)({ user, guildId, analyticsLocations, isTryItOut: false });
-  return jsx(guildId(16699), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
+  const onPress = guildId(16711)({ user, guildId, analyticsLocations, isTryItOut: false });
+  return jsx(guildId(16712), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
 };

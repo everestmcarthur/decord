@@ -1,10 +1,10 @@
-// Module ID: 5616
-// Function ID: 5617
+// Module ID: 5621
+// Function ID: 5622
 // Name: DaveRecipientTracker
-// Dependencies: [5519, 2]
+// Dependencies: [5524, 2]
 
-// Module 5616 (DaveRecipientTracker)
-import TimeUtils from "TimeUtils" /* 5519 */;
+// Module 5621 (DaveRecipientTracker)
+import TimeUtils from "TimeUtils" /* 5524 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -17,7 +17,7 @@ class DaveRecipientTracker {
       TimeStampProducer = TimeUtils.TimeStampProducer;
     }
     const merged = Object.assign({ mode: "none", modeSince: 0, summary: null, hasGroup: false, recipients: null, newestRoster: null, resetSinceInstall: false, voiceStateUsers: null, connectedUsers: null, everPresent: null, openLingers: null, prepared: null, prepareSeq: 0, submitted: null, earlyExecutes: null });
-    merged[2] = { encryptedDuration: 0, mirrorUncertainCount: 0, lingerCount: 0, lingerTotalDuration: 0, lingerMaxDuration: 0, lingerMaxCause: "backgroundColor" };
+    merged[2] = { encryptedDuration: 0, mirrorUncertainCount: 0, lingerCount: 0, lingerTotalDuration: 0, lingerMaxDuration: 0, lingerMaxCause: "assign" };
     merged[4] = new Set();
     new Set();
     merged[5] = new Set();

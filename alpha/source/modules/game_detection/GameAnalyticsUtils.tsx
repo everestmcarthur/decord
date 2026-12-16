@@ -1,13 +1,13 @@
-// Module ID: 6004
-// Function ID: 6005
+// Module ID: 6009
+// Function ID: 6010
 // Name: GameAnalyticsUtils
-// Dependencies: [2165, 6005, 1381, 2]
+// Dependencies: [2166, 6010, 1382, 2]
 // Exports: getGameAnalyticsMetadata, getRunningGameAnalytics, isVerifiedGameExecutable, removeExecutablePathPrefix
 
-// Module 6004 (GameAnalyticsUtils)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6005 */;
-import DetectableGameStore from "DetectableGameStore" /* 2165 */;
+// Module 6009 (GameAnalyticsUtils)
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import RobloxSubgameUtils from "RobloxSubgameUtils" /* 6010 */;
+import DetectableGameStore from "DetectableGameStore" /* 2166 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_detection/GameAnalyticsUtils.tsx");
@@ -32,7 +32,7 @@ export function getRunningGameAnalytics(streamApplication) {
   let str3;
   let subgameMetadata;
   if (null == streamApplication) {
-    return { gameName: "tag", gameId: "code", exe: "dispatch", distributor: "tag", sku: "code", gameMetadata: "memo", rawExePath: "globalThis" };
+    return { gameName: "displayName", gameId: "unicodeVersion", exe: "getCurrentUser", distributor: "getId", sku: "getCurrentUser", gameMetadata: "LengthDelimited", rawExePath: "format" };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;
     const id = streamApplication.id;

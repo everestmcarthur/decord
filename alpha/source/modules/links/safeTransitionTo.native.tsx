@@ -1,17 +1,17 @@
-// Module ID: 7798
-// Function ID: 7799
+// Module ID: 7804
+// Function ID: 7805
 // Name: safeTransitionTo
-// Dependencies: [5, 5167, 1071, 5870, 7799, 1099, 7800, 5734, 1113, 11140, 3147, 13867, 6085, 2]
+// Dependencies: [5, 5174, 1071, 5875, 7805, 1100, 7806, 5739, 1114, 11146, 3155, 13874, 6090, 2]
 // Exports: default
 
-// Module 7798 (safeTransitionTo)
+// Module 7804 (safeTransitionTo)
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1099 */;
-import LinkUtils from "LinkUtils" /* 5870 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7799 */;
-import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7800 */;
+import router_utils from "router_utils" /* 1100 */;
+import LinkUtils from "LinkUtils" /* 5875 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7805 */;
+import isAccessibleChannelOrThreadPathDefault from "isAccessibleChannelOrThreadPath" /* 7806 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -40,7 +40,7 @@ let obj = function _safeTransitionTo() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ let obj = function _safeTransitionTo() {
             obj2.transitionTo(closure_0, closure_1);
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         if (null != c2) {
           if (null != c2.guildId) {
@@ -166,7 +166,7 @@ let obj = function _safeTransitionTo() {
         const maybePerformRoleSubscriptionUpsellRedirect = closure_132_1(closure_132_2[11]).maybePerformRoleSubscriptionUpsellRedirect;
         const tmp68 = closure_132_1(closure_132_2[11]);
         if (c2 == null) {
-          closure_2 = { guildId: "fileFinishedImporting" };
+          closure_2 = { guildId: "fileBytes" };
         }
         c5 = 2;
         c6 = 1;

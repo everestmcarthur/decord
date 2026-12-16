@@ -1,13 +1,13 @@
-// Module ID: 13026
-// Function ID: 13027
+// Module ID: 13085
+// Function ID: 13086
 // Name: FinalizeTraitActionSheet
-// Dependencies: [21, 7773, 7716, 1113, 3661, 7010, 5735, 6605, 7013, 2]
+// Dependencies: [21, 7779, 7722, 1114, 3669, 7016, 5740, 6611, 7019, 2]
 // Exports: default
 
-// Module 13026 (FinalizeTraitActionSheet)
+// Module 13085 (FinalizeTraitActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import _modDef3661 from "module_3661" /* 3661 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import _modDef3669 from "module_3669" /* 3669 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -19,13 +19,13 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
   let prop;
   onSelectOption = onSelectOption.onSelectOption;
   const selectedOption = onSelectOption.selectedOption;
-  const ActionSheet = onSelectOption(7773).ActionSheet;
-  let obj2 = { title: intl.string(_modDef3661.Zl5vPW) };
-  const BottomSheetTitleHeader = onSelectOption(7716).BottomSheetTitleHeader;
-  intl = onSelectOption(1113).intl;
+  const ActionSheet = onSelectOption(7779).ActionSheet;
+  let obj2 = { title: intl.string(_modDef3669.Zl5vPW) };
+  const BottomSheetTitleHeader = onSelectOption(7722).BottomSheetTitleHeader;
+  intl = onSelectOption(1114).intl;
   ({
     hasIcons: false,
-    accessibilityLabel: intl2.string(_modDef3661.Zl5vPW),
+    accessibilityLabel: intl2.string(_modDef3669.Zl5vPW),
     defaultValue: selectedOption,
     onChange(arg0) {
       const obj = ActionSheetActionCreatorsDefault;
@@ -38,8 +38,8 @@ export default function FinalizeTraitActionSheet(onSelectOption) {
       return <TableRadioRow key={arg0} value={arg0} label={obj2.getCustomizationOptionName(arg0)} />;
     })
   });
-  const TableRadioGroup = onSelectOption(7010).TableRadioGroup;
-  intl2 = onSelectOption(1113).intl;
-  prop = onSelectOption(6605).FINALIZE_MORE_OPTIONS;
+  const TableRadioGroup = onSelectOption(7016).TableRadioGroup;
+  intl2 = onSelectOption(1114).intl;
+  prop = onSelectOption(6611).FINALIZE_MORE_OPTIONS;
   return <ActionSheet startExpanded header={null}>{null}</ActionSheet>;
 };

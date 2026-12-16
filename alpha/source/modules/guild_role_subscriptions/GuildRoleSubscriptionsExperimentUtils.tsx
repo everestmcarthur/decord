@@ -1,12 +1,12 @@
-// Module ID: 15443
-// Function ID: 15444
+// Module ID: 15456
+// Function ID: 15457
 // Name: GuildRoleSubscriptionsExperimentUtils
-// Dependencies: [5167, 1071, 563, 2]
+// Dependencies: [5174, 1071, 563, 2]
 // Exports: hasEnabledMonetization, isGuildEligibleForTierTemplates, useGuildEligibleForTierTemplates
 
-// Module 15443 (GuildRoleSubscriptionsExperimentUtils)
+// Module 15456 (GuildRoleSubscriptionsExperimentUtils)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

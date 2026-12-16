@@ -1,16 +1,16 @@
-// Module ID: 15203
-// Function ID: 15204
+// Module ID: 15216
+// Function ID: 15217
 // Name: InAppReportsBreadCrumbs
-// Dependencies: [19, 17, 21, 5307, 575, 12, 5826, 8394, 1113, 3147, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 12, 5831, 8400, 1114, 3155, 2]
 // Exports: default
 
-// Module 15203 (InAppReportsBreadCrumbs)
+// Module 15216 (InAppReportsBreadCrumbs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
+import Text_Text from "Text/Text" /* 5831 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -82,9 +82,9 @@ export default function Breadcrumbs(element) {
         const tmp8 = View;
         const tmp9 = closure_4;
         if (hasItem) {
-          stringResult = string(tmp5(3147)["6mx/DP"]);
+          stringResult = string(tmp5(3155)["6mx/DP"]);
         } else {
-          stringResult = string(tmp10(1113).t["+3V9Tp"]);
+          stringResult = string(tmp10(1114).t["+3V9Tp"]);
         }
         items = [
           tmp9(Text, obj3),

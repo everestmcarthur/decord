@@ -1,12 +1,12 @@
-// Module ID: 7874
-// Function ID: 7875
+// Module ID: 7880
+// Function ID: 7881
 // Name: conjureChatHistory
-// Dependencies: [32, 7873, 11, 2]
+// Dependencies: [32, 7879, 11, 2]
 // Exports: messagesFromHistory
 
-// Module 7874 (conjureChatHistory)
+// Module 7880 (conjureChatHistory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7873 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7879 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

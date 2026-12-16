@@ -1,11 +1,11 @@
-// Module ID: 9890
-// Function ID: 9891
+// Module ID: 9896
+// Function ID: 9897
 // Name: LowDiskTrim
-// Dependencies: [9834, 5186, 2]
+// Dependencies: [9840, 5189, 2]
 
-// Module 9890 (LowDiskTrim)
-import DatabaseDaosDefault from "DatabaseDaos" /* 5186 */;
-import FileSystemStore from "FileSystemStore" /* 9834 */;
+// Module 9896 (LowDiskTrim)
+import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
+import FileSystemStore from "FileSystemStore" /* 9840 */;
 import size from "module_2" /* 2 */;
 
 class LowDiskTrim {

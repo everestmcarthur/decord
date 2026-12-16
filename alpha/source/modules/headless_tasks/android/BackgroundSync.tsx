@@ -1,15 +1,15 @@
-// Module ID: 21278
-// Function ID: 21279
+// Module ID: 21308
+// Function ID: 21309
 // Name: BackgroundSync
-// Dependencies: [5880, 502, 2124, 3, 5203, 20454, 2]
+// Dependencies: [5885, 502, 2125, 3, 5206, 20474, 2]
 
-// Module 21278 (BackgroundSync)
+// Module 21308 (BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseManagerDefault from "DatabaseManager" /* 5203 */;
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20454 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
+import DatabaseManagerDefault from "DatabaseManager" /* 5206 */;
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20474 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
 import size from "module_2" /* 2 */;
 
 let tmp = new LoggerDefault("BackgroundSync");

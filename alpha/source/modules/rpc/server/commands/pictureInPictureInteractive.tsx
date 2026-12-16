@@ -1,17 +1,17 @@
-// Module ID: 16562
-// Function ID: 16563
+// Module ID: 16575
+// Function ID: 16576
 // Name: pictureInPictureInteractive
-// Dependencies: [5984, 1071, 5498, 12351, 16487, 16480, 9984, 16563, 2]
+// Dependencies: [5989, 1071, 5501, 12410, 16500, 16493, 9990, 16576, 2]
 
-// Module 16562 (pictureInPictureInteractive)
+// Module 16575 (pictureInPictureInteractive)
 import Constants2 from "Constants" /* 1071 */;
-import FramesConstants from "FramesConstants" /* 5498 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9984 */;
-import Constants3 from "Constants" /* 12351 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16480 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16563 */;
-import Constants from "Constants" /* 5984 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16487 */;
+import FramesConstants from "FramesConstants" /* 5501 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
+import Constants3 from "Constants" /* 12410 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16493 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16576 */;
+import Constants from "Constants" /* 5989 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16500 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

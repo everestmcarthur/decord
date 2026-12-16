@@ -1,19 +1,19 @@
-// Module ID: 9610
-// Function ID: 9611
+// Module ID: 9616
+// Function ID: 9617
 // Name: CollectiblesShopVariantsUIStore
-// Dependencies: [1260, 5223, 9607, 8430, 2]
+// Dependencies: [1261, 5226, 9613, 8436, 2]
 // Exports: setSelectedVariantIndex, useSelectedVariantIndex
 
-// Module 9610 (CollectiblesShopVariantsUIStore)
-import _slicedToArray from "_slicedToArray" /* 5223 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8430 */;
-import module_1260 from "module_1260" /* 1260 */;
+// Module 9616 (CollectiblesShopVariantsUIStore)
+import _slicedToArray from "_slicedToArray" /* 5226 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, map;
 
-const state = module_1260.createWithEqualityFn(() => {
+const state = module_1261.createWithEqualityFn(() => {
   const obj = { selectionStates: new Map() };
   new Map();
   return obj;

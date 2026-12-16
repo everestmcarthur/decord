@@ -1,15 +1,15 @@
-// Module ID: 14523
-// Function ID: 14524
+// Module ID: 14533
+// Function ID: 14534
 // Name: useToggleRequestToSpeak
-// Dependencies: [32, 19, 502, 504, 5915, 6147, 8106, 5962, 8075, 2]
+// Dependencies: [32, 19, 502, 504, 5920, 6153, 8112, 5967, 8081, 2]
 // Exports: default
 
-// Module 14523 (useToggleRequestToSpeak)
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5915 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5962 */;
-import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6147 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8075 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
+// Module 14533 (useToggleRequestToSpeak)
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5920 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
+import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6153 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8081 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

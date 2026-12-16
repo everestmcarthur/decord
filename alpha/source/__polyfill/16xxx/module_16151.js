@@ -1,19 +1,12 @@
 // Module ID: 16151
 // Function ID: 16152
-// Dependencies: [16148]
+// Dependencies: [16150]
 
 // Module 16151
-import _mod16148 from "module_16148" /* 16148 */;
-
-let set;
+import _mod16150 from "module_16150" /* 16150 */;
 
 
-export default (arg0, arg1) => {
-  set = new _mod16148(arg0, arg1).set;
-  return set.map((arr) => {
-    const mapped = arr.map((value) => value.value);
-    const str = mapped.join(" ");
-    const str2 = str.trim();
-    return str2.split(" ");
-  });
+export default (arr, arg1) => {
+  let closure_0 = arg1;
+  return arr.sort((arg0, arg1) => _mod16150(arg0, arg1, closure_0));
 };

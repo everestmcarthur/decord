@@ -1,18 +1,18 @@
-// Module ID: 20314
-// Function ID: 20315
+// Module ID: 20334
+// Function ID: 20335
 // Name: VoiceControlsToggleNuxActionSheet
-// Dependencies: [32, 19, 17, 5308, 5152, 21, 5307, 575, 10037, 504, 7717, 9023, 5826, 1113, 5840, 2]
+// Dependencies: [32, 19, 17, 5311, 5159, 21, 5310, 575, 10043, 504, 7723, 9029, 5831, 1114, 5845, 2]
 // Exports: default
 
-// Module 20314 (VoiceControlsToggleNuxActionSheet)
+// Module 20334 (VoiceControlsToggleNuxActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

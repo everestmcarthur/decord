@@ -1,16 +1,16 @@
-// Module ID: 8314
-// Function ID: 8315
+// Module ID: 8320
+// Function ID: 8321
 // Name: ManualReviewActionCreators
-// Dependencies: [5, 502, 1071, 8076, 1088, 1287, 572, 8111, 8106, 8081, 2]
+// Dependencies: [5, 502, 1071, 8082, 1088, 1288, 572, 8117, 8112, 8087, 2]
 // Exports: handleManualReviewCta, invalidateAgeVerificationCaches, invalidateManualReviewCache
 
-// Module 8314 (ManualReviewActionCreators)
+// Module 8320 (ManualReviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Constants2 from "Constants" /* 8076 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8111 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import Constants2 from "Constants" /* 8082 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8117 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -63,7 +63,7 @@ obj = function _handleManualReviewCta() {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -135,7 +135,7 @@ obj = function _handleManualReviewCta() {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === c4) {
           c3 = 0;

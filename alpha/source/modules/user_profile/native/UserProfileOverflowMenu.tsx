@@ -1,38 +1,38 @@
-// Module ID: 15848
-// Function ID: 15849
+// Module ID: 15862
+// Function ID: 15863
 // Name: UserProfileOverflowMenu
-// Dependencies: [32, 19, 17, 5496, 11662, 5155, 5249, 5211, 7783, 1071, 5510, 11659, 21, 504, 12239, 15849, 13002, 12240, 12242, 12247, 15855, 15856, 8974, 7731, 7758, 8879, 15837, 14080, 15857, 15858, 15859, 8100, 5877, 15865, 1113, 5735, 15866, 8083, 5873, 15870, 2125, 15871, 2685, 12276, 8085, 5130, 7765, 5362, 6016, 2157, 5499, 12341, 13202, 15873, 1659, 10123, 15863, 8172, 7979, 575, 15874, 2]
+// Dependencies: [32, 19, 17, 5499, 11668, 5162, 5252, 5214, 7789, 1071, 5513, 11665, 21, 504, 12298, 15863, 13061, 12299, 12301, 12306, 15869, 15870, 8980, 7737, 7764, 8885, 15851, 14087, 15871, 15872, 15873, 8106, 5882, 15879, 1114, 5740, 15880, 8089, 5878, 15884, 2126, 15885, 2693, 12335, 8091, 5138, 7771, 5365, 6021, 2158, 5502, 12400, 13262, 15887, 1660, 10129, 15877, 8178, 7985, 575, 15888, 2]
 // Exports: default
 
-// Module 15848 (UserProfileOverflowMenu)
+// Module 15862 (UserProfileOverflowMenu)
 import react_native from "react-native" /* 17 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import CallConstants from "CallConstants" /* 5510 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import ClipboardUtils from "ClipboardUtils" /* 7765 */;
-import Constants2 from "Constants" /* 7783 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8085 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11659 */;
-import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12239 */;
-import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12276 */;
-import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13202 */;
-import GuildInviteUtils from "GuildInviteUtils" /* 15849 */;
-import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 15859 */;
-import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15863 */;
-import openShareUserProfileModal from "openShareUserProfileModal" /* 15866 */;
-import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 15873 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import CallConstants from "CallConstants" /* 5513 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import Constants2 from "Constants" /* 7789 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8091 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11665 */;
+import isGameOrganizationInviteRecipientDefault from "isGameOrganizationInviteRecipient" /* 12298 */;
+import openGameOrganizationInvitePickerDefault from "openGameOrganizationInvitePicker" /* 12335 */;
+import getApplicationInstallURL2 from "getApplicationInstallURL" /* 13262 */;
+import GuildInviteUtils from "GuildInviteUtils" /* 15863 */;
+import openShopThisLookActionSheet from "openShopThisLookActionSheet" /* 15873 */;
+import ShopThisLookAnalyticsUtils from "ShopThisLookAnalyticsUtils" /* 15877 */;
+import openShareUserProfileModal from "openShareUserProfileModal" /* 15880 */;
+import openUserContextMenuCommandsDefault from "openUserContextMenuCommands" /* 15887 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11662 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 11668 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -344,7 +344,7 @@ export default function UserProfileOverflowMenu(user) {
               trackUserProfileAction(obj);
               const obj2 = ModalActionCreatorsDefault;
               const obj3 = { userId: id2, showUserProfile: callback1 };
-              obj2.pushLazy(asyncRequire(15870, dependencyMap.paths), obj3);
+              obj2.pushLazy(asyncRequire(15884, dependencyMap.paths), obj3);
               const obj4 = ActionSheetActionCreatorsDefault;
               obj4.hideActionSheet();
             }

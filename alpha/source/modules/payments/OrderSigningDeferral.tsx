@@ -1,13 +1,13 @@
-// Module ID: 9634
-// Function ID: 9635
+// Module ID: 9640
+// Function ID: 9641
 // Name: OrderSigningDeferral
-// Dependencies: [5, 6052, 9635, 9636, 2]
+// Dependencies: [5, 6057, 9641, 9642, 2]
 // Exports: getPaymentRedirectContext, getSigningDeferralDeadline, getSigningDeferralMerchantAccountId, getStripe3DSContext, getStripeNextActionContext, isAwaitingStripeNextAction, isSigningDeferralExpired, performSigningDeferralAction
 
-// Module 9634 (OrderSigningDeferral)
-import PaymentConstants from "PaymentConstants" /* 6052 */;
-import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9635 */;
-import StripeNextAction from "StripeNextAction" /* 9636 */;
+// Module 9640 (OrderSigningDeferral)
+import PaymentConstants from "PaymentConstants" /* 6057 */;
+import Stripe3DSChallenge from "Stripe3DSChallenge" /* 9641 */;
+import StripeNextAction from "StripeNextAction" /* 9642 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ let obj = function _performSigningDeferralAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -108,7 +108,7 @@ let obj = function _performSigningDeferralAction() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp12) {
         c1 = 3;
         throw tmp12;

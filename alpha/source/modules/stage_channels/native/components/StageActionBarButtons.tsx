@@ -1,46 +1,46 @@
-// Module ID: 14493
-// Function ID: 14494
+// Module ID: 14503
+// Function ID: 14504
 // Name: StageActionBarButtons
-// Dependencies: [32, 19, 17, 5308, 5495, 14494, 6141, 1071, 21, 5307, 575, 10027, 1113, 14495, 8075, 504, 14496, 14497, 14498, 14499, 10714, 14501, 14502, 13943, 14503, 8070, 9376, 7731, 6154, 6148, 5735, 14504, 2125, 14519, 14520, 14522, 14527, 14528, 11722, 14530, 10991, 6860, 14531, 1659, 5837, 14473, 8319, 6828, 8069, 9368, 6930, 1188, 13572, 2]
+// Dependencies: [32, 19, 17, 5311, 5498, 14504, 6147, 1071, 21, 5310, 575, 10033, 1114, 14505, 8081, 504, 14506, 14507, 14508, 14509, 10720, 14511, 14512, 13950, 14513, 8076, 9382, 7737, 6160, 6154, 5740, 14514, 2126, 14529, 14530, 14532, 14537, 14538, 11728, 14540, 10997, 6866, 14541, 1660, 5842, 14483, 8325, 6834, 8075, 9374, 6936, 1189, 13581, 2]
 // Exports: AnimatedStartStagePrompt, ChatButton, ContinueToStagePrompt, DisconnectStageButton, JoinStagePrompt, MoveToAudienceButton, MusicMuteButton, RequestToSpeakButton, RequestToSpeakListButton
 
-// Module 14493 (StageActionBarButtons)
+// Module 14503 (StageActionBarButtons)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import spring_spring from "spring/spring" /* 5837 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6141 */;
-import Pressables from "Pressables" /* 6930 */;
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8069 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8070 */;
-import StageChannelActionCreators from "StageChannelActionCreators" /* 8075 */;
-import _mod8319 from "module_8319" /* 8319 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9368 */;
-import CallsUtils from "CallsUtils" /* 9376 */;
-import CallBarActionAll from "CallBarAction" /* 10027 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13572 */;
-import useStageChannelConnectAction from "useStageChannelConnectAction" /* 14473 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14495 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 14501 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14502 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14503 */;
-import useRaiseHandControlDefault from "useRaiseHandControl" /* 14522 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import _mod1660 from "module_1660" /* 1660 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import spring_spring from "spring/spring" /* 5842 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6147 */;
+import Pressables from "Pressables" /* 6936 */;
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8075 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8076 */;
+import StageChannelActionCreators from "StageChannelActionCreators" /* 8081 */;
+import _mod8325 from "module_8325" /* 8325 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9374 */;
+import CallsUtils from "CallsUtils" /* 9382 */;
+import CallBarActionAll from "CallBarAction" /* 10033 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13581 */;
+import useStageChannelConnectAction from "useStageChannelConnectAction" /* 14483 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14505 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 14511 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14512 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14513 */;
+import useRaiseHandControlDefault from "useRaiseHandControl" /* 14532 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import StageMusicStore from "StageMusicStore" /* 14494 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import StageMusicStore from "StageMusicStore" /* 14504 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1660 = _mod1660;
 
 let closure_12;
 let map1;
@@ -51,7 +51,7 @@ let obj5;
 let size;
 let size1;
 let tmp;
-const AssetRegistryDefault5 = tmp(14527);
+const AssetRegistryDefault5 = tmp(14537);
 class AnimatedPrompt {
   constructor(arg0) {
     let children;
@@ -68,8 +68,8 @@ class AnimatedPrompt {
     const items = [AccessibilityStore];
     const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
     const items1 = [closure_16, , , ];
-    const useAnimatedStyle = _mod1659.useAnimatedStyle;
-    _mod1659;
+    const useAnimatedStyle = _mod1660.useAnimatedStyle;
+    _mod1660;
     items1[1] = spring_spring.withSpring;
     items1[2] = show;
     items1[3] = closure_15;
@@ -101,7 +101,7 @@ class AnimatedPrompt {
     const animatedStyle = useAnimatedStyle(StageActionBarButtonsTsx1);
     const style1 = [tmp.actionBarCTAContainer, style, ];
     let tmp11;
-    const View = _modDef1659.View;
+    const View = _modDef1660.View;
     const tmp10 = authStore2;
     if (!stateFromStores) {
       tmp11 = animatedStyle;
@@ -126,14 +126,14 @@ class StartStagePrompt {
           const result = obj.openStageChannelSettings(require);
         }
       },
-      iconSource: isLive(6828),
+      iconSource: isLive(6834),
       iconStyle: tmp.promptIconStyle,
       style,
       completed: isLive,
       title: intl.string(intl3.t.OYbHfv),
       subtitle: intl2.string(intl3.t.yXwLMQ)
     };
-    const FormCTA = _mod8319.FormCTA;
+    const FormCTA = _mod8325.FormCTA;
     intl = intl3.intl;
     intl2 = intl3.intl;
     return closure_12(FormCTA, obj);
@@ -163,7 +163,7 @@ export function MoveToAudienceButton(channel) {
   channel = channel.channel;
   const isSmallSize = channel.isSmallSize;
   let obj = {
-    accessibilityLabel: intl.string(channel(1113).t.ezLpY6),
+    accessibilityLabel: intl.string(channel(1114).t.ezLpY6),
     source: AssetRegistryDefault3,
     onPress() {
       const obj = StageChannelActionCreators;
@@ -172,7 +172,7 @@ export function MoveToAudienceButton(channel) {
     isSmallSize
   };
   const ActionButton = CallBarActionAll.ActionButton;
-  intl = channel(1113).intl;
+  intl = channel(1114).intl;
   return closure_12(ActionButton, obj);
 }
 export function MusicMuteButton(arg0) {
@@ -187,13 +187,13 @@ export function MusicMuteButton(arg0) {
   const items = [StageMusicStore];
   stateFromStores = obj.useStateFromStores(items, () => muted.isMuted());
   let tmp6Result = null;
-  const obj2 = stateFromStores(14496);
+  const obj2 = stateFromStores(14506);
   if (obj2.useShowStageMusicMuteButton(channel.id)) {
     let stringResult;
     const ActionButton = CallBarActionAll.ActionButton;
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const string = intl.string;
-    const t = tmp2(1113).t;
+    const t = tmp2(1114).t;
     const tmp6 = closure_12;
     if (stateFromStores) {
       stringResult = string(t.ScHlfl);
@@ -202,7 +202,7 @@ export function MusicMuteButton(arg0) {
     }
     const obj3 = {
       accessibilityLabel: stringResult,
-      source: importDefault(stateFromStores ? 14497 : 14498),
+      source: importDefault(stateFromStores ? 14507 : 14508),
       IconComponent: MusicIcon,
       imageStyle: tmp.imageStyle,
       onPress() {
@@ -212,9 +212,9 @@ export function MusicMuteButton(arg0) {
       isSmallSize
     };
     if (stateFromStores) {
-      MusicIcon = tmp2(14499).MusicSlashIcon;
+      MusicIcon = tmp2(14509).MusicSlashIcon;
     } else {
-      MusicIcon = tmp2(10714).MusicIcon;
+      MusicIcon = tmp2(10720).MusicIcon;
     }
     tmp6Result = tmp6(ActionButton, obj3);
   }
@@ -225,9 +225,9 @@ export function DisconnectStageButton(channel) {
   channel = channel.channel;
   const isSmallSize = channel.isSmallSize;
   const obj = {
-    accessibilityLabel: intl.string(channel(1113).t.SMKyih),
+    accessibilityLabel: intl.string(channel(1114).t.SMKyih),
     source: AssetRegistryDefault4,
-    IconComponent: channel(13943).DoorExitIcon,
+    IconComponent: channel(13950).DoorExitIcon,
     onPress: function handleStageDisconnect() {
       if (shouldShowEndStageModalDefault(channel)) {
         const tmp3Result = StageChannelActionCreatorExtras;
@@ -240,7 +240,7 @@ export function DisconnectStageButton(channel) {
     isSmallSize
   };
   const PrimaryActionButton = CallBarActionAll.PrimaryActionButton;
-  intl = channel(1113).intl;
+  intl = channel(1114).intl;
   return closure_12(PrimaryActionButton, obj);
 }
 export function RequestToSpeakListButton(channel) {
@@ -256,22 +256,22 @@ export function RequestToSpeakListButton(channel) {
   function handleOpenAudienceList() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { channelId: channel.id, analyticsLocations };
-    obj.openLazy(asyncRequire(14504, dependencyMap.paths), closure_10, obj2);
+    obj.openLazy(asyncRequire(14514, dependencyMap.paths), closure_10, obj2);
   }
-  analyticsLocations = analyticsLocations(7731)().analyticsLocations;
-  let obj = channel(6154);
-  const stageParticipantsCount = obj.useStageParticipantsCount(channel.id, channel(6148).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
+  analyticsLocations = analyticsLocations(7737)().analyticsLocations;
+  let obj = channel(6160);
+  const stageParticipantsCount = obj.useStageParticipantsCount(channel.id, channel(6154).StageChannelParticipantNamedIndex.REQUESTED_TO_SPEAK_ONLY);
   if (stageParticipantsCount > 0) {
-    let obj2 = { accessibilityLabel: intl.formatToPlainString(channel(1113).t.OhK58v, obj3), source: analyticsLocations(14519), imageStyle: obj4, IconComponent: channel(14520).HandRequestSpeakListIcon, onPress: handleOpenAudienceList, notifications: stageParticipantsCount, isSmallSize };
+    let obj2 = { accessibilityLabel: intl.formatToPlainString(channel(1114).t.OhK58v, obj3), source: analyticsLocations(14529), imageStyle: obj4, IconComponent: channel(14530).HandRequestSpeakListIcon, onPress: handleOpenAudienceList, notifications: stageParticipantsCount, isSmallSize };
     const NotifiedActionButton = CallBarActionAll.NotifiedActionButton;
-    intl = tmp3(1113).intl;
+    intl = tmp3(1114).intl;
     obj3 = { count: stageParticipantsCount };
     obj4 = { tintColor: analyticsLocations(575).unsafe_rawColors.WHITE };
     tmp7 = closure_12(NotifiedActionButton, obj2);
   } else {
-    const obj5 = { accessibilityLabel: intl2.string(channel(1113).t.KJnyvh), source: analyticsLocations(14519), imageStyle: obj6, IconComponent: channel(14520).HandRequestSpeakListIcon, onPress: handleOpenAudienceList, isSmallSize };
+    const obj5 = { accessibilityLabel: intl2.string(channel(1114).t.KJnyvh), source: analyticsLocations(14529), imageStyle: obj6, IconComponent: channel(14530).HandRequestSpeakListIcon, onPress: handleOpenAudienceList, isSmallSize };
     const ActionButton = CallBarActionAll.ActionButton;
-    intl2 = tmp3(1113).intl;
+    intl2 = tmp3(1114).intl;
     obj6 = { tintColor: analyticsLocations(575).unsafe_rawColors.WHITE };
     tmp7 = closure_12(ActionButton, obj5);
   }
@@ -304,9 +304,9 @@ export function RequestToSpeakButton(arg0) {
   }
   const obj = { accessibilityLabel: stringResult, isActive: hasRequestedToSpeak, source: AssetRegistryDefault5, IconComponent: HandRequestSpeakIcon, onPress: handlePress, appearsDisabled: disabled, isSmallSize };
   if (shouldAgeVerifyToSpeak) {
-    HandRequestSpeakIcon = tmp7(14528).HandRequestDenyIcon;
+    HandRequestSpeakIcon = tmp7(14538).HandRequestDenyIcon;
   } else {
-    HandRequestSpeakIcon = tmp7(11722).HandRequestSpeakIcon;
+    HandRequestSpeakIcon = tmp7(11728).HandRequestSpeakIcon;
   }
   if (disabled) {
     handlePress = NOOP;
@@ -331,9 +331,9 @@ export function ChatButton(channel) {
     return obj;
   }, items1);
   ({ unreadCount, mentionCount } = stateFromStoresObject);
-  const obj2 = channel(14530);
+  const obj2 = channel(14540);
   const isVoiceChannelLocked = obj2.useIsVoiceChannelLocked(channel);
-  const obj3 = channel(10991);
+  const obj3 = channel(10997);
   const voiceChatNavigationContext = obj3.useVoiceChatNavigationContext();
   let openChat;
   if (voiceChatNavigationContext != null) {
@@ -350,22 +350,22 @@ export function ChatButton(channel) {
   if (mentionCount <= 0) {
     let tmp7Result;
     if (unreadCount <= 0) {
-      const obj4 = { imageStyle: obj5, accessibilityLabel: intl2.string(tmp(1113).t.ZXxLQg), IconComponent: tmp(6860).ChatIcon, source: isVoiceChannelLocked(14531), onPress, appearsDisabled: isVoiceChannelLocked, isSmallSize };
+      const obj4 = { imageStyle: obj5, accessibilityLabel: intl2.string(tmp(1114).t.ZXxLQg), IconComponent: tmp(6866).ChatIcon, source: isVoiceChannelLocked(14541), onPress, appearsDisabled: isVoiceChannelLocked, isSmallSize };
       obj5 = { tintColor: isVoiceChannelLocked(575).unsafe_rawColors.WHITE };
-      const ActionButton = openChat(10027).ActionButton;
-      intl2 = tmp(1113).intl;
+      const ActionButton = openChat(10033).ActionButton;
+      intl2 = tmp(1114).intl;
       tmp7Result = closure_12(ActionButton, obj4);
     }
     return tmp7Result;
   }
-  const NotifiedActionButton = openChat(10027).NotifiedActionButton;
+  const NotifiedActionButton = openChat(10033).NotifiedActionButton;
   const tmp7 = closure_12;
   if (mentionCount > 0) {
     unreadCount = mentionCount;
   }
-  const obj6 = { notifications: unreadCount, isMentioned: mentionCount > 0, imageStyle: { tintColor: isVoiceChannelLocked(575).unsafe_rawColors.WHITE }, accessibilityLabel: intl.string(tmp(1113).t.ZXxLQg), IconComponent: tmp(6860).ChatIcon, source: isVoiceChannelLocked(14531), onPress, appearsDisabled: isVoiceChannelLocked, isSmallSize };
+  const obj6 = { notifications: unreadCount, isMentioned: mentionCount > 0, imageStyle: { tintColor: isVoiceChannelLocked(575).unsafe_rawColors.WHITE }, accessibilityLabel: intl.string(tmp(1114).t.ZXxLQg), IconComponent: tmp(6866).ChatIcon, source: isVoiceChannelLocked(14541), onPress, appearsDisabled: isVoiceChannelLocked, isSmallSize };
   ({ tintColor: isVoiceChannelLocked(575).unsafe_rawColors.WHITE });
-  intl = tmp(1113).intl;
+  intl = tmp(1114).intl;
   tmp7Result = tmp7(NotifiedActionButton, obj6);
 }
 export { AnimatedPrompt };
@@ -462,14 +462,14 @@ export function JoinStagePrompt(channel) {
     iconStyle: null,
     iconContainerStyle: null,
     style,
-    title: intl.string(channel(1113).t["7vb2cc"]),
-    subtitle: intl2.string(channel(1113).t.lyCW4E)
+    title: intl.string(channel(1114).t["7vb2cc"]),
+    subtitle: intl2.string(channel(1114).t.lyCW4E)
   };
   const tmp = closure_14();
-  const FormCTA = channel(8319).FormCTA;
+  const FormCTA = channel(8325).FormCTA;
   ({ iconStyle: obj.iconStyle, iconContainerStyle: obj.iconContainerStyle } = tmp);
-  intl = channel(1113).intl;
-  intl2 = channel(1113).intl;
+  intl = channel(1114).intl;
+  intl2 = channel(1114).intl;
   return closure_12(FormCTA, obj);
 }
 export function ContinueToStagePrompt(onContinue) {

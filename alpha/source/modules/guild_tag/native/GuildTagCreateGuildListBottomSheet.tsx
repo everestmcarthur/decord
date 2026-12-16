@@ -1,19 +1,19 @@
-// Module ID: 14751
-// Function ID: 14752
+// Module ID: 14761
+// Function ID: 14762
 // Name: GuildTagCreateGuildListBottomSheet
-// Dependencies: [19, 5686, 21, 504, 6921, 1113, 6772, 5735, 13583, 8514, 7773, 7716, 7012, 2]
+// Dependencies: [19, 5691, 21, 504, 6927, 1114, 6778, 5740, 13592, 8520, 7779, 7722, 7018, 2]
 // Exports: default
 
-// Module 14751 (GuildTagCreateGuildListBottomSheet)
-import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import TableRowGroup2 from "TableRowGroup" /* 7012 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7716 */;
-import ActionSheet2 from "ActionSheet" /* 7773 */;
-import Powerups from "Powerups" /* 8514 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13583 */;
+// Module 14761 (GuildTagCreateGuildListBottomSheet)
+import intl3 from "intl" /* 1114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import TableRowGroup2 from "TableRowGroup" /* 7018 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7722 */;
+import ActionSheet2 from "ActionSheet" /* 7779 */;
+import Powerups from "Powerups" /* 8520 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13592 */;
 import react from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5686 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5691 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -43,14 +43,14 @@ function GuildRow(guild) {
     }
   };
   formatToPlainStringResult = null;
-  const TableRow = guild(6921).TableRow;
+  const TableRow = guild(6927).TableRow;
   if (null != stateFromStores) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const obj3 = { count: stateFromStores };
-    formatToPlainStringResult = intl.formatToPlainString(tmp(1113).t.zRl6XR, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp(1114).t.zRl6XR, obj3);
   }
-  obj4 = { guild, size: guild(6772).GuildIconSizes.SMALL_32 };
-  tmp6 = analyticsLocation(6772);
+  obj4 = { guild, size: guild(6778).GuildIconSizes.SMALL_32 };
+  tmp6 = analyticsLocation(6778);
   return closure_4(TableRow, obj2);
 }
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);

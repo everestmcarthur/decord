@@ -1,20 +1,20 @@
-// Module ID: 18206
-// Function ID: 18207
+// Module ID: 18209
+// Function ID: 18210
 // Name: CollectiblesShopSearchResults
-// Dependencies: [32, 19, 17, 21, 575, 12, 18202, 5307, 18207, 9647, 1634, 18204, 18208, 7691, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 575, 12, 18205, 5310, 18210, 9653, 1635, 18207, 18211, 7697, 1114, 2]
 // Exports: default
 
-// Module 18206 (CollectiblesShopSearchResults)
+// Module 18209 (CollectiblesShopSearchResults)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9647 */;
-import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18202 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18207 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
+import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18205 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18210 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import module_12_mod from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

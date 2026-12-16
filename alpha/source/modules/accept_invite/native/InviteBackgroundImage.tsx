@@ -1,19 +1,19 @@
-// Module ID: 13878
-// Function ID: 13879
+// Module ID: 13885
+// Function ID: 13886
 // Name: InviteBackgroundImage
-// Dependencies: [19, 21, 13879, 6022, 13880, 2]
+// Dependencies: [19, 21, 13886, 6027, 13887, 2]
 // Exports: InviteBackgroundImage
 
-// Module 13878 (InviteBackgroundImage)
+// Module 13885 (InviteBackgroundImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import _modDef13879 from "module_13879" /* 13879 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13880 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import _modDef13886 from "module_13886" /* 13886 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13887 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
-let source = { uri: _modDef13879 };
+let source = { uri: _modDef13886 };
 let closure_4 = { width: 192.33333333333334, height: 416 };
 const result = size.fileFinishedImporting("modules/accept_invite/native/InviteBackgroundImage.tsx");
 

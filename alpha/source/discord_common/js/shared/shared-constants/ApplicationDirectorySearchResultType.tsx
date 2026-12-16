@@ -1,9 +1,9 @@
-// Module ID: 13176
-// Function ID: 13177
+// Module ID: 13236
+// Function ID: 13237
 // Name: ApplicationDirectorySearchResultType
 // Dependencies: [2]
 
-// Module 13176 (ApplicationDirectorySearchResultType)
+// Module 13236 (ApplicationDirectorySearchResultType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationDirectorySearchResultType.tsx");

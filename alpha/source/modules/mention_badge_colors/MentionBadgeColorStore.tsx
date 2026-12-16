@@ -1,23 +1,23 @@
-// Module ID: 15777
-// Function ID: 15778
+// Module ID: 15790
+// Function ID: 15791
 // Name: MentionBadgeColorStore
-// Dependencies: [9164, 5155, 5220, 9163, 6232, 5495, 5249, 6164, 1389, 15778, 15780, 15779, 11, 5130, 15781, 504, 572, 2]
+// Dependencies: [9170, 5162, 5223, 9169, 6238, 5498, 5252, 6170, 1390, 15791, 15793, 15792, 11, 5138, 15794, 504, 572, 2]
 
-// Module 15777 (MentionBadgeColorStore)
+// Module 15790 (MentionBadgeColorStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import ReadStateStore2 from "ReadStateStore" /* 5495 */;
-import MentionBadgeIndex from "MentionBadgeIndex" /* 15778 */;
-import _slicedToArray from "_slicedToArray" /* 15780 */;
-import RecentMentionsStore from "RecentMentionsStore" /* 9164 */;
-import ChannelStore_mod from "ChannelStore" /* 5155 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildReadStateStore_mod from "GuildReadStateStore" /* 9163 */;
-import MessageStore from "MessageStore" /* 6232 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import ReadStateStore2 from "ReadStateStore" /* 5498 */;
+import MentionBadgeIndex from "MentionBadgeIndex" /* 15791 */;
+import _slicedToArray from "_slicedToArray" /* 15793 */;
+import RecentMentionsStore from "RecentMentionsStore" /* 9170 */;
+import ChannelStore_mod from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildReadStateStore_mod from "GuildReadStateStore" /* 9169 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -200,7 +200,7 @@ function rebuild() {
       let enabled = EnableContextualMentionBadgeColors.getSetting();
       const tmp7 = require;
       if (enabled) {
-        const tmp7Result = tmp7(15781);
+        const tmp7Result = tmp7(15794);
         enabled = tmp7Result.getMentionBadgeColorsConfig("mention_badge_color_store").enabled;
       }
       if (enabled) {

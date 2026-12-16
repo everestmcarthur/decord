@@ -1,15 +1,15 @@
-// Module ID: 18741
-// Function ID: 18742
+// Module ID: 18757
+// Function ID: 18758
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5880, 5211, 5177, 504, 10873, 2]
+// Dependencies: [5, 19, 5885, 5214, 5517, 504, 10879, 2]
 // Exports: default
 
-// Module 18741 (useFavoritesPruneInactiveThreads)
+// Module 18757 (useFavoritesPruneInactiveThreads)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -48,7 +48,7 @@ export default function useFavoritesPruneInactiveThreads() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c2;
@@ -73,7 +73,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else if (1 === tmp3) {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             } else if (arg0 === 1) {
               c0 = 3;
               throw value;
@@ -85,7 +85,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp6) {
             if (0 === c2) {

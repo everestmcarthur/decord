@@ -1,21 +1,21 @@
-// Module ID: 13903
-// Function ID: 13904
+// Module ID: 13910
+// Function ID: 13911
 // Name: ChannelPrompt
-// Dependencies: [5, 32, 19, 17, 5238, 5167, 21, 5307, 7007, 504, 1506, 6949, 1113, 8083, 5979, 7689, 6772, 1416, 5826, 7033, 5840, 7386, 2]
+// Dependencies: [5, 32, 19, 17, 5241, 5174, 21, 5310, 7013, 504, 1507, 6955, 1114, 8089, 5984, 7695, 6778, 1417, 5831, 7039, 5845, 7392, 2]
 // Exports: default
 
-// Module 13903 (ChannelPrompt)
-import intl5 from "intl" /* 1113 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
-import NavigatorConstants from "NavigatorConstants" /* 7007 */;
+// Module 13910 (ChannelPrompt)
+import intl5 from "intl" /* 1114 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import NavigatorConstants from "NavigatorConstants" /* 7013 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, navigation;
@@ -114,7 +114,7 @@ export default function ChannelPrompt(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -170,7 +170,7 @@ export default function ChannelPrompt(guildId) {
           }
           closure_129_6(false);
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp28) {
         hasSkip = tmp28;

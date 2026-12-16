@@ -1,11 +1,11 @@
-// Module ID: 14421
-// Function ID: 14422
+// Module ID: 14431
+// Function ID: 14432
 // Name: makeIframeId
-// Dependencies: [1271, 2]
+// Dependencies: [1272, 2]
 // Exports: default
 
-// Module 14421 (makeIframeId)
-import v1 from "v1" /* 1271 */;
+// Module 14431 (makeIframeId)
+import v1 from "v1" /* 1272 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/utils/makeIframeId.tsx");

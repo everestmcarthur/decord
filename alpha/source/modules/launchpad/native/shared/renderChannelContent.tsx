@@ -1,22 +1,22 @@
-// Module ID: 19736
-// Function ID: 19737
+// Module ID: 19753
+// Function ID: 19754
 // Name: renderChannelContent
-// Dependencies: [19, 17, 5863, 6165, 21, 5307, 1381, 19733, 6851, 19737, 5826, 6884, 8170, 18505, 2]
+// Dependencies: [19, 17, 5868, 6171, 21, 5310, 1382, 19750, 6857, 19754, 5831, 6890, 8176, 18521, 2]
 // Exports: default
 
-// Module 19736 (renderChannelContent)
+// Module 19753 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5863 */;
-import ReadStateConstants from "ReadStateConstants" /* 6165 */;
-import LockIcon from "LockIcon" /* 6884 */;
-import WarningIcon from "WarningIcon" /* 8170 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19733 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19737 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5868 */;
+import ReadStateConstants from "ReadStateConstants" /* 6171 */;
+import LockIcon from "LockIcon" /* 6890 */;
+import WarningIcon from "WarningIcon" /* 8176 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19750 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19754 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+import createStyles_mod from "createStyles" /* 5310 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -53,7 +53,7 @@ function ChannelContent(arg0) {
   const tmp4 = getLayoutStylesDefault();
   if (tmp9Result5) {
     if (!locked) {
-      locked = tmp2(6851)(channel);
+      locked = tmp2(6857)(channel);
     }
     tmp9Result5 = locked;
   }
@@ -115,7 +115,7 @@ function ChannelContent(arg0) {
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
       const obj12 = { locked: needSubscriptionToAccess, isInMainTabsExperiment: true };
-      isSubscriptionGated = tmp9(tmp2(18505), obj12);
+      isSubscriptionGated = tmp9(tmp2(18521), obj12);
     }
     items3[2] = isSubscriptionGated;
     tmp11Result = tmp11(tmp10, obj8);

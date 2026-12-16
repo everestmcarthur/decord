@@ -1,8 +1,8 @@
-// Module ID: 17976
-// Function ID: 17977
+// Module ID: 17992
+// Function ID: 17993
 // Dependencies: [2]
 
-// Module 17976
+// Module 17992
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/NitroWumpusFlightRight3dIllustration-2x.png.js");

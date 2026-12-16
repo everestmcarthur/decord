@@ -1,9 +1,9 @@
-// Module ID: 13771
-// Function ID: 13772
+// Module ID: 13778
+// Function ID: 13779
 // Name: WelcomeScreenStore
 // Dependencies: [504, 572, 2]
 
-// Module 13771 (WelcomeScreenStore)
+// Module 13778 (WelcomeScreenStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

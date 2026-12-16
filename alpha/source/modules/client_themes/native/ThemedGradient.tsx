@@ -1,29 +1,29 @@
-// Module ID: 10692
-// Function ID: 10693
+// Module ID: 10698
+// Function ID: 10699
 // Name: ThemedGradient
-// Dependencies: [19, 17, 5331, 21, 5307, 5314, 5305, 5472, 5304, 1500, 5853, 6114, 575, 5475, 671, 1244, 563, 5477, 10693, 1243, 2]
+// Dependencies: [19, 17, 5334, 21, 5310, 5317, 5308, 5475, 5307, 1501, 5858, 6120, 575, 5478, 671, 1245, 563, 5480, 10699, 1244, 2]
 // Exports: CustomThemedGradient, default, validateColors
 
-// Module 10692 (ThemedGradient)
+// Module 10698 (ThemedGradient)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import ColorUtils from "ColorUtils" /* 5304 */;
-import utils_ColorDefault from "utils/Color" /* 5305 */;
-import shared from "shared" /* 5314 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5472 */;
-import GuildThemePresets from "GuildThemePresets" /* 5475 */;
-import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5477 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import useThemeDefault from "useTheme" /* 6114 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10693 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1501 */;
+import ColorUtils from "ColorUtils" /* 5307 */;
+import utils_ColorDefault from "utils/Color" /* 5308 */;
+import shared from "shared" /* 5317 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5475 */;
+import GuildThemePresets from "GuildThemePresets" /* 5478 */;
+import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5480 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import useThemeDefault from "useTheme" /* 6120 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10699 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -288,8 +288,8 @@ function CustomThemesGradient(arg0) {
   mixAmount = undefined;
   mixColorOverride = undefined;
   theme = undefined;
-  ({ width, height } = reduced(1500)());
-  const tmp4 = reduced(1500)();
+  ({ width, height } = reduced(1501)());
+  const tmp4 = reduced(1501)();
   if (mixAmount === undefined) {
     mixAmount = {};
   }
@@ -413,7 +413,7 @@ function CustomThemesGradient(arg0) {
   if (reduced.length >= 2) {
     let obj = { colors: reduced, locations: mapped1, start: point, end: point1, style: items2 };
     const tmp10 = closure_6;
-    const tmp2Result = tmp2(5853);
+    const tmp2Result = tmp2(5858);
     if (wide) {
       let obj2 = { width };
       wide = obj2;
@@ -459,7 +459,7 @@ function ActiveGuildThemeGradient(arg0) {
     }
     GUILD_THEME_DEFAULT_BASE_MIX = customUserThemeSettings.baseMix;
     if (GUILD_THEME_DEFAULT_BASE_MIX == null) {
-      GUILD_THEME_DEFAULT_BASE_MIX = tmp14(5475).GUILD_THEME_DEFAULT_BASE_MIX;
+      GUILD_THEME_DEFAULT_BASE_MIX = tmp14(5478).GUILD_THEME_DEFAULT_BASE_MIX;
     }
     return tmp9(tmp10, obj2);
   } else {

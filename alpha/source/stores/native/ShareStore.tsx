@@ -1,22 +1,22 @@
-// Module ID: 16445
-// Function ID: 16446
+// Module ID: 16458
+// Function ID: 16459
 // Name: ShareStore
-// Dependencies: [502, 5155, 5167, 5211, 5339, 1389, 1071, 1257, 9085, 1266, 1258, 504, 572, 2]
+// Dependencies: [502, 5162, 5174, 5214, 5342, 1390, 1071, 1258, 9091, 1267, 1259, 504, 572, 2]
 
-// Module 16445 (ShareStore)
+// Module 16458 (ShareStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import react_nativeDefault from "react-native" /* 9085 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import react_nativeDefault from "react-native" /* 9091 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4, c5;

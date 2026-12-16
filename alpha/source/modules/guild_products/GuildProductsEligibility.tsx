@@ -1,12 +1,12 @@
-// Module ID: 7811
-// Function ID: 7812
+// Module ID: 7817
+// Function ID: 7818
 // Name: GuildProductsEligibility
-// Dependencies: [5167, 1071, 504, 2]
+// Dependencies: [5174, 1071, 504, 2]
 // Exports: isGuildEligibleForGuildProducts, useGuildEligibleForGuildProducts
 
-// Module 7811 (GuildProductsEligibility)
+// Module 7817 (GuildProductsEligibility)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

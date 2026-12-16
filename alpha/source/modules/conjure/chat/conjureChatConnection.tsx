@@ -1,17 +1,17 @@
-// Module ID: 7945
-// Function ID: 7946
+// Module ID: 7951
+// Function ID: 7952
 // Name: conjureChatConnection
-// Dependencies: [572, 7875, 1113, 4443, 7946, 7887, 7878, 2]
+// Dependencies: [572, 7881, 1114, 4451, 7952, 7893, 7884, 2]
 // Exports: appendTurnStep, sendFailedStep, sendQueuedMessageAction
 
-// Module 7945 (conjureChatConnection)
+// Module 7951 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7875 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7887 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7946 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7881 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7952 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -126,7 +126,7 @@ let obj2 = {
       obj5.dispatch(obj);
     } else {
       const intl = intl2.intl;
-      const stringResult = intl.string(_modDef4443["913RMa"]);
+      const stringResult = intl.string(_modDef4451["913RMa"]);
       let tmp = obj4;
       const tmp13 = importDefault;
       if (obj4 === undefined) {
@@ -137,7 +137,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7946).trackConjureErrored;
+      const trackConjureErrored = tmp11(7952).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -253,7 +253,7 @@ let obj2 = {
       obj5.dispatch(obj);
     } else {
       const intl = intl2.intl;
-      const stringResult = intl.string(_modDef4443["0+RUWx"]);
+      const stringResult = intl.string(_modDef4451["0+RUWx"]);
       let tmp = obj4;
       const tmp13 = importDefault;
       if (obj4 === undefined) {
@@ -264,7 +264,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(7946).trackConjureErrored;
+      const trackConjureErrored = tmp11(7952).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);

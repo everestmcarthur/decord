@@ -1,36 +1,36 @@
-// Module ID: 14027
-// Function ID: 14028
+// Module ID: 14034
+// Function ID: 14035
 // Name: CollectiblesShopCheckoutDetails
-// Dependencies: [19, 17, 1073, 8898, 21, 5307, 575, 8908, 6022, 14028, 8957, 8921, 8797, 8897, 2115, 8917, 2118, 1074, 9613, 9612, 8909, 1113, 5826, 8430, 9623, 14029, 8804, 2180, 9638, 2]
+// Dependencies: [19, 17, 1073, 8904, 21, 5310, 575, 8914, 6027, 14035, 8963, 8927, 8803, 8903, 2116, 8923, 2119, 1074, 9619, 9618, 8915, 1114, 5831, 8436, 9629, 14036, 8810, 2181, 9644, 2]
 // Exports: default
 
-// Module 14027 (CollectiblesShopCheckoutDetails)
+// Module 14034 (CollectiblesShopCheckoutDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
-import intl8 from "intl" /* 1113 */;
-import utils from "utils" /* 2115 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8430 */;
-import useShopProductItems from "useShopProductItems" /* 8797 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8897 */;
-import useProfileEffectDefault from "useProfileEffect" /* 8908 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8909 */;
-import NameplateDefault from "Nameplate" /* 8917 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8921 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8957 */;
-import _modDef9612 from "module_9612" /* 9612 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9613 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9623 */;
-import getProductName from "getProductName" /* 9638 */;
-import _modDef14028 from "module_14028" /* 14028 */;
+import intl8 from "intl" /* 1114 */;
+import utils from "utils" /* 2116 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8436 */;
+import useShopProductItems from "useShopProductItems" /* 8803 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 8903 */;
+import useProfileEffectDefault from "useProfileEffect" /* 8914 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8915 */;
+import NameplateDefault from "Nameplate" /* 8923 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8927 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8963 */;
+import _modDef9618 from "module_9618" /* 9618 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9619 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9629 */;
+import getProductName from "getProductName" /* 9644 */;
+import _modDef14035 from "module_14035" /* 14035 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8898 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8904 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let SAMPLE_PROFILE_ASPECT_RATIO;
@@ -55,7 +55,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: items };
     const obj2 = { source: obj3, accessibilityLabel: tmp4.accessibilityLabel, style: tmp.profileEffect, resizeMode: "cover" };
-    obj3 = { uri: _modDef14028 };
+    obj3 = { uri: _modDef14035 };
     const tmp2Result = FastImageDefault;
     items = [metroImportDefault(tmp2Result, obj2), ];
     const obj4 = { style: tmp.profileEffect, source: obj5, accessibilityLabel: tmp4.title, resizeMode: "cover" };
@@ -164,11 +164,11 @@ function CollectibleProductPreviewContent(userAvatarSource) {
   const ALL = FractionalPremiumSKUs.FractionalPremiumSKUsSets.ALL;
   if (ALL.has(product.skuId)) {
     size = { skuId: product.skuId, width: FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CHECKOUT, height: FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CHECKOUT };
-    const FractionalNitroCoinIllustration = tmp2(9613).FractionalNitroCoinIllustration;
+    const FractionalNitroCoinIllustration = tmp2(9619).FractionalNitroCoinIllustration;
     return metroImportDefault(FractionalNitroCoinIllustration, size);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj = { source: obj2, style: tmp.externalProductImage };
-    obj2 = { uri: _modDef9612 };
+    obj2 = { uri: _modDef9618 };
     const tmp18 = FastImageDefault;
     return metroImportDefault(tmp18, obj);
   } else {
@@ -207,27 +207,27 @@ function ProductDetails(product) {
   const memo = react.useMemo(() => {
     const ALL = FractionalPremiumSKUs.FractionalPremiumSKUsSets.ALL;
     if (ALL.has(require.skuId)) {
-      const intl7 = tmp(1113).intl;
+      const intl7 = tmp(1114).intl;
       return intl7.string(intl8.t.DFMPWS);
     } else if (require.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
-      const intl6 = tmp(1113).intl;
+      const intl6 = tmp(1114).intl;
       return intl6.string(intl8.t["0+rBWT"]);
     } else {
       const type = tmp3.type;
       if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
-        const intl5 = tmp(1113).intl;
+        const intl5 = tmp(1114).intl;
         return intl5.string(intl8.t["7v0T9P"]);
       } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_EFFECT === type) {
-        const intl4 = tmp(1113).intl;
+        const intl4 = tmp(1114).intl;
         return intl4.string(intl8.t.wR5wOo);
       } else if (CollectiblesItemType.CollectiblesItemType.NAMEPLATE === type) {
-        const intl3 = tmp(1113).intl;
+        const intl3 = tmp(1114).intl;
         return intl3.string(intl8.t.x5CoXR);
       } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_FRAME === type) {
-        const intl2 = tmp(1113).intl;
+        const intl2 = tmp(1114).intl;
         return intl2.string(intl8.t.GWrZOd);
       } else if (CollectiblesItemType.CollectiblesItemType.BUNDLE === type) {
-        const intl = tmp(1113).intl;
+        const intl = tmp(1114).intl;
         return intl.string(intl8.t.Zr5tjn);
       } else {
         return null;
@@ -320,8 +320,8 @@ let closure_10 = createStyles.createStyles((arg0) => {
     BORDER_FEEDBACK_CRITICAL = colors.BORDER_FEEDBACK_CRITICAL;
     tmp5 = tmp;
   }
-  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "JSON" } };
-  ({ borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "JSON" });
+  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "IconComponent" } };
+  ({ borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "IconComponent" });
   return obj;
 });
 createStyles = createStyles_mod;
@@ -388,12 +388,12 @@ export default function CollectiblesShopCheckoutDetails(product) {
     if (tmp10) {
       let stringResult;
       if (null == tmp5) {
-        const intl2 = tmp(1113).intl;
-        stringResult = intl2.string(tmp(1113).t.pfChQr);
+        const intl2 = tmp(1114).intl;
+        stringResult = intl2.string(tmp(1114).t.pfChQr);
       } else {
-        const intl = tmp(1113).intl;
+        const intl = tmp(1114).intl;
         const obj3 = { orbAmount: tmp5 };
-        stringResult = intl.formatToPlainString(tmp(1113).t.W4DfeF, obj3);
+        stringResult = intl.formatToPlainString(tmp(1114).t.W4DfeF, obj3);
       }
       str = stringResult;
     } else {

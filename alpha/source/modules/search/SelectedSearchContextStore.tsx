@@ -1,12 +1,12 @@
-// Module ID: 13411
-// Function ID: 13412
+// Module ID: 12039
+// Function ID: 12040
 // Name: SelectedSearchContextStore
-// Dependencies: [1412, 504, 572, 2]
+// Dependencies: [1413, 504, 572, 2]
 
-// Module 13411 (SelectedSearchContextStore)
+// Module 12039 (SelectedSearchContextStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import isEqualDefault from "isEqual" /* 1412 */;
+import isEqualDefault from "isEqual" /* 1413 */;
 import size from "module_2" /* 2 */;
 
 function handleSearchContextUpdate(searchContext) {

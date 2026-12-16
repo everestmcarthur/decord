@@ -1,15 +1,15 @@
-// Module ID: 17476
-// Function ID: 17477
+// Module ID: 17492
+// Function ID: 17493
 // Name: useManageSubscriptionCardData
-// Dependencies: [32, 19, 5167, 5233, 1071, 2175, 6094, 1113, 17468, 504, 17466, 2]
+// Dependencies: [32, 19, 5174, 5236, 1071, 2176, 6099, 1114, 17484, 504, 17482, 2]
 // Exports: default
 
-// Module 17476 (useManageSubscriptionCardData)
+// Module 17492 (useManageSubscriptionCardData)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5233 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GuildRoleSubscriptionsStore from "GuildRoleSubscriptionsStore" /* 5236 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

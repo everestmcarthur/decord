@@ -1,15 +1,15 @@
-// Module ID: 15554
-// Function ID: 15555
+// Module ID: 15567
+// Function ID: 15568
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2185, 1071, 8340, 15555, 5735, 1113, 1258, 6057, 2]
+// Dependencies: [5, 2186, 1071, 8346, 15568, 5740, 1114, 1259, 6062, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15554 (subscriptionSettingsDeepLink)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6057 */;
-import openUserSettings from "openUserSettings" /* 8340 */;
+// Module 15567 (subscriptionSettingsDeepLink)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import SubscriptionStore from "SubscriptionStore" /* 2186 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -80,7 +80,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
           closure_130_11();
           closure_130_8();
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -142,7 +142,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
             showSubscriptionPicker();
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
         const tmp28 = hasGuild;
         if (tmp28) {

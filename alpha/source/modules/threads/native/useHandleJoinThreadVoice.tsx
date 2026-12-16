@@ -1,12 +1,12 @@
-// Module ID: 9199
-// Function ID: 9200
+// Module ID: 9205
+// Function ID: 9206
 // Name: useHandleJoinThreadVoice
-// Dependencies: [5, 5241, 6848, 6749, 2125, 8345, 9200, 2]
+// Dependencies: [5, 5244, 6854, 6755, 2126, 8351, 9206, 2]
 // Exports: default
 
-// Module 9199 (useHandleJoinThreadVoice)
+// Module 9205 (useHandleJoinThreadVoice)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -64,7 +64,7 @@ export default function useHandleJoinThreadVoice(arg0) {
     } else {
       value.openGuildVoiceModal(closure_129_0, "Thread Header");
       c3 = 3;
-      return { value: "JSON", done: "JSON" };
+      return { value: "IconComponent", done: "IconComponent" };
     }
     await guildId(c2[4])(c2[6], c2.paths);
     return value.openMemberVerificationModal(guildId);

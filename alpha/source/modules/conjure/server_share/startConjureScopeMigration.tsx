@@ -1,21 +1,21 @@
-// Module ID: 10929
-// Function ID: 10930
+// Module ID: 10935
+// Function ID: 10936
 // Name: startConjureScopeMigration
-// Dependencies: [5, 7891, 4, 4443, 1113, 10930, 10898, 1492, 10931, 7888, 10923, 10933, 10934, 2]
+// Dependencies: [5, 7897, 4, 4451, 1114, 10936, 10904, 1493, 10937, 7894, 10929, 10939, 10940, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default
 
-// Module 10929 (startConjureScopeMigration)
+// Module 10935 (startConjureScopeMigration)
 import logger_Logger from "logger/Logger" /* 4 */;
-import intl2 from "intl" /* 1113 */;
-import retryAsyncDefault from "retryAsync" /* 1492 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import createNonce from "createNonce" /* 10898 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10923 */;
-import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10930 */;
-import conjureMoveSettling from "conjureMoveSettling" /* 10933 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10934 */;
+import intl2 from "intl" /* 1114 */;
+import retryAsyncDefault from "retryAsync" /* 1493 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import createNonce from "createNonce" /* 10904 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 10936 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 10939 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 10940 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_4, err;
@@ -39,7 +39,7 @@ let obj = function _sendConjureScopeMigrationMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -121,7 +121,7 @@ function sendConjureScopeMigration(id, removed) {
     publishState = publishStatus.publishState;
   }
   const result = conjureProjectHasBuild(id, publishState);
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   const string = intl.string;
   if (result) {
     const stringResult = string(obj[removed]);
@@ -140,8 +140,8 @@ function sendConjureScopeMigration(id, removed) {
   tmpResult.watchConjureMoveTurn(id.id, sendConjureScopeMigrationMessage(id.id, stringResult1));
 }
 const logger = new logger_Logger.Logger("startConjureScopeMigration");
-obj = { added: _modDef4443.YXmrDJ, removed: _modDef4443.OYaecm, moved: _modDef4443.EmQX8f };
-const obj2 = { added: _modDef4443.QxOTur, removed: _modDef4443.vmlwZE, moved: _modDef4443.Ot15Gc };
+obj = { added: _modDef4451.YXmrDJ, removed: _modDef4451.OYaecm, moved: _modDef4451.EmQX8f };
+const obj2 = { added: _modDef4451.QxOTur, removed: _modDef4451.vmlwZE, moved: _modDef4451.Ot15Gc };
 let result = size.fileFinishedImporting("modules/conjure/server_share/startConjureScopeMigration.tsx");
 
 export default function startConjureScopeMigration(id, removed) {

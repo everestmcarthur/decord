@@ -1,26 +1,26 @@
-// Module ID: 15023
-// Function ID: 15024
+// Module ID: 15034
+// Function ID: 15035
 // Name: VoiceChannelLinkEmbed
-// Dependencies: [32, 17, 5173, 5155, 5167, 5239, 5249, 1389, 1071, 5937, 8515, 1416, 1381, 1113, 6819, 5922, 2]
+// Dependencies: [32, 17, 5180, 5162, 5174, 5242, 5252, 1390, 1071, 5942, 8521, 1417, 1382, 1114, 6825, 5927, 2]
 // Exports: createVoiceChannelLinkEmbed
 
-// Module 15023 (VoiceChannelLinkEmbed)
+// Module 15034 (VoiceChannelLinkEmbed)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import Constants2 from "Constants" /* 5937 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6819 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8515 */;
+import intl3 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import Constants2 from "Constants" /* 5942 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8521 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -60,7 +60,7 @@ export function createVoiceChannelLinkEmbed(code, arg1) {
             }
             if (null != icon) {
               let id;
-              const getGuildIconURL = tmp5(1416).getGuildIconURL;
+              const getGuildIconURL = tmp5(1417).getGuildIconURL;
               AvatarUtilsDefault;
               if (guild != null) {
                 id = guild.id;
@@ -82,9 +82,9 @@ export function createVoiceChannelLinkEmbed(code, arg1) {
               str = "";
             }
             const isGuildStageVoiceResult = channel.isGuildStageVoice();
-            const intl = tmp18(1113).intl;
+            const intl = tmp18(1114).intl;
             const string = intl.string;
-            const t = tmp18(1113).t;
+            const t = tmp18(1114).t;
             if (isGuildStageVoiceResult) {
               stringResult = string(t["7vb2cc"]);
             } else {
@@ -102,7 +102,7 @@ export function createVoiceChannelLinkEmbed(code, arg1) {
             if (null != guildIconURL) {
               tmp26 = guildIconURL;
             }
-            intl2 = tmp18(1113).intl;
+            intl2 = tmp18(1114).intl;
             return obj2;
           }
         }

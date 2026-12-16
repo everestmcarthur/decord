@@ -1,15 +1,15 @@
-// Module ID: 6750
-// Function ID: 6751
+// Module ID: 6756
+// Function ID: 6757
 // Name: guild_member_verification/MemberVerificationModalActionCreators
-// Dependencies: [6751, 1071, 1258, 6724, 5873, 6752, 2125, 2]
+// Dependencies: [6757, 1071, 1259, 6730, 5878, 6758, 2126, 2]
 
-// Module 6750 (guild_member_verification/MemberVerificationModalActionCreators)
+// Module 6756 (guild_member_verification/MemberVerificationModalActionCreators)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6724 */;
-import MemberVerificationConstants from "MemberVerificationConstants" /* 6751 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import MemberVerificationActionCreatorsDefault from "MemberVerificationActionCreators" /* 6730 */;
+import MemberVerificationConstants from "MemberVerificationConstants" /* 6757 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -25,7 +25,7 @@ let obj = {
     obj2.track(AnalyticEvents.OPEN_MODAL, obj3);
     const obj4 = ModalActionCreatorsDefault;
     const obj5 = { guildId, onClose: connect };
-    obj4.pushLazy(asyncRequire(6752, dependencyMap.paths), obj5, React3);
+    obj4.pushLazy(asyncRequire(6758, dependencyMap.paths), obj5, React3);
   },
   closeMemberVerificationModal() {
     let flag = arg0;

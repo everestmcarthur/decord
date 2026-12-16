@@ -1,19 +1,19 @@
-// Module ID: 15945
-// Function ID: 15946
+// Module ID: 15959
+// Function ID: 15960
 // Name: UserProfileEditNote
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5307, 1506, 15942, 6949, 14908, 7985, 1113, 5826, 7519, 15946, 6016, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5310, 1507, 15956, 6955, 14918, 7991, 1114, 5831, 7525, 15960, 6021, 2]
 // Exports: default
 
-// Module 15945 (UserProfileEditNote)
+// Module 15959 (UserProfileEditNote)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
-import NoteActionCreatorsDefault from "NoteActionCreators" /* 15946 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import NoteActionCreatorsDefault from "NoteActionCreators" /* 15960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, maxLength, navigation;
@@ -35,7 +35,7 @@ let obj = function _updateNoteOrToast() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -75,7 +75,7 @@ let obj = function _updateNoteOrToast() {
             c4 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp13) {
         if (0 === c4) {

@@ -1,21 +1,21 @@
-// Module ID: 19181
-// Function ID: 19182
+// Module ID: 19197
+// Function ID: 19198
 // Name: ConjureChatHeader
-// Dependencies: [32, 19, 17, 21, 575, 5307, 1634, 9176, 19182, 10724, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5310, 1635, 9182, 19198, 10730, 1114, 2]
 // Exports: default
 
-// Module 19181 (ConjureChatHeader)
+// Module 19197 (ConjureChatHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9176 */;
-import XLargeIcon from "XLargeIcon" /* 10724 */;
-import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19182 */;
+import intl2 from "intl" /* 1114 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
+import XLargeIcon from "XLargeIcon" /* 10730 */;
+import ConjureEditorIconButtonDefault from "ConjureEditorIconButton" /* 19198 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

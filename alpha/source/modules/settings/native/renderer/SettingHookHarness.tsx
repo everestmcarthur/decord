@@ -1,15 +1,15 @@
-// Module ID: 16640
-// Function ID: 16641
+// Module ID: 16653
+// Function ID: 16654
 // Name: SettingHookHarness
-// Dependencies: [32, 19, 2196, 16641, 11955, 504, 16642, 2]
+// Dependencies: [32, 19, 2197, 16654, 11961, 504, 16655, 2]
 // Exports: getCachedSettingSearchTerms, getCachedSettingTitle
 
-// Module 16640 (SettingHookHarness)
-import SettingRendererConstants from "SettingRendererConstants" /* 11955 */;
+// Module 16653 (SettingHookHarness)
+import SettingRendererConstants from "SettingRendererConstants" /* 11961 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import SettingBlocklistStore from "SettingBlocklistStore" /* 16641 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import SettingBlocklistStore from "SettingBlocklistStore" /* 16654 */;
 import size from "module_2" /* 2 */;
 
 let set;

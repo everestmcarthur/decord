@@ -1,15 +1,15 @@
-// Module ID: 19179
-// Function ID: 19180
+// Module ID: 19195
+// Function ID: 19196
 // Name: conjurePreviewTargets
-// Dependencies: [5499, 10939, 1113, 4443, 19180, 2]
+// Dependencies: [5502, 10945, 1114, 4451, 19196, 2]
 // Exports: activePreviewTarget, getPreviewTabLabel, previewTargetKey, previewTargets, selectPreviewTarget
 
-// Module 19179 (conjurePreviewTargets)
-import intl5 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
-import ConjurePreviewMode from "ConjurePreviewMode" /* 10939 */;
-import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19180 */;
+// Module 19195 (conjurePreviewTargets)
+import intl5 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
+import ConjurePreviewMode from "ConjurePreviewMode" /* 10945 */;
+import slugConjureChannelNameDefault from "slugConjureChannelName" /* 19196 */;
 import size from "module_2" /* 2 */;
 
 function getPreviewTargetLabel(mode) {
@@ -26,20 +26,20 @@ function getPreviewTargetLabel(mode) {
       const intl4 = intl5.intl;
       const formatToPlainString = intl4.formatToPlainString;
       const obj = { surface: obj2.getPreviewFrameSurfaceLabel(mode.surface), channel: mode.appChannel };
-      const prop = _modDef4443["6xVl+N"];
+      const prop = _modDef4451["6xVl+N"];
       obj2 = ConjurePreviewMode;
       name = formatToPlainString(prop, obj);
     }
     return name;
   } else if ("widget" === mode) {
     const intl3 = intl5.intl;
-    return intl3.string(_modDef4443.y5GiL1);
+    return intl3.string(_modDef4451.y5GiL1);
   } else if ("overlay" === mode) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4443["2940LX"]);
+    return intl2.string(_modDef4451["2940LX"]);
   } else if ("bot" === mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4443.tjpaGN);
+    return intl.string(_modDef4451.tjpaGN);
   }
 }
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
@@ -135,7 +135,7 @@ export { getPreviewTargetLabel };
 export function getPreviewTabLabel(mode, item) {
   if ("bot" === mode.mode) {
     const intl = intl5.intl;
-    return intl.string(_modDef4443.gThNz6);
+    return intl.string(_modDef4451.gThNz6);
   } else {
     if ("frame" === mode.mode) {
       if (null != mode.view) {

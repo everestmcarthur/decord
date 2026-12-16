@@ -1,13 +1,13 @@
-// Module ID: 17684
-// Function ID: 17685
+// Module ID: 17700
+// Function ID: 17701
 // Name: AutoplayGifSetting
-// Dependencies: [8555, 11954, 1113, 5130, 2]
+// Dependencies: [8561, 11960, 1114, 5138, 2]
 
-// Module 17684 (AutoplayGifSetting)
-import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import SettingsConstants from "SettingsConstants" /* 8555 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+// Module 17700 (AutoplayGifSetting)
+import intl2 from "intl" /* 1114 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

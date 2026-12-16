@@ -1,19 +1,19 @@
-// Module ID: 18954
-// Function ID: 18955
+// Module ID: 18970
+// Function ID: 18971
 // Name: useSoundboardSoundLock
-// Dependencies: [19, 1389, 6809, 504, 14557, 2180, 10102, 10105, 6017, 1113, 10215, 2]
+// Dependencies: [19, 1390, 6815, 504, 14567, 2181, 10108, 10111, 6022, 1114, 10221, 2]
 // Exports: useSoundboardSoundLock
 
-// Module 18954 (useSoundboardSoundLock)
-import intl3 from "intl" /* 1113 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import SoundboardConstants from "SoundboardConstants" /* 6809 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10102 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10105 */;
-import BoostGemIcon from "BoostGemIcon" /* 10215 */;
+// Module 18970 (useSoundboardSoundLock)
+import intl3 from "intl" /* 1114 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2181 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import SoundboardConstants from "SoundboardConstants" /* 6815 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10108 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10111 */;
+import BoostGemIcon from "BoostGemIcon" /* 10221 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -59,11 +59,11 @@ export function useSoundboardSoundLock(sound, channel) {
   if (!result) {
     let stringResult;
     if (tmp7) {
-      const intl2 = tmp(1113).intl;
-      stringResult = intl2.string(tmp(1113).t.BARTXV);
+      const intl2 = tmp(1114).intl;
+      stringResult = intl2.string(tmp(1114).t.BARTXV);
     } else if (!sound.available) {
-      let intl = tmp(1113).intl;
-      stringResult = intl.string(tmp(1113).t.MDOXJR);
+      let intl = tmp(1114).intl;
+      stringResult = intl.string(tmp(1114).t.MDOXJR);
     }
     lockedAccessibilityHint = stringResult;
   }

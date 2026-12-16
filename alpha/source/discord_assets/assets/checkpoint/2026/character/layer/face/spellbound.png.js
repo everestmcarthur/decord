@@ -1,8 +1,8 @@
-// Module ID: 6507
-// Function ID: 6508
+// Module ID: 6513
+// Function ID: 6514
 // Dependencies: [2]
 
-// Module 6507
+// Module 6513
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/face/spellbound.png.js");

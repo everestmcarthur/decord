@@ -1,9 +1,9 @@
-// Module ID: 8099
-// Function ID: 8100
+// Module ID: 8105
+// Function ID: 8106
 // Name: SurveyActionTypes
 // Dependencies: [2]
 
-// Module 8099 (SurveyActionTypes)
+// Module 8105 (SurveyActionTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/SurveyActionTypes.tsx");

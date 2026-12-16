@@ -1,12 +1,12 @@
-// Module ID: 20339
-// Function ID: 20340
+// Module ID: 20359
+// Function ID: 20360
 // Name: getConsoleConnectingText
-// Dependencies: [1071, 1113, 2]
+// Dependencies: [1071, 1114, 2]
 // Exports: getConsoleConnectingText
 
-// Module 20339 (getConsoleConnectingText)
+// Module 20359 (getConsoleConnectingText)
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1113 */;
+import intl5 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

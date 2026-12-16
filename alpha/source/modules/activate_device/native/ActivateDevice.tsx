@@ -1,20 +1,20 @@
-// Module ID: 15425
-// Function ID: 15426
+// Module ID: 15438
+// Function ID: 15439
 // Name: ActivateDevice
-// Dependencies: [32, 19, 17, 21, 5307, 575, 15426, 15428, 12485, 8004, 15429, 5941, 15430, 2029, 15431, 15435, 15436, 6022, 1416, 15437, 7689, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 15439, 15441, 12544, 8010, 15442, 5946, 15443, 2030, 15444, 15448, 15449, 6027, 1417, 15450, 7695, 2]
 // Exports: ActivateDevice
 
-// Module 15425 (ActivateDevice)
+// Module 15438 (ActivateDevice)
 import nativeDefault from "native" /* 575 */;
-import react_nativeDefault from "react-native" /* 2029 */;
-import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8004 */;
-import _modDef15429 from "module_15429" /* 15429 */;
-import _modDef15430 from "module_15430" /* 15430 */;
+import react_nativeDefault from "react-native" /* 2030 */;
+import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8010 */;
+import _modDef15442 from "module_15442" /* 15442 */;
+import _modDef15443 from "module_15443" /* 15443 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -104,14 +104,14 @@ export const ActivateDevice = (onClose) => {
       const userCodeData = first.userCodeData;
       const items = [ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_APPLICATION_ID, ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_STAGING_APPLICATION_ID];
       if (items.includes(userCodeData.clientId)) {
-        closure_3(_modDef15429);
+        closure_3(_modDef15442);
       } else {
         const scopes = userCodeData.scopes;
         if (scopes.some((item) => {
           const obj = first(first1[11]);
           return obj.isSocialLayerUmbrellaScope(item);
         })) {
-          closure_3(_modDef15430);
+          closure_3(_modDef15443);
         }
       }
     }
@@ -147,7 +147,7 @@ export const ActivateDevice = (onClose) => {
     }
   }
   const obj6 = { style: tmp.background, children: items6 };
-  const obj7 = { source: tmp7Result.makeSource(require("module_15437")), style: tmp.imageStyle };
+  const obj7 = { source: tmp7Result.makeSource(require("module_15450")), style: tmp.imageStyle };
   const tmp23 = require("FastImage");
   tmp7Result = first(first1[18]);
   items6 = [closure_8(tmp23, obj7), ];

@@ -1,11 +1,11 @@
-// Module ID: 11234
-// Function ID: 11235
+// Module ID: 11240
+// Function ID: 11241
 // Name: useSharedMessageEmojiStyles
-// Dependencies: [5307, 575, 2]
+// Dependencies: [5310, 575, 2]
 
-// Module 11234 (useSharedMessageEmojiStyles)
+// Module 11240 (useSharedMessageEmojiStyles)
 import nativeDefault from "native" /* 575 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

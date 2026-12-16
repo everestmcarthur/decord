@@ -1,16 +1,16 @@
-// Module ID: 8027
-// Function ID: 8028
+// Module ID: 8033
+// Function ID: 8034
 // Name: PlayStationLinkError
-// Dependencies: [19, 8019, 1071, 21, 1506, 8013, 1113, 8014, 2]
+// Dependencies: [19, 8025, 1071, 21, 1507, 8019, 1114, 8020, 2]
 // Exports: PlayStationLinkError
 
-// Module 8027 (PlayStationLinkError)
+// Module 8033 (PlayStationLinkError)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import react2 from "react" /* 8013 */;
-import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8019 */;
+import intl4 from "intl" /* 1114 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import react2 from "react" /* 8019 */;
+import PlayStationLinkConstants from "PlayStationLinkConstants" /* 8025 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -31,13 +31,13 @@ export function PlayStationLinkError(arg0) {
   const obj2 = react2;
   const connectRetry = obj2.useConnectRetry(navigation, constants.PRE_CONNECT);
   if (errorCode === AbortCodes.UNDER_MINIMUM_AGE) {
-    const intl2 = tmp(1113).intl;
-    stringResult = intl2.string(tmp(1113).t["3dIn2A"]);
+    const intl2 = tmp(1114).intl;
+    stringResult = intl2.string(tmp(1114).t["3dIn2A"]);
   } else {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.qE9nqE);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.qE9nqE);
   }
-  const TwoWayLinkError = tmp(8014).TwoWayLinkError;
-  const intl3 = tmp(1113).intl;
+  const TwoWayLinkError = tmp(8020).TwoWayLinkError;
+  const intl3 = tmp(1114).intl;
   return <TwoWayLinkError title={intl3.string(intl4.t.eY3qHd)} body={stringResult} onClose={onClose} onRetry={connectRetry} />;
 }

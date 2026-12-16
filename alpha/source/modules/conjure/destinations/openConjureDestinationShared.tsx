@@ -1,18 +1,18 @@
-// Module ID: 10903
-// Function ID: 10904
+// Module ID: 10909
+// Function ID: 10910
 // Name: openConjureDestinationShared
-// Dependencies: [1071, 10904, 5426, 7910, 1099, 9082, 8083, 10906, 9322, 2]
+// Dependencies: [1071, 10910, 5429, 7916, 1100, 9088, 8089, 10912, 9328, 2]
 // Exports: openSharedConjureDestination, prepareConjureProfileWidgetOffer
 
-// Module 10903 (openConjureDestinationShared)
-import router_utils from "router_utils" /* 1099 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5426 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7910 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8083 */;
-import transitionToGuild from "transitionToGuild" /* 9082 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
-import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10904 */;
-import openFrameDefault from "openFrame" /* 10906 */;
+// Module 10909 (openConjureDestinationShared)
+import router_utils from "router_utils" /* 1100 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5429 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7916 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8089 */;
+import transitionToGuild from "transitionToGuild" /* 9088 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import ConjureServerWidgetActionCreators from "ConjureServerWidgetActionCreators" /* 10910 */;
+import openFrameDefault from "openFrame" /* 10912 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

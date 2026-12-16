@@ -1,22 +1,22 @@
-// Module ID: 14861
-// Function ID: 14862
+// Module ID: 14871
+// Function ID: 14872
 // Name: MediaViewerThumbnails
-// Dependencies: [32, 19, 17, 9016, 21, 14862, 5817, 575, 1659, 5812, 1381, 5307, 1113, 6022, 8990, 7507, 2]
+// Dependencies: [32, 19, 17, 9022, 21, 14872, 5822, 575, 1660, 5817, 1382, 5310, 1114, 6027, 8996, 7513, 2]
 // Exports: default
 
-// Module 14861 (MediaViewerThumbnails)
-import intl3 from "intl" /* 1113 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5812 */;
-import useToken from "useToken" /* 5817 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14862 */;
+// Module 14871 (MediaViewerThumbnails)
+import intl3 from "intl" /* 1114 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5817 */;
+import useToken from "useToken" /* 5822 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14872 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 9016 */;
+import Constants from "Constants" /* 9022 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let THUMBNAIL_HEIGHT;
@@ -27,7 +27,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const PlatformUtils = tmp(1381);
+const PlatformUtils = tmp(1382);
 function ObscuredView(source) {
   let items;
   let obj3;
@@ -45,7 +45,7 @@ function ObscuredView(source) {
     if (source.spoiler) {
       const obj2 = { style: items, children: metroImportAll(tmp7Result, obj3) };
       items = [metroRequire.absoluteFill, tmp5];
-      const View = tmp7(1659).View;
+      const View = tmp7(1660).View;
       let str = "light";
       tmp7Result = VisualEffectViewDefault;
       const tmp11 = metroRequire;
@@ -100,7 +100,7 @@ let closure_12 = react.memo(function MediaThumbnail(source) {
   const obj = { style: items2, children: React4(hasOwnProperty, obj2) };
   items2 = [tmp.thumbnailButtonPortrait, thumbnailStyle];
   obj2 = { needsOffscreenAlphaCompositing: true, renderToHardwareTextureAndroid: true, accessibilityRole: "imagebutton", accessibilityLabel: intl.string(intl3.t.lS0xTe), accessibilityHint: intl2.formatToPlainString(intl3.t["9FoDB/"], obj3), accessibilityState: { selected: selectedIndex === index }, onPress: callback, children: items3 };
-  const View = _modDef1659.View;
+  const View = _modDef1660.View;
   intl = intl3.intl;
   intl2 = intl3.intl;
   items3 = [, ];
@@ -185,7 +185,7 @@ export default function MediaViewerThumbnails(syncer) {
     const obj2 = { width: headerBufferSize };
     items[0] = obj2;
     items[1] = bufferStyle;
-    return metroImportAll(_modDef1659.View, obj);
+    return metroImportAll(_modDef1660.View, obj);
   }, items6);
   const callback2 = obj2.useCallback(() => {
     let items;
@@ -194,7 +194,7 @@ export default function MediaViewerThumbnails(syncer) {
     const obj2 = { width: footerBufferSize };
     items[0] = obj2;
     items[1] = bufferStyle;
-    return metroImportAll(_modDef1659.View, obj);
+    return metroImportAll(_modDef1660.View, obj);
   }, items7);
   const obj4 = { ref, style: tmp.containerPortrait, sections: memo2, stickyHeaderFooter: true, disableContentWrappers: true, automaticallyAdjustContentInsets: false, showsVerticalScrollIndicator: false, showsHorizontalScrollIndicator: false, initialScrollStart: memo1[selectedIndex - start], itemSize: footerBufferSize, renderItem: callback, onScroll, horizontal: true, headerSize: headerBufferSize, footerSize: footerBufferSize, renderHeader: callback1, renderFooter: callback2, onEndReached, endReachedThreshold: onEndReachedThreshold, chunkBase: screenWidth, snapToOffsets: memo1, animatedProps };
   return onSelect(tmp2(tmp3[15]).AnimatedFastList, obj4, start);

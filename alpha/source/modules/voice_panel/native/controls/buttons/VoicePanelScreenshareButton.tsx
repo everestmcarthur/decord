@@ -1,22 +1,22 @@
-// Module ID: 20363
-// Function ID: 20364
+// Module ID: 20383
+// Function ID: 20384
 // Name: VoicePanelScreenshareButton
-// Dependencies: [19, 5155, 21, 1631, 13634, 18895, 5307, 20348, 18889, 20364, 20349, 1113, 6775, 11760, 504, 2]
+// Dependencies: [19, 5162, 21, 1632, 13641, 18911, 5310, 20368, 18905, 20384, 20369, 1114, 6781, 11766, 504, 2]
 // Exports: default
 
-// Module 20363 (VoicePanelScreenshareButton)
+// Module 20383 (VoicePanelScreenshareButton)
 import Fragment from "Fragment" /* 21 */;
-import NativeViewDefault from "NativeView" /* 6775 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13634 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18889 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18895 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20348 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20349 */;
+import NativeViewDefault from "NativeView" /* 6781 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13641 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 18905 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 18911 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20368 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20369 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import createStyles from "createStyles" /* 5307 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1632 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 function ScreenshareButtonInner(arg0) {
@@ -46,14 +46,14 @@ function ScreenshareButtonInner(arg0) {
     color = voicePanelButtonStyles.iconFillSelected.color;
   }
   if (videoBlocked) {
-    let MobilePhoneDenyIcon = tmp2(20364).MobilePhoneDenyIcon;
+    let MobilePhoneDenyIcon = tmp2(20384).MobilePhoneDenyIcon;
   } else {
     MobilePhoneDenyIcon = MobilePhoneShareIcon;
   }
   VoicePanelAnimatedButtonWrapperDefault;
-  const intl = tmp2(1113).intl;
+  const intl = tmp2(1114).intl;
   const string = intl.string;
-  const t = tmp2(1113).t;
+  const t = tmp2(1114).t;
   if (isActive) {
     stringResult = string(t.CpkXwZ);
   } else {

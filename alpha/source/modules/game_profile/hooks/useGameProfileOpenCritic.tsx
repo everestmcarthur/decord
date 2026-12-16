@@ -1,44 +1,44 @@
-// Module ID: 9538
-// Function ID: 9539
+// Module ID: 9544
+// Function ID: 9545
 // Name: useGameProfileOpenCritic
-// Dependencies: [9539, 1113, 9540, 9541, 9542, 9543, 2]
+// Dependencies: [9545, 1114, 9546, 9547, 9548, 9549, 2]
 // Exports: getOpenCriticCircleRatingColor, getOpenCriticTierImage, getOpenCriticTierText
 
-// Module 9538 (useGameProfileOpenCritic)
-import intl5 from "intl" /* 1113 */;
-import OpenCriticTier from "OpenCriticTier" /* 9539 */;
-import _modDef9540 from "module_9540" /* 9540 */;
-import _modDef9541 from "module_9541" /* 9541 */;
-import _modDef9542 from "module_9542" /* 9542 */;
-import _modDef9543 from "module_9543" /* 9543 */;
+// Module 9544 (useGameProfileOpenCritic)
+import intl5 from "intl" /* 1114 */;
+import OpenCriticTier from "OpenCriticTier" /* 9545 */;
+import _modDef9546 from "module_9546" /* 9546 */;
+import _modDef9547 from "module_9547" /* 9547 */;
+import _modDef9548 from "module_9548" /* 9548 */;
+import _modDef9549 from "module_9549" /* 9549 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_profile/hooks/useGameProfileOpenCritic.tsx");
 
 export function getOpenCriticTierText(tier) {
   if (OpenCriticTier.OpenCriticTier.MIGHTY === tier) {
-    const intl4 = tmp(1113).intl;
+    const intl4 = tmp(1114).intl;
     return intl4.string(intl5.t.aZej2g);
   } else if (OpenCriticTier.OpenCriticTier.STRONG === tier) {
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     return intl3.string(intl5.t.MLxnSg);
   } else if (OpenCriticTier.OpenCriticTier.FAIR === tier) {
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     return intl2.string(intl5.t["3f19KA"]);
   } else if (OpenCriticTier.OpenCriticTier.WEAK === tier) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     return intl.string(intl5.t.jtVgSh);
   }
 }
 export function getOpenCriticTierImage(tier) {
   if (OpenCriticTier.OpenCriticTier.MIGHTY === tier) {
-    return _modDef9540;
+    return _modDef9546;
   } else if (OpenCriticTier.OpenCriticTier.STRONG === tier) {
-    return _modDef9541;
+    return _modDef9547;
   } else if (OpenCriticTier.OpenCriticTier.FAIR === tier) {
-    return _modDef9542;
+    return _modDef9548;
   } else if (OpenCriticTier.OpenCriticTier.WEAK === tier) {
-    return _modDef9543;
+    return _modDef9549;
   }
 }
 export function getOpenCriticCircleRatingColor(tier) {

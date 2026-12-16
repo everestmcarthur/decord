@@ -1,12 +1,12 @@
-// Module ID: 8438
-// Function ID: 8439
+// Module ID: 8444
+// Function ID: 8445
 // Name: CollectiblesStoreListingStylesRecord
-// Dependencies: [1409, 8429, 1089, 2]
+// Dependencies: [1410, 8435, 1089, 2]
 
-// Module 8438 (CollectiblesStoreListingStylesRecord)
+// Module 8444 (CollectiblesStoreListingStylesRecord)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import _modDef8429 from "module_8429" /* 8429 */;
-import Record from "Record" /* 1409 */;
+import _modDef8435 from "module_8435" /* 8435 */;
+import Record from "Record" /* 1410 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesStoreListingStylesRecord extends Record {
@@ -22,12 +22,12 @@ class CollectiblesStoreListingStylesRecord extends Record {
     let tmp;
     ({ background_colors, button_colors, confetti_colors } = arg0);
     const mapped = background_colors.map((item) => {
-      const tmp = _modDef8429;
+      const tmp = _modDef8435;
       const obj = utils_ColorUtils;
       return tmp(obj.int2hex(item));
     });
     const mapped1 = button_colors.map((item) => {
-      const tmp = _modDef8429;
+      const tmp = _modDef8435;
       const obj = utils_ColorUtils;
       return tmp(obj.int2hex(item));
     });

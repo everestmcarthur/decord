@@ -1,14 +1,14 @@
-// Module ID: 20685
-// Function ID: 20686
+// Module ID: 20705
+// Function ID: 20706
 // Name: VerifyPhone
-// Dependencies: [19, 21, 9315, 20686, 20687, 20688, 5314, 6022, 2]
+// Dependencies: [19, 21, 9321, 20706, 20707, 20708, 5317, 6027, 2]
 // Exports: VerifyPhone, getVerifyPhoneSource, useVerifyPhoneSource
 
-// Module 20685 (VerifyPhone)
+// Module 20705 (VerifyPhone)
 import Fragment from "Fragment" /* 21 */;
-import shared from "shared" /* 5314 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import _mod9315 from "module_9315" /* 9315 */;
+import shared from "shared" /* 5317 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import _mod9321 from "module_9321" /* 9321 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/VerifyPhone.tsx");
 
 export function getVerifyPhoneSource(theme) {
-  const obj = _mod9315;
+  const obj = _mod9321;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useVerifyPhoneSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9315;
+  const obj2 = _mod9321;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function VerifyPhone(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9315;
+  const obj2 = _mod9321;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

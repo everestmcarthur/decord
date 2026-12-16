@@ -1,15 +1,15 @@
-// Module ID: 12510
-// Function ID: 12511
+// Module ID: 12569
+// Function ID: 12570
 // Name: OverflowMenuComponentActionSheet
-// Dependencies: [19, 21, 6236, 8753, 5735, 12511, 7773, 7012, 12512, 2123, 2]
+// Dependencies: [19, 21, 6242, 8759, 5740, 12570, 7779, 7018, 12571, 2124, 2]
 // Exports: default
 
-// Module 12510 (OverflowMenuComponentActionSheet)
+// Module 12569 (OverflowMenuComponentActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import TableRowGroup2 from "TableRowGroup" /* 7012 */;
-import ComponentStateContext from "ComponentStateContext" /* 8753 */;
-import renderComponents from "renderComponents" /* 12512 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import TableRowGroup2 from "TableRowGroup" /* 7018 */;
+import ComponentStateContext from "ComponentStateContext" /* 8759 */;
+import renderComponents from "renderComponents" /* 12571 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -18,9 +18,9 @@ let dependencyMap;
 function OverflowMenuSheetContent(component) {
   let hasIcons;
   component = component.component;
-  const getOverflowMenuComponentActionSheetKey = component(6236).getOverflowMenuComponentActionSheetKey;
-  const tmp = component(6236);
-  let obj = component(8753);
+  const getOverflowMenuComponentActionSheetKey = component(6242).getOverflowMenuComponentActionSheetKey;
+  const tmp = component(6242);
+  let obj = component(8759);
   const overflowMenuComponentActionSheetKey = getOverflowMenuComponentActionSheetKey(obj.useComponentContainerId(), component.id);
   const groups = component.groups;
   dependencyMap = groups.some((components) => {
@@ -39,10 +39,10 @@ function OverflowMenuSheetContent(component) {
     const items = [component];
     return items;
   }, items1);
-  let obj2 = component(12511);
+  let obj2 = component(12570);
   const isComponentTreeLoading = obj2.useIsComponentTreeLoading(memo, callback);
   const groups1 = component.groups;
-  const ActionSheet = component(7773).ActionSheet;
+  const ActionSheet = component(7779).ActionSheet;
   return <ActionSheet>{groups1.map((label, index) => {
     const TableRowGroup = TableRowGroup2.TableRowGroup;
     const components = label.components;

@@ -1,24 +1,24 @@
-// Module ID: 13499
-// Function ID: 13500
+// Module ID: 13508
+// Function ID: 13509
 // Name: PushNotificationActionCreators
-// Dependencies: [5, 13500, 502, 1071, 13501, 5977, 3, 1098, 1287, 1244, 13504, 510, 5978, 1381, 1266, 1257, 572, 2]
+// Dependencies: [5, 13509, 502, 1071, 13510, 5982, 3, 1098, 1288, 1245, 13513, 510, 5983, 1382, 1267, 1258, 572, 2]
 // Exports: setPushNotificationPermissionEligibleForPrompt, setPushPermissionReactivationSeen, setPushPermissionState, updateNotificationAuthorizationStatus
 
-// Module 13499 (PushNotificationActionCreators)
+// Module 13508 (PushNotificationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5978 */;
-import Constants2 from "Constants" /* 13501 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5983 */;
+import Constants2 from "Constants" /* 13510 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 13500 */;
+import MultiAccountStore from "MultiAccountStore" /* 13509 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
-import PushNotificationConstants from "PushNotificationConstants" /* 5977 */;
+import PushNotificationConstants from "PushNotificationConstants" /* 5982 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c5, c6, closure_3;
@@ -47,7 +47,7 @@ let body = function _getOrRefreshPushSyncToken() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -188,7 +188,7 @@ body = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -273,7 +273,7 @@ body = {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp22) {
           c3 = 3;

@@ -1,8 +1,8 @@
-// Module ID: 21017
-// Function ID: 21018
+// Module ID: 21045
+// Function ID: 21046
 // Dependencies: [2]
 
-// Module 21017
+// Module 21045
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PerksTicketSpotIllustration-1x.png.js");

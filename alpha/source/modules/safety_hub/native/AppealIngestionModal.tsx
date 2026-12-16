@@ -1,23 +1,23 @@
-// Module ID: 12653
-// Function ID: 12654
+// Module ID: 12712
+// Function ID: 12713
 // Name: AppealIngestionModal
-// Dependencies: [5, 32, 19, 17, 8138, 8112, 21, 5307, 575, 5826, 504, 12648, 1506, 8113, 12652, 12649, 8111, 7689, 1113, 5840, 6949, 12654, 1266, 12663, 12665, 12667, 12669, 6783, 7433, 2]
+// Dependencies: [5, 32, 19, 17, 8144, 8118, 21, 5310, 575, 5831, 504, 12707, 1507, 8119, 12711, 12708, 8117, 7695, 1114, 5845, 6955, 12713, 1267, 12722, 12724, 12726, 12728, 6789, 7439, 2]
 // Exports: AppealIngestionModalHeader, AppealIngestionModalScreen, default
 
-// Module 12653 (AppealIngestionModal)
+// Module 12712 (AppealIngestionModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12652 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12711 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import SafetyHubStore from "SafetyHubStore" /* 8138 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8112 */;
+import SafetyHubStore from "SafetyHubStore" /* 8144 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8118 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f104959 = () => {
+  const f105199 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -60,7 +60,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj2 = {
       headerLeft: obj3.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         const obj = { isDsaEligible, isCoppa, isDeveloperClassification };
@@ -75,7 +75,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj4 = {
       headerLeft: obj5.getHeaderBackButton(),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         const obj = { isDsaEligible };
@@ -90,7 +90,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj6 = {
       headerLeft: obj7.getHeaderBackButton(),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         const obj = { isDsaEligible };
@@ -105,7 +105,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj8 = {
       headerLeft: obj9.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         return closure_1_11(flag(closure_1_3[25]), {});
@@ -119,7 +119,7 @@ export default function AppealIngestionModal(classificationId) {
     const obj10 = {
       headerLeft: obj11.getHeaderCloseButton(AppealIngestionModalActionCreatorsDefault.close),
       headerTitle() {
-        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "backgroundColor" });
+        return closure_1_11(c0(closure_1_3[9]).Text, { variant: "body-md/normal", children: "assign" });
       },
       render() {
         return closure_1_11(flag(closure_1_3[26]), {});
@@ -152,10 +152,10 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6783)(f104959), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6783)(f104959);
-  const Navigator = tmp(7433).Navigator;
-  intl = tmp(1113).intl;
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6789)(f105199), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6789)(f105199);
+  const Navigator = tmp(7439).Navigator;
+  intl = tmp(1114).intl;
   return closure_11(Navigator, obj2);
 };
 export function AppealIngestionModalHeader(arg0) {
@@ -282,7 +282,7 @@ export function AppealIngestionModalScreen(children) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -333,7 +333,7 @@ export function AppealIngestionModalScreen(children) {
           navigation = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp25) {
         if (0 === navigation) {
           c5 = 3;

@@ -1,22 +1,22 @@
-// Module ID: 19372
-// Function ID: 19373
+// Module ID: 19389
+// Function ID: 19390
 // Name: useConjureCollaboratorSettings
-// Dependencies: [32, 5, 19, 5214, 5486, 5487, 19197, 7878, 19192, 19202, 10921, 1113, 4443, 2]
+// Dependencies: [32, 5, 19, 5217, 5489, 5490, 19213, 7884, 19208, 19218, 10927, 1114, 4451, 2]
 // Exports: default
 
-// Module 19372 (useConjureCollaboratorSettings)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
+// Module 19389 (useConjureCollaboratorSettings)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, c5, closure_3, closure_5, closure_6, closure_7, importDefault, map;
 
-const f119671 = (id) => id.id;
+const f119756 = (id) => id.id;
 function existingRoleIds(arr, arr2) {
   if (0 === arr2.length) {
     return arr;
@@ -24,7 +24,7 @@ function existingRoleIds(arr, arr2) {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(arr2.map(f119671));
+    new Set(arr2.map(f119756));
     let found = arr.filter((item) => set.has(item));
     if (found.length === arr.length) {
       found = arr;
@@ -51,7 +51,7 @@ let obj = function _saveRoleChange() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -76,7 +76,7 @@ let obj = function _saveRoleChange() {
               items = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else {
             let flag;
@@ -197,7 +197,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      set = new Set(arr2.map(f119671));
+      set = new Set(arr2.map(f119756));
       let found = arr.filter((item) => set.has(item));
       if (found.length === selectedRoleIds.length) {
         found = arr;
@@ -272,7 +272,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c3;
@@ -318,7 +318,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
               set.delete(closure_0);
               closure_1_18(false);
               c4 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp32) {
             closure_2 = tmp32;
@@ -380,7 +380,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c4;
@@ -450,7 +450,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
             set.delete(closure_0);
             closure_1_18(false);
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp46) {
             closure_3 = tmp46;
             if (0 === c4) {

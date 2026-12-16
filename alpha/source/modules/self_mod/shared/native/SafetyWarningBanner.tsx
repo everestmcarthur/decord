@@ -1,15 +1,15 @@
-// Module ID: 11819
-// Function ID: 11820
+// Module ID: 11825
+// Function ID: 11826
 // Name: SafetyWarningBanner
-// Dependencies: [19, 17, 21, 5307, 575, 6062, 6067, 11817, 1113, 1188, 11820, 6022, 11821, 5826, 5840, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6067, 6072, 11823, 1114, 1189, 11826, 6027, 11827, 5831, 5845, 2]
 
-// Module 11819 (SafetyWarningBanner)
+// Module 11825 (SafetyWarningBanner)
 import nativeDefault from "native" /* 575 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11817 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

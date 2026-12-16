@@ -1,13 +1,13 @@
-// Module ID: 12374
-// Function ID: 12375
+// Module ID: 12433
+// Function ID: 12434
 // Name: openChannelCallModalForChannelId
-// Dependencies: [5155, 8069, 9200, 2]
+// Dependencies: [5162, 8075, 9206, 2]
 // Exports: default
 
-// Module 12374 (openChannelCallModalForChannelId)
-import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8069 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9200 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+// Module 12433 (openChannelCallModalForChannelId)
+import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8075 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9206 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/native/openChannelCallModalForChannelId.tsx");

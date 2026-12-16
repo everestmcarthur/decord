@@ -1,18 +1,18 @@
-// Module ID: 17774
-// Function ID: 17775
+// Module ID: 17790
+// Function ID: 17791
 // Name: HighlightNotificationsSetting
-// Dependencies: [5167, 8555, 1071, 504, 11954, 1113, 17775, 3341, 17754, 2]
+// Dependencies: [5174, 8561, 1071, 504, 11960, 1114, 17791, 3349, 17770, 2]
 // Exports: useHighlightNotifications
 
-// Module 17774 (HighlightNotificationsSetting)
+// Module 17790 (HighlightNotificationsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef3341 from "module_3341" /* 3341 */;
-import SettingsConstants from "SettingsConstants" /* 8555 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17754 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11954 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef3349 from "module_3349" /* 3349 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 17770 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SettingBuilders_mod from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,11 +50,11 @@ const createRoute = SettingBuilders.createRoute;
 const obj2 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3341["Sq+zmG"]);
+    return intl.string(_modDef3349["Sq+zmG"]);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3341.yHrluZ);
+    return intl.string(_modDef3349.yHrluZ);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIF_CATEGORY_DISCOVERY_HIGHLIGHTS
 };

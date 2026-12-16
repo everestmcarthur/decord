@@ -1,18 +1,18 @@
-// Module ID: 8413
-// Function ID: 8414
+// Module ID: 8419
+// Function ID: 8420
 // Name: FamilyCenterStore
-// Dependencies: [32, 5954, 1070, 1389, 8414, 5179, 8415, 11, 8416, 2]
+// Dependencies: [32, 5959, 1070, 1390, 8420, 5183, 8421, 11, 8422, 2]
 
-// Module 8413 (FamilyCenterStore)
+// Module 8419 (FamilyCenterStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5179 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 5954 */;
-import FamilyCenterInvoiceUtils from "FamilyCenterInvoiceUtils" /* 8415 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8416 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5183 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 5959 */;
+import FamilyCenterInvoiceUtils from "FamilyCenterInvoiceUtils" /* 8421 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8422 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8414 */;
+import UserStore from "UserStore" /* 1390 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8420 */;
 import size from "module_2" /* 2 */;
 
 let closure_16, closure_32, closure_35, map, map1, set, set2, set3;
@@ -22,7 +22,7 @@ let REQUESTS;
 let metroRequire;
 let tmp;
 let tmp2;
-const f95900 = (acc, id) => {
+const f95973 = (acc, id) => {
   let num;
   const obj = {};
   const merged = Object.assign(acc);
@@ -37,7 +37,7 @@ const f95900 = (acc, id) => {
   obj[id] = obj2;
   return obj;
 };
-const f95901 = (acc, invoice_items) => {
+const f95974 = (acc, invoice_items) => {
   let sku_id;
   let subscription_plan_id;
   const obj = FamilyCenterInvoiceUtils;
@@ -53,7 +53,7 @@ const f95901 = (acc, invoice_items) => {
   }
   return acc;
 };
-const f95902 = (acc, entitlement_id) => {
+const f95975 = (acc, entitlement_id) => {
   acc[entitlement_id.entitlement_id] = entitlement_id;
   return acc;
 };
@@ -186,13 +186,13 @@ function handleInitialLoad(linkedUsers) {
   if (undefined !== totals) {
     closure_16 = totals;
   }
-  closure_35 = guilds.reduce(f95900, closure_35);
+  closure_35 = guilds.reduce(f95973, closure_35);
   processLinkedUsers(linkedUsers);
   if (null != invoices) {
-    closure_32 = invoices.reduce(f95901, {});
+    closure_32 = invoices.reduce(f95974, {});
   }
   if (null != gifts) {
-    closure_33 = gifts.reduce(f95902, {});
+    closure_33 = gifts.reduce(f95975, {});
   }
   if (spendingLimit == null) {
     spendingLimit = null;
@@ -243,13 +243,13 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
     if (undefined !== totals) {
       closure_16 = totals;
     }
-    closure_35 = guilds.reduce(f95900, closure_35);
+    closure_35 = guilds.reduce(f95973, closure_35);
     let tmp2 = null;
     if (null != invoices) {
-      closure_32 = invoices.reduce(f95901, {});
+      closure_32 = invoices.reduce(f95974, {});
     }
     if (null != gifts) {
-      closure_33 = gifts.reduce(f95902, {});
+      closure_33 = gifts.reduce(f95975, {});
     }
     c21 = false;
     let obj = SnowflakeUtilsDefault;
@@ -278,7 +278,7 @@ function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
       const result = value.set(display_type.event_id, display_type);
     }
   });
-  closure_35 = guilds.reduce(f95900, closure_35);
+  closure_35 = guilds.reduce(f95973, closure_35);
 }
 function handleUserLinkStatusUpdate(linkedUsers) {
   processLinkedUsers(linkedUsers.linkedUsers);
@@ -479,7 +479,7 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
       let tmp3 = processLinkedUsers(snapshot.linkedUsers);
       const guilds = snapshot.guilds;
       let tmp4 = closure_35;
-      closure_35 = guilds.reduce(f95900, closure_35);
+      closure_35 = guilds.reduce(f95973, closure_35);
       const teenActivity = snapshot.teenActivity;
       const tmp6 = freshTeenActivityWithMap();
       let closure_0 = tmp6;

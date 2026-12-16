@@ -1,25 +1,25 @@
-// Module ID: 8881
-// Function ID: 8882
+// Module ID: 8887
+// Function ID: 8888
 // Name: SocialLayerStorefrontEligibilityHooks
-// Dependencies: [19, 8882, 2145, 7917, 5167, 5687, 7817, 504, 8884, 8888, 2]
+// Dependencies: [19, 8888, 2146, 7923, 5174, 5692, 7823, 504, 8890, 8894, 2]
 // Exports: useAreUsersInSocialLayerStorefrontMutualGuildsApplicationIds, useAreUsersPlayingStorefrontEnabledGames, useCurrentUserPlayedSocialLayerStorefrontGamesApplicationIds, useCurrentUserPlayingSocialLayerStorefrontGamesApplicationIds, useIsCurrentUserInSocialLayerStorefrontGuildsApplicationIds, useIsCurrentUserPlayingSocialLayerStorefrontGames, useUsersPlayedSocialLayerStorefrontGamesInOutboxApplicationIds, useUsersPlayingStorefrontEnabledGamesApplicationIds
 
-// Module 8881 (SocialLayerStorefrontEligibilityHooks)
+// Module 8887 (SocialLayerStorefrontEligibilityHooks)
 import get_initialized from "get initialized" /* 504 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 8884 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 8890 */;
 import react from "react" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8882 */;
-import RunningGameStore from "RunningGameStore" /* 2145 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7817 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 8888 */;
+import RunningGameStore from "RunningGameStore" /* 2146 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7823 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, gamesSeen;
 
-const f96596 = () => {
+const f96669 = () => {
   const items = [];
   const runningGames = RunningGameStore.getRunningGames();
   const iter = runningGames[Symbol.iterator]();
@@ -205,12 +205,12 @@ export function useCurrentUserPlayedSocialLayerStorefrontGamesApplicationIds() {
 export function useCurrentUserPlayingSocialLayerStorefrontGamesApplicationIds() {
   const items = [RunningGameStore, SocialLayerStorefrontStore];
   const obj = get_initialized;
-  return obj.useStateFromStoresArray(items, f96596, []);
+  return obj.useStateFromStoresArray(items, f96669, []);
 }
 export function useIsCurrentUserPlayingSocialLayerStorefrontGames() {
   let items = [RunningGameStore, SocialLayerStorefrontStore];
   const obj = get_initialized;
-  return obj.useStateFromStoresArray(items, f96596, []).length > 0;
+  return obj.useStateFromStoresArray(items, f96669, []).length > 0;
 }
 export function useIsCurrentUserInSocialLayerStorefrontGuildsApplicationIds() {
   let guildIds;

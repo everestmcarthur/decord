@@ -1,27 +1,27 @@
-// Module ID: 12506
-// Function ID: 12507
+// Module ID: 12565
+// Function ID: 12566
 // Name: MentionableSelectOptionParts
-// Dependencies: [19, 17, 5214, 5687, 1389, 1071, 21, 5307, 575, 6245, 1188, 7764, 7781, 9306, 9371, 5826, 12507, 1113, 2]
+// Dependencies: [19, 17, 5217, 5692, 1390, 1071, 21, 5310, 575, 6251, 1189, 7770, 7787, 9312, 9377, 5831, 12566, 1114, 2]
 // Exports: mentionableOptionAccessibilityLabel, renderMentionableOptionDescription, renderMentionableOptionIcon, renderMentionableOptionSuffix
 
-// Module 12506 (MentionableSelectOptionParts)
+// Module 12565 (MentionableSelectOptionParts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6245 */;
-import RoleIconUtils from "RoleIconUtils" /* 7764 */;
-import RoleIconDefault from "RoleIcon" /* 7781 */;
-import DiscordTagDefault from "DiscordTag" /* 9371 */;
-import UserIcon from "UserIcon" /* 12507 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6251 */;
+import RoleIconUtils from "RoleIconUtils" /* 7770 */;
+import RoleIconDefault from "RoleIcon" /* 7787 */;
+import DiscordTagDefault from "DiscordTag" /* 9377 */;
+import UserIcon from "UserIcon" /* 12566 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -68,7 +68,7 @@ export function renderMentionableOptionIcon(type, guild, guildId) {
       const isVROnlineResult = PresenceStore.isVROnline(user.id);
       const status = PresenceStore.getStatus(user.id);
       const obj = { user, isMobileOnline: isMobileOnlineResult, isVROnline: isVROnlineResult, status, guildId, size: native.AvatarSizes.XSMALL };
-      const Avatar = tmp(1188).Avatar;
+      const Avatar = tmp(1189).Avatar;
       return metroImportAll(Avatar, obj);
     }
   } else if (type.type === InteractionComponentTypes.SelectOptionType.ROLE) {
@@ -89,7 +89,7 @@ export function renderMentionableOptionIcon(type, guild, guildId) {
           }
         }
         let colorString;
-        const ShieldUserIcon = tmp(9306).ShieldUserIcon;
+        const ShieldUserIcon = tmp(9312).ShieldUserIcon;
         const tmp8 = metroImportAll;
         if (role != null) {
           colorString = role.colorString;
@@ -140,9 +140,9 @@ export function mentionableOptionAccessibilityLabel(type) {
     if (user != null) {
       bot = user.bot;
     }
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const t = tmp(1113).t;
+    const t = tmp(1114).t;
     if (bot) {
       const obj2 = { username: type.label, discriminator };
       discriminator = undefined;
@@ -162,7 +162,7 @@ export function mentionableOptionAccessibilityLabel(type) {
     }
     return formatToPlainStringResult;
   } else if (type.type === InteractionComponentTypes.SelectOptionType.ROLE) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const obj = { roleName: type.label };
     return intl.formatToPlainString(intl3.t.F6ejkk, obj);
   }

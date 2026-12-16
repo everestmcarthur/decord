@@ -1,17 +1,17 @@
-// Module ID: 17057
-// Function ID: 17058
+// Module ID: 17072
+// Function ID: 17073
 // Name: FamilyCenterActivityPurchaseRowUtils
-// Dependencies: [8424, 8425, 1391, 2118, 1113, 2881, 1416, 2180, 2]
+// Dependencies: [8430, 8431, 1392, 2119, 1114, 2889, 1417, 2181, 2]
 // Exports: getAvatarDecorationPreviewUrl, getProfileEffectPreviewUrl, getPurchaseDisplayInfo, isGuildBoostSubscription
 
-// Module 17057 (FamilyCenterActivityPurchaseRowUtils)
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8424 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8425 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+// Module 17072 (FamilyCenterActivityPurchaseRowUtils)
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2119 */;
+import PremiumUtils from "PremiumUtils" /* 2181 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8430 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8431 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -20,20 +20,20 @@ let metroImportDefault;
 let metroRequire;
 function getCollectibleTypeName(type) {
   if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
-    const intl5 = tmp(1113).intl;
-    return intl5.string(_modDef2881.obi47v);
+    const intl5 = tmp(1114).intl;
+    return intl5.string(_modDef2889.obi47v);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_EFFECT === type) {
-    const intl4 = tmp(1113).intl;
-    return intl4.string(_modDef2881.RX8BMR);
+    const intl4 = tmp(1114).intl;
+    return intl4.string(_modDef2889.RX8BMR);
   } else if (CollectiblesItemType.CollectiblesItemType.NAMEPLATE === type) {
-    const intl3 = tmp(1113).intl;
-    return intl3.string(_modDef2881.nNGEHk);
+    const intl3 = tmp(1114).intl;
+    return intl3.string(_modDef2889.nNGEHk);
   } else if (CollectiblesItemType.CollectiblesItemType.BUNDLE === type) {
-    const intl2 = tmp(1113).intl;
-    return intl2.string(_modDef2881.VS1fKo);
+    const intl2 = tmp(1114).intl;
+    return intl2.string(_modDef2889.VS1fKo);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_FRAME === type) {
-    const intl = tmp(1113).intl;
-    return intl.string(_modDef2881.JiIY1l);
+    const intl = tmp(1114).intl;
+    return intl.string(_modDef2889.JiIY1l);
   } else {
     return "";
   }

@@ -1,10 +1,10 @@
 // Module ID: 10095
 // Function ID: 10096
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 10095 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 98, height: 57, scales: [1], hash: "0329afa6216fbd67aa77a59bda7a4c32", name: "img_nitro_longer_message_upsell_light_placeholder", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 101, height: 66, scales: [1], hash: "057972d3e261e9df4e35d232305547cc", name: "guild_identity_education_light_placeholder", type: "png" });

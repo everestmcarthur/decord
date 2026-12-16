@@ -1,11 +1,11 @@
-// Module ID: 8985
-// Function ID: 8986
+// Module ID: 8991
+// Function ID: 8992
 // Name: useMediaViewerSources
-// Dependencies: [5895, 2]
+// Dependencies: [5900, 2]
 // Exports: prependMediaViewerSources, removeSpoiler, setMediaViewerSources, toggleSpoiler, updateMediaViewerSources
 
-// Module 8985 (useMediaViewerSources)
-import ZustandStore from "ZustandStore" /* 5895 */;
+// Module 8991 (useMediaViewerSources)
+import ZustandStore from "ZustandStore" /* 5900 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -38,16 +38,16 @@ export function setMediaViewerSources(initialIndex) {
   }
   zustandStore.setState({ sources, firstIndex: 0, userRevealedIndexes: set });
 }
-export function prependMediaViewerSources(arg0) {
+export function prependMediaViewerSources(mediaViewerSources) {
   let items;
   const state = zustandStore.getState();
   const sources = state.sources;
-  const obj = { sources: items, firstIndex: state.firstIndex - arg0.length };
+  const obj = { sources: items, firstIndex: state.firstIndex - mediaViewerSources.length };
   items = [...sources];
   zustandStore.setState(obj);
 }
-export function updateMediaViewerSources(mediaViewerSources) {
-  const obj = { sources: mediaViewerSources };
+export function updateMediaViewerSources(items) {
+  const obj = { sources: items };
   zustandStore.setState(obj);
 }
 export function removeSpoiler(arg0) {

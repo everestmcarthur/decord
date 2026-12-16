@@ -1,12 +1,12 @@
-// Module ID: 13040
-// Function ID: 13041
+// Module ID: 13099
+// Function ID: 13100
 // Name: previewSharedClientTheme
-// Dependencies: [5735, 13041, 2125, 2]
+// Dependencies: [5740, 13100, 2126, 2]
 // Exports: handleTapPreviewSharedClientTheme
 
-// Module 13040 (previewSharedClientTheme)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+// Module 13099 (previewSharedClientTheme)
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/client_themes/native/chat/previewSharedClientTheme.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/client_themes/native/chat/pre
 export function handleTapPreviewSharedClientTheme(message) {
   message = message.message;
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(13041, dependencyMap.paths), "custom-theme-preview", { message, backdropKind: "none" });
+  obj.openLazy(asyncRequire(13100, dependencyMap.paths), "custom-theme-preview", { message, backdropKind: "none" });
 }

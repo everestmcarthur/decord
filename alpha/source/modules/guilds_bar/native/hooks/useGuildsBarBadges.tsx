@@ -1,25 +1,25 @@
-// Module ID: 18794
-// Function ID: 18795
+// Module ID: 18810
+// Function ID: 18811
 // Name: useGuildsBarBadges
-// Dependencies: [109, 19, 10995, 5340, 5220, 5167, 5239, 1389, 1071, 21, 5307, 504, 5341, 18795, 5817, 575, 1188, 18796, 18766, 18765, 2]
+// Dependencies: [109, 19, 11001, 5343, 5223, 5174, 5242, 1390, 1071, 21, 5310, 504, 5344, 18811, 5822, 575, 1189, 18812, 18782, 18781, 2]
 // Exports: default
 
-// Module 18794 (useGuildsBarBadges)
+// Module 18810 (useGuildsBarBadges)
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 1188 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5341 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18766 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18796 */;
+import native from "native" /* 1189 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5344 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18782 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18812 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 10995 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5340 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11001 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5343 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

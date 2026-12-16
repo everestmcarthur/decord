@@ -1,17 +1,17 @@
-// Module ID: 21144
-// Function ID: 21145
+// Module ID: 21172
+// Function ID: 21173
 // Name: VoicePanelManager
-// Dependencies: [8101, 5155, 5512, 8071, 18910, 11721, 7684, 11788, 2]
+// Dependencies: [8107, 5162, 5515, 8077, 18926, 11727, 7690, 11794, 2]
 
-// Module 21144 (VoicePanelManager)
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11721 */;
-import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 11788 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18910 */;
-import CallStore from "CallStore" /* 8101 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import VoicePanelStore from "VoicePanelStore" /* 8071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+// Module 21172 (VoicePanelManager)
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 11727 */;
+import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 11794 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 18926 */;
+import CallStore from "CallStore" /* 8107 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import VoicePanelStore from "VoicePanelStore" /* 8077 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 const queueSelfJoinMoment = VoicePanelDockStatusStore.queueSelfJoinMoment;

@@ -1,13 +1,13 @@
-// Module ID: 5867
-// Function ID: 5868
+// Module ID: 5872
+// Function ID: 5873
 // Name: useGuildIdForChannelRoute
-// Dependencies: [5339, 504, 5175, 2]
+// Dependencies: [5342, 504, 5182, 2]
 // Exports: default, getGuildIdForGenericRedirect
 
-// Module 5867 (useGuildIdForChannelRoute)
+// Module 5872 (useGuildIdForChannelRoute)
 import get_initialized from "get initialized" /* 504 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/routing/useGuildIdForChannelRoute.tsx");
@@ -23,12 +23,13 @@ export default function useGuildIdForChannelRoute(getGuildId) {
   return stateFromStores;
 };
 export function getGuildIdForGenericRedirect(channel) {
-  const obj = PseudoGuildRegistry;
+  const obj = PseudoGuildLookup;
   const pseudoGuild = obj.getPseudoGuild(SelectedGuildStore.getGuildId());
   if (null != pseudoGuild) {
     let id;
-    if (pseudoGuild.containsChannel(channel)) {
-      id = pseudoGuild.id;
+    const channels = pseudoGuild.channels;
+    if (channels.containsChannel(channel)) {
+      id = pseudoGuild.identity.id;
     }
     return id;
   }

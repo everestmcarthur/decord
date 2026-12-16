@@ -1,29 +1,33 @@
-// Module ID: 20923
-// Function ID: 20924
+// Module ID: 20943
+// Function ID: 20944
 // Name: GuildSettingsLinkedGameOrganization
-// Dependencies: [5, 32, 19, 17, 2146, 9323, 1389, 20924, 21, 5307, 575, 9450, 7737, 7734, 12420, 12428, 15522, 20925, 6923, 5825, 7741, 5826, 5840, 1113, 2687, 20936, 5735, 7758, 20937, 504, 15520, 6766, 12449, 2]
+// Dependencies: [5, 32, 19, 17, 2147, 9329, 1390, 20944, 21, 5310, 575, 9456, 7743, 7740, 12479, 12487, 15535, 20945, 6929, 5830, 7747, 5831, 5845, 1114, 2695, 20956, 5740, 7764, 20957, 12508, 504, 15533, 6772, 20958, 2]
 // Exports: default
 
-// Module 20923 (GuildSettingsLinkedGameOrganization)
+// Module 20943 (GuildSettingsLinkedGameOrganization)
 import nativeDefault from "native" /* 575 */;
-import _modDef2687 from "module_2687" /* 2687 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12428 */;
-import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12449 */;
-import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 20936 */;
-import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 20937 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef2695 from "module_2695" /* 2695 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
+import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12508 */;
+import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 20956 */;
+import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 20957 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameStore from "GameStore" /* 2146 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9323 */;
-import UserStore from "UserStore" /* 1389 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20924 */;
+import GameStore from "GameStore" /* 2147 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import UserStore from "UserStore" /* 1390 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 20944 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
-let c4, closure_2, currentUser;
+const require = globalThis.__r;
+let _require, c4, closure_2, currentUser;
 
 let closure_12;
 let closure_14;
@@ -34,7 +38,9 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let obj3;
+let tmp19;
 let unpackModuleId;
+const LinkedGameOrganizationManagementDefault = tmp19(20958);
 function LinkableGameCard(gameId) {
   let _undefined;
   let c5;
@@ -66,7 +72,7 @@ function LinkableGameCard(gameId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -126,7 +132,7 @@ function LinkableGameCard(gameId) {
             error(closure_2[17])(obj6);
           }
           c5 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp33) {
           closure_2 = tmp33;
           if (0 === c3) {
@@ -231,6 +237,51 @@ function LinkableGameCard(gameId) {
     return closure_14(Card, obj8);
   }
 }
+function LinkGameOrganizationOptions(gameIdsToSelect) {
+  let intl;
+  let intl2;
+  let intl3;
+  let items;
+  let items1;
+  let items2;
+  let items3;
+  gameIdsToSelect = gameIdsToSelect.gameIdsToSelect;
+  const displayNoun = gameIdsToSelect.displayNoun;
+  let obj = { children: items1 };
+  const obj2 = { spacing: nativeDefault.space.PX_12, children: items };
+  const tmp = closure_17();
+  const Stack = Stack_Stack.Stack;
+  const obj3 = { variant: "heading-md/semibold", color: "text-strong", children: intl.string(_modDef2695.FzPkj2) };
+  const Heading = Text_Text.Heading;
+  intl = intl4.intl;
+  items = [
+    gesture(Heading, obj3),
+    gameIdsToSelect.map((gameId) => {
+      const obj = { gameId };
+      return closure_1_14(LinkableGameCard, obj, gameId);
+    })
+  ];
+  items1 = [closure_15(Stack, obj2), , ];
+  const obj4 = { style: tmp.divider };
+  items1[1] = gesture(metroImportDefault, obj4);
+  const obj5 = { children: items3 };
+  const obj6 = { spacing: nativeDefault.space.PX_24, children: items2 };
+  const Stack2 = Stack_Stack.Stack;
+  const obj7 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2695.Tt5YbA) };
+  const Heading2 = Text_Text.Heading;
+  intl2 = intl4.intl;
+  items2 = [gesture(Heading2, obj7), ];
+  const obj8 = { displayNoun, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
+  const tmp2 = GameOrganizationBenefitsCarouselDefault;
+  items2[1] = gesture(tmp2, obj8);
+  items3 = [closure_15(Stack2, obj6), ];
+  const obj9 = { variant: "body-sm/normal", color: "text-muted", children: intl3.string(_modDef2695["xUI+dP"]) };
+  const Text = Text_Text.Text;
+  intl3 = intl4.intl;
+  items3[1] = gesture(Text, obj9);
+  items1[2] = closure_15(metroImportDefault, obj5);
+  return closure_15(authStore3, obj);
+}
 let react = react_mod;
 ({ ScrollView: metroRequire, View: metroImportDefault } = react_native);
 ({ GAME_IDS_FOR_SETTINGS_PAGE: unpackModuleId, GAME_ORGANIZATION_LINK_ACCOUNT_ACTION_SHEET_KEY: closure_12, STAFF_GAME_IDS_FOR_SETTINGS_PAGE: map1 } = GameOrganizationsConstants);
@@ -244,25 +295,20 @@ let closure_17 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/game_organizations/native/GuildSettingsLinkedGameOrganization.tsx");
 
 export default function GuildSettingsLinkedGameOrganization(contentContainerStyle) {
+  let closure_0;
   let guild;
   let intl;
   let intl2;
-  let intl3;
-  let intl4;
-  let intl5;
   let items4;
-  let items6;
-  let items7;
-  let items8;
-  let items9;
-  let arr3;
+  let tmp7;
+  _require = undefined;
   contentContainerStyle = contentContainerStyle.contentContainerStyle;
-  const tmp2 = closure_17();
-  let obj = arr3(504);
   const items = [GuildSettingsStore];
+  const tmp2 = closure_17();
+  const obj = require("get initialized");
   const stateFromStores = obj.useStateFromStores(items, () => guild.getGuild());
   const items1 = [UserStore];
-  const obj2 = arr3(504);
+  const obj2 = require("get initialized");
   if (obj2.useStateFromStores(items1, () => {
     currentUser = currentUser.getCurrentUser();
     let flag;
@@ -276,19 +322,20 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
   })) {
     const items2 = [];
     HermesBuiltin.arraySpread(items2, closure_13, HermesBuiltin.arraySpread(items2, closure_11, 0));
-    arr3 = items2;
+    tmp7 = items2;
   } else {
-    arr3 = tmp6;
+    tmp7 = tmp6;
   }
+  _require = tmp7;
   const items3 = [GameStore];
-  const tmp3Result = arr3(504);
+  const tmp3Result = require("get initialized");
   const stateFromStores1 = tmp3Result.useStateFromStores(items3, () => {
     let fetching;
-    return arr3.some((item) => fetching.isFetching(item));
+    return closure_0.some((item) => fetching.isFetching(item));
   });
   let id;
-  const useLinkedGameOrganization = arr3(15520).useLinkedGameOrganization;
-  arr3(15520);
+  const useLinkedGameOrganization = require("useLinkedGameOrganization").useLinkedGameOrganization;
+  require("useLinkedGameOrganization");
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
@@ -313,56 +360,32 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
   const obj3 = { contentContainerStyle: items4, children: null };
   items4 = [tmp2.content, contentContainerStyle];
   const obj4 = { spacing: nativeDefault.space.PX_24, children: null };
-  const Stack = tmp3(5825).Stack;
-  const obj5 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef2687.gR14cL, { displayNoun }) };
-  const Text = tmp3(5826).Text;
-  intl = tmp3(1113).intl;
+  const Stack = tmp3(5830).Stack;
+  const obj5 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef2695.gR14cL, { displayNoun }) };
+  const Text = tmp3(5831).Text;
+  intl = tmp3(1114).intl;
   const items5 = [closure_14(Text, obj5), ];
-  const tmp20 = closure_6;
+  const tmp21 = closure_6;
+  const tmp22 = closure_15;
   if (!stateFromStores1) {
-    let tmp19Result;
+    let tmp20Result;
     if (!isLoading) {
-      const obj6 = { children: items7 };
-      const obj7 = { spacing: nativeDefault.space.PX_12, children: items6 };
-      const Stack2 = tmp3(5825).Stack;
-      const obj8 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2687.FzPkj2) };
-      const Heading = tmp3(5826).Heading;
-      intl2 = tmp3(1113).intl;
-      items6 = [
-        closure_14(Heading, obj8),
-        arr3.map((gameId) => {
-              const obj = { gameId };
-              return closure_1_14(LinkableGameCard, obj, gameId);
-            })
-      ];
-      items7 = [closure_15(Stack2, obj7), , ];
-      const obj9 = { style: tmp2.divider };
-      items7[1] = closure_14(closure_7, obj9);
-      const obj10 = { children: items9 };
-      const obj11 = { spacing: nativeDefault.space.PX_24, children: items8 };
-      const Stack3 = tmp3(5825).Stack;
-      const obj12 = { variant: "heading-md/semibold", color: "text-strong", children: intl3.string(_modDef2687.Tt5YbA) };
-      const Heading2 = tmp3(5826).Heading;
-      intl3 = tmp3(1113).intl;
-      items8 = [closure_14(Heading2, obj12), ];
-      const obj13 = { displayNoun, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
-      const tmp18Result = GameOrganizationBenefitsCarouselDefault;
-      items8[1] = closure_14(tmp18Result, obj13);
-      items9 = [closure_15(Stack3, obj11), ];
-      const obj14 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(_modDef2687["xUI+dP"]) };
-      const Text2 = tmp3(5826).Text;
-      intl4 = tmp3(1113).intl;
-      items9[1] = closure_14(Text2, obj14);
-      items7[2] = closure_15(closure_7, obj10);
-      tmp19Result = tmp21(closure_16, obj6);
+      if (null != data) {
+        if (null != stateFromStores) {
+          const obj6 = { guild: stateFromStores, gameOrganization: data };
+          tmp20Result = tmp20(LinkedGameOrganizationManagementDefault, obj6);
+        }
+      }
+      const obj7 = { gameIdsToSelect: tmp7, displayNoun };
+      tmp20Result = tmp20(LinkGameOrganizationOptions, obj7);
     }
-    items5[1] = tmp19Result;
+    items5[1] = tmp20Result;
     obj4.children = items5;
-    obj3.children = closure_15(Stack, obj4);
-    return closure_14(tmp20, obj3);
+    obj3.children = tmp22(Stack, obj4);
+    return closure_14(tmp21, obj3);
   }
-  const obj15 = { accessibilityLabel: intl5.string(arr3(1113).t.ZTNur7) };
-  const ActivityIndicator = tmp3(6766).ActivityIndicator;
-  intl5 = tmp3(1113).intl;
-  tmp19Result = tmp19(ActivityIndicator, obj15);
+  const obj8 = { accessibilityLabel: intl2.string(require("intl").t.ZTNur7) };
+  const ActivityIndicator = tmp3(6772).ActivityIndicator;
+  intl2 = tmp3(1114).intl;
+  tmp20Result = tmp20(ActivityIndicator, obj8);
 };

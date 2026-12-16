@@ -1,13 +1,13 @@
-// Module ID: 5629
-// Function ID: 5630
+// Module ID: 5634
+// Function ID: 5635
 // Name: setShouldRecordNextConnection
-// Dependencies: [5534, 5630, 572, 2]
+// Dependencies: [5539, 5635, 572, 2]
 // Exports: default
 
-// Module 5629 (setShouldRecordNextConnection)
+// Module 5634 (setShouldRecordNextConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5630 */;
-import RTCDebugStore from "RTCDebugStore" /* 5534 */;
+import trackVoiceAndVideoSettingsUpdateDefault from "trackVoiceAndVideoSettingsUpdate" /* 5635 */;
+import RTCDebugStore from "RTCDebugStore" /* 5539 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc_debug/setShouldRecordNextConnection.tsx");

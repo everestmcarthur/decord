@@ -1,10 +1,10 @@
 // Module ID: 10181
 // Function ID: 10182
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 10181 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/custom_app_icons/PastelIcon", width: 60, height: 60, scales: [2, 3], hash: "3abe689118b6dfa647c87ebe65954c60", name: "PastelIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native/custom_app_icons/ColorWaveIcon", width: 60, height: 60, scales: [2, 3], hash: "c1f01c1cb21b1b0825a7707e0be435be", name: "ColorWaveIcon", type: "png" });

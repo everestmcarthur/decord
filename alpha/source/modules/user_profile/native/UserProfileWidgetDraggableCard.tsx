@@ -1,19 +1,19 @@
-// Module ID: 15103
-// Function ID: 15104
+// Module ID: 15114
+// Function ID: 15115
 // Name: UserProfileWidgetDraggableCard
-// Dependencies: [19, 17, 21, 5307, 575, 6923, 7088, 6925, 15104, 1659, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6929, 7094, 6931, 15115, 1660, 2]
 
-// Module 15103 (UserProfileWidgetDraggableCard)
+// Module 15114 (UserProfileWidgetDraggableCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import Card_Card from "Card/Card" /* 6923 */;
-import DragHandle from "DragHandle" /* 6925 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
-import useSortable from "useSortable" /* 15104 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import Card_Card from "Card/Card" /* 6929 */;
+import DragHandle from "DragHandle" /* 6931 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import useSortable from "useSortable" /* 15115 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -91,7 +91,7 @@ const memoResult2 = react.memo(function UserProfileWidgetDraggableCard(isPreview
   const itemProps = sortable.itemProps;
   const animatedWrapperProps = sortable.animatedWrapperProps;
   const obj2 = { children: React3(metroImportDefault, obj3) };
-  View = _modDef1659.View;
+  View = _modDef1660.View;
   const merged = Object.assign(animatedWrapperProps);
   obj3 = { isPreview: flag, children };
   const merged1 = Object.assign(itemProps);

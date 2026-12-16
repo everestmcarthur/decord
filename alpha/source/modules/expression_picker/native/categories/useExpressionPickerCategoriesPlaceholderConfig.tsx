@@ -1,15 +1,15 @@
-// Module ID: 11264
-// Function ID: 11265
+// Module ID: 11270
+// Function ID: 11271
 // Name: useExpressionPickerCategoriesPlaceholderConfig
-// Dependencies: [19, 1071, 5307, 575, 7497, 2]
+// Dependencies: [19, 1071, 5310, 575, 7503, 2]
 // Exports: default
 
-// Module 11264 (useExpressionPickerCategoriesPlaceholderConfig)
+// Module 11270 (useExpressionPickerCategoriesPlaceholderConfig)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7497 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7503 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const CATEGORY_ICON_SIZE = Constants.CATEGORY_ICON_SIZE;

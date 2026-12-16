@@ -1,16 +1,16 @@
-// Module ID: 16516
-// Function ID: 16517
+// Module ID: 16529
+// Function ID: 16530
 // Name: getEmbeddedActivityPopoutWindowKey
-// Dependencies: [2171, 12096, 5154, 5500, 1071, 2157, 5499, 5229, 504, 2]
+// Dependencies: [2172, 12155, 5161, 5503, 1071, 2158, 5502, 5232, 504, 2]
 // Exports: default, getEmbeddedActivityPopoutWindowKeyForApplication, getEmbeddedActivityPopoutWindowKeyForChannel, usePopoutWindowForActivity
 
-// Module 16516 (getEmbeddedActivityPopoutWindowKey)
+// Module 16529 (getEmbeddedActivityPopoutWindowKey)
 import Constants from "Constants" /* 1071 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5229 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5500 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12096 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5154 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5232 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5503 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12155 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5161 */;
 import size from "module_2" /* 2 */;
 
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;

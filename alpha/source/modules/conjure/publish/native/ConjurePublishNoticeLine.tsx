@@ -1,18 +1,18 @@
-// Module ID: 19465
-// Function ID: 19466
+// Module ID: 19482
+// Function ID: 19483
 // Name: ConjurePublishNoticeLine
-// Dependencies: [19, 21, 19457, 19466, 19467, 5826, 1113, 19386, 10902, 19229, 4443, 5735, 10907, 2]
+// Dependencies: [19, 21, 19474, 19483, 19484, 5831, 1114, 19403, 10908, 19245, 4451, 5740, 10913, 2]
 // Exports: default
 
-// Module 19465 (ConjurePublishNoticeLine)
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import openConjureDestination from "openConjureDestination" /* 10902 */;
-import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 10907 */;
-import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19229 */;
-import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19457 */;
-import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19466 */;
-import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19467 */;
+// Module 19482 (ConjurePublishNoticeLine)
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import openConjureDestination from "openConjureDestination" /* 10908 */;
+import ConjurePublishNotesSheet from "ConjurePublishNotesSheet" /* 10913 */;
+import useConjurePatchNotesLink from "useConjurePatchNotesLink" /* 19245 */;
+import useConjurePublishedAppNameDefault from "useConjurePublishedAppName" /* 19474 */;
+import useConjurePublishedServerNameDefault from "useConjurePublishedServerName" /* 19483 */;
+import useConjureAutomodSettingsLinkDefault from "useConjureAutomodSettingsLink" /* 19484 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ function PatchNotesLink(projectId) {
     const tmp5 = closure_4;
     const tmp6 = closure_5;
     if ("sent" === tmp3.state) {
-      const intl2 = projectId(1113).intl;
+      const intl2 = projectId(1114).intl;
       let obj2 = {
         sentHook(children, arg1) {
               let sent;
@@ -54,10 +54,10 @@ function PatchNotesLink(projectId) {
               return _false(Text_Text.Text, obj, arg1);
             }
       };
-      formatResult = intl2.format(tmp(4443)["35VEu5"], obj2);
+      formatResult = intl2.format(tmp(4451)["35VEu5"], obj2);
     } else {
       let tmp7 = projectId;
-      const intl = projectId(1113).intl;
+      const intl = projectId(1114).intl;
       let obj = {
         onSend() {
               let obj3;
@@ -75,7 +75,7 @@ function PatchNotesLink(projectId) {
               }
             }
       };
-      formatResult = intl.format(tmp(4443)["6/zJpD"], obj);
+      formatResult = intl.format(tmp(4451)["6/zJpD"], obj);
     }
     let obj3 = { children: items };
     items = [" ", formatResult];
@@ -134,7 +134,7 @@ export default function ConjurePublishNoticeLine(arg0) {
   const children = [format(publishNoticeMessageResult, obj), ];
   if (null != tmp4.guildId) {
     let obj2 = { guildId: tmp4.guildId, update: notice.update };
-    tmp10 = closure_3(tmp6(19467).ConjureAutomodSettingsLink, obj2);
+    tmp10 = closure_3(tmp6(19484).ConjureAutomodSettingsLink, obj2);
   } else {
     tmp10 = null;
     if (!tmp4.automod) {

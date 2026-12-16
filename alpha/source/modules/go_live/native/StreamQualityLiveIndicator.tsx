@@ -1,21 +1,21 @@
-// Module ID: 14376
-// Function ID: 14377
+// Module ID: 14386
+// Function ID: 14387
 // Name: StreamQualityLiveIndicator
-// Dependencies: [19, 17, 1071, 1391, 5515, 21, 5307, 575, 10004, 11229, 7731, 1659, 5852, 1188, 5704, 14377, 1258, 10323, 10200, 2180, 6930, 6022, 10199, 2]
+// Dependencies: [19, 17, 1071, 1392, 5520, 21, 5310, 575, 10010, 11235, 7737, 1660, 5857, 1189, 5709, 14387, 1259, 10329, 10206, 2181, 6936, 6027, 10205, 2]
 // Exports: default
 
-// Module 14376 (StreamQualityLiveIndicator)
+// Module 14386 (StreamQualityLiveIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5515 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10200 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10323 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import Constants2 from "Constants" /* 5520 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10206 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -101,8 +101,8 @@ export default function StreamQualityLiveIndicator(arg0) {
   analyticsLocations = require("useAnalyticsLocations")().analyticsLocations;
   const ref = analyticsLocations.useRef(false);
   let items = [closure_12, , , ];
-  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
-  const tmp5 = require("module_1659");
+  const useAnimatedStyle = require("module_1660").useAnimatedStyle;
+  const tmp5 = require("module_1660");
   items[1] = require("timing/timing").withTiming;
   items[2] = reveal;
   items[3] = require("native").STANDARD_EASING;

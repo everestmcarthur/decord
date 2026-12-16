@@ -1,21 +1,21 @@
-// Module ID: 14926
-// Function ID: 14927
+// Module ID: 14936
+// Function ID: 14937
 // Name: UserProfileAboutMeCardCommand
-// Dependencies: [19, 1071, 21, 5307, 575, 5826, 5891, 12308, 1258, 5685, 5735, 12314, 8380, 8382, 2]
+// Dependencies: [19, 1071, 21, 5310, 575, 5831, 5896, 12367, 1259, 5690, 5740, 12373, 8386, 8388, 2]
 
-// Module 14926 (UserProfileAboutMeCardCommand)
+// Module 14936 (UserProfileAboutMeCardCommand)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5685 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8380 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8382 */;
-import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12308 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12314 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5690 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8386 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
+import MarkupReactCommandRule from "MarkupReactCommandRule" /* 12367 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12373 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

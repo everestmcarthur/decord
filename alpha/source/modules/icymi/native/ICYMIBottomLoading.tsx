@@ -1,15 +1,15 @@
-// Module ID: 19084
-// Function ID: 19085
+// Module ID: 19100
+// Function ID: 19101
 // Name: ICYMIBottomLoading
-// Dependencies: [19, 17, 21, 5307, 575, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 2]
 // Exports: ICYMIBottomLoading
 
-// Module 19084 (ICYMIBottomLoading)
+// Module 19100 (ICYMIBottomLoading)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c2;

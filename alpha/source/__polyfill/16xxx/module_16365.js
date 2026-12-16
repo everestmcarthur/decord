@@ -1,27 +1,27 @@
 // Module ID: 16365
 // Function ID: 16366
-// Dependencies: [16350, 16346, 16366]
+// Dependencies: [16366, 16363, 16368]
 
 // Module 16365
-import _mod16346 from "module_16346" /* 16346 */;
-import _mod16350 from "module_16350" /* 16350 */;
+import _mod16363 from "module_16363" /* 16363 */;
+import _mod16366 from "module_16366" /* 16366 */;
+import _mod16368 from "module_16368" /* 16368 */;
 
-const prop = Object.getOwnPropertySymbols && !_mod16350(() => {
-  const SymbolResult = Symbol("symbol detection");
-  const obj = _mod16346;
-  const StringResult = obj.String(SymbolResult);
-  let tmp5 = !StringResult;
-  if (StringResult) {
-    const _Object = Object;
-    const _Symbol = Symbol;
-    tmp5 = !(Object(SymbolResult) instanceof Symbol);
-  }
-  if (!tmp5) {
-    const _Symbol2 = Symbol;
-    tmp5 = !Symbol.sham && tmp2(16366) && tmp2(16366) < 41;
-    const tmp6 = !Symbol.sham && tmp2(16366) && tmp2(16366) < 41;
-  }
-  return tmp5;
-});
+let fn = Object;
+let closure_3 = _mod16366("".split);
+if (_mod16363(() => {
+  const obj = Object("z");
+  return !obj.propertyIsEnumerable(0);
+})) {
+  fn = (arg0) => {
+    let tmp2;
+    if ("String" === _mod16368(arg0)) {
+      tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
+    }
+    return tmp2;
+  };
+}
 
-export default prop;
+export default fn;

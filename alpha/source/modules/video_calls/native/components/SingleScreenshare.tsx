@@ -1,16 +1,16 @@
-// Module ID: 14617
-// Function ID: 14618
+// Module ID: 14627
+// Function ID: 14628
 // Name: SingleScreenshare
-// Dependencies: [19, 9996, 21, 5307, 575, 5835, 14618, 5869, 2]
+// Dependencies: [19, 10002, 21, 5310, 575, 5840, 14628, 5874, 2]
 // Exports: default
 
-// Module 14617 (SingleScreenshare)
+// Module 14627 (SingleScreenshare)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5869 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
 import react from "react" /* 19 */;
-import ChannelCallStore from "ChannelCallStore" /* 9996 */;
-import createStyles from "createStyles" /* 5307 */;
+import ChannelCallStore from "ChannelCallStore" /* 10002 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -27,7 +27,7 @@ export default function SingleScreenshare(channel) {
   channel = channel.channel;
   let participant = channel.participant;
   const tmp = closure_5();
-  channel(5835)(() => {
+  channel(5840)(() => {
     closure_1_2();
   });
   let obj = {
@@ -44,7 +44,7 @@ export default function SingleScreenshare(channel) {
   };
   stageStreamContainer = undefined;
   const tmp3 = jsx;
-  const tmp4 = channel(14618);
+  const tmp4 = channel(14628);
   if (channel.isGuildStageVoice()) {
     stageStreamContainer = tmp.stageStreamContainer;
   }

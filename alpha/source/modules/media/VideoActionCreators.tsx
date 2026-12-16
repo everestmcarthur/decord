@@ -1,10 +1,10 @@
-// Module ID: 20171
-// Function ID: 20172
+// Module ID: 20191
+// Function ID: 20192
 // Name: VideoActionCreators
 // Dependencies: [572, 2]
 // Exports: updateVideoSize
 
-// Module 20171 (VideoActionCreators)
+// Module 20191 (VideoActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

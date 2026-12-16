@@ -1,11 +1,11 @@
-// Module ID: 15818
-// Function ID: 15819
+// Module ID: 15831
+// Function ID: 15832
 // Name: XboxApplicationRecord
-// Dependencies: [2148, 7542, 2]
+// Dependencies: [2149, 7548, 2]
 
-// Module 15818 (XboxApplicationRecord)
-import PlatformsDefault from "Platforms" /* 7542 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
+// Module 15831 (XboxApplicationRecord)
+import PlatformsDefault from "Platforms" /* 7548 */;
+import ApplicationRecord from "ApplicationRecord" /* 2149 */;
 import size from "module_2" /* 2 */;
 
 let c2 = "xbox:";

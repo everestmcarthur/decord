@@ -1,25 +1,25 @@
-// Module ID: 20007
-// Function ID: 20008
+// Module ID: 20027
+// Function ID: 20028
 // Name: RestrictedMessagePreviewActions
-// Dependencies: [19, 17, 5249, 1071, 11834, 21, 5307, 575, 13700, 504, 8086, 10697, 13733, 5362, 5735, 11835, 2125, 8389, 8083, 5840, 1113, 5826, 2]
+// Dependencies: [19, 17, 5252, 1071, 11840, 21, 5310, 575, 13707, 504, 8092, 10703, 13740, 5365, 5740, 11841, 2126, 8395, 8089, 5845, 1114, 5831, 2]
 // Exports: default
 
-// Module 20007 (RestrictedMessagePreviewActions)
+// Module 20027 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8086 */;
-import ReportModals from "ReportModals" /* 8389 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10697 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11834 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13733 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import ReportModals from "ReportModals" /* 8395 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10703 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11840 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 13740 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -111,7 +111,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   const callback4 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { userId: user.id, channelId: channel.id };
-    obj.openLazy(asyncRequire(11835, dependencyMap.paths), closure_8, obj2);
+    obj.openLazy(asyncRequire(11841, dependencyMap.paths), closure_8, obj2);
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = react.useCallback(() => {
@@ -182,7 +182,7 @@ export default function RestrictedMessagePreviewActions(channel) {
     tmp18 = null;
     formatResult = null;
   } else if (constants2.PENDING_OUTGOING === stateFromStores) {
-    const obj11 = { size: "sm", variant: "active", text: intl3.string(channel(message[20]).t.xMH6vD), disabled: true, onPress: "Boolean" };
+    const obj11 = { size: "sm", variant: "active", text: intl3.string(channel(message[20]).t.xMH6vD), disabled: true, onPress: "Array" };
     const Button3 = tmp2(tmp3[19]).Button;
     intl3 = tmp2(tmp3[20]).intl;
     tmp19 = closure_9(Button3, obj11);

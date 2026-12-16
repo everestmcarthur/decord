@@ -1,16 +1,16 @@
-// Module ID: 7810
-// Function ID: 7811
+// Module ID: 7816
+// Function ID: 7817
 // Name: SubscriptionPlanActionCreators
-// Dependencies: [5, 2181, 1071, 1391, 572, 6057, 1287, 6059, 5126, 2]
+// Dependencies: [5, 2182, 1071, 1392, 572, 6062, 1288, 6064, 5134, 2]
 // Exports: fetchPremiumSubscriptionPlans, fetchSubscriptionPlansBySKUs, resetSubscriptionPlanData
 
-// Module 7810 (SubscriptionPlanActionCreators)
+// Module 7816 (SubscriptionPlanActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6057 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6062 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BillingInfoStore from "BillingInfoStore" /* 2181 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import BillingInfoStore from "BillingInfoStore" /* 2182 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, closure_7, closure_8;
@@ -40,7 +40,7 @@ let obj = function _fetchSubscriptionPlansForSKU() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

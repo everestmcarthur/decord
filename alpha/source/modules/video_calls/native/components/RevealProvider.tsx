@@ -1,18 +1,18 @@
-// Module ID: 10004
-// Function ID: 10005
+// Module ID: 10010
+// Function ID: 10011
 // Name: RevealProvider
-// Dependencies: [19, 5736, 5506, 9996, 21, 504, 9998, 10005, 1381, 6114, 5314, 10011, 10013, 2]
+// Dependencies: [19, 5741, 5509, 10002, 21, 504, 10004, 10011, 1382, 6120, 5317, 10017, 10019, 2]
 // Exports: default
 
-// Module 10004 (RevealProvider)
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9998 */;
-import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10005 */;
-import StatusBarDefault from "StatusBar" /* 10011 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10013 */;
+// Module 10010 (RevealProvider)
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10004 */;
+import useIsActivityFocusedDefault from "useIsActivityFocused" /* 10011 */;
+import StatusBarDefault from "StatusBar" /* 10017 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10019 */;
 import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5736 */;
-import GameConsoleStore from "GameConsoleStore" /* 5506 */;
-import ChannelCallStore from "ChannelCallStore" /* 9996 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
+import GameConsoleStore from "GameConsoleStore" /* 5509 */;
+import ChannelCallStore from "ChannelCallStore" /* 10002 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -57,7 +57,7 @@ function useRevealProviderValue(arg0, channel) {
     tmp = stateFromStores1;
   }
   stateFromStores1 = tmp;
-  const tmp2Result = tmp2(1381);
+  const tmp2Result = tmp2(1382);
   const tmp10 = tmp2Result.isIOS() && tmp8;
   importDefault = tmp10;
   const items2 = [tmp, tmp10];

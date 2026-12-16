@@ -1,11 +1,11 @@
-// Module ID: 14374
-// Function ID: 14375
+// Module ID: 14384
+// Function ID: 14385
 // Name: DCDVideoRenderer
-// Dependencies: [5815, 14375, 2]
+// Dependencies: [5820, 14385, 2]
 
-// Module 14374 (DCDVideoRenderer)
-import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14375 */;
-import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5815 */;
+// Module 14384 (DCDVideoRenderer)
+import VideoRendererNativeComponentDefault from "VideoRendererNativeComponent" /* 14385 */;
+import requireNativeComponentOrDefault from "requireNativeComponentOrDefault" /* 5820 */;
 import size from "module_2" /* 2 */;
 
 const obj = { componentName: "DCDVideoRenderer", componentFoundInstance: VideoRendererNativeComponentDefault };

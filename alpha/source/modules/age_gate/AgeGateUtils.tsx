@@ -1,30 +1,30 @@
-// Module ID: 5968
-// Function ID: 5969
+// Module ID: 5973
+// Function ID: 5974
 // Name: AgeGateUtils
-// Dependencies: [5173, 5155, 5969, 5167, 5211, 1389, 1096, 1071, 1113, 11, 5965, 5964, 5970, 5952, 504, 5951, 5962, 2195, 5973, 5994, 5996, 5997, 2]
+// Dependencies: [5180, 5162, 5974, 5174, 5214, 1390, 1096, 1071, 1114, 11, 5970, 5969, 5975, 5957, 504, 5956, 5967, 2196, 5978, 5999, 6001, 6002, 2]
 // Exports: getAgeGateType, guildNeedsAgeGate, isChannelAgeVerificationGated, isCurrentUserMissingDateOfBirth, maybeOpenAgeGateForVoiceChannel, maybeShowAgeGate, shouldAgeVerifyForSettingsToggles, shouldShowAgeGateForChannelId, shouldShowAgeGateForCurrentUser, shouldShowAgeGateForGuildContentLevel, shouldShowAgeGateForVoiceChannel, useAgeGateVerifyContent, useAgeGateVerifyContentForGuild, useShouldAgeVerifyForSettingsToggles, useShouldHideChannelContent, userNeedsAgeGate
 
-// Module 5968 (AgeGateUtils)
+// Module 5973 (AgeGateUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
-import intl17 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5951 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5952 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5962 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5964 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5965 */;
-import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5970 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5973 */;
-import shouldShowAdminRestrictedServerGate from "shouldShowAdminRestrictedServerGate" /* 5994 */;
-import NSFWContentGate from "NSFWContentGate" /* 5996 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5997 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5969 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import UserStore from "UserStore" /* 1389 */;
+import intl17 from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import shouldAgeVerifyForAgeGate2 from "shouldAgeVerifyForAgeGate" /* 5956 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 5969 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5970 */;
+import getAgeNoticeWarningDescriptions from "getAgeNoticeWarningDescriptions" /* 5975 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5978 */;
+import shouldShowAdminRestrictedServerGate from "shouldShowAdminRestrictedServerGate" /* 5999 */;
+import NSFWContentGate from "NSFWContentGate" /* 6001 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6002 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildNSFWAgreeStore from "GuildNSFWAgreeStore" /* 5974 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import UserStore from "UserStore" /* 1390 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -220,29 +220,29 @@ export function useAgeGateVerifyContentForGuild(stateFromStores) {
     }
     tmp8 = ageNoticeWarningDescriptions;
   }
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   const string = intl.string;
-  const t = tmp(1113).t;
+  const t = tmp(1114).t;
   const stringResult = string(tmp5 ? t.ZtuRts : t.E4Cd5I);
-  const intl2 = tmp(1113).intl;
+  const intl2 = tmp(1114).intl;
   const format = intl2.format;
-  const t2 = tmp(1113).t;
+  const t2 = tmp(1114).t;
   if (tmp5) {
     formatResult = format(t2["8tk6bB"], {});
   } else {
     formatResult = format(t2.XQZvwn, {});
   }
-  const intl3 = tmp(1113).intl;
+  const intl3 = tmp(1114).intl;
   const string2 = intl3.string;
-  const t3 = tmp(1113).t;
+  const t3 = tmp(1114).t;
   if (tmp5) {
     string2Result = string2(t3.V6Gmu9);
   } else {
     string2Result = string2(t3["5rygLk"]);
   }
-  const intl4 = tmp(1113).intl;
+  const intl4 = tmp(1114).intl;
   const string3 = intl4.string;
-  const t4 = tmp(1113).t;
+  const t4 = tmp(1114).t;
   const string3Result = string3(tmp5 ? t4.xi46lg : t4.ZmwvDc);
   if (shouldAgeVerifyForAgeGate) {
     let obj6;
@@ -255,12 +255,12 @@ export function useAgeGateVerifyContentForGuild(stateFromStores) {
       if (teen == null) {
         teen = formatResult;
       }
-      const intl9 = tmp(1113).intl;
+      const intl9 = tmp(1114).intl;
       string5 = intl9.string;
       if (null != tmp8) {
-        Zt4Mf4 = tmp(1113).t.FDSSia;
+        Zt4Mf4 = tmp(1114).t.FDSSia;
       } else {
-        Zt4Mf4 = tmp(1113).t.Zt4Mf4;
+        Zt4Mf4 = tmp(1114).t.Zt4Mf4;
       }
       obj6 = obj5;
     } else {
@@ -272,19 +272,19 @@ export function useAgeGateVerifyContentForGuild(stateFromStores) {
       if (unverified == null) {
         unverified = string2Result;
       }
-      intl8 = tmp(1113).intl;
+      intl8 = tmp(1114).intl;
     }
     tmp16 = obj6;
   } else {
     const obj7 = { title: null, description: null, agreement: null, modalType: null };
     if (stateFromStores) {
-      const intl6 = tmp(1113).intl;
+      const intl6 = tmp(1114).intl;
       const string4 = intl6.string;
-      const t5 = tmp(1113).t;
+      const t5 = tmp(1114).t;
       obj7.title = string4(tmp5 ? t5["H0SG/g"] : t5.NEabBa);
-      const intl7 = tmp(1113).intl;
+      const intl7 = tmp(1114).intl;
       const format2 = intl7.format;
-      const t6 = tmp(1113).t;
+      const t6 = tmp(1114).t;
       const obj9 = { helpURL: obj8.getArticleURL(unpackModuleId.NSFW_AGE_GATING) };
       const tmp17 = tmp5 ? t6["6++3cX"] : t6["2kHZes"];
       obj8 = HelpdeskUtilsDefault;
@@ -301,7 +301,7 @@ export function useAgeGateVerifyContentForGuild(stateFromStores) {
         adult = stringResult;
       }
       obj7.description = adult;
-      const intl5 = tmp(1113).intl;
+      const intl5 = tmp(1114).intl;
       obj7.agreement = intl5.string(intl17.t.wVq7uo);
       obj7.modalType = AgeVerificationAnalyticsUtils.NsfwSpaceWarningModalType.NSFW_CHANNEL_VERIFIED;
       tmp16 = obj7;
@@ -366,12 +366,12 @@ export function useAgeGateVerifyContent(source) {
       let obj5;
       if (isAgeVerified) {
         let Zt4Mf4;
-        const intl10 = tmp(1113).intl;
+        const intl10 = tmp(1114).intl;
         const string4 = intl10.string;
         if (null != ageNoticeWarningDescriptions) {
-          Zt4Mf4 = tmp(1113).t.FDSSia;
+          Zt4Mf4 = tmp(1114).t.FDSSia;
         } else {
-          Zt4Mf4 = tmp(1113).t.Zt4Mf4;
+          Zt4Mf4 = tmp(1114).t.Zt4Mf4;
         }
         const obj3 = { verifyAgreementButtonText: string4(Zt4Mf4), verifyGateDescription: teen, verifyTitle: string5Result, verifyDisagreementButtonText: string6(f3Pet92), verifyEmphasiseDisagree: null != ageNoticeWarningDescriptions };
         teen = undefined;
@@ -380,9 +380,9 @@ export function useAgeGateVerifyContent(source) {
         }
         if (teen == null) {
           let format2Result;
-          const intl11 = tmp(1113).intl;
+          const intl11 = tmp(1114).intl;
           const format2 = intl11.format;
-          const t3 = tmp(1113).t;
+          const t3 = tmp(1114).t;
           if (tmp6) {
             format2Result = format2(t3["8tk6bB"], {});
           } else {
@@ -390,53 +390,53 @@ export function useAgeGateVerifyContent(source) {
           }
           teen = format2Result;
         }
-        const intl12 = tmp(1113).intl;
+        const intl12 = tmp(1114).intl;
         const string5 = intl12.string;
-        const t4 = tmp(1113).t;
+        const t4 = tmp(1114).t;
         if (tmp6) {
           string5Result = string5(t4.xi46lg);
         } else {
           string5Result = string5(t4.ZmwvDc);
         }
-        const intl13 = tmp(1113).intl;
+        const intl13 = tmp(1114).intl;
         string6 = intl13.string;
         if (null != ageNoticeWarningDescriptions) {
-          f3Pet92 = tmp(1113).t["/g10LC"];
+          f3Pet92 = tmp(1114).t["/g10LC"];
         } else {
-          f3Pet92 = tmp(1113).t.f3Pet9;
+          f3Pet92 = tmp(1114).t.f3Pet9;
         }
         obj5 = obj3;
       } else if (source === AgeGateSource.LARGE_GUILD) {
         const obj4 = { verifyTitle: intl7.string(intl17.t["7ymzsL"]), verifyGateDescription: intl8.string(intl17.t.SxY4IW), verifyAgreementButtonText: intl9.string(intl17.t.FDSSia) };
-        intl7 = tmp(1113).intl;
-        intl8 = tmp(1113).intl;
-        intl9 = tmp(1113).intl;
+        intl7 = tmp(1114).intl;
+        intl8 = tmp(1114).intl;
+        intl9 = tmp(1114).intl;
         obj5 = obj4;
       } else {
         if (stateFromStores) {
           if (tmp6) {
             if (!shouldAgeVerifyForAgeGate) {
               obj5 = { verifyTitle: intl.string(intl17.t["H0SG/g"]), verifyGateDescription: format(prop, obj6), verifyAgreementButtonText: null };
-              intl = tmp(1113).intl;
-              const intl2 = tmp(1113).intl;
+              intl = tmp(1114).intl;
+              const intl2 = tmp(1114).intl;
               format = intl2.format;
               obj6 = { helpURL: obj8.getArticleURL(unpackModuleId.AGE_GATE) };
-              prop = tmp(1113).t["6++3cX"];
+              prop = tmp(1114).t["6++3cX"];
               obj8 = HelpdeskUtilsDefault;
             }
           }
         }
         const obj7 = { verifyAgreementButtonText: intl3.string(intl17.t.FDSSia), verifyGateDescription: unverified, verifyTitle: string2Result, verifyDisagreementButtonText: string3(f3Pet9) };
-        intl3 = tmp(1113).intl;
+        intl3 = tmp(1114).intl;
         unverified = undefined;
         if (ageNoticeWarningDescriptions != null) {
           unverified = ageNoticeWarningDescriptions.unverified;
         }
         if (unverified == null) {
           let stringResult;
-          const intl4 = tmp(1113).intl;
+          const intl4 = tmp(1114).intl;
           const string = intl4.string;
-          const t = tmp(1113).t;
+          const t = tmp(1114).t;
           if (tmp6) {
             stringResult = string(t.V6Gmu9);
           } else {
@@ -444,20 +444,20 @@ export function useAgeGateVerifyContent(source) {
           }
           unverified = stringResult;
         }
-        const intl5 = tmp(1113).intl;
+        const intl5 = tmp(1114).intl;
         const string2 = intl5.string;
-        const t2 = tmp(1113).t;
+        const t2 = tmp(1114).t;
         if (tmp6) {
           string2Result = string2(t2.xi46lg);
         } else {
           string2Result = string2(t2.ZmwvDc);
         }
-        const intl6 = tmp(1113).intl;
+        const intl6 = tmp(1114).intl;
         string3 = intl6.string;
         if (null != ageNoticeWarningDescriptions) {
-          f3Pet9 = tmp(1113).t["/g10LC"];
+          f3Pet9 = tmp(1114).t["/g10LC"];
         } else {
-          f3Pet9 = tmp(1113).t.f3Pet9;
+          f3Pet9 = tmp(1114).t.f3Pet9;
         }
         obj5 = obj7;
       }
@@ -465,28 +465,28 @@ export function useAgeGateVerifyContent(source) {
     }
   }
   if (source === AgeGateSource.JOIN_LARGE_GUILD_UNDERAGE) {
-    MjQbfi = tmp(1113).t["u/xsK9"];
+    MjQbfi = tmp(1114).t["u/xsK9"];
   } else {
-    MjQbfi = tmp(1113).t.MjQbfi;
+    MjQbfi = tmp(1114).t.MjQbfi;
   }
-  const intl14 = tmp(1113).intl;
+  const intl14 = tmp(1114).intl;
   const string7 = intl14.string;
-  const t5 = tmp(1113).t;
+  const t5 = tmp(1114).t;
   if (isAgeVerified) {
     string7Result = string7(t5.SAoMVJ);
   } else {
     string7Result = string7(t5.SxY4IW);
   }
-  const intl15 = tmp(1113).intl;
+  const intl15 = tmp(1114).intl;
   const string8 = intl15.string;
-  const t6 = tmp(1113).t;
+  const t6 = tmp(1114).t;
   if (isAgeVerified) {
     string8Result = string8(t6.Zt4Mf4);
   } else {
     string8Result = string8(t6.FDSSia);
   }
   const obj9 = { verifyTitle: intl16.string(MjQbfi), verifyGateDescription: string7Result, verifyAgreementButtonText: string8Result };
-  intl16 = tmp(1113).intl;
+  intl16 = tmp(1114).intl;
   return obj9;
 }
 export function shouldShowAgeGateForCurrentUser() {

@@ -1,10 +1,10 @@
-// Module ID: 11089
-// Function ID: 11090
+// Module ID: 11095
+// Function ID: 11096
 // Name: serializePushNotifcationLogs
 // Dependencies: [1071, 510, 2]
 // Exports: default
 
-// Module 11089 (serializePushNotifcationLogs)
+// Module 11095 (serializePushNotifcationLogs)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

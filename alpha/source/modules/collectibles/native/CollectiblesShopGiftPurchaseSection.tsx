@@ -1,26 +1,26 @@
-// Module ID: 14030
-// Function ID: 14031
+// Module ID: 14037
+// Function ID: 14038
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 8976, 6090, 1071, 1391, 21, 5307, 575, 7417, 504, 8861, 7731, 14022, 1258, 14031, 572, 5873, 5734, 14032, 2125, 1381, 10585, 10576, 5826, 1113, 5840, 2]
+// Dependencies: [5, 32, 19, 17, 8982, 6095, 1071, 1392, 21, 5310, 575, 7423, 504, 8867, 7737, 14029, 1259, 14038, 572, 5878, 5739, 14039, 2126, 1382, 10591, 10582, 5831, 1114, 5845, 2]
 // Exports: default
 
-// Module 14030 (CollectiblesShopGiftPurchaseSection)
+// Module 14037 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5734 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 6090 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6095 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -216,7 +216,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -253,7 +253,7 @@ export default function CollectiblesShopGiftPurchaseSection(product) {
               closure_128_9();
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp14) {
           c2 = 3;

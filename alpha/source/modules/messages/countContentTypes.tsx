@@ -1,10 +1,10 @@
-// Module ID: 12166
-// Function ID: 12167
+// Module ID: 12225
+// Function ID: 12226
 // Name: countContentTypes
 // Dependencies: [2]
 // Exports: default
 
-// Module 12166 (countContentTypes)
+// Module 12225 (countContentTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/countContentTypes.tsx");

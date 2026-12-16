@@ -1,15 +1,15 @@
-// Module ID: 20934
-// Function ID: 20935
+// Module ID: 20954
+// Function ID: 20955
 // Name: SelectChannelsStep
-// Dependencies: [19, 20927, 21, 1506, 12428, 8114, 8116, 20929, 1113, 2687, 12436, 6156, 5840, 2]
+// Dependencies: [19, 20947, 21, 1507, 12487, 8120, 8122, 20949, 1114, 2695, 12495, 6162, 5845, 2]
 // Exports: SelectChannelsStep
 
-// Module 20934 (SelectChannelsStep)
-import _modDef2687 from "module_2687" /* 2687 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12428 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20929 */;
+// Module 20954 (SelectChannelsStep)
+import _modDef2695 from "module_2695" /* 2695 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12487 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 20949 */;
 import react from "react" /* 19 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20927 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 20947 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ export function SelectChannelsStep(game) {
   const ModalScreen = require("ModalScreen").ModalScreen;
   const obj3 = { children: closure_5(tmp2, obj4) };
   const ModalContent = require("ModalContent").ModalContent;
-  obj4 = { title: intl.formatToPlainString(_modDef2687["z/blIz"], { displayNoun }), subtitle: intl2.string(_modDef2687.KHLp70) };
+  obj4 = { title: intl.formatToPlainString(_modDef2695["z/blIz"], { displayNoun }), subtitle: intl2.string(_modDef2695.KHLp70) };
   tmp2 = LinkGameOrganizationStepHeaderDefault;
   intl = require("intl").intl;
   intl2 = require("intl").intl;

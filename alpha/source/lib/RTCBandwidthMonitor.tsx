@@ -1,10 +1,10 @@
-// Module ID: 5713
-// Function ID: 5714
+// Module ID: 5718
+// Function ID: 5719
 // Name: RTCBandwidthMonitor
 // Dependencies: [12, 2]
 // Exports: getRTCTotalBytes
 
-// Module 5713 (RTCBandwidthMonitor)
+// Module 5718 (RTCBandwidthMonitor)
 import _modDef12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

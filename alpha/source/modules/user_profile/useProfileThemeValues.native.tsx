@@ -1,14 +1,14 @@
-// Module ID: 7760
-// Function ID: 7761
+// Module ID: 7766
+// Function ID: 7767
 // Name: useProfileThemeValues
-// Dependencies: [19, 5308, 563, 575, 574, 2]
+// Dependencies: [19, 5311, 563, 575, 574, 2]
 // Exports: useProfileThemeValues
 
-// Module 7760 (useProfileThemeValues)
+// Module 7766 (useProfileThemeValues)
 import react from "react" /* 19 */;
 import shims from "shims" /* 574 */;
 import nativeDefault from "native" /* 575 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,22 +1,22 @@
-// Module ID: 21102
-// Function ID: 21103
+// Module ID: 21130
+// Function ID: 21131
 // Name: GuildRoleSubscriptionBenefitModalHeader
-// Dependencies: [32, 19, 17, 21, 5307, 575, 17480, 7689, 12647, 5826, 1113, 6949, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 17496, 7695, 12706, 5831, 1114, 6955, 2]
 // Exports: default
 
-// Module 21102 (GuildRoleSubscriptionBenefitModalHeader)
+// Module 21130 (GuildRoleSubscriptionBenefitModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7689 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12647 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17480 */;
+import intl3 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 12706 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17496 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -71,7 +71,7 @@ export default function GuildRoleSubscriptionBenefitModalHeader(canSave) {
     str = "interactive-text-active";
   }
   obj7 = { variant: "body-md/medium", color: str, children: intl2.string(intl3.t["R3BPH+"]) };
-  intl2 = tmp5(1113).intl;
+  intl2 = tmp5(1114).intl;
   items1[2] = metroRequire(tmp8, obj6);
   return tmp4(SafeAreaPaddingView, obj2);
 };

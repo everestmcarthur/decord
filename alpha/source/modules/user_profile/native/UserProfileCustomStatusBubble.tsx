@@ -1,29 +1,29 @@
-// Module ID: 14899
-// Function ID: 14900
+// Module ID: 14909
+// Function ID: 14910
 // Name: UserProfileCustomStatusBubble
-// Dependencies: [32, 19, 17, 7783, 1392, 1082, 21, 1381, 5307, 575, 8175, 5130, 6022, 1416, 5826, 7697, 5817, 8974, 10706, 5864, 5735, 14900, 7758, 1113, 6930, 13205, 2]
+// Dependencies: [32, 19, 17, 7789, 1393, 1082, 21, 1382, 5310, 575, 8181, 5138, 6027, 1417, 5831, 7703, 5822, 8980, 10712, 5869, 5740, 14910, 7764, 1114, 6936, 12069, 2]
 // Exports: default
 
-// Module 14899 (UserProfileCustomStatusBubble)
+// Module 14909 (UserProfileCustomStatusBubble)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import EmojiDefault from "Emoji" /* 7697 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7758 */;
-import Constants2 from "Constants" /* 7783 */;
-import inlineStyles from "inlineStyles" /* 8175 */;
-import CustomStatusUtils from "CustomStatusUtils" /* 14900 */;
+import EmojiConstants from "EmojiConstants" /* 1393 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1417 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import EmojiDefault from "Emoji" /* 7703 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7764 */;
+import Constants2 from "Constants" /* 7789 */;
+import inlineStyles from "inlineStyles" /* 8181 */;
+import CustomStatusUtils from "CustomStatusUtils" /* 14910 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

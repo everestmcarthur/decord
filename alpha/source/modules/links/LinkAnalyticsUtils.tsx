@@ -1,14 +1,14 @@
-// Module ID: 8051
-// Function ID: 8052
+// Module ID: 8057
+// Function ID: 8058
 // Name: LinkAnalyticsUtils
-// Dependencies: [1071, 8052, 1382, 5870, 1258, 2]
+// Dependencies: [1071, 8058, 1383, 5875, 1259, 2]
 
-// Module 8051 (LinkAnalyticsUtils)
+// Module 8057 (LinkAnalyticsUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import LinkUtils from "LinkUtils" /* 5870 */;
-import ValidationUtilsDefault from "ValidationUtils" /* 8052 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import URLUtilsDefault from "URLUtils" /* 1383 */;
+import LinkUtils from "LinkUtils" /* 5875 */;
+import ValidationUtilsDefault from "ValidationUtils" /* 8058 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -115,7 +115,7 @@ let obj = {
       let tmp3 = obj.isDiscordUrl(value, true) || null != arg1;
       const obj2 = { is_discord_link: tmp3, discord_link_type: tmp6 };
       tmp6 = null;
-      const track = tmp(1258).track;
+      const track = tmp(1259).track;
       const LINK_CLICKED = AnalyticEvents.LINK_CLICKED;
       AnalyticsUtilsDefault;
       if (tmp3) {

@@ -1,20 +1,20 @@
-// Module ID: 12364
-// Function ID: 12365
+// Module ID: 12423
+// Function ID: 12424
 // Name: confirmActivityAgeGateAlert
-// Dependencies: [19, 17, 21, 5307, 575, 12365, 5826, 1113, 5733, 1188, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 12424, 5831, 1114, 5738, 1189, 2]
 // Exports: confirmActivityAgeGateAlert
 
-// Module 12364 (confirmActivityAgeGateAlert)
+// Module 12423 (confirmActivityAgeGateAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import ActivityAnnouncementDefault from "ActivityAnnouncement" /* 12365 */;
+import intl5 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ActivityAnnouncementDefault from "ActivityAnnouncement" /* 12424 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

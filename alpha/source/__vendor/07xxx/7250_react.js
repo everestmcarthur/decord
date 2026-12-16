@@ -1,35 +1,20 @@
 // Module ID: 7250
 // Function ID: 7251
 // Name: react
-// Dependencies: [19, 7083]
-// Exports: useBoundingClientRect
+// Dependencies: [19, 7078]
+// Exports: useBottomSheetGestureHandlers
 
 // Module 7250 (react)
 import react from "react" /* 19 */;
-import _mod7083 from "module_7083" /* 7083 */;
+import react2 from "react" /* 7078 */;
 
-const useLayoutEffect = react.useLayoutEffect;
+const useContext = react.useContext;
 
-export function useBoundingClientRect(arg0, arg1) {
-  let closure_0 = arg0;
-  let closure_1 = arg1;
-  const obj = _mod7083;
-  if (obj.isFabricInstalled()) {
-    const tmp = useLayoutEffect;
-    useLayoutEffect(() => {
-      if (ref) {
-        if (ref.current) {
-          if (typeof ref.current.unstable_getBoundingClientRect !== "function") {
-            if (typeof ref.current.getBoundingClientRect === "function") {
-              const current2 = tmp.current;
-              closure_1(current2.getBoundingClientRect());
-            }
-          } else {
-            const current = tmp.current;
-            closure_1(current.unstable_getBoundingClientRect());
-          }
-        }
-      }
-    });
+export const useBottomSheetGestureHandlers = () => {
+  const tmp = useContext(react2.BottomSheetGestureHandlersContext);
+  if (null === tmp) {
+    throw "'useBottomSheetGestureHandlers' cannot be used out of the BottomSheet!";
+  } else {
+    return tmp;
   }
-}
+};

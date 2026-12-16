@@ -1,12 +1,12 @@
-// Module ID: 17286
-// Function ID: 17287
+// Module ID: 17301
+// Function ID: 17302
 // Name: openOrbsArcadeRewardsCollectedModal
-// Dependencies: [5, 5735, 5873, 17287, 2125, 2]
+// Dependencies: [5, 5740, 5878, 17302, 2126, 2]
 // Exports: closeOrbsArcadeRewardsCollectedModal, openOrbsArcadeRewardsCollectedModal
 
-// Module 17286 (openOrbsArcadeRewardsCollectedModal)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
+// Module 17301 (openOrbsArcadeRewardsCollectedModal)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

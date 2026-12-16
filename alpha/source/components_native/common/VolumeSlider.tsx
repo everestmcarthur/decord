@@ -1,15 +1,15 @@
-// Module ID: 14552
-// Function ID: 14553
+// Module ID: 14562
+// Function ID: 14563
 // Name: VolumeSlider
-// Dependencies: [19, 17, 5515, 21, 14553, 5676, 13009, 6890, 1113, 2]
+// Dependencies: [19, 17, 5520, 21, 14563, 5681, 13068, 6896, 1114, 2]
 // Exports: default
 
-// Module 14552 (VolumeSlider)
+// Module 14562 (VolumeSlider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Constants from "Constants" /* 5515 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5676 */;
-import Slider2 from "Slider" /* 14553 */;
+import Constants from "Constants" /* 5520 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5681 */;
+import Slider2 from "Slider" /* 14563 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -49,8 +49,8 @@ export default function VolumeSlider(maxVolume) {
   const Slider = Slider2.Slider;
   obj3 = PerceptualVolumeUtils;
   if (accessibilityLabel == null) {
-    const intl = tmp3(1113).intl;
-    accessibilityLabel = intl.string(tmp3(1113).t.xPHVBs);
+    const intl = tmp3(1114).intl;
+    accessibilityLabel = intl.string(tmp3(1114).t.xPHVBs);
   }
   return <tmp2 style={style}>{null}</tmp2>;
 };

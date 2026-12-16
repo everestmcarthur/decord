@@ -1,17 +1,17 @@
-// Module ID: 15205
-// Function ID: 15206
+// Module ID: 15218
+// Function ID: 15219
 // Name: InAppReportsRemediationsElement
-// Dependencies: [19, 17, 21, 5307, 575, 7012, 1113, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 7018, 1114, 2]
 // Exports: default
 
-// Module 15205 (InAppReportsRemediationsElement)
+// Module 15218 (InAppReportsRemediationsElement)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import TableRowGroup2 from "TableRowGroup" /* 7012 */;
+import intl2 from "intl" /* 1114 */;
+import TableRowGroup2 from "TableRowGroup" /* 7018 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

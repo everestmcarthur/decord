@@ -1,14 +1,14 @@
-// Module ID: 11555
-// Function ID: 11556
+// Module ID: 11561
+// Function ID: 11562
 // Name: IdIcon
-// Dependencies: [19, 21, 575, 6021, 11556, 2]
+// Dependencies: [19, 21, 575, 6026, 11562, 2]
 // Exports: IdIcon
 
-// Module 11555 (IdIcon)
+// Module 11561 (IdIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 11556 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 11562 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,38 +1,38 @@
-// Module ID: 17378
-// Function ID: 17379
+// Module ID: 17391
+// Function ID: 17392
 // Name: QuestContextMenu
-// Dependencies: [109, 19, 9773, 1071, 21, 8172, 7980, 1113, 1659, 9806, 504, 6173, 9947, 9932, 9818, 1381, 6050, 9803, 9949, 9823, 5316, 17334, 6177, 9809, 12576, 17305, 6035, 9820, 7765, 6944, 9811, 9913, 10123, 2]
+// Dependencies: [109, 19, 9779, 1071, 21, 8178, 7986, 1114, 1660, 9812, 504, 6179, 9953, 9938, 9824, 1382, 6055, 9809, 9955, 9829, 5319, 17348, 6183, 9815, 12635, 17320, 6040, 9826, 7771, 6950, 9817, 9919, 10129, 2]
 
-// Module 17378 (QuestContextMenu)
+// Module 17391 (QuestContextMenu)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl7 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
-import CopyIcon from "CopyIcon" /* 6035 */;
-import parseURLDefault from "parseURL" /* 6050 */;
-import QuestTypes from "QuestTypes" /* 6173 */;
-import AdCreativeType from "AdCreativeType" /* 6177 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7980 */;
-import IconButton2 from "IconButton" /* 8172 */;
-import QuestUtils from "QuestUtils" /* 9803 */;
-import QuestActionCreators from "QuestActionCreators" /* 9809 */;
-import captureAdUserAction from "captureAdUserAction" /* 9811 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9820 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9913 */;
-import QuestCopyUtils from "QuestCopyUtils" /* 9932 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9949 */;
-import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12576 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17305 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17334 */;
+import intl7 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
+import CopyIcon from "CopyIcon" /* 6040 */;
+import parseURLDefault from "parseURL" /* 6055 */;
+import QuestTypes from "QuestTypes" /* 6179 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7986 */;
+import IconButton2 from "IconButton" /* 8178 */;
+import QuestUtils from "QuestUtils" /* 9809 */;
+import QuestActionCreators from "QuestActionCreators" /* 9815 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import QuestCopyUtils from "QuestCopyUtils" /* 9938 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 9955 */;
+import LinkExternalSmallIcon from "LinkExternalSmallIcon" /* 12635 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17320 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17348 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9773 */;
+import QuestStore from "QuestStore" /* 9779 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CheckmarkLargeIcon2 = tmp(6944);
+const CheckmarkLargeIcon2 = tmp(6950);
 function renderDefaultButton(ref) {
   ref = ref.ref;
   const tmp = _objectWithoutProperties(ref, closure_3);
@@ -158,7 +158,7 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     const tmp4 = flag;
     if (tmp4) {
       const obj3 = { label: intl2.string(intl7.t.WqhZss), IconComponent: CopyIcon.CopyIcon, action: callback1 };
-      intl2 = tmp2(1113).intl;
+      intl2 = tmp2(1114).intl;
       const items1 = [obj3];
       items2 = items1;
     } else {
@@ -175,10 +175,10 @@ const memoResult = react.memo(function QuestContextMenu(children) {
     const obj = QuestTaskUtils;
     if (obj.isConsoleQuest(quest)) {
       const obj2 = { label: intl.string(intl7.t["1VnJY9"]), action: callback3 };
-      intl = tmp(1113).intl;
+      intl = tmp(1114).intl;
       const items = [obj2, ];
       const obj3 = { label: intl2.string(intl7.t.NFFOs1), action: callback4 };
-      intl2 = tmp(1113).intl;
+      intl2 = tmp(1114).intl;
       items[1] = obj3;
       items1 = items;
     } else {

@@ -1,10 +1,10 @@
-// Module ID: 15390
-// Function ID: 15391
+// Module ID: 15403
+// Function ID: 15404
 // Name: shouldIncludeGenericTrialOffers
 // Dependencies: [2]
 // Exports: shouldIncludeGenericTrialOffers
 
-// Module 15390 (shouldIncludeGenericTrialOffers)
+// Module 15403 (shouldIncludeGenericTrialOffers)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/shouldIncludeGenericTrialOffers.android.tsx");

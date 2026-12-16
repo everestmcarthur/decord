@@ -1,14 +1,14 @@
-// Module ID: 5183
-// Function ID: 5184
+// Module ID: 5186
+// Function ID: 5187
 // Name: libdiscoreExperiments
-// Dependencies: [5184, 3, 1367, 38, 2]
+// Dependencies: [5187, 3, 1368, 38, 2]
 // Exports: clearLibdiscoreExperimentCache, isExperimentSyncDisabled
 
-// Module 5183 (libdiscoreExperiments)
+// Module 5186 (libdiscoreExperiments)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
-import shim from "shim" /* 1367 */;
-import BridgedStore from "BridgedStore" /* 5184 */;
+import shim from "shim" /* 1368 */;
+import BridgedStore from "BridgedStore" /* 5187 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -46,7 +46,7 @@ class LibdiscoreCachedExperiment {
       const obj = shim;
       const tmp = require;
       if (obj.isLibdiscoreInitialized()) {
-        const tmpResult = tmp(1367);
+        const tmpResult = tmp(1368);
         const experimentCacher = tmpResult.getExperimentCacher();
         self.cachedConfig = experimentCacher.getConfig(self.id);
       } else {

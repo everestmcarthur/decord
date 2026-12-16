@@ -1,10 +1,10 @@
-// Module ID: 10756
-// Function ID: 10757
+// Module ID: 10762
+// Function ID: 10763
 // Name: ChannelDetailsConstants
-// Dependencies: [9182, 2]
+// Dependencies: [9188, 2]
 
-// Module 10756 (ChannelDetailsConstants)
-import SearchConstants from "SearchConstants" /* 9182 */;
+// Module 10762 (ChannelDetailsConstants)
+import SearchConstants from "SearchConstants" /* 9188 */;
 import size from "module_2" /* 2 */;
 
 const sum = SearchConstants.SEARCH_BAR_HEIGHT + 40;

@@ -1,20 +1,20 @@
-// Module ID: 14917
-// Function ID: 14918
+// Module ID: 14927
+// Function ID: 14928
 // Name: TieredTenureBadgeCoachmark
-// Dependencies: [32, 19, 17, 1071, 5152, 21, 5307, 14127, 6022, 7923, 5138, 9791, 1113, 8340, 11629, 2]
+// Dependencies: [32, 19, 17, 1071, 5159, 21, 5310, 14134, 6027, 7929, 5146, 9797, 1114, 8346, 11635, 2]
 // Exports: default
 
-// Module 14917 (TieredTenureBadgeCoachmark)
+// Module 14927 (TieredTenureBadgeCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
-import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 14127 */;
+import intl4 from "intl" /* 1114 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import useMobileTenureBadgeImages2 from "useMobileTenureBadgeImages" /* 14134 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -58,20 +58,20 @@ export default function TieredTenureBadgeCoachmark(arg0) {
   let first;
   dependencyMap = undefined;
   ({ targetRef, badgeId } = arg0);
-  let obj = tieredTenureBadgeData(7923);
+  let obj = tieredTenureBadgeData(7929);
   const tieredTenureBadge = obj.getTieredTenureBadge(badgeId);
   tieredTenureBadgeData = null;
   if (null != tieredTenureBadge) {
-    const tmpResult = tieredTenureBadgeData(7923);
+    const tmpResult = tieredTenureBadgeData(7929);
     tieredTenureBadgeData = tmpResult.getTieredTenureBadgeData(tieredTenureBadge);
   }
   if (null != tieredTenureBadgeData) {
-    const items = [tmp(5138).DismissibleContent.TIERED_TENURE_BADGE_COACHMARK];
+    const items = [tmp(5146).DismissibleContent.TIERED_TENURE_BADGE_COACHMARK];
     items1 = items;
   } else {
     items1 = [];
   }
-  const tmpResult3 = tieredTenureBadgeData(9791);
+  const tmpResult3 = tieredTenureBadgeData(9797);
   const tmp5 = _slicedToArray(tmpResult3.useSelectedDismissibleContent(items1), 2);
   first = tmp5[0];
   dependencyMap = tmp7;
@@ -107,7 +107,7 @@ export default function TieredTenureBadgeCoachmark(arg0) {
     intl3 = intl4.intl;
     return obj;
   }, items2);
-  const tmpResult4 = tieredTenureBadgeData(11629);
+  const tmpResult4 = tieredTenureBadgeData(11635);
   const coachmark = tmpResult4.useCoachmark(targetRef, memo);
   return null;
 };

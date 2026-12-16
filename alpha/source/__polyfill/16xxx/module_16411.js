@@ -1,14 +1,18 @@
 // Module ID: 16411
 // Function ID: 16412
-// Dependencies: [16390, 16389]
+// Dependencies: [16384]
 
 // Module 16411
-import _mod16389 from "module_16389" /* 16389 */;
-import _mod16390 from "module_16390" /* 16390 */;
+import _mod16384 from "module_16384" /* 16384 */;
 
-let tmp = Object.keys || (function keys(arg0) {
-  const tmp = _mod16390;
-  return tmp(arg0, _mod16389);
-});
 
-export default tmp;
+export default function(arg0) {
+  if (_mod16384(arg0)) {
+    return arg0;
+  } else {
+    const self = this;
+    const self2 = this;
+    const tmp3 = new TypeError(String(arg0) + " is not an object");
+    throw tmp3;
+  }
+};

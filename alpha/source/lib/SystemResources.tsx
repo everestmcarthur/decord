@@ -1,12 +1,12 @@
-// Module ID: 5653
-// Function ID: 5654
+// Module ID: 5658
+// Function ID: 5659
 // Name: SystemResources
-// Dependencies: [5, 5645, 1375, 5654, 2]
+// Dependencies: [5, 5650, 1376, 5659, 2]
 
-// Module 5653 (SystemResources)
-import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import Histogram from "Histogram" /* 5645 */;
-import DeviceState from "DeviceState" /* 5654 */;
+// Module 5658 (SystemResources)
+import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
+import Histogram from "Histogram" /* 5650 */;
+import DeviceState from "DeviceState" /* 5659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -93,7 +93,7 @@ class SystemResources {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -158,7 +158,7 @@ class SystemResources {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -189,7 +189,7 @@ class SystemResources {
           } else {
             closure_0.lastBattery = value;
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp6) {
           c2 = 3;
@@ -211,7 +211,7 @@ class SystemResources {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

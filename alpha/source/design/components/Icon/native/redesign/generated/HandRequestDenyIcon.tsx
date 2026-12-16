@@ -1,14 +1,14 @@
-// Module ID: 14528
-// Function ID: 14529
+// Module ID: 14538
+// Function ID: 14539
 // Name: HandRequestDenyIcon
-// Dependencies: [19, 21, 575, 6021, 14529, 2]
+// Dependencies: [19, 21, 575, 6026, 14539, 2]
 // Exports: HandRequestDenyIcon
 
-// Module 14528 (HandRequestDenyIcon)
+// Module 14538 (HandRequestDenyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 14529 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 14539 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

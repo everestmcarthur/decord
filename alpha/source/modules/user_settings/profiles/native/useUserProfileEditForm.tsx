@@ -1,20 +1,20 @@
-// Module ID: 16672
-// Function ID: 16673
+// Module ID: 16685
+// Function ID: 16686
 // Name: useUserProfileEditForm
-// Dependencies: [109, 5, 32, 19, 8786, 7917, 15072, 1389, 1071, 5332, 504, 7420, 16673, 10513, 5335, 7423, 16674, 6173, 7426, 16675, 5979, 1113, 8793, 572, 16676, 7927, 8981, 16018, 5130, 15080, 7919, 8975, 15471, 2]
+// Dependencies: [109, 5, 32, 19, 8792, 7923, 15083, 1390, 1071, 5335, 504, 7426, 16686, 10519, 5338, 7429, 16687, 6179, 7432, 16688, 5984, 1114, 8799, 572, 16689, 7933, 8987, 16032, 5138, 15091, 7925, 8981, 15484, 2]
 // Exports: default
 
-// Module 16672 (useUserProfileEditForm)
+// Module 16685 (useUserProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5332 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import WidgetStore from "WidgetStore" /* 15072 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import WidgetStore from "WidgetStore" /* 15083 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c13, c3, isSubmitting;
@@ -64,7 +64,7 @@ export default function useUserProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       c13 = 2;
@@ -85,7 +85,7 @@ export default function useUserProfileEditForm() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -131,7 +131,7 @@ export default function useUserProfileEditForm() {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp15) {
         c3 = 3;
         throw tmp15;

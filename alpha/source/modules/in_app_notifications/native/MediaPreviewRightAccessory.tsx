@@ -1,36 +1,36 @@
-// Module ID: 11073
-// Function ID: 11074
+// Module ID: 11079
+// Function ID: 11080
 // Name: MediaPreviewRightAccessory
-// Dependencies: [19, 17, 5308, 11014, 21, 5307, 575, 8032, 5826, 5817, 1381, 5812, 6870, 7050, 563, 8742, 11074, 11052, 8766, 8990, 1499, 6022, 8736, 8741, 9023, 11075, 1188, 8912, 2]
+// Dependencies: [19, 17, 5311, 11020, 21, 5310, 575, 8038, 5831, 5822, 1382, 5817, 6876, 7056, 563, 8748, 11080, 11058, 8772, 8996, 1500, 6027, 8742, 8747, 9029, 11081, 1189, 8918, 2]
 // Exports: MediaPreviewRightAccessory
 
-// Module 11073 (MediaPreviewRightAccessory)
+// Module 11079 (MediaPreviewRightAccessory)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import utils_ImageUtils from "utils/ImageUtils" /* 1499 */;
-import useToken from "useToken" /* 5817 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import EyeIcon from "EyeIcon" /* 7050 */;
-import PlayIcon from "PlayIcon" /* 8032 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8736 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8741 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8742 */;
-import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8766 */;
-import ClipView from "ClipView" /* 8912 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8990 */;
-import common_VideoDefault from "common/Video" /* 9023 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11014 */;
-import usePreviewableMedia from "usePreviewableMedia" /* 11052 */;
-import useContentHarmTypes from "useContentHarmTypes" /* 11074 */;
-import StickerDefault from "Sticker" /* 11075 */;
+import native from "native" /* 1189 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import utils_ImageUtils from "utils/ImageUtils" /* 1500 */;
+import useToken from "useToken" /* 5822 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import EyeIcon from "EyeIcon" /* 7056 */;
+import PlayIcon from "PlayIcon" /* 8038 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8742 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8747 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8748 */;
+import ExplicitMediaUtils from "ExplicitMediaUtils" /* 8772 */;
+import ClipView from "ClipView" /* 8918 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 8996 */;
+import common_VideoDefault from "common/Video" /* 9029 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11020 */;
+import usePreviewableMedia from "usePreviewableMedia" /* 11058 */;
+import useContentHarmTypes from "useContentHarmTypes" /* 11080 */;
+import StickerDefault from "Sticker" /* 11081 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
@@ -48,7 +48,7 @@ let obj8;
 let size;
 let size1;
 let tmp4;
-const VisualEffectViewDefault = tmp4(5812);
+const VisualEffectViewDefault = tmp4(5817);
 function VideoBadge() {
   let obj2;
   const tmp = closure_11();
@@ -97,7 +97,7 @@ function ObscuredMediaOverlay(isSpoiler) {
   items[2] = tmp11;
   const obj4 = { style: tmp.spoilerIconContainer, children: tmp14Result };
   if (isObscured) {
-    tmp14Result = tmp14(tmp2(6870).ImageWarningIcon, { size: "sm", color: "white" });
+    tmp14Result = tmp14(tmp2(6876).ImageWarningIcon, { size: "sm", color: "white" });
   } else {
     const obj5 = { style: tmp.spoilerPill, children: metroImportAll(EyeIcon.EyeIcon, { size: "sm", color: "white" }) };
     tmp14Result = tmp14(tmp15, obj5);

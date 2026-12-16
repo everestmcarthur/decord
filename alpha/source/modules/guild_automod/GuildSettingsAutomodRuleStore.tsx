@@ -1,22 +1,22 @@
-// Module ID: 20718
-// Function ID: 20719
+// Module ID: 20738
+// Function ID: 20739
 // Name: GuildSettingsAutomodRuleStore
-// Dependencies: [5, 1071, 1113, 1260, 12, 1257, 1265, 20719, 20724, 20720, 8492, 20717, 12635, 5979, 5223, 2]
+// Dependencies: [5, 1071, 1114, 1261, 12, 1258, 1266, 20739, 20744, 20740, 8498, 20737, 12694, 5984, 5226, 2]
 // Exports: useAutomodEditingRuleActions, useAutomodEditingRuleState
 
-// Module 20718 (GuildSettingsAutomodRuleStore)
+// Module 20738 (GuildSettingsAutomodRuleStore)
 import Constants from "Constants" /* 1071 */;
-import react_native from "react-native" /* 1265 */;
-import _slicedToArray from "_slicedToArray" /* 5223 */;
+import react_native from "react-native" /* 1266 */;
+import _slicedToArray from "_slicedToArray" /* 5226 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_1260 from "module_1260" /* 1260 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 let c10, c9, closure_7, errors;
 
 const AbortCodes = Constants.AbortCodes;
 let closure_5 = Object.freeze({ editingRule: null, hasChanges: false, isLoading: false, errorMessage: null });
-let closure_6 = module_1260.createWithEqualityFn((arg0, arg1) => {
+let closure_6 = module_1261.createWithEqualityFn((arg0, arg1) => {
   let constants;
   let closure_0 = arg0;
   let closure_1 = arg1;
@@ -92,7 +92,7 @@ let closure_6 = module_1260.createWithEqualityFn((arg0, arg1) => {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c8;

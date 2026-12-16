@@ -1,17 +1,17 @@
-// Module ID: 15574
-// Function ID: 15575
+// Module ID: 15587
+// Function ID: 15588
 // Name: ActionSheetPresenter
-// Dependencies: [32, 19, 17, 5736, 1071, 21, 5833, 1266, 5735, 5820, 7720, 5805, 504, 13510, 5753, 2]
+// Dependencies: [32, 19, 17, 5741, 1071, 21, 5838, 1267, 5740, 5825, 7726, 5810, 504, 13519, 5758, 2]
 // Exports: ActionSheetPresenter
 
-// Module 15574 (ActionSheetPresenter)
+// Module 15587 (ActionSheetPresenter)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5736 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -79,8 +79,8 @@ function TrackedWrapperInner(sheetKey) {
   const callback3 = react.useCallback(() => {
     ref4.current();
   }, []);
-  let obj = { type: sheetKey(1266).ImpressionTypes.HALFSHEET, name: impressionName, properties: impressionProperties };
-  const tmp9 = transitionState(5833);
+  let obj = { type: sheetKey(1267).ImpressionTypes.HALFSHEET, name: impressionName, properties: impressionProperties };
+  const tmp9 = transitionState(5838);
   tmp9(obj);
   const items1 = [callback];
   const imperativeHandle = react.useImperativeHandle(ref, () => ({
@@ -120,8 +120,8 @@ function TrackedWrapperInner(sheetKey) {
     callback4();
     return true;
   }, items4);
-  transitionState(5820)(callback5);
-  const Provider = transitionState(7720).Provider;
+  transitionState(5825)(callback5);
+  const Provider = transitionState(7726).Provider;
   return <Provider value={memo}>{null}</Provider>;
 }
 let result = size.fileFinishedImporting("design/components/Sheet/native/ActionSheetPresenter.native.tsx");
@@ -139,6 +139,6 @@ export function ActionSheetPresenter(appEntryKey) {
   const stateFromStoresArray = obj.useStateFromStoresArray(items1, () => stack.getStack(), []);
   const found = stateFromStoresArray.filter((appEntryKey) => appEntryKey.appEntryKey === appEntryKey);
   const mapped = found.map((content) => <TrackedWrapperInner key={arg0.key} sheetKey={arg0.key} content={arg0.content} impressionName={arg0.impressionName} impressionProperties={arg0.impressionProperties} zIndex={arg0.zIndex} />);
-  const TransitionGroup = appEntryKey(13510).TransitionGroup;
-  return <TransitionGroup style={StyleSheet.absoluteFill} component={appEntryKey(5753).TransitionGroupOverlayView}>{mapped}</TransitionGroup>;
+  const TransitionGroup = appEntryKey(13519).TransitionGroup;
+  return <TransitionGroup style={StyleSheet.absoluteFill} component={appEntryKey(5758).TransitionGroupOverlayView}>{mapped}</TransitionGroup>;
 }

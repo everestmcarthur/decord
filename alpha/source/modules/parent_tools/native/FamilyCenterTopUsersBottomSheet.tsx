@@ -1,23 +1,23 @@
-// Module ID: 17052
-// Function ID: 17053
+// Module ID: 17067
+// Function ID: 17068
 // Name: FamilyCenterTopUsersBottomSheet
-// Dependencies: [19, 1389, 21, 5307, 8480, 6921, 5362, 1188, 7773, 5826, 1113, 2881, 7012, 2]
+// Dependencies: [19, 1390, 21, 5310, 8486, 6927, 5365, 1189, 7779, 5831, 1114, 2889, 7018, 2]
 // Exports: default
 
-// Module 17052 (FamilyCenterTopUsersBottomSheet)
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TableRow2 from "TableRow" /* 6921 */;
-import TableRowGroup2 from "TableRowGroup" /* 7012 */;
-import ActionSheet2 from "ActionSheet" /* 7773 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8480 */;
+// Module 17067 (FamilyCenterTopUsersBottomSheet)
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TableRow2 from "TableRow" /* 6927 */;
+import TableRowGroup2 from "TableRowGroup" /* 7018 */;
+import ActionSheet2 from "ActionSheet" /* 7779 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8486 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -52,7 +52,7 @@ export default function FamilyCenterTopUsersBottomSheet(topUserActivities) {
   let obj = { children: items };
   const tmp = closure_6();
   const ActionSheet = ActionSheet2.ActionSheet;
-  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2881.BxbvS7) };
+  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2889.BxbvS7) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items = [React3(Text, obj2), ];

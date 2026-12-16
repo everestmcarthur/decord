@@ -1,9 +1,9 @@
-// Module ID: 12712
-// Function ID: 12713
+// Module ID: 12771
+// Function ID: 12772
 // Name: CheckpointAvailability
 // Dependencies: [2]
 
-// Module 12712 (CheckpointAvailability)
+// Module 12771 (CheckpointAvailability)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointAvailability.tsx");

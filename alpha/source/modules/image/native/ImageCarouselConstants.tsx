@@ -1,9 +1,9 @@
-// Module ID: 11558
-// Function ID: 11559
+// Module ID: 11564
+// Function ID: 11565
 // Name: ImageCarouselConstants
 // Dependencies: [2]
 
-// Module 11558 (ImageCarouselConstants)
+// Module 11564 (ImageCarouselConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/image/native/ImageCarouselConstants.tsx");

@@ -1,11 +1,11 @@
-// Module ID: 13627
-// Function ID: 13628
+// Module ID: 13634
+// Function ID: 13635
 // Name: entitlementExpirationDateToString
-// Dependencies: [2196, 2]
+// Dependencies: [2197, 2]
 // Exports: default
 
-// Module 13627 (entitlementExpirationDateToString)
-import LocaleStore from "LocaleStore" /* 2196 */;
+// Module 13634 (entitlementExpirationDateToString)
+import LocaleStore from "LocaleStore" /* 2197 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/entitlementExpirationDateToString.tsx");

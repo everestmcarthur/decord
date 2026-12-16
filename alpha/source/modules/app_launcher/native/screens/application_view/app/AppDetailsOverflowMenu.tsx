@@ -1,13 +1,13 @@
-// Module ID: 13203
-// Function ID: 13204
+// Module ID: 13263
+// Function ID: 13264
 // Name: AppDetailsOverflowMenu
-// Dependencies: [19, 21, 12341, 13204, 1113, 13205, 5130, 7765, 6016, 11555, 10123, 8172, 7980, 2]
+// Dependencies: [19, 21, 12400, 13264, 1114, 12069, 5138, 7771, 6021, 11561, 10129, 8178, 7986, 2]
 // Exports: default
 
-// Module 13203 (AppDetailsOverflowMenu)
+// Module 13263 (AppDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import ClipboardUtils from "ClipboardUtils" /* 7765 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,44 +22,44 @@ export default function AppDetailsOverflowMenu(application) {
   let intl2;
   application = application.application;
   const onAddAppMenuClick = application.onAddAppMenuClick;
-  let obj = application(12341);
+  let obj = application(12400);
   dependencyMap = obj.getInstallAppProps(application);
-  const tmp3 = onAddAppMenuClick(13204);
-  let obj2 = application(12341);
+  const tmp3 = onAddAppMenuClick(13264);
+  let obj2 = application(12400);
   const items = [];
   const tmp3Result = tmp3(obj2.getInstallableApplication(application)) && null != onAddAppMenuClick;
   if (tmp3Result) {
     const push = items.push;
     const obj3 = {
-      label: intl.string(application(1113).t.NgXl3C),
+      label: intl.string(application(1114).t.NgXl3C),
       action() {
           const obj = { installAppProps };
           return onAddAppMenuClick(obj);
         },
-      IconComponent: application(13205).CirclePlusIcon
+      IconComponent: application(12069).CirclePlusIcon
     };
-    intl = tmp(1113).intl;
+    intl = tmp(1114).intl;
     push(obj3);
   }
-  const DeveloperMode = tmp(5130).DeveloperMode;
+  const DeveloperMode = tmp(5138).DeveloperMode;
   if (DeveloperMode.getSetting()) {
     const push2 = items.push;
     const obj4 = {
-      label: intl2.string(application(1113).t["+NP/b2"]),
+      label: intl2.string(application(1114).t["+NP/b2"]),
       action() {
           const obj = ClipboardUtils;
           obj.copy(application.id);
           const obj2 = ToastUtils;
           obj2.presentIdCopied();
         },
-      IconComponent: application(11555).IdIcon
+      IconComponent: application(11561).IdIcon
     };
-    intl2 = tmp(1113).intl;
+    intl2 = tmp(1114).intl;
     push2(obj4);
   }
   let tmp8 = null;
   if (0 !== items.length) {
-    tmp8 = jsx(tmp(10123).ContextMenu, {
+    tmp8 = jsx(tmp(10129).ContextMenu, {
       items,
       children(ref) {
           ref = ref.ref;

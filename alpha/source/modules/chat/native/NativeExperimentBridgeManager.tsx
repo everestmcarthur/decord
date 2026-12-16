@@ -1,29 +1,29 @@
-// Module ID: 21164
-// Function ID: 21165
+// Module ID: 21192
+// Function ID: 21193
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1248, 2196, 502, 9025, 1381, 11725, 9909, 504, 9908, 1258, 21165, 1287, 7684, 2]
+// Dependencies: [5, 17, 1249, 2197, 502, 9031, 1382, 11731, 9915, 504, 9914, 1259, 21193, 1288, 7690, 2]
 
-// Module 21164 (NativeExperimentBridgeManager)
+// Module 21192 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9908 */;
-import react_nativeDefault from "react-native" /* 9909 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21165 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9914 */;
+import react_nativeDefault from "react-native" /* 9915 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21193 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 9025 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 9031 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(11725);
+const YYTextReplacementExperiment = tmp(11731);
 function initializeExperiments() {
   return obj(...arguments);
 }
@@ -40,7 +40,7 @@ function syncYYTextReplacementExperiment() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9909);
+        const tmp5Result = tmp5(9915);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }
@@ -58,7 +58,7 @@ let headers = function _initializeExperiments() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ let headers = function _initializeExperiments() {
           c9 = true;
           closure_128_10();
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp9) {
         c2 = 3;
@@ -112,7 +112,7 @@ function updateIOSExperiments() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9909);
+        const tmp5Result = tmp5(9915);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }

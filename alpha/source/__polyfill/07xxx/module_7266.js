@@ -1,13 +1,37 @@
 // Module ID: 7266
 // Function ID: 7267
-// Dependencies: [7267, 7269]
+// Dependencies: [19, 17, 21, 7267, 7268]
 
 // Module 7266
-import BottomSheetFooter from "BottomSheetFooter" /* 7267 */;
-import BottomSheetFooterContainer from "BottomSheetFooterContainer" /* 7269 */;
+import react_native from "react-native" /* 17 */;
+import Fragment from "Fragment" /* 21 */;
+import react_native2 from "react-native" /* 7267 */;
+import react_mod from "react" /* 19 */;
 
-const BottomSheetFooter_export = BottomSheetFooter.BottomSheetFooter;
-const BottomSheetFooterContainer_export = BottomSheetFooterContainer.BottomSheetFooterContainer;
+let react = react_mod;
+const useMemo = react.useMemo;
+const memo = react.memo;
+react = react_mod;
+const StyleSheet = react_native.StyleSheet;
+const jsx = Fragment.jsx;
+const memoResult = memo((arg0) => {
+  let animatedIndex;
+  let animatedPosition;
+  let backgroundComponent;
+  let backgroundStyle;
+  ({ backgroundComponent, backgroundStyle } = arg0);
+  let items = [backgroundStyle];
+  ({ animatedIndex, animatedPosition } = arg0);
+  const style = useMemo(() => {
+    const flatten = StyleSheet.flatten;
+    const items = [react_native2.styles.container, backgroundStyle];
+    return flatten(items);
+  }, items);
+  if (backgroundComponent == null) {
+    backgroundComponent = backgroundStyle(7268).BottomSheetBackground;
+  }
+  return <backgroundComponent pointerEvents="none" animatedIndex={animatedIndex} animatedPosition={animatedPosition} style={style} />;
+});
+memoResult.displayName = "BottomSheetBackgroundContainer";
 
-export { BottomSheetFooter_export as BottomSheetFooter };
-export { BottomSheetFooterContainer_export as BottomSheetFooterContainer };
+export const BottomSheetBackgroundContainer = memoResult;

@@ -1,11 +1,11 @@
-// Module ID: 7832
-// Function ID: 7833
+// Module ID: 7838
+// Function ID: 7839
 // Name: guildHasOnboardingHome
-// Dependencies: [1071, 5175, 2]
+// Dependencies: [1071, 5182, 2]
 // Exports: default
 
-// Module 7832 (guildHasOnboardingHome)
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
+// Module 7838 (guildHasOnboardingHome)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -17,7 +17,7 @@ const result = size.fileFinishedImporting("modules/guild_onboarding_home/guildHa
 export default function guildHasOnboardingHome(id) {
   let isPseudoGuildViewIdResult = null == id || id.id === _false;
   if (!isPseudoGuildViewIdResult) {
-    const obj = PseudoGuildRegistry;
+    const obj = PseudoGuildLookup;
     isPseudoGuildViewIdResult = obj.isPseudoGuildViewId(id.id);
   }
   if (!isPseudoGuildViewIdResult) {

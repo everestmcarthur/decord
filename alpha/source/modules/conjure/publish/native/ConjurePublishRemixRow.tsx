@@ -1,15 +1,15 @@
-// Module ID: 19337
-// Function ID: 19338
+// Module ID: 19354
+// Function ID: 19355
 // Name: ConjurePublishRemixRow
-// Dependencies: [19, 21, 7012, 7776, 1113, 4443, 2]
+// Dependencies: [19, 21, 7018, 7782, 1114, 4451, 2]
 // Exports: default
 
-// Module 19337 (ConjurePublishRemixRow)
+// Module 19354 (ConjurePublishRemixRow)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import TableRowGroup2 from "TableRowGroup" /* 7012 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7776 */;
+import intl3 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import TableRowGroup2 from "TableRowGroup" /* 7018 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7782 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -30,8 +30,8 @@ export default function ConjurePublishRemixRow(remix) {
   if (null != value) {
     const TableRowGroup = TableRowGroup2.TableRowGroup;
     ({
-      label: intl.string(_modDef4443.ZwhEmP),
-      subLabel: intl2.string(_modDef4443.llZUpk),
+      label: intl.string(_modDef4451.ZwhEmP),
+      subLabel: intl2.string(_modDef4451.llZUpk),
       value: "public" === value,
       disabled: tmp7,
       onValueChange(arg0) {

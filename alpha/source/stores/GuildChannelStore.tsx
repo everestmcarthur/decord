@@ -1,23 +1,23 @@
-// Module ID: 5238
-// Function ID: 5239
+// Module ID: 5241
+// Function ID: 5242
 // Name: GuildChannelStore
-// Dependencies: [5212, 5158, 502, 5155, 5220, 5167, 5239, 5249, 1389, 1071, 5175, 12, 5922, 1083, 5244, 504, 572, 2]
+// Dependencies: [5215, 5165, 502, 5162, 5223, 5174, 5242, 5252, 1390, 1071, 5182, 12, 5927, 1083, 5247, 504, 572, 2]
 
-// Module 5238 (GuildChannelStore)
+// Module 5241 (GuildChannelStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5244 */;
-import GatedChannelStore from "GatedChannelStore" /* 5212 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5247 */;
+import GatedChannelStore from "GatedChannelStore" /* 5215 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -47,10 +47,11 @@ function rebuildGuildChannels(guildId) {
   function getChannelsForPseudoGuild(pseudoGuild) {
     let channel;
     obj = {};
-    const channelRecords = pseudoGuild.getChannelRecords((arg0) => channel.getChannel(arg0));
-    for (const item10009 of channelRecords) {
-      let obj2 = { channel: item10009, comparator: item10009.position };
-      obj[item10009.id] = obj2;
+    const channels = pseudoGuild.channels;
+    const channelRecords = channels.getChannelRecords((arg0) => channel.getChannel(arg0));
+    for (const item10010 of channelRecords) {
+      let obj2 = { channel: item10010, comparator: item10010.position };
+      obj[item10010.id] = obj2;
       continue;
     }
     return obj;
@@ -93,7 +94,7 @@ function rebuildGuildChannels(guildId) {
   closure_25[guildId] = [];
   const id = obj.id;
   const tmp2 = guildId;
-  let obj2 = obj(5175);
+  let obj2 = obj(5182);
   const pseudoGuild = obj2.getPseudoGuild(id);
   if (null != pseudoGuild) {
     tmp7 = getChannelsForPseudoGuild(pseudoGuild);
@@ -210,11 +211,11 @@ function hasElevatedPermissions(user, context) {
   return hasAny(obj.computePermissions(obj2), authStore4);
 }
 function handlePseudoGuildsUpdate() {
-  obj = PseudoGuildRegistry;
+  obj = PseudoGuildLookup;
   const pseudoGuilds = obj.getPseudoGuilds();
   const tmp2 = pseudoGuilds[Symbol.iterator]();
   while (tmp2 !== undefined) {
-    let tmp5 = rebuildGuildChannels(tmp3.id);
+    let tmp5 = rebuildGuildChannels(tmp3.identity.id);
     continue;
   }
 }
@@ -242,7 +243,7 @@ class GuildChannelStore extends Store {
   initialize() {
     this.waitFor(AuthenticationStore, ChannelStore, GatedChannelStore, GuildMemberStore, GuildStore, PermissionStore, UserStore);
     const syncWith = this.syncWith;
-    obj = PseudoGuildRegistry;
+    obj = PseudoGuildLookup;
     syncWith(obj.getPseudoGuildStores(), handlePseudoGuildsUpdate);
   }
   getAllGuilds() {
@@ -313,8 +314,8 @@ class GuildChannelStore extends Store {
     const arr = this.getChannels(guildId)[SELECTABLE];
     return arr.map((channel) => channel.channel.id);
   }
-  getSelectableChannels(arg0) {
-    return this.getChannels(arg0)[SELECTABLE];
+  getSelectableChannels(id) {
+    return this.getChannels(id)[SELECTABLE];
   }
   getVocalChannelIds(selfMember) {
     const arr = this.getChannels(selfMember)[VOCAL];

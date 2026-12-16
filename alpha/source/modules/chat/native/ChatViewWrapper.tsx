@@ -1,12 +1,12 @@
-// Module ID: 11780
-// Function ID: 11781
+// Module ID: 11786
+// Function ID: 11787
 // Name: ChatViewWrapper
-// Dependencies: [11781, 11782, 11802, 2]
+// Dependencies: [11787, 11788, 11808, 2]
 
-// Module 11780 (ChatViewWrapper)
-import ChatViewWrapperAnimatedKeyboardDefault from "ChatViewWrapperAnimatedKeyboard" /* 11782 */;
-import ChatViewWrapperBaseDefault from "ChatViewWrapperBase" /* 11802 */;
-import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 11781 */;
+// Module 11786 (ChatViewWrapper)
+import ChatViewWrapperAnimatedKeyboardDefault from "ChatViewWrapperAnimatedKeyboard" /* 11788 */;
+import ChatViewWrapperBaseDefault from "ChatViewWrapperBase" /* 11808 */;
+import AnimatedKeyboardExperiment from "AnimatedKeyboardExperiment" /* 11787 */;
 import size from "module_2" /* 2 */;
 
 let importDefaultResult;

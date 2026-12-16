@@ -1,19 +1,19 @@
-// Module ID: 7683
-// Function ID: 7684
+// Module ID: 7689
+// Function ID: 7690
 // Name: CategoryCollapseStore
-// Dependencies: [1233, 5155, 6163, 5238, 1071, 1197, 1257, 5175, 504, 572, 2]
+// Dependencies: [1234, 5162, 6169, 5241, 1071, 1198, 1258, 5182, 504, 572, 2]
 
-// Module 7683 (CategoryCollapseStore)
+// Module 7689 (CategoryCollapseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6163 */;
-import GuildChannelStore from "GuildChannelStore" /* 5238 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6169 */;
+import GuildChannelStore from "GuildChannelStore" /* 5241 */;
 import size from "module_2" /* 2 */;
 
 let closure_7, set;
@@ -204,7 +204,7 @@ let obj = {
   },
   CATEGORY_COLLAPSE_ALL: function handleCategoryCollapseAll(guildId) {
     guildId = guildId.guildId;
-    const obj = PseudoGuildRegistry;
+    const obj = PseudoGuildLookup;
     if (obj.isPseudoGuildViewId(guildId)) {
       return false;
     } else {
@@ -219,7 +219,7 @@ let obj = {
   },
   CATEGORY_EXPAND_ALL: function handleCategoryExpandAll(guildId) {
     guildId = guildId.guildId;
-    const obj = PseudoGuildRegistry;
+    const obj = PseudoGuildLookup;
     if (obj.isPseudoGuildViewId(guildId)) {
       return false;
     } else {

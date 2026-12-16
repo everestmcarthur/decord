@@ -1,24 +1,24 @@
-// Module ID: 2144
-// Function ID: 2145
+// Module ID: 2145
+// Function ID: 2146
 // Name: ClipsStore
-// Dependencies: [32, 5, 2145, 502, 6638, 1071, 5610, 16099, 5116, 16100, 1407, 16101, 16103, 16104, 504, 572, 2]
+// Dependencies: [32, 5, 2146, 502, 6644, 1071, 5615, 16113, 5124, 16114, 1408, 16115, 16117, 16118, 504, 572, 2]
 
-// Module 2144 (ClipsStore)
+// Module 2145 (ClipsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import DiscordNativeDefault from "DiscordNative" /* 5116 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16099 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 16101 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16103 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16104 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import DiscordNativeDefault from "DiscordNative" /* 5124 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16113 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 16115 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16117 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16118 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2145 */;
+import RunningGameStore from "RunningGameStore" /* 2146 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ClipsConstants from "ClipsConstants" /* 6638 */;
+import ClipsConstants from "ClipsConstants" /* 6644 */;
 import Constants from "Constants" /* 1071 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5610 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5615 */;
 import size from "module_2" /* 2 */;
 
 let _null, c4, c5, closure_2, revision;
@@ -51,7 +51,7 @@ let obj = function _migrateDefaultStorage() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -121,7 +121,7 @@ let obj = function _migrateDefaultStorage() {
           closure_129_55.emitChange();
         }
         c5 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp33) {
         closure_2 = tmp33;
         if (0 === c3) {
@@ -352,7 +352,7 @@ const map5 = new Map();
 const map6 = new Map();
 const map7 = new Map();
 let closure_45 = [];
-obj = { clipsEnabled: false, storageLocation: "default", clipsQuality: { resolution: ApplicationStreamResolutions.RESOLUTION_1080, frameRate: ApplicationStreamFPS.FPS_60, bitratePercent: DEFAULT_CLIPS_BITRATE_PERCENT }, clipsLength: ClipsLengthSettings.SECONDS_30, remindersEnabled: true, decoupledClipsEnabled: false, maxAutoClips: 20, clipSignals: { enableDistributedSignals: true, enableGameSignals: true }, debugTooltipsEnabled: false, enableAutoclipping: "String", showPovClipsInGallery: null, autoDeleteEnabled: null, autoDeleteScope: ClipsAutoDeleteScope.AUTO, autoDeleteAfterDays: DEFAULT_CLIPS_AUTO_DELETE_DAYS };
+obj = { clipsEnabled: false, storageLocation: "default", clipsQuality: { resolution: ApplicationStreamResolutions.RESOLUTION_1080, frameRate: ApplicationStreamFPS.FPS_60, bitratePercent: DEFAULT_CLIPS_BITRATE_PERCENT }, clipsLength: ClipsLengthSettings.SECONDS_30, remindersEnabled: true, decoupledClipsEnabled: false, maxAutoClips: 20, clipSignals: { enableDistributedSignals: true, enableGameSignals: true }, debugTooltipsEnabled: false, enableAutoclipping: "formatToPlainString", showPovClipsInGallery: null, autoDeleteEnabled: null, autoDeleteScope: ClipsAutoDeleteScope.AUTO, autoDeleteAfterDays: DEFAULT_CLIPS_AUTO_DELETE_DAYS };
 let obj2 = { lastShownAt: null, dontShowAgain: false };
 let obj3 = { clipsSettings: obj, hardwareClassification: null, hardwareClassificationVersion: 0, clipsDefaultSettingsState: ClipsDefaultSettingsUtils.INITIAL_CLIPS_DEFAULT_SETTINGS_STATE, hasAutoEnabledClipsForHardware: false, newClipIds: [], hasClips: false, hasTakenDecoupledClip: false, clipsEducationState: { dismissedAt: null, numberOfGamesLaunchedSinceDismissal: 0, numberOfTimesDismissed: 0 }, largeLibraryPromptState: obj2 };
 obj = obj3;

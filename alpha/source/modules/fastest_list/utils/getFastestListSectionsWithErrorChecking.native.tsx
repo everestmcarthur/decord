@@ -1,11 +1,11 @@
-// Module ID: 7500
-// Function ID: 7501
+// Module ID: 7506
+// Function ID: 7507
 // Name: getFastestListSectionsWithErrorChecking
-// Dependencies: [7494, 2]
+// Dependencies: [7500, 2]
 // Exports: default
 
-// Module 7500 (getFastestListSectionsWithErrorChecking)
-import FastestListLogger from "FastestListLogger" /* 7494 */;
+// Module 7506 (getFastestListSectionsWithErrorChecking)
+import FastestListLogger from "FastestListLogger" /* 7500 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/utils/getFastestListSectionsWithErrorChecking.native.tsx");

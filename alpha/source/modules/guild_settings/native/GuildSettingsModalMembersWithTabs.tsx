@@ -1,24 +1,24 @@
-// Module ID: 19150
-// Function ID: 19151
+// Module ID: 19166
+// Function ID: 19167
 // Name: GuildSettingsModalMembersWithTabs
-// Dependencies: [19, 17, 5167, 5239, 1389, 21, 5307, 575, 8947, 18598, 504, 7833, 1113, 19151, 19152, 19159, 5342, 1506, 10123, 19154, 7985, 9365, 9357, 13724, 13727, 2]
+// Dependencies: [19, 17, 5174, 5242, 1390, 21, 5310, 575, 8953, 18613, 504, 7839, 1114, 19167, 19168, 19175, 5345, 1507, 10129, 19170, 7991, 9371, 9363, 13731, 13734, 2]
 
-// Module 19150 (GuildSettingsModalMembersWithTabs)
+// Module 19166 (GuildSettingsModalMembersWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5342 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7833 */;
-import ContextMenu2 from "ContextMenu" /* 10123 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19151 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19152 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19159 */;
+import intl5 from "intl" /* 1114 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7839 */;
+import ContextMenu2 from "ContextMenu" /* 10129 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19167 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19168 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19175 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -27,7 +27,7 @@ let c9;
 let metroImportAll;
 let obj2;
 let tmp2;
-const showMembersManagementActionSheet = tmp2(19154);
+const showMembersManagementActionSheet = tmp2(19170);
 const View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { container: obj2, content: { flex: 1 }, tabContainer: { marginTop: 12, minHeight: 32 } };
@@ -105,12 +105,12 @@ const memoResult = react.memo(function GuildSettingsModalMembersWithTabs(guildId
     items[1] = obj3;
     tmp4Result = GuildSettingsModalMemberApplicationsDefault;
     const obj5 = { label: intl3.string(intl5.t.bSZkla), id: MemberSafetyPageTypes.MemberSafetyPageTab.REJECTED, page: metroImportAll(tmp4Result3, obj6) };
-    intl3 = tmp(1113).intl;
+    intl3 = tmp(1114).intl;
     obj6 = { guildId, applicationStatus: MemberVerificationTypes.GuildJoinRequestApplicationStatuses.REJECTED };
     items[2] = obj5;
     tmp4Result3 = GuildSettingsModalMemberApplicationsDefault;
     const obj7 = { label: intl4.string(intl5.t.aURgY2), id: MemberSafetyPageTypes.MemberSafetyPageTab.APPROVED, page: metroImportAll(tmp4Result4, obj8) };
-    intl4 = tmp(1113).intl;
+    intl4 = tmp(1114).intl;
     obj8 = { guildId, applicationStatus: MemberVerificationTypes.GuildJoinRequestApplicationStatuses.APPROVED };
     items[3] = obj7;
     tmp4Result4 = GuildSettingsModalMemberApplicationsDefault;

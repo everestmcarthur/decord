@@ -1,19 +1,19 @@
-// Module ID: 15290
-// Function ID: 15291
+// Module ID: 15303
+// Function ID: 15304
 // Name: ExternalStreamingStore
-// Dependencies: [5, 7540, 5363, 1071, 1088, 1287, 7754, 572, 7863, 7542, 1346, 504, 2]
+// Dependencies: [5, 7546, 5366, 1071, 1088, 1288, 7760, 572, 7869, 7548, 1347, 504, 2]
 
-// Module 15290 (ExternalStreamingStore)
+// Module 15303 (ExternalStreamingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef1346 from "module_1346" /* 1346 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7754 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import _modDef1347 from "module_1347" /* 1347 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7760 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7540 */;
-import StreamerModeStore from "StreamerModeStore" /* 5363 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7546 */;
+import StreamerModeStore from "StreamerModeStore" /* 5366 */;
 import size from "module_2" /* 2 */;
 
 let _null, c7, c8, closure_11, constants;
@@ -126,7 +126,7 @@ class StreamingPoller {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c6;
@@ -315,7 +315,7 @@ class StreamingPoller {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -528,7 +528,7 @@ const prototype2 = ExternalStreamingStore.prototype;
 ExternalStreamingStore.displayName = "ExternalStreamingStore";
 obj = {
   STREAMING_UPDATE: function streamUpdate(stream) {
-    if (_modDef1346(stream.stream, stream)) {
+    if (_modDef1347(stream.stream, stream)) {
       return false;
     } else {
       stream = stream.stream;

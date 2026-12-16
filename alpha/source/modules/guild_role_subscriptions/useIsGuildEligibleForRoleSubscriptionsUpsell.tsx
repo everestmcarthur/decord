@@ -1,14 +1,14 @@
-// Module ID: 18642
-// Function ID: 18643
+// Module ID: 18657
+// Function ID: 18658
 // Name: useIsGuildEligibleForRoleSubscriptionsUpsell
-// Dependencies: [5173, 5167, 1389, 1071, 504, 7814, 2]
+// Dependencies: [5180, 5174, 1390, 1071, 504, 7820, 2]
 // Exports: default
 
-// Module 18642 (useIsGuildEligibleForRoleSubscriptionsUpsell)
+// Module 18657 (useIsGuildEligibleForRoleSubscriptionsUpsell)
 import Constants from "Constants" /* 1071 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ export default function useIsGuildEligibleForRoleSubscriptionsUpsell(arg0) {
   if (tmp6) {
     tmp6 = isGuildOwner(stateFromStores, tmp5);
   }
-  const tmpResult = tmp(7814);
+  const tmpResult = tmp(7820);
   const isUserInCreatorMonetizationEligibleCountry = tmpResult.useIsUserInCreatorMonetizationEligibleCountry();
   if (tmp6) {
     let flag;

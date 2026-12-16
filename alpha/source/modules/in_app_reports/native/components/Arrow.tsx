@@ -1,16 +1,16 @@
-// Module ID: 8401
-// Function ID: 8402
+// Module ID: 8407
+// Function ID: 8408
 // Name: Arrow
-// Dependencies: [19, 21, 5307, 575, 1188, 8402, 2]
+// Dependencies: [19, 21, 5310, 575, 1189, 8408, 2]
 // Exports: default
 
-// Module 8401 (Arrow)
+// Module 8407 (Arrow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8402 */;
+import native from "native" /* 1189 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8408 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

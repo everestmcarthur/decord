@@ -1,16 +1,16 @@
-// Module ID: 19456
-// Function ID: 19457
+// Module ID: 19473
+// Function ID: 19474
 // Name: useConjureProjectEventLine
-// Dependencies: [19, 5167, 1389, 1113, 4443, 11998, 504, 5362, 19457, 2]
+// Dependencies: [19, 5174, 1390, 1114, 4451, 12004, 504, 5365, 19474, 2]
 // Exports: default, getRemixedEventBullets
 
-// Module 19456 (useConjureProjectEventLine)
-import intl15 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11998 */;
+// Module 19473 (useConjureProjectEventLine)
+import intl15 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12004 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -194,10 +194,10 @@ export default function useConjureProjectEventLine(arg0, actor_user_id, arg2) {
   } else if ("remixed" === type) {
     const intl3 = tmp2(tmp3[3]).intl;
     const obj15 = { source: actor_user_id.source_name };
-    return intl3.format(require("module_4443").mHCXtm, obj15);
+    return intl3.format(require("module_4451").mHCXtm, obj15);
   } else if ("voice_channel_pin" === type) {
     const intl2 = tmp2(tmp3[3]).intl;
-    return intl2.string(require("module_4443").UGAfl9);
+    return intl2.string(require("module_4451").UGAfl9);
   } else {
     return "staff_notice" === type ? actor_user_id.message : undefined;
   }
@@ -206,19 +206,19 @@ export function getRemixedEventBullets(arg0) {
   let items1;
   const intl = intl15.intl;
   const format = intl.format;
-  const tmp4 = _modDef4443;
+  const tmp4 = _modDef4451;
   const tmp5 = arg0;
   if (tmp5) {
     const items = [format(tmp4.YNr0YO, {}), , ];
-    const intl3 = tmp(1113).intl;
-    items[1] = intl3.format(_modDef4443["9BOi1s"], {});
-    const intl4 = tmp(1113).intl;
-    items[2] = intl4.format(_modDef4443.BjYCsY, {});
+    const intl3 = tmp(1114).intl;
+    items[1] = intl3.format(_modDef4451["9BOi1s"], {});
+    const intl4 = tmp(1114).intl;
+    items[2] = intl4.format(_modDef4451.BjYCsY, {});
     items1 = items;
   } else {
     items1 = [format(tmp4.s8PIYh, {}), ];
-    const intl2 = tmp(1113).intl;
-    items1[1] = intl2.format(_modDef4443.TQN0MY, {});
+    const intl2 = tmp(1114).intl;
+    items1[1] = intl2.format(_modDef4451.TQN0MY, {});
   }
   return items1;
 }

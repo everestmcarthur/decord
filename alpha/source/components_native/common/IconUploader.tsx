@@ -1,22 +1,22 @@
-// Module ID: 10778
-// Function ID: 10779
+// Module ID: 10784
+// Function ID: 10785
 // Name: IconUploader
-// Dependencies: [5, 19, 17, 1071, 21, 5307, 6645, 6772, 1416, 6022, 10779, 6930, 1113, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5310, 6651, 6778, 1417, 6027, 10785, 6936, 1114, 2]
 // Exports: default
 
-// Module 10778 (IconUploader)
+// Module 10784 (IconUploader)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import GuildIcon from "GuildIcon" /* 6772 */;
-import Pressables from "Pressables" /* 6930 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10779 */;
+import intl2 from "intl" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import GuildIcon from "GuildIcon" /* 6778 */;
+import Pressables from "Pressables" /* 6936 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10785 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -71,7 +71,7 @@ export default function IconUploader(disabled) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ export default function IconUploader(disabled) {
             closure_129_2.current = false;
           }
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp21) {
           c3 = 3;
           throw tmp21;

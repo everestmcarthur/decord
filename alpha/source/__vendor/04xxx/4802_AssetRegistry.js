@@ -1,10 +1,10 @@
 // Module ID: 4802
 // Function ID: 4803
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4802 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHkvdm9pY2Vtb2Q=", scales: [1], hash: "b4208d4d94e77faee8f47e50592c5a76", name: "es-419.messages.b4208d4d94e77faee8f47e50592c5a76.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/promotions/third_party/code_blurple/blueprint", scales: [1], hash: "cd0a86d4c0dd24053bee10394750bf79", name: "CodeBlurpleBlueprints.compiled.messages", type: "jsona" });

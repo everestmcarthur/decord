@@ -1,17 +1,25 @@
 // Module ID: 7103
 // Function ID: 7104
-// Dependencies: [17, 106, 65]
+// Dependencies: [7104, 7199, 7201, 7214]
 
 // Module 7103
-import react_native from "react-native" /* 17 */;
-import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
-import module_65 from "module_65" /* 65 */;
+import RawButton from "RawButton" /* 7104 */;
+import RefreshControl from "RefreshControl" /* 7199 */;
+import _modDef7201 from "module_7201" /* 7201 */;
+import _mod7214 from "module_7214" /* 7214 */;
 
-let obj2;
-const codegenNativeComponent = react_native.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerDetector", directEventTypes: { topGestureHandlerEvent: { registrationName: "onGestureHandlerEvent" }, topGestureHandlerStateChange: { registrationName: "onGestureHandlerStateChange" }, topGestureHandlerTouchEvent: { registrationName: "onGestureHandlerTouchEvent" }, topGestureHandlerReanimatedEvent: { registrationName: "onGestureHandlerReanimatedEvent" }, topGestureHandlerReanimatedStateChange: { registrationName: "onGestureHandlerReanimatedStateChange" }, topGestureHandlerReanimatedTouchEvent: { registrationName: "onGestureHandlerReanimatedTouchEvent" }, topGestureHandlerAnimatedEvent: { registrationName: "onGestureHandlerAnimatedEvent" } }, validAttributes: obj2 };
-obj2 = { handlerTags: true, moduleId: true, virtualChildren: true, pointerEvents: true };
-const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onGestureHandlerEvent: true, onGestureHandlerStateChange: true, onGestureHandlerTouchEvent: true, onGestureHandlerReanimatedEvent: true, onGestureHandlerReanimatedStateChange: true, onGestureHandlerReanimatedTouchEvent: true, onGestureHandlerAnimatedEvent: true }));
+const RawButton_export = RawButton.RawButton;
+const RefreshControl_export = RefreshControl.RefreshControl;
 
-export default module_65.get("RNGestureHandlerDetector", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export const BaseButton = RawButton.BaseButton;
+export const BorderlessButton = RawButton.BorderlessButton;
+export const PureNativeButton = RawButton.PureNativeButton;
+export { RawButton_export as RawButton };
+export const RectButton = RawButton.RectButton;
+export const FlatList = RefreshControl.FlatList;
+export { RefreshControl_export as RefreshControl };
+export const ScrollView = RefreshControl.ScrollView;
+export const Switch = RefreshControl.Switch;
+export const TextInput = RefreshControl.TextInput;
+export const Pressable = _modDef7201;
+export const Touchable = _mod7214.Touchable;

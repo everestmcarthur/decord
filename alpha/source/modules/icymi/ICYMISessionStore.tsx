@@ -1,18 +1,18 @@
-// Module ID: 16448
-// Function ID: 16449
+// Module ID: 16461
+// Function ID: 16462
 // Name: ICYMISessionStore
-// Dependencies: [5724, 1248, 502, 9056, 1271, 16449, 504, 572, 2]
+// Dependencies: [5729, 1249, 502, 9062, 1272, 16462, 504, 572, 2]
 // Exports: resetGlobalState
 
-// Module 16448 (ICYMISessionStore)
+// Module 16461 (ICYMISessionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import v1 from "v1" /* 1271 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16449 */;
-import ExperimentStore from "ExperimentStore" /* 5724 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import v1 from "v1" /* 1272 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16462 */;
+import ExperimentStore from "ExperimentStore" /* 5729 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ICYMIStore from "ICYMIStore" /* 9056 */;
+import ICYMIStore from "ICYMIStore" /* 9062 */;
 import size from "module_2" /* 2 */;
 
 let _null, c9, set;
@@ -147,7 +147,7 @@ class ICYMISession {
       }
       ({ interactionActionTypes: obj.interactionActionTypes, interactionCount: obj.interactionCount, uxVariation } = tmp7);
       if (uxVariation == null) {
-        uxVariation = tmp11(16449).DEFAULT_UX_VARIATION;
+        uxVariation = tmp11(16462).DEFAULT_UX_VARIATION;
       }
       let trackFeedItemDwell1sResult = trackFeedItemDwell1s(obj);
       continue;
@@ -343,7 +343,7 @@ class ICYMISession {
       }
       DEFAULT_UX_VARIATION = tmp2.uxVariation;
       if (DEFAULT_UX_VARIATION == null) {
-        DEFAULT_UX_VARIATION = tmp5(16449).DEFAULT_UX_VARIATION;
+        DEFAULT_UX_VARIATION = tmp5(16462).DEFAULT_UX_VARIATION;
       }
       ({ interactionActionTypes: obj.interactionActionTypes, interactionCount: obj.interactionCount, sessionImpressionIndex: obj.sessionImpressionIndex } = this._activeItems[findIndexResult]);
       trackFeedItemDwelled(obj);

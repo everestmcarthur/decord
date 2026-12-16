@@ -1,15 +1,15 @@
-// Module ID: 8674
-// Function ID: 8675
+// Module ID: 8680
+// Function ID: 8681
 // Name: transformNativeMarkupMention
-// Dependencies: [6818, 6793, 5860, 6801, 8675, 2]
+// Dependencies: [6824, 6799, 5865, 6807, 8681, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8674 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5860 */;
-import MarkupRules from "MarkupRules" /* 6793 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6801 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6818 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8675 */;
+// Module 8680 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5865 */;
+import MarkupRules from "MarkupRules" /* 6799 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6807 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6824 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8681 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -37,10 +37,10 @@ export function transformNativeMention(value, allowGameMentions) {
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "<string:1090519491>" }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "assign", everyoneOrHere: "postformat" }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "<string:1090519491>" }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "assign", everyoneOrHere: "postformat" }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

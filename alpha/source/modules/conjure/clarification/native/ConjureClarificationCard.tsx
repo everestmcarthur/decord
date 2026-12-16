@@ -1,18 +1,18 @@
-// Module ID: 19554
-// Function ID: 19555
+// Module ID: 19571
+// Function ID: 19572
 // Name: ConjureClarificationCard
-// Dependencies: [32, 19, 17, 21, 5307, 575, 1113, 4443, 19555, 19556, 19557, 19389, 7034, 19213, 5826, 8172, 7005, 19558, 7012, 6920, 6923, 19561, 19564, 5840, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 1114, 4451, 19572, 19573, 19574, 19406, 7040, 19229, 5831, 8178, 7011, 19575, 7018, 6926, 6929, 19578, 19581, 5845, 2]
 // Exports: default
 
-// Module 19554 (ConjureClarificationCard)
+// Module 19571 (ConjureClarificationCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureClarification from "ConjureClarification" /* 19389 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19556 */;
+import ConjureClarification from "ConjureClarification" /* 19406 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19573 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -75,7 +75,7 @@ export default function ConjureClarificationCard(projectId) {
   let tmp68;
   let tmp69;
   let tmp8;
-  const f120157 = () => {
+  const f120242 = () => {
     const questions = clarification.questions;
     return Object.fromEntries(questions.flatMap((default_entities) => {
       let items2;
@@ -115,8 +115,8 @@ export default function ConjureClarificationCard(projectId) {
   [tmp6, c7] = tmp5;
   let tmp7 = _slicedToArray(react.useState({}), 2);
   [tmp8, c8] = tmp7;
-  [tmp10, c9] = _slicedToArray(react.useState(f120157), 2);
-  const tmp9 = _slicedToArray(react.useState(f120157), 2);
+  [tmp10, c9] = _slicedToArray(react.useState(f120242), 2);
+  const tmp9 = _slicedToArray(react.useState(f120242), 2);
   [first1, closure_10] = react.useState({});
   const tmp15 = clarification(onSubmit[8])(projectId, clarification, tmp10);
   const builds = tmp15.builds;
@@ -159,7 +159,7 @@ export default function ConjureClarificationCard(projectId) {
       const result = obj.followingClarificationStep(clarification, arg0, bound);
       const tmp3 = require;
       if (null == result) {
-        const tmp3Result = tmp3(19389);
+        const tmp3Result = tmp3(19406);
         result1 = tmp3Result.submitClarificationAnswers(projectId, tmp5, arg0, builds, tmp);
       } else {
         closure_12(result);

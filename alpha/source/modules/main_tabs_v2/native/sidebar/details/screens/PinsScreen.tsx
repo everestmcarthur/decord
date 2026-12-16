@@ -1,16 +1,16 @@
-// Module ID: 19968
-// Function ID: 19969
+// Module ID: 19988
+// Function ID: 19989
 // Name: PinsScreen
-// Dependencies: [19, 17, 5155, 9182, 21, 5307, 575, 1509, 504, 13360, 19808, 2]
+// Dependencies: [19, 17, 5162, 9188, 21, 5310, 575, 1510, 504, 12027, 19825, 2]
 
-// Module 19968 (PinsScreen)
+// Module 19988 (PinsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SearchConstants from "SearchConstants" /* 9182 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import createStyles from "createStyles" /* 5307 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -22,7 +22,7 @@ obj2 = { flex: 1, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER };
 let closure_7 = createStyles.createStyles(obj);
 const memoResult = react.memo(function PinsScreen() {
   let channelId;
-  const obj = channelId(1509);
+  const obj = channelId(1510);
   channelId = obj.useRoute().params.channelId;
   const items = [ChannelStore];
   const obj2 = channelId(504);
@@ -34,7 +34,7 @@ const memoResult = react.memo(function PinsScreen() {
     }
     return guild_id;
   });
-  const obj3 = channelId(13360);
+  const obj3 = channelId(12027);
   const channelDetailsSearchContext = obj3.useChannelDetailsSearchContext(channelId, stateFromStores);
   return <View style={closure_7().container}>{null}</View>;
 });

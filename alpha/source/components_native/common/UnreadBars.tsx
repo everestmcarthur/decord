@@ -1,26 +1,26 @@
-// Module ID: 18822
-// Function ID: 18823
+// Module ID: 18838
+// Function ID: 18839
 // Name: UnreadBars
-// Dependencies: [19, 17, 5308, 1071, 21, 5307, 5910, 575, 5304, 5367, 5737, 5738, 1188, 1113, 504, 13510, 2]
+// Dependencies: [19, 17, 5311, 1071, 21, 5310, 5915, 575, 5307, 5370, 5742, 5743, 1189, 1114, 504, 13519, 2]
 // Exports: default
 
-// Module 18822 (UnreadBars)
+// Module 18838 (UnreadBars)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import native2 from "native" /* 5367 */;
-import HapticUtils from "HapticUtils" /* 5737 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5738 */;
-import TransitionGroup2 from "TransitionGroup" /* 13510 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import native2 from "native" /* 5370 */;
+import HapticUtils from "HapticUtils" /* 5742 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5743 */;
+import TransitionGroup2 from "TransitionGroup" /* 13519 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
-import TextStyles from "TextStyles" /* 5910 */;
-import ColorUtils_mod from "ColorUtils" /* 5304 */;
+import createStyles from "createStyles" /* 5310 */;
+import TextStyles from "TextStyles" /* 5915 */;
+import ColorUtils_mod from "ColorUtils" /* 5307 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;

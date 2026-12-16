@@ -1,11 +1,11 @@
-// Module ID: 17493
-// Function ID: 17494
+// Module ID: 17509
+// Function ID: 17510
 // Name: getGuildRoleSubscriptionPreviewTime
-// Dependencies: [5127, 2]
+// Dependencies: [5135, 2]
 // Exports: default
 
-// Module 17493 (getGuildRoleSubscriptionPreviewTime)
-import DateUtils from "DateUtils" /* 5127 */;
+// Module 17509 (getGuildRoleSubscriptionPreviewTime)
+import DateUtils from "DateUtils" /* 5135 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/getGuildRoleSubscriptionPreviewTime.tsx");

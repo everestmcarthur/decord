@@ -1,12 +1,12 @@
-// Module ID: 19178
-// Function ID: 19179
+// Module ID: 19194
+// Function ID: 19195
 // Name: conjureAgentNeedsPreview
-// Dependencies: [7871, 15266, 504, 2]
+// Dependencies: [7877, 15279, 504, 2]
 // Exports: conjureAgentNeedsPreview, useConjureAgentNeedsPreview
 
-// Module 19178 (conjureAgentNeedsPreview)
-import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15266 */;
-import ConjureChatStore from "ConjureChatStore" /* 7871 */;
+// Module 19194 (conjureAgentNeedsPreview)
+import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15279 */;
+import ConjureChatStore from "ConjureChatStore" /* 7877 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,27 +1,27 @@
-// Module ID: 17309
-// Function ID: 17310
+// Module ID: 17323
+// Function ID: 17324
 // Name: QuestHooks
-// Dependencies: [5, 19, 5736, 2171, 9808, 9773, 17310, 6170, 6068, 1082, 17312, 17341, 6173, 11004, 5478, 504, 6177, 17323, 7390, 9817, 9806, 9798, 9922, 9820, 7731, 13216, 9818, 14413, 7732, 12350, 2]
+// Dependencies: [5, 19, 5741, 2172, 9814, 9779, 17324, 6176, 6073, 1082, 17326, 17355, 6179, 11010, 5481, 504, 6183, 17337, 7396, 9823, 9812, 9804, 9928, 9826, 7737, 13273, 9824, 14423, 7738, 12409, 2]
 // Exports: useHasWatchVideoOnMobileTasks, useIsMobileQuestDockRendered, useIsMobileQuestDockVisibleToUser, useMobileActivityQuest, useMobileQuestDock, useMobileQuestDockHeight, useQuestDockHeroAsset, useQuestGameLogotypeAssetUrl
 
-// Module 17309 (QuestHooks)
+// Module 17323 (QuestHooks)
 import Constants from "Constants" /* 1082 */;
-import CaptchaConstants from "CaptchaConstants" /* 6068 */;
-import QuestTypes from "QuestTypes" /* 6173 */;
-import AdCreativeType from "AdCreativeType" /* 6177 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7732 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9820 */;
-import AssetUtils from "AssetUtils" /* 9922 */;
-import QuestDockHooks from "QuestDockHooks" /* 17312 */;
-import useQuestForPlacement from "useQuestForPlacement" /* 17341 */;
+import CaptchaConstants from "CaptchaConstants" /* 6073 */;
+import QuestTypes from "QuestTypes" /* 6179 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7738 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9826 */;
+import AssetUtils from "AssetUtils" /* 9928 */;
+import QuestDockHooks from "QuestDockHooks" /* 17326 */;
+import useQuestForPlacement from "useQuestForPlacement" /* 17355 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5736 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import BountyStore from "BountyStore" /* 9808 */;
-import QuestStore from "QuestStore" /* 9773 */;
-import PlayableStore from "PlayableStore" /* 17310 */;
-import QuestConstants from "QuestConstants" /* 6170 */;
+import ActionSheetStore from "ActionSheetStore" /* 5741 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import BountyStore from "BountyStore" /* 9814 */;
+import QuestStore from "QuestStore" /* 9779 */;
+import PlayableStore from "PlayableStore" /* 17324 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,7 +36,7 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   let tmp = _require;
   const obj = require("AdCreativeUtils");
   const questDockQuest = obj.getQuestDockQuest(mobileQuestDock);
-  const tmp4 = questDockAdCreativeId(7390)();
+  const tmp4 = questDockAdCreativeId(7396)();
   const items = [QuestStore];
   let userStatus1;
   const obj2 = require("get initialized");
@@ -47,8 +47,8 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
   }
   let isDismissedResult = null != userStatus1;
   if (isDismissedResult) {
-    const tmpResult = tmp(9817);
-    isDismissedResult = tmpResult.isDismissed(questDockQuest.userStatus, tmp(6173).QuestContent.QUEST_BAR_MOBILE);
+    const tmpResult = tmp(9823);
+    isDismissedResult = tmpResult.isDismissed(questDockQuest.userStatus, tmp(6179).QuestContent.QUEST_BAR_MOBILE);
   }
   let claimedAt;
   if (questDockQuest != null) {
@@ -57,11 +57,11 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       claimedAt = userStatus.claimedAt;
     }
   }
-  const tmpResult7 = tmp(9806);
+  const tmpResult7 = tmp(9812);
   const isQuestExpired = tmpResult7.useIsQuestExpired(questDockQuest);
-  const tmpResult8 = tmp(9798);
+  const tmpResult8 = tmp(9804);
   let isEligibleForQuests = tmpResult8.getIsEligibleForQuests();
-  const tmpResult9 = tmp(17323);
+  const tmpResult9 = tmp(17337);
   questDockAdCreativeId = tmpResult9.getQuestDockAdCreativeId(mobileQuestDock);
   const items1 = [tmp5];
   const items2 = [questDockAdCreativeId];
@@ -93,9 +93,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
     }
     return isPlayableCompletedResult;
   }, items6);
-  if (tmp(6177).AdCreativeType.NO_FILL === type) {
+  if (tmp(6183).AdCreativeType.NO_FILL === type) {
     return false;
-  } else if (tmp(6177).AdCreativeType.BOUNTY === type) {
+  } else if (tmp(6183).AdCreativeType.BOUNTY === type) {
     if (isEligibleForQuests) {
       isEligibleForQuests = !stateFromStores1;
     }
@@ -106,9 +106,9 @@ function useIsMobileQuestDockRenderedBase(mobileQuestDock) {
       isEligibleForQuests = !tmp4;
     }
     return isEligibleForQuests;
-  } else if (tmp(6177).AdCreativeType.PLAYABLE === type) {
+  } else if (tmp(6183).AdCreativeType.PLAYABLE === type) {
     return isEligibleForQuests && !stateFromStores1 && !stateFromStores3 && !tmp4;
-  } else if (tmp(6177).AdCreativeType.QUEST === type) {
+  } else if (tmp(6183).AdCreativeType.QUEST === type) {
     if (stateFromStores) {
       let tmp17;
       if (null == claimedAt) {
@@ -209,7 +209,7 @@ export function useQuestDockHeroAsset(quest) {
       videoAsset = tmpResult.resolveAsset(tmp3.id, tmp3.config.assets.questBarHeroVideo);
     }
     if (questAsset.isAnimated) {
-      staticUrl = str.replace(tmp(9922).EXTENSION_RE, ".png");
+      staticUrl = str.replace(tmp(9928).EXTENSION_RE, ".png");
     } else {
       staticUrl = str;
     }
@@ -298,7 +298,7 @@ export function useMobileActivityQuest(quest) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -331,7 +331,7 @@ export function useMobileActivityQuest(quest) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp11) {
           c0 = 3;
           throw tmp11;

@@ -1,21 +1,21 @@
-// Module ID: 14704
-// Function ID: 14705
+// Module ID: 14714
+// Function ID: 14715
 // Name: ConjureYouScreenButton
-// Dependencies: [19, 21, 5307, 575, 14705, 1507, 14711, 10963, 14714, 14712, 1113, 4443, 14716, 2]
+// Dependencies: [19, 21, 5310, 575, 14715, 1508, 14721, 10969, 14724, 14722, 1114, 4451, 14726, 2]
 
-// Module 14704 (ConjureYouScreenButton)
+// Module 14714 (ConjureYouScreenButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1507 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import MagicWandIcon from "MagicWandIcon" /* 10963 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14705 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14711 */;
-import getIconSize from "getIconSize" /* 14712 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14714 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14716 */;
+import Link from "Link" /* 1508 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import MagicWandIcon from "MagicWandIcon" /* 10969 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 14715 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14721 */;
+import getIconSize from "getIconSize" /* 14722 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 14724 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14726 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -39,8 +39,8 @@ const memoResult = react.memo(function ConjureYouScreenButton() {
     const tmp2Result = ConjureWorkingWandDefault;
     tmp7Result = tmp7(tmp2Result, obj3);
   }
-  const intl = tmp5(1113).intl;
-  return <tmp8 IconComponent={MagicWandIcon.MagicWandIcon} icon={tmp7Result} accessibilityLabel={accessibilityLabel} label={intl.string(_modDef4443.uk6jhJ)} onPress={openConjureProjectsSheetDefault} showRedDot={hasBadge} dotStyle={tmp.dot} />;
+  const intl = tmp5(1114).intl;
+  return <tmp8 IconComponent={MagicWandIcon.MagicWandIcon} icon={tmp7Result} accessibilityLabel={accessibilityLabel} label={intl.string(_modDef4451.uk6jhJ)} onPress={openConjureProjectsSheetDefault} showRedDot={hasBadge} dotStyle={tmp.dot} />;
 });
 const result = size.fileFinishedImporting("modules/conjure/title_bar/native/ConjureYouScreenButton.tsx");
 

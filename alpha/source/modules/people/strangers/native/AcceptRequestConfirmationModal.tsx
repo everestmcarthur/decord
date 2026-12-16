@@ -1,17 +1,17 @@
-// Module ID: 10701
-// Function ID: 10702
+// Module ID: 10707
+// Function ID: 10708
 // Name: AcceptRequestConfirmationModal
-// Dependencies: [19, 17, 21, 5307, 575, 5858, 1113, 5733, 5826, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5863, 1114, 5738, 5831, 2]
 // Exports: default
 
-// Module 10701 (AcceptRequestConfirmationModal)
+// Module 10707 (AcceptRequestConfirmationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import AlertDefault from "Alert" /* 5858 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import AlertDefault from "Alert" /* 5863 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -35,8 +35,8 @@ export default function AcceptRequestConfirmationModal(onConfirm) {
   const onCancel = onConfirm.onCancel;
   const tmp = closure_6();
   let obj = {
-    confirmText: intl.string(onConfirm(1113).t.MMlhsr),
-    cancelText: intl2.string(onConfirm(1113).t["ETE/oC"]),
+    confirmText: intl.string(onConfirm(1114).t.MMlhsr),
+    cancelText: intl2.string(onConfirm(1114).t["ETE/oC"]),
     onConfirm() {
       onConfirm();
       const obj = AlertActionCreatorsDefault;
@@ -46,16 +46,16 @@ export default function AcceptRequestConfirmationModal(onConfirm) {
     children: closure_5(View, obj2)
   };
   const tmp2 = AlertDefault;
-  intl = onConfirm(1113).intl;
-  intl2 = onConfirm(1113).intl;
+  intl = onConfirm(1114).intl;
+  intl2 = onConfirm(1114).intl;
   obj2 = { style: tmp.bodyText, children: items };
-  const obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.text, children: intl3.string(onConfirm(1113).t.eJzSDT) };
-  const Text = onConfirm(5826).Text;
-  intl3 = onConfirm(1113).intl;
+  const obj3 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.text, children: intl3.string(onConfirm(1114).t.eJzSDT) };
+  const Text = onConfirm(5831).Text;
+  intl3 = onConfirm(1114).intl;
   items = [closure_4(Text, obj3), ];
-  const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: intl4.string(onConfirm(1113).t.GB4jUw) };
-  const Text2 = onConfirm(5826).Text;
-  intl4 = onConfirm(1113).intl;
+  const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.text, children: intl4.string(onConfirm(1114).t.GB4jUw) };
+  const Text2 = onConfirm(5831).Text;
+  intl4 = onConfirm(1114).intl;
   items[1] = closure_4(Text2, obj4);
   return closure_4(tmp2, obj);
 };

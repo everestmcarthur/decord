@@ -1,10 +1,10 @@
 // Module ID: 14403
 // Function ID: 14404
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 14403 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "36c8026692f0100ddc2eec99f22f90e0", name: "FrameEffect09_4", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/vc_effects/min/premium", scales: [1], hash: "932122f1f10bf866624a0745e19c4b07", name: "FrameEffect02_5", type: "lottiejson" });

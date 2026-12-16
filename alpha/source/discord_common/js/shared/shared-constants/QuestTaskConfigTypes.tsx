@@ -1,9 +1,9 @@
-// Module ID: 9785
-// Function ID: 9786
+// Module ID: 9791
+// Function ID: 9792
 // Name: QuestTaskConfigTypes
 // Dependencies: [2]
 
-// Module 9785 (QuestTaskConfigTypes)
+// Module 9791 (QuestTaskConfigTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestTaskConfigTypes.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 11688
-// Function ID: 11689
+// Module ID: 11694
+// Function ID: 11695
 // Name: ForLaterMessageCard
-// Dependencies: [5, 19, 17, 5239, 1071, 21, 5307, 575, 6923, 7038, 5826, 1113, 8172, 6043, 11689, 11693, 5873, 1258, 11679, 2175, 11694, 11695, 504, 11703, 10128, 10130, 2]
+// Dependencies: [5, 19, 17, 5242, 1071, 21, 5310, 575, 6929, 7044, 5831, 1114, 8178, 6048, 11695, 11699, 5878, 1259, 11685, 2176, 11700, 11701, 504, 11709, 10134, 10136, 2]
 
-// Module 11688 (ForLaterMessageCard)
+// Module 11694 (ForLaterMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SavedMessageHelpers from "SavedMessageHelpers" /* 11689 */;
+import SavedMessageHelpers from "SavedMessageHelpers" /* 11695 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2;
@@ -24,7 +24,7 @@ let metroImportDefault;
 let obj2;
 let tmp6;
 let unpackModuleId;
-const AssetRegistryDefault = tmp6(6043);
+const AssetRegistryDefault = tmp6(6048);
 class ForLaterDeletedMessageCard {
   constructor(savedMessage) {
     let IconButton;
@@ -38,30 +38,30 @@ class ForLaterDeletedMessageCard {
     let obj = { variant: "primary", border: "subtle", shadow: "none", style: items, children: items1 };
     items = [, ];
     ({ card: arr[0], deletedCard: arr[1] } = tmp);
-    const Card = savedMessage(6923).Card;
+    const Card = savedMessage(6929).Card;
     const obj2 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    const CircleErrorIcon = savedMessage(7038).CircleErrorIcon;
+    const CircleErrorIcon = savedMessage(7044).CircleErrorIcon;
     items1 = [closure_10(CircleErrorIcon, obj2), , ];
     const obj3 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", style: tmp.deletedText, children: stringResult };
-    const Text = savedMessage(5826).Text;
+    const Text = savedMessage(5831).Text;
     const tmp2 = closure_11;
     if (null != savedMessage.saveData.dueAt) {
-      const intl2 = tmp3(1113).intl;
-      stringResult = intl2.string(tmp3(1113).t["wuQm+j"]);
+      const intl2 = tmp3(1114).intl;
+      stringResult = intl2.string(tmp3(1114).t["wuQm+j"]);
     } else {
-      const intl = tmp3(1113).intl;
-      stringResult = intl.string(tmp3(1113).t.o572Fe);
+      const intl = tmp3(1114).intl;
+      stringResult = intl.string(tmp3(1114).t.o572Fe);
     }
     items1[1] = closure_10(Text, obj3);
     const obj4 = { style: tmp.deletedActionButton, children: closure_10(IconButton, obj5) };
-    IconButton = tmp3(8172).IconButton;
-    const intl3 = tmp3(1113).intl;
+    IconButton = tmp3(8178).IconButton;
+    const intl3 = tmp3(1114).intl;
     const string = intl3.string;
     const tmp8 = View;
     if (null != savedMessage.saveData.dueAt) {
-      SvXS1Z = tmp3(1113).t["a6gcZ/"];
+      SvXS1Z = tmp3(1114).t["a6gcZ/"];
     } else {
-      SvXS1Z = tmp3(1113).t.SvXS1Z;
+      SvXS1Z = tmp3(1114).t.SvXS1Z;
     }
     obj5 = {
       variant: "secondary",
@@ -108,7 +108,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: "JSON" };
+                    return { value: "IconComponent", done: "IconComponent" };
                   }
                 } else {
                   try {
@@ -195,7 +195,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
                       }
                       track(FOR_LATER_SAVED_MESSAGE_JUMP, obj7);
                       c2 = 3;
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } catch (tmp25) {
                     c2 = 3;
@@ -221,7 +221,7 @@ const memoResult = react.memo(function ForLaterMessageCard(savedMessage) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp7) {
         c0 = 3;
         throw tmp7;

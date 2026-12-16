@@ -1,23 +1,23 @@
-// Module ID: 12077
-// Function ID: 12078
+// Module ID: 12136
+// Function ID: 12137
 // Name: ConversationListScreen
-// Dependencies: [5, 32, 19, 17, 12062, 5871, 21, 5307, 575, 12078, 5826, 1113, 1509, 1634, 12082, 504, 11, 12061, 12065, 7691, 2]
+// Dependencies: [5, 32, 19, 17, 12122, 5876, 21, 5310, 575, 12137, 5831, 1114, 1510, 1635, 12141, 504, 11, 12121, 12124, 7697, 2]
 // Exports: default
 
-// Module 12077 (ConversationListScreen)
+// Module 12136 (ConversationListScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12065 */;
-import ConversationListItemDefault from "ConversationListItem" /* 12078 */;
+import intl2 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12124 */;
+import ConversationListItemDefault from "ConversationListItem" /* 12137 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12062 */;
-import ConversationConstants from "ConversationConstants" /* 5871 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12122 */;
+import ConversationConstants from "ConversationConstants" /* 5876 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -72,14 +72,14 @@ export default function ConversationListScreen() {
   let stateFromStores1;
   let tmp16;
   const tmp = channelId;
-  let obj = channelId(1509);
+  let obj = channelId(1510);
   const params = obj.useRoute().params;
   channelId = params.channelId;
   let guildId = params.guildId;
-  const bottom = guildId(1634)().bottom;
+  const bottom = guildId(1635)().bottom;
   let tmp3 = closure_14(bottom);
   dependencyMap = tmp3;
-  let obj2 = channelId(12082);
+  let obj2 = channelId(12141);
   const conversationBackoffRef = obj2.useConversationBackoffRef();
   let obj3 = react;
   const tmp5 = first(react.useState(false), 2);
@@ -129,7 +129,7 @@ export default function ConversationListScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c2;
@@ -187,7 +187,7 @@ export default function ConversationListScreen() {
         current2.succeed();
         closure_1_5(false);
         ref = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp22) {
         if (0 === c2) {
           ref = 3;
@@ -259,7 +259,7 @@ export default function ConversationListScreen() {
   }, items9);
   obj8 = { data: memo, renderItem, keyExtractor, contentContainerStyle: tmp3.content, scrollIndicatorInsets: { bottom }, onEndReached: tmp16, ListEmptyComponent, ListFooterComponent: memo1, onViewableItemsChanged: callback1, viewabilityConfig };
   tmp16 = undefined;
-  FlashList = tmp(7691).FlashList;
+  FlashList = tmp(7697).FlashList;
   const tmp15 = memo;
   if (stateFromStores) {
     tmp16 = callback;

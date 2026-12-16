@@ -1,11 +1,11 @@
-// Module ID: 14046
-// Function ID: 14047
+// Module ID: 14053
+// Function ID: 14054
 // Name: GiftingBadgeConstants
-// Dependencies: [8976, 2]
+// Dependencies: [8982, 2]
 // Exports: getNextTierForProgress, getRemainingGiftsToNextTier, getTierForProgress
 
-// Module 14046 (GiftingBadgeConstants)
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
+// Module 14053 (GiftingBadgeConstants)
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
 import size from "module_2" /* 2 */;
 
 let closure_0 = BadgeDirectoryStore.getSingleRequirementThreshold;

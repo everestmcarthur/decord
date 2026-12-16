@@ -1,24 +1,24 @@
-// Module ID: 10620
-// Function ID: 10621
+// Module ID: 10626
+// Function ID: 10627
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7816, 1391, 1071, 1073, 8860, 21, 575, 5307, 9606, 8866, 10621, 10625, 7731, 7758, 1258, 5877, 10573, 10626, 5479, 6017, 1113, 8418, 14024, 5362, 5826, 14050, 14055, 2]
+// Dependencies: [5, 19, 17, 7822, 1392, 1071, 1073, 8866, 21, 575, 5310, 9612, 8872, 10627, 10631, 7737, 7764, 1259, 5882, 10579, 10632, 5482, 6022, 1114, 8424, 14031, 5365, 5831, 14057, 14062, 2]
 // Exports: PremiumGiftWishlistBanner
 
-// Module 10620 (PremiumGiftWishlistBanner)
+// Module 10626 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5877 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7816 */;
-import Constants2 from "Constants" /* 8860 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10625 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5882 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7822 */;
+import Constants2 from "Constants" /* 8866 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10631 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, sku;
@@ -155,7 +155,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp23) {
           c2 = 3;
           throw tmp23;

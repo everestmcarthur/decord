@@ -1,16 +1,16 @@
-// Module ID: 20540
-// Function ID: 20541
+// Module ID: 20560
+// Function ID: 20561
 // Name: InteractionModalManager
-// Dependencies: [5, 8505, 1071, 20541, 2125, 1258, 20542, 16597, 5499, 20545, 7684, 2]
+// Dependencies: [5, 8511, 1071, 20561, 2126, 1259, 20562, 16610, 5502, 20565, 7690, 2]
 
-// Module 20540 (InteractionModalManager)
+// Module 20560 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16597 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20542 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16610 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20562 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import InteractionStore from "InteractionStore" /* 8505 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import InteractionStore from "InteractionStore" /* 8511 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, iFrameModal;
@@ -31,7 +31,7 @@ let obj = function _handleInteractionModalCreate() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _handleInteractionModalCreate() {
             obj = closure_130_1(closure_130_2[5]);
             obj.track(closure_130_5.OPEN_MODAL, obj6);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp19) {
           c4 = 3;

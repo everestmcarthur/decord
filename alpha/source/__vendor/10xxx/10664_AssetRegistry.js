@@ -1,10 +1,10 @@
 // Module ID: 10664
 // Function ID: 10665
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 10664 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/coffee", scales: [1], hash: "483f1103b0ab3279c254b272271fe931", name: "coffee-loop", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/cake", scales: [1], hash: "3d92deece48f713748cdac87fabc3f16", name: "cake-loop", type: "lottiejson" });

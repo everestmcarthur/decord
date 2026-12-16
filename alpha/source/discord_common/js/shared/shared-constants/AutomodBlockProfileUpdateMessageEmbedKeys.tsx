@@ -1,9 +1,9 @@
-// Module ID: 8496
-// Function ID: 8497
+// Module ID: 8502
+// Function ID: 8503
 // Name: AutomodBlockProfileUpdateMessageEmbedKeys
 // Dependencies: [2]
 
-// Module 8496 (AutomodBlockProfileUpdateMessageEmbedKeys)
+// Module 8502 (AutomodBlockProfileUpdateMessageEmbedKeys)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodBlockProfileUpdateMessageEmbedKeys.tsx");

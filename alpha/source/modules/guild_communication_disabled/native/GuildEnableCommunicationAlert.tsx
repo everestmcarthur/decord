@@ -1,21 +1,21 @@
-// Module ID: 12604
-// Function ID: 12605
+// Module ID: 12663
+// Function ID: 12664
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1389, 5222, 1071, 21, 5307, 8557, 5835, 1258, 12603, 6017, 1113, 5858, 5826, 5921, 10780, 2]
+// Dependencies: [5, 32, 19, 17, 1390, 5225, 1071, 21, 5310, 8563, 5840, 1259, 12662, 6022, 1114, 5863, 5831, 5926, 10786, 2]
 // Exports: default
 
-// Module 12604 (GuildEnableCommunicationAlert)
+// Module 12663 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CountDownDefault from "CountDown" /* 10780 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import CountDownDefault from "CountDown" /* 10786 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5222 */;
+import UserStore from "UserStore" /* 1390 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5225 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -68,7 +68,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
       const tmp26 = c1(c2[13]);
       intl2 = tmp(c2[14]).intl;
       open2("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj8);
-      await "JSON";
+      await "IconComponent";
       const obj6 = { text: intl.string(tmp(c2[14]).t.fEptJP), variant: "critical" };
       const open = c1(c2[13]).open;
       const tmp8 = c1(c2[13]);
@@ -80,41 +80,41 @@ export default function GuildEnableCommunicationAlert(guildId) {
   const tmp2 = closure_12();
   dependencyMap = tmp2;
   const tmp3 = userId;
-  let closure_3 = obj(userId(8557)(userId, guildId), 1)[0];
-  userId(5835)(() => {
+  let closure_3 = obj(userId(8563)(userId, guildId), 1)[0];
+  userId(5840)(() => {
     obj = AnalyticsUtilsDefault;
     const obj2 = { type: metroImportDefault, guild_id: guildId, other_user_id: userId };
     obj.track(constants.OPEN_MODAL, obj2);
   });
   obj = {
-    title: intl.string(guildId(1113).t["+ZD3ou"]),
+    title: intl.string(guildId(1114).t["+ZD3ou"]),
     style: tmp2.wrapper,
-    cancelText: intl2.string(guildId(1113).t["ETE/oC"]),
+    cancelText: intl2.string(guildId(1114).t["ETE/oC"]),
     onClose,
     onCancel,
-    confirmText: intl3.string(tmp9(1113).t.qXtNtS),
+    confirmText: intl3.string(tmp9(1114).t.qXtNtS),
     onConfirm: function handleConfirmRemoveTimeout() {
       return obj(...arguments);
     },
     children: tmp11(tmp12, obj2)
   };
-  const tmp7 = userId(5858);
+  const tmp7 = userId(5863);
   const merged1 = Object.assign(merged);
-  intl = guildId(1113).intl;
-  intl2 = guildId(1113).intl;
+  intl = guildId(1114).intl;
+  intl2 = guildId(1114).intl;
   onClose = undefined;
   if (merged != null) {
     onClose = merged.onClose;
   }
-  intl3 = tmp9(1113).intl;
+  intl3 = tmp9(1114).intl;
   obj2 = { style: tmp2.body, children: items };
   const obj3 = { style: tmp2.description, variant: "body-sm/medium", children: format(prop, obj4) };
-  const Text = tmp9(5826).Text;
-  const intl4 = tmp9(1113).intl;
+  const Text = tmp9(5831).Text;
+  const intl4 = tmp9(1114).intl;
   format = intl4.format;
-  prop = tmp9(1113).t["t+abNU"];
+  prop = tmp9(1114).t["t+abNU"];
   const user = UserStore.getUser(userId);
-  const tmp3Result = tmp3(5921);
+  const tmp3Result = tmp3(5926);
   let str = tmp3Result.getName(guildId, null, user);
   tmp11 = closure_11;
   tmp12 = View;
@@ -136,11 +136,11 @@ export default function GuildEnableCommunicationAlert(guildId) {
     }
   };
   items = [tmp6(Text, obj3), ];
-  const obj5 = { style: items1, variant: "body-sm/medium", children: intl5.format(tmp9(1113).t.KtENkK, obj6) };
+  const obj5 = { style: items1, variant: "body-sm/medium", children: intl5.format(tmp9(1114).t.KtENkK, obj6) };
   items1 = [, ];
   ({ cta: arr2[0], description: arr2[1] } = tmp2);
-  const Text2 = tmp9(5826).Text;
-  intl5 = tmp9(1113).intl;
+  const Text2 = tmp9(5831).Text;
+  intl5 = tmp9(1114).intl;
   obj6 = { link };
   items[1] = closure_10(Text2, obj5);
   return closure_10(tmp7, obj);

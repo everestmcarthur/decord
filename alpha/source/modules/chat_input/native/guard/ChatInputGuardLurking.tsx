@@ -1,21 +1,21 @@
-// Module ID: 13555
-// Function ID: 13556
+// Module ID: 13564
+// Function ID: 13565
 // Name: ChatInputGuardLurking
-// Dependencies: [19, 5240, 5155, 13058, 1071, 21, 504, 1099, 5685, 11728, 10809, 1197, 9081, 6699, 6703, 13548, 1113, 2]
+// Dependencies: [19, 5243, 5162, 13117, 1071, 21, 504, 1100, 5690, 11734, 10815, 1198, 9087, 6705, 6709, 13557, 1114, 2]
 
-// Module 13555 (ChatInputGuardLurking)
+// Module 13564 (ChatInputGuardLurking)
 import Fragment from "Fragment" /* 21 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
-import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6703 */;
-import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9081 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10809 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11728 */;
-import ChatInputConstants from "ChatInputConstants" /* 13058 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
+import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6709 */;
+import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9087 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10815 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11734 */;
+import ChatInputConstants from "ChatInputConstants" /* 13117 */;
 import react from "react" /* 19 */;
-import LurkingStore from "LurkingStore" /* 5240 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import LurkingStore from "LurkingStore" /* 5243 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -99,40 +99,40 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
     type = lurkingSource.type;
   }
   if (type === constants2.DIRECTORY_ENTRY) {
-    guildId(13548);
-    const intl9 = tmp2(1113).intl;
-    const intl10 = tmp2(1113).intl;
-    const intl11 = tmp2(1113).intl;
-    tmp15Result = <tmp14 type="button-action" message={intl9.string(tmp2(1113).t.G42YmG)} buttonSecondaryText={intl10.string(tmp2(1113).t.GlKb5i)} buttonSecondaryOnPress={callback} buttonPrimaryText={intl11.string(tmp2(1113).t.RLch70)} buttonPrimaryOnPress={callback2} />;
+    guildId(13557);
+    const intl9 = tmp2(1114).intl;
+    const intl10 = tmp2(1114).intl;
+    const intl11 = tmp2(1114).intl;
+    tmp15Result = <tmp14 type="button-action" message={intl9.string(tmp2(1114).t.G42YmG)} buttonSecondaryText={intl10.string(tmp2(1114).t.GlKb5i)} buttonSecondaryOnPress={callback} buttonPrimaryText={intl11.string(tmp2(1114).t.RLch70)} buttonPrimaryOnPress={callback2} />;
   } else {
     let obj9;
     const tmp15 = jsx;
-    const tmp17 = guildId(13548);
+    const tmp17 = guildId(13557);
     if (null != channel.pendingGameProfileReturn) {
-      let obj3 = { type: "button-action", message: intl6.string(tmp2(1113).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1113).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1113).t.RLch70), buttonPrimaryOnPress: callback2 };
-      intl6 = tmp2(1113).intl;
-      intl7 = tmp2(1113).intl;
+      let obj3 = { type: "button-action", message: intl6.string(tmp2(1114).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1114).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1114).t.RLch70), buttonPrimaryOnPress: callback2 };
+      intl6 = tmp2(1114).intl;
+      intl7 = tmp2(1114).intl;
       ({ onReturnToGameProfile: obj4.buttonSecondaryOnPress, isReturning: obj4.buttonSecondaryLoading } = channel.pendingGameProfileReturn);
-      intl8 = tmp2(1113).intl;
+      intl8 = tmp2(1114).intl;
       obj9 = obj3;
     } else if (isReadonlyAnnouncementsChannel) {
-      let obj5 = { type: "button-action", message: intl3.string(tmp2(1113).t.Hl0Mqh), buttonSecondaryText: stringResult, buttonSecondaryOnPress: tmp10, buttonPrimaryText: intl5.string(tmp2(1113).t["3aOv+h"]), buttonPrimaryOnPress: callback1 };
-      intl3 = tmp2(1113).intl;
+      let obj5 = { type: "button-action", message: intl3.string(tmp2(1114).t.Hl0Mqh), buttonSecondaryText: stringResult, buttonSecondaryOnPress: tmp10, buttonPrimaryText: intl5.string(tmp2(1114).t["3aOv+h"]), buttonPrimaryOnPress: callback1 };
+      intl3 = tmp2(1114).intl;
       stringResult = undefined;
       if (isLurking) {
-        const intl4 = tmp2(1113).intl;
-        stringResult = intl4.string(tmp2(1113).t.VJlc0S);
+        const intl4 = tmp2(1114).intl;
+        stringResult = intl4.string(tmp2(1114).t.VJlc0S);
       }
       tmp10 = undefined;
       if (isLurking) {
         tmp10 = callback2;
       }
-      intl5 = tmp2(1113).intl;
+      intl5 = tmp2(1114).intl;
       obj9 = obj5;
     } else {
-      obj9 = { type: "button-action", message: intl.string(tmp2(1113).t.G42YmG), buttonPrimaryText: intl2.string(tmp2(1113).t.RLch70), buttonPrimaryOnPress: callback2 };
-      intl = tmp2(1113).intl;
-      intl2 = tmp2(1113).intl;
+      obj9 = { type: "button-action", message: intl.string(tmp2(1114).t.G42YmG), buttonPrimaryText: intl2.string(tmp2(1114).t.RLch70), buttonPrimaryOnPress: callback2 };
+      intl = tmp2(1114).intl;
+      intl2 = tmp2(1114).intl;
     }
     tmp15Result = tmp15(tmp17, obj9);
   }

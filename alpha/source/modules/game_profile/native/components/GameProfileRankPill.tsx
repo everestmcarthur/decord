@@ -1,18 +1,18 @@
-// Module ID: 9521
-// Function ID: 9522
+// Module ID: 9527
+// Function ID: 9528
 // Name: GameProfileRankPill
-// Dependencies: [19, 17, 21, 5307, 575, 9522, 5826, 1113, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 9528, 5831, 1114, 2]
 // Exports: default
 
-// Module 9521 (GameProfileRankPill)
+// Module 9527 (GameProfileRankPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TrophyIcon2 from "TrophyIcon" /* 9522 */;
+import intl2 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TrophyIcon2 from "TrophyIcon" /* 9528 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

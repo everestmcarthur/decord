@@ -1,11 +1,11 @@
-// Module ID: 13995
-// Function ID: 13996
+// Module ID: 14002
+// Function ID: 14003
 // Name: useConjureShareLinksEnabled
-// Dependencies: [32, 5, 19, 7878, 2]
+// Dependencies: [32, 5, 19, 7884, 2]
 // Exports: default
 
-// Module 13995 (useConjureShareLinksEnabled)
-import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
+// Module 14002 (useConjureShareLinksEnabled)
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -31,7 +31,7 @@ let obj = function _readShareLinksEnabled() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c4;
@@ -139,7 +139,7 @@ export default function useConjureShareLinksEnabled(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -179,7 +179,7 @@ export default function useConjureShareLinksEnabled(arg0) {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp24) {
             c3 = 3;
@@ -217,7 +217,7 @@ export default function useConjureShareLinksEnabled(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -261,7 +261,7 @@ export default function useConjureShareLinksEnabled(arg0) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp26) {
           c3 = 3;

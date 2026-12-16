@@ -1,15 +1,15 @@
-// Module ID: 13332
-// Function ID: 13333
+// Module ID: 13389
+// Function ID: 13390
 // Name: ChatInputScrimGradient
-// Dependencies: [19, 17, 21, 5472, 5817, 575, 1089, 5853, 2]
+// Dependencies: [19, 17, 21, 5475, 5822, 575, 1089, 5858, 2]
 // Exports: ChatInputScrimGradient, useChatInputFloatingOverlayStyle
 
-// Module 13332 (ChatInputScrimGradient)
+// Module 13389 (ChatInputScrimGradient)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5472 */;
-import useToken2 from "useToken" /* 5817 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5475 */;
+import useToken2 from "useToken" /* 5822 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp4;
-const LinearGradientDefault = tmp4(5853);
+const LinearGradientDefault = tmp4(5858);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let result = size.fileFinishedImporting("modules/chat_input/native/ChatInputScrimGradient.tsx");

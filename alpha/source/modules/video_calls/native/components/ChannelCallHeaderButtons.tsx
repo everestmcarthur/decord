@@ -1,22 +1,22 @@
-// Module ID: 14626
-// Function ID: 14627
+// Module ID: 14636
+// Function ID: 14637
 // Name: ChannelCallHeaderButtons
-// Dependencies: [19, 2137, 21, 504, 14517, 1113, 14627, 5666, 9998, 9999, 14628, 5869, 2]
+// Dependencies: [19, 2138, 21, 504, 14527, 1114, 14637, 5671, 10004, 10005, 14638, 5874, 2]
 // Exports: CameraButton, GridButton
 
-// Module 14626 (ChannelCallHeaderButtons)
+// Module 14636 (ChannelCallHeaderButtons)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1113 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5666 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5869 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 9998 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 9999 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14517 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14627 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14628 */;
+import intl2 from "intl" /* 1114 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5671 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10004 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 10005 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14527 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14637 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14638 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -33,7 +33,7 @@ export function CameraButton() {
   let tmp4 = null;
   if (stateFromStoresObject.isVideoEnabled) {
     ChannelCallNavigatorIconDefault;
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     tmp4 = <tmp7 accessibilityLabel={intl.string(intl2.t["t9eQ/g"])} source={AssetRegistryDefault} onPress={function handleCamera() {
       const keys = Object.keys(importDefault);
       const found = keys.find((item) => item !== closure_1_0);
@@ -53,8 +53,8 @@ export function GridButton(channel) {
     tmp4 = null;
     if (!tmp3) {
       ChannelCallNavigatorIconDefault;
-      const intl = channel(1113).intl;
-      tmp4 = <tmpResult accessibilityLabel={intl.string(channel(1113).t.HK4JIu)} source={AssetRegistryDefault2} onPress={function onPress() {
+      const intl = channel(1114).intl;
+      tmp4 = <tmpResult accessibilityLabel={intl.string(channel(1114).t.HK4JIu)} source={AssetRegistryDefault2} onPress={function onPress() {
         const obj = ChannelRTCActionCreatorsDefault;
         return obj.selectParticipant(channel.id, null);
       }} disableBackground />;

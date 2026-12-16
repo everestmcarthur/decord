@@ -1,14 +1,14 @@
-// Module ID: 17785
-// Function ID: 17786
+// Module ID: 17801
+// Function ID: 17802
 // Name: FriendOnlineNotificationUtils
-// Dependencies: [5252, 1071, 5130, 1258, 2]
+// Dependencies: [5255, 1071, 5138, 1259, 2]
 // Exports: onFriendOnlineNotificationSettingsChanged, onNotifyFriendsOnComeOnlineSettingsChanged
 
-// Module 17785 (FriendOnlineNotificationUtils)
+// Module 17801 (FriendOnlineNotificationUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import NotificationConstants from "NotificationConstants" /* 5252 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import NotificationConstants from "NotificationConstants" /* 5255 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

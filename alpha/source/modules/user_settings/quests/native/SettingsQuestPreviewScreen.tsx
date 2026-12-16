@@ -1,23 +1,23 @@
-// Module ID: 17401
-// Function ID: 17402
+// Module ID: 17417
+// Function ID: 17418
 // Name: SettingsQuestPreviewScreen
-// Dependencies: [32, 19, 17, 9773, 1193, 21, 575, 5307, 1507, 504, 17402, 17404, 1113, 8947, 9357, 9809, 572, 17405, 9358, 13727, 17411, 2]
+// Dependencies: [32, 19, 17, 9779, 1194, 21, 575, 5310, 1508, 504, 17418, 17420, 1114, 8953, 9363, 9815, 572, 17421, 9364, 13734, 17427, 2]
 // Exports: default
 
-// Module 17401 (SettingsQuestPreviewScreen)
+// Module 17417 (SettingsQuestPreviewScreen)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import QuestActionCreators from "QuestActionCreators" /* 9809 */;
-import QuestCardPreview from "QuestCardPreview" /* 17402 */;
-import QuestEmbedPreview from "QuestEmbedPreview" /* 17404 */;
+import intl5 from "intl" /* 1114 */;
+import QuestActionCreators from "QuestActionCreators" /* 9815 */;
+import QuestCardPreview from "QuestCardPreview" /* 17418 */;
+import QuestEmbedPreview from "QuestEmbedPreview" /* 17420 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestStore from "QuestStore" /* 9773 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import QuestStore from "QuestStore" /* 9779 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -152,13 +152,13 @@ export default function SettingsQuestPreviewScreen() {
     }
     const items1 = [obj, , , ];
     const obj3 = { id: "bar", label: intl2.string(intl5.t.uL4oBf), page: callback2() };
-    intl2 = tmp(1113).intl;
+    intl2 = tmp(1114).intl;
     items1[1] = obj3;
     const obj4 = { id: "card", label: intl3.string(intl5.t.MAvIf1), page: callback() };
-    intl3 = tmp(1113).intl;
+    intl3 = tmp(1114).intl;
     items1[2] = obj4;
     const obj5 = { id: "embed", label: intl4.string(intl5.t.AswoU2), page: callback1() };
-    intl4 = tmp(1113).intl;
+    intl4 = tmp(1114).intl;
     items1[3] = obj5;
     return items1;
   }, items5);

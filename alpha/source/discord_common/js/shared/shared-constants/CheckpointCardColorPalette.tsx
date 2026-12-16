@@ -1,9 +1,9 @@
-// Module ID: 6260
-// Function ID: 6261
+// Module ID: 6266
+// Function ID: 6267
 // Name: CheckpointCardColorPalette
 // Dependencies: [2]
 
-// Module 6260 (CheckpointCardColorPalette)
+// Module 6266 (CheckpointCardColorPalette)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointCardColorPalette.tsx");

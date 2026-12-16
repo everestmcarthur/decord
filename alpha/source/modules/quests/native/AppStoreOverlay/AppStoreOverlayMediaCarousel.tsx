@@ -1,21 +1,21 @@
-// Module ID: 9964
-// Function ID: 9965
+// Module ID: 9970
+// Function ID: 9971
 // Name: AppStoreOverlayMediaCarousel
-// Dependencies: [32, 19, 17, 5308, 1082, 21, 575, 5307, 9965, 9966, 1113, 6022, 504, 9023, 9526, 9812, 9823, 7088, 2]
+// Dependencies: [32, 19, 17, 5311, 1082, 21, 575, 5310, 9971, 9972, 1114, 6027, 504, 9029, 9532, 9818, 9829, 7094, 2]
 // Exports: default
 
-// Module 9964 (AppStoreOverlayMediaCarousel)
+// Module 9970 (AppStoreOverlayMediaCarousel)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import AnalyticsActions from "AnalyticsActions" /* 9812 */;
-import AppStoreOverlayMediaSize from "AppStoreOverlayMediaSize" /* 9965 */;
-import openAppStoreOverlayMediaModal from "openAppStoreOverlayMediaModal" /* 9966 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import AppStoreOverlayMediaSize from "AppStoreOverlayMediaSize" /* 9971 */;
+import openAppStoreOverlayMediaModal from "openAppStoreOverlayMediaModal" /* 9972 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -307,9 +307,9 @@ export default function AppStoreOverlayMediaCarousel(media) {
           if (num5 !== current) {
             const obj = { carouselType: AnalyticsActions.AppStoreOverlayCarouselTypes.MEDIA, scrollingDirection: LEFT, carouselPosition: num5, carouselSize: tmp15 };
             if (num5 > current) {
-              LEFT = tmp12(9823).HorizontalScrollingDirection.RIGHT;
+              LEFT = tmp12(9829).HorizontalScrollingDirection.RIGHT;
             } else {
-              LEFT = tmp12(9823).HorizontalScrollingDirection.LEFT;
+              LEFT = tmp12(9829).HorizontalScrollingDirection.LEFT;
             }
             tmp(obj);
             tmp11.current = num5;

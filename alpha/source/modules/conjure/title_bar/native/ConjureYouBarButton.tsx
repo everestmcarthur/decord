@@ -1,24 +1,24 @@
-// Module ID: 18863
-// Function ID: 18864
+// Module ID: 18879
+// Function ID: 18880
 // Name: ConjureYouBarButton
-// Dependencies: [19, 17318, 21, 5307, 575, 14721, 14705, 1507, 18864, 14714, 10963, 14716, 2]
+// Dependencies: [19, 17332, 21, 5310, 575, 14731, 14715, 1508, 18880, 14724, 10969, 14726, 2]
 
-// Module 18863 (ConjureYouBarButton)
+// Module 18879 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1507 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14705 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14716 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14721 */;
-import YouBarConstants from "YouBarConstants" /* 17318 */;
-import YouBarButtonDefault from "YouBarButton" /* 18864 */;
+import Link from "Link" /* 1508 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 14715 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14726 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14731 */;
+import YouBarConstants from "YouBarConstants" /* 17332 */;
+import YouBarButtonDefault from "YouBarButton" /* 18880 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp5;
-const MagicWandIcon2 = tmp5(10963);
+const MagicWandIcon2 = tmp5(10969);
 function confirmUnpin() {
   confirmConjureYouBarPinDefault(false);
 }
@@ -43,7 +43,7 @@ const memoResult = react.memo(function ConjureYouBarButton(hasNameplate) {
   YouBarButtonDefault;
   if (working) {
     const obj3 = { size: YOU_BAR_BUTTON_ICON_SIZE, paused: !isFocused };
-    tmp7Result = tmp7(tmp2(14714), obj3);
+    tmp7Result = tmp7(tmp2(14724), obj3);
   } else {
     const obj4 = { size: "custom", style: tmp.icon, color: str };
     str = undefined;

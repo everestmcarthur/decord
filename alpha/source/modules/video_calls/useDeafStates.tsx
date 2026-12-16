@@ -1,13 +1,13 @@
-// Module ID: 14612
-// Function ID: 14613
+// Module ID: 14622
+// Function ID: 14623
 // Name: useDeafStates
-// Dependencies: [502, 2137, 5508, 504, 2]
+// Dependencies: [502, 2138, 5511, 504, 2]
 // Exports: default, getDeafStates
 
-// Module 14612 (useDeafStates)
+// Module 14622 (useDeafStates)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

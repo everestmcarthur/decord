@@ -1,11 +1,11 @@
-// Module ID: 14001
-// Function ID: 14002
+// Module ID: 14008
+// Function ID: 14009
 // Name: conjureShareLinkMaxAges
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: conjureShareLinkMaxAgeLabel
 
-// Module 14001 (conjureShareLinkMaxAges)
-import intl4 from "intl" /* 1113 */;
+// Module 14008 (conjureShareLinkMaxAges)
+import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 3600;

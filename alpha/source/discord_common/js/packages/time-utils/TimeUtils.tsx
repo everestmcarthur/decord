@@ -1,14 +1,14 @@
-// Module ID: 5519
-// Function ID: 5520
+// Module ID: 5524
+// Function ID: 5525
 // Name: TimeUtils
-// Dependencies: [5, 5520, 569, 5521, 2]
+// Dependencies: [5, 5525, 569, 5526, 2]
 // Exports: convertMinutesToGivenTimeUnit, getTimeAndUnit, getTimeUnit
 
-// Module 5519 (TimeUtils)
+// Module 5524 (TimeUtils)
 import navigationStart from "navigationStart" /* 569 */;
-import createFindDefault from "createFind" /* 5521 */;
+import createFindDefault from "createFind" /* 5526 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_5520 from "module_5520" /* 5520 */;
+import module_5525 from "module_5525" /* 5525 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, importDefault, max;
@@ -262,7 +262,7 @@ class StopWatch {
     if (timestampProducer === undefined) {
       tmp = obj2;
     }
-    const merged = Object.assign({ startTime: "fileBytes", timePassed: false });
+    const merged = Object.assign({ startTime: "exports", timePassed: false });
     merged.timestampProducer = tmp;
     return merged;
   }
@@ -315,7 +315,7 @@ class StopWatch {
   }
   static startNew() {
     if (typeof StopWatch === "function") {
-      const merged = Object.assign({ startTime: "fileBytes", timePassed: false });
+      const merged = Object.assign({ startTime: "exports", timePassed: false });
       merged.timestampProducer = obj2;
       merged.start();
       return merged;
@@ -341,7 +341,7 @@ class TimeOut {
   constructor(timeout) {
     if (typeof StopWatch === "function") {
       const merged = Object.assign({ watch: null });
-      const merged1 = Object.assign({ startTime: "fileBytes", timePassed: false });
+      const merged1 = Object.assign({ startTime: "exports", timePassed: false });
       merged1.timestampProducer = obj2;
       merged[0] = merged1;
       merged.timeout = timeout;
@@ -374,7 +374,7 @@ class TimeOut {
       const self = this;
       if (typeof StopWatch === "function") {
         const merged = Object.assign({ watch: null });
-        const merged1 = Object.assign({ startTime: "fileBytes", timePassed: false });
+        const merged1 = Object.assign({ startTime: "exports", timePassed: false });
         merged1.timestampProducer = obj2;
         merged[0] = merged1;
         merged.timeout = timeout;
@@ -402,7 +402,7 @@ class TimeOut {
           obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -504,7 +504,7 @@ class DurationEnabled {
         tmp = obj2;
       }
       const obj = Object.create(tmp2);
-      const merged = Object.assign({ startTime: "fileBytes", timePassed: false });
+      const merged = Object.assign({ startTime: "exports", timePassed: false });
       merged.timestampProducer = tmp;
       obj.stopwatch = merged;
       obj.state = noiseCancellation;
@@ -590,12 +590,12 @@ export function getTimeUnit(arg0, arg1) {
     max = max.max;
     return max.unit === obj.NONE && rounded === max || rounded < max;
   });
-  const tmp2 = createFindDefault(items, (unit) => f90830(unit.unit), findIndexResult);
+  const tmp2 = createFindDefault(items, (unit) => f90902(unit.unit), findIndexResult);
   const arr = items;
   if (null != tmp2) {
     return tmp2.unit;
   } else {
-    const found = arr.find((unit) => f90830(unit.unit));
+    const found = arr.find((unit) => f90902(unit.unit));
     let unit = null;
     if (null != found) {
       unit = found.unit;
@@ -611,17 +611,17 @@ export function getTimeAndUnit(rounded, items) {
   } else {
     let unit;
     closure_0 = rounded;
-    const f90830 = (dependencyMap) => closure_0.includes(dependencyMap);
+    const f90902 = (dependencyMap) => closure_0.includes(dependencyMap);
     const findIndexResult = items.findIndex((max) => {
       max = max.max;
       return max.unit === obj.NONE && rounded === max || rounded < max;
     });
-    const tmp11 = f90830(5521)(items, (unit) => f90830(unit.unit), findIndexResult);
+    const tmp11 = f90902(5526)(items, (unit) => f90902(unit.unit), findIndexResult);
     const arr = items;
     if (null != tmp11) {
       unit = tmp11.unit;
     } else {
-      const found = arr.find((unit) => f90830(unit.unit));
+      const found = arr.find((unit) => f90902(unit.unit));
       unit = null;
       if (null != found) {
         unit = found.unit;

@@ -1,11 +1,11 @@
-// Module ID: 5481
-// Function ID: 5482
+// Module ID: 5484
+// Function ID: 5485
 // Name: useChatLayout
-// Dependencies: [19, 5482, 2]
+// Dependencies: [19, 5485, 2]
 // Exports: default, getChatLayout
 
-// Module 5481 (useChatLayout)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5482 */;
+// Module 5484 (useChatLayout)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5485 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

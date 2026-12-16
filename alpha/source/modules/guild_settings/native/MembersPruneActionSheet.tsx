@@ -1,20 +1,20 @@
-// Module ID: 19156
-// Function ID: 19157
+// Module ID: 19172
+// Function ID: 19173
 // Name: MembersPruneActionSheet
-// Dependencies: [32, 19, 19157, 5167, 5239, 1389, 21, 572, 19158, 7773, 7716, 1113, 7010, 7013, 5826, 5840, 5735, 504, 7833, 2]
+// Dependencies: [32, 19, 19173, 5174, 5242, 1390, 21, 572, 19174, 7779, 7722, 1114, 7016, 7019, 5831, 5845, 5740, 504, 7839, 2]
 // Exports: default
 
-// Module 19156 (MembersPruneActionSheet)
+// Module 19172 (MembersPruneActionSheet)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7833 */;
-import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19158 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7839 */;
+import PruneGuildModalActionCreatorsDefault from "PruneGuildModalActionCreators" /* 19174 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PrunePreviewStore from "PrunePreviewStore" /* 19157 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import UserStore from "UserStore" /* 1389 */;
+import PrunePreviewStore from "PrunePreviewStore" /* 19173 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

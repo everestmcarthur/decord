@@ -1,21 +1,21 @@
-// Module ID: 11751
-// Function ID: 11752
+// Module ID: 11757
+// Function ID: 11758
 // Name: NsfwGateChat
-// Dependencies: [19, 17, 21, 11752, 11753, 5307, 575, 6022, 7021, 5826, 1113, 2]
+// Dependencies: [19, 17, 21, 11758, 11759, 5310, 575, 6027, 7027, 5831, 1114, 2]
 // Exports: default
 
-// Module 11751 (NsfwGateChat)
+// Module 11757 (NsfwGateChat)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import react_native from "react-native" /* 7021 */;
-import _modDef11752 from "module_11752" /* 11752 */;
-import _modDef11753 from "module_11753" /* 11753 */;
+import intl2 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import react_native from "react-native" /* 7027 */;
+import _modDef11758 from "module_11758" /* 11758 */;
+import _modDef11759 from "module_11759" /* 11759 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -27,11 +27,11 @@ let obj6;
 ({ View: c3, StyleSheet } = react_native2);
 ({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11752 };
+let obj2 = { uri: _modDef11758 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11752 };
+let obj3 = { uri: _modDef11758 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef11753 };
+let obj4 = { uri: _modDef11759 };
 obj[3] = obj4;
 let createStyles = createStyles_mod;
 let obj5 = { container: obj6, border: { height: StyleSheet.hairlineWidth, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, image: { width: 274.5, height: 110 }, description: { marginTop: 16, textAlign: "center" } };

@@ -1,18 +1,18 @@
-// Module ID: 19317
-// Function ID: 19318
+// Module ID: 19335
+// Function ID: 19336
 // Name: ConjurePublishHeaderButton
-// Dependencies: [19, 21, 19318, 19182, 18936, 2]
+// Dependencies: [19, 21, 19336, 19198, 18952, 2]
 // Exports: default
 
-// Module 19317 (ConjurePublishHeaderButton)
+// Module 19335 (ConjurePublishHeaderButton)
 import Fragment from "Fragment" /* 21 */;
-import ArrowLargeRightIcon from "ArrowLargeRightIcon" /* 18936 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19318 */;
+import ArrowLargeRightIcon from "ArrowLargeRightIcon" /* 18952 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19336 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const ConjureEditorIconButtonDefault = tmp(19182);
+const ConjureEditorIconButtonDefault = tmp(19198);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/conjure/builder/native/ConjurePublishHeaderButton.tsx");
 

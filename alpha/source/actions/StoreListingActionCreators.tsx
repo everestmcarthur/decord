@@ -1,17 +1,17 @@
-// Module ID: 16533
-// Function ID: 16534
+// Module ID: 16546
+// Function ID: 16547
 // Name: StoreListingActionCreators
-// Dependencies: [2171, 6693, 16534, 1071, 6056, 1287, 572, 10381, 2]
+// Dependencies: [2172, 6699, 16547, 1071, 6061, 1288, 572, 10387, 2]
 // Exports: fetchAllStoreListingsForApplication, fetchStoreListingForSku, fetchStoreListingsForApplications
 
-// Module 16533 (StoreListingActionCreators)
+// Module 16546 (StoreListingActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StoreUtils from "StoreUtils" /* 6056 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import SKUStore from "SKUStore" /* 6693 */;
-import StoreListingStore from "StoreListingStore" /* 16534 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import StoreUtils from "StoreUtils" /* 6061 */;
+import ApplicationStore from "ApplicationStore" /* 2172 */;
+import SKUStore from "SKUStore" /* 6699 */;
+import StoreListingStore from "StoreListingStore" /* 16547 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -101,7 +101,7 @@ export function fetchStoreListingForSku(skuId) {
     STORE_LISTINGS_SKUResult = obj4.STORE_PUBLISHED_LISTINGS_SKU(skuId);
   }
   const obj5 = { url: STORE_LISTINGS_SKUResult, rejectWithError: tmp7Result.rejectWithMigratedError() };
-  tmp7Result = tmp7(1287);
+  tmp7Result = tmp7(1288);
   const result1 = httpGetWithCountryCodeQuery(obj5);
   const nextPromise = result1.then((body) => {
     const dispatch = DispatcherDefault.dispatch;

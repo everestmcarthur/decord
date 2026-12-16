@@ -1,20 +1,20 @@
-// Module ID: 7976
-// Function ID: 7977
-// Dependencies: [19, 17, 21, 5307, 575, 7689, 6022, 7977, 5826, 1113, 5840, 5873, 2]
+// Module ID: 7982
+// Function ID: 7983
+// Dependencies: [19, 17, 21, 5310, 575, 7695, 6027, 7983, 5831, 1114, 5845, 5878, 2]
 // Exports: default
 
-// Module 7976
+// Module 7982
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7689 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7977 */;
+import intl3 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7695 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7983 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -48,8 +48,8 @@ export default function ErrorResult(error) {
   const Text = Text_Text.Text;
   const tmp5 = View;
   if (error == null) {
-    const intl = tmp3(1113).intl;
-    error = intl.string(tmp3(1113).t.mqn873);
+    const intl = tmp3(1114).intl;
+    error = intl.string(tmp3(1114).t.mqn873);
   }
   items[1] = React3(Text, obj4);
   items1 = [hasOwnProperty(tmp5, obj2), ];
@@ -63,8 +63,8 @@ export default function ErrorResult(error) {
           return arr.pop();
         }
     };
-    const Button = tmp3(5840).Button;
-    intl2 = tmp3(1113).intl;
+    const Button = tmp3(5845).Button;
+    intl2 = tmp3(1114).intl;
     tmp6Result = tmp6(Button, obj5);
   }
   items1[1] = tmp6Result;

@@ -1,26 +1,26 @@
-// Module ID: 16865
-// Function ID: 16866
+// Module ID: 16880
+// Function ID: 16881
 // Name: AgeNoticeAgeGroupHeader
-// Dependencies: [32, 19, 17, 5971, 5152, 21, 5307, 575, 5138, 5995, 3697, 8106, 16855, 9791, 6039, 5826, 1113, 6930, 7005, 16854, 16866, 5840, 2]
+// Dependencies: [32, 19, 17, 5976, 5159, 21, 5310, 575, 5146, 6000, 3705, 8112, 16870, 9797, 6044, 5831, 1114, 6936, 7011, 16869, 16881, 5845, 2]
 // Exports: AgeNoticeAgeGroupHeader
 
-// Module 16865 (AgeNoticeAgeGroupHeader)
+// Module 16880 (AgeNoticeAgeGroupHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import _modDef3697 from "module_3697" /* 3697 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5971 */;
-import AgeGroup from "AgeGroup" /* 5995 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16854 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16866 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef3705 from "module_3705" /* 3705 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 5976 */;
+import AgeGroup from "AgeGroup" /* 6000 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 16869 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 16881 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,13 +56,13 @@ function AccountStatusNotice(ageGroup) {
       const obj4 = { style: tmp.noticeIcon, children: closure_8(require("CircleInformationIcon").CircleInformationIcon, { size: "xs", color: "text-link" }) };
       items = [closure_8(View, obj4), , ];
       obj5 = { style: tmp.noticeBody, variant: "body-sm/normal", color: "text-default", children: intl.format(obj5[ageGroup], obj6) };
-      const Text = tmp2(5826).Text;
-      intl = tmp2(1113).intl;
+      const Text = tmp2(5831).Text;
+      intl = tmp2(1114).intl;
       obj6 = { handleOnBlogHook: handleOpenBlog };
       items[1] = closure_8(Text, obj5);
       const obj7 = { style: tmp.noticeDismiss, activeOpacity: 0.5, accessibilityRole: "button", accessibilityLabel: intl2.string(require("intl").t.WAI6xu), hitSlop: 12, onPress: tmp8, children: closure_8(require("XSmallIcon").XSmallIcon, { size: "sm", color: "icon-strong" }) };
-      const PressableOpacity = tmp2(6930).PressableOpacity;
-      intl2 = tmp2(1113).intl;
+      const PressableOpacity = tmp2(6936).PressableOpacity;
+      intl2 = tmp2(1114).intl;
       items[2] = closure_8(PressableOpacity, obj7);
       tmp9 = closure_9(View, obj3);
     }
@@ -80,27 +80,27 @@ function AgeGroupDescription(ageGroup) {
   ageGroup = ageGroup.ageGroup;
   if (AgeGroup.AgeGroup.ADULT === ageGroup) {
     const obj2 = { variant: "body-sm/normal", color: "text-default", children: format3(gi4ulu, obj3) };
-    const Text3 = tmp(5826).Text;
-    const intl3 = tmp(1113).intl;
+    const Text3 = tmp(5831).Text;
+    const intl3 = tmp(1114).intl;
     format3 = intl3.format;
     obj3 = { handleOnAgeGatedContentHook: useAgeGroupPresentation.handleOpenAgeGatedContentArticle };
-    gi4ulu = _modDef3697.gi4ulu;
+    gi4ulu = _modDef3705.gi4ulu;
     return metroImportAll(Text3, obj2);
   } else if (AgeGroup.AgeGroup.TEEN === ageGroup) {
     const obj4 = { variant: "body-sm/normal", color: "text-default", children: format2(v221iML, obj5) };
-    const Text2 = tmp(5826).Text;
-    const intl2 = tmp(1113).intl;
+    const Text2 = tmp(5831).Text;
+    const intl2 = tmp(1114).intl;
     format2 = intl2.format;
     obj5 = { handleOnAgeGatedContentHook: useAgeGroupPresentation.handleOpenAgeGatedContentArticle, handleOnConfirmAgeHook: useAgeGroupPresentation.handleShowAgeVerification };
-    v221iML = _modDef3697["221iML"];
+    v221iML = _modDef3705["221iML"];
     return metroImportAll(Text2, obj4);
   } else if (AgeGroup.AgeGroup.UNVERIFIED === ageGroup) {
     const obj = { variant: "body-sm/normal", color: "text-default", children: format(prop, obj6) };
-    const Text = tmp(5826).Text;
-    const intl = tmp(1113).intl;
+    const Text = tmp(5831).Text;
+    const intl = tmp(1114).intl;
     format = intl.format;
     obj6 = { handleOnAgeGatedContentHook: handleOpenUnconfirmedAgeGroupSupportArticle.handleOpenUnconfirmedAgeGroupSupportArticle, handleOnConfirmAgeHook: useAgeGroupPresentation.handleShowAgeVerification };
-    prop = _modDef3697["W0/7DD"];
+    prop = _modDef3705["W0/7DD"];
     return metroImportAll(Text, obj);
   }
 }
@@ -111,14 +111,14 @@ function AgeGroupCallToAction(ageGroup) {
   if (AgeGroup.AgeGroup.ADULT === ageGroup) {
     return null;
   } else if (AgeGroup.AgeGroup.TEEN === ageGroup) {
-    const obj2 = { grow: true, variant: "secondary", size: "md", text: intl2.string(_modDef3697["+7NlgO"]), onPress: useAgeGroupPresentation.handleOpenAgeGatedContentArticle };
-    const Button2 = tmp(5840).Button;
-    intl2 = tmp(1113).intl;
+    const obj2 = { grow: true, variant: "secondary", size: "md", text: intl2.string(_modDef3705["+7NlgO"]), onPress: useAgeGroupPresentation.handleOpenAgeGatedContentArticle };
+    const Button2 = tmp(5845).Button;
+    intl2 = tmp(1114).intl;
     return metroImportAll(Button2, obj2);
   } else if (AgeGroup.AgeGroup.UNVERIFIED === ageGroup) {
-    const obj = { grow: true, variant: "secondary", size: "md", text: intl.string(_modDef3697["cI+bc/"]), onPress: useAgeGroupPresentation.handleShowAgeVerification };
-    const Button = tmp(5840).Button;
-    intl = tmp(1113).intl;
+    const obj = { grow: true, variant: "secondary", size: "md", text: intl.string(_modDef3705["cI+bc/"]), onPress: useAgeGroupPresentation.handleShowAgeVerification };
+    const Button = tmp(5845).Button;
+    intl = tmp(1114).intl;
     return metroImportAll(Button, obj);
   }
 }
@@ -136,13 +136,13 @@ let closure_10 = createStyles(obj);
 let items = [dismissible_content.DismissibleContent.TINY_BRONCO_NOTICE];
 let closure_12 = [];
 let obj5 = {};
-obj5[AgeGroup.AgeGroup.ADULT] = _modDef3697["8TWztV"];
-obj5[AgeGroup.AgeGroup.TEEN] = _modDef3697.qSkhZH;
-obj5[AgeGroup.AgeGroup.UNVERIFIED] = _modDef3697.vGxRDB;
+obj5[AgeGroup.AgeGroup.ADULT] = _modDef3705["8TWztV"];
+obj5[AgeGroup.AgeGroup.TEEN] = _modDef3705.qSkhZH;
+obj5[AgeGroup.AgeGroup.UNVERIFIED] = _modDef3705.vGxRDB;
 let obj6 = {};
-obj6[AgeGroup.AgeGroup.ADULT] = _modDef3697.t5QjmQ;
-obj6[AgeGroup.AgeGroup.TEEN] = _modDef3697["41MDhK"];
-obj6[AgeGroup.AgeGroup.UNVERIFIED] = _modDef3697.m95jW8;
+obj6[AgeGroup.AgeGroup.ADULT] = _modDef3705.t5QjmQ;
+obj6[AgeGroup.AgeGroup.TEEN] = _modDef3705["41MDhK"];
+obj6[AgeGroup.AgeGroup.UNVERIFIED] = _modDef3705.m95jW8;
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeAgeGroupHeader.tsx");
 
 export function AgeNoticeAgeGroupHeader() {

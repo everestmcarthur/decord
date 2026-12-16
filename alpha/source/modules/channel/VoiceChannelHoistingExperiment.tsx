@@ -1,12 +1,12 @@
-// Module ID: 20469
-// Function ID: 20470
+// Module ID: 20489
+// Function ID: 20490
 // Name: VoiceChannelHoistingExperiment
-// Dependencies: [5725, 5722, 2]
+// Dependencies: [5730, 5727, 2]
 // Exports: useVoiceChannelHoistingExperiment
 
-// Module 20469 (VoiceChannelHoistingExperiment)
-import ExperimentConstants from "ExperimentConstants" /* 5725 */;
-import createExperiment from "module_5722" /* 5722 */;
+// Module 20489 (VoiceChannelHoistingExperiment)
+import ExperimentConstants from "ExperimentConstants" /* 5730 */;
+import createExperiment from "module_5727" /* 5727 */;
 import size from "module_2" /* 2 */;
 
 let items;

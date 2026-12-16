@@ -1,10 +1,10 @@
 // Module ID: 10304
 // Function ID: 10305
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 10304 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 87, height: 15, scales: [1], hash: "625e66932865135574867ed5a3673a41", name: "img_nitro_tier_2_activated_light", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders", width: 27, height: 31, scales: [1], hash: "3bbd2db2e49ffdf03c65c4465a84539c", name: "img_wumpus_lightro", type: "png" });

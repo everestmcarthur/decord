@@ -1,17 +1,17 @@
-// Module ID: 18203
-// Function ID: 18204
+// Module ID: 18206
+// Function ID: 18207
 // Name: useFilterState
-// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5896, 1340, 18204, 17250, 2]
+// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5901, 1341, 18207, 17265, 2]
 // Exports: useFilterStateSubscription
 
-// Module 18203 (useFilterState)
+// Module 18206 (useFilterState)
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import module_560 from "module_560" /* 560 */;
-import combine from "combine" /* 5896 */;
+import combine from "combine" /* 5901 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -410,7 +410,7 @@ export function useFilterStateSubscription(arg0) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           let c5;
@@ -499,7 +499,7 @@ export function useFilterStateSubscription(arg0) {
               c5 = 0;
               tmp37(false);
               c7 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } catch (tmp37) {
             if (0 === c5) {
@@ -547,7 +547,7 @@ export function useFilterStateSubscription(arg0) {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else {
             let c5;
@@ -636,7 +636,7 @@ export function useFilterStateSubscription(arg0) {
                 c5 = 0;
                 tmp37(false);
                 c7 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               }
             } catch (tmp37) {
               if (0 === c5) {

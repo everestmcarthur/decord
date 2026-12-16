@@ -1,9 +1,9 @@
-// Module ID: 7905
-// Function ID: 7906
+// Module ID: 7911
+// Function ID: 7912
 // Name: EmbeddedActivityClientError
 // Dependencies: [2]
 
-// Module 7905 (EmbeddedActivityClientError)
+// Module 7911 (EmbeddedActivityClientError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/errors/EmbeddedActivityClientError.tsx");

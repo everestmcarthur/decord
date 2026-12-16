@@ -1,12 +1,12 @@
-// Module ID: 10327
-// Function ID: 10328
+// Module ID: 10333
+// Function ID: 10334
 // Name: premium/ProductIds
-// Dependencies: [1391, 10328, 2]
+// Dependencies: [1392, 10334, 2]
 // Exports: getPlanIdForGift, getProductIdForGift
 
-// Module 10327 (premium/ProductIds)
-import AppleProductIds from "AppleProductIds" /* 10328 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+// Module 10333 (premium/ProductIds)
+import AppleProductIds from "AppleProductIds" /* 10334 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let PREMIUM_TIER_0_LIKELIHOOD_TRIAL_ID;

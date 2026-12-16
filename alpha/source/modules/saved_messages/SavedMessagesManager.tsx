@@ -1,12 +1,12 @@
-// Module ID: 20649
-// Function ID: 20650
+// Module ID: 20669
+// Function ID: 20670
 // Name: SavedMessagesManager
-// Dependencies: [5, 11686, 20650, 7684, 2]
+// Dependencies: [5, 11692, 20670, 7690, 2]
 
-// Module 20649 (SavedMessagesManager)
-import SavedMessagesActions from "SavedMessagesActions" /* 11686 */;
+// Module 20669 (SavedMessagesManager)
+import SavedMessagesActions from "SavedMessagesActions" /* 11692 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -24,7 +24,7 @@ let obj = function _refreshSavedMessages() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -56,7 +56,7 @@ let obj = function _refreshSavedMessages() {
           obj = closure_128_0(closure_128_1[2]);
           const result = obj.showOverdueRemindersToast();
           c2 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp10) {
         c2 = 3;

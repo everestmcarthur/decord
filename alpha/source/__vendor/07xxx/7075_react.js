@@ -1,21 +1,12 @@
 // Module ID: 7075
 // Function ID: 7076
 // Name: react
-// Dependencies: [19, 7071]
-// Exports: useBottomSheetModalInternal
+// Dependencies: [19]
 
 // Module 7075 (react)
 import react from "react" /* 19 */;
-import BottomSheetContext from "BottomSheetContext" /* 7071 */;
 
-const useContext = react.useContext;
+const context = react.createContext(null);
 
-export function useBottomSheetModalInternal(arg0) {
-  const tmp = useContext(BottomSheetContext.BottomSheetModalInternalContext);
-  if (true !== arg0) {
-    if (null === tmp) {
-      throw "'BottomSheetModalInternalContext' cannot be null!";
-    }
-  }
-  return tmp;
-}
+export const BottomSheetInternalContext = context;
+export const BottomSheetInternalProvider = context.Provider;

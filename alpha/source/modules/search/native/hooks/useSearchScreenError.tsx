@@ -1,16 +1,16 @@
-// Module ID: 19778
-// Function ID: 19779
+// Module ID: 19795
+// Function ID: 19796
 // Name: useSearchScreenError
-// Dependencies: [19, 8376, 13415, 9182, 504, 13408, 1113, 6017, 2]
+// Dependencies: [19, 8382, 12043, 9188, 504, 12036, 1114, 6022, 2]
 // Exports: useMessageSearchErrorScreen, useMessageTabCountsErrorText
 
-// Module 19778 (useSearchScreenError)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import SearchConstants from "SearchConstants" /* 9182 */;
-import SearchUtils from "SearchUtils" /* 13408 */;
+// Module 19795 (useSearchScreenError)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
+import SearchUtils from "SearchUtils" /* 12036 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8376 */;
-import SearchQueryStore from "SearchQueryStore" /* 13415 */;
+import SearchMessageStore from "SearchMessageStore" /* 8382 */;
+import SearchQueryStore from "SearchQueryStore" /* 12043 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,8 +76,8 @@ export function useMessageTabCountsErrorText(searchContext) {
         if (null != error) {
           let anyErrorMessage = error.getAnyErrorMessage();
           if (anyErrorMessage == null) {
-            const intl = tmp2(1113).intl;
-            anyErrorMessage = intl.string(tmp2(1113).t.uvDZBZ);
+            const intl = tmp2(1114).intl;
+            anyErrorMessage = intl.string(tmp2(1114).t.uvDZBZ);
           }
           tmp5 = anyErrorMessage;
         }

@@ -1,13 +1,13 @@
-// Module ID: 14486
-// Function ID: 14487
+// Module ID: 14496
+// Function ID: 14497
 // Name: useCanShowTooltip
-// Dependencies: [19, 14487, 504, 11280, 2]
+// Dependencies: [19, 14497, 504, 11286, 2]
 // Exports: useCanShowTooltip
 
-// Module 14486 (useCanShowTooltip)
-import TooltipActionCreatorsDefault from "TooltipActionCreators" /* 11280 */;
+// Module 14496 (useCanShowTooltip)
+import TooltipActionCreatorsDefault from "TooltipActionCreators" /* 11286 */;
 import react from "react" /* 19 */;
-import TooltipStore from "TooltipStore" /* 14487 */;
+import TooltipStore from "TooltipStore" /* 14497 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

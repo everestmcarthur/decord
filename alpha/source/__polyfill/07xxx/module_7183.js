@@ -1,30 +1,37 @@
 // Module ID: 7183
 // Function ID: 7184
-// Dependencies: [7159, 7176, 7150]
-// Exports: useLongPressGesture
+// Dependencies: [7165, 7184, 7138, 7186]
+// Exports: useGestureCallbacks
 
 // Module 7183
-import ComposedGestureName from "ComposedGestureName" /* 7150 */;
-import _mod7159 from "module_7159" /* 7159 */;
-import _mod7176 from "module_7176" /* 7176 */;
+import _mod7165 from "module_7165" /* 7165 */;
+import react from "react" /* 7184 */;
+import useReanimatedEventHandler from "useReanimatedEventHandler" /* 7186 */;
 
-function transformLongPressProps(shouldCancelWhenOutside) {
-  if (undefined === shouldCancelWhenOutside.shouldCancelWhenOutside) {
-    shouldCancelWhenOutside.shouldCancelWhenOutside = true;
-  }
-  return shouldCancelWhenOutside;
-}
-const items = [["minDuration", "minDurationMs"], ["maxDistance", "maxDist"]];
-const map = new Map(items);
-let closure_4 = {};
+let closure_2 = {};
 
-export function useLongPressGesture(gestureHandlerProps) {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_4;
+export function useGestureCallbacks(arg0, disableReanimated) {
+  const obj = _mod7165;
+  const memoizedGestureCallbacks = obj.useMemoizedGestureCallbacks(disableReanimated);
+  let reanimatedEventHandler;
+  const obj2 = react;
+  const jsEventHandler = obj2.useGestureEventHandler(arg0, memoizedGestureCallbacks, disableReanimated);
+  if (!disableReanimated.disableReanimated) {
+    let tmp6 = memoizedGestureCallbacks;
+    if (true === disableReanimated.runOnJS) {
+      tmp6 = closure_2;
+    }
+    const Reanimated = tmp(7138).Reanimated;
+    let handler;
+    if (Reanimated != null) {
+      handler = Reanimated.useHandler(tmp6);
+    }
+    const tmpResult = useReanimatedEventHandler;
+    reanimatedEventHandler = tmpResult.useReanimatedEventHandler(arg0, tmp6, handler, disableReanimated.changeEventCalculator, disableReanimated.fillInDefaultValues);
   }
-  const obj = _mod7159;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformLongPressProps);
-  const obj2 = _mod7176;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.LongPress, clonedAndRemappedConfig);
+  let animatedEventHandler;
+  if (disableReanimated.dispatchesAnimatedEvents) {
+    animatedEventHandler = disableReanimated.onUpdate;
+  }
+  return { jsEventHandler, reanimatedEventHandler, animatedEventHandler };
 }

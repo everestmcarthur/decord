@@ -1,8 +1,8 @@
-// Module ID: 16919
-// Function ID: 16920
+// Module ID: 16934
+// Function ID: 16935
 // Dependencies: [2]
 
-// Module 16919
+// Module 16934
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/PasskeysSpotIllustration-1x.png.js");

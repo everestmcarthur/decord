@@ -1,10 +1,10 @@
 // Module ID: 3154
 // Function ID: 3155
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 3154 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "8180a59d226c2c12e225b5648f521317", name: "el.messages.8180a59d226c2c12e225b5648f521317.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/marketing", scales: [1], hash: "ea56683ec7f52ef5bcce304eb784629f", name: "PhoenixNitroMarketing.compiled.messages", type: "jsona" });

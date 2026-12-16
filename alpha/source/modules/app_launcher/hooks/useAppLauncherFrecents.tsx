@@ -1,19 +1,19 @@
-// Module ID: 13188
-// Function ID: 13189
+// Module ID: 13248
+// Function ID: 13249
 // Name: useAppLauncherFrecents
-// Dependencies: [19, 7673, 1389, 13189, 2150, 6794, 2123, 11343, 504, 7739, 5942, 13190, 11345, 12341, 13191, 2]
+// Dependencies: [19, 7679, 1390, 13249, 2151, 6800, 2124, 11349, 504, 7745, 5947, 13250, 11351, 12400, 13251, 2]
 // Exports: default, useAppLauncherFrecentApps
 
-// Module 13188 (useAppLauncherFrecents)
-import Server from "Server" /* 2123 */;
-import Constants from "Constants" /* 2150 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7673 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7739 */;
-import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11343 */;
+// Module 13248 (useAppLauncherFrecents)
+import Server from "Server" /* 2124 */;
+import Constants from "Constants" /* 2151 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7679 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7745 */;
+import ApplicationCommandQueryApiAll from "ApplicationCommandQueryApi" /* 11349 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13189 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6794 */;
+import UserStore from "UserStore" /* 1390 */;
+import AppLauncherLastUsedCommandStore from "AppLauncherLastUsedCommandStore" /* 13249 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;

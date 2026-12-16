@@ -1,22 +1,22 @@
-// Module ID: 19969
-// Function ID: 19970
+// Module ID: 19989
+// Function ID: 19990
 // Name: MuteSettingsScreen
-// Dependencies: [19, 17, 5155, 5167, 5249, 1389, 9161, 1071, 21, 5307, 575, 8345, 7685, 7680, 11064, 6921, 1188, 11066, 5826, 1113, 5922, 11067, 1506, 11668, 11063, 1507, 563, 1381, 9160, 1634, 2]
+// Dependencies: [19, 17, 5162, 5174, 5252, 1390, 9167, 1071, 21, 5310, 575, 8351, 7691, 7686, 11070, 6927, 1189, 11072, 5831, 1114, 5927, 11073, 1507, 11674, 11069, 1508, 563, 1382, 9166, 1635, 2]
 
-// Module 19969 (MuteSettingsScreen)
+// Module 19989 (MuteSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import react_native2 from "react-native" /* 9161 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 11064 */;
-import threadActionSheets from "threadActionSheets" /* 11668 */;
+import react_native2 from "react-native" /* 9167 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 11070 */;
+import threadActionSheets from "threadActionSheets" /* 11674 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import RelationshipStore_mod from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore_mod from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -52,21 +52,21 @@ function UnmuteOptions(channel) {
     obj.handleUnmutePress(channel.id, channel.guild_id);
   }, items);
   const obj2 = { icon: closure_10(Icon, obj3), label: closure_10(Text, obj4), onPress: callback, start: true, end: true };
-  const TableRow = channel(6921).TableRow;
-  obj3 = { disableColor: true, source: navigation(11066) };
-  Icon = channel(1188).Icon;
+  const TableRow = channel(6927).TableRow;
+  obj3 = { disableColor: true, source: navigation(11072) };
+  Icon = channel(1189).Icon;
   obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: format(prop, obj5) };
-  Text = channel(5826).Text;
-  const intl = channel(1113).intl;
+  Text = channel(5831).Text;
+  const intl = channel(1114).intl;
   format = intl.format;
   obj5 = { name: obj6.computeChannelName(channel, UserStore, RelationshipStore, true) };
-  prop = channel(1113).t["eC+9rj"];
-  obj6 = channel(5922);
+  prop = channel(1114).t["eC+9rj"];
+  obj6 = channel(5927);
   items1 = [closure_10(TableRow, obj2), ];
   const obj7 = { muteConfig, type: isPrivateResult ? MuteSettingType.DM : MuteSettingType.CHANNEL };
-  const tmp7 = navigation(11067);
+  const tmp7 = navigation(11073);
   isPrivateResult = channel.isPrivate();
-  MuteSettingType = channel(11067).MuteSettingType;
+  MuteSettingType = channel(11073).MuteSettingType;
   items1[1] = closure_10(tmp7, obj7);
   return closure_11(View, obj);
 }

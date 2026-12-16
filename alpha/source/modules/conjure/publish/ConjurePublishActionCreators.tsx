@@ -1,22 +1,22 @@
-// Module ID: 10920
-// Function ID: 10921
+// Module ID: 10926
+// Function ID: 10927
 // Name: ConjurePublishActionCreators
-// Dependencies: [5, 7879, 5497, 1389, 5486, 7891, 1071, 7946, 1287, 7878, 572, 7927, 10921, 7910, 10922, 7958, 7911, 2]
+// Dependencies: [5, 7885, 5500, 1390, 5489, 7897, 1071, 7952, 1288, 7884, 572, 7933, 10927, 7916, 10928, 7964, 7917, 2]
 // Exports: refreshPreviewApplication, refreshPublishedProject, trackPublishFailed, unpublishLiveApp
 
-// Module 10920 (ConjurePublishActionCreators)
+// Module 10926 (ConjurePublishActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7878 */;
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7910 */;
-import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7911 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 7946 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 7916 */;
+import UserApplicationIdentityActionCreatorsDefault from "UserApplicationIdentityActionCreators" /* 7917 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 7952 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7879 */;
-import FramesStore from "FramesStore" /* 5497 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7885 */;
+import FramesStore from "FramesStore" /* 5500 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 let also_remove_preview_bot, body, closure_4, delete_channels;
@@ -44,7 +44,7 @@ let obj = function _unpublishProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -64,7 +64,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -138,7 +138,7 @@ obj = function _unpublishLiveApp() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -244,7 +244,7 @@ obj = function _refreshPublishedProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -270,7 +270,7 @@ obj = function _refreshPublishedProject() {
               application_id = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {
@@ -361,7 +361,7 @@ obj = function _refreshPublishedProject() {
               return obj;
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp45) {
           c5 = 3;
@@ -396,7 +396,7 @@ obj = function _refreshPublishedApplication() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -456,7 +456,7 @@ obj = function _refreshPublishedApplication() {
               refreshUserApplicationIdentities(id);
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp28) {
           c6 = 3;
@@ -481,7 +481,7 @@ obj = function _refreshUserApplicationIdentities() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -518,7 +518,7 @@ obj = function _refreshUserApplicationIdentities() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp7) {
         if (0 === c3) {

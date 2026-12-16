@@ -1,16 +1,16 @@
-// Module ID: 8790
-// Function ID: 8791
+// Module ID: 8796
+// Function ID: 8797
 // Name: UserProfileSettingsActionCreators
-// Dependencies: [5220, 1389, 7917, 1412, 8791, 572, 2]
+// Dependencies: [5223, 1390, 7923, 1413, 8797, 572, 2]
 // Exports: setPendingChanges
 
-// Module 8790 (UserProfileSettingsActionCreators)
+// Module 8796 (UserProfileSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import isEqualDefault from "isEqual" /* 1412 */;
-import GuildTagUtils from "GuildTagUtils" /* 8791 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
+import isEqualDefault from "isEqual" /* 1413 */;
+import GuildTagUtils from "GuildTagUtils" /* 8797 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/UserProfileSettingsActionCreators.tsx");

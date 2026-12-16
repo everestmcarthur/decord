@@ -1,22 +1,22 @@
-// Module ID: 12308
-// Function ID: 12309
+// Module ID: 12367
+// Function ID: 12368
 // Name: MarkupReactCommandRule
-// Dependencies: [19, 5155, 1505, 6794, 6795, 21, 8382, 5479, 5735, 1632, 5734, 1113, 1188, 12309, 6016, 7765, 5130, 11555, 7770, 12311, 5826, 5891, 12314, 6914, 2]
+// Dependencies: [19, 5162, 1506, 6800, 6801, 21, 8388, 5482, 5740, 1633, 5739, 1114, 1189, 12368, 6021, 7771, 5138, 11561, 7776, 12370, 5831, 5896, 12373, 6920, 2]
 // Exports: default
 
-// Module 12308 (MarkupReactCommandRule)
+// Module 12367 (MarkupReactCommandRule)
 import Fragment from "Fragment" /* 21 */;
-import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6794 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6795 */;
-import ClipboardUtils from "ClipboardUtils" /* 7765 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8382 */;
-import navigateToLastChannelDefault from "navigateToLastChannel" /* 12314 */;
+import KeyboardTypes from "KeyboardTypes" /* 1633 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6800 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6801 */;
+import ClipboardUtils from "ClipboardUtils" /* 7771 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8388 */;
+import navigateToLastChannelDefault from "navigateToLastChannel" /* 12373 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1506 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -156,7 +156,7 @@ function handleLongPressCommandMention(arg0, arg1) {
         }
     };
     const push = items.push;
-    intl2 = tmp(1113).intl;
+    intl2 = tmp(1114).intl;
     push(obj2);
   }
   const tmpResult = require("showSimpleActionSheet");
@@ -175,10 +175,10 @@ export default function MarkupReactCommandRule(node) {
   let style;
   node = node.node;
   ({ output, state, style } = node);
-  let closure_1 = null != react.useContext(node(12311).AppLauncherContext);
+  let closure_1 = null != react.useContext(node(12370).AppLauncherContext);
   dependencyMap = closure_6();
-  const Text = node(5826).Text;
-  let obj2 = node(6914);
+  const Text = node(5831).Text;
+  let obj2 = node(6920);
   const items = ["/", obj2.smartOutput(node, output, state)];
   return <Text style={style} variant="body-md/semibold" onPress={function onPress() {
     let str;

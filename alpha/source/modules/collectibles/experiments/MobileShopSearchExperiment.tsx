@@ -1,11 +1,11 @@
-// Module ID: 18185
-// Function ID: 18186
+// Module ID: 18201
+// Function ID: 18202
 // Name: MobileShopSearchExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: useIsMobileShopSearchEnabled
 
-// Module 18185 (MobileShopSearchExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 18201 (MobileShopSearchExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-mobile-shop-search", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

@@ -1,15 +1,15 @@
-// Module ID: 11727
-// Function ID: 11728
+// Module ID: 11733
+// Function ID: 11734
 // Name: AnnouncementChannelLurkerBar
-// Dependencies: [19, 17, 21, 5307, 575, 5826, 1113, 5840, 11728, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5831, 1114, 5845, 11734, 2]
 
-// Module 11727 (AnnouncementChannelLurkerBar)
+// Module 11733 (AnnouncementChannelLurkerBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11728 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 11734 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -23,9 +23,9 @@ class AnnouncementChannelLurkerBar {
     channel = channel.channel;
     const tmp = closure_5();
     let obj = { style: tmp.wrapper, children: items };
-    const obj2 = { style: tmp.text, variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl.string(channel(1113).t.Hl0Mqh) };
-    const Text = channel(5826).Text;
-    intl = channel(1113).intl;
+    const obj2 = { style: tmp.text, variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl.string(channel(1114).t.Hl0Mqh) };
+    const Text = channel(5831).Text;
+    intl = channel(1114).intl;
     items = [closure_3(Text, obj2), ];
     const obj3 = {
       onPress: function handleFollowing() {
@@ -36,13 +36,13 @@ class AnnouncementChannelLurkerBar {
           const result = obj.showChannelFollowingActionSheet(id, guildId);
         }
       },
-      text: intl2.string(channel(1113).t["4z5PU1"]),
+      text: intl2.string(channel(1114).t["4z5PU1"]),
       size: "sm",
       variant: "secondary",
       grow: true
     };
-    const Button = channel(5840).Button;
-    intl2 = channel(1113).intl;
+    const Button = channel(5845).Button;
+    intl2 = channel(1114).intl;
     items[1] = closure_3(Button, obj3);
     return closure_4(View, obj);
   }

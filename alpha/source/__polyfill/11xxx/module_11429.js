@@ -1,55 +1,106 @@
 // Module ID: 11429
 // Function ID: 11430
-// Dependencies: [41, 42, 11425, 11356]
+// Dependencies: [11430, 11432, 11433, 11434, 11435, 11436, 11437, 11357, 11364, 11366, 11438, 11439, 11403, 11397]
+// Exports: createCasualConfiguration, parse, parseDate
 
 // Module 11429
-import findMostLikelyADYear from "findMostLikelyADYear" /* 11356 */;
-import NUMBER from "NUMBER" /* 11425 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11397 */;
+import _mod11403 from "module_11403" /* 11403 */;
+import _mod11430 from "module_11430" /* 11430 */;
+import _mod11432 from "module_11432" /* 11432 */;
+import _mod11433 from "module_11433" /* 11433 */;
+import _mod11434 from "module_11434" /* 11434 */;
+import _mod11435 from "module_11435" /* 11435 */;
+import _mod11436 from "module_11436" /* 11436 */;
+import _mod11437 from "module_11437" /* 11437 */;
+import _mod11438 from "module_11438" /* 11438 */;
+import _mod11439 from "module_11439" /* 11439 */;
+import { Chrono } from "module_11357" /* 11357 */;
 
-const regExp = new RegExp("([0-9\uFF10-\uFF19]{4}[\\/|\\\uFF0F])?([0-1\uFF10-\uFF11]{0,1}[0-9\uFF10-\uFF19]{1})(?:[\\/|\\\uFF0F]([0-3\uFF10-\uFF13]{0,1}[0-9\uFF10-\uFF19]{1}))", "i");
-class JPSlashDateFormatParser {
-  constructor() {
-    _classCallCheck(this, JPSlashDateFormatParser);
+const require = globalThis.__r;
+
+function createConfiguration(flag) {
+  let items;
+  let items1;
+  if (flag === undefined) {
+    flag = true;
   }
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11430.default(), , , , ];
+  new module_11430.default();
+  items[1] = new module_11434.default();
+  new module_11434.default();
+  items[2] = new module_11439.default();
+  new module_11439.default();
+  items[3] = new module_11435.default();
+  new module_11435.default();
+  items[4] = new module_11436.default();
+  new module_11436.default();
+  items1 = [new module_11438.default(), , ];
+  new module_11438.default();
+  items1[1] = new module_11437.default();
+  new module_11437.default();
+  items1[2] = new module_11432.default();
+  new module_11432.default();
+  const result = includeCommonConfiguration(obj, flag);
+  const refiners = result.refiners;
+  result.refiners = refiners.filter((item) => !(item instanceof module_11403.default));
+  return result;
 }
-const entry = {
-  key: "pattern",
-  value: function pattern() {
-    return regExp;
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
+  } else {
+    tmp2 = __esModule;
   }
-};
-const items = [
-  entry,
-  {
-    key: "extract",
-    value: function extract(createParsingComponents, arg1) {
-      const parsingComponents = createParsingComponents.createParsingComponents();
-      const parsed = parseInt(NUMBER.toHankaku(arg1[2]));
-      const parsed1 = parseInt(NUMBER.toHankaku(arg1[3]));
-      if (parsed >= 1) {
-        if (parsed <= 12) {
-          if (parsed1 >= 1) {
-            if (parsed1 <= 31) {
-              parsingComponents.assign("day", parsed1);
-              parsingComponents.assign("month", parsed);
-              if (arg1[1]) {
-                const _parseInt = parseInt;
-                const parsed2 = parseInt(tmp(11425).toHankaku(arg1[1]));
-                parsingComponents.assign("year", findMostLikelyADYear.findMostLikelyADYear(parsed2));
-              } else {
-                parsingComponents.imply("year", findMostLikelyADYear.findYearClosestToRef(createParsingComponents.reference.instant, parsed1, parsed));
-              }
-              return parsingComponents;
-            }
-          }
-          return null;
-        }
-      }
-      return null;
-    }
-  }
-];
+  return tmp2;
+});
+function createCasualConfiguration() {
+  const tmp = createConfiguration(false);
+  const parsers = tmp.parsers;
+  const unshift = parsers.unshift;
+  const _default = new module_11433.default();
+  unshift(_default);
+  return tmp;
+}
+const module_11430 = fn(_mod11430);
+const module_11432 = fn(_mod11432);
+const module_11433 = fn(_mod11433);
+const module_11434 = fn(_mod11434);
+const module_11435 = fn(_mod11435);
+const module_11436 = fn(_mod11436);
+const module_11437 = fn(_mod11437);
+const module_11438 = fn(_mod11438);
+const module_11439 = fn(_mod11439);
+const module_11403 = fn(_mod11403);
+const configuration = createConfiguration(false);
+let parsers = configuration.parsers;
+let unshift = parsers.unshift;
+let _default = new module_11433.default();
+unshift(_default);
+const chrono = new Chrono(configuration);
+const chrono1 = new require("module_11357").Chrono(createConfiguration(true));
+const Chrono_export = require("module_11357").Chrono;
 
-export default _createClass(JPSlashDateFormatParser, items);
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
+}
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
+}
+export { createCasualConfiguration };
+export { createConfiguration };
+export { Chrono_export as Chrono };
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

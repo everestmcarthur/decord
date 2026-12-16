@@ -1,16 +1,16 @@
-// Module ID: 11070
-// Function ID: 11071
+// Module ID: 11076
+// Function ID: 11077
 // Name: NotificationContent
-// Dependencies: [19, 17, 21, 5307, 575, 11071, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 11077, 2]
 // Exports: default
 
-// Module 11070 (NotificationContent)
+// Module 11076 (NotificationContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import MessageNotificationHeader from "MessageNotificationHeader" /* 11071 */;
+import MessageNotificationHeader from "MessageNotificationHeader" /* 11077 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const MessageNotificationHeaderDefault = MessageNotificationHeader;

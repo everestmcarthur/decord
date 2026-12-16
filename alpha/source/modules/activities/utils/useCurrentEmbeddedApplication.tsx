@@ -1,12 +1,12 @@
-// Module ID: 13121
-// Function ID: 13122
+// Module ID: 13181
+// Function ID: 13182
 // Name: useCurrentEmbeddedApplication
-// Dependencies: [32, 13120, 7737, 2]
+// Dependencies: [32, 13180, 7743, 2]
 // Exports: default
 
-// Module 13121 (useCurrentEmbeddedApplication)
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7737 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13120 */;
+// Module 13181 (useCurrentEmbeddedApplication)
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7743 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13180 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

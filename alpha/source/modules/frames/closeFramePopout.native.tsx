@@ -1,10 +1,10 @@
-// Module ID: 13946
-// Function ID: 13947
+// Module ID: 13953
+// Function ID: 13954
 // Name: closeFramePopout
 // Dependencies: [2]
 // Exports: default
 
-// Module 13946 (closeFramePopout)
+// Module 13953 (closeFramePopout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/closeFramePopout.native.tsx");

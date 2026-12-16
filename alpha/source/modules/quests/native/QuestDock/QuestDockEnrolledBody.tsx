@@ -1,31 +1,31 @@
-// Module ID: 17432
-// Function ID: 17433
+// Module ID: 17448
+// Function ID: 17449
 // Name: QuestDockEnrolledBody
-// Dependencies: [5, 19, 17, 9773, 17313, 6170, 17315, 21, 5307, 575, 17319, 17316, 8992, 17309, 17352, 6173, 17388, 17345, 17350, 9947, 5840, 1113, 10871, 9811, 9913, 6177, 9823, 5735, 17345, 2125, 17349, 1634, 17314, 9820, 2]
+// Dependencies: [5, 19, 17, 9779, 17327, 6176, 17329, 21, 5310, 575, 17333, 17330, 8998, 17323, 17365, 6179, 17402, 17359, 17363, 9953, 5845, 1114, 10877, 9817, 9919, 6183, 9829, 5740, 17359, 2126, 17362, 1635, 17328, 9826, 2]
 
-// Module 17432 (QuestDockEnrolledBody)
+// Module 17448 (QuestDockEnrolledBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import QuestTypes from "QuestTypes" /* 6173 */;
-import AdCreativeType from "AdCreativeType" /* 6177 */;
-import captureAdUserAction from "captureAdUserAction" /* 9811 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9823 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9913 */;
-import QuestDockUtils from "QuestDockUtils" /* 17314 */;
-import QuestBottomSheet from "QuestBottomSheet" /* 17345 */;
-import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17350 */;
-import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17388 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import QuestTypes from "QuestTypes" /* 6179 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import captureAdUserAction from "captureAdUserAction" /* 9817 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import QuestDockUtils from "QuestDockUtils" /* 17328 */;
+import QuestBottomSheet from "QuestBottomSheet" /* 17359 */;
+import QuestBottomSheetFooterDefault from "QuestBottomSheetFooter" /* 17363 */;
+import QuestBottomSheetHeaderDefault from "QuestBottomSheetHeader" /* 17402 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import QuestStore from "QuestStore" /* 9773 */;
-import QuestDockStore from "QuestDockStore" /* 17313 */;
-import QuestConstants from "QuestConstants" /* 6170 */;
-import QuestDockConstants from "QuestDockConstants" /* 17315 */;
+import QuestStore from "QuestStore" /* 9779 */;
+import QuestDockStore from "QuestDockStore" /* 17327 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
+import QuestDockConstants from "QuestDockConstants" /* 17329 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, dependencyMap;
@@ -91,7 +91,7 @@ function EnrolledBodyWatchTask(quest) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else {
           try {
@@ -138,7 +138,7 @@ function EnrolledBodyWatchTask(quest) {
               c1(constants.COLLAPSED);
             }
             c2 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           } catch (tmp24) {
             c2 = 3;
             throw tmp24;
@@ -211,13 +211,13 @@ function JoinServerDockBody(quest) {
   let tmp9;
   quest = quest.quest;
   dependencyMap = undefined;
-  const setRestingQuestDockMode = react.useContext(quest(17319).QuestDockExternalCoordinationContext).setRestingQuestDockMode;
-  let obj = quest(9947);
+  const setRestingQuestDockMode = react.useContext(quest(17333).QuestDockExternalCoordinationContext).setRestingQuestDockMode;
+  let obj = quest(9953);
   dependencyMap = obj.useGetQuestImpressionId();
   let tmp3 = closure_15();
   let obj2 = { style: tmp3.headerWrapper, children: closure_12(tmp9, obj3) };
-  obj3 = { quest, step: quest(17345).QuestBottomSheetStep.TASK_STATUS, withActionSheet: true, location: constants2.QUESTS_BAR_MOBILE };
-  tmp9 = setRestingQuestDockMode(17388);
+  obj3 = { quest, step: quest(17359).QuestBottomSheetStep.TASK_STATUS, withActionSheet: true, location: constants2.QUESTS_BAR_MOBILE };
+  tmp9 = setRestingQuestDockMode(17402);
   const items = [closure_12(View, obj2), ];
   const userStatus = quest.userStatus;
   let completedAt;
@@ -228,8 +228,8 @@ function JoinServerDockBody(quest) {
     completedAt = userStatus.completedAt;
   }
   if (null != completedAt) {
-    const obj5 = { quest, step: quest(17345).QuestBottomSheetStep.TASK_STATUS, style: tmp3.footer, withSafeArea: false, sourceQuestContent: quest(6173).QuestContent.QUEST_BAR_MOBILE };
-    const tmp8Result = setRestingQuestDockMode(17350);
+    const obj5 = { quest, step: quest(17359).QuestBottomSheetStep.TASK_STATUS, style: tmp3.footer, withSafeArea: false, sourceQuestContent: quest(6179).QuestContent.QUEST_BAR_MOBILE };
+    const tmp8Result = setRestingQuestDockMode(17363);
     tmp6Result = tmp6(tmp8Result, obj5);
   } else {
     const obj6 = { style: items1, children: closure_12(Button, obj7) };
@@ -238,8 +238,8 @@ function JoinServerDockBody(quest) {
     obj7 = {
       grow: true,
       size: "lg",
-      text: intl.string(quest(1113).t.bnuYkB),
-      icon: setRestingQuestDockMode(10871),
+      text: intl.string(quest(1114).t.bnuYkB),
+      icon: setRestingQuestDockMode(10877),
       onPress() {
           const obj = captureAdUserAction;
           const obj2 = { type: captureAdUserActionTypes.AdUserActionType.CLICK_INTERNAL, adCreativeType: AdCreativeType.AdCreativeType.QUEST, adCreativeId: quest.id, questContentCTA: AnalyticsTypes.QuestContentCTA.VIEW_REQUIREMENTS, surfaceId: QuestTypes.QuestContent.QUEST_BAR_MOBILE, sourceQuestContent: QuestTypes.QuestContent.QUEST_BAR_MOBILE, impressionId: closure_2() };
@@ -247,13 +247,13 @@ function JoinServerDockBody(quest) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj3 = { questId: quest.id, sourceQuestContent: QuestTypes.QuestContent.QUEST_BAR_MOBILE };
           ActionSheetActionCreatorsDefault;
-          const tmp3 = asyncRequire(17345, dependencyMap.paths);
+          const tmp3 = asyncRequire(17359, dependencyMap.paths);
           openLazy(tmp3, "QuestBottomSheet", obj3);
           setRestingQuestDockMode(metroImportAll.COLLAPSED);
         }
     };
-    Button = tmp(5840).Button;
-    intl = tmp(1113).intl;
+    Button = tmp(5845).Button;
+    intl = tmp(1114).intl;
     tmp6Result = tmp6(tmp7, obj6);
   }
   const obj8 = { children: items };
@@ -279,10 +279,10 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   let minExpandedContentHeight;
   let tmp7Result;
   const tmp = minExpandedContentHeight;
-  let obj = minExpandedContentHeight(17349);
+  let obj = minExpandedContentHeight(17362);
   const questDockQuest = obj.useQuestDockQuest();
   const tmp4 = closure_15();
-  minExpandedContentHeight = react.useContext(minExpandedContentHeight(17316).QuestDockGestureContext).minExpandedContentHeight;
+  minExpandedContentHeight = react.useContext(minExpandedContentHeight(17330).QuestDockGestureContext).minExpandedContentHeight;
   const items = [minExpandedContentHeight];
   const bottom = useSafeAreaInsetsDefault().bottom;
   const items1 = [minExpandedContentHeight];
@@ -303,13 +303,13 @@ const memoResult = react.memo(function QuestDockEnrolledBody() {
   let obj2 = { style: items2, onLayout: callback, children: tmp7Result };
   items2 = [tmp4.wrapper, { paddingBottom: Math.max(bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM) }];
   ({ paddingBottom: Math.max(bottom, QUEST_DOCK_EXPANDED_PADDING_BOTTOM) });
-  const obj4 = minExpandedContentHeight(9820);
+  const obj4 = minExpandedContentHeight(9826);
   const tmp8 = View;
   if (obj4.hasAchievementInPlatformTask(questDockQuest) === true) {
     const obj5 = { quest: questDockQuest };
     tmp7Result = tmp7(JoinServerDockBody, obj5);
   } else {
-    const tmpResult = tmp(9820);
+    const tmpResult = tmp(9826);
     if (tmpResult.hasWatchVideoTasks(questDockQuest) === true) {
       const obj6 = { quest: questDockQuest };
       tmp7Result = tmp7(EnrolledBodyWatchTask, obj6);

@@ -1,14 +1,14 @@
-// Module ID: 9676
-// Function ID: 9677
+// Module ID: 9682
+// Function ID: 9683
 // Name: TwitchNeutralIcon
-// Dependencies: [19, 21, 575, 6021, 9677, 2]
+// Dependencies: [19, 21, 575, 6026, 9683, 2]
 // Exports: TwitchNeutralIcon
 
-// Module 9676 (TwitchNeutralIcon)
+// Module 9682 (TwitchNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 9677 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 9683 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

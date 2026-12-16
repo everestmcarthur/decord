@@ -1,22 +1,22 @@
-// Module ID: 17386
-// Function ID: 17387
+// Module ID: 17399
+// Function ID: 17400
 // Name: QuestJoinServerRewardTitle
-// Dependencies: [32, 19, 17, 1389, 21, 5307, 575, 5826, 504, 5847, 9927, 8838, 1113, 2]
+// Dependencies: [32, 19, 17, 1390, 21, 5310, 575, 5831, 504, 5852, 9933, 8844, 1114, 2]
 // Exports: default
 
-// Module 17386 (QuestJoinServerRewardTitle)
+// Module 17399 (QuestJoinServerRewardTitle)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useFontScale from "useFontScale" /* 5847 */;
-import OrbsIcon from "OrbsIcon" /* 8838 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 9927 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useFontScale from "useFontScale" /* 5852 */;
+import OrbsIcon from "OrbsIcon" /* 8844 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 9933 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -117,8 +117,8 @@ export default function QuestJoinServerRewardTitle(arg0) {
     obj7 = { size: "custom", color: "text-strong", style: tmp.orbIcon };
     items1 = [metroImportDefault(View, obj6), ];
     const obj8 = { variant: "display-sm", color: "text-strong", lineClamp: 1, style: tmp.title, children: formatNumber(num) };
-    const Text = tmp2(5826).Text;
-    const data = tmp2(1113).intl.data;
+    const Text = tmp2(5831).Text;
+    const data = tmp2(1114).intl.data;
     formatNumber = data.formatNumber;
     const tmp2Result = QuestRewardUtils;
     num = tmp2Result.getQuestOrbRewardQuantityForUser(quest.config, stateFromStores);

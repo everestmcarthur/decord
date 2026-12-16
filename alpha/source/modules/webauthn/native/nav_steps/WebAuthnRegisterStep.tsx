@@ -1,20 +1,20 @@
-// Module ID: 16927
-// Function ID: 16928
+// Module ID: 16942
+// Function ID: 16943
 // Name: WebAuthnRegisterStep
-// Dependencies: [32, 19, 17, 1071, 21, 5307, 575, 7394, 1113, 1188, 1506, 1381, 16928, 7689, 16929, 5826, 6156, 5840, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 7400, 1114, 1189, 1507, 1382, 16943, 7695, 16944, 5831, 6162, 5845, 2]
 // Exports: default
 
-// Module 16927 (WebAuthnRegisterStep)
+// Module 16942 (WebAuthnRegisterStep)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7394 */;
+import intl4 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7400 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault, navigation;
@@ -86,7 +86,7 @@ export default function WebAuthnRegisterStep() {
   let tmp11;
   let tmp7;
   let tmp8;
-  const obj = navigation(1506);
+  const obj = navigation(1507);
   navigation = obj.useNavigation();
   const tmp4 = closure_10();
   [tmp7, tmp8] = authenticatorSelection(onRegisterSuccess.useState(false), 2);
@@ -95,7 +95,7 @@ export default function WebAuthnRegisterStep() {
   [tmp10, tmp11] = authenticatorSelection(onRegisterSuccess.useState(""), 2);
   dependencyMap = tmp11;
   authenticatorSelection(onRegisterSuccess.useState(""), 2);
-  obj3 = navigation(1381);
+  obj3 = navigation(1382);
   const tmp5Result = authenticatorSelection(onRegisterSuccess.useState(obj3.isAndroid() ? obj3.PASSKEY_CREDENTIAL_MANAGER : obj3.OTHER_AND_ANDROID_NONDISCOVERABLE), 2);
   authenticatorSelection = tmp5Result[0];
   const items = [navigation];
@@ -107,18 +107,18 @@ export default function WebAuthnRegisterStep() {
   let closure_5 = obj2.useMemo(() => obj4[first], items1);
   const items2 = [onRegisterSuccess, tmp11, tmp8];
   let closure_6 = obj2.useMemo(() => ({ onRegisterSuccess, setError: dependencyMap, setRegistering: importDefault }), items2);
-  const tmpResult = navigation(16928);
+  const tmpResult = navigation(16943);
   const announceError = tmpResult.useAnnounceError(tmp10);
   obj4 = { contentContainerStyle: tmp4.scrollContent, alwaysBounceVertical: false, children: closure_9(SafeAreaPaddingView, rect) };
   rect = { bottom: true, left: true, right: true, style: tmp4.flexContainer, children: items4 };
   const obj5 = { style: tmp4.centerFlex, children: items3 };
-  SafeAreaPaddingView = tmp(7689).SafeAreaPaddingView;
-  items3 = [closure_8(navigation(16929).KeyImage, {}), , ];
+  SafeAreaPaddingView = tmp(7695).SafeAreaPaddingView;
+  items3 = [closure_8(navigation(16944).KeyImage, {}), , ];
   const obj6 = { style: tmp4.margin, variant: "body-md/normal", children: stringResult };
-  const Text = tmp(5826).Text;
-  const intl = tmp(1113).intl;
+  const Text = tmp(5831).Text;
+  const intl = tmp(1114).intl;
   const string = intl.string;
-  const t = tmp(1113).t;
+  const t = tmp(1114).t;
   const tmp19 = closure_5;
   const tmp21 = closure_6;
   if (tmp7) {
@@ -130,7 +130,7 @@ export default function WebAuthnRegisterStep() {
   let tmp18Result = "" !== tmp10;
   if (tmp18Result) {
     const obj7 = { variant: "body-md/normal", color: "text-feedback-critical", children: tmp10 };
-    tmp18Result = tmp18(tmp(5826).Text, obj7);
+    tmp18Result = tmp18(tmp(5831).Text, obj7);
   }
   items3[2] = tmp18Result;
   items4 = [closure_9(tmp21, obj5), , ];
@@ -140,11 +140,11 @@ export default function WebAuthnRegisterStep() {
     shouldDisplayAndroidFidoSelector = tmp18(AndroidPasskeyRadioGroup, obj8);
   }
   items4[1] = shouldDisplayAndroidFidoSelector;
-  const ButtonGroup = tmp(6156).ButtonGroup;
-  const Button = tmp(5840).Button;
-  const intl2 = tmp(1113).intl;
+  const ButtonGroup = tmp(6162).ButtonGroup;
+  const Button = tmp(5845).Button;
+  const intl2 = tmp(1114).intl;
   const string2 = intl2.string;
-  const t2 = tmp(1113).t;
+  const t2 = tmp(1114).t;
   if (tmp7) {
     string2Result = string2(t2.wePEBF);
   } else {

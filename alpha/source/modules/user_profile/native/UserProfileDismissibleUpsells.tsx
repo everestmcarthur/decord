@@ -1,25 +1,25 @@
-// Module ID: 16022
-// Function ID: 16023
+// Module ID: 16036
+// Function ID: 16037
 // Name: UserProfileDismissibleUpsells
-// Dependencies: [19, 17, 5141, 1248, 502, 1389, 8860, 6107, 5152, 21, 5307, 575, 1507, 5138, 16023, 16024, 504, 8974, 2180, 11551, 1188, 5826, 1113, 6930, 7005, 5840, 8834, 13212, 2]
+// Dependencies: [19, 17, 5149, 1249, 502, 1390, 8866, 6113, 5159, 21, 5310, 575, 1508, 5146, 16037, 16038, 504, 8980, 2181, 11557, 1189, 5831, 1114, 6936, 7011, 5845, 8840, 13269, 2]
 // Exports: default
 
-// Module 16022 (UserProfileDismissibleUpsells)
+// Module 16036 (UserProfileDismissibleUpsells)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1507 */;
-import dismissible_content from "dismissible_content" /* 5138 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5152 */;
-import ColorConstants from "ColorConstants" /* 6107 */;
-import Constants from "Constants" /* 8860 */;
-import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 16023 */;
+import Link from "Link" /* 1508 */;
+import dismissible_content from "dismissible_content" /* 5146 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5159 */;
+import ColorConstants from "ColorConstants" /* 6113 */;
+import Constants from "Constants" /* 8866 */;
+import UserProfilePrivacyNotice from "UserProfilePrivacyNotice" /* 16037 */;
 import react_mod from "react" /* 19 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5141 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5149 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const UserProfilePrivacyNoticeDefault = UserProfilePrivacyNotice;
@@ -115,7 +115,7 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   let colors;
   let tmp2 = dependencyMap;
   let tmp = navigateToPremium;
-  let obj = navigateToPremium(16024);
+  let obj = navigateToPremium(16038);
   const dismissOnNavigation = obj.useConfig({ location: "UserProfileDismissibleUpsells" }).dismissOnNavigation;
   let obj2 = navigateToShop(504);
   let items = [shouldAutoDismissRef, didDismissRef];
@@ -138,12 +138,12 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
   }, items1);
   didDismissRef = obj3.useRef(false);
   currentUser = closure_14();
-  const tmp3Result = navigateToShop(8974);
+  const tmp3Result = navigateToShop(8980);
   trackUserProfileAction = tmp3Result.useUserProfileAnalyticsContext().trackUserProfileAction;
   let items2 = [currentUser];
   const tmp3Result3 = navigateToShop(504);
   const stateFromStores1 = tmp3Result3.useStateFromStores(items2, () => currentUser.getCurrentUser());
-  const tmp3Result4 = navigateToShop(2180);
+  const tmp3Result4 = navigateToShop(2181);
   closure_10 = tmp3Result4.isPremium(stateFromStores1);
   const items3 = [navigateToShop, trackUserProfileAction];
   onPress = obj3.useCallback(() => {
@@ -239,8 +239,8 @@ function EligibleUserProfileDismissibleUpsells(navigateToShop) {
         }
     };
     items6 = [];
-    const tmpResult = tmp(11551);
-    items6[0] = navigateToShop(5138).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS;
+    const tmpResult = tmp(11557);
+    items6[0] = navigateToShop(5146).DismissibleContent.USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS;
     tmp8 = onPress(tmpResult, obj4);
   }
   return tmp8;

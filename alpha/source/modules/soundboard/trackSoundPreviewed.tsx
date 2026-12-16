@@ -1,14 +1,14 @@
-// Module ID: 18957
-// Function ID: 18958
+// Module ID: 18973
+// Function ID: 18974
 // Name: trackSoundPreviewed
-// Dependencies: [1389, 1071, 1258, 14557, 2]
+// Dependencies: [1390, 1071, 1259, 14567, 2]
 // Exports: default
 
-// Module 18957 (trackSoundPreviewed)
+// Module 18973 (trackSoundPreviewed)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SoundboardUtils from "SoundboardUtils" /* 14557 */;
-import UserStore from "UserStore" /* 1389 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import SoundboardUtils from "SoundboardUtils" /* 14567 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

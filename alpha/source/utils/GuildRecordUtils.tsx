@@ -1,17 +1,17 @@
-// Module ID: 5179
-// Function ID: 5180
+// Module ID: 5183
+// Function ID: 5184
 // Name: GuildRecordUtils
-// Dependencies: [5168, 5173, 1071, 5170, 5180, 38, 5181, 2]
+// Dependencies: [5175, 5180, 1071, 5177, 5184, 38, 5185, 2]
 // Exports: attachSerializedData, constructFromPartialGuildRecord, dangerouslyConstructGuildRecordFromUntypedObject, fromBackgroundSync, fromClientDiscoverableGuild, fromDirectoryGuild, fromGuild, fromGuildBasic, fromGuildDirectoryEntry, fromGuildProfile, fromInviteGuild, fromSerializedGuildRecord, fromServer, fromStoreListingGuild, fromVerificationGateGuild, isGuildRecord, toGuildProperties
 
-// Module 5179 (GuildRecordUtils)
+// Module 5183 (GuildRecordUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import SetUtils from "SetUtils" /* 5170 */;
-import guildIncidentsSerialization from "guildIncidentsSerialization" /* 5180 */;
-import guildThemeSerialization from "guildThemeSerialization" /* 5181 */;
-import PlainRecord from "PlainRecord" /* 5168 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
+import SetUtils from "SetUtils" /* 5177 */;
+import guildIncidentsSerialization from "guildIncidentsSerialization" /* 5184 */;
+import guildThemeSerialization from "guildThemeSerialization" /* 5185 */;
+import PlainRecord from "PlainRecord" /* 5175 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,11 +1,11 @@
-// Module ID: 8439
-// Function ID: 8440
+// Module ID: 8445
+// Function ID: 8446
 // Name: StorefrontProductRecord
-// Dependencies: [8438, 2173, 2]
+// Dependencies: [8444, 2174, 2]
 
-// Module 8439 (StorefrontProductRecord)
-import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8438 */;
-import SKURecord from "SKURecord" /* 2173 */;
+// Module 8445 (StorefrontProductRecord)
+import CollectiblesStoreListingStylesRecord from "CollectiblesStoreListingStylesRecord" /* 8444 */;
+import SKURecord from "SKURecord" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 let sku_ids;

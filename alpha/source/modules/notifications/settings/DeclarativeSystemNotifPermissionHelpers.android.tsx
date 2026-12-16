@@ -1,16 +1,16 @@
-// Module ID: 18291
-// Function ID: 18292
+// Module ID: 18307
+// Function ID: 18308
 // Name: DeclarativeSystemNotifPermissionHelpers
-// Dependencies: [17, 16463, 16464, 16470, 16467, 5264, 1380, 6662, 2]
+// Dependencies: [17, 16476, 16477, 16483, 16480, 5267, 1381, 6668, 2]
 // Exports: openSystemNotifSettings, refreshSystemNotifPermissions
 
-// Module 18291 (DeclarativeSystemNotifPermissionHelpers)
+// Module 18307 (DeclarativeSystemNotifPermissionHelpers)
 import react_native from "react-native" /* 17 */;
-import react_nativeAll from "react-native" /* 1380 */;
-import DeviceUtils from "DeviceUtils" /* 5264 */;
-import react_nativeDefault from "react-native" /* 6662 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16463 */;
-import NotifSettings from "NotifSettings" /* 16464 */;
+import react_nativeAll from "react-native" /* 1381 */;
+import DeviceUtils from "DeviceUtils" /* 5267 */;
+import react_nativeDefault from "react-native" /* 6668 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16476 */;
+import NotifSettings from "NotifSettings" /* 16477 */;
 import size from "module_2" /* 2 */;
 
 let map, set;
@@ -21,7 +21,7 @@ let items2;
 let items3;
 function refreshSystemNotifPermissions() {
   let settings;
-  const tmp = settings(16470);
+  const tmp = settings(16483);
   let androidNotifChannelStates;
   if (tmp != null) {
     const getAndroidNotifChannelStates = tmp.getAndroidNotifChannelStates;
@@ -51,7 +51,7 @@ function refreshSystemNotifPermissions() {
       }
       continue;
     }
-    const obj2 = androidNotifChannelStates(16467);
+    const obj2 = androidNotifChannelStates(16480);
     settings = obj2.getAssignedNotifSettingsAndMappings().settings;
     const _Map = Map;
     const self3 = this;

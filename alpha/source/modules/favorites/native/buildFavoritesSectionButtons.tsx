@@ -1,11 +1,11 @@
-// Module ID: 10891
-// Function ID: 10892
+// Module ID: 10897
+// Function ID: 10898
 // Name: buildFavoritesSectionButtons
-// Dependencies: [5, 10873, 2125, 1113, 4023, 9962, 9960, 2]
+// Dependencies: [5, 10879, 2126, 1114, 4031, 9968, 9966, 2]
 // Exports: default
 
-// Module 10891 (buildFavoritesSectionButtons)
-import _modDef4023 from "module_4023" /* 4023 */;
+// Module 10897 (buildFavoritesSectionButtons)
+import _modDef4031 from "module_4031" /* 4031 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _removeChannelFromFavorites() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -56,7 +56,7 @@ let obj = function _removeChannelFromFavorites() {
         } else {
           const result = value.removeFavoriteChannel(closure_0);
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -77,8 +77,8 @@ export default function buildFavoritesSectionButtons(channelId) {
     let tmp3;
     if (channelId.isChannelInFavorites) {
       const obj2 = {
-        label: intl2.string(_modDef4023.TN4nAX),
-        IconComponent: channelId(9962).StarIcon,
+        label: intl2.string(_modDef4031.TN4nAX),
+        IconComponent: channelId(9968).StarIcon,
         isDestructive: true,
         onPress() {
               function removeChannelFromFavorites() {
@@ -87,13 +87,13 @@ export default function buildFavoritesSectionButtons(channelId) {
               return removeChannelFromFavorites(channelId);
             }
       };
-      intl2 = channelId(1113).intl;
+      intl2 = channelId(1114).intl;
       tmp3 = obj2;
     } else {
       tmp3 = null;
       if (!tmp) {
-        obj = { label: intl.string(_modDef4023.G9fGlP), IconComponent: channelId(9960).StarOutlineIcon, onPress: channelId.addToFavorites };
-        intl = channelId(1113).intl;
+        obj = { label: intl.string(_modDef4031.G9fGlP), IconComponent: channelId(9966).StarOutlineIcon, onPress: channelId.addToFavorites };
+        intl = channelId(1114).intl;
         tmp3 = obj;
       }
     }

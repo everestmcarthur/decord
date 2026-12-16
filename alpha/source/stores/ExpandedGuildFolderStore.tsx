@@ -1,12 +1,12 @@
-// Module ID: 6162
-// Function ID: 6163
+// Module ID: 6168
+// Function ID: 6169
 // Name: ExpandedGuildFolderStore
-// Dependencies: [1233, 504, 572, 2]
+// Dependencies: [1234, 504, 572, 2]
 
-// Module 6162 (ExpandedGuildFolderStore)
+// Module 6168 (ExpandedGuildFolderStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
 let c1;

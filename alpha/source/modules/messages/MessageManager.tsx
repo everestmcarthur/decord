@@ -1,38 +1,38 @@
-// Module ID: 9121
-// Function ID: 9122
+// Module ID: 9127
+// Function ID: 9128
 // Name: MessageManager
-// Dependencies: [32, 5496, 5880, 5158, 8375, 5155, 5167, 5495, 5211, 5339, 1071, 5161, 1088, 3, 9122, 6621, 9152, 6623, 9153, 8050, 6127, 9154, 510, 5344, 1099, 8377, 5733, 1113, 572, 7684, 2]
+// Dependencies: [32, 5499, 5885, 5165, 8381, 5162, 5174, 5498, 5214, 5342, 1071, 5168, 1088, 3, 9128, 6627, 9158, 6629, 9159, 8056, 6133, 9160, 510, 5347, 1100, 8383, 5738, 1114, 572, 7690, 2]
 
-// Module 9121 (MessageManager)
+// Module 9127 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import router_utils from "router_utils" /* 1099 */;
-import intl3 from "intl" /* 1113 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import ChannelConstants from "ChannelConstants" /* 5161 */;
-import matchPathCompat from "matchPathCompat" /* 5344 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6127 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6621 */;
-import flow_Client from "flow/Client" /* 6623 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8377 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9122 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9152 */;
-import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9153 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9154 */;
+import router_utils from "router_utils" /* 1100 */;
+import intl3 from "intl" /* 1114 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import ChannelConstants from "ChannelConstants" /* 5168 */;
+import matchPathCompat from "matchPathCompat" /* 5347 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6133 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6627 */;
+import flow_Client from "flow/Client" /* 6629 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8383 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9128 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9158 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9159 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9160 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5496 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8375 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import ReadStateStore from "ReadStateStore" /* 5495 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5499 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8381 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import ReadStateStore from "ReadStateStore" /* 5498 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let map, obj5;
@@ -142,7 +142,7 @@ function fetchMessages(arg0) {
             if (!GatewayConnectionStore.isConnected()) {
               flag2 = true;
             }
-            const hasUnreadResult = tmp12(8050)(channelId) && ReadStateStore.hasUnread(channelId);
+            const hasUnreadResult = tmp12(8056)(channelId) && ReadStateStore.hasUnread(channelId);
             if (hasUnreadResult) {
               flag2 = true;
             }

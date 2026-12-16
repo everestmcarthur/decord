@@ -1,23 +1,23 @@
-// Module ID: 17068
-// Function ID: 17069
+// Module ID: 17083
+// Function ID: 17084
 // Name: SubscriptionPurchasesRow
-// Dependencies: [19, 21, 16965, 17048, 16969, 7776, 1113, 2881, 5826, 5752, 5362, 2]
+// Dependencies: [19, 21, 16980, 17063, 16984, 7782, 1114, 2889, 5831, 5757, 5365, 2]
 // Exports: default, useShowSubscriptionPurchasesRow
 
-// Module 17068 (SubscriptionPurchasesRow)
+// Module 17083 (SubscriptionPurchasesRow)
 import Fragment from "Fragment" /* 21 */;
-import intl5 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16965 */;
+import intl5 from "intl" /* 1114 */;
+import _modDef2889 from "module_2889" /* 2889 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import ParentalControlledUserSettings from "ParentalControlledUserSettings" /* 16980 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
 
 let tmp;
-const AlertModal = tmp(5752);
-const FamilyCenterSaveErrorUtils = tmp(16969);
+const AlertModal = tmp(5757);
+const FamilyCenterSaveErrorUtils = tmp(16984);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/parent_tools/native/SubscriptionPurchasesRow.tsx");
 
@@ -26,18 +26,18 @@ export default function SubscriptionPurchasesRow(teenId) {
   let intl2;
   teenId = teenId.teenId;
   let tmp = teenId;
-  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16965).ParentalControlledSubscriptionPurchasesAllowed;
+  let ParentalControlledSubscriptionPurchasesAllowed = teenId(16980).ParentalControlledSubscriptionPurchasesAllowed;
   const controlledSetting = ParentalControlledSubscriptionPurchasesAllowed.useControlledSetting(teenId);
-  let obj = teenId(17048);
+  let obj = teenId(17063);
   importDefault = obj.useSelectedTeenUser();
   let tmp4 = null;
   if (null != controlledSetting) {
-    const TableSwitchRow = tmp(7776).TableSwitchRow;
-    let intl = tmp(1113).intl;
-    let obj3 = { variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef2881["v4z/im"]) };
-    const Text = tmp(5826).Text;
-    intl2 = tmp(1113).intl;
-    tmp4 = <TableSwitchRow label={intl.string(_modDef2881.bUeYRf)} subLabel={null} value={controlledSetting} onValueChange={function handleChange(arg0) {
+    const TableSwitchRow = tmp(7782).TableSwitchRow;
+    let intl = tmp(1114).intl;
+    let obj3 = { variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef2889["v4z/im"]) };
+    const Text = tmp(5831).Text;
+    intl2 = tmp(1114).intl;
+    tmp4 = <TableSwitchRow label={intl.string(_modDef2889.bUeYRf)} subLabel={null} value={controlledSetting} onValueChange={function handleChange(arg0) {
       let format;
       let intl;
       let intl3;
@@ -48,10 +48,10 @@ export default function SubscriptionPurchasesRow(teenId) {
       if (tmp3) {
         const obj = {
           key: "FamilyCenterAllowSubscriptions",
-          title: intl.string(_modDef2881.fBqerK),
+          title: intl.string(_modDef2889.fBqerK),
           content: format(jnSZTM, obj3),
-          confirmText: intl3.string(_modDef2881.SjzvrV),
-          cancelText: intl4.string(_modDef2881["DEz1/V"]),
+          confirmText: intl3.string(_modDef2889.SjzvrV),
+          cancelText: intl4.string(_modDef2889["DEz1/V"]),
           variant: "primary",
           onConfirm() {
               const showToastIfSaveFails = teenId(dependencyMap[4]).showToastIfSaveFails;
@@ -65,7 +65,7 @@ export default function SubscriptionPurchasesRow(teenId) {
         intl = intl5.intl;
         const intl2 = intl5.intl;
         format = intl2.format;
-        jnSZTM = _modDef2881.jnSZTM;
+        jnSZTM = _modDef2889.jnSZTM;
         const obj2 = UserUtilsDefault;
         let str = obj2.getName(closure_1);
         if (str == null) {

@@ -1,9 +1,9 @@
-// Module ID: 15619
-// Function ID: 15620
+// Module ID: 15632
+// Function ID: 15633
 // Dependencies: [2]
 // Exports: isToastEntity
 
-// Module 15619
+// Module 15632
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Toast/ToastTypes.shared.tsx");

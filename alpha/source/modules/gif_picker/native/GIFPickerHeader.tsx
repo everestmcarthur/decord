@@ -1,22 +1,22 @@
-// Module ID: 11282
-// Function ID: 11283
+// Module ID: 11288
+// Function ID: 11289
 // Name: GIFPickerHeader
-// Dependencies: [32, 19, 17, 1071, 21, 5307, 575, 11277, 7055, 1659, 5852, 6760, 8172, 7487, 1113, 7485, 11273, 6930, 11283, 5826, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5310, 575, 11283, 7061, 1660, 5857, 6766, 8178, 7493, 1114, 7491, 11279, 6936, 11289, 5831, 2]
 
-// Module 11282 (GIFPickerHeader)
+// Module 11288 (GIFPickerHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import InputTypes from "InputTypes" /* 7055 */;
-import GifProvider from "GifProvider" /* 11273 */;
-import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11277 */;
+import intl6 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import InputTypes from "InputTypes" /* 7061 */;
+import GifProvider from "GifProvider" /* 11279 */;
+import gif_picker_GIFPickerUtils from "gif_picker/GIFPickerUtils" /* 11283 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -28,7 +28,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const timingPresets = tmp2(6760);
+const timingPresets = tmp2(6766);
 function FavoritesSearch(onQueryChange) {
   let IconButton;
   let accessibilityElementsHidden;
@@ -194,31 +194,31 @@ const memoResult = react.memo(function GIFPickerHeader(arg0) {
   const obj = GifProvider;
   const searchPlaceholder = obj.getSearchPlaceholder();
   if (categoryType === GIFPickerResultTypes.TRENDING_GIFS) {
-    const intl3 = tmp2(1113).intl;
-    stringResult = intl3.string(tmp2(1113).t.TsWCdW);
+    const intl3 = tmp2(1114).intl;
+    stringResult = intl3.string(tmp2(1114).t.TsWCdW);
   } else if (categoryType === GIFPickerResultTypes.FAVORITES) {
-    const intl2 = tmp2(1113).intl;
-    stringResult = intl2.string(tmp2(1113).t.k8fFjp);
+    const intl2 = tmp2(1114).intl;
+    stringResult = intl2.string(tmp2(1114).t.k8fFjp);
   } else {
-    const intl = tmp2(1113).intl;
-    stringResult = intl.string(tmp2(1113).t["5h0QOP"]);
+    const intl = tmp2(1114).intl;
+    stringResult = intl.string(tmp2(1114).t["5h0QOP"]);
   }
   const obj2 = { style: tmp.container, children: tmp12Result };
   if (categoryType === GIFPickerResultTypes.SEARCH) {
     const obj3 = { size: "md", onChange: onQueryChange, placeholder: searchPlaceholder, onClear: onQueryClear, ref: searchInputRef, round: true };
-    tmp12Result = tmp7(tmp2(7485).SearchBar, obj3);
+    tmp12Result = tmp7(tmp2(7491).SearchBar, obj3);
   } else {
     const obj4 = { style: tmp.headerContainer, children: items1 };
     const obj5 = { style: tmp.header, accessibilityRole: "button", onPress: onQueryClear, accessibilityLabel: "" + stringResult + ", " + formatToPlainString(UTypEu, obj6), children: items };
-    const PressableOpacity = tmp2(6930).PressableOpacity;
-    const intl4 = tmp2(1113).intl;
+    const PressableOpacity = tmp2(6936).PressableOpacity;
+    const intl4 = tmp2(1114).intl;
     formatToPlainString = intl4.formatToPlainString;
     obj6 = { destination: intl5.string(intl6.t.ffgJrs) };
-    UTypEu = tmp2(1113).t.UTypEu;
-    intl5 = tmp2(1113).intl;
+    UTypEu = tmp2(1114).t.UTypEu;
+    intl5 = tmp2(1114).intl;
     const _HermesInternal = HermesInternal;
     const obj7 = { color: nativeDefault.colors.INTERACTIVE_TEXT_ACTIVE, size: "sm" };
-    const ChevronLargeLeftIcon = tmp2(11283).ChevronLargeLeftIcon;
+    const ChevronLargeLeftIcon = tmp2(11289).ChevronLargeLeftIcon;
     items = [metroImportDefault(ChevronLargeLeftIcon, obj7), ];
     const obj8 = { variant: "body-sm/semibold", color: "text-default", maxFontSizeMultiplier: 2, children: stringResult };
     items[1] = metroImportDefault(Text_Text.Text, obj8);

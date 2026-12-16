@@ -1,20 +1,20 @@
-// Module ID: 9364
-// Function ID: 9365
+// Module ID: 9370
+// Function ID: 9371
 // Name: GuildEventRecurrence
-// Dependencies: [19, 17, 5155, 5167, 5936, 21, 5307, 575, 504, 9221, 9222, 9220, 9217, 1113, 6930, 9335, 5826, 9224, 1188, 9365, 2]
+// Dependencies: [19, 17, 5162, 5174, 5941, 21, 5310, 575, 504, 9227, 9228, 9226, 9223, 1114, 6936, 9341, 5831, 9230, 1189, 9371, 2]
 // Exports: default
 
-// Module 9364 (GuildEventRecurrence)
+// Module 9370 (GuildEventRecurrence)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ScheduleUtils from "ScheduleUtils" /* 9217 */;
-import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9224 */;
+import ScheduleUtils from "ScheduleUtils" /* 9223 */;
+import GuildScheduledEventModalActionCreators from "GuildScheduledEventModalActionCreators" /* 9230 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5936 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5941 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -57,7 +57,7 @@ export default function GuildEventRecurrence(recurrenceId) {
   const stateFromStores = obj.useStateFromStores(items, () => GuildScheduledEventStore.getGuildScheduledEvent(guildEventId));
   let id;
   const tmp5 = guildEventId;
-  const tmp6 = guildEventId(9221);
+  const tmp6 = guildEventId(9227);
   if (stateFromStores != null) {
     id = stateFromStores.id;
   }
@@ -82,13 +82,13 @@ export default function GuildEventRecurrence(recurrenceId) {
     }
     return getChannel(channel_id);
   });
-  const useManageResourcePermissions = tmp2(9222).useManageResourcePermissions;
-  tmp2(9222);
+  const useManageResourcePermissions = tmp2(9228).useManageResourcePermissions;
+  tmp2(9228);
   if (stateFromStores2 == null) {
     stateFromStores2 = stateFromStores1;
   }
   closure_5 = useManageResourcePermissions(stateFromStores2).canManageGuildEvent(stateFromStores);
-  const tmp2Result6 = tmp2(9220);
+  const tmp2Result6 = tmp2(9226);
   const eventScheduleById = tmp2Result6.useEventScheduleById(guildEventId, recurrenceId);
   let toISOStringResult;
   if (eventScheduleById != null) {
@@ -116,9 +116,9 @@ export default function GuildEventRecurrence(recurrenceId) {
     closure_7 = tmp22Result;
     let str2 = "";
     if (tmp22Result) {
-      const intl = tmp2(1113).intl;
+      const intl = tmp2(1114).intl;
       const _HermesInternal = HermesInternal;
-      str2 = "" + intl.string(tmp2(1113).t.fyBVRm) + ", ";
+      str2 = "" + intl.string(tmp2(1114).t.fyBVRm) + ", ";
     }
     let str4 = "";
     const sum = str2 + stateFromStores.name;
@@ -148,23 +148,23 @@ export default function GuildEventRecurrence(recurrenceId) {
           }
         },
       style: tmp.eventHeader,
-      children: closure_8(tmp2(9335).GuildEventCardHeader, obj5)
+      children: closure_8(tmp2(9341).GuildEventCardHeader, obj5)
     };
-    const PressableOpacity = tmp2(6930).PressableOpacity;
+    const PressableOpacity = tmp2(6936).PressableOpacity;
     obj5 = { isActive, event: stateFromStores, showUserCount: false, showCreator: false, recurrenceId };
     items5 = [closure_8(PressableOpacity, obj4), ];
     const obj6 = { style: tmp.actions, children: items6 };
     if (tmp22Result) {
-      const obj7 = { variant: "body-sm/semibold", color: "text-feedback-critical", children: intl2.string(tmp2(1113).t.fyBVRm) };
-      const Text = tmp2(5826).Text;
-      intl2 = tmp2(1113).intl;
+      const obj7 = { variant: "body-sm/semibold", color: "text-feedback-critical", children: intl2.string(tmp2(1114).t.fyBVRm) };
+      const Text = tmp2(5831).Text;
+      intl2 = tmp2(1114).intl;
       tmp22Result = tmp22(Text, obj7);
     }
     items6 = [tmp22Result, ];
     const obj8 = {
       accessible: true,
       accessibilityRole: "button",
-      accessibilityLabel: "" + intl3.string(tmp2(1113).t.HIgA5a) + ", " + sum1,
+      accessibilityLabel: "" + intl3.string(tmp2(1114).t.HIgA5a) + ", " + sum1,
       onPress: function handlePressOverflow(stopPropagation) {
           if (null != stateFromStores) {
             stopPropagation.stopPropagation();
@@ -177,11 +177,11 @@ export default function GuildEventRecurrence(recurrenceId) {
       style: tmp.secondarySmallButton,
       children: closure_8(Icon, obj9)
     };
-    const PressableOpacity2 = tmp2(6930).PressableOpacity;
-    intl3 = tmp2(1113).intl;
+    const PressableOpacity2 = tmp2(6936).PressableOpacity;
+    intl3 = tmp2(1114).intl;
     const _HermesInternal3 = HermesInternal;
-    obj9 = { source: tmp5(9365), size: tmp2(1188).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };
-    Icon = tmp2(1188).Icon;
+    obj9 = { source: tmp5(9371), size: tmp2(1189).Icon.Sizes.REFRESH_SMALL_16, style: tmp.secondarySmallIcon };
+    Icon = tmp2(1189).Icon;
     items6[1] = closure_8(PressableOpacity2, obj8);
     items5[1] = closure_9(stateFromStores1, obj6);
     return closure_9(stateFromStores1, obj3);

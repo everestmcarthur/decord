@@ -1,14 +1,14 @@
-// Module ID: 13310
-// Function ID: 13311
+// Module ID: 13367
+// Function ID: 13368
 // Name: AppLauncherButtonIcon
-// Dependencies: [19, 17, 21, 5893, 1632, 10145, 6895, 2]
+// Dependencies: [19, 17, 21, 5898, 1633, 10151, 6901, 2]
 // Exports: AppLauncherButtonIcon
 
-// Module 13310 (AppLauncherButtonIcon)
+// Module 13367 (AppLauncherButtonIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import useKeyboardTypeDefault from "useKeyboardType" /* 5893 */;
+import KeyboardTypes from "KeyboardTypes" /* 1633 */;
+import useKeyboardTypeDefault from "useKeyboardType" /* 5898 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ export function AppLauncherButtonIcon(style) {
   const tmp3 = useKeyboardTypeDefault();
   if (tmp3 === KeyboardTypes.KeyboardTypes.APP_LAUNCHER) {
     const obj2 = { style: items };
-    const PlusLargeIcon = tmp6(10145).PlusLargeIcon;
+    const PlusLargeIcon = tmp6(10151).PlusLargeIcon;
     const merged1 = Object.assign(merged);
     items = [style, ];
     const obj3 = { transform: items1 };
@@ -34,7 +34,7 @@ export function AppLauncherButtonIcon(style) {
     tmp4Result = tmp4(PlusLargeIcon, obj2);
   } else {
     const obj4 = { style };
-    const AppsIcon = tmp6(6895).AppsIcon;
+    const AppsIcon = tmp6(6901).AppsIcon;
     const merged2 = Object.assign(merged);
     tmp4Result = tmp4(AppsIcon, obj4);
   }

@@ -1,12 +1,12 @@
-// Module ID: 16877
-// Function ID: 16878
+// Module ID: 16892
+// Function ID: 16893
 // Name: useSafetyHubFetchError
-// Dependencies: [8138, 504, 2]
+// Dependencies: [8144, 504, 2]
 // Exports: useSafetyHubFetchError
 
-// Module 16877 (useSafetyHubFetchError)
+// Module 16892 (useSafetyHubFetchError)
 import get_initialized from "get initialized" /* 504 */;
-import SafetyHubStore from "SafetyHubStore" /* 8138 */;
+import SafetyHubStore from "SafetyHubStore" /* 8144 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHubFetchError.tsx");

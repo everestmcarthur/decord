@@ -1,14 +1,14 @@
-// Module ID: 18186
-// Function ID: 18187
+// Module ID: 18212
+// Function ID: 18213
 // Name: MenuIcon
-// Dependencies: [19, 21, 575, 6021, 18187, 2]
+// Dependencies: [19, 21, 575, 6026, 18213, 2]
 // Exports: MenuIcon
 
-// Module 18186 (MenuIcon)
+// Module 18212 (MenuIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 18187 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 18213 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

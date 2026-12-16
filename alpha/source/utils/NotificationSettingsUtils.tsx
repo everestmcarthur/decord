@@ -1,19 +1,19 @@
-// Module ID: 7680
-// Function ID: 7681
+// Module ID: 7686
+// Function ID: 7687
 // Name: NotificationSettingsUtils
-// Dependencies: [7681, 5155, 6232, 6164, 1071, 5252, 6165, 1081, 1407, 5685, 1258, 2]
+// Dependencies: [7687, 5162, 6238, 6170, 1071, 5255, 6171, 1081, 1408, 5690, 1259, 2]
 // Exports: getCurrentChannelSettings, getCurrentGuildSettings, getManyCurrentChannelSettings, getManyCurrentGuildSettings, muteConfigToTimestamp, trackAccountNotificationSettingUpdated, trackChannelNotificationSettingsUpdate, trackGuildNotificationSettingsUpdate
 
-// Module 7680 (NotificationSettingsUtils)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import NotificationConstants from "NotificationConstants" /* 5252 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5685 */;
-import ReadStateConstants from "ReadStateConstants" /* 6165 */;
-import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7681 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import MessageStore from "MessageStore" /* 6232 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6164 */;
+// Module 7686 (NotificationSettingsUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import NotificationConstants from "NotificationConstants" /* 5255 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5690 */;
+import ReadStateConstants from "ReadStateConstants" /* 6171 */;
+import LastMentionTimestampStore from "LastMentionTimestampStore" /* 7687 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import MessageStore from "MessageStore" /* 6238 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6170 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
@@ -339,7 +339,7 @@ export function trackChannelNotificationSettingsUpdate(updateType) {
     num2 = 0;
   }
   const tmp10 = num2 ^ num;
-  const obj4 = guildId(1407);
+  const obj4 = guildId(1408);
   const removeFlagsResult = obj4.removeFlags(tmp10, constants3.FAVORITED, constants3.OPT_IN_ENABLED);
   const lastMessage = MessageStore.getLastMessage(channelId);
   let type;

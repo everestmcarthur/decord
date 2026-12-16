@@ -1,11 +1,11 @@
-// Module ID: 11150
-// Function ID: 11151
+// Module ID: 11156
+// Function ID: 11157
 // Name: requestSafeIdleCallback
-// Dependencies: [1373, 2]
+// Dependencies: [1374, 2]
 // Exports: requestSafeIdleCallback, setOriginWindow
 
-// Module 11150 (requestSafeIdleCallback)
-import GlobalUtils from "utils/GlobalUtils" /* 1373 */;
+// Module 11156 (requestSafeIdleCallback)
+import GlobalUtils from "utils/GlobalUtils" /* 1374 */;
 import size from "module_2" /* 2 */;
 
 let closure_0;

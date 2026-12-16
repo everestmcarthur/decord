@@ -1,55 +1,55 @@
-// Module ID: 7928
-// Function ID: 7929
+// Module ID: 7934
+// Function ID: 7935
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1389, 7871, 7929, 5486, 7932, 7933, 7934, 7936, 7937, 7938, 7939, 7940, 7891, 7941, 7942, 7943, 7944, 572, 7945, 7947, 7948, 7949, 7952, 7954, 7955, 7956, 7957, 10910, 10949, 15277, 10897, 15279, 15281, 15282, 15283, 15284, 7946, 15285, 15274, 7888, 10932, 559, 15286, 7887, 15287, 7960, 15288, 10898, 15271, 504, 2]
+// Dependencies: [32, 5, 1390, 7877, 7935, 5489, 7938, 7939, 7940, 7942, 7943, 7944, 7945, 7946, 7897, 7947, 7948, 7949, 7950, 572, 7951, 7953, 7954, 7955, 7958, 7960, 7961, 7962, 7963, 10916, 10955, 15290, 10903, 15292, 15294, 15295, 15296, 15297, 7952, 15298, 15287, 7894, 10938, 559, 15299, 7893, 15300, 7966, 15301, 10904, 15284, 504, 2]
 // Exports: closeConnection, interruptTurn, loadOlderHistory, openConjureBuilder, optimisticMessageId, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
-// Module 7928 (ConjureConnectionStore)
+// Module 7934 (ConjureConnectionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureChatStore2 from "ConjureChatStore" /* 7871 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7887 */;
-import conjureChatConnection from "conjureChatConnection" /* 7945 */;
-import conjureActiveUsersConnection from "conjureActiveUsersConnection" /* 7947 */;
-import conjureBrowserSessionsConnection from "conjureBrowserSessionsConnection" /* 7948 */;
-import conjureDebugConnection from "conjureDebugConnection" /* 7949 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 7952 */;
-import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7954 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7955 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7956 */;
-import conjurePreviewConnection from "conjurePreviewConnection" /* 7957 */;
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7960 */;
-import conjureRemixConnection from "conjureRemixConnection" /* 10897 */;
-import createNonce from "createNonce" /* 10898 */;
-import conjurePublishConnection from "conjurePublishConnection" /* 10910 */;
-import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10949 */;
-import conjureMediaTickets from "conjureMediaTickets" /* 15271 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15274 */;
-import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15277 */;
-import conjureSettingsConnection from "conjureSettingsConnection" /* 15279 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15281 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 15282 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 15283 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15284 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15288 */;
+import ConjureChatStore2 from "ConjureChatStore" /* 7877 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7893 */;
+import conjureChatConnection from "conjureChatConnection" /* 7951 */;
+import conjureActiveUsersConnection from "conjureActiveUsersConnection" /* 7953 */;
+import conjureBrowserSessionsConnection from "conjureBrowserSessionsConnection" /* 7954 */;
+import conjureDebugConnection from "conjureDebugConnection" /* 7955 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 7958 */;
+import conjureLiveReloadConnection from "conjureLiveReloadConnection" /* 7960 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7961 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7962 */;
+import conjurePreviewConnection from "conjurePreviewConnection" /* 7963 */;
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 7966 */;
+import conjureRemixConnection from "conjureRemixConnection" /* 10903 */;
+import createNonce from "createNonce" /* 10904 */;
+import conjurePublishConnection from "conjurePublishConnection" /* 10916 */;
+import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 10955 */;
+import conjureMediaTickets from "conjureMediaTickets" /* 15284 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15287 */;
+import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 15290 */;
+import conjureSettingsConnection from "conjureSettingsConnection" /* 15292 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15294 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 15295 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 15296 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15297 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15301 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureDebugStore from "ConjureDebugStore" /* 7929 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5486 */;
-import ConjureBrowserSessionsStore from "ConjureBrowserSessionsStore" /* 7932 */;
-import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 7933 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7934 */;
-import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7936 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7937 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7938 */;
-import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7939 */;
-import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 7940 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 7941 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7942 */;
-import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7943 */;
-import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7944 */;
+import UserStore from "UserStore" /* 1390 */;
+import ConjureDebugStore from "ConjureDebugStore" /* 7935 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5489 */;
+import ConjureBrowserSessionsStore from "ConjureBrowserSessionsStore" /* 7938 */;
+import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 7939 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 7940 */;
+import ConjureLiveReloadStore from "ConjureLiveReloadStore" /* 7942 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7943 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7944 */;
+import ConjureOverlayBackgroundStore from "ConjureOverlayBackgroundStore" /* 7945 */;
+import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 7946 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 7947 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 7948 */;
+import ConjureSpendLimitStore from "ConjureSpendLimitStore" /* 7949 */;
+import ConjureVoiceChannelPinStore from "ConjureVoiceChannelPinStore" /* 7950 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -455,7 +455,7 @@ let obj = function _openWithFreshTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -507,7 +507,7 @@ let obj = function _openWithFreshTicket() {
               let closure_7 = closure_5;
               if (closure_1.disposed) {
                 c8 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 mintWorkerTicketResult = undefined;
                 if (closure_7 != null) {
@@ -576,7 +576,7 @@ let obj = function _openWithFreshTicket() {
               if (closure_1.disposed) {
                 c6 = 0;
                 c8 = 3;
-                return { value: "JSON", done: "JSON" };
+                return { value: "IconComponent", done: "IconComponent" };
               } else {
                 const ws = closure_1.ws;
                 obj = {
@@ -604,7 +604,7 @@ let obj = function _openWithFreshTicket() {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp83) {
           closure_5 = tmp83;
@@ -647,7 +647,7 @@ function connect(projectId) {
     const self3 = this;
     const self4 = this;
     tmp7 = new conjureWebSocket(559)(1000, 30000);
-    conjureSocketHeartbeat = new tmp22(15286).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    conjureSocketHeartbeat = new tmp22(15299).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       const value = map.get(projectId);
       const tmp = projectId;
       if (null != value) {
@@ -904,13 +904,13 @@ class ConjureConnectionStore extends Store {
   isPreviewBotReady(arg0) {
     return set1.has(arg0);
   }
-  isAccessRefused(id, id1) {
-    const value = map.get(id);
+  isAccessRefused(arg0, id) {
+    const value = map.get(arg0);
     let accessRefusedUserId;
     if (value != null) {
       accessRefusedUserId = value.accessRefusedUserId;
     }
-    return null != accessRefusedUserId && value.accessRefusedUserId === id1;
+    return null != accessRefusedUserId && value.accessRefusedUserId === id;
   }
 }
 const prototype = ConjureConnectionStore.prototype;

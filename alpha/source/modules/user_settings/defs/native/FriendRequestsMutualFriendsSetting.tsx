@@ -1,18 +1,18 @@
-// Module ID: 17132
-// Function ID: 17133
+// Module ID: 17147
+// Function ID: 17148
 // Name: FriendRequestsMutualFriendsSetting
-// Dependencies: [19, 8555, 1071, 16964, 5130, 7429, 1407, 11954, 1113, 2]
+// Dependencies: [19, 8561, 1071, 16979, 5138, 7435, 1408, 11960, 1114, 2]
 
-// Module 17132 (FriendRequestsMutualFriendsSetting)
+// Module 17147 (FriendRequestsMutualFriendsSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7429 */;
-import SettingsConstants from "SettingsConstants" /* 8555 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 16964 */;
+import intl2 from "intl" /* 1114 */;
+import FlagUtilsAll from "FlagUtils" /* 1408 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7435 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 16979 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -25,7 +25,7 @@ let obj = {
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: function useFriendRequestsMutualFriendsSettingValue() {
     let setting;
-    const FriendSourceFlagsSetting = setting(5130).FriendSourceFlagsSetting;
+    const FriendSourceFlagsSetting = setting(5138).FriendSourceFlagsSetting;
     setting = FriendSourceFlagsSetting.useSetting();
     const items = [setting];
     return react.useMemo(() => {

@@ -1,31 +1,31 @@
-// Module ID: 16710
-// Function ID: 16711
+// Module ID: 16725
+// Function ID: 16726
 // Name: UserProfileEditorV2MainPage
-// Dependencies: [19, 17, 10518, 8786, 7917, 5220, 5167, 1389, 1081, 1071, 21, 5307, 575, 7417, 11601, 8788, 16711, 16659, 16712, 1113, 8790, 16713, 16718, 504, 15519, 2180, 5362, 16724, 8879, 2]
+// Dependencies: [19, 17, 10524, 8792, 7923, 5223, 5174, 1390, 1081, 1071, 21, 5310, 575, 7423, 11607, 8794, 16726, 16672, 16727, 1114, 8796, 16728, 16733, 504, 15532, 2181, 5365, 16739, 8885, 2]
 // Exports: default
 
-// Module 16710 (UserProfileEditorV2MainPage)
+// Module 16725 (UserProfileEditorV2MainPage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7417 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8790 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11601 */;
-import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 16659 */;
-import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 16711 */;
-import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 16712 */;
-import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 16713 */;
-import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 16718 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7423 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8796 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11607 */;
+import useProfileEditorBadgesDefault from "useProfileEditorBadges" /* 16672 */;
+import useScrollToUserProfileEditFormSectionDefault from "useScrollToUserProfileEditFormSection" /* 16726 */;
+import UserProfileEditFormTextFieldDefault from "UserProfileEditFormTextField" /* 16727 */;
+import UserProfilePrimaryGuildEditButtonDefault from "UserProfilePrimaryGuildEditButton" /* 16728 */;
+import UserProfileBadgesEditButtonDefault from "UserProfileBadgesEditButton" /* 16733 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10518 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import UserStore from "UserStore" /* 1389 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10524 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import UserStore from "UserStore" /* 1390 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -164,7 +164,7 @@ function MainProfileFields(arg0) {
     disabled
   };
   const tmp7Result = UserProfileEditFormTextFieldDefault;
-  intl2 = tmp2(1113).intl;
+  intl2 = tmp2(1114).intl;
   const pronouns = errors.pronouns;
   first3 = undefined;
   if (pronouns != null) {
@@ -181,7 +181,7 @@ function MainProfileFields(arg0) {
   if (str2 == null) {
     str2 = "";
   }
-  intl3 = tmp2(1113).intl;
+  intl3 = tmp2(1114).intl;
   items[1] = closure_15(tmp7Result, obj4);
   const obj5 = {
     user,
@@ -210,7 +210,7 @@ function MainProfileFields(arg0) {
     disabled
   };
   const tmp7Result2 = UserProfileEditFormTextFieldDefault;
-  intl4 = tmp2(1113).intl;
+  intl4 = tmp2(1114).intl;
   const bio = errors.bio;
   first4 = undefined;
   if (bio != null) {
@@ -260,7 +260,7 @@ function GuildProfileFields(user) {
   const scrollViewRef = user.scrollViewRef;
   const id = guild.id;
   const tmp = closure_17();
-  let obj = user(8788);
+  let obj = user(8794);
   const bioMaxLength = obj.useBioMaxLength({ location: "profile_editor_text_fields" });
   ({ onFocus, nameRef, pronounsRef, bioRef } = useKeyboardAvoidingTextFields(scrollViewRef));
   useKeyboardAvoidingTextFields(scrollViewRef);
@@ -280,14 +280,14 @@ function GuildProfileFields(user) {
   const items1 = [UserProfileStore];
   const obj3 = user(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => UserProfileStore.getGuildMemberProfile(user.id, id));
-  const obj4 = user(15519);
+  const obj4 = user(15532);
   const canEditNickname = obj4.useGuildActionSheetPermissions(guild).canEditNickname;
   const obj6 = { style: tmp.fields, children: items2 };
-  const obj5 = id(2180);
+  const obj5 = id(2181);
   const result = obj5.canUsePremiumGuildMemberProfile(user);
   const obj7 = {
     inputRef: nameRef,
-    label: intl.string(user(1113).t.me1lRk),
+    label: intl.string(user(1114).t.me1lRk),
     errorMessage: first,
     value: pendingNickname,
     onFocus,
@@ -300,8 +300,8 @@ function GuildProfileFields(user) {
     maxLength,
     disabled: tmp15
   };
-  const tmp13 = id(16712);
-  intl = user(1113).intl;
+  const tmp13 = id(16727);
+  intl = user(1114).intl;
   const nick = errors.nick;
   first = undefined;
   const tmp10 = closure_16;
@@ -314,16 +314,16 @@ function GuildProfileFields(user) {
     pendingNickname = stateFromStores;
   }
   tmp15 = !canEditNickname;
-  tmp8Result = id(5362);
+  tmp8Result = id(5365);
   if (canEditNickname) {
     tmp15 = disabled;
   }
   items2 = [closure_15(tmp13, obj7), , ];
   const obj8 = {
     inputRef: pronounsRef,
-    label: intl2.string(user(1113).t["+T3RI/"]),
+    label: intl2.string(user(1114).t["+T3RI/"]),
     errorMessage: first1,
-    description: intl3.string(user(1113).t.NZqtIp),
+    description: intl3.string(user(1114).t.NZqtIp),
     value: str,
     onFocus,
     onChange(pronouns) {
@@ -337,14 +337,14 @@ function GuildProfileFields(user) {
     autoCorrect: false,
     disabled
   };
-  const tmp8Result3 = id(16712);
-  intl2 = tmp2(1113).intl;
+  const tmp8Result3 = id(16727);
+  intl2 = tmp2(1114).intl;
   const pronouns = errors.pronouns;
   first1 = undefined;
   if (pronouns != null) {
     first1 = pronouns[0];
   }
-  intl3 = tmp2(1113).intl;
+  intl3 = tmp2(1114).intl;
   str = pendingChanges.pendingPronouns;
   if (str == null) {
     let pronouns1;
@@ -368,9 +368,9 @@ function GuildProfileFields(user) {
   if (result) {
     const obj9 = {
       inputRef: bioRef,
-      label: intl4.string(user(1113).t.ZzAR2Y),
+      label: intl4.string(user(1114).t.ZzAR2Y),
       errorMessage: first2,
-      description: intl5.string(user(1113).t.S5O8U2),
+      description: intl5.string(user(1114).t.S5O8U2),
       value: str3,
       onFocus,
       onChange(bio) {
@@ -383,14 +383,14 @@ function GuildProfileFields(user) {
       numberOfLines: 5,
       disabled
     };
-    const tmp8Result4 = id(16712);
-    intl4 = tmp2(1113).intl;
+    const tmp8Result4 = id(16727);
+    intl4 = tmp2(1114).intl;
     const bio = errors.bio;
     first2 = undefined;
     if (bio != null) {
       first2 = bio[0];
     }
-    intl5 = tmp2(1113).intl;
+    intl5 = tmp2(1114).intl;
     str3 = pendingChanges.pendingBio;
     if (str3 == null) {
       let bio1;
@@ -459,8 +459,8 @@ export default function UserProfileEditorV2MainPage(arg0) {
   const items6 = [stateFromStores1];
   const obj4 = require("get initialized");
   const stateFromStores3 = obj4.useStateFromStores(items5, () => UserProfileSettingsStore.getPendingChanges(stateFromStores1), items6);
-  const tmp6 = stateFromStores1(16724)(stateFromStores1);
-  stateFromStores1(8879);
+  const tmp6 = stateFromStores1(16739)(stateFromStores1);
+  stateFromStores1(8885);
   if (stateFromStores != null) {
     const id = stateFromStores.id;
   }

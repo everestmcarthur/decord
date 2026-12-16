@@ -1,21 +1,21 @@
-// Module ID: 17688
-// Function ID: 17689
+// Module ID: 17704
+// Function ID: 17705
 // Name: UserSettingsLocale
-// Dependencies: [5, 19, 17, 2197, 2196, 21, 5307, 575, 5694, 504, 7689, 7010, 1113, 7013, 6022, 17689, 2]
+// Dependencies: [5, 19, 17, 2198, 2197, 21, 5310, 575, 5699, 504, 7695, 7016, 1114, 7019, 6027, 17705, 2]
 
-// Module 17688 (UserSettingsLocale)
+// Module 17704 (UserSettingsLocale)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import TableRadioRow2 from "TableRadioRow" /* 7013 */;
-import flags from "flags" /* 17689 */;
+import intl2 from "intl" /* 1114 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2198 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import TableRadioRow2 from "TableRadioRow" /* 7019 */;
+import flags from "flags" /* 17705 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import createStyles from "createStyles" /* 5307 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let obj = function _handleLanguageChange() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -70,7 +70,7 @@ let obj = function _handleLanguageChange() {
           obj = closure_130_1(closure_130_2[8]);
           obj.updateLocale(closure_0);
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp13) {
         c4 = 3;

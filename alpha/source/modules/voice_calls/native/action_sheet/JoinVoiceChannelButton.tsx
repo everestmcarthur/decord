@@ -1,19 +1,19 @@
-// Module ID: 14775
-// Function ID: 14776
+// Module ID: 14785
+// Function ID: 14786
 // Name: JoinVoiceChannelButton
-// Dependencies: [19, 17, 5239, 1071, 21, 5307, 14530, 504, 1113, 2024, 6138, 5840, 2]
+// Dependencies: [19, 17, 5242, 1071, 21, 5310, 14540, 504, 1114, 2025, 6144, 5845, 2]
 // Exports: default
 
-// Module 14775 (JoinVoiceChannelButton)
+// Module 14785 (JoinVoiceChannelButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2024 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6138 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14530 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2025 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6144 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14540 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import createStyles from "createStyles" /* 5307 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -30,14 +30,14 @@ export default function JoinVoiceChannelButton(channel) {
   let obj = channel(504);
   const items = [PermissionStore];
   const stateFromStores = obj.useStateFromStores(items, () => !PermissionStore.can(Permissions.CONNECT, channel));
-  const intl = channel(1113).intl;
-  intl.string(channel(1113).t.eIi3Om);
+  const intl = channel(1114).intl;
+  intl.string(channel(1114).t.eIi3Om);
   if (tmp3) {
-    const intl3 = tmp4(1113).intl;
-    intl3.string(tmp4(1113).t.rZfiNq);
+    const intl3 = tmp4(1114).intl;
+    intl3.string(tmp4(1114).t.rZfiNq);
   } else if (stateFromStores) {
-    const intl2 = tmp4(1113).intl;
-    intl2.string(tmp4(1113).t.TVBCKZ);
+    const intl2 = tmp4(1114).intl;
+    intl2.string(tmp4(1114).t.TVBCKZ);
   }
   const items1 = [channel.id];
   const items2 = [tmp.container, style];

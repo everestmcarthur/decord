@@ -1,20 +1,20 @@
-// Module ID: 19530
-// Function ID: 19531
+// Module ID: 19547
+// Function ID: 19548
 // Name: useConjurePlanOverlaySlides
-// Dependencies: [32, 19, 5308, 4443, 504, 1113, 2]
+// Dependencies: [32, 19, 5311, 4451, 504, 1114, 2]
 // Exports: useConjurePlanOverlaySlides
 
-// Module 19530 (useConjurePlanOverlaySlides)
-import _modDef4443 from "module_4443" /* 4443 */;
+// Module 19547 (useConjurePlanOverlaySlides)
+import _modDef4451 from "module_4451" /* 4451 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-let items = [_modDef4443["3eTjcV"], _modDef4443.l3j5nS];
+let items = [_modDef4451["3eTjcV"], _modDef4451.l3j5nS];
 const result = size.fileFinishedImporting("modules/conjure/plan/useConjurePlanOverlaySlides.tsx");
 
 export function useConjurePlanOverlaySlides(arg0) {

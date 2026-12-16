@@ -1,14 +1,14 @@
-// Module ID: 9395
-// Function ID: 9396
+// Module ID: 9401
+// Function ID: 9402
 // Name: MicrophoneDenyIcon
-// Dependencies: [19, 21, 575, 6021, 9396, 2]
+// Dependencies: [19, 21, 575, 6026, 9402, 2]
 // Exports: MicrophoneDenyIcon
 
-// Module 9395 (MicrophoneDenyIcon)
+// Module 9401 (MicrophoneDenyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 9396 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 9402 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

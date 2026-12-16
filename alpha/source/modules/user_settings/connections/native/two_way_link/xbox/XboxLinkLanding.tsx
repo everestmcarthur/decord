@@ -1,17 +1,17 @@
-// Module ID: 7987
-// Function ID: 7988
+// Module ID: 7993
+// Function ID: 7994
 // Name: XboxLinkLanding
-// Dependencies: [19, 7984, 1071, 21, 5307, 1113, 6890, 7988, 6878, 7990, 1506, 2195, 7992, 7993, 2]
+// Dependencies: [19, 7990, 1071, 21, 5310, 1114, 6896, 7994, 6884, 7996, 1507, 2196, 7998, 7999, 2]
 // Exports: default
 
-// Module 7987 (XboxLinkLanding)
+// Module 7993 (XboxLinkLanding)
 import Fragment from "Fragment" /* 21 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7984 */;
-import _modDef7992 from "module_7992" /* 7992 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7990 */;
+import _modDef7998 from "module_7998" /* 7998 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -26,13 +26,13 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 
 export default function XboxLinkLanding() {
   const tmp = closure_8();
-  let obj = navigation(1506);
+  let obj = navigation(1507);
   navigation = obj.useNavigation();
   let obj2 = HelpdeskUtilsDefault;
   const articleURL = obj2.getArticleURL(constants.XBOX_CONNECTION);
-  let intl = navigation(1113).intl;
+  let intl = navigation(1114).intl;
   let items = [navigation];
-  const formatResult = intl.format(navigation(1113).t.CIc3IN, { helpdeskArticleUrl: articleURL });
+  const formatResult = intl.format(navigation(1114).t.CIc3IN, { helpdeskArticleUrl: articleURL });
   const memo = react.useMemo(() => {
     let intl;
     let intl2;
@@ -56,11 +56,11 @@ export default function XboxLinkLanding() {
     navigation.push(XboxLinkModalScenes.PRE_CONNECT);
   }, items);
   const memo1 = react.useMemo(() => {
-    const obj = { uri: _modDef7992 };
+    const obj = { uri: _modDef7998 };
     return obj;
   }, []);
-  const TwoWayLinkLanding = navigation(7993).TwoWayLinkLanding;
-  let intl2 = navigation(1113).intl;
-  let intl3 = navigation(1113).intl;
-  return <TwoWayLinkLanding platformType={constants2.XBOX} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1113).t.m8aahn)} headerReconnect={intl3.string(navigation(1113).t.z3rAhq)} body={formatResult} onNext={callback} valueProps={memo} />;
+  const TwoWayLinkLanding = navigation(7999).TwoWayLinkLanding;
+  let intl2 = navigation(1114).intl;
+  let intl3 = navigation(1114).intl;
+  return <TwoWayLinkLanding platformType={constants2.XBOX} img={memo1} imgStyle={tmp.image} headerConnect={intl2.string(navigation(1114).t.m8aahn)} headerReconnect={intl3.string(navigation(1114).t.z3rAhq)} body={formatResult} onNext={callback} valueProps={memo} />;
 };

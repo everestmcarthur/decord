@@ -1,13 +1,13 @@
-// Module ID: 5503
-// Function ID: 5504
+// Module ID: 5506
+// Function ID: 5507
 // Name: DeveloperActivityShelfStore
-// Dependencies: [5499, 504, 5130, 572, 2]
+// Dependencies: [5502, 504, 5138, 572, 2]
 
-// Module 5503 (DeveloperActivityShelfStore)
+// Module 5506 (DeveloperActivityShelfStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_5;

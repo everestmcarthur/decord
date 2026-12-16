@@ -1,13 +1,13 @@
-// Module ID: 10784
-// Function ID: 10785
+// Module ID: 10790
+// Function ID: 10791
 // Name: useShowUnlinkChannelAlert
-// Dependencies: [5, 19, 8343, 5734, 1113, 5858, 2]
+// Dependencies: [5, 19, 8349, 5739, 1114, 5863, 2]
 // Exports: default
 
-// Module 10784 (useShowUnlinkChannelAlert)
-import intl5 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5734 */;
-import AlertDefault from "Alert" /* 5858 */;
+// Module 10790 (useShowUnlinkChannelAlert)
+import intl5 from "intl" /* 1114 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5739 */;
+import AlertDefault from "Alert" /* 5863 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -35,7 +35,7 @@ export default function useShowUnlinkChannelAlert(arg0, applicationName, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       let c3;
@@ -81,7 +81,7 @@ export default function useShowUnlinkChannelAlert(arg0, applicationName, arg2) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } catch (tmp21) {
         closure_2 = tmp21;

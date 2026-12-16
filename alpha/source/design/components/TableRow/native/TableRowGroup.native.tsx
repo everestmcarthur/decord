@@ -1,19 +1,19 @@
-// Module ID: 7012
-// Function ID: 7013
+// Module ID: 7018
+// Function ID: 7019
 // Name: TableRowGroup
-// Dependencies: [19, 17, 21, 5307, 575, 5826, 5817, 6918, 6922, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5831, 5822, 6924, 6928, 2]
 // Exports: TableRowGroup
 
-// Module 7012 (TableRowGroup)
+// Module 7018 (TableRowGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5817 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import TableRowDivider from "TableRowDivider" /* 6918 */;
-import react2 from "react" /* 6922 */;
+import useToken from "useToken" /* 5822 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import TableRowDivider from "TableRowDivider" /* 6924 */;
+import react2 from "react" /* 6928 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c2, dependencyMap;

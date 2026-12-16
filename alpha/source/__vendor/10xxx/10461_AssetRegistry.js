@@ -1,10 +1,10 @@
 // Module ID: 10461
 // Function ID: 10462
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 10461 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks", width: 96, height: 56, scales: [1], hash: "75324d728758b3cc565629475a610bc4", name: "entrance_sounds", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/native/images/placeholders/perks", width: 108, height: 59, scales: [1], hash: "77b221eb1d7a4c1235887bcd96bc0e24", name: "early_access", type: "png" });

@@ -1,11 +1,11 @@
-// Module ID: 20405
-// Function ID: 20406
+// Module ID: 20425
+// Function ID: 20426
 // Name: getTimeZone
-// Dependencies: [5264, 2]
+// Dependencies: [5267, 2]
 // Exports: default
 
-// Module 20405 (getTimeZone)
-import DeviceUtils from "DeviceUtils" /* 5264 */;
+// Module 20425 (getTimeZone)
+import DeviceUtils from "DeviceUtils" /* 5267 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/getTimeZone.native.tsx");

@@ -1,10 +1,10 @@
 // Module ID: 4826
 // Function ID: 4827
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4826 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/promotions/third_party/voicemod", scales: [1], hash: "a09aec46e1a79cf3b34167c089366870", name: "Voicemod.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3Byb21vdGlvbnMvdGhpcmRfcGFydHkvdm9pY2Vtb2Q=", scales: [1], hash: "fa7100dca58837189fc04dc8110fb737", name: "ru.messages.fa7100dca58837189fc04dc8110fb737.compiled.messages", type: "jsona" });

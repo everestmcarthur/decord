@@ -1,14 +1,14 @@
-// Module ID: 9494
-// Function ID: 9495
+// Module ID: 9500
+// Function ID: 9501
 // Name: EpicGamesNeutralIcon
-// Dependencies: [19, 21, 575, 6021, 9495, 2]
+// Dependencies: [19, 21, 575, 6026, 9501, 2]
 // Exports: EpicGamesNeutralIcon
 
-// Module 9494 (EpicGamesNeutralIcon)
+// Module 9500 (EpicGamesNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 9495 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 9501 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

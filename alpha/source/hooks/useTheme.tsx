@@ -1,12 +1,12 @@
-// Module ID: 6114
-// Function ID: 6115
+// Module ID: 6120
+// Function ID: 6121
 // Name: useTheme
-// Dependencies: [1071, 5314, 2]
+// Dependencies: [1071, 5317, 2]
 // Exports: default, getThemeIndex, useTheme, useThemeIndex
 
-// Module 6114 (useTheme)
+// Module 6120 (useTheme)
 import Constants from "Constants" /* 1071 */;
-import shared from "shared" /* 5314 */;
+import shared from "shared" /* 5317 */;
 import size from "module_2" /* 2 */;
 
 function useTheme() {

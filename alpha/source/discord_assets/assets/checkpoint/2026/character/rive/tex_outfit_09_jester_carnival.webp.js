@@ -1,8 +1,8 @@
-// Module ID: 12872
-// Function ID: 12873
+// Module ID: 12931
+// Function ID: 12932
 // Dependencies: [2]
 
-// Module 12872
+// Module 12931
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_09_jester_carnival.webp.js");

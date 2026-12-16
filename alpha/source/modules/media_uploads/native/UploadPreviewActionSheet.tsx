@@ -1,24 +1,24 @@
-// Module ID: 11563
-// Function ID: 11564
+// Module ID: 11569
+// Function ID: 11570
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 1071, 7718, 21, 5307, 575, 38, 6634, 1500, 1634, 5835, 11564, 5735, 6647, 11565, 1381, 1258, 6017, 6645, 7717, 7060, 5825, 5826, 9023, 11581, 7012, 6921, 11592, 1113, 6920, 11594, 6876, 11596, 5840, 6042, 2]
+// Dependencies: [32, 19, 17, 1071, 7724, 21, 5310, 575, 38, 6640, 1501, 1635, 5840, 11570, 5740, 6653, 11571, 1382, 1259, 6022, 6651, 7723, 7066, 5830, 5831, 9029, 11587, 7018, 6927, 11598, 1114, 6926, 11600, 6882, 11602, 5845, 6047, 2]
 // Exports: default
 
-// Module 11563 (UploadPreviewActionSheet)
+// Module 11569 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6645 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7718 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11564 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11565 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6651 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7724 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11570 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11571 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let cropRect;
@@ -30,7 +30,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const PlatformUtils = tmp2(1381);
+const PlatformUtils = tmp2(1382);
 ({ Image: hasOwnProperty, View: metroRequire } = react_native);
 const AnalyticEvents = Constants.AnalyticEvents;
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;

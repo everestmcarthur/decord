@@ -1,22 +1,22 @@
-// Module ID: 14482
-// Function ID: 14483
+// Module ID: 14492
+// Function ID: 14493
 // Name: GlobalStatusContent
-// Dependencies: [19, 17, 5155, 5167, 5512, 5507, 14478, 1071, 21, 5307, 575, 14479, 504, 10036, 11719, 5314, 6114, 10037, 5478, 10002, 1381, 1634, 10011, 14483, 2]
+// Dependencies: [19, 17, 5162, 5174, 5515, 5510, 14488, 1071, 21, 5310, 575, 14489, 504, 10042, 11725, 5317, 6120, 10043, 5481, 10008, 1382, 1635, 10017, 14493, 2]
 // Exports: default
 
-// Module 14482 (GlobalStatusContent)
+// Module 14492 (GlobalStatusContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ConnectivityConstants from "ConnectivityConstants" /* 14478 */;
-import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14479 */;
+import ConnectivityConstants from "ConnectivityConstants" /* 14488 */;
+import useVoiceStateForRemoteSessionDefault from "useVoiceStateForRemoteSession" /* 14489 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import SessionsStore from "SessionsStore" /* 5507 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import SessionsStore from "SessionsStore" /* 5510 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,13 +27,13 @@ let obj2;
 let obj3;
 let tmp2;
 let unpackModuleId;
-const useSafeAreaInsetsDefault = tmp2(1634);
-const useThemeDefault = tmp2(6114);
-const ChannelCallModalDefault = tmp2(10002);
-const StatusBarDefault = tmp2(10011);
-const useCanSpeakInChannelDefault = tmp2(10036);
-const useIsInvitedToSpeakDefault = tmp2(11719);
-const GlobalStageChannelStatusDefault = tmp2(14483);
+const useSafeAreaInsetsDefault = tmp2(1635);
+const useThemeDefault = tmp2(6120);
+const ChannelCallModalDefault = tmp2(10008);
+const StatusBarDefault = tmp2(10017);
+const useCanSpeakInChannelDefault = tmp2(10042);
+const useIsInvitedToSpeakDefault = tmp2(11725);
+const GlobalStageChannelStatusDefault = tmp2(14493);
 const View = react_native.View;
 const RTC_PANEL_HEIGHT = ConnectivityConstants.RTC_PANEL_HEIGHT;
 const RTCConnectionStates = Constants.RTCConnectionStates;

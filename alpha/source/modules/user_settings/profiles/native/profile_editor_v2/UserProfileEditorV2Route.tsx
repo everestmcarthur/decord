@@ -1,11 +1,11 @@
-// Module ID: 16670
-// Function ID: 16671
+// Module ID: 16683
+// Function ID: 16684
 // Name: UserProfileEditorV2Route
-// Dependencies: [8860, 2]
+// Dependencies: [8866, 2]
 // Exports: getAvailableContentTabs, getProfileSectionForRoute, getUserProfileEditorNavModel
 
-// Module 16670 (UserProfileEditorV2Route)
-import Constants from "Constants" /* 8860 */;
+// Module 16683 (UserProfileEditorV2Route)
+import Constants from "Constants" /* 8866 */;
 import size from "module_2" /* 2 */;
 
 const UserProfileSections = Constants.UserProfileSections;

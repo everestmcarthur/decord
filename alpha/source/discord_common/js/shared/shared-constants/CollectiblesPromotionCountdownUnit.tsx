@@ -1,9 +1,9 @@
-// Module ID: 8816
-// Function ID: 8817
+// Module ID: 8822
+// Function ID: 8823
 // Name: CollectiblesPromotionCountdownUnit
 // Dependencies: [2]
 
-// Module 8816 (CollectiblesPromotionCountdownUnit)
+// Module 8822 (CollectiblesPromotionCountdownUnit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectiblesPromotionCountdownUnit.tsx");

@@ -1,23 +1,23 @@
-// Module ID: 19279
-// Function ID: 19280
+// Module ID: 19295
+// Function ID: 19296
 // Name: ConjureModelSettingsSheet
-// Dependencies: [32, 19, 17, 7928, 7938, 21, 504, 7956, 19280, 5825, 575, 19281, 5826, 1113, 4443, 7773, 7716, 2]
+// Dependencies: [32, 19, 17, 7934, 7944, 21, 504, 7962, 19296, 5830, 575, 19297, 5831, 1114, 4451, 7779, 7722, 2]
 // Exports: default
 
-// Module 19279 (ConjureModelSettingsSheet)
+// Module 19295 (ConjureModelSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7716 */;
-import ActionSheet2 from "ActionSheet" /* 7773 */;
-import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7956 */;
-import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19280 */;
-import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19281 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7722 */;
+import ActionSheet2 from "ActionSheet" /* 7779 */;
+import conjureModelSettingsConnection from "conjureModelSettingsConnection" /* 7962 */;
+import useConjureModelSettingsDraftDefault from "useConjureModelSettingsDraft" /* 19296 */;
+import ConjureEffortPickerDefault from "ConjureEffortPicker" /* 19297 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7928 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7938 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 7934 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7944 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -58,14 +58,14 @@ function ModelSettingsPicker(projectId) {
   [tmp4, tmp5] = useConjureModelSettingsDraftDefault(tierSettings, callback);
   const obj2 = { direction: "vertical", spacing: nativeDefault.space.PX_16, children: items3 };
   _slicedToArray(useConjureModelSettingsDraftDefault(tierSettings, callback), 2);
-  const Stack = projectId(5825).Stack;
+  const Stack = projectId(5830).Stack;
   items3 = [, ];
   const obj3 = { settings: tmp4, tiers: modelSettings.tiers, choices: modelSettings.choices, disabled: tmp, onChange: tmp5 };
   items3[0] = closure_8(ConjureEffortPickerDefault, obj3);
-  const Text = projectId(5826).Text;
-  const intl = projectId(1113).intl;
+  const Text = projectId(5831).Text;
+  const intl = projectId(1114).intl;
   const string = intl.string;
-  const tmp8 = _modDef4443;
+  const tmp8 = _modDef4451;
   const tmp6 = closure_9;
   const tmp7 = closure_8;
   if (tmp) {
@@ -88,7 +88,7 @@ export default function ConjureModelSettingsSheet(projectId) {
   projectId = projectId.projectId;
   const obj = { header: metroImportAll(BottomSheetTitleHeader, obj2), children: metroImportAll(View, obj3) };
   const ActionSheet = ActionSheet2.ActionSheet;
-  obj2 = { title: intl.string(_modDef4443["3E7Yc0"]) };
+  obj2 = { title: intl.string(_modDef4451["3E7Yc0"]) };
   BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
   intl = intl2.intl;
   obj3 = { children: metroImportAll(ConjureModelSettingsContent, { projectId }) };

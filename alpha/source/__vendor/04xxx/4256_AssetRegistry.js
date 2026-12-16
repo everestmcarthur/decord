@@ -1,10 +1,10 @@
 // Module ID: 4256
 // Function ID: 4257
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4256 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "033dc053576061775a857307c6d22963", name: "es-419.messages.033dc053576061775a857307c6d22963.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/partner_perks/xbox/game_pass_perks", scales: [1], hash: "8473193accc991433144e990c5a29063", name: "XboxGamePassPerks.compiled.messages", type: "jsona" });

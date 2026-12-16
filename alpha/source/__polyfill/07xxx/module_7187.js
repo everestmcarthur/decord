@@ -1,22 +1,32 @@
 // Module ID: 7187
 // Function ID: 7188
-// Dependencies: [7159, 7176, 7150]
-// Exports: useManualGesture
+// Dependencies: [7138]
+// Exports: createLastUpdateEventMap
 
 // Module 7187
-import ComposedGestureName from "ComposedGestureName" /* 7150 */;
-import _mod7159 from "module_7159" /* 7159 */;
-import _mod7176 from "module_7176" /* 7176 */;
+import reanimatedWrapper from "reanimatedWrapper" /* 7138 */;
 
-let closure_2 = {};
+let map;
 
-export function useManualGesture(gestureHandlerProps) {
-  let tmp = gestureHandlerProps;
-  if (gestureHandlerProps === undefined) {
-    tmp = closure_2;
+
+export function createLastUpdateEventMap() {
+  const Worklets = reanimatedWrapper.Worklets;
+  let createShareable1;
+  if (Worklets != null) {
+    createShareable1 = Worklets.createShareable;
   }
-  const obj = _mod7159;
-  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
-  const obj2 = _mod7176;
-  return obj2.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+  if (undefined !== createShareable1) {
+    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
+      if (undefined !== reanimatedWrapper.Reanimated) {
+        const Worklets2 = tmp(7138).Worklets;
+        const createShareable = Worklets2.createShareable;
+        const _Map = Map;
+        const self = this;
+        const self2 = this;
+        const UIRuntimeId = tmp(7138).Worklets.UIRuntimeId;
+        map = new Map();
+        return createShareable(UIRuntimeId, map);
+      }
+    }
+  }
 }

@@ -1,21 +1,21 @@
-// Module ID: 16677
-// Function ID: 16678
+// Module ID: 16690
+// Function ID: 16691
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8786, 7917, 5220, 5167, 6161, 1389, 1071, 5332, 504, 12639, 5149, 10519, 16678, 10513, 5335, 7423, 16674, 6173, 16675, 5979, 1113, 8793, 2]
+// Dependencies: [109, 5, 19, 8792, 7923, 5223, 5174, 6167, 1390, 1071, 5335, 504, 12698, 5157, 10525, 16691, 10519, 5338, 7429, 16687, 6179, 16688, 5984, 1114, 8799, 2]
 // Exports: default
 
-// Module 16677 (useGuildProfileEditForm)
+// Module 16690 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5332 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8786 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5335 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8792 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import SortedGuildStore from "SortedGuildStore" /* 6161 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import SortedGuildStore from "SortedGuildStore" /* 6167 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -142,7 +142,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

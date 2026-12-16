@@ -1,14 +1,14 @@
-// Module ID: 11292
-// Function ID: 11293
+// Module ID: 11298
+// Function ID: 11299
 // Name: AnalyticsIcon
-// Dependencies: [19, 21, 575, 6021, 11293, 2]
+// Dependencies: [19, 21, 575, 6026, 11299, 2]
 // Exports: AnalyticsIcon
 
-// Module 11292 (AnalyticsIcon)
+// Module 11298 (AnalyticsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 11293 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 11299 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

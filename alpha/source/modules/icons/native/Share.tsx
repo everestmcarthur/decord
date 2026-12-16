@@ -1,12 +1,12 @@
-// Module ID: 10825
-// Function ID: 10826
+// Module ID: 10831
+// Function ID: 10832
 // Name: Share
-// Dependencies: [1381, 10826, 10827, 2]
+// Dependencies: [1382, 10832, 10833, 2]
 
-// Module 10825 (Share)
-import AssetRegistryDefault from "AssetRegistry" /* 10826 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10827 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 10831 (Share)
+import AssetRegistryDefault from "AssetRegistry" /* 10832 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10833 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import size from "module_2" /* 2 */;
 
 let importDefaultResult;

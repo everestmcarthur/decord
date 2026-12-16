@@ -1,22 +1,22 @@
-// Module ID: 20514
-// Function ID: 20515
+// Module ID: 20534
+// Function ID: 20535
 // Name: VoiceFeedbackActionSheet
-// Dependencies: [19, 1071, 12134, 21, 1258, 1113, 3277, 12137, 20508, 20515, 20509, 5735, 20510, 2125, 6016, 2]
+// Dependencies: [19, 1071, 12193, 21, 1259, 1114, 3285, 12196, 20528, 20535, 20529, 5740, 20530, 2126, 6021, 2]
 // Exports: default
 
-// Module 20514 (VoiceFeedbackActionSheet)
+// Module 20534 (VoiceFeedbackActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants2 from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import _modDef3277 from "module_3277" /* 3277 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import FeedbackUtils from "FeedbackUtils" /* 12137 */;
-import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 20508 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20509 */;
-import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 20515 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import _modDef3285 from "module_3285" /* 3285 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import FeedbackUtils from "FeedbackUtils" /* 12196 */;
+import FeedbackActionSheetV2Default from "FeedbackActionSheetV2" /* 20528 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20529 */;
+import trackVoiceFeedbackDefault from "trackVoiceFeedback" /* 20535 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 12134 */;
+import Constants from "Constants" /* 12193 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -56,38 +56,38 @@ export default function VoiceFeedbackActionSheet(analyticsData) {
   let obj8;
   let obj9;
   analyticsData = analyticsData.analyticsData;
-  const intl = analyticsData(1113).intl;
-  const stringResult = intl.string(analyticsData(1113).t.Ss6tlb);
-  const intl2 = analyticsData(1113).intl;
-  let obj = { value: constants3.CONNECTION, label: intl3.string(_modDef3277.FVhMw6), problemsHeader: intl4.string(analyticsData(1113).t.FJmoxF), problemOptions: obj2.getConnectionFeedbackOptions(), freeformConfig: obj3 };
-  const stringResult1 = intl2.string(analyticsData(1113).t.tLi4cR);
-  intl3 = analyticsData(1113).intl;
-  intl4 = analyticsData(1113).intl;
-  obj2 = analyticsData(12137);
-  obj3 = { value: constants2.FREEFORM, label: intl5.string(analyticsData(1113).t.emlT91) };
-  intl5 = analyticsData(1113).intl;
-  let obj4 = { value: constants3.AUDIO, label: intl6.string(_modDef3277.PL2l6A), problemsHeader: intl7.string(analyticsData(1113).t.FJmoxF), problemOptions: obj5.getAudioFeedbackOptions({ isMobile: true }), freeformConfig: obj6 };
-  intl6 = analyticsData(1113).intl;
-  intl7 = analyticsData(1113).intl;
-  obj5 = analyticsData(12137);
-  obj6 = { value: constants.FREEFORM, label: intl8.string(analyticsData(1113).t.emlT91) };
-  intl8 = analyticsData(1113).intl;
-  let obj7 = { value: constants3.VIDEO, label: intl9.string(_modDef3277["0WFzPh"]), problemsHeader: intl10.string(analyticsData(1113).t.FJmoxF), problemOptions: obj8.getVideoFeedbackOptions(), freeformConfig: obj9 };
-  intl9 = analyticsData(1113).intl;
-  intl10 = analyticsData(1113).intl;
-  obj8 = analyticsData(12137);
-  obj9 = { value: constants6.FREEFORM, label: intl11.string(analyticsData(1113).t.emlT91) };
-  intl11 = analyticsData(1113).intl;
-  const obj10 = { value: constants3.PEOPLE, label: intl12.string(_modDef3277.Moa3W9), problemsHeader: intl13.string(analyticsData(1113).t.FJmoxF), problemOptions: obj11.getPeopleFeedbackOptions(), freeformConfig: obj12 };
-  intl12 = analyticsData(1113).intl;
-  intl13 = analyticsData(1113).intl;
-  obj11 = analyticsData(12137);
-  obj12 = { value: constants5.FREEFORM, label: intl14.string(analyticsData(1113).t.emlT91) };
-  intl14 = analyticsData(1113).intl;
+  const intl = analyticsData(1114).intl;
+  const stringResult = intl.string(analyticsData(1114).t.Ss6tlb);
+  const intl2 = analyticsData(1114).intl;
+  let obj = { value: constants3.CONNECTION, label: intl3.string(_modDef3285.FVhMw6), problemsHeader: intl4.string(analyticsData(1114).t.FJmoxF), problemOptions: obj2.getConnectionFeedbackOptions(), freeformConfig: obj3 };
+  const stringResult1 = intl2.string(analyticsData(1114).t.tLi4cR);
+  intl3 = analyticsData(1114).intl;
+  intl4 = analyticsData(1114).intl;
+  obj2 = analyticsData(12196);
+  obj3 = { value: constants2.FREEFORM, label: intl5.string(analyticsData(1114).t.emlT91) };
+  intl5 = analyticsData(1114).intl;
+  let obj4 = { value: constants3.AUDIO, label: intl6.string(_modDef3285.PL2l6A), problemsHeader: intl7.string(analyticsData(1114).t.FJmoxF), problemOptions: obj5.getAudioFeedbackOptions({ isMobile: true }), freeformConfig: obj6 };
+  intl6 = analyticsData(1114).intl;
+  intl7 = analyticsData(1114).intl;
+  obj5 = analyticsData(12196);
+  obj6 = { value: constants.FREEFORM, label: intl8.string(analyticsData(1114).t.emlT91) };
+  intl8 = analyticsData(1114).intl;
+  let obj7 = { value: constants3.VIDEO, label: intl9.string(_modDef3285["0WFzPh"]), problemsHeader: intl10.string(analyticsData(1114).t.FJmoxF), problemOptions: obj8.getVideoFeedbackOptions(), freeformConfig: obj9 };
+  intl9 = analyticsData(1114).intl;
+  intl10 = analyticsData(1114).intl;
+  obj8 = analyticsData(12196);
+  obj9 = { value: constants6.FREEFORM, label: intl11.string(analyticsData(1114).t.emlT91) };
+  intl11 = analyticsData(1114).intl;
+  const obj10 = { value: constants3.PEOPLE, label: intl12.string(_modDef3285.Moa3W9), problemsHeader: intl13.string(analyticsData(1114).t.FJmoxF), problemOptions: obj11.getPeopleFeedbackOptions(), freeformConfig: obj12 };
+  intl12 = analyticsData(1114).intl;
+  intl13 = analyticsData(1114).intl;
+  obj11 = analyticsData(12196);
+  obj12 = { value: constants5.FREEFORM, label: intl14.string(analyticsData(1114).t.emlT91) };
+  intl14 = analyticsData(1114).intl;
   FeedbackActionSheetV2Default;
-  const intl15 = analyticsData(1113).intl;
+  const intl15 = analyticsData(1114).intl;
   const items = [obj, obj4, obj7, obj10];
-  return <tmp3 headerLabel={stringResult} showHeaderCloseButton ratingBody={stringResult1} categoriesHeader={intl15.string(_modDef3277.tq8598)} optionsTree={items} trackOpen={trackOpen} trackReport={function trackReport(dontShowAgain) {
+  return <tmp3 headerLabel={stringResult} showHeaderCloseButton ratingBody={stringResult1} categoriesHeader={intl15.string(_modDef3285.tq8598)} optionsTree={items} trackOpen={trackOpen} trackReport={function trackReport(dontShowAgain) {
     let category;
     let feedback;
     let rating;
@@ -129,8 +129,8 @@ export default function VoiceFeedbackActionSheet(analyticsData) {
         if (obj3.shouldShowLogUploadForCategory(rating, category, reason)) {
           const obj7 = { mediaSessionId: null, rtcConnectionId: null };
           ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = tmp7);
-          const tmp20Result = tmp20(5735);
-          tmp20Result.openLazy(asyncRequire(20510, dependencyMap.paths), "UploadLogs", obj7);
+          const tmp20Result = tmp20(5740);
+          tmp20Result.openLazy(asyncRequire(20530, dependencyMap.paths), "UploadLogs", obj7);
         }
       }
       const obj4 = ToastUtils;

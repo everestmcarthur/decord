@@ -1,10 +1,10 @@
-// Module ID: 17960
-// Function ID: 17961
+// Module ID: 17976
+// Function ID: 17977
 // Name: PasswordScreen
-// Dependencies: [5, 32, 19, 17, 21, 7389, 17952, 17951, 1113, 7034, 17954, 2]
+// Dependencies: [5, 32, 19, 17, 21, 7395, 17968, 17967, 1114, 7040, 17970, 2]
 // Exports: default
 
-// Module 17960 (PasswordScreen)
+// Module 17976 (PasswordScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -60,7 +60,7 @@ export default function PasswordScreen(finish) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -114,7 +114,7 @@ export default function PasswordScreen(finish) {
             }
             closure_130_3(false);
             c6 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp28) {
           closure_3 = tmp28;

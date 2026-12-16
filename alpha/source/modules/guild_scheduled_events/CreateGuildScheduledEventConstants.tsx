@@ -1,9 +1,9 @@
-// Module ID: 9218
-// Function ID: 9219
+// Module ID: 9224
+// Function ID: 9225
 // Name: CreateGuildScheduledEventConstants
 // Dependencies: [2]
 
-// Module 9218 (CreateGuildScheduledEventConstants)
+// Module 9224 (CreateGuildScheduledEventConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/CreateGuildScheduledEventConstants.tsx");

@@ -1,18 +1,18 @@
-// Module ID: 19352
-// Function ID: 19353
+// Module ID: 19369
+// Function ID: 19370
 // Name: PortalKeyboardRenderer
-// Dependencies: [19, 1502, 21, 5367, 5893, 1632, 1381, 19353, 5894, 5479, 8529, 11004, 1504, 5897, 11221, 2]
+// Dependencies: [19, 1503, 21, 5370, 5898, 1633, 1382, 19370, 5899, 5482, 8535, 11010, 1505, 5902, 11227, 2]
 // Exports: PortalKeyboardRenderer
 
-// Module 19352 (PortalKeyboardRenderer)
+// Module 19369 (PortalKeyboardRenderer)
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import native from "native" /* 5367 */;
-import useKeyboardType from "useKeyboardType" /* 5893 */;
-import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5894 */;
-import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19353 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import native from "native" /* 5370 */;
+import useKeyboardType from "useKeyboardType" /* 5898 */;
+import PortalKeyboardUIStore3 from "PortalKeyboardUIStore" /* 5899 */;
+import PortalKeyboardRendererComponentDefault from "PortalKeyboardRendererComponent" /* 19370 */;
 import react from "react" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1503 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -27,7 +27,7 @@ function transitionGroupRenderItem(arg0, item, state, cleanUp) {
   if (isAndroidResult) {
     const tmpResult = useKeyboardType;
     const keyboardType = tmpResult.getKeyboardType();
-    isAndroidResult = keyboardType === tmp(1632).KeyboardTypes.SYSTEM;
+    isAndroidResult = keyboardType === tmp(1633).KeyboardTypes.SYSTEM;
   }
   if (isAndroidResult) {
     const tmpResult2 = PlatformUtils;
@@ -114,9 +114,9 @@ export function PortalKeyboardRenderer(portal) {
   }, []);
   const tmp5 = id;
   let tmp6 = dependencyMap;
-  let PortalKeyboardUIStore = id(5894).PortalKeyboardUIStore;
+  let PortalKeyboardUIStore = id(5899).PortalKeyboardUIStore;
   let field = PortalKeyboardUIStore.useField("keyboard");
-  const PortalKeyboardUIStore2 = id(5894).PortalKeyboardUIStore;
+  const PortalKeyboardUIStore2 = id(5899).PortalKeyboardUIStore;
   const field1 = PortalKeyboardUIStore2.useField("renderers");
   const tmp8 = 0 === field1.length || field1[field1.length - 1] === id;
   dependencyMap = tmp8;
@@ -133,13 +133,13 @@ export function PortalKeyboardRenderer(portal) {
     }
     tmp3 = closure_6;
   }, items1);
-  const tmp11 = jsx(tmp5(5367).TransitionGroup, { items: memo, getItemKey: transitionGroupGetItemKey, renderItem: transitionGroupRenderItem });
+  const tmp11 = jsx(tmp5(5370).TransitionGroup, { items: memo, getItemKey: transitionGroupGetItemKey, renderItem: transitionGroupRenderItem });
   if (flag) {
     const obj3 = { children: tmp11 };
-    tmp10Result = tmp10(tmp5(5897).PortalKeyboard, obj3);
+    tmp10Result = tmp10(tmp5(5902).PortalKeyboard, obj3);
   } else {
     const obj4 = { value: true, children: tmp11 };
-    tmp10Result = tmp10(tmp5(11221).PortalKeyboardInModalContext.Provider, obj4);
+    tmp10Result = tmp10(tmp5(11227).PortalKeyboardInModalContext.Provider, obj4);
   }
   return tmp10Result;
 }

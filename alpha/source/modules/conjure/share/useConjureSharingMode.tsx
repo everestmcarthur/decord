@@ -1,13 +1,13 @@
-// Module ID: 13994
-// Function ID: 13995
+// Module ID: 14001
+// Function ID: 14002
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 5486, 1113, 4443, 504, 13995, 13996, 7878, 5487, 2]
+// Dependencies: [5, 32, 19, 5489, 1114, 4451, 504, 14002, 14003, 7884, 5490, 2]
 // Exports: default
 
-// Module 13994 (useConjureSharingMode)
-import intl7 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5486 */;
+// Module 14001 (useConjureSharingMode)
+import intl7 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5489 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -28,7 +28,7 @@ function conjureSharingOptions(install_scope) {
   let tmp6Result;
   const intl = intl7.intl;
   const string = intl.string;
-  const tmp5 = _modDef4443;
+  const tmp5 = _modDef4451;
   if ("user" === install_scope) {
     GLdC7b = tmp5.umob1Q;
     tmp6 = tmp4;
@@ -37,17 +37,17 @@ function conjureSharingOptions(install_scope) {
     tmp6 = tmp4;
   }
   const obj = { value: "collaborators", label: string(GLdC7b), description: string2("user" === install_scope ? tmp6Result.mU6fzr : tmp6Result.Nvva0C) };
-  const intl2 = tmp2(1113).intl;
+  const intl2 = tmp2(1114).intl;
   string2 = intl2.string;
-  tmp6Result = tmp6(4443);
+  tmp6Result = tmp6(4451);
   const items = [obj, , ];
-  const obj2 = { value: "link", label: intl3.string(tmp6(4443)["ezD+PA"]), description: intl4.string(tmp6(4443).EcB0kq) };
-  intl3 = tmp2(1113).intl;
-  intl4 = tmp2(1113).intl;
+  const obj2 = { value: "link", label: intl3.string(tmp6(4451)["ezD+PA"]), description: intl4.string(tmp6(4451).EcB0kq) };
+  intl3 = tmp2(1114).intl;
+  intl4 = tmp2(1114).intl;
   items[1] = obj2;
-  const obj3 = { value: "public", label: intl5.string(tmp6(4443).f9AcX6), description: intl6.string(tmp6(4443).vA37l0) };
-  intl5 = tmp2(1113).intl;
-  intl6 = tmp2(1113).intl;
+  const obj3 = { value: "public", label: intl5.string(tmp6(4451).f9AcX6), description: intl6.string(tmp6(4451).vA37l0) };
+  intl5 = tmp2(1114).intl;
+  intl6 = tmp2(1114).intl;
   items[2] = obj3;
   return items;
 }
@@ -109,7 +109,7 @@ export default function useConjureSharingMode(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {

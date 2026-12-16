@@ -1,27 +1,27 @@
-// Module ID: 9883
-// Function ID: 9884
+// Module ID: 9889
+// Function ID: 9890
 // Name: GuildBasicChannels
-// Dependencies: [32, 5, 5880, 5158, 502, 5155, 5220, 5214, 5167, 5239, 5156, 3, 5186, 9884, 11, 5227, 5244, 1083, 5248, 2]
+// Dependencies: [32, 5, 5885, 5165, 502, 5162, 5223, 5217, 5174, 5242, 5163, 3, 5189, 9890, 11, 5230, 5247, 1083, 5251, 2]
 
-// Module 9883 (GuildBasicChannels)
+// Module 9889 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ChannelStore2 from "ChannelStore" /* 5155 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5186 */;
-import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5227 */;
-import PermissionUtils from "PermissionUtils" /* 5244 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5248 */;
+import ChannelStore2 from "ChannelStore" /* 5162 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
+import CommunicationDisabledUtils from "CommunicationDisabledUtils" /* 5230 */;
+import PermissionUtils from "PermissionUtils" /* 5247 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5880 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5885 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5156 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import BasicChannelCacheStore from "BasicChannelCacheStore" /* 5163 */;
 import size from "module_2" /* 2 */;
 
 const ChannelStore = ChannelStore2;
@@ -113,7 +113,7 @@ function haveSelfMemberPermissionInputsChanged(roles, member) {
         if (num2 == null) {
           num2 = 0;
         }
-        tmp7 = tmp13 != (num2 & tmp11(5244).PERMISSION_MEMBER_FLAGS_MASK);
+        tmp7 = tmp13 != (num2 & tmp11(5247).PERMISSION_MEMBER_FLAGS_MASK);
       }
       tmp2 = tmp7;
     }
@@ -521,7 +521,7 @@ class GuildBasicChannels {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c7;
@@ -576,7 +576,7 @@ class GuildBasicChannels {
                           } else if (arg0 === 2) {
                             return { value, done: true };
                           } else {
-                            return { value: "JSON", done: "JSON" };
+                            return { value: "IconComponent", done: "IconComponent" };
                           }
                         } else {
                           try {
@@ -620,7 +620,7 @@ class GuildBasicChannels {
                               closure_1 = closure_3;
                               closure_2_16.warn("couldn't optimstically write basic_channel:", closure_1);
                               c6 = 3;
-                              return { value: { v: "fileFinishedImporting" }, done: true };
+                              return { value: { v: "fileBytes" }, done: true };
                             } else if (2 === c5) {
                               if (arg0 === 1) {
                                 c6 = 3;
@@ -630,7 +630,7 @@ class GuildBasicChannels {
                                 return { value, done: true };
                               } else {
                                 c6 = 3;
-                                return { value: "JSON", done: "JSON" };
+                                return { value: "IconComponent", done: "IconComponent" };
                               }
                             } else if (3 === c5) {
                               if (arg0 === 1) {
@@ -688,7 +688,7 @@ class GuildBasicChannels {
                 }
               }
               c10 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           } else if (1 === tmp3) {
             c7 = 0;

@@ -1,14 +1,14 @@
-// Module ID: 11778
-// Function ID: 11779
+// Module ID: 11784
+// Function ID: 11785
 // Name: ChannelSummariesExperiment
-// Dependencies: [5173, 5167, 1071, 5161, 5175, 563, 2]
+// Dependencies: [5180, 5174, 1071, 5168, 5182, 563, 2]
 // Exports: canGuildUseConversationSummaries, channelEligibleForSummaries, useChannelSummariesExperiment, useGuildEligibleForSummaries
 
-// Module 11778 (ChannelSummariesExperiment)
-import ChannelConstants from "ChannelConstants" /* 5161 */;
-import GuildRecord from "GuildRecord" /* 5173 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import GuildStore from "GuildStore" /* 5167 */;
+// Module 11784 (ChannelSummariesExperiment)
+import ChannelConstants from "ChannelConstants" /* 5168 */;
+import GuildRecord from "GuildRecord" /* 5180 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ function canSeeChannelSummaries(channel, flag, arg2) {
           if (tmp15) {
             let isPseudoGuildViewIdResult = id === React3;
             if (!isPseudoGuildViewIdResult) {
-              const obj = PseudoGuildRegistry;
+              const obj = PseudoGuildLookup;
               isPseudoGuildViewIdResult = obj.isPseudoGuildViewId(id);
             }
             tmp15 = isPseudoGuildViewIdResult;
@@ -111,7 +111,7 @@ export function canGuildUseConversationSummaries(guild, arg1) {
     if (tmp2) {
       let isPseudoGuildViewIdResult = id === React3;
       if (!isPseudoGuildViewIdResult) {
-        const obj = PseudoGuildRegistry;
+        const obj = PseudoGuildLookup;
         isPseudoGuildViewIdResult = obj.isPseudoGuildViewId(id);
       }
       tmp2 = isPseudoGuildViewIdResult;
@@ -164,7 +164,7 @@ export function useGuildEligibleForSummaries(arg0) {
       if (tmp5) {
         let isPseudoGuildViewIdResult = id === React3;
         if (!isPseudoGuildViewIdResult) {
-          const obj = PseudoGuildRegistry;
+          const obj = PseudoGuildLookup;
           isPseudoGuildViewIdResult = obj.isPseudoGuildViewId(id);
         }
         tmp5 = isPseudoGuildViewIdResult;

@@ -1,16 +1,16 @@
-// Module ID: 8044
-// Function ID: 8045
+// Module ID: 8050
+// Function ID: 8051
 // Name: FederatedSocialModal
-// Dependencies: [5, 32, 19, 21, 5307, 7542, 1113, 7754, 6014, 8045, 7689, 5826, 7033, 1188, 5840, 6949, 7433, 2]
+// Dependencies: [5, 32, 19, 21, 5310, 7548, 1114, 7760, 6019, 8051, 7695, 5831, 7039, 1189, 5845, 6955, 7439, 2]
 // Exports: default
 
-// Module 8044 (FederatedSocialModal)
-import PlatformsDefault from "Platforms" /* 7542 */;
+// Module 8050 (FederatedSocialModal)
+import PlatformsDefault from "Platforms" /* 7548 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ function FederatedSocialModalScreen(onClose) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c3;
@@ -109,7 +109,7 @@ function FederatedSocialModalScreen(onClose) {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp25) {
           closure_2 = tmp25;

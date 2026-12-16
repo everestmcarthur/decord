@@ -1,11 +1,11 @@
-// Module ID: 8368
-// Function ID: 8369
+// Module ID: 8374
+// Function ID: 8375
 // Name: ClickstreamExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: clickstreamExperimentEnabled
 
-// Module 8368 (ClickstreamExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8374 (ClickstreamExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

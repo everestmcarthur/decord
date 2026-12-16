@@ -1,19 +1,19 @@
-// Module ID: 14765
-// Function ID: 14766
+// Module ID: 14775
+// Function ID: 14776
 // Name: StartEventPlatformUtils
-// Dependencies: [5, 5155, 5512, 5339, 5160, 1071, 38, 8069, 8075, 6138, 1099, 2]
+// Dependencies: [5, 5162, 5515, 5342, 5167, 1071, 38, 8075, 8081, 6144, 1100, 2]
 // Exports: navigateToEvent, postStartActions
 
-// Module 14765 (StartEventPlatformUtils)
+// Module 14775 (StartEventPlatformUtils)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1099 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5160 */;
-import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8069 */;
+import router_utils from "router_utils" /* 1100 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5167 */;
+import StageChannelModalActionCreatorsAll from "StageChannelModalActionCreators" /* 8075 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5339 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5342 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -39,7 +39,7 @@ let obj = function _navigateToEvent() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -93,7 +93,7 @@ let obj = function _navigateToEvent() {
                 }
               }
               c5 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
           }
         } else if (1 === c4) {

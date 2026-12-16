@@ -1,16 +1,16 @@
-// Module ID: 11570
-// Function ID: 11571
+// Module ID: 11576
+// Function ID: 11577
 // Name: MediaKeyboardBottomSheetHeaderSimple
-// Dependencies: [19, 17, 1630, 21, 5307, 575, 11571, 2]
+// Dependencies: [19, 17, 1631, 21, 5310, 575, 11577, 2]
 
-// Module 11570 (MediaKeyboardBottomSheetHeaderSimple)
+// Module 11576 (MediaKeyboardBottomSheetHeaderSimple)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
-import MediaKeyboardBottomSheetHandleDefault from "MediaKeyboardBottomSheetHandle" /* 11571 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1631 */;
+import MediaKeyboardBottomSheetHandleDefault from "MediaKeyboardBottomSheetHandle" /* 11577 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

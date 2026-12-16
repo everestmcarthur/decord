@@ -1,20 +1,20 @@
-// Module ID: 8484
-// Function ID: 8485
+// Module ID: 8490
+// Function ID: 8491
 // Name: InAppReportsMessagePreview
-// Dependencies: [19, 17, 21, 5307, 575, 8485, 5304, 5826, 1113, 10131, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 8491, 5307, 5831, 1114, 10137, 2]
 // Exports: default
 
-// Module 8484 (InAppReportsMessagePreview)
+// Module 8490 (InAppReportsMessagePreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import ColorUtils from "ColorUtils" /* 5304 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import RowGeneratorDefault from "RowGenerator" /* 8485 */;
-import ChatItemDefault from "ChatItem" /* 10131 */;
+import intl2 from "intl" /* 1114 */;
+import ColorUtils from "ColorUtils" /* 5307 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import RowGeneratorDefault from "RowGenerator" /* 8491 */;
+import ChatItemDefault from "ChatItem" /* 10137 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

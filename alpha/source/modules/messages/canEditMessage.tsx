@@ -1,13 +1,13 @@
-// Module ID: 6690
-// Function ID: 6691
+// Module ID: 6696
+// Function ID: 6697
 // Name: canEditMessage
-// Dependencies: [1071, 6691, 6234, 6692, 2]
+// Dependencies: [1071, 6697, 6240, 6698, 2]
 // Exports: default
 
-// Module 6690 (canEditMessage)
-import MessageRecordUtils from "MessageRecordUtils" /* 6234 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6691 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6692 */;
+// Module 6696 (canEditMessage)
+import MessageRecordUtils from "MessageRecordUtils" /* 6240 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6697 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6698 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -41,7 +41,7 @@ export default function canEditMessage(author, arg1) {
                   let tmp19 = !author.isPoll();
                   author.isPoll();
                   if (tmp19) {
-                    let tmp21 = !tmp6(6692)(author);
+                    let tmp21 = !tmp6(6698)(author);
                     isForwardMessageDefault(author);
                     if (tmp21) {
                       tmp21 = author.type !== hasOwnProperty.MEDIA_MENTION_MESSAGE;

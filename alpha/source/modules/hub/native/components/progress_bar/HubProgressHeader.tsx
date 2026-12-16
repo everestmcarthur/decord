@@ -1,20 +1,20 @@
-// Module ID: 13783
-// Function ID: 13784
+// Module ID: 13790
+// Function ID: 13791
 // Name: HubProgressHeader
-// Dependencies: [19, 17, 10810, 13371, 21, 5307, 575, 13780, 1197, 1113, 8319, 5735, 13784, 2125, 13910, 2]
+// Dependencies: [19, 17, 10816, 13427, 21, 5310, 575, 13787, 1198, 1114, 8325, 5740, 13791, 2126, 13917, 2]
 // Exports: default
 
-// Module 13783 (HubProgressHeader)
+// Module 13790 (HubProgressHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13371 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13427 */;
 import react from "react" /* 19 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10810 */;
-import createStyles from "createStyles" /* 5307 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10816 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -76,7 +76,7 @@ export default function HubProgressHeader(guild) {
           if (!tmp) {
             const obj2 = { guild, analyticsSource: "Directory Channel Header" };
             const obj = ActionSheetActionCreatorsDefault;
-            obj.openLazy(asyncRequire(13784, dependencyMap.paths), React3, obj2);
+            obj.openLazy(asyncRequire(13791, dependencyMap.paths), React3, obj2);
           }
         },
       iconSource: flag(nextHubProgressStep[14]),

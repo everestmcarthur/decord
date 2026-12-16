@@ -1,23 +1,23 @@
-// Module ID: 12072
-// Function ID: 12073
+// Module ID: 12131
+// Function ID: 12132
 // Name: ConversationNavigatorMoreMenu
-// Dependencies: [19, 17, 8509, 11978, 21, 5307, 575, 504, 1113, 12073, 12061, 12065, 6016, 12075, 6031, 7765, 12060, 10123, 8172, 7979, 2]
+// Dependencies: [19, 17, 8515, 11984, 21, 5310, 575, 504, 1114, 12132, 12121, 12124, 6021, 12134, 6036, 7771, 12120, 10129, 8178, 7985, 2]
 // Exports: default
 
-// Module 12072 (ConversationNavigatorMoreMenu)
+// Module 12131 (ConversationNavigatorMoreMenu)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import LinkIcon from "LinkIcon" /* 6031 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7979 */;
-import IconButton2 from "IconButton" /* 8172 */;
-import ThumbsUpIcon from "ThumbsUpIcon" /* 12073 */;
-import ThumbsDownIcon from "ThumbsDownIcon" /* 12075 */;
+import intl4 from "intl" /* 1114 */;
+import LinkIcon from "LinkIcon" /* 6036 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 7985 */;
+import IconButton2 from "IconButton" /* 8178 */;
+import ThumbsUpIcon from "ThumbsUpIcon" /* 12132 */;
+import ThumbsDownIcon from "ThumbsDownIcon" /* 12134 */;
 import react_mod from "react" /* 19 */;
-import ConversationStore from "ConversationStore" /* 8509 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 11978 */;
-import createStyles from "createStyles" /* 5307 */;
+import ConversationStore from "ConversationStore" /* 8515 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 11984 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -100,7 +100,7 @@ export default function ConversationNavigatorMoreMenu(channelId) {
           }
       };
       const arraySpreadResult = HermesBuiltin.arraySpread(items1, items, 0);
-      intl3 = tmp2(1113).intl;
+      intl3 = tmp2(1114).intl;
       items1[arraySpreadResult] = obj3;
       tmp4 = items1;
     }

@@ -1,14 +1,14 @@
-// Module ID: 5336
-// Function ID: 5337
+// Module ID: 5339
+// Function ID: 5340
 // Name: HexagonCampaignPerkAvailability
-// Dependencies: [1389, 5337, 504, 5335, 2]
+// Dependencies: [1390, 5340, 504, 5338, 2]
 // Exports: getHexagonCampaignPerkAvailabilityForCurrentUser, isHexagonCampaignPerkExpiredForCurrentUser, useHexagonCampaignPerkAvailability, useHexagonCampaignPerkAvailabilityIgnoringExperiment
 
-// Module 5336 (HexagonCampaignPerkAvailability)
+// Module 5339 (HexagonCampaignPerkAvailability)
 import get_initialized from "get initialized" /* 504 */;
-import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5335 */;
-import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5337 */;
-import UserStore from "UserStore" /* 1389 */;
+import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5338 */;
+import HexagonCampaignExperiment from "HexagonCampaignExperiment" /* 5340 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hexagon_campaign/HexagonCampaignPerkAvailability.tsx");

@@ -1,17 +1,17 @@
-// Module ID: 12262
-// Function ID: 12263
+// Module ID: 12321
+// Function ID: 12322
 // Name: showChatGDMUpsellActionSheet
-// Dependencies: [5735, 12263, 2125, 2]
+// Dependencies: [5740, 12322, 2126, 2]
 // Exports: default
 
-// Module 12262 (showChatGDMUpsellActionSheet)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+// Module 12321 (showChatGDMUpsellActionSheet)
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/group_dm/native/showChatGDMUpsellActionSheet.tsx");
 
 export default function showChatGDMUpsellActionSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(12263, dependencyMap.paths), "ChatGDMUpsellActionSheet", arg0);
+  obj.openLazy(asyncRequire(12322, dependencyMap.paths), "ChatGDMUpsellActionSheet", arg0);
 };

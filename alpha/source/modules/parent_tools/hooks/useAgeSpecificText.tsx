@@ -1,11 +1,11 @@
-// Module ID: 12684
-// Function ID: 12685
+// Module ID: 12743
+// Function ID: 12744
 // Name: useAgeSpecificText
-// Dependencies: [12685, 2]
+// Dependencies: [12744, 2]
 // Exports: useAgeSpecificText
 
-// Module 12684 (useAgeSpecificText)
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12685 */;
+// Module 12743 (useAgeSpecificText)
+import useIsParentExperienceDefault from "useIsParentExperience" /* 12744 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useAgeSpecificText.tsx");

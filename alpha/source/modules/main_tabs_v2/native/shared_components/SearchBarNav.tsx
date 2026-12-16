@@ -1,19 +1,19 @@
-// Module ID: 13399
-// Function ID: 13400
+// Module ID: 13455
+// Function ID: 13456
 // Name: SearchBarNav
-// Dependencies: [19, 17, 21, 5307, 7007, 575, 6930, 1113, 1381, 6953, 5826, 7485, 2]
+// Dependencies: [19, 17, 21, 5310, 7013, 575, 6936, 1114, 1382, 6959, 5831, 7491, 2]
 // Exports: default
 
-// Module 13399 (SearchBarNav)
+// Module 13455 (SearchBarNav)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Pressables from "Pressables" /* 6930 */;
-import NavigatorConstants from "NavigatorConstants" /* 7007 */;
+import intl3 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import Pressables from "Pressables" /* 6936 */;
+import NavigatorConstants from "NavigatorConstants" /* 7013 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -53,11 +53,11 @@ export default function SearchBarNav(arg0) {
   const obj2 = PlatformUtils;
   if (obj2.isAndroid()) {
     const obj3 = { style: tmp2.cancelIcon };
-    tmp3Result = tmp3(tmp4(6953).ArrowLargeLeftIcon, obj3);
+    tmp3Result = tmp3(tmp4(6959).ArrowLargeLeftIcon, obj3);
   } else {
     const obj4 = { style: tmp2.cancelText, maxFontSizeMultiplier: 2, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(intl3.t["ETE/oC"]) };
-    const Text = tmp4(5826).Text;
-    intl2 = tmp4(1113).intl;
+    const Text = tmp4(5831).Text;
+    intl2 = tmp4(1114).intl;
     tmp3Result = tmp3(Text, obj4);
   }
   const tmp3Result2 = _false(PressableOpacity, obj);
@@ -72,7 +72,7 @@ export default function SearchBarNav(arg0) {
   const obj6 = { style: tmp2.flex, children: _false(React2, obj7) };
   obj7 = { children: _false(SearchBar, obj8) };
   obj8 = { size: "md", round: true, ref };
-  SearchBar = tmp4(7485).SearchBar;
+  SearchBar = tmp4(7491).SearchBar;
   const merged1 = Object.assign(merged);
   items[1] = _false(React2, obj6);
   let tmp12 = null;

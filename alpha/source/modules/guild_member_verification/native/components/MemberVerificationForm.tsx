@@ -1,19 +1,19 @@
-// Module ID: 6782
-// Function ID: 6783
+// Module ID: 6788
+// Function ID: 6789
 // Name: MemberVerificationForm
-// Dependencies: [5, 32, 19, 17, 6753, 1071, 21, 5307, 6017, 1113, 6755, 6783, 5342, 504, 6784, 6724, 6785, 7386, 5840, 2]
+// Dependencies: [5, 32, 19, 17, 6759, 1071, 21, 5310, 6022, 1114, 6761, 6789, 5345, 504, 6790, 6730, 6791, 7392, 5845, 2]
 // Exports: default
 
-// Module 6782 (MemberVerificationForm)
+// Module 6788 (MemberVerificationForm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5342 */;
-import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6753 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5345 */;
+import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6759 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ export default function MemberVerificationForm(guild) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         let c4;
@@ -98,7 +98,7 @@ export default function MemberVerificationForm(guild) {
                 if (tmp33) {
                   showIncompleteToast();
                   c6 = 3;
-                  return { value: "JSON", done: "JSON" };
+                  return { value: "IconComponent", done: "IconComponent" };
                 } else {
                   _undefined2(null);
                   _undefined(true);
@@ -171,7 +171,7 @@ export default function MemberVerificationForm(guild) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp49) {
           body = tmp49;
           if (0 === c4) {

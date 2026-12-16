@@ -1,18 +1,18 @@
-// Module ID: 14368
-// Function ID: 14369
+// Module ID: 14378
+// Function ID: 14379
 // Name: VideoSpinnerTimer
-// Dependencies: [502, 5155, 5652, 5512, 5508, 1071, 3, 5519, 1258, 2]
+// Dependencies: [502, 5162, 5657, 5515, 5511, 1071, 3, 5524, 1259, 2]
 
-// Module 14368 (VideoSpinnerTimer)
+// Module 14378 (VideoSpinnerTimer)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import TimeUtils from "TimeUtils" /* 5519 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import TimeUtils from "TimeUtils" /* 5524 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import NetworkStore from "NetworkStore" /* 5652 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5512 */;
-import VoiceStateStore from "VoiceStateStore" /* 5508 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import NetworkStore from "NetworkStore" /* 5657 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5515 */;
+import VoiceStateStore from "VoiceStateStore" /* 5511 */;
 import size from "module_2" /* 2 */;
 
 let logger;

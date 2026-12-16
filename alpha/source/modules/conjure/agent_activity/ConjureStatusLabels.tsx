@@ -1,13 +1,13 @@
-// Module ID: 19379
-// Function ID: 19380
+// Module ID: 19396
+// Function ID: 19397
 // Name: ConjureStatusLabels
-// Dependencies: [4443, 1113, 7931, 2]
+// Dependencies: [4451, 1114, 7937, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, retrySecondsLeft, retrySpokenLine, runesUsedLabels, thinkingLine
 
-// Module 19379 (ConjureStatusLabels)
-import intl9 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7931 */;
+// Module 19396 (ConjureStatusLabels)
+import intl9 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 7937 */;
 import size from "module_2" /* 2 */;
 
 function thinkingLabel(retry) {
@@ -56,25 +56,25 @@ function thinkingLabel(retry) {
   }
   const tmp2 = null != activity && "end" !== activity.phase;
   if (flag5) {
-    xnCAaP = _modDef4443["1jqaAc"];
+    xnCAaP = _modDef4451["1jqaAc"];
   } else if (flag6) {
-    const tmp20 = _modDef4443;
+    const tmp20 = _modDef4451;
     xnCAaP = flag8 ? tmp20["igiq+L"] : tmp20.xCdlEF;
   } else if (flag7) {
-    const tmp17 = _modDef4443;
+    const tmp17 = _modDef4451;
     xnCAaP = flag8 ? tmp17.ygxMYI : tmp17.Rhx0rn;
   } else if (flag2) {
-    xnCAaP = _modDef4443.M4KI5F;
+    xnCAaP = _modDef4451.M4KI5F;
   } else if (flag3) {
-    xnCAaP = _modDef4443.j8tmjK;
+    xnCAaP = _modDef4451.j8tmjK;
   } else if (flag4) {
     xnCAaP = items[0];
   } else if (flag) {
-    xnCAaP = _modDef4443.mKK6wB;
+    xnCAaP = _modDef4451.mKK6wB;
   } else if (null != retry) {
-    xnCAaP = _modDef4443.rOmyii;
+    xnCAaP = _modDef4451.rOmyii;
   } else {
-    const tmp5 = _modDef4443;
+    const tmp5 = _modDef4451;
     if (compacting) {
       xnCAaP = tmp5.xnCAaP;
     } else {
@@ -89,7 +89,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     const _performance = performance;
     nowResult = performance.now();
   }
-  if (rOmyii === _modDef4443.rOmyii) {
+  if (rOmyii === _modDef4451.rOmyii) {
     let formatToPlainStringResult;
     let num;
     if (retry != null) {
@@ -116,7 +116,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     } else {
       const intl2 = intl9.intl;
       const obj = { attempt: num };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4443.QCyJyp, obj);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4451.QCyJyp, obj);
     }
     return formatToPlainStringResult;
   } else {
@@ -124,7 +124,7 @@ function thinkingLabelText(rOmyii, retry, arg2) {
     return intl.string(rOmyii);
   }
 }
-const items = [_modDef4443["AX+5lk"], _modDef4443.VAU6A7, _modDef4443["1emysd"], _modDef4443.EXHX3L, _modDef4443.ChslmX];
+const items = [_modDef4451["AX+5lk"], _modDef4451.VAU6A7, _modDef4451["1emysd"], _modDef4451.EXHX3L, _modDef4451.ChslmX];
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureStatusLabels.tsx");
 
 export const INDICATOR_PASS_MS = 1000;
@@ -132,32 +132,32 @@ export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
 export function isPublishLineSwitch(line, arg1) {
   const intl = intl9.intl;
-  let tmp4 = line === intl.string(_modDef4443.xCdlEF);
+  let tmp4 = line === intl.string(_modDef4451.xCdlEF);
   if (!tmp4) {
-    const intl2 = tmp(1113).intl;
-    tmp4 = line === intl2.string(tmp3(4443)["igiq+L"]);
-  }
-  if (!tmp4) {
-    const intl3 = tmp(1113).intl;
-    tmp4 = line === intl3.string(tmp3(4443).Rhx0rn);
+    const intl2 = tmp(1114).intl;
+    tmp4 = line === intl2.string(tmp3(4451)["igiq+L"]);
   }
   if (!tmp4) {
-    const intl4 = tmp(1113).intl;
-    tmp4 = line === intl4.string(tmp3(4443).ygxMYI);
+    const intl3 = tmp(1114).intl;
+    tmp4 = line === intl3.string(tmp3(4451).Rhx0rn);
   }
-  const intl5 = tmp(1113).intl;
-  let tmp5 = arg1 === intl5.string(tmp3(4443).xCdlEF);
+  if (!tmp4) {
+    const intl4 = tmp(1114).intl;
+    tmp4 = line === intl4.string(tmp3(4451).ygxMYI);
+  }
+  const intl5 = tmp(1114).intl;
+  let tmp5 = arg1 === intl5.string(tmp3(4451).xCdlEF);
   if (!tmp5) {
-    const intl6 = tmp(1113).intl;
-    tmp5 = arg1 === intl6.string(tmp3(4443)["igiq+L"]);
+    const intl6 = tmp(1114).intl;
+    tmp5 = arg1 === intl6.string(tmp3(4451)["igiq+L"]);
   }
   if (!tmp5) {
-    const intl7 = tmp(1113).intl;
-    tmp5 = arg1 === intl7.string(tmp3(4443).Rhx0rn);
+    const intl7 = tmp(1114).intl;
+    tmp5 = arg1 === intl7.string(tmp3(4451).Rhx0rn);
   }
   if (!tmp5) {
-    const intl8 = tmp(1113).intl;
-    tmp5 = arg1 === intl8.string(tmp3(4443).ygxMYI);
+    const intl8 = tmp(1114).intl;
+    tmp5 = arg1 === intl8.string(tmp3(4451).ygxMYI);
   }
   return tmp4 !== tmp5;
 }
@@ -175,13 +175,13 @@ export function isRecallingLine(current) {
 export function connectionLabel(stateFromStores9) {
   if ("connecting" === stateFromStores9) {
     const intl3 = intl9.intl;
-    return intl3.string(_modDef4443["ECl+Dx"]);
+    return intl3.string(_modDef4451["ECl+Dx"]);
   } else if ("closed" === stateFromStores9) {
     const intl2 = intl9.intl;
-    return intl2.string(_modDef4443.mQZSp1);
+    return intl2.string(_modDef4451.mQZSp1);
   } else if ("failed" === stateFromStores9) {
     const intl = intl9.intl;
-    return intl.string(_modDef4443.xzJSZ6);
+    return intl.string(_modDef4451.xzJSZ6);
   }
 }
 export { thinkingLabel };
@@ -198,7 +198,7 @@ export { thinkingLabelText };
 export function retrySpokenLine(retry) {
   const intl = intl9.intl;
   const obj = { attempt: retry.attempt };
-  return intl.formatToPlainString(_modDef4443.KlMGai, obj);
+  return intl.formatToPlainString(_modDef4451.KlMGai, obj);
 }
 export function thinkingLine(retry, arg1) {
   return thinkingLabelText(thinkingLabel(retry), retry.retry, arg1);
@@ -210,11 +210,11 @@ export function runesUsedLabels(projectUsage) {
   let obj3;
   const obj = ConjureUsageTypes;
   const runesFromUsdResult = obj.runesFromUsd(projectUsage.cost_usd);
-  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4443.Z4LvGa, obj4) };
+  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4451.Z4LvGa, obj4) };
   const intl = intl9.intl;
   formatToPlainString = intl.formatToPlainString;
   obj3 = { mp: runesFromUsdResult.toLocaleString() };
-  gMuw5d = _modDef4443.gMuw5d;
+  gMuw5d = _modDef4451.gMuw5d;
   intl2 = intl9.intl;
   return obj2;
 }

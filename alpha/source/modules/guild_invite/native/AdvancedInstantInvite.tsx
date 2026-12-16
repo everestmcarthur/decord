@@ -1,21 +1,21 @@
-// Module ID: 21140
-// Function ID: 21141
+// Module ID: 21168
+// Function ID: 21169
 // Name: AdvancedInstantInvite
-// Dependencies: [19, 17, 5249, 1389, 21, 5307, 6819, 5922, 21141, 10803, 21142, 5735, 21143, 2125, 14008, 1113, 6772, 6933, 5825, 575, 7012, 6921, 7776, 1407, 8068, 2]
+// Dependencies: [19, 17, 5252, 1390, 21, 5310, 6825, 5927, 21169, 10809, 21170, 5740, 21171, 2126, 14015, 1114, 6778, 6939, 5830, 575, 7018, 6927, 7782, 1408, 8074, 2]
 // Exports: default
 
-// Module 21140 (AdvancedInstantInvite)
+// Module 21168 (AdvancedInstantInvite)
 import react_native from "react-native" /* 17 */;
-import intl13 from "intl" /* 1113 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import GuildInviteFlags from "GuildInviteFlags" /* 8068 */;
+import intl13 from "intl" /* 1114 */;
+import FlagUtils from "FlagUtils" /* 1408 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import GuildInviteFlags from "GuildInviteFlags" /* 8074 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -69,7 +69,7 @@ export default function AdvancedInstantInvite(maxAge) {
   let tmp29;
   let tmp33Result;
   let tmp33Result5;
-  const f124556 = (value) => value.value === maxUses;
+  const f124652 = (value) => value.value === maxUses;
   ({ channel, guild } = maxAge);
   maxAge = maxAge.maxAge;
   const onChangeMaxAge = maxAge.onChangeMaxAge;
@@ -122,7 +122,7 @@ export default function AdvancedInstantInvite(maxAge) {
     if (tmp) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { assignableRoles, selectedRoleIds: roleIds, onSave: onChangeRoleIds };
-      obj.openLazy(asyncRequire(21143, dependencyMap.paths), "SelectInviteRolesActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequire(21171, dependencyMap.paths), "SelectInviteRolesActionSheet", obj2, "stack");
     }
   }, items);
   const items2 = [maxUses, maxUsesOptions, onChangeMaxUses];
@@ -130,7 +130,7 @@ export default function AdvancedInstantInvite(maxAge) {
     let intl;
     if (null != onChangeMaxAge) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-      const tmp6 = asyncRequire(14008, dependencyMap.paths);
+      const tmp6 = asyncRequire(14015, dependencyMap.paths);
       const obj = { title: intl.string(intl13.t.gKmKP0), options: maxAgeOptions, value: maxAge, onChange: tmp };
       intl = intl13.intl;
       openLazy(tmp6, "InviteMaxAgeActionSheet", obj, "stack");
@@ -141,7 +141,7 @@ export default function AdvancedInstantInvite(maxAge) {
     let intl;
     if (null != onChangeMaxUses) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-      const tmp6 = asyncRequire(14008, dependencyMap.paths);
+      const tmp6 = asyncRequire(14015, dependencyMap.paths);
       const obj = { title: intl.string(intl13.t["+3vH1h"]), options: maxUsesOptions, value: maxUses, onChange: tmp };
       intl = intl13.intl;
       openLazy(tmp6, "InviteMaxUsesActionSheet", obj, "stack");
@@ -156,12 +156,12 @@ export default function AdvancedInstantInvite(maxAge) {
     const obj4 = { count: memo };
     formatToPlainStringResult = intl.formatToPlainString(guild(onChangeMaxAge[15]).t["eXU3/V"], obj4);
   }
-  const found = maxAgeOptions.find(f124556);
+  const found = maxAgeOptions.find(f124652);
   let label;
   if (found != null) {
     label = found.label;
   }
-  const found1 = maxUsesOptions.find(f124556);
+  const found1 = maxUsesOptions.find(f124652);
   let label1;
   if (found1 != null) {
     label1 = found1.label;

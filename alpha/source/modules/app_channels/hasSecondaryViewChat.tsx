@@ -1,14 +1,14 @@
-// Module ID: 11007
-// Function ID: 11008
+// Module ID: 11013
+// Function ID: 11014
 // Name: hasSecondaryViewChat
-// Dependencies: [5158, 5155, 1071, 11008, 2]
+// Dependencies: [5165, 5162, 1071, 11014, 2]
 // Exports: default
 
-// Module 11007 (hasSecondaryViewChat)
+// Module 11013 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import conjureDMAppChannel from "conjureDMAppChannel" /* 11008 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import conjureDMAppChannel from "conjureDMAppChannel" /* 11014 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 const isChannelChatInSidebar = ChannelRecord.isChannelChatInSidebar;

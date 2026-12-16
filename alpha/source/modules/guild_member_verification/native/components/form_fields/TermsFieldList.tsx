@@ -1,20 +1,20 @@
-// Module ID: 6787
-// Function ID: 6788
+// Module ID: 6793
+// Function ID: 6794
 // Name: TermsFieldList
-// Dependencies: [19, 17, 21, 5307, 575, 5826, 1113, 6788, 6917, 6918, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5831, 1114, 6794, 6923, 6924, 2]
 // Exports: default
 
-// Module 6787 (TermsFieldList)
+// Module 6793 (TermsFieldList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6788 */;
-import MentionPillOffset from "MentionPillOffset" /* 6917 */;
-import TableRowDivider from "TableRowDivider" /* 6918 */;
+import intl2 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6794 */;
+import MentionPillOffset from "MentionPillOffset" /* 6923 */;
+import TableRowDivider from "TableRowDivider" /* 6924 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -69,9 +69,9 @@ export default function TermsFieldList(rules) {
   let tmp = closure_8();
   dependencyMap = tmp;
   let obj = { children: items };
-  let obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(rules(1113).t.prJqwT) };
-  const Text = rules(5826).Text;
-  intl = rules(1113).intl;
+  let obj2 = { style: tmp.title, accessibilityRole: "header", variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.string(rules(1114).t.prJqwT) };
+  const Text = rules(5831).Text;
+  intl = rules(1114).intl;
   items = [closure_5(Text, obj2), ];
   const obj3 = {
     accessibilityRole: "list",

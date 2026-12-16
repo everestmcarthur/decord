@@ -1,8 +1,8 @@
-// Module ID: 8167
-// Function ID: 8168
+// Module ID: 8173
+// Function ID: 8174
 // Dependencies: [2]
 
-// Module 8167
+// Module 8173
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AgeVerificationSpotIllustration-2x.png.js");

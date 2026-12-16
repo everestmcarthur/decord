@@ -1,18 +1,18 @@
-// Module ID: 10226
-// Function ID: 10227
+// Module ID: 10232
+// Function ID: 10233
 // Name: PremiumFeaturesWumpus
-// Dependencies: [19, 1391, 21, 5307, 7390, 10227, 10316, 10317, 10318, 10319, 10320, 6022, 10228, 2]
+// Dependencies: [19, 1392, 21, 5310, 7396, 10233, 10322, 10323, 10324, 10325, 10326, 6027, 10234, 2]
 // Exports: default
 
-// Module 10226 (PremiumFeaturesWumpus)
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7390 */;
-import PremiumImages from "PremiumImages" /* 10227 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10320 */;
+// Module 10232 (PremiumFeaturesWumpus)
+import PremiumConstants from "PremiumConstants" /* 1392 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7396 */;
+import PremiumImages from "PremiumImages" /* 10233 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10326 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -43,14 +43,14 @@ export default function PremiumFeaturesWumpus(premiumType) {
     let obj;
     let tmpResult;
     if (premiumType === PremiumTypes.TIER_0) {
-      obj = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10316 : 10317) };
-      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10316 : 10317) };
+      obj = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10322 : 10323) };
+      const obj2 = { wumpusImageSource: PremiumImages.PremiumImages.tier0Wumpus, cloudsImageSource: importDefault(closure_1 ? 10322 : 10323) };
     } else {
       let tmp4;
       if (closure_1) {
-        tmp4 = 10318;
+        tmp4 = 10324;
       } else {
-        tmp4 = 10319;
+        tmp4 = 10325;
       }
       obj = { wumpusImageSource: AssetRegistryDefault, cloudsImageSource: tmpResult };
       tmpResult = importDefault(tmp4);
@@ -63,7 +63,7 @@ export default function PremiumFeaturesWumpus(premiumType) {
   const items1 = [closure_5(FastImageDefault, obj), ];
   const items2 = [tmp.wumpus, ];
   let wumpusLeft = premiumType === PremiumTypes.TIER_0;
-  const PremiumImage = premiumType(10228).PremiumImage;
+  const PremiumImage = premiumType(10234).PremiumImage;
   const tmp5 = closure_6;
   const tmp6 = closure_5;
   if (wumpusLeft) {

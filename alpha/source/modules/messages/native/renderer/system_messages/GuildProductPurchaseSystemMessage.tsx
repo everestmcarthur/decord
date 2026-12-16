@@ -1,21 +1,21 @@
-// Module ID: 8618
-// Function ID: 8619
+// Module ID: 8624
+// Function ID: 8625
 // Name: GuildProductPurchaseSystemMessage
-// Dependencies: [5250, 5155, 1071, 6610, 8541, 1418, 1416, 8572, 8543, 1113, 8545, 2]
+// Dependencies: [5253, 5162, 1071, 6616, 8547, 1419, 1417, 8578, 8549, 1114, 8551, 2]
 // Exports: createGuildProductPurchaseSystemMessage
 
-// Module 8618 (GuildProductPurchaseSystemMessage)
+// Module 8624 (GuildProductPurchaseSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import useMessageAuthor from "useMessageAuthor" /* 6610 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import createCommonMessageDefault from "createCommonMessage" /* 8545 */;
-import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8572 */;
-import MessageRecord from "MessageRecord" /* 5250 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import intl2 from "intl" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1417 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1419 */;
+import useMessageAuthor from "useMessageAuthor" /* 6616 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import createCommonMessageDefault from "createCommonMessage" /* 8551 */;
+import GuildProductSystemMessageUtils from "GuildProductSystemMessageUtils" /* 8578 */;
+import MessageRecord from "MessageRecord" /* 5253 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;
@@ -68,7 +68,7 @@ export function createGuildProductPurchaseSystemMessage(message) {
       getGuildProductPurchaseSystemMessageContentMobile = GuildProductSystemMessageUtils.getGuildProductPurchaseSystemMessageContentMobile;
       obj7 = { message, author: messageAuthorWithProcessedColor, roleStyle };
       GuildProductSystemMessageUtils;
-      intl = tmp5(1113).intl;
+      intl = tmp5(1114).intl;
       const merged1 = Object.assign(createCommonMessageDefault(obj));
       return obj5;
     }

@@ -1,26 +1,26 @@
-// Module ID: 18275
-// Function ID: 18276
+// Module ID: 18291
+// Function ID: 18292
 // Name: NotifyFriendsOnComeOnlineSetting
-// Dependencies: [8555, 11954, 1113, 3181, 5130, 17785, 2]
+// Dependencies: [8561, 11960, 1114, 3189, 5138, 17801, 2]
 
-// Module 18275 (NotifyFriendsOnComeOnlineSetting)
-import intl2 from "intl" /* 1113 */;
-import _modDef3181 from "module_3181" /* 3181 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import SettingsConstants from "SettingsConstants" /* 8555 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17785 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+// Module 18291 (NotifyFriendsOnComeOnlineSetting)
+import intl2 from "intl" /* 1114 */;
+import _modDef3189 from "module_3189" /* 3189 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 17801 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3181.A0FVCV);
+    return intl.string(_modDef3189.A0FVCV);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3181.vHX6RG);
+    return intl.string(_modDef3189.vHX6RG);
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.NotifyFriendsOnComeOnline.useSetting,

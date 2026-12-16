@@ -1,11 +1,11 @@
-// Module ID: 16187
-// Function ID: 16188
+// Module ID: 16201
+// Function ID: 16202
 // Name: StylesheetUtils
-// Dependencies: [2159, 2]
+// Dependencies: [2160, 2]
 // Exports: getClass
 
-// Module 16187 (StylesheetUtils)
-import StringUtils from "StringUtils" /* 2159 */;
+// Module 16201 (StylesheetUtils)
+import StringUtils from "StringUtils" /* 2160 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/StylesheetUtils.tsx");

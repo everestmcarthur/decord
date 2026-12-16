@@ -1,20 +1,20 @@
-// Module ID: 16862
-// Function ID: 16863
+// Module ID: 16877
+// Function ID: 16878
 // Name: DismissiblePremiumNewBadge
-// Dependencies: [19, 6107, 21, 5307, 575, 11551, 1381, 1188, 5853, 1091, 2]
+// Dependencies: [19, 6113, 21, 5310, 575, 11557, 1382, 1189, 5858, 1091, 2]
 // Exports: default
 
-// Module 16862 (DismissiblePremiumNewBadge)
+// Module 16877 (DismissiblePremiumNewBadge)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import native from "native" /* 1188 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import ColorConstants from "ColorConstants" /* 6107 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11551 */;
+import native from "native" /* 1189 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import ColorConstants from "ColorConstants" /* 6113 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11557 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

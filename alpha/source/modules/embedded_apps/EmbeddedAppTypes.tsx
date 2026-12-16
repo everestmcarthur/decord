@@ -1,9 +1,9 @@
-// Module ID: 5504
-// Function ID: 5505
+// Module ID: 5507
+// Function ID: 5508
 // Name: EmbeddedAppTypes
 // Dependencies: [2]
 
-// Module 5504 (EmbeddedAppTypes)
+// Module 5507 (EmbeddedAppTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/embedded_apps/EmbeddedAppTypes.tsx");

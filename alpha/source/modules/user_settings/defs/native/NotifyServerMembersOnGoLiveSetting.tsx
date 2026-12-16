@@ -1,26 +1,26 @@
-// Module ID: 18281
-// Function ID: 18282
+// Module ID: 18297
+// Function ID: 18298
 // Name: NotifyServerMembersOnGoLiveSetting
-// Dependencies: [8555, 11954, 1113, 3181, 5130, 18282, 2]
+// Dependencies: [8561, 11960, 1114, 3189, 5138, 18298, 2]
 
-// Module 18281 (NotifyServerMembersOnGoLiveSetting)
-import intl2 from "intl" /* 1113 */;
-import _modDef3181 from "module_3181" /* 3181 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import SettingsConstants from "SettingsConstants" /* 8555 */;
-import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18282 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+// Module 18297 (NotifyServerMembersOnGoLiveSetting)
+import intl2 from "intl" /* 1114 */;
+import _modDef3189 from "module_3189" /* 3189 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import go_live_GoLiveNotificationUtils from "go_live/GoLiveNotificationUtils" /* 18298 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3181["9l5u6A"]);
+    return intl.string(_modDef3189["9l5u6A"]);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3181.QcmgBF);
+    return intl.string(_modDef3189.QcmgBF);
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.NotifyServerMembersOnGoLive.useSetting,

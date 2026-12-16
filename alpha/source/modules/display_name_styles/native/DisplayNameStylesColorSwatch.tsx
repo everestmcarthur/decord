@@ -1,16 +1,16 @@
-// Module ID: 16782
-// Function ID: 16783
+// Module ID: 16797
+// Function ID: 16798
 // Name: DisplayNameStylesColorSwatch
-// Dependencies: [17, 21, 5307, 575, 1400, 16783, 5853, 1089, 2]
+// Dependencies: [17, 21, 5310, 575, 1401, 16798, 5858, 1089, 2]
 // Exports: default
 
-// Module 16782 (DisplayNameStylesColorSwatch)
+// Module 16797 (DisplayNameStylesColorSwatch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1400 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import createStyles from "createStyles" /* 5307 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1401 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;

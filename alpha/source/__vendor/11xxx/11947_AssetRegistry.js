@@ -1,10 +1,10 @@
 // Module ID: 11947
 // Function ID: 11948
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 11947 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 200, height: 104, scales: [2, 3], hash: "67a0718f5c7ba83bb89f243626204a66", name: "img_invalid_link_light", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/seasonal", scales: [1], hash: "5045051f982e5a62fbbe449eb353176a", name: "snowglobe-wumpus", type: "lottiejson" });

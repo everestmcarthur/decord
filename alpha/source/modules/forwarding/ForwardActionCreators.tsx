@@ -1,15 +1,15 @@
-// Module ID: 9155
-// Function ID: 9156
+// Module ID: 9161
+// Function ID: 9162
 // Name: ForwardActionCreators
-// Dependencies: [32, 5, 5155, 5239, 1071, 5312, 9061, 8719, 1094, 8721, 1407, 6127, 9116, 2]
+// Dependencies: [32, 5, 5162, 5242, 1071, 5315, 9067, 8725, 1094, 8727, 1408, 6133, 9122, 2]
 
-// Module 9155 (ForwardActionCreators)
+// Module 9161 (ForwardActionCreators)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5312 */;
+import MessageConstants from "MessageConstants" /* 5315 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -34,7 +34,7 @@ let obj = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -161,7 +161,7 @@ let obj = {
               return obj;
             }
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp56) {
           c3 = 3;

@@ -1,23 +1,23 @@
-// Module ID: 20793
-// Function ID: 20794
+// Module ID: 20813
+// Function ID: 20814
 // Name: EmojiEmptyIllustration
-// Dependencies: [19, 1071, 21, 7021, 20794, 20795, 20796, 20797, 20798, 20799, 5367, 6022, 9315, 2]
+// Dependencies: [19, 1071, 21, 7027, 20814, 20815, 20816, 20817, 20818, 20819, 5370, 6027, 9321, 2]
 // Exports: EmojiEmptyIllustration
 
-// Module 20793 (EmojiEmptyIllustration)
+// Module 20813 (EmojiEmptyIllustration)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 5367 */;
-import FastImageDefault from "FastImage" /* 6022 */;
-import react_native from "react-native" /* 7021 */;
-import _mod9315 from "module_9315" /* 9315 */;
+import native from "native" /* 5370 */;
+import FastImageDefault from "FastImage" /* 6027 */;
+import react_native from "react-native" /* 7027 */;
+import _mod9321 from "module_9321" /* 9321 */;
 import react from "react" /* 19 */;
-import "module_20794";
-import "module_20795";
-import "module_20796";
-import "module_20797";
-import "module_20798";
-import metadata from "module_20799" /* 20799 */;
+import "module_20814";
+import "module_20815";
+import "module_20816";
+import "module_20817";
+import "module_20818";
+import metadata from "module_20819" /* 20819 */;
 import size from "module_2" /* 2 */;
 
 const dark = () => {
@@ -45,7 +45,7 @@ export function EmojiEmptyIllustration(arg0) {
   const merged = Object.assign(arg0);
   num = 181;
   const tmp4 = jsx;
-  tmpResult = _mod9315;
+  tmpResult = _mod9321;
   if (theme === ThemeTypes.DARK || theme === ThemeTypes.ONYX) {
     num = 272;
   }

@@ -1,14 +1,14 @@
-// Module ID: 6859
-// Function ID: 6860
+// Module ID: 6865
+// Function ID: 6866
 // Name: ExperimentalLfgIcon
-// Dependencies: [19, 21, 575, 6021, 6849, 2]
+// Dependencies: [19, 21, 575, 6026, 6855, 2]
 // Exports: ExperimentalLfgIcon
 
-// Module 6859 (ExperimentalLfgIcon)
+// Module 6865 (ExperimentalLfgIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 6849 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 6855 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

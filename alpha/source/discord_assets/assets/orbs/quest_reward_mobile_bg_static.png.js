@@ -1,8 +1,8 @@
-// Module ID: 14699
-// Function ID: 14700
+// Module ID: 14709
+// Function ID: 14710
 // Dependencies: [2]
 
-// Module 14699
+// Module 14709
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/quest_reward_mobile_bg_static.png.js");

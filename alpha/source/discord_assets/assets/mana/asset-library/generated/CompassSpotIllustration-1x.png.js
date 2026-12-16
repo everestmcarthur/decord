@@ -1,8 +1,8 @@
-// Module ID: 19861
-// Function ID: 19862
+// Module ID: 19878
+// Function ID: 19879
 // Dependencies: [2]
 
-// Module 19861
+// Module 19878
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CompassSpotIllustration-1x.png.js");

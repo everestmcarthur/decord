@@ -1,9 +1,9 @@
-// Module ID: 5256
-// Function ID: 5257
+// Module ID: 5259
+// Function ID: 5260
 // Name: EmojiTypes
 // Dependencies: [2]
 
-// Module 5256 (EmojiTypes)
+// Module 5259 (EmojiTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/EmojiTypes.tsx");

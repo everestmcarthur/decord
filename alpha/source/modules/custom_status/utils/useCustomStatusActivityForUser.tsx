@@ -1,12 +1,12 @@
-// Module ID: 14911
-// Function ID: 14912
+// Module ID: 14921
+// Function ID: 14922
 // Name: useCustomStatusActivityForUser
-// Dependencies: [502, 5687, 504, 8956, 5688, 2]
+// Dependencies: [502, 5692, 504, 8962, 5693, 2]
 // Exports: default
 
-// Module 14911 (useCustomStatusActivityForUser)
+// Module 14921 (useCustomStatusActivityForUser)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5687 */;
+import PresenceStore from "PresenceStore" /* 5692 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

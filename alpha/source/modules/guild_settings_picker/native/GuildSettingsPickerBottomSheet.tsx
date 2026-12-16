@@ -1,18 +1,18 @@
-// Module ID: 15439
-// Function ID: 15440
+// Module ID: 15452
+// Function ID: 15453
 // Name: GuildSettingsPickerBottomSheet
-// Dependencies: [19, 17, 21, 5307, 575, 15440, 7717, 7716, 15444, 5735, 5840, 38, 9322, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 15453, 7723, 7722, 15457, 5740, 5845, 38, 9328, 2]
 
-// Module 15439 (GuildSettingsPickerBottomSheet)
+// Module 15452 (GuildSettingsPickerBottomSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
-import GuildPickerDefault from "GuildPicker" /* 15444 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import GuildPickerDefault from "GuildPicker" /* 15457 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -38,11 +38,11 @@ class GuildSettingsPickerBottomSheet {
     feature = feature.feature;
     ({ section: importDefault, subsection: dependencyMap, guildId } = feature);
     const tmp = closure_6();
-    let obj = feature(15440);
+    let obj = feature(15453);
     const guildSettingsPickerFeature = obj.useGuildSettingsPickerFeature(feature);
     ({ selectGuildCta, title, description, isGuildSupported } = guildSettingsPickerFeature);
-    let obj2 = { startExpanded: true, header: closure_4(feature(7716).BottomSheetTitleHeader, { title, subtitle: description }), children: closure_5(guildId, obj3) };
-    const BottomSheet = feature(7717).BottomSheet;
+    let obj2 = { startExpanded: true, header: closure_4(feature(7722).BottomSheetTitleHeader, { title, subtitle: description }), children: closure_5(guildId, obj3) };
+    const BottomSheet = feature(7723).BottomSheet;
     obj3 = { style: tmp.content, children: items };
     items = [, ];
     const obj4 = {
@@ -67,7 +67,7 @@ class GuildSettingsPickerBottomSheet {
         obj2.hideActionSheet();
       }
     };
-    items[1] = closure_4(feature(5840).Button, obj5);
+    items[1] = closure_4(feature(5845).Button, obj5);
     return closure_4(BottomSheet, obj2);
   }
 }

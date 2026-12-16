@@ -1,14 +1,14 @@
-// Module ID: 16973
-// Function ID: 16974
+// Module ID: 16988
+// Function ID: 16989
 // Name: useExplicitContentSettingsOrDefault
-// Dependencies: [1233, 563, 8406, 8410, 2]
+// Dependencies: [1234, 563, 8412, 8416, 2]
 // Exports: useExplicitContentSettingOrDefault, useGoreContentSettingOrDefault
 
-// Module 16973 (useExplicitContentSettingsOrDefault)
+// Module 16988 (useExplicitContentSettingsOrDefault)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8406 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8410 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8412 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8416 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/hooks/useExplicitContentSettingsOrDefault.tsx");

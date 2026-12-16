@@ -1,20 +1,20 @@
-// Module ID: 19316
-// Function ID: 19317
+// Module ID: 19334
+// Function ID: 19335
 // Name: ConjureProjectHeaderTitle
-// Dependencies: [19, 17, 21, 5307, 575, 6930, 1113, 4443, 10957, 5826, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 6936, 1114, 4451, 10963, 5831, 2]
 // Exports: default
 
-// Module 19316 (ConjureProjectHeaderTitle)
+// Module 19334 (ConjureProjectHeaderTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import Pressables from "Pressables" /* 6930 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10957 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import Pressables from "Pressables" /* 6936 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10963 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -42,7 +42,7 @@ export default function ConjureProjectHeaderTitle(project) {
   const tmp2 = hasOwnProperty;
   const tmp3 = View;
   if (null != project) {
-    const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: intl.string(_modDef4443.FzfmQ8), children: React3(ConjureProjectIconDefault, obj3) };
+    const obj2 = { onPress: onPressIcon, hitSlop, accessibilityRole: "button", accessibilityLabel: intl.string(_modDef4451.FzfmQ8), children: React3(ConjureProjectIconDefault, obj3) };
     const PressableOpacity = Pressables.PressableOpacity;
     intl = intl2.intl;
     obj3 = { project, size: "title" };

@@ -1,15 +1,15 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19588
+// Function ID: 19589
 // Name: ConjurePublishCtaCard
-// Dependencies: [19, 21, 19318, 5825, 5840, 10940, 19386, 5826, 2]
+// Dependencies: [19, 21, 19336, 5830, 5845, 10946, 19403, 5831, 2]
 // Exports: default
 
-// Module 19571 (ConjurePublishCtaCard)
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10940 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19318 */;
-import conjurePublishCard from "conjurePublishCard" /* 19386 */;
+// Module 19588 (ConjurePublishCtaCard)
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 10946 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19336 */;
+import conjurePublishCard from "conjurePublishCard" /* 19403 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -51,14 +51,14 @@ export default function ConjurePublishCtaCard(projectId) {
     const obj = conjurePublishCard;
     if (obj.isConjurePublishCtaVisible(tmp2, cta)) {
       const obj2 = { projectId, publish: tmp2 };
-      const Stack = tmp4(5825).Stack;
+      const Stack = tmp4(5830).Stack;
       const items = [_false(PublishCta, obj2), ];
       let tmp6Result = null;
       const tmp5 = React3;
       const tmp6 = _false;
       if (null != tmp2.failure) {
         const obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: tmp2.failure };
-        tmp6Result = tmp6(tmp4(5826).Text, obj3);
+        tmp6Result = tmp6(tmp4(5831).Text, obj3);
       }
       const obj4 = { spacing: 12, children: items };
       items[1] = tmp6Result;

@@ -1,17 +1,17 @@
-// Module ID: 20089
-// Function ID: 20090
+// Module ID: 20109
+// Function ID: 20110
 // Name: AccountLinkManager
-// Dependencies: [32, 5, 7673, 20090, 1071, 1088, 1287, 7684, 2]
+// Dependencies: [32, 5, 7679, 20110, 1071, 1088, 1288, 7690, 2]
 // Exports: claimIncentivizedAccountLinkingReward
 
-// Module 20089 (AccountLinkManager)
+// Module 20109 (AccountLinkManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7673 */;
-import AccountLinkStore from "AccountLinkStore" /* 20090 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7679 */;
+import AccountLinkStore from "AccountLinkStore" /* 20110 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let body;
@@ -57,7 +57,7 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
         if ("already_awarded" === status) {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } else {
           if (c1 != null) {
             c1();
@@ -65,9 +65,9 @@ let obj = function _claimIncentivizedAccountLinkingReward() {
           c4 = 0;
         }
       }
-      await "JSON";
+      await "IconComponent";
       ({ applicationId: c0, onSuccess: c1, onError: c2 } = closure_0);
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;

@@ -1,14 +1,14 @@
-// Module ID: 17816
-// Function ID: 17817
+// Module ID: 17832
+// Function ID: 17833
 // Name: ChangeLogSetting
-// Dependencies: [1071, 11954, 1113, 6039, 17817, 2]
+// Dependencies: [1071, 11960, 1114, 6044, 17833, 2]
 
-// Module 17816 (ChangeLogSetting)
+// Module 17832 (ChangeLogSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6039 */;
-import ChangeLogModal from "ChangeLogModal" /* 17817 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+import intl2 from "intl" /* 1114 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6044 */;
+import ChangeLogModal from "ChangeLogModal" /* 17833 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

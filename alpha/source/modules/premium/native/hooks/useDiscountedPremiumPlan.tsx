@@ -1,12 +1,12 @@
-// Module ID: 10221
-// Function ID: 10222
+// Module ID: 10227
+// Function ID: 10228
 // Name: useDiscountedPremiumPlan
-// Dependencies: [19, 6104, 504, 2]
+// Dependencies: [19, 6110, 504, 2]
 // Exports: useDiscountedPremiumPlan
 
-// Module 10221 (useDiscountedPremiumPlan)
+// Module 10227 (useDiscountedPremiumPlan)
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 6104 */;
+import IAPStore from "IAPStore" /* 6110 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

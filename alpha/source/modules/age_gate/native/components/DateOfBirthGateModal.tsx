@@ -1,20 +1,20 @@
-// Module ID: 20438
-// Function ID: 20439
+// Module ID: 20458
+// Function ID: 20459
 // Name: DateOfBirthGateModal
-// Dependencies: [19, 1096, 20435, 21, 1381, 6017, 1113, 5973, 8416, 20436, 1266, 6949, 20439, 20441, 18359, 7793, 7433, 2]
+// Dependencies: [19, 1096, 20455, 21, 1382, 6022, 1114, 5978, 8422, 20456, 1267, 6955, 20459, 20461, 18375, 7799, 7439, 2]
 // Exports: default
 
-// Module 20438 (DateOfBirthGateModal)
+// Module 20458 (DateOfBirthGateModal)
 import Fragment from "Fragment" /* 21 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20435 */;
-import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20436 */;
+import ExistingUserAgeGateConstants from "ExistingUserAgeGateConstants" /* 20455 */;
+import ageGateNavigationCallbacks from "ageGateNavigationCallbacks" /* 20456 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const discord_common_AnalyticsUtils = tmp(1266);
-const NavigatorHeader = tmp(6949);
+const discord_common_AnalyticsUtils = tmp(1267);
+const NavigatorHeader = tmp(6955);
 const AgeGateSource = AgeGateConstants.AgeGateSource;
 let AgeGate = ExistingUserAgeGateConstants.ExistingUserAgeGateScreens;
 const jsx = Fragment.jsx;
@@ -23,8 +23,8 @@ let result = size.fileFinishedImporting("modules/age_gate/native/components/Date
 export default function DateOfBirthGateModal(source) {
   source = source.source;
   const items = [source];
-  const Navigator = source(7433).Navigator;
-  let intl = source(1113).intl;
+  const Navigator = source(7439).Navigator;
+  let intl = source(1114).intl;
   return <Navigator screens={react.useMemo(() => {
     let constants;
     let tmpResult;
@@ -118,5 +118,5 @@ export default function DateOfBirthGateModal(source) {
     obj2[NSFWGateGuild] = obj6;
     tmpResult2 = NavigatorHeader;
     return obj2;
-  }, items)} initialRouteName={AgeGate.AgeGate} headerBackTitle={intl.string(source(1113).t["13/7kX"])} />;
+  }, items)} initialRouteName={AgeGate.AgeGate} headerBackTitle={intl.string(source(1114).t["13/7kX"])} />;
 };

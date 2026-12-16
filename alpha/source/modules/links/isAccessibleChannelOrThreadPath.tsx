@@ -1,17 +1,17 @@
-// Module ID: 7800
-// Function ID: 7801
+// Module ID: 7806
+// Function ID: 7807
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5491, 5155, 5214, 5167, 1071, 5161, 7801, 7803, 7812, 7815, 7825, 7827, 7828, 7833, 7835, 7836, 7837, 10731, 1257, 10889, 8083, 15297, 2]
+// Dependencies: [5, 5494, 5162, 5217, 5174, 1071, 5168, 7807, 7809, 7818, 7821, 7831, 7833, 7834, 7839, 7841, 7842, 7843, 10737, 1258, 10895, 8089, 15310, 2]
 // Exports: default
 
-// Module 7800 (isAccessibleChannelOrThreadPath)
+// Module 7806 (isAccessibleChannelOrThreadPath)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5491 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5494 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5161 */;
+import ChannelConstants from "ChannelConstants" /* 5168 */;
 import size from "module_2" /* 2 */;
 
 let id, obj11;
@@ -47,7 +47,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
               channel2 = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "format", done: true };
             }
           } else {
             let tmp14;

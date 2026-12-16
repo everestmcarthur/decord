@@ -1,14 +1,14 @@
-// Module ID: 6866
-// Function ID: 6867
+// Module ID: 6872
+// Function ID: 6873
 // Name: TextSpoilerIcon
-// Dependencies: [19, 21, 575, 6021, 6836, 2]
+// Dependencies: [19, 21, 575, 6026, 6842, 2]
 // Exports: TextSpoilerIcon
 
-// Module 6866 (TextSpoilerIcon)
+// Module 6872 (TextSpoilerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 6836 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 6842 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

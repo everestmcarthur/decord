@@ -1,17 +1,17 @@
-// Module ID: 20283
-// Function ID: 20284
+// Module ID: 20303
+// Function ID: 20304
 // Name: VoicePanelNoVideoParticipantsCard
-// Dependencies: [19, 17, 21, 5307, 575, 11760, 5869, 6775, 5826, 1113, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 11766, 5874, 6781, 5831, 1114, 2]
 
-// Module 20283 (VoicePanelNoVideoParticipantsCard)
+// Module 20303 (VoicePanelNoVideoParticipantsCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5869 */;
-import NativeViewDefault from "NativeView" /* 6775 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11760 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5874 */;
+import NativeViewDefault from "NativeView" /* 6781 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11766 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -43,16 +43,16 @@ const memoResult = react.memo(function VoicePanelNoVideoParticipantsCard() {
     const result = obj.toggleVoiceParticipantsHidden(channelId, false);
   }, items);
   let obj = { style: tmp.container, children: items1 };
-  const obj2 = { style: tmp.label, variant: "body-md/semibold", color: "text-overlay-light", children: intl.string(channelId(1113).t["8eBJ73"]) };
+  const obj2 = { style: tmp.label, variant: "body-md/semibold", color: "text-overlay-light", children: intl.string(channelId(1114).t["8eBJ73"]) };
   const tmp3 = NativeViewDefault;
-  const Text = channelId(5826).Text;
-  intl = channelId(1113).intl;
+  const Text = channelId(5831).Text;
+  intl = channelId(1114).intl;
   items1 = [closure_5(Text, obj2), ];
-  const obj3 = { style: tmp.button, onPress: callback, accessibilityRole: "button", accessibilityLabel: intl2.string(channelId(1113).t.kLQySL), children: closure_5(Text2, obj4) };
-  intl2 = channelId(1113).intl;
-  obj4 = { variant: "body-sm/semibold", style: tmp.buttonText, children: intl3.string(channelId(1113).t.kLQySL) };
-  Text2 = channelId(5826).Text;
-  intl3 = channelId(1113).intl;
+  const obj3 = { style: tmp.button, onPress: callback, accessibilityRole: "button", accessibilityLabel: intl2.string(channelId(1114).t.kLQySL), children: closure_5(Text2, obj4) };
+  intl2 = channelId(1114).intl;
+  obj4 = { variant: "body-sm/semibold", style: tmp.buttonText, children: intl3.string(channelId(1114).t.kLQySL) };
+  Text2 = channelId(5831).Text;
+  intl3 = channelId(1114).intl;
   items1[1] = closure_5(Pressable, obj3);
   return closure_6(tmp3, obj);
 });

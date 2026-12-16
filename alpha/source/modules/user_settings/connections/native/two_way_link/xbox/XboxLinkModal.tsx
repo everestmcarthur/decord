@@ -1,17 +1,17 @@
-// Module ID: 7983
-// Function ID: 7984
+// Module ID: 7989
+// Function ID: 7990
 // Name: XboxLinkModal
-// Dependencies: [19, 7984, 1071, 21, 7985, 7986, 7982, 1113, 7987, 7995, 7996, 8000, 8005, 8010, 8012, 7994, 8016, 7433, 2]
+// Dependencies: [19, 7990, 1071, 21, 7991, 7992, 7988, 1114, 7993, 8001, 8002, 8006, 8011, 8016, 8018, 8000, 8022, 7439, 2]
 // Exports: default
 
-// Module 7983 (XboxLinkModal)
+// Module 7989 (XboxLinkModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7982 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 7984 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7985 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7986 */;
+import intl2 from "intl" /* 1114 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 7988 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 7990 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 7991 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7992 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export default function XboxLinkModal(startAtSignIn) {
   if (flag === undefined) {
     flag = false;
   }
-  let obj = flag(7994);
+  let obj = flag(8000);
   const twoWayLinkStyles = obj.useTwoWayLinkStyles();
   const items = [twoWayLinkStyles, flag];
   const tmp6 = flag ? XboxLinkModalScenes.PRE_CONNECT : XboxLinkModalScenes.LANDING;
@@ -115,9 +115,9 @@ export default function XboxLinkModal(startAtSignIn) {
       }
     };
   }, items);
-  const tmpResult = flag(8016);
+  const tmpResult = flag(8022);
   const accountLinkStepTracking = tmpResult.useAccountLinkStepTracking(PlatformTypes.XBOX, locationStack, tmp6);
-  const Navigator = tmp(7433).Navigator;
-  const intl = tmp(1113).intl;
-  return <Navigator onStateChange={accountLinkStepTracking} screens={memo} initialRouteName={tmp6} headerBackTitle={intl.string(flag(1113).t["13/7kX"])} />;
+  const Navigator = tmp(7439).Navigator;
+  const intl = tmp(1114).intl;
+  return <Navigator onStateChange={accountLinkStepTracking} screens={memo} initialRouteName={tmp6} headerBackTitle={intl.string(flag(1114).t["13/7kX"])} />;
 };

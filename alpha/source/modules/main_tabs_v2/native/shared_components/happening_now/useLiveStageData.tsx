@@ -1,15 +1,15 @@
-// Module ID: 18460
-// Function ID: 18461
+// Module ID: 18476
+// Function ID: 18477
 // Name: useLiveStageData
-// Dependencies: [19, 6144, 5155, 563, 6148, 12, 2]
+// Dependencies: [19, 6150, 5162, 563, 6154, 12, 2]
 // Exports: useLiveStageData
 
-// Module 18460 (useLiveStageData)
+// Module 18476 (useLiveStageData)
 import _modDef12 from "module_12" /* 12 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6148 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6154 */;
 import react from "react" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6144 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6150 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

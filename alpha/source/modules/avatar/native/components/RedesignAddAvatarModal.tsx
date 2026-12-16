@@ -1,20 +1,20 @@
-// Module ID: 20599
-// Function ID: 20600
+// Module ID: 20619
+// Function ID: 20620
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8786, 1071, 21, 5307, 575, 1634, 504, 20580, 16650, 8795, 8963, 6645, 8790, 8792, 5826, 1113, 20589, 5840, 20577, 2]
+// Dependencies: [5, 32, 19, 17, 8792, 1071, 21, 5310, 575, 1635, 504, 20600, 16663, 8801, 8969, 6651, 8796, 8798, 5831, 1114, 20609, 5845, 20597, 2]
 // Exports: default
 
-// Module 20599 (RedesignAddAvatarModal)
+// Module 20619 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20577 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20597 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function RedesignAddAvatarModal(route) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ export default function RedesignAddAvatarModal(route) {
                 closure_129_1(true);
               }
               c3 = 3;
-              return { value: "JSON", done: "JSON" };
+              return { value: "IconComponent", done: "IconComponent" };
             }
             pendingImage = undefined;
             if (null != base64) {

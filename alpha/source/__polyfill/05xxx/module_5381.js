@@ -1,63 +1,69 @@
 // Module ID: 5381
 // Function ID: 5382
-// Dependencies: [17, 5382, 5383]
-// Exports: isRuntimeAlive
+// Dependencies: [5382, 5387, 5388, 5389, 5390, 5391, 5392, 5383, 5393, 5394, 5395, 5396, 5397]
 
 // Module 5381
-import react_native from "react-native" /* 17 */;
-import _mod5382 from "module_5382" /* 5382 */;
-import ModuleNotFoundError from "ModuleNotFoundError" /* 5383 */;
+import installedNitro1 from "installedNitro1" /* 5383 */;
+import _mod5387 from "module_5387" /* 5387 */;
+import _mod5388 from "module_5388" /* 5388 */;
+import _mod5389 from "module_5389" /* 5389 */;
+import _mod5390 from "module_5390" /* 5390 */;
+import _mod5391 from "module_5391" /* 5391 */;
+import _mod5392 from "module_5392" /* 5392 */;
+import _mod5393 from "module_5393" /* 5393 */;
+import _mod5394 from "module_5394" /* 5394 */;
+import _mod5395 from "module_5395" /* 5395 */;
+import react_native from "react-native" /* 5396 */;
+import _mod5397 from "module_5397" /* 5397 */;
+import installWorkletsSupport_mod from "installWorkletsSupport" /* 5382 */;
 
-let installedNitro1;
-function getInstalledNitro() {
-  return global.NitroModulesProxy;
+let installWorkletsSupport = installWorkletsSupport_mod;
+installWorkletsSupport = installWorkletsSupport.installWorkletsSupport();
+for (const key10017 in _mod5387) {
+  exports[key10017] = _mod5387[key10017];
+  continue;
 }
-const TurboModuleRegistry = react_native.TurboModuleRegistry;
-const installedNitro = getInstalledNitro();
-if (null != installedNitro) {
-  installedNitro1 = installedNitro;
-  if (installedNitro.version !== _mod5382.version) {
-    const _Error2 = Error;
-    const version = installedNitro.version;
-    const _HermesInternal2 = HermesInternal;
-    const self5 = this;
-    const self6 = this;
-    const error = new Error("Nitro was installed twice: once with native version " + version + " and once with JS version " + _mod5382.version + ". This usually means react-native-nitro-modules exists multiple times in node_modules (e.g. in monorepos or double-linked setups).");
-    throw error;
-  }
-} else {
-  try {
-    const enforcing = TurboModuleRegistry.getEnforcing("NitroModules");
-    const installResult = enforcing.install();
-    if (null != installResult) {
-      const _Error = Error;
-      const _HermesInternal = HermesInternal;
-      const self = this;
-      const self2 = this;
-      const error1 = new Error("Failed to install Nitro: " + installResult);
-      throw error1;
-    } else {
-      installedNitro1 = getInstalledNitro();
-      if (null == installedNitro1) {
-        const _Error3 = Error;
-        const self7 = this;
-        const self8 = this;
-        const error2 = new Error("NitroModules was installed, but `global.NitroModulesProxy` was null!");
-        const self9 = this;
-        const self10 = this;
-        const moduleNotFoundError = new ModuleNotFoundError.ModuleNotFoundError(error2);
-        throw moduleNotFoundError;
-      }
-    }
-  } catch (tmp8) {
-    const self3 = this;
-    const self4 = this;
-    const moduleNotFoundError1 = new ModuleNotFoundError.ModuleNotFoundError(tmp8);
-    throw moduleNotFoundError1;
-  }
+for (const key10021 in _mod5388) {
+  exports[key10021] = _mod5388[key10021];
+  continue;
 }
-
-export const NitroModules = installedNitro1;
-export function isRuntimeAlive() {
-  return null != globalThis.__nitroJsiCache && null != globalThis.__nitroDispatcher;
+for (const key10025 in _mod5389) {
+  exports[key10025] = _mod5389[key10025];
+  continue;
+}
+for (const key10029 in _mod5390) {
+  exports[key10029] = _mod5390[key10029];
+  continue;
+}
+for (const key10033 in _mod5391) {
+  exports[key10033] = _mod5391[key10033];
+  continue;
+}
+for (const key10037 in _mod5392) {
+  exports[key10037] = _mod5392[key10037];
+  continue;
+}
+for (const key10041 in installedNitro1) {
+  exports[key10041] = installedNitro1[key10041];
+  continue;
+}
+for (const key10045 in _mod5393) {
+  exports[key10045] = _mod5393[key10045];
+  continue;
+}
+for (const key10049 in _mod5394) {
+  exports[key10049] = _mod5394[key10049];
+  continue;
+}
+for (const key10053 in _mod5395) {
+  exports[key10053] = _mod5395[key10053];
+  continue;
+}
+for (const key10057 in react_native) {
+  exports[key10057] = react_native[key10057];
+  continue;
+}
+for (const key10061 in _mod5397) {
+  exports[key10061] = _mod5397[key10061];
+  continue;
 }

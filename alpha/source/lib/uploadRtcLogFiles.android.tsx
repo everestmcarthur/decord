@@ -1,10 +1,10 @@
-// Module ID: 11086
-// Function ID: 11087
+// Module ID: 11092
+// Function ID: 11093
 // Name: uploadRtcLogFiles
-// Dependencies: [5, 1071, 3, 8926, 5979, 1287, 2]
+// Dependencies: [5, 1071, 3, 8932, 5984, 1288, 2]
 // Exports: uploadRtcLogFiles
 
-// Module 11086 (uploadRtcLogFiles)
+// Module 11092 (uploadRtcLogFiles)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -28,7 +28,7 @@ let obj = function _uploadRtcLogFiles() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       while (true) {
@@ -124,7 +124,7 @@ let obj = function _uploadRtcLogFiles() {
         }
         if (closure_1 === undefined) {
           c8 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } else {
           c1 = tmp51;
           body = "";

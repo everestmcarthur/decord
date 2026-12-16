@@ -1,18 +1,18 @@
-// Module ID: 18056
-// Function ID: 18057
+// Module ID: 18072
+// Function ID: 18073
 // Name: CreateBugReportSetting
-// Dependencies: [1363, 1364, 11123, 504, 1381, 1113, 11954, 17837, 18043, 2]
+// Dependencies: [1364, 1365, 11129, 504, 1382, 1114, 11960, 17853, 18059, 2]
 
-// Module 18056 (CreateBugReportSetting)
+// Module 18072 (CreateBugReportSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1113 */;
-import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1364 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import BugReportManagerDefault from "BugReportManager" /* 11123 */;
-import WrenchIcon from "WrenchIcon" /* 17837 */;
-import BugReporterSetting from "BugReporterSetting" /* 18043 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+import intl2 from "intl" /* 1114 */;
+import DeveloperOptionsActionCreators from "DeveloperOptionsActionCreators" /* 1365 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import BugReportManagerDefault from "BugReportManager" /* 11129 */;
+import WrenchIcon from "WrenchIcon" /* 17853 */;
+import BugReporterSetting from "BugReporterSetting" /* 18059 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
@@ -46,8 +46,8 @@ let obj = {
     let stringResult;
     const obj = PlatformUtils;
     if (!obj.isIOS()) {
-      const intl = tmp(1113).intl;
-      stringResult = intl.string(tmp(1113).t.L1HVy6);
+      const intl = tmp(1114).intl;
+      stringResult = intl.string(tmp(1114).t.L1HVy6);
     }
     return stringResult;
   },

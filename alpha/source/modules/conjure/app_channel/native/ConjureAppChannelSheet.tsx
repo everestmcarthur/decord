@@ -1,27 +1,27 @@
-// Module ID: 14833
-// Function ID: 14834
+// Module ID: 14843
+// Function ID: 14844
 // Name: ConjureAppChannelSheet
-// Dependencies: [19, 14830, 5155, 5239, 1071, 21, 5307, 575, 5922, 7802, 5825, 5826, 14831, 14801, 13976, 9801, 13972, 504, 5735, 10894, 10935, 8343, 10799, 7012, 6921, 6933, 14006, 1113, 13943, 10892, 4443, 10963, 6934, 6039, 10821, 10985, 10966, 6878, 10968, 11262, 7717, 7060, 7689, 2]
+// Dependencies: [19, 14840, 5162, 5242, 1071, 21, 5310, 575, 5927, 7808, 5830, 5831, 14841, 14811, 13983, 9807, 13979, 504, 5740, 10900, 10941, 8349, 10805, 7018, 6927, 6939, 14013, 1114, 13950, 10898, 4451, 10969, 6940, 6044, 10827, 10991, 10972, 6884, 10974, 11268, 7723, 7066, 7695, 2]
 
-// Module 14833 (ConjureAppChannelSheet)
+// Module 14843 (ConjureAppChannelSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5735 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useChannelNameDefault from "useChannelName" /* 5922 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7802 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8343 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10799 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10894 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10935 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14831 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5740 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useChannelNameDefault from "useChannelName" /* 5927 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7808 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8349 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10805 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 10900 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10941 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 14841 */;
 import react_mod from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14830 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 14840 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -91,7 +91,7 @@ function ConjureAppChannelSheetContent(channel) {
   let string;
   let t;
   let tmp23Result;
-  const f109214 = () => {
+  const f109289 = () => {
     let fn = null;
     if (null != report) {
       fn = () => {
@@ -143,19 +143,19 @@ function ConjureAppChannelSheetContent(channel) {
   }, items4);
   const reload = appChannelAppActions.reload;
   const items5 = [reload];
-  const memo = react.useMemo(f109214, items5);
+  const memo = react.useMemo(f109289, items5);
   const close = appChannelAppActions.close;
   const items6 = [close];
-  const memo1 = react.useMemo(f109214, items6);
+  const memo1 = react.useMemo(f109289, items6);
   const appInfo = appChannelAppActions.appInfo;
   const items7 = [appInfo];
-  const memo2 = react.useMemo(f109214, items7);
+  const memo2 = react.useMemo(f109289, items7);
   const devicePermissions = appChannelAppActions.devicePermissions;
   const items8 = [devicePermissions];
-  const memo3 = react.useMemo(f109214, items8);
+  const memo3 = react.useMemo(f109289, items8);
   const report = appChannelAppActions.report;
   const items9 = [report];
-  const memo4 = react.useMemo(f109214, items9);
+  const memo4 = react.useMemo(f109289, items9);
   const items10 = [guild_id, remixProject];
   const items11 = [tmp8];
   const callback = react.useCallback(() => {
@@ -377,13 +377,13 @@ const memoResult = react.memo(function ConjureAppChannelSheet(channelId) {
   let tmp6 = null;
   if (null != stateFromStores) {
     const obj2 = { startExpanded: true, scrollable: true, children: closure_10(BottomSheetScrollView, obj3) };
-    const BottomSheet = tmp2(7717).BottomSheet;
+    const BottomSheet = tmp2(7723).BottomSheet;
     obj3 = { children: closure_10(SafeAreaPaddingView, obj4) };
-    BottomSheetScrollView = tmp2(7060).BottomSheetScrollView;
+    BottomSheetScrollView = tmp2(7066).BottomSheetScrollView;
     obj4 = { bottom: true, style: tmp.content, children: closure_10(Stack, obj5) };
-    SafeAreaPaddingView = tmp2(7689).SafeAreaPaddingView;
+    SafeAreaPaddingView = tmp2(7695).SafeAreaPaddingView;
     obj5 = { spacing: stateFromStores(575).space.PX_24, children: closure_10(ConjureAppChannelSheetContent, obj6) };
-    Stack = tmp2(5825).Stack;
+    Stack = tmp2(5830).Stack;
     obj6 = { channel: stateFromStores };
     tmp6 = closure_10(BottomSheet, obj2);
   }

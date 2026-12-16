@@ -1,11 +1,11 @@
-// Module ID: 20966
-// Function ID: 20967
+// Module ID: 20994
+// Function ID: 20995
 // Name: EnableCommunitySharedStyles
-// Dependencies: [17, 5307, 2]
+// Dependencies: [17, 5310, 2]
 
-// Module 20966 (EnableCommunitySharedStyles)
+// Module 20994 (EnableCommunitySharedStyles)
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const Platform = react_native.Platform;

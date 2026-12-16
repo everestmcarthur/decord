@@ -1,15 +1,15 @@
-// Module ID: 8313
-// Function ID: 8314
+// Module ID: 8319
+// Function ID: 8320
 // Name: ManualReviewFallbackAlertModal
-// Dependencies: [19, 21, 5752, 1113, 3761, 5752, 8314, 1266, 2]
+// Dependencies: [19, 21, 5757, 1114, 3769, 5757, 8320, 1267, 2]
 // Exports: default
 
-// Module 8313 (ManualReviewFallbackAlertModal)
-import intl5 from "intl" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef3761 from "module_3761" /* 3761 */;
-import AlertModal2 from "AlertModal" /* 5752 */;
-import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8314 */;
+// Module 8319 (ManualReviewFallbackAlertModal)
+import intl5 from "intl" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import _modDef3769 from "module_3769" /* 3769 */;
+import AlertModal2 from "AlertModal" /* 5757 */;
+import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8320 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ export default function ManualReviewFallbackAlertModal() {
   let items;
   let obj2;
   let obj5;
-  let obj = { title: intl.string(_modDef3761["+c5sxg"]), content: intl2.string(_modDef3761["RFLH++"]), actions: React3(AlertActions, obj2), trackingProps: obj5 };
+  let obj = { title: intl.string(_modDef3769["+c5sxg"]), content: intl2.string(_modDef3769["RFLH++"]), actions: React3(AlertActions, obj2), trackingProps: obj5 };
   const AlertModal = AlertModal2.AlertModal;
   intl = intl5.intl;
   intl2 = intl5.intl;
@@ -40,7 +40,7 @@ export default function ManualReviewFallbackAlertModal() {
   items = [_false(AlertActionButton, obj3, "got-it"), ];
   const obj4 = {
     variant: "secondary",
-    text: intl4.string(_modDef3761.Z61nkt),
+    text: intl4.string(_modDef3769.Z61nkt),
     onPress() {
       const obj = ManualReviewActionCreators;
       return obj.handleManualReviewCta();

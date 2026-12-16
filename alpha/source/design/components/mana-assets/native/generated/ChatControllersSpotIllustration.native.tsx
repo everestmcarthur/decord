@@ -1,26 +1,26 @@
-// Module ID: 18660
-// Function ID: 18661
+// Module ID: 18675
+// Function ID: 18676
 // Name: ChatControllersSpotIllustration
-// Dependencies: [19, 21, 18661, 18662, 18663, 7021, 6022, 2]
+// Dependencies: [19, 21, 18676, 18677, 18678, 7027, 6027, 2]
 // Exports: ChatControllersSpotIllustration
 
-// Module 18660 (ChatControllersSpotIllustration)
+// Module 18675 (ChatControllersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7021 */;
-import _modDef18661 from "module_18661" /* 18661 */;
-import _modDef18662 from "module_18662" /* 18662 */;
-import _modDef18663 from "module_18663" /* 18663 */;
+import react_native from "react-native" /* 7027 */;
+import _modDef18676 from "module_18676" /* 18676 */;
+import _modDef18677 from "module_18677" /* 18677 */;
+import _modDef18678 from "module_18678" /* 18678 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18661 };
+let obj2 = { uri: _modDef18676 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef18662 };
+let obj3 = { uri: _modDef18677 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef18663 };
-({ uri: _modDef18663 });
+obj[3] = { uri: _modDef18678 };
+({ uri: _modDef18678 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChatControllersSpotIllustration.native.tsx");
 

@@ -1,13 +1,13 @@
-// Module ID: 11220
-// Function ID: 11221
+// Module ID: 11226
+// Function ID: 11227
 // Name: useModalDismissGuardRefreshControl
-// Dependencies: [19, 17, 21, 11221, 1381, 2]
+// Dependencies: [19, 17, 21, 11227, 1382, 2]
 // Exports: useModalDismissGuardRefreshControl
 
-// Module 11220 (useModalDismissGuardRefreshControl)
+// Module 11226 (useModalDismissGuardRefreshControl)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/keyboard/native/useModalDismi
 
 export function useModalDismissGuardRefreshControl() {
   let isPortalKeyboardInModal;
-  let obj = isPortalKeyboardInModal(11221);
+  let obj = isPortalKeyboardInModal(11227);
   isPortalKeyboardInModal = obj.useIsPortalKeyboardInModal();
   const items = [isPortalKeyboardInModal];
   return react.useMemo(() => {

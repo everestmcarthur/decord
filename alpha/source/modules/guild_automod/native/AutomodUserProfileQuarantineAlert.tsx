@@ -1,30 +1,30 @@
-// Module ID: 12637
-// Function ID: 12638
+// Module ID: 12696
+// Function ID: 12697
 // Name: AutomodUserProfileQuarantineAlert
-// Dependencies: [32, 109, 19, 17, 502, 5220, 5167, 12630, 1071, 5226, 21, 5307, 575, 5858, 1113, 1188, 12638, 5826, 12639, 8340, 563, 5245, 5835, 1258, 2]
+// Dependencies: [32, 109, 19, 17, 502, 5223, 5174, 12689, 1071, 5229, 21, 5310, 575, 5863, 1114, 1189, 12697, 5831, 12698, 8346, 563, 5248, 5840, 1259, 2]
 // Exports: default
 
-// Module 12637 (AutomodUserProfileQuarantineAlert)
+// Module 12696 (AutomodUserProfileQuarantineAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5226 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5245 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import AlertDefault from "Alert" /* 5858 */;
-import openUserSettings from "openUserSettings" /* 8340 */;
-import Constants2 from "Constants" /* 12630 */;
+import intl6 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5229 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5248 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import AlertDefault from "Alert" /* 5863 */;
+import openUserSettings from "openUserSettings" /* 8346 */;
+import Constants2 from "Constants" /* 12689 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_14;
@@ -33,7 +33,7 @@ let closure_17;
 let map1;
 let size;
 let tmp4;
-const AssetRegistryDefault = tmp4(12638);
+const AssetRegistryDefault = tmp4(12697);
 function ChatBlockedAlert(arg0) {
   let buttonCta;
   let description;
@@ -56,7 +56,7 @@ function ChatBlockedAlert(arg0) {
   }
   obj2 = { style: tmp2.body, children: items };
   const obj3 = { source: AssetRegistryDefault, size: native.Icon.Sizes.CUSTOM, style: tmp2.mainIcon };
-  const Icon = tmp8(1188).Icon;
+  const Icon = tmp8(1189).Icon;
   items = [authStore3(Icon, obj3), , ];
   const obj4 = { style: tmp2.title, accessibilityRole: "header", variant: "heading-sm/medium", color: "mobile-text-heading-primary", children: title };
   items[1] = authStore3(Text_Text.Text, obj4);
@@ -85,23 +85,23 @@ function PerServerProfileAlert(arg0) {
     const intl = intl6.intl;
     stringResult = intl.string(intl6.t.TBeZmG);
   }
-  const tmp2Result = tmp2(12639);
+  const tmp2Result = tmp2(12698);
   [closure_129_0, tmp8] = tmp2Result.useOpenFixQuarantinedProfileModal({ guildId });
   _slicedToArray(tmp2Result.useOpenFixQuarantinedProfileModal({ guildId }), 2);
   if (!tmp8) {
-    const intl3 = tmp2(1113).intl;
-    stringResult = intl3.string(tmp2(1113).t.FFj5Dt);
+    const intl3 = tmp2(1114).intl;
+    stringResult = intl3.string(tmp2(1114).t.FFj5Dt);
   }
-  const intl4 = tmp2(1113).intl;
+  const intl4 = tmp2(1114).intl;
   const string = intl4.string;
-  const t = tmp2(1113).t;
+  const t = tmp2(1114).t;
   if (tmp8) {
     stringResult1 = string(t["/PGQf0"]);
   } else {
     stringResult1 = string(t.WikgZ1);
   }
   const obj = {
-    title: intl5.format(tmp2(1113).t.kcYdTq, { guildName }),
+    title: intl5.format(tmp2(1114).t.kcYdTq, { guildName }),
     description: stringResult,
     buttonCta: stringResult1,
     onConfirm: function handleConfirm() {
@@ -109,7 +109,7 @@ function PerServerProfileAlert(arg0) {
     }
   };
   const merged = Object.assign(tmp);
-  intl5 = tmp2(1113).intl;
+  intl5 = tmp2(1114).intl;
   return authStore3(ChatBlockedAlert, obj);
 }
 function ServerTagAlert(guildName) {
@@ -178,7 +178,7 @@ export default function AutomodUserProfileQuarantineAlert(guildId) {
       return obj2.getAutomodReason(automodQuarantinedGuildMemberFlags);
     }
   }, items4);
-  stateFromStores(5835)(() => {
+  stateFromStores(5840)(() => {
     const obj = AnalyticsUtilsDefault;
     const obj2 = { type: QUARANTINE_USER_ALERT_KEY, guild_id: guildId, other_user_id: stateFromStores };
     obj.track(map1.OPEN_MODAL, obj2);

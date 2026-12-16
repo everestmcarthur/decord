@@ -1,14 +1,14 @@
-// Module ID: 12468
-// Function ID: 12469
+// Module ID: 12527
+// Function ID: 12528
 // Name: GameOrganizationLinkUnavailableActionSheet
-// Dependencies: [21, 10879, 7716, 1113, 2685, 2]
+// Dependencies: [21, 10885, 7722, 1114, 2693, 2]
 // Exports: default
 
-// Module 12468 (GameOrganizationLinkUnavailableActionSheet)
+// Module 12527 (GameOrganizationLinkUnavailableActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import _modDef2685 from "module_2685" /* 2685 */;
-import PromoSheet2 from "PromoSheet" /* 10879 */;
+import intl3 from "intl" /* 1114 */;
+import _modDef2693 from "module_2693" /* 2693 */;
+import PromoSheet2 from "PromoSheet" /* 10885 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -28,7 +28,7 @@ export default function GameOrganizationLinkUnavailableActionSheet(arg0) {
   if ("link_unavailable" === status) {
     const intl2 = intl3.intl;
     const obj2 = { gameName };
-    formatToPlainStringResult = intl2.formatToPlainString(_modDef2685.yoPvEj, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(_modDef2693.yoPvEj, obj2);
   }
   return tmp(PromoSheet, obj);
 };

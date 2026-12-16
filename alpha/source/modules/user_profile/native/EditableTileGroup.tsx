@@ -1,15 +1,15 @@
-// Module ID: 16689
-// Function ID: 16690
+// Module ID: 16702
+// Function ID: 16703
 // Name: EditableTileGroup
-// Dependencies: [19, 17, 21, 5307, 575, 5826, 8834, 1113, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5831, 8840, 1114, 2]
 // Exports: EditableTileGroup
 
-// Module 16689 (EditableTileGroup)
+// Module 16702 (EditableTileGroup)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,8 +50,8 @@ export function EditableTileGroup(showNitroIcon) {
   items = [closure_5(require("Text/Text").Text, { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-strong", children: heading }), ];
   if (flag) {
     const obj3 = { size: "xs", color: nativeDefault.colors.TEXT_STRONG, accessibilityLabel: intl.string(require("intl").t["5AFxuK"]) };
-    const NitroWheelIcon = tmp5(8834).NitroWheelIcon;
-    intl = tmp5(1113).intl;
+    const NitroWheelIcon = tmp5(8840).NitroWheelIcon;
+    intl = tmp5(1114).intl;
     flag = tmp4(NitroWheelIcon, obj3);
   }
   items[1] = flag;

@@ -1,19 +1,19 @@
-// Module ID: 19682
-// Function ID: 19683
+// Module ID: 19699
+// Function ID: 19700
 // Name: ConjureChannelChatToasts
-// Dependencies: [19, 17, 21, 5307, 575, 1113, 5362, 6923, 1188, 5826, 19683, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1114, 5365, 6929, 1189, 5831, 19700, 2]
 // Exports: default
 
-// Module 19682 (ConjureChannelChatToasts)
+// Module 19699 (ConjureChannelChatToasts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import UserUtils from "UserUtils" /* 5362 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19683 */;
+import native from "native" /* 1189 */;
+import UserUtils from "UserUtils" /* 5365 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useConjureChatToastMessagesDefault from "useConjureChatToastMessages" /* 19700 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -37,11 +37,11 @@ function ChatToast(message) {
   if ("" === trimmed) {
     let stringResult;
     if (message.stickerItems.length > 0) {
-      const intl2 = tmp2(1113).intl;
-      stringResult = intl2.string(tmp2(1113).t.kHdYCW);
+      const intl2 = tmp2(1114).intl;
+      stringResult = intl2.string(tmp2(1114).t.kHdYCW);
     } else {
-      const intl = tmp2(1113).intl;
-      stringResult = intl.string(tmp2(1113).t["6hGo0c"]);
+      const intl = tmp2(1114).intl;
+      stringResult = intl.string(tmp2(1114).t["6hGo0c"]);
     }
     trimmed = stringResult;
   }
@@ -49,9 +49,9 @@ function ChatToast(message) {
   const obj2 = { style: tmp.opaque, children: metroRequire(Card, obj3) };
   const callback = react.useCallback(() => onOpenChat(message), items);
   obj3 = { variant: "primary", shadow: "high", border: "subtle", style: tmp.card, onPress: callback, children: items1 };
-  Card = tmp2(6923).Card;
+  Card = tmp2(6929).Card;
   const obj4 = { size: native.AvatarSizes.SMALL, user: message.author, guildId: "t" };
-  const Avatar = tmp2(1188).Avatar;
+  const Avatar = tmp2(1189).Avatar;
   items1 = [hasOwnProperty(Avatar, obj4), ];
   const obj5 = { style: tmp.body, children: items2 };
   items2 = [hasOwnProperty(Text_Text.Text, { variant: "body-xs/semibold", color: "text-default", lineClamp: 1, children: name }), hasOwnProperty(Text_Text.Text, { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: trimmed })];

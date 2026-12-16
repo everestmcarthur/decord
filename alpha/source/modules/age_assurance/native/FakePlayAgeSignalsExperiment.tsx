@@ -1,11 +1,11 @@
-// Module ID: 8297
-// Function ID: 8298
+// Module ID: 8303
+// Function ID: 8304
 // Name: FakePlayAgeSignalsExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: getFakePlayAgeSignalsConfig, isFakePlayAgeSignalsEnabled
 
-// Module 8297 (FakePlayAgeSignalsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8303 (FakePlayAgeSignalsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

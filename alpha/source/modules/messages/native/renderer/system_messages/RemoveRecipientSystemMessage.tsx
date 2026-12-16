@@ -1,15 +1,15 @@
-// Module ID: 8560
-// Function ID: 8561
+// Module ID: 8566
+// Function ID: 8567
 // Name: RemoveRecipientSystemMessage
-// Dependencies: [5158, 5155, 1389, 8541, 8543, 1113, 8545, 2]
+// Dependencies: [5165, 5162, 1390, 8547, 8549, 1114, 8551, 2]
 // Exports: createRemoveRecipientSystemMessage
 
-// Module 8560 (RemoveRecipientSystemMessage)
-import ChannelRecord from "ChannelRecord" /* 5158 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8541 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8543 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 8566 (RemoveRecipientSystemMessage)
+import ChannelRecord from "ChannelRecord" /* 5165 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8547 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8549 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import UserStore from "UserStore" /* 1390 */;
 import size from "module_2" /* 2 */;
 
 const THREAD_CHANNEL_TYPES = ChannelRecord.THREAD_CHANNEL_TYPES;
@@ -28,16 +28,16 @@ export function createRemoveRecipientSystemMessage(message) {
   const obj2 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault({ message, author: messageAuthorWithProcessedColor, roleStyle }) };
   if (author.id === first) {
     let formatToPartsResult;
-    const intl = tmp5(1113).intl;
+    const intl = tmp5(1114).intl;
     const formatToParts = intl.formatToParts;
-    const t = tmp5(1113).t;
+    const t = tmp5(1114).t;
     if (hasItem) {
       formatToPartsResult = formatToParts(t.uHmblj, obj2);
     } else {
       formatToPartsResult = formatToParts(t["Qn5+Lf"], obj2);
     }
     const obj3 = { content: formatToPartsResult };
-    const merged = Object.assign(tmp8(8545)(message));
+    const merged = Object.assign(tmp8(8551)(message));
     return obj3;
   } else {
     let formatToParts2Result;
@@ -47,16 +47,16 @@ export function createRemoveRecipientSystemMessage(message) {
     const obj4 = { otherUsername: userAuthorWithProcessedColor.nick, otherUsernameOnClick: formatUsernameOnClickDefault(obj5) };
     const merged1 = Object.assign(obj2);
     obj5 = { userId: first, message, author: userAuthorWithProcessedColor, roleStyle };
-    const intl2 = tmp5(1113).intl;
+    const intl2 = tmp5(1114).intl;
     const formatToParts2 = intl2.formatToParts;
-    const t2 = tmp5(1113).t;
+    const t2 = tmp5(1114).t;
     if (hasItem) {
       formatToParts2Result = formatToParts2(t2.KBrM5t, obj4);
     } else {
       formatToParts2Result = formatToParts2(t2.QtZ0RD, obj4);
     }
     const obj6 = { content: formatToParts2Result };
-    const merged2 = Object.assign(tmp8(8545)(message));
+    const merged2 = Object.assign(tmp8(8551)(message));
     return obj6;
   }
 }

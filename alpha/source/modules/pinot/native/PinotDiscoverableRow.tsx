@@ -1,22 +1,22 @@
-// Module ID: 9295
-// Function ID: 9296
+// Module ID: 9301
+// Function ID: 9302
 // Name: PinotDiscoverableRow
-// Dependencies: [19, 1071, 21, 7012, 6921, 9296, 1113, 3729, 9280, 2195, 5735, 9298, 2125, 9299, 9303, 9300, 2]
+// Dependencies: [19, 1071, 21, 7018, 6927, 9302, 1114, 3737, 9286, 2196, 5740, 9304, 2126, 9305, 9309, 9306, 2]
 // Exports: PinotCreateChannelDiscoverableRow
 
-// Module 9295 (PinotDiscoverableRow)
+// Module 9301 (PinotDiscoverableRow)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import _modDef3729 from "module_3729" /* 3729 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import TableRow2 from "TableRow" /* 6921 */;
-import TableRowGroup2 from "TableRowGroup" /* 7012 */;
-import PinotDiscoverable from "PinotDiscoverable" /* 9280 */;
-import PinotEligibility from "PinotEligibility" /* 9300 */;
-import useIsPinotNewChannelPrivate from "useIsPinotNewChannelPrivate" /* 9303 */;
+import intl3 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2196 */;
+import _modDef3737 from "module_3737" /* 3737 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import TableRow2 from "TableRow" /* 6927 */;
+import TableRowGroup2 from "TableRowGroup" /* 7018 */;
+import PinotDiscoverable from "PinotDiscoverable" /* 9286 */;
+import PinotEligibility from "PinotEligibility" /* 9306 */;
+import useIsPinotNewChannelPrivate from "useIsPinotNewChannelPrivate" /* 9309 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ function PinotDiscoverableTableRow(arg0) {
   let value;
   ({ value, description, arrow, disabled, accessible, accessibilityState, onPress } = arg0);
   const TableRowGroup = TableRowGroup2.TableRowGroup;
-  ({ icon: null, label: intl.string(_modDef3729.uneDIi), trailing: null, arrow, disabled, accessible, accessibilityState, onPress });
+  ({ icon: null, label: intl.string(_modDef3737.uneDIi), trailing: null, arrow, disabled, accessible, accessibilityState, onPress });
   const TableRow = TableRow2.TableRow;
   intl = intl3.intl;
   ({ text: intl2.string(PinotDiscoverable.PINOT_DISCOVERABLE_OPTION_LABELS[value]) });
@@ -51,12 +51,12 @@ function PinotDiscoverableSelectRow(value) {
   const intl = intl3.intl;
   const format = intl.format;
   let obj2 = { learnMoreURL: obj3.getArticleURL(HelpdeskArticles.SERVER_WEB_PAGES_ADMIN) };
-  const prop = _modDef3729["o3+MNm"];
+  const prop = _modDef3737["o3+MNm"];
   obj3 = HelpdeskUtilsDefault;
   return <PinotDiscoverableTableRow value={value} description={format(prop, obj2)} arrow={!readOnly} disabled={readOnly} onPress={function handlePress() {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { options: importDefault, value: require, onChange: dependencyMap };
-    obj.openLazy(asyncRequire(9298, dependencyMap.paths), "PinotDiscoverableSheet", obj2);
+    obj.openLazy(asyncRequire(9304, dependencyMap.paths), "PinotDiscoverableSheet", obj2);
   }} />;
 }
 function PinotDiscoverableRow(onChange) {
@@ -65,14 +65,14 @@ function PinotDiscoverableRow(onChange) {
   let isPrivate;
   onChange = onChange.onChange;
   ({ guildId, isPrivate, flags } = onChange);
-  let obj = onChange(9299);
+  let obj = onChange(9305);
   const pinotDiscoverableRowState = obj.usePinotDiscoverableRowState(guildId, flags, isPrivate);
   const kind = pinotDiscoverableRowState.kind;
   if ("hidden" === kind) {
     return null;
   } else if ("private" === kind) {
-    const intl = tmp(1113).intl;
-    return <PinotDiscoverableTableRow value={onChange(9280).PinotDiscoverableOption.NONE} description={intl.string(pinotDiscoverableRowState(3729)["MrI+fw"])} accessible accessibilityState={{ disabled: true }} />;
+    const intl = tmp(1114).intl;
+    return <PinotDiscoverableTableRow value={onChange(9286).PinotDiscoverableOption.NONE} description={intl.string(pinotDiscoverableRowState(3737)["MrI+fw"])} accessible accessibilityState={{ disabled: true }} />;
   } else if ("select" === kind) {
     ({ value: obj2.value, options: obj2.options, readOnly: obj2.readOnly } = pinotDiscoverableRowState);
     return <PinotDiscoverableSelectRow value={null} options={null} readOnly={null} onChange={function onChange(arg0) {

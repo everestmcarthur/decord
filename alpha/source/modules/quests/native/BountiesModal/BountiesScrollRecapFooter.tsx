@@ -1,19 +1,19 @@
-// Module ID: 17229
-// Function ID: 17230
+// Module ID: 17244
+// Function ID: 17245
 // Name: BountiesScrollRecapFooter
-// Dependencies: [19, 17, 21, 5307, 575, 1381, 1113, 5826, 8838, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1382, 1114, 5831, 8844, 2]
 // Exports: BountiesScrollRecapFooter
 
-// Module 17229 (BountiesScrollRecapFooter)
+// Module 17244 (BountiesScrollRecapFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import OrbsIcon from "OrbsIcon" /* 8838 */;
+import intl2 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import OrbsIcon from "OrbsIcon" /* 8844 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

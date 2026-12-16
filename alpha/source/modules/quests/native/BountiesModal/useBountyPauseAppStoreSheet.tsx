@@ -1,18 +1,18 @@
-// Module ID: 17196
-// Function ID: 17197
+// Module ID: 17211
+// Function ID: 17212
 // Name: useBountyPauseAppStoreSheet
-// Dependencies: [19, 6170, 1071, 17194, 9947, 17193, 1108, 6175, 9823, 9949, 9812, 6177, 9972, 17190, 2]
+// Dependencies: [19, 6176, 1071, 17209, 9953, 17208, 1109, 6181, 9829, 9955, 9818, 6183, 9978, 17205, 2]
 // Exports: useBountyPauseAppStoreSheet
 
-// Module 17196 (useBountyPauseAppStoreSheet)
+// Module 17211 (useBountyPauseAppStoreSheet)
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import QuestConstants from "QuestConstants" /* 6170 */;
-import AdCreativeType from "AdCreativeType" /* 6177 */;
-import AnalyticsActions from "AnalyticsActions" /* 9812 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9972 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17190 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17193 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import QuestConstants from "QuestConstants" /* 6176 */;
+import AdCreativeType from "AdCreativeType" /* 6183 */;
+import AnalyticsActions from "AnalyticsActions" /* 9818 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9978 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17205 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17208 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ export function useBountyPauseAppStoreSheet(bounty) {
         const tmp3 = require;
         if (arg0 === AdsVideoTypes.PlaybackTriggerSource.USER_INTERACTION) {
           if (null != c5) {
-            if (tmp5 === tmp3(17194).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
+            if (tmp5 === tmp3(17209).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
               if (!ref.current) {
                 tmp9.current = true;
                 const promise = callback1();

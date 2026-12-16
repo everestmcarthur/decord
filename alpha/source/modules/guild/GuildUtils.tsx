@@ -1,11 +1,11 @@
-// Module ID: 11244
-// Function ID: 11245
+// Module ID: 11250
+// Function ID: 11251
 // Name: guild/GuildUtils
-// Dependencies: [6699, 6703, 2]
+// Dependencies: [6705, 6709, 2]
 // Exports: handleJoinGuild
 
-// Module 11244 (guild/GuildUtils)
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6699 */;
+// Module 11250 (guild/GuildUtils)
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6705 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

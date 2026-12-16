@@ -1,26 +1,26 @@
-// Module ID: 16869
-// Function ID: 16870
+// Module ID: 16884
+// Function ID: 16885
 // Name: AgeGroupScreenRowProps
-// Dependencies: [8106, 5962, 1113, 3665, 5952, 16822, 2]
+// Dependencies: [8112, 5967, 1114, 3673, 5957, 16837, 2]
 // Exports: useShowAccountStatusAgeGroupRow, useShowAssignedAdultAgeGroupRow
 
-// Module 16869 (AgeGroupScreenRowProps)
-import intl2 from "intl" /* 1113 */;
-import _modDef3665 from "module_3665" /* 3665 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5952 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5962 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16822 */;
+// Module 16884 (AgeGroupScreenRowProps)
+import intl2 from "intl" /* 1114 */;
+import _modDef3673 from "module_3673" /* 3673 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 5957 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5967 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16837 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3665.SH6Tcv);
+    return intl.string(_modDef3673.SH6Tcv);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3665.rJiO86);
+    return intl.string(_modDef3673.rJiO86);
   },
   onPress: function onAgeGroupConfirmPress() {
     const obj = AgeVerificationActionCreatorsDefault;

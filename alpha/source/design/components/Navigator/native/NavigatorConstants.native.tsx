@@ -1,9 +1,9 @@
-// Module ID: 7007
-// Function ID: 7008
+// Module ID: 7013
+// Function ID: 7014
 // Name: NavigatorConstants
 // Dependencies: [2]
 
-// Module 7007 (NavigatorConstants)
+// Module 7013 (NavigatorConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Navigator/native/NavigatorConstants.native.tsx");

@@ -1,23 +1,23 @@
-// Module ID: 12469
-// Function ID: 12470
+// Module ID: 12528
+// Function ID: 12529
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [17, 1389, 21, 5307, 575, 504, 10879, 7716, 5825, 7741, 2158, 1188, 1113, 2685, 5840, 9585, 2]
+// Dependencies: [17, 1390, 21, 5310, 575, 504, 10885, 7722, 5830, 7747, 2159, 1189, 1114, 2693, 5845, 9591, 2]
 // Exports: default
 
-// Module 12469 (GameOrganizationLinkAccountActionSheet)
+// Module 12528 (GameOrganizationLinkAccountActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import getGameMediaRefURL from "getGameMediaRefURL" /* 2158 */;
-import _modDef2685 from "module_2685" /* 2685 */;
-import Stack_Stack from "Stack/Stack" /* 5825 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7716 */;
-import GameIcon from "GameIcon" /* 7741 */;
-import PromoSheet2 from "PromoSheet" /* 10879 */;
-import UserStore from "UserStore" /* 1389 */;
+import native from "native" /* 1189 */;
+import getGameMediaRefURL from "getGameMediaRefURL" /* 2159 */;
+import _modDef2693 from "module_2693" /* 2693 */;
+import Stack_Stack from "Stack/Stack" /* 5830 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7722 */;
+import GameIcon from "GameIcon" /* 7747 */;
+import PromoSheet2 from "PromoSheet" /* 10885 */;
+import UserStore from "UserStore" /* 1390 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const GameIconDefault = GameIcon;
@@ -61,7 +61,7 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   const items = [UserStore];
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const obj2 = { header: hasOwnProperty(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), illustration: metroRequire(Stack, obj3), title: intl.formatToPlainString(_modDef2685.a1DdcF, { gameName, displayNoun }), description: intl2.formatToPlainString(_modDef2685["xd+PSv"], { displayNoun }), actions: hasOwnProperty(Button, obj10) };
+  const obj2 = { header: hasOwnProperty(BottomSheetTitleHeader.BottomSheetTitleHeader, { title: null }), illustration: metroRequire(Stack, obj3), title: intl.formatToPlainString(_modDef2693.a1DdcF, { gameName, displayNoun }), description: intl2.formatToPlainString(_modDef2693["xd+PSv"], { displayNoun }), actions: hasOwnProperty(Button, obj10) };
   const PromoSheet = PromoSheet2.PromoSheet;
   obj3 = { direction: "horizontal", justify: "center", align: "center", spacing: nativeDefault.space.PX_10, children: items1 };
   Stack = Stack_Stack.Stack;
@@ -87,7 +87,7 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   items2[2] = hasOwnProperty(View, obj8);
   items1[1] = metroRequire(View, obj5);
   let avatarSource;
-  const Avatar = tmp2(1188).Avatar;
+  const Avatar = tmp2(1189).Avatar;
   if (stateFromStores != null) {
     avatarSource = stateFromStores.getAvatarSource(undefined);
   }
@@ -96,12 +96,12 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   }
   const obj9 = { source: avatarSource, size: native.AvatarSizes.XXLARGE };
   items1[2] = hasOwnProperty(Avatar, obj9);
-  intl = tmp2(1113).intl;
-  intl2 = tmp2(1113).intl;
-  obj10 = { text: intl3.string(_modDef2685.qD9GKX), icon: hasOwnProperty(ExperimentalGameControllerLinkIcon, obj11), iconPosition: "start", size: "lg", onPress: onLinkAccount };
-  Button = tmp2(5840).Button;
-  intl3 = tmp2(1113).intl;
+  intl = tmp2(1114).intl;
+  intl2 = tmp2(1114).intl;
+  obj10 = { text: intl3.string(_modDef2693.qD9GKX), icon: hasOwnProperty(ExperimentalGameControllerLinkIcon, obj11), iconPosition: "start", size: "lg", onPress: onLinkAccount };
+  Button = tmp2(5845).Button;
+  intl3 = tmp2(1114).intl;
   obj11 = { size: "sm", color: nativeDefault.colors.WHITE };
-  ExperimentalGameControllerLinkIcon = tmp2(9585).ExperimentalGameControllerLinkIcon;
+  ExperimentalGameControllerLinkIcon = tmp2(9591).ExperimentalGameControllerLinkIcon;
   return hasOwnProperty(PromoSheet, obj2);
 };

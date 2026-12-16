@@ -1,10 +1,10 @@
 // Module ID: 5293
 // Function ID: 5294
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 5293 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "f85f0df66759fadf830e6a9e702a9b9b", name: "SuperReactions_Mobile_StarBlast_v2", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/burst_reactions/mobile", scales: [1], hash: "34c7fc264851f4c80ac13e4a1fb0ab75", name: "SuperReactions_Mobile_Fusion_v1", type: "lottiejson" });

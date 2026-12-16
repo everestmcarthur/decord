@@ -1,15 +1,15 @@
-// Module ID: 15953
-// Function ID: 15954
+// Module ID: 15967
+// Function ID: 15968
 // Name: useBadgeDirectoryNuxPopoverVariant
-// Dependencies: [32, 19, 8976, 504, 559, 1088, 8981, 14090, 15954, 2]
+// Dependencies: [32, 19, 8982, 504, 559, 1088, 8987, 14097, 15968, 2]
 // Exports: useBadgeDirectoryNuxPopoverVariant
 
-// Module 15953 (useBadgeDirectoryNuxPopoverVariant)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8981 */;
-import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 15954 */;
+// Module 15967 (useBadgeDirectoryNuxPopoverVariant)
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8987 */;
+import BadgeDirectoryNuxGraphicUtils from "BadgeDirectoryNuxGraphicUtils" /* 15968 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8976 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8982 */;
 import size from "module_2" /* 2 */;
 
 function useBadgeDirectoryNuxPopoverState(currentUserId) {

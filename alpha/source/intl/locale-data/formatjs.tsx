@@ -1,89 +1,89 @@
-// Module ID: 5055
-// Function ID: 5056
+// Module ID: 5063
+// Function ID: 5064
 // Name: formatjs
-// Dependencies: [5056, 2125, 5057, 5058, 5059, 5060, 5061, 5062, 5063, 5064, 5065, 5066, 5067, 5068, 5069, 5070, 5071, 5072, 5073, 5074, 5075, 5076, 5077, 5078, 5079, 5080, 5081, 5082, 5083, 5084, 5085, 2]
+// Dependencies: [5064, 2126, 5065, 5066, 5067, 5068, 5069, 5070, 5071, 5072, 5073, 5074, 5075, 5076, 5077, 5078, 5079, 5080, 5081, 5082, 5083, 5084, 5085, 5086, 5087, 5088, 5089, 5090, 5091, 5092, 5093, 2]
 
-// Module 5055 (formatjs)
-import asyncRequire from "asyncRequire" /* 2125 */;
+// Module 5063 (formatjs)
+import asyncRequire from "asyncRequire" /* 2126 */;
 import size from "module_2" /* 2 */;
 
 const obj = {
   bg() {
-    return asyncRequire(5056, dependencyMap.paths);
-  },
-  cs() {
-    return asyncRequire(5057, dependencyMap.paths);
-  },
-  da() {
-    return asyncRequire(5058, dependencyMap.paths);
-  },
-  de() {
-    return asyncRequire(5059, dependencyMap.paths);
-  },
-  el() {
-    return asyncRequire(5060, dependencyMap.paths);
-  },
-  "en-GB": () => asyncRequire(5061, dependencyMap.paths),
-  "en-US": () => asyncRequire(5062, dependencyMap.paths),
-  "es-ES": () => asyncRequire(5063, dependencyMap.paths),
-  "es-419": () => asyncRequire(5063, dependencyMap.paths),
-  fi() {
     return asyncRequire(5064, dependencyMap.paths);
   },
-  fr() {
+  cs() {
     return asyncRequire(5065, dependencyMap.paths);
   },
-  hr() {
+  da() {
     return asyncRequire(5066, dependencyMap.paths);
   },
-  hu() {
+  de() {
     return asyncRequire(5067, dependencyMap.paths);
   },
-  it() {
+  el() {
     return asyncRequire(5068, dependencyMap.paths);
   },
-  ja() {
-    return asyncRequire(5069, dependencyMap.paths);
-  },
-  ko() {
-    return asyncRequire(5070, dependencyMap.paths);
-  },
-  lt() {
-    return asyncRequire(5071, dependencyMap.paths);
-  },
-  nl() {
+  "en-GB": () => asyncRequire(5069, dependencyMap.paths),
+  "en-US": () => asyncRequire(5070, dependencyMap.paths),
+  "es-ES": () => asyncRequire(5071, dependencyMap.paths),
+  "es-419": () => asyncRequire(5071, dependencyMap.paths),
+  fi() {
     return asyncRequire(5072, dependencyMap.paths);
   },
-  no() {
+  fr() {
     return asyncRequire(5073, dependencyMap.paths);
   },
-  pl() {
+  hr() {
     return asyncRequire(5074, dependencyMap.paths);
   },
-  "pt-BR": () => asyncRequire(5075, dependencyMap.paths),
-  ro() {
+  hu() {
+    return asyncRequire(5075, dependencyMap.paths);
+  },
+  it() {
     return asyncRequire(5076, dependencyMap.paths);
   },
-  ru() {
+  ja() {
     return asyncRequire(5077, dependencyMap.paths);
   },
-  "sv-SE": () => asyncRequire(5078, dependencyMap.paths),
-  th() {
+  ko() {
+    return asyncRequire(5078, dependencyMap.paths);
+  },
+  lt() {
     return asyncRequire(5079, dependencyMap.paths);
   },
-  tr() {
+  nl() {
     return asyncRequire(5080, dependencyMap.paths);
   },
-  uk() {
+  no() {
     return asyncRequire(5081, dependencyMap.paths);
   },
-  vi() {
+  pl() {
     return asyncRequire(5082, dependencyMap.paths);
   },
-  "zh-CN": () => asyncRequire(5083, dependencyMap.paths),
-  "zh-TW": () => asyncRequire(5084, dependencyMap.paths),
-  hi() {
+  "pt-BR": () => asyncRequire(5083, dependencyMap.paths),
+  ro() {
+    return asyncRequire(5084, dependencyMap.paths);
+  },
+  ru() {
     return asyncRequire(5085, dependencyMap.paths);
+  },
+  "sv-SE": () => asyncRequire(5086, dependencyMap.paths),
+  th() {
+    return asyncRequire(5087, dependencyMap.paths);
+  },
+  tr() {
+    return asyncRequire(5088, dependencyMap.paths);
+  },
+  uk() {
+    return asyncRequire(5089, dependencyMap.paths);
+  },
+  vi() {
+    return asyncRequire(5090, dependencyMap.paths);
+  },
+  "zh-CN": () => asyncRequire(5091, dependencyMap.paths),
+  "zh-TW": () => asyncRequire(5092, dependencyMap.paths),
+  hi() {
+    return asyncRequire(5093, dependencyMap.paths);
   }
 };
 const result = size.fileFinishedImporting("intl/locale-data/formatjs.tsx");

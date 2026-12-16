@@ -1,17 +1,17 @@
-// Module ID: 20675
-// Function ID: 20676
+// Module ID: 20695
+// Function ID: 20696
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5177, 18585, 1071, 10873, 5514, 7684, 2]
+// Dependencies: [5, 502, 5517, 18600, 1071, 10879, 5519, 7690, 2]
 
-// Module 20675 (FavoriteManager)
+// Module 20695 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5514 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10873 */;
+import FavoritesUtils from "FavoritesUtils" /* 5519 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10879 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18585 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7684 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 18600 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7690 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -171,9 +171,9 @@ let actions = function _handleThreadUpdate() {
       } else {
         c3 = 0;
       }
-      await "JSON";
+      await "IconComponent";
       channel = channel.channel;
-      return "formatToPlainString";
+      return "format";
     })();
     iter.next();
     return iter;

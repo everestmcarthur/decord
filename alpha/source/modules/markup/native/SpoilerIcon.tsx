@@ -1,11 +1,11 @@
-// Module ID: 12546
-// Function ID: 12547
+// Module ID: 12605
+// Function ID: 12606
 // Name: SpoilerIcon
-// Dependencies: [19, 21, 8175, 2]
+// Dependencies: [19, 21, 8181, 2]
 // Exports: default
 
-// Module 12546 (SpoilerIcon)
-import inlineStyles from "inlineStyles" /* 8175 */;
+// Module 12605 (SpoilerIcon)
+import inlineStyles from "inlineStyles" /* 8181 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,27 +1,27 @@
-// Module ID: 21138
-// Function ID: 21139
+// Module ID: 21166
+// Function ID: 21167
 // Name: InviteSettingsModal
-// Dependencies: [32, 19, 5155, 10800, 5167, 5239, 1071, 21, 5307, 575, 1506, 504, 38, 12, 21139, 10805, 5733, 1113, 5835, 7985, 8319, 21140, 10801, 1266, 6949, 7433, 2]
+// Dependencies: [32, 19, 5162, 10806, 5174, 5242, 1071, 21, 5310, 575, 1507, 504, 38, 12, 21167, 10811, 5738, 1114, 5840, 7991, 8325, 21168, 10807, 1267, 6955, 7439, 2]
 // Exports: default
 
-// Module 21138 (InviteSettingsModal)
+// Module 21166 (InviteSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5733 */;
-import NavigatorHeader from "NavigatorHeader" /* 6949 */;
-import Navigator from "Navigator" /* 7433 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10805 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 21139 */;
+import intl3 from "intl" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5738 */;
+import NavigatorHeader from "NavigatorHeader" /* 6955 */;
+import Navigator from "Navigator" /* 7439 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10811 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 21167 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10800 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10806 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, getGuild, navigation;
@@ -38,7 +38,7 @@ function AdvancedInstantInviteScreen() {
   let inviteSettings;
   let settings;
   let tmp = closure_12();
-  let obj = navigation(1506);
+  let obj = navigation(1507);
   navigation = obj.useNavigation();
   let obj2 = navigation(504);
   const items = [ChannelStore, CreateInviteModalStore, GuildStore];
@@ -97,7 +97,7 @@ function AdvancedInstantInviteScreen() {
       }
     }
   }, items1);
-  const tmp2Result2 = navigation(5835);
+  const tmp2Result2 = navigation(5840);
   const unmountEffect = tmp2Result2.useUnmountEffect(() => {
     const obj = channel(closure_2[15]);
     obj.resetSettings();
@@ -162,9 +162,9 @@ function AdvancedInstantInviteScreen() {
     const obj2 = { roleIds };
     obj.updateSettings(obj2);
   }, []);
-  const Form = tmp2(8319).Form;
-  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10801).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
-  channel(21140);
+  const Form = tmp2(8325).Form;
+  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10807).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
+  channel(21168);
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   return <Form contentContainerStyle={tmp.formContainer}>{null}</Form>;
 }

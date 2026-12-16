@@ -1,13 +1,13 @@
-// Module ID: 14625
-// Function ID: 14626
+// Module ID: 14635
+// Function ID: 14636
 // Name: useMyCurrentStageChannelRole
-// Dependencies: [502, 5211, 6146, 504, 2]
+// Dependencies: [502, 5214, 6152, 504, 2]
 // Exports: default
 
-// Module 14625 (useMyCurrentStageChannelRole)
+// Module 14635 (useMyCurrentStageChannelRole)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5211 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6146 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5214 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6152 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

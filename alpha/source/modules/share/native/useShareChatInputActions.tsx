@@ -1,12 +1,12 @@
-// Module ID: 14841
-// Function ID: 14842
+// Module ID: 14851
+// Function ID: 14852
 // Name: useShareChatInputActions
-// Dependencies: [32, 19, 1392, 11623, 2]
+// Dependencies: [32, 19, 1393, 11629, 2]
 // Exports: useShareChatInputActions
 
-// Module 14841 (useShareChatInputActions)
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11623 */;
+// Module 14851 (useShareChatInputActions)
+import EmojiConstants from "EmojiConstants" /* 1393 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 11629 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

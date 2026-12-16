@@ -1,12 +1,12 @@
-// Module ID: 14472
-// Function ID: 14473
+// Module ID: 14482
+// Function ID: 14483
 // Name: useCurrentUserStageRoles
-// Dependencies: [502, 6146, 504, 2]
+// Dependencies: [502, 6152, 504, 2]
 // Exports: default
 
-// Module 14472 (useCurrentUserStageRoles)
+// Module 14482 (useCurrentUserStageRoles)
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6146 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6152 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

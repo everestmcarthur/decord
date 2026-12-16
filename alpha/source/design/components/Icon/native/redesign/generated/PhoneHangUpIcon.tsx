@@ -1,14 +1,14 @@
-// Module ID: 9188
-// Function ID: 9189
+// Module ID: 9194
+// Function ID: 9195
 // Name: PhoneHangUpIcon
-// Dependencies: [19, 21, 575, 6021, 9189, 2]
+// Dependencies: [19, 21, 575, 6026, 9195, 2]
 // Exports: PhoneHangUpIcon
 
-// Module 9188 (PhoneHangUpIcon)
+// Module 9194 (PhoneHangUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 9189 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 9195 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

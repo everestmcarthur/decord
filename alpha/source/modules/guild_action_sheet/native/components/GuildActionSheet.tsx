@@ -1,25 +1,25 @@
-// Module ID: 15540
-// Function ID: 15541
+// Module ID: 15553
+// Function ID: 15554
 // Name: GuildActionSheet
-// Dependencies: [19, 17, 21, 5307, 575, 1634, 8796, 7717, 7060, 1381, 15535, 15541, 15464, 15546, 15549, 7722, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 1635, 8802, 7723, 7066, 1382, 15548, 15554, 15477, 15559, 15562, 7728, 2]
 
-// Module 15540 (GuildActionSheet)
+// Module 15553 (GuildActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import BottomSheetModal from "BottomSheetModal" /* 7060 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7717 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7722 */;
-import react2 from "react" /* 8796 */;
-import GuildActionSheetActions from "GuildActionSheetActions" /* 15464 */;
-import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15535 */;
-import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15541 */;
-import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15546 */;
-import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15549 */;
+import PlatformUtils from "PlatformUtils" /* 1382 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1635 */;
+import BottomSheetModal from "BottomSheetModal" /* 7066 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7723 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7728 */;
+import react2 from "react" /* 8802 */;
+import GuildActionSheetActions from "GuildActionSheetActions" /* 15477 */;
+import GuildActionSheetHeaderDefault from "GuildActionSheetHeader" /* 15548 */;
+import GuildActionSheetTabItemsDefault from "GuildActionSheetTabItems" /* 15554 */;
+import GuildActionSheetProgressDefault from "GuildActionSheetProgress" /* 15559 */;
+import GuildActionSheetEmojiSectionDefault from "GuildActionSheetEmojiSection" /* 15562 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

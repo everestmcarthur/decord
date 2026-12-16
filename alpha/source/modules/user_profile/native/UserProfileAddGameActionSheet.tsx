@@ -1,31 +1,31 @@
-// Module ID: 15071
-// Function ID: 15072
+// Module ID: 15082
+// Function ID: 15083
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 15072, 8860, 21, 5307, 575, 2158, 6921, 2159, 8289, 6022, 13466, 7417, 7484, 504, 15073, 7919, 15074, 9690, 15081, 15075, 15076, 15077, 5316, 1113, 5819, 8975, 9757, 5735, 15070, 7717, 7716, 7485, 6766, 5826, 7490, 2]
+// Dependencies: [32, 19, 17, 502, 15083, 8866, 21, 5310, 575, 2159, 6927, 2160, 8295, 6027, 13475, 7423, 7490, 504, 15084, 7925, 15085, 9696, 15092, 15086, 15087, 15088, 5319, 1114, 5824, 8981, 9763, 5740, 15081, 7723, 7722, 7491, 6772, 5831, 7496, 2]
 // Exports: default
 
-// Module 15071 (UserProfileAddGameActionSheet)
+// Module 15082 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
-import StringUtils from "StringUtils" /* 2159 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5316 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import TableRow2 from "TableRow" /* 6921 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7919 */;
-import Constants from "Constants" /* 8860 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8975 */;
-import _extends from "_extends" /* 9757 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13466 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15070 */;
-import WidgetUtils from "WidgetUtils" /* 15077 */;
+import intl4 from "intl" /* 1114 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2159 */;
+import StringUtils from "StringUtils" /* 2160 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5319 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import TableRow2 from "TableRow" /* 6927 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7925 */;
+import Constants from "Constants" /* 8866 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8981 */;
+import _extends from "_extends" /* 9763 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13475 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15081 */;
+import WidgetUtils from "WidgetUtils" /* 15088 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 15072 */;
+import WidgetStore from "WidgetStore" /* 15083 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let map, set;
@@ -39,7 +39,7 @@ let obj5;
 let obj6;
 let size;
 let tmp8;
-const UnknownGameIcon = tmp8(8289);
+const UnknownGameIcon = tmp8(8295);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -98,7 +98,7 @@ let closure_12 = react.memo(function AddGameRow(option) {
     items = [, ];
     ({ gameIcon: arr[0], gameIconBackground: arr[1] } = tmp);
     obj5 = { uri: tmp4Result };
-    tmp7Result = tmp7(tmp2(6022), obj4);
+    tmp7Result = tmp7(tmp2(6027), obj4);
   }
   platformAvailability = undefined;
   tmp2Result = GamePlatformBadgeRowDefault;
@@ -350,9 +350,9 @@ export default function UserProfileAddGameActionSheet(widgetType) {
       if (gameIds.includes(gameId)) {
         onAddGame(gameId);
       }
-      const AccessibilityAnnouncer = tmp5(5316).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp5(5319).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = tmp5(1113).intl;
+      const intl = tmp5(1114).intl;
       announce(intl.string(intl4.t.q0U3DE));
       const obj4 = { action: options.GAME_ADDED, gameId };
       callback(obj4);

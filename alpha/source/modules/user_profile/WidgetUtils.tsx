@@ -1,29 +1,29 @@
-// Module ID: 15077
-// Function ID: 15078
+// Module ID: 15088
+// Function ID: 15089
 // Name: WidgetUtils
-// Dependencies: [32, 1389, 7917, 15072, 7920, 15078, 6899, 1113, 12, 7919, 15079, 15080, 7922, 15067, 9450, 6901, 2]
+// Dependencies: [32, 1390, 7923, 15083, 7926, 15089, 6905, 1114, 12, 7925, 15090, 15091, 7928, 15078, 9456, 6907, 2]
 // Exports: addPendingGameToWidget, addUploadingClipToClipsGalleryWidget, addWidgetToPending, commitUploadedClipInClipsGalleryWidget, getGameWidgetSubtitle, getRandomElement, getRandomElements, getSavedWidgets, getUniqueWidgetGames, getWidgetTitle, hasUploadingClipInClipsGalleryWidget, isGameAllowedInGameWidgets, isGameLimitReached, isNewGameWidgetBlockedByLimit, removeClipFromClipsGalleryWidget, removePendingGameFromWidget, removeTagFromGame, removeWidgetFromPending, reorderClipsInClipsGalleryWidget, reorderGamesInWidget, reorderWidgets, setGameOrderInWidget, updateClipTitleInClipsGalleryWidget, updatePendingGameComment, updatePendingGameTags, updateUnsavedClipThumbnailInClipsGalleryWidget, widgetMaxGames
 
-// Module 15077 (WidgetUtils)
+// Module 15088 (WidgetUtils)
 import _modDef12 from "module_12" /* 12 */;
-import GameWidgetLimits from "GameWidgetLimits" /* 6899 */;
-import utils from "utils" /* 6901 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7919 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7920 */;
-import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7922 */;
-import WidgetGameTag from "WidgetGameTag" /* 15067 */;
-import shared_ClipsConstants from "shared/ClipsConstants" /* 15078 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 15079 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15080 */;
+import GameWidgetLimits from "GameWidgetLimits" /* 6905 */;
+import utils from "utils" /* 6907 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 7925 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 7926 */;
+import UserProfileClipsGalleryWidgetTypes from "UserProfileClipsGalleryWidgetTypes" /* 7928 */;
+import WidgetGameTag from "WidgetGameTag" /* 15078 */;
+import shared_ClipsConstants from "shared/ClipsConstants" /* 15089 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 15090 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 15091 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserProfileStore from "UserProfileStore" /* 7917 */;
-import WidgetStore from "WidgetStore" /* 15072 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserProfileStore from "UserProfileStore" /* 7923 */;
+import WidgetStore from "WidgetStore" /* 15083 */;
 import size from "module_2" /* 2 */;
 
 let map, set, uniqueKey;
 
-const f109618 = (item) => item instanceof UserProfileClipsGalleryWidgetTypes.ClipsGalleryWidget;
+const f109694 = (item) => item instanceof UserProfileClipsGalleryWidgetTypes.ClipsGalleryWidget;
 function getCurrentWidgets() {
   let widgets;
   const obj = WidgetStore;
@@ -197,13 +197,13 @@ export function getGameWidgetSubtitle(games, showEditingControls) {
     if (games.games.length > 0) {
       let stringResult;
       if (1 === GameWidgetLimits.GAME_WIDGET_LIMITS_BY_TYPE[games.type]) {
-        const intl2 = tmp(1113).intl;
-        stringResult = intl2.string(tmp(1113).t.wiXdEa);
+        const intl2 = tmp(1114).intl;
+        stringResult = intl2.string(tmp(1114).t.wiXdEa);
       } else {
-        const intl = tmp(1113).intl;
+        const intl = tmp(1114).intl;
         const format = intl.format;
         const obj = { numGames: GameWidgetLimits.GAME_WIDGET_LIMITS_BY_TYPE[games.type] };
-        const prop = tmp(1113).t["zR1+0/"];
+        const prop = tmp(1114).t["zR1+0/"];
         stringResult = format(prop, obj);
       }
       return stringResult;
@@ -348,7 +348,7 @@ export function addUploadingClipToClipsGalleryWidget(arg0) {
       widgets = [];
     }
   }
-  let found = widgets.find(f109618);
+  let found = widgets.find(f109694);
   if (found == null) {
     found = null;
   }
@@ -404,7 +404,7 @@ export function hasUploadingClipInClipsGalleryWidget(arg0) {
       widgets = [];
     }
   }
-  let found = widgets.find(f109618);
+  let found = widgets.find(f109694);
   if (found == null) {
     found = null;
   }
@@ -445,7 +445,7 @@ export function updateUnsavedClipThumbnailInClipsGalleryWidget(arg0, arg1) {
       widgets = [];
     }
   }
-  let found = widgets.find(f109618);
+  let found = widgets.find(f109694);
   if (found == null) {
     found = null;
   }
@@ -508,7 +508,7 @@ export function commitUploadedClipInClipsGalleryWidget(arg0, arg1, arg2) {
       widgets = [];
     }
   }
-  let found = widgets.find(f109618);
+  let found = widgets.find(f109694);
   if (found == null) {
     found = null;
   }
@@ -574,7 +574,7 @@ export function updateClipTitleInClipsGalleryWidget(arg0, str) {
       widgets = [];
     }
   }
-  let found = widgets.find(f109618);
+  let found = widgets.find(f109694);
   if (found == null) {
     found = null;
   }
@@ -629,7 +629,7 @@ export function reorderClipsInClipsGalleryWidget(arg0, arg1) {
       widgets = [];
     }
   }
-  let found = widgets.find(f109618);
+  let found = widgets.find(f109694);
   if (found == null) {
     found = null;
   }
@@ -680,7 +680,7 @@ export function removeClipFromClipsGalleryWidget(arg0) {
       widgets = [];
     }
   }
-  let found = widgets.find(f109618);
+  let found = widgets.find(f109694);
   if (found == null) {
     found = null;
   }
@@ -765,7 +765,7 @@ export function removeTagFromGame(editableTagsWidgetType, arg1, tag) {
                   return tmp;
                 });
                 const obj2 = { games: mapped };
-                const BaseGameWidget = tmp4(7919).BaseGameWidget;
+                const BaseGameWidget = tmp4(7925).BaseGameWidget;
                 const merged1 = Object.assign(tmpResult);
                 const self = this;
                 const self2 = this;
@@ -825,7 +825,7 @@ export function addPendingGameToWidget(ignoreMaxGames) {
   let num = 0;
   const tmp2 = findGameWidget;
   if (widgetType in GameWidgetLimits.GAME_WIDGET_LIMITS_BY_TYPE) {
-    num = tmp4(6899).GAME_WIDGET_LIMITS_BY_TYPE[widgetType];
+    num = tmp4(6905).GAME_WIDGET_LIMITS_BY_TYPE[widgetType];
   }
   if (null != tmp3) {
     const games = tmp3.games;
@@ -867,7 +867,7 @@ export function addPendingGameToWidget(ignoreMaxGames) {
     items1 = [obj];
   }
   let tmp12 = tmp3;
-  const BaseGameWidget = tmp4(7919).BaseGameWidget;
+  const BaseGameWidget = tmp4(7925).BaseGameWidget;
   const tmp11 = replaceWidgetInList;
   if (tmp3 == null) {
     tmp12 = { type: widgetType };
@@ -879,7 +879,7 @@ export function addPendingGameToWidget(ignoreMaxGames) {
   const tmp11Result = tmp11(baseGameWidget);
   const obj4 = WidgetActionCreatorsDefault;
   obj4.setPendingWidgets(tmp11Result);
-  const useGame = tmp4(9450).useGame;
+  const useGame = tmp4(9456).useGame;
   const items2 = [game.gameId];
   const many = useGame.fetchMany(items2);
   return true;
@@ -950,7 +950,7 @@ export function setGameOrderInWidget(widgetType, items) {
           const self = this;
           const self2 = this;
           const baseGameWidget = new BaseGameWidget(obj);
-          const tmp13Result = tmp13(15080);
+          const tmp13Result = tmp13(15091);
           tmp13Result.setPendingWidgets(replaceWidgetInList(baseGameWidget));
         }
       }

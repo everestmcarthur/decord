@@ -1,18 +1,18 @@
-// Module ID: 19747
-// Function ID: 19748
+// Module ID: 19764
+// Function ID: 19765
 // Name: FormRowPlaceholder
-// Dependencies: [19, 17, 9182, 21, 5307, 575, 19716, 1659, 2]
+// Dependencies: [19, 17, 9188, 21, 5310, 575, 19733, 1660, 2]
 // Exports: default
 
-// Module 19747 (FormRowPlaceholder)
+// Module 19764 (FormRowPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import SearchConstants from "SearchConstants" /* 9182 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19716 */;
+import _modDef1660 from "module_1660" /* 1660 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19733 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -44,7 +44,7 @@ export default function FormRowPlaceholderItem(style) {
   const obj2 = { style: items, pointerEvents: "none", children: items1 };
   items = [placeholderAnimatedStyle, tmp.itemContainer, style];
   const obj3 = { style: tmp.avatar };
-  View = _modDef1659.View;
+  View = _modDef1660.View;
   items1 = [React3(View, obj3), ];
   const obj4 = { style: tmp.innerContainer, children: items2 };
   items2 = [, ];

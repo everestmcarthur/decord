@@ -1,12 +1,12 @@
-// Module ID: 19992
-// Function ID: 19993
+// Module ID: 20012
+// Function ID: 20013
 // Name: useSpamMessageRequestsCount
-// Dependencies: [5494, 504, 2]
+// Dependencies: [5497, 504, 2]
 // Exports: useSpamMessageRequestCount
 
-// Module 19992 (useSpamMessageRequestsCount)
+// Module 20012 (useSpamMessageRequestsCount)
 import get_initialized from "get initialized" /* 504 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5494 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5497 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/message_request/hooks/useSpamMessageRequestsCount.tsx");

@@ -1,23 +1,23 @@
-// Module ID: 13272
-// Function ID: 13273
+// Module ID: 13329
+// Function ID: 13330
 // Name: AppLauncherChannelListActionSheet
-// Dependencies: [32, 19, 5167, 21, 5307, 575, 6869, 6819, 13260, 6168, 5735, 13247, 13248, 5922, 6921, 5826, 2]
+// Dependencies: [32, 19, 5174, 21, 5310, 575, 6875, 6825, 13317, 6174, 5740, 13304, 13305, 5927, 6927, 5831, 2]
 // Exports: default
 
-// Module 13272 (AppLauncherChannelListActionSheet)
+// Module 13329 (AppLauncherChannelListActionSheet)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import useChannelNameDefault from "useChannelName" /* 5922 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6168 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6819 */;
-import TextIcon3 from "TextIcon" /* 6869 */;
-import TableRow2 from "TableRow" /* 6921 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13260 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import useChannelNameDefault from "useChannelName" /* 5927 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6174 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6825 */;
+import TextIcon3 from "TextIcon" /* 6875 */;
+import TableRow2 from "TableRow" /* 6927 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13317 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5167 */;
+import GuildStore from "GuildStore" /* 5174 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -43,7 +43,7 @@ class ChannelIcon {
       const tmp2Result = utils_ChannelUtils;
       let TextIcon2 = tmp2Result.getChannelIconComponentWithGuild(channel, guild);
       if (TextIcon2 == null) {
-        TextIcon2 = tmp2(6869).TextIcon;
+        TextIcon2 = tmp2(6875).TextIcon;
       }
       TextIcon = TextIcon2;
     }

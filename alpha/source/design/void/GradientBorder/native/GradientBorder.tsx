@@ -1,14 +1,14 @@
-// Module ID: 16194
-// Function ID: 16195
+// Module ID: 16208
+// Function ID: 16209
 // Name: GradientBorder
-// Dependencies: [19, 17, 1071, 21, 6079, 575, 5853, 2]
+// Dependencies: [19, 17, 1071, 21, 6084, 575, 5858, 2]
 
-// Module 16194 (GradientBorder)
+// Module 16208 (GradientBorder)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import LinearGradientDefault from "LinearGradient" /* 5853 */;
-import merged5 from "merged5" /* 6079 */;
+import LinearGradientDefault from "LinearGradient" /* 5858 */;
+import merged5 from "merged5" /* 6084 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
-// Module ID: 9889
-// Function ID: 9890
+// Module ID: 9895
+// Function ID: 9896
 // Name: KvCacheVersion
-// Dependencies: [5, 499, 3, 5186, 2]
+// Dependencies: [5, 499, 3, 5189, 2]
 
-// Module 9889 (KvCacheVersion)
+// Module 9895 (KvCacheVersion)
 import LoggerDefault from "Logger" /* 3 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5186 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5189 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import KvCacheVersionConstants from "KvCacheVersionConstants" /* 499 */;
 import size from "module_2" /* 2 */;
@@ -52,7 +52,7 @@ class KvCacheVersion {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

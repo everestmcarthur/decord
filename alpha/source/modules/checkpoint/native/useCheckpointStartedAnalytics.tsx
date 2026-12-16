@@ -1,15 +1,15 @@
-// Module ID: 12740
-// Function ID: 12741
+// Module ID: 12799
+// Function ID: 12800
 // Name: useCheckpointStartedAnalytics
-// Dependencies: [2124, 1071, 5835, 12710, 12709, 2]
+// Dependencies: [2125, 1071, 5840, 12769, 12768, 2]
 // Exports: default
 
-// Module 12740 (useCheckpointStartedAnalytics)
+// Module 12799 (useCheckpointStartedAnalytics)
 import Constants from "Constants" /* 1071 */;
-import useMountEffectDefault from "useMountEffect" /* 5835 */;
-import Tracking from "Tracking" /* 12709 */;
-import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12710 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
+import useMountEffectDefault from "useMountEffect" /* 5840 */;
+import Tracking from "Tracking" /* 12768 */;
+import CheckpointSessionAnalyticsManagerDefault from "CheckpointSessionAnalyticsManager" /* 12769 */;
+import AppStateStore from "AppStateStore" /* 2125 */;
 import size from "module_2" /* 2 */;
 
 const AppStates = Constants.AppStates;

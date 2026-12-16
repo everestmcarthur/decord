@@ -1,23 +1,23 @@
-// Module ID: 18012
-// Function ID: 18013
+// Module ID: 18028
+// Function ID: 18029
 // Name: TakeActionScreen
-// Dependencies: [5, 32, 19, 17, 5249, 1389, 11804, 21, 5307, 575, 504, 11845, 11848, 1506, 8086, 8081, 11817, 8389, 6016, 1113, 5840, 11856, 11263, 6839, 12577, 6014, 5826, 2]
+// Dependencies: [5, 32, 19, 17, 5252, 1390, 11810, 21, 5310, 575, 504, 11851, 11854, 1507, 8092, 8087, 11823, 8395, 6021, 1114, 5845, 11862, 11269, 6845, 12636, 6019, 5831, 2]
 // Exports: default
 
-// Module 18012 (TakeActionScreen)
+// Module 18028 (TakeActionScreen)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 6014 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8086 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11817 */;
+import LinkingDefault from "Linking" /* 6019 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8092 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 11804 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UserStore from "UserStore" /* 1390 */;
+import Constants from "Constants" /* 11810 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const react_mod = react2;
@@ -122,7 +122,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -167,7 +167,7 @@ export default function TakeActionButtons(senderId) {
           closure_128_3(tmp3(setReported[16]).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         setReported = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp16) {
         setReported = 3;
         throw tmp16;

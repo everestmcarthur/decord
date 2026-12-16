@@ -1,15 +1,15 @@
-// Module ID: 18924
-// Function ID: 18925
+// Module ID: 18940
+// Function ID: 18941
 // Name: CallTransferDevices
-// Dependencies: [5, 5507, 15720, 18925, 18926, 3597, 504, 1113, 2]
+// Dependencies: [5, 5510, 15733, 18941, 18942, 3605, 504, 1114, 2]
 // Exports: getLocalTransferDeviceInfo, useTransferDevice
 
-// Module 18924 (CallTransferDevices)
-import _modDef3597 from "module_3597" /* 3597 */;
-import DeviceType from "DeviceType" /* 18925 */;
+// Module 18940 (CallTransferDevices)
+import _modDef3605 from "module_3605" /* 3605 */;
+import DeviceType from "DeviceType" /* 18941 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SessionsStore from "SessionsStore" /* 5507 */;
-import CallTransferStore from "CallTransferStore" /* 15720 */;
+import SessionsStore from "SessionsStore" /* 5510 */;
+import CallTransferStore from "CallTransferStore" /* 15733 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ let obj = function _getLocalTransferDeviceInfo() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -133,7 +133,7 @@ let obj = function _getLocalTransferDeviceInfo() {
 };
 const re5 = /^(DESKTOP|LAPTOP)-[A-Z0-9]{7}$/i;
 let closure_6 = { ios: "ios", android: "android", macos: "mac", windows: "windows", linux: "linux" };
-obj = { iphone: _modDef3597.IOfV3x, ipad: _modDef3597.iDW5G5, android_phone: _modDef3597.zKgXUd, android_tablet: _modDef3597.SdgFJP, mac: _modDef3597.PLgAGy, macbook: _modDef3597.bhO39t, windows_desktop: _modDef3597.lkFZEk, windows_laptop: _modDef3597.BqYryl, linux_desktop: _modDef3597.RwbjOr, linux_laptop: _modDef3597["Vg/Uvb"], laptop: _modDef3597.Wm4OMS, desktop: _modDef3597.oRVh5u, browser: _modDef3597["s4p+ge"] };
+obj = { iphone: _modDef3605.IOfV3x, ipad: _modDef3605.iDW5G5, android_phone: _modDef3605.zKgXUd, android_tablet: _modDef3605.SdgFJP, mac: _modDef3605.PLgAGy, macbook: _modDef3605.bhO39t, windows_desktop: _modDef3605.lkFZEk, windows_laptop: _modDef3605.BqYryl, linux_desktop: _modDef3605.RwbjOr, linux_laptop: _modDef3605["Vg/Uvb"], laptop: _modDef3605.Wm4OMS, desktop: _modDef3605.oRVh5u, browser: _modDef3605["s4p+ge"] };
 let items = [SessionsStore, CallTransferStore];
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferDevices.tsx");
 
@@ -330,7 +330,7 @@ export function useTransferDevice(sessionId) {
   let name = stateFromStoresObject.name;
   const glyph = stateFromStoresObject.glyph;
   if (name == null) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     name = intl.string(obj[tmp4]);
   }
   return { name, glyph };

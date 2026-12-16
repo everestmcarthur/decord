@@ -1,16 +1,16 @@
-// Module ID: 8649
-// Function ID: 8650
+// Module ID: 8655
+// Function ID: 8656
 // Name: useCurrentChangelog
-// Dependencies: [19, 2196, 8084, 5210, 563, 8650, 2]
+// Dependencies: [19, 2197, 8090, 5213, 563, 8656, 2]
 // Exports: useCurrentChangelog
 
-// Module 8649 (useCurrentChangelog)
+// Module 8655 (useCurrentChangelog)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import ChangelogConstants from "ChangelogConstants" /* 5210 */;
-import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8650 */;
+import ChangelogConstants from "ChangelogConstants" /* 5213 */;
+import ChangeLogActionCreatorsDefault from "ChangeLogActionCreators" /* 8656 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import ChangelogStore from "ChangelogStore" /* 8084 */;
+import LocaleStore from "LocaleStore" /* 2197 */;
+import ChangelogStore from "ChangelogStore" /* 8090 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

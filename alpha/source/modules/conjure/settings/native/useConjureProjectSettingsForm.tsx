@@ -1,24 +1,24 @@
-// Module ID: 19191
-// Function ID: 19192
+// Module ID: 19207
+// Function ID: 19208
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 19, 17, 5214, 1071, 21, 5307, 575, 19192, 19200, 504, 1113, 4443, 5735, 14004, 2125, 14004, 19201, 5826, 19203, 19205, 7012, 6921, 19209, 6920, 5487, 15609, 19210, 19212, 2]
+// Dependencies: [5, 19, 17, 5217, 1071, 21, 5310, 575, 19208, 19216, 504, 1114, 4451, 5740, 14011, 2126, 14011, 19217, 5831, 19219, 19221, 7018, 6927, 19225, 6926, 5490, 15622, 19226, 19228, 2]
 // Exports: default
 
-// Module 19191 (useConjureProjectSettingsForm)
+// Module 19207 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl11 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5487 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 14004 */;
+import intl11 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5490 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 14011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5214 */;
+import GuildRoleStore from "GuildRoleStore" /* 5217 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -143,7 +143,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     let mapped;
     const tmp = showsManageServerDefault;
     if (tmp) {
-      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4443.Ukbq9W) };
+      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4451.Ukbq9W) };
       intl = intl11.intl;
       const items = [obj];
       mapped = items;
@@ -179,7 +179,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         return handleSharingModeChange(arg0);
       }
     };
-    const tmp2 = asyncRequire(14004, dependencyMap.paths);
+    const tmp2 = asyncRequire(14011, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items3);
   const items4 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];
@@ -199,7 +199,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       }
     } else {
       try {
@@ -225,7 +225,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         } else if (1 === tmp4) {
           sharingOptions = 0;
           c3 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
@@ -241,11 +241,11 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
             sharingMode(sharingOptions[17])(obj);
           } else {
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         }
         c3 = 3;
-        return { value: "JSON", done: "JSON" };
+        return { value: "IconComponent", done: "IconComponent" };
       } catch (tmp14) {
         if (0 === sharingOptions) {
           c3 = 3;

@@ -1,31 +1,31 @@
-// Module ID: 18011
-// Function ID: 18012
+// Module ID: 18027
+// Function ID: 18028
 // Name: InappropriateConversationModal
-// Dependencies: [32, 19, 17, 1389, 11804, 21, 5307, 575, 504, 5362, 1506, 7017, 5826, 1113, 5840, 11817, 8117, 18012, 11823, 18013, 6949, 11849, 5873, 11818, 7433, 2]
+// Dependencies: [32, 19, 17, 1390, 11810, 21, 5310, 575, 504, 5365, 1507, 7023, 5831, 1114, 5845, 11823, 8123, 18028, 11829, 18029, 6955, 11855, 5878, 11824, 7439, 2]
 // Exports: default
 
-// Module 18011 (InappropriateConversationModal)
+// Module 18027 (InappropriateConversationModal)
 import react2 from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import UserUtilsDefault from "UserUtils" /* 5362 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import components_Button_Button from "components/Button/Button" /* 5840 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5873 */;
-import TrafficConeSpotIllustration from "TrafficConeSpotIllustration" /* 7017 */;
-import ShieldSpotIllustration from "ShieldSpotIllustration" /* 8117 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11817 */;
-import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11818 */;
-import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11823 */;
-import TakeActionScreenDefault from "TakeActionScreen" /* 18012 */;
+import intl5 from "intl" /* 1114 */;
+import useNavigation from "useNavigation" /* 1507 */;
+import UserUtilsDefault from "UserUtils" /* 5365 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import components_Button_Button from "components/Button/Button" /* 5845 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5878 */;
+import TrafficConeSpotIllustration from "TrafficConeSpotIllustration" /* 7023 */;
+import ShieldSpotIllustration from "ShieldSpotIllustration" /* 8123 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 11823 */;
+import ChannelSafetyWarningsActionCreators from "ChannelSafetyWarningsActionCreators" /* 11824 */;
+import SafetyTipsSectionDefault from "SafetyTipsSection" /* 11829 */;
+import TakeActionScreenDefault from "TakeActionScreen" /* 18028 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 11804 */;
+import UserStore from "UserStore" /* 1390 */;
+import Constants from "Constants" /* 11810 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const react_mod = react2;
@@ -163,43 +163,43 @@ function CrisisTextLineScreen(trackAnalyticsEvent) {
   trackAnalyticsEvent = trackAnalyticsEvent.trackAnalyticsEvent;
   const tmp = closure_15();
   const obj = { style: tmp.container, children: items };
-  items = [closure_13(trackAnalyticsEvent(18013).SafetyChatSpotIllustration, {}), , ];
+  items = [closure_13(trackAnalyticsEvent(18029).SafetyChatSpotIllustration, {}), , ];
   const obj2 = { style: tmp.warningText, children: items1 };
-  const obj3 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(trackAnalyticsEvent(1113).t.NUMAsF) };
-  const Text = trackAnalyticsEvent(5826).Text;
-  intl = trackAnalyticsEvent(1113).intl;
+  const obj3 = { variant: "heading-xl/semibold", style: tmp.takeoverHeader, accessibilityRole: "header", children: intl.string(trackAnalyticsEvent(1114).t.NUMAsF) };
+  const Text = trackAnalyticsEvent(5831).Text;
+  intl = trackAnalyticsEvent(1114).intl;
   items1 = [closure_13(Text, obj3), ];
-  const obj4 = { variant: "body-md/medium", style: tmp.takeoverDescription, children: intl2.string(trackAnalyticsEvent(1113).t.uicS5l) };
-  const Text2 = trackAnalyticsEvent(5826).Text;
-  intl2 = trackAnalyticsEvent(1113).intl;
+  const obj4 = { variant: "body-md/medium", style: tmp.takeoverDescription, children: intl2.string(trackAnalyticsEvent(1114).t.uicS5l) };
+  const Text2 = trackAnalyticsEvent(5831).Text;
+  intl2 = trackAnalyticsEvent(1114).intl;
   items1[1] = closure_13(Text2, obj4);
   items[1] = closure_14(closure_7, obj2);
   const obj5 = { style: tmp.ctaContainer, children: items2 };
   const obj6 = {
     variant: "secondary",
     size: "lg",
-    text: intl3.string(trackAnalyticsEvent(1113).t.lkUb4S),
+    text: intl3.string(trackAnalyticsEvent(1114).t.lkUb4S),
     grow: true,
     onPress() {
       metroRequire.openURL(React4);
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_CTL_SMS);
     }
   };
-  const Button = trackAnalyticsEvent(5840).Button;
-  intl3 = trackAnalyticsEvent(1113).intl;
+  const Button = trackAnalyticsEvent(5845).Button;
+  intl3 = trackAnalyticsEvent(1114).intl;
   items2 = [closure_13(Button, obj6), ];
   const obj7 = {
     variant: "secondary",
     size: "lg",
-    text: intl4.string(trackAnalyticsEvent(1113).t.ogLlvy),
+    text: intl4.string(trackAnalyticsEvent(1114).t.ogLlvy),
     grow: true,
     onPress() {
       metroRequire.openURL(authStore);
       trackAnalyticsEvent(SafetyWarningUtils.CtaEventTypes.USER_TAKEOVER_MODAL_CTL_WEB);
     }
   };
-  const Button2 = trackAnalyticsEvent(5840).Button;
-  intl4 = trackAnalyticsEvent(1113).intl;
+  const Button2 = trackAnalyticsEvent(5845).Button;
+  intl4 = trackAnalyticsEvent(1114).intl;
   items2[1] = closure_13(Button2, obj7);
   items[2] = closure_14(closure_7, obj5);
   return closure_14(closure_7, obj);

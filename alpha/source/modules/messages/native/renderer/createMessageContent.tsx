@@ -1,40 +1,40 @@
-// Module ID: 8504
-// Function ID: 8505
+// Module ID: 8510
+// Function ID: 8511
 // Name: createMessageContent
-// Dependencies: [17, 5308, 2171, 5331, 6182, 8491, 8505, 5240, 8506, 8508, 5241, 8354, 1193, 502, 5155, 5220, 5167, 5249, 8512, 1389, 5312, 8486, 1071, 8513, 5922, 8515, 11, 8516, 5997, 1113, 8517, 8518, 8519, 6619, 1407, 8524, 8530, 5130, 8534, 6798, 8535, 8537, 8539, 6691, 8558, 8734, 8637, 8735, 8736, 8742, 8744, 8751, 8627, 8780, 6610, 1418, 1416, 8783, 1188, 10731, 10734, 10743, 10747, 10735, 10739, 8613, 14976, 1257, 14977, 5227, 7755, 14978, 14979, 5127, 14980, 14981, 8791, 7837, 575, 14982, 8542, 14984, 14985, 8726, 14988, 14989, 14998, 15034, 15036, 15051, 8546, 8547, 15052, 15055, 15058, 15059, 8548, 8544, 2]
+// Dependencies: [17, 5311, 2172, 5334, 6188, 8497, 8511, 5243, 8512, 8514, 5244, 8360, 1194, 502, 5162, 5223, 5174, 5252, 8518, 1390, 5315, 8492, 1071, 8519, 5927, 8521, 11, 8522, 6002, 1114, 8523, 8524, 8525, 6625, 1408, 8530, 8536, 5138, 8540, 6804, 8541, 8543, 8545, 6697, 8564, 8740, 8643, 8741, 8742, 8748, 8750, 8757, 8633, 8786, 6616, 1419, 1417, 8789, 1189, 10737, 10740, 10749, 10753, 10741, 10745, 8619, 14987, 1258, 14988, 5230, 7761, 14989, 14990, 5135, 14991, 14992, 8797, 7843, 575, 14993, 8548, 14995, 14996, 8732, 14999, 15000, 15009, 15045, 15047, 15062, 8552, 8553, 15063, 15066, 15069, 15070, 8554, 8550, 2]
 
-// Module 8504 (createMessageContent)
+// Module 8510 (createMessageContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
-import intl20 from "intl" /* 1113 */;
-import useChannelName from "useChannelName" /* 5922 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5997 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8486 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8508 */;
-import GuildTagConstants from "GuildTagConstants" /* 8513 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8515 */;
-import MessageCountUtils from "MessageCountUtils" /* 8516 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8517 */;
-import transformMessageComponentsDefault from "transformMessageComponents" /* 8751 */;
-import AccessibilityStore_mod from "AccessibilityStore" /* 5308 */;
-import ApplicationStore_mod from "ApplicationStore" /* 2171 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5331 */;
-import EmojiStore from "EmojiStore" /* 6182 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8491 */;
-import InteractionStore from "InteractionStore" /* 8505 */;
-import LurkingStore from "LurkingStore" /* 5240 */;
-import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8506 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5241 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8354 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import intl20 from "intl" /* 1114 */;
+import useChannelName from "useChannelName" /* 5927 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6002 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8492 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8514 */;
+import GuildTagConstants from "GuildTagConstants" /* 8519 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8521 */;
+import MessageCountUtils from "MessageCountUtils" /* 8522 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8523 */;
+import transformMessageComponentsDefault from "transformMessageComponents" /* 8757 */;
+import AccessibilityStore_mod from "AccessibilityStore" /* 5311 */;
+import ApplicationStore_mod from "ApplicationStore" /* 2172 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5334 */;
+import EmojiStore from "EmojiStore" /* 6188 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8497 */;
+import InteractionStore from "InteractionStore" /* 8511 */;
+import LurkingStore from "LurkingStore" /* 5243 */;
+import MediaPostSharePromptStore from "MediaPostSharePromptStore" /* 8512 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5244 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8360 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import RelationshipStore from "RelationshipStore" /* 5249 */;
-import UploadStore from "UploadStore" /* 8512 */;
-import UserStore from "UserStore" /* 1389 */;
-import MessageConstants from "MessageConstants" /* 5312 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import RelationshipStore from "RelationshipStore" /* 5252 */;
+import UploadStore from "UploadStore" /* 8518 */;
+import UserStore from "UserStore" /* 1390 */;
+import MessageConstants from "MessageConstants" /* 5315 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -81,7 +81,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
             const tmp13Result = SpoilerChannelUtils;
             if (tmp13Result.isChannelSpoilerGated(channel1)) {
               const obj2 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl5.string(intl20.t["5uaI/7"]), archived: false, backgroundColor };
-              intl5 = tmp13(1113).intl;
+              intl5 = tmp13(1114).intl;
               obj4 = obj2;
             } else {
               const threadMetadata = channel1.threadMetadata;
@@ -90,8 +90,8 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                 archived = threadMetadata.archived;
               }
               if (archived) {
-                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(8518)), backgroundColor };
-                intl4 = tmp13(1113).intl;
+                const obj3 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl4.string(intl20.t.ZTo4HS), archived: true, archivedIconUrl: tmp13Result2.getAssetUriForEmbed(tmp18(8524)), backgroundColor };
+                intl4 = tmp13(1114).intl;
                 obj4 = obj3;
                 tmp13Result2 = renderer_EmbedUtils;
               } else {
@@ -107,9 +107,9 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                       }
                       const blocked = mostRecentMessage.blocked;
                       const obj7 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: stringResult, archived: false, backgroundColor };
-                      const intl2 = tmp13(1113).intl;
+                      const intl2 = tmp13(1114).intl;
                       const string = intl2.string;
-                      const t = tmp13(1113).t;
+                      const t = tmp13(1114).t;
                       if (blocked) {
                         stringResult = string(t.XAkOo2);
                       } else {
@@ -120,7 +120,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
                   }
                 }
                 const obj8 = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl3.string(intl20.t.ZTo4HS), archived: false, backgroundColor };
-                intl3 = tmp13(1113).intl;
+                intl3 = tmp13(1114).intl;
                 obj4 = obj8;
               }
             }
@@ -129,7 +129,7 @@ function createThreadEmbed(message, roleStyle, isInlineReplyPreview, channel1, o
           return obj;
         }
         obj = { title: channelName, messageCountLabel: result, messageCountAccessibilityLabel: result1, messagePreviewString: intl.string(intl20.t.HYtNyE), archived: false, backgroundColor };
-        intl = tmp13(1113).intl;
+        intl = tmp13(1114).intl;
       }
     }
   }
@@ -1259,7 +1259,7 @@ function createMessageContent(message) {
       }
       applicationIconSource = author.getAvatarSource(undefined);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "crayon", hasBailedAst: "lower_left_crayon" };
+    parseMessageMarkupResult = { content: "formatToPlainString", hasSpoilerEmbeds: "family_man_boy", hasBailedAst: "family_man_girl" };
   }
 }
 const processColor = react_native.processColor;

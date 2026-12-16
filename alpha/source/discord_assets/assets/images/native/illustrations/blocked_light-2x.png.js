@@ -1,8 +1,8 @@
-// Module ID: 16947
-// Function ID: 16948
+// Module ID: 16962
+// Function ID: 16963
 // Dependencies: [2]
 
-// Module 16947
+// Module 16962
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/blocked_light-2x.png.js");

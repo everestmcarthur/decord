@@ -1,16 +1,16 @@
-// Module ID: 5118
-// Function ID: 5119
+// Module ID: 5126
+// Function ID: 5127
 // Name: BillingUtils
-// Dependencies: [5, 5119, 1082, 5120, 1244, 1287, 5126, 2]
+// Dependencies: [5, 5127, 1082, 5128, 1245, 1288, 5134, 2]
 // Exports: calculateStandardizedUnits, captureBillingException, captureBillingMessage, createGatewayCheckoutContext, getLocalizedDisplayMonth, isExpectedHttpClientError, isOfTypeStripeError
 
-// Module 5118 (BillingUtils)
+// Module 5126 (BillingUtils)
 import Constants from "Constants" /* 1082 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Constants2 from "Constants" /* 5119 */;
-import BraintreeUtils from "BraintreeUtils" /* 5120 */;
-import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5126 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import HTTPUtils from "HTTPUtils" /* 1288 */;
+import Constants2 from "Constants" /* 5127 */;
+import BraintreeUtils from "BraintreeUtils" /* 5128 */;
+import errors_V6OrEarlierAPIErrorDefault from "errors/V6OrEarlierAPIError" /* 5134 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ let obj = function _createGatewayCheckoutContext() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

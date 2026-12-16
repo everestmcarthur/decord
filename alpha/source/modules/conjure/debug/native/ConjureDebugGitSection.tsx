@@ -1,36 +1,36 @@
-// Module ID: 19664
-// Function ID: 19665
+// Module ID: 19681
+// Function ID: 19682
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5307, 575, 6863, 10122, 14702, 19665, 9349, 19667, 10870, 19669, 12392, 11055, 7747, 8170, 7044, 18051, 18053, 19671, 19658, 1113, 4443, 5826, 5368, 5752, 5825, 6940, 5840, 11077, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 6869, 10128, 14712, 19682, 9355, 19684, 10876, 19686, 12451, 11061, 7753, 8176, 7050, 18067, 18069, 19688, 19675, 1114, 4451, 5831, 5371, 5757, 5830, 6946, 5845, 11083, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 19664 (ConjureDebugGitSection)
+// Module 19681 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import AlertModal from "AlertModal" /* 5752 */;
-import FolderIcon from "FolderIcon" /* 6863 */;
-import CircleXIcon from "CircleXIcon" /* 7044 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7747 */;
-import WarningIcon from "WarningIcon" /* 8170 */;
-import CalendarIcon from "CalendarIcon" /* 9349 */;
-import PencilIcon from "PencilIcon" /* 10122 */;
-import ServerIcon from "ServerIcon" /* 10870 */;
-import FileIcon from "FileIcon" /* 11055 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12392 */;
-import CloudIcon from "CloudIcon" /* 14702 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18051 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18053 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19658 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 19665 */;
-import SaveIcon from "SaveIcon" /* 19667 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 19669 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19671 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import AlertModal from "AlertModal" /* 5757 */;
+import FolderIcon from "FolderIcon" /* 6869 */;
+import CircleXIcon from "CircleXIcon" /* 7050 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7753 */;
+import WarningIcon from "WarningIcon" /* 8176 */;
+import CalendarIcon from "CalendarIcon" /* 9355 */;
+import PencilIcon from "PencilIcon" /* 10128 */;
+import ServerIcon from "ServerIcon" /* 10876 */;
+import FileIcon from "FileIcon" /* 11061 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12451 */;
+import CloudIcon from "CloudIcon" /* 14712 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18067 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18069 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19675 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 19682 */;
+import SaveIcon from "SaveIcon" /* 19684 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 19686 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19688 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const Text_Text = tmp2(5826);
+const Text_Text = tmp2(5831);
 ({ Pressable: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
@@ -77,7 +77,7 @@ export function ConjureDebugGitSection(projectId) {
   const state = obj.useConjureDebugGitInfo(projectId).state;
   let obj2 = ConjureDebugGit;
   const gitInfoStatusResult = obj2.gitInfoStatus(state);
-  let obj3 = { title: intl.string(_modDef4443.yMn68a), children: items };
+  let obj3 = { title: intl.string(_modDef4451.yMn68a), children: items };
   const DebugSection = ConjureDebugPrimitives.DebugSection;
   intl = intl2.intl;
   let tmp6 = metroImportDefault;

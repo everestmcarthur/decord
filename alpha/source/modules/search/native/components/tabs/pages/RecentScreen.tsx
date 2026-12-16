@@ -1,30 +1,30 @@
-// Module ID: 19708
-// Function ID: 19709
+// Module ID: 19725
+// Function ID: 19726
 // Name: RecentScreen
-// Dependencies: [32, 5, 19, 8376, 13432, 19709, 13415, 9182, 13417, 1071, 21, 6930, 13430, 1113, 5826, 10683, 19710, 8083, 13422, 13408, 504, 13403, 19713, 1507, 19715, 13400, 16974, 8106, 5962, 19716, 19717, 19720, 2]
+// Dependencies: [32, 5, 19, 8382, 12061, 19726, 12043, 9188, 12045, 1071, 21, 6936, 12059, 1114, 5831, 10689, 19727, 8089, 12050, 12036, 504, 12031, 19730, 1508, 19732, 12028, 16989, 8112, 5967, 19733, 19734, 19737, 2]
 
-// Module 19708 (RecentScreen)
+// Module 19725 (RecentScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import Pressables from "Pressables" /* 6930 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8106 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13400 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13403 */;
-import SearchUtils from "SearchUtils" /* 13408 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 13417 */;
-import TrackingDefault from "Tracking" /* 13422 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 13430 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16974 */;
+import intl3 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import Pressables from "Pressables" /* 6936 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8112 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12028 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12031 */;
+import SearchUtils from "SearchUtils" /* 12036 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 12045 */;
+import TrackingDefault from "Tracking" /* 12050 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12059 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 16989 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8376 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13432 */;
-import SearchHistoryStore from "SearchHistoryStore" /* 19709 */;
-import SearchQueryStore from "SearchQueryStore" /* 13415 */;
-import SearchConstants from "SearchConstants" /* 9182 */;
+import SearchMessageStore from "SearchMessageStore" /* 8382 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12061 */;
+import SearchHistoryStore from "SearchHistoryStore" /* 19726 */;
+import SearchQueryStore from "SearchQueryStore" /* 12043 */;
+import SearchConstants from "SearchConstants" /* 9188 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,19 +35,19 @@ let closure_12;
 let map1;
 let tmp2;
 let unpackModuleId;
-const AgeVerificationAnalyticsUtils = tmp2(5962);
+const AgeVerificationAnalyticsUtils = tmp2(5967);
 function ClearAllHistory(searchContext) {
   let intl2;
   searchContext = searchContext.searchContext;
-  const PressableHighlight = searchContext(6930).PressableHighlight;
-  const intl = searchContext(1113).intl;
-  ({ variant: "body-sm/semibold", color: "text-brand", children: intl2.string(searchContext(1113).t.LFTAUp) });
-  const Text = searchContext(5826).Text;
-  intl2 = searchContext(1113).intl;
+  const PressableHighlight = searchContext(6936).PressableHighlight;
+  const intl = searchContext(1114).intl;
+  ({ variant: "body-sm/semibold", color: "text-brand", children: intl2.string(searchContext(1114).t.LFTAUp) });
+  const Text = searchContext(5831).Text;
+  intl2 = searchContext(1114).intl;
   return <PressableHighlight onPress={function onPress() {
     const obj = SearchPlatformActionCreatorsDefault;
     return obj.clearSearchHistory(searchContext);
-  }} accessibilityRole="button" unstable_pressDelay={130} accessibilityLabel={intl.string(searchContext(1113).t.LFTAUp)}>{null}</PressableHighlight>;
+  }} accessibilityRole="button" unstable_pressDelay={130} accessibilityLabel={intl.string(searchContext(1114).t.LFTAUp)}>{null}</PressableHighlight>;
 }
 function ViewAll(onJumpToMedia) {
   let intl2;
@@ -66,7 +66,7 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let _undefined;
   let c1;
   let tmp4;
-  const f138644 = () => memo.getSearchHistory(searchContextId);
+  const f138752 = () => memo.getSearchHistory(searchContextId);
   searchContext = searchContext.searchContext;
   const onJumpToMedia = searchContext.onJumpToMedia;
   const suggestedData = searchContext.suggestedData;
@@ -89,8 +89,8 @@ let closure_19 = react.memo(function RecentScreen(searchContext) {
   let obj2 = searchContext(suggestedData[19]);
   const searchContextId = obj2.getSearchContextId(searchContext);
   c1 = undefined;
-  [tmp4, c1] = messages(isInitialSearchQuery.useState(f138644), 2);
-  const tmp3 = messages(isInitialSearchQuery.useState(f138644), 2);
+  [tmp4, c1] = messages(isInitialSearchQuery.useState(f138752), 2);
+  const tmp3 = messages(isInitialSearchQuery.useState(f138752), 2);
   const obj3 = searchContext(suggestedData[23]);
   let items1 = [searchContextId];
   const focusEffect = obj3.useFocusEffect(isInitialSearchQuery.useCallback(() => {
@@ -243,7 +243,7 @@ let closure_20 = react.memo(function RecentUserScreen(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -276,7 +276,7 @@ let closure_20 = react.memo(function RecentUserScreen(searchContext) {
             const result = obj.trackSuggestedSearchClicked(obj7);
             tmp4(searchContext, channelId);
             c4 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp19) {
           c4 = 3;

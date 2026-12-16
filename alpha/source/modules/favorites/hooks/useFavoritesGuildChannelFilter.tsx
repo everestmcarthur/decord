@@ -1,18 +1,18 @@
-// Module ID: 13952
-// Function ID: 13953
+// Module ID: 13959
+// Function ID: 13960
 // Name: useFavoritesGuildChannelFilter
-// Dependencies: [19, 5155, 5239, 5177, 1071, 504, 9101, 5514, 1257, 2]
+// Dependencies: [19, 5162, 5242, 5517, 1071, 504, 9107, 5519, 1258, 2]
 // Exports: default
 
-// Module 13952 (useFavoritesGuildChannelFilter)
+// Module 13959 (useFavoritesGuildChannelFilter)
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FavoritesUtils from "FavoritesUtils" /* 5514 */;
-import _mod9101 from "module_9101" /* 9101 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import FavoritesUtils from "FavoritesUtils" /* 5519 */;
+import _mod9107 from "module_9107" /* 9107 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import FavoriteStore from "FavoriteStore" /* 5177 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import FavoriteStore from "FavoriteStore" /* 5517 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -29,7 +29,7 @@ export default function useFavoritesGuildChannelFilter() {
   const items1 = [stateFromStores];
   return react.useCallback((type, arg1) => {
     type = type.type;
-    if (_mod9101.AutocompleterResultTypes.USER === type) {
+    if (_mod9107.AutocompleterResultTypes.USER === type) {
       const dMChannelFromUserId = ChannelStore.getDMChannelFromUserId(type.record.id);
       let tmp15 = !(!arg1 && null == dMChannelFromUserId);
       const tmp13 = !arg1 && null == dMChannelFromUserId;
@@ -38,11 +38,11 @@ export default function useFavoritesGuildChannelFilter() {
         const tmp17 = null == dMChannelFromUserId || null == stateFromStores[dMChannelFromUserId.id];
       }
       return tmp15;
-    } else if (_mod9101.AutocompleterResultTypes.GROUP_DM === type) {
+    } else if (_mod9107.AutocompleterResultTypes.GROUP_DM === type) {
       return null == stateFromStores[type.record.id];
     } else {
-      if (_mod9101.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-        if (_mod9101.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+      if (_mod9107.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+        if (_mod9107.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
           const tmpResult = GlobalUtils;
           return tmpResult.assertNever(type);
         }

@@ -1,17 +1,17 @@
-// Module ID: 16690
-// Function ID: 16691
+// Module ID: 16703
+// Function ID: 16704
 // Name: UserProfileEditableTileNameplateButton
-// Dependencies: [19, 8786, 5220, 21, 504, 8792, 2115, 11931, 5735, 16691, 2125, 16694, 1113, 16695, 9638, 8916, 1188, 2]
+// Dependencies: [19, 8792, 5223, 21, 504, 8798, 2116, 11937, 5740, 16704, 2126, 16707, 1114, 16708, 9644, 8922, 1189, 2]
 // Exports: default
 
-// Module 16690 (UserProfileEditableTileNameplateButton)
+// Module 16703 (UserProfileEditableTileNameplateButton)
 import Fragment from "Fragment" /* 21 */;
-import utils from "utils" /* 2115 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import utils from "utils" /* 2116 */;
+import asyncRequire from "asyncRequire" /* 2126 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8786 */;
-import GuildMemberStore from "GuildMemberStore" /* 5220 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8792 */;
+import GuildMemberStore from "GuildMemberStore" /* 5223 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -83,7 +83,7 @@ export default function UserProfileEditableTileNameplateButton(user) {
   const callback = obj3.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentNameplate: guildNameplate, guildId };
-    obj.openLazy(asyncRequire(16691, dependencyMap.paths), "Edit Nameplate", obj2);
+    obj.openLazy(asyncRequire(16704, dependencyMap.paths), "Edit Nameplate", obj2);
   }, items3);
   guildId(tmp2[11]);
   const intl = tmp(tmp2[12]).intl;

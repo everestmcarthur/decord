@@ -1,9 +1,9 @@
-// Module ID: 8708
-// Function ID: 8709
+// Module ID: 8714
+// Function ID: 8715
 // Name: UserAffinitiesConstants
 // Dependencies: [1088, 2]
 
-// Module 8708 (UserAffinitiesConstants)
+// Module 8714 (UserAffinitiesConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 8992
-// Function ID: 8993
+// Module ID: 8998
+// Function ID: 8999
 // Name: useStateFromSharedValue
-// Dependencies: [32, 19, 1265, 1712, 2]
+// Dependencies: [32, 19, 1266, 1713, 2]
 // Exports: default, useDerivedStateFromSharedValue
 
-// Module 8992 (useStateFromSharedValue)
-import _mod1712 from "module_1712" /* 1712 */;
+// Module 8998 (useStateFromSharedValue)
+import _mod1713 from "module_1713" /* 1713 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -88,7 +88,7 @@ export default function useStateFromSharedValue(arg0) {
         }
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
-        const obj = _mod1712;
+        const obj = _mod1713;
         obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, selectedIndex);
         map.delete(selectedIndex);
       }
@@ -176,7 +176,7 @@ export function useDerivedStateFromSharedValue(selectedIndex, set) {
         }
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
-        const obj = _mod1712;
+        const obj = _mod1713;
         obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, selectedIndex);
         map.delete(selectedIndex);
       }

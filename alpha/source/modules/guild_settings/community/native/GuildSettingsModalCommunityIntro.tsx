@@ -1,23 +1,23 @@
-// Module ID: 20954
-// Function ID: 20955
+// Module ID: 20982
+// Function ID: 20983
 // Name: GuildSettingsModalCommunityIntro
-// Dependencies: [19, 17, 5167, 5239, 9323, 1071, 21, 5307, 575, 11292, 1113, 5826, 11252, 6039, 1506, 504, 9322, 20955, 2195, 5840, 20962, 6016, 7474, 2]
+// Dependencies: [19, 17, 5174, 5242, 9329, 1071, 21, 5310, 575, 11298, 1114, 5831, 11258, 6044, 1507, 504, 9328, 20983, 2196, 5845, 20990, 6021, 7480, 2]
 // Exports: default
 
-// Module 20954 (GuildSettingsModalCommunityIntro)
+// Module 20982 (GuildSettingsModalCommunityIntro)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import ToastUtils from "ToastUtils" /* 6016 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9322 */;
-import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20962 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import ToastUtils from "ToastUtils" /* 6021 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
+import EnableCommunityModalActionCreatorsDefault from "EnableCommunityModalActionCreators" /* 20990 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import PermissionStore from "PermissionStore" /* 5239 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9323 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import PermissionStore from "PermissionStore" /* 5242 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

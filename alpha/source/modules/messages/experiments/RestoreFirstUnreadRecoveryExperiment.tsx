@@ -1,11 +1,11 @@
-// Module ID: 9153
-// Function ID: 9154
+// Module ID: 9159
+// Function ID: 9160
 // Name: RestoreFirstUnreadRecoveryExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1454, 2]
 // Exports: isRestoreFirstUnreadRecoveryEnabled
 
-// Module 9153 (RestoreFirstUnreadRecoveryExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9159 (RestoreFirstUnreadRecoveryExperiment)
+import ApexExperiment from "ApexExperiment" /* 1454 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-10-restore-first-unread-recovery", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

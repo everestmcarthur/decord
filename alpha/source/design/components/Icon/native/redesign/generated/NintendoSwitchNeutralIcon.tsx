@@ -1,14 +1,14 @@
-// Module ID: 9665
-// Function ID: 9666
+// Module ID: 9671
+// Function ID: 9672
 // Name: NintendoSwitchNeutralIcon
-// Dependencies: [19, 21, 575, 6021, 9666, 2]
+// Dependencies: [19, 21, 575, 6026, 9672, 2]
 // Exports: NintendoSwitchNeutralIcon
 
-// Module 9665 (NintendoSwitchNeutralIcon)
+// Module 9671 (NintendoSwitchNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6021 */;
-import AssetRegistry from "AssetRegistry" /* 9666 */;
+import BaseIconImage2 from "BaseIconImage" /* 6026 */;
+import AssetRegistry from "AssetRegistry" /* 9672 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

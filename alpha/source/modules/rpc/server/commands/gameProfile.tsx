@@ -1,14 +1,14 @@
-// Module ID: 16508
-// Function ID: 16509
+// Module ID: 16521
+// Function ID: 16522
 // Name: gameProfile
-// Dependencies: [5, 5984, 1071, 16504, 16487, 16479, 7855, 16505, 16509, 9476, 16510, 9479, 9484, 2]
+// Dependencies: [5, 5989, 1071, 16517, 16500, 16492, 7861, 16518, 16522, 9482, 16523, 9485, 9490, 2]
 
-// Module 16508 (gameProfile)
-import Constants2 from "Constants" /* 5984 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16504 */;
+// Module 16521 (gameProfile)
+import Constants2 from "Constants" /* 5989 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16517 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16487 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16500 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1;
@@ -39,7 +39,7 @@ let obj2 = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {

@@ -1,12 +1,12 @@
-// Module ID: 10515
-// Function ID: 10516
+// Module ID: 10521
+// Function ID: 10522
 // Name: useOpenProfileSettings
-// Dependencies: [19, 10516, 10517, 2]
+// Dependencies: [19, 10522, 10523, 2]
 // Exports: default
 
-// Module 10515 (useOpenProfileSettings)
+// Module 10521 (useOpenProfileSettings)
 import react from "react" /* 19 */;
-import openProfileSettings from "openProfileSettings" /* 10517 */;
+import openProfileSettings from "openProfileSettings" /* 10523 */;
 import size from "module_2" /* 2 */;
 
 react.useCallback;

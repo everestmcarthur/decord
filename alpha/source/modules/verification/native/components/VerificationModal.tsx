@@ -1,21 +1,21 @@
-// Module ID: 20683
-// Function ID: 20684
+// Module ID: 20703
+// Function ID: 20704
 // Name: VerificationModal
-// Dependencies: [5, 19, 17, 20684, 5148, 1389, 1071, 21, 5307, 1188, 20685, 1113, 5840, 1507, 1266, 6949, 7985, 9365, 7770, 5974, 20689, 7022, 7031, 7028, 7418, 7479, 7480, 7023, 20690, 7512, 7427, 504, 5735, 5891, 7433, 2]
+// Dependencies: [5, 19, 17, 20704, 5156, 1390, 1071, 21, 5310, 1189, 20705, 1114, 5845, 1508, 1267, 6955, 7991, 9371, 7776, 5979, 20709, 7028, 7037, 7034, 7424, 7485, 7486, 7029, 20710, 7518, 7433, 504, 5740, 5896, 7439, 2]
 // Exports: default
 
-// Module 20683 (VerificationModal)
+// Module 20703 (VerificationModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Link from "Link" /* 1507 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5735 */;
+import Link from "Link" /* 1508 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5740 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import PhoneVerificationStore from "PhoneVerificationStore" /* 20684 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5148 */;
-import UserStore from "UserStore" /* 1389 */;
+import PhoneVerificationStore from "PhoneVerificationStore" /* 20704 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5156 */;
+import UserStore from "UserStore" /* 1390 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -26,11 +26,11 @@ function PhoneThenEmailInterstitial(navigation) {
   let intl3;
   navigation = navigation.navigation;
   const tmp = closure_12();
-  const EmptyState = navigation(1188).EmptyState;
-  const intl = navigation(1113).intl;
-  const intl2 = navigation(1113).intl;
+  const EmptyState = navigation(1189).EmptyState;
+  const intl = navigation(1114).intl;
+  const intl2 = navigation(1114).intl;
   ({
-    text: intl3.string(navigation(1113).t["3oK4qw"]),
+    text: intl3.string(navigation(1114).t["3oK4qw"]),
     onPress() {
       let ENTER_EMAIL;
       const currentUser = UserStore.getCurrentUser();
@@ -48,9 +48,9 @@ function PhoneThenEmailInterstitial(navigation) {
       dispatch(StackActions.push(ENTER_EMAIL));
     }
   });
-  const Button = navigation(5840).Button;
-  intl3 = navigation(1113).intl;
-  return <EmptyState Illustration={navigation(20685).VerifyPhone} title={intl.string(navigation(1113).t.KLnLIP)} body={intl2.string(navigation(1113).t.XGbCq3)}>{null}</EmptyState>;
+  const Button = navigation(5845).Button;
+  intl3 = navigation(1114).intl;
+  return <EmptyState Illustration={navigation(20705).VerifyPhone} title={intl.string(navigation(1114).t.KLnLIP)} body={intl2.string(navigation(1114).t.XGbCq3)}>{null}</EmptyState>;
 }
 const View = react_native.View;
 ({ UserRequiredActions: c9, VerificationModalScenes: c10 } = Constants);
@@ -82,8 +82,8 @@ export default function VerificationModal() {
     const obj2 = stateFromStores(dependencyMap[33]);
     obj2.dismissKeyboard();
   }, []);
-  const Navigator = stateFromStores(7433).Navigator;
-  let intl = stateFromStores(1113).intl;
+  const Navigator = stateFromStores(7439).Navigator;
+  let intl = stateFromStores(1114).intl;
   return <Navigator screens={react.useMemo(() => {
     let obj10;
     let obj13;
@@ -267,7 +267,7 @@ export default function VerificationModal() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     let c4;
@@ -353,7 +353,7 @@ export default function VerificationModal() {
                       const obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: "JSON" };
+                      return { value: "IconComponent", done: "IconComponent" };
                     }
                   } else {
                     try {
@@ -388,7 +388,7 @@ export default function VerificationModal() {
                           closure_0.push(constants2.OVERVIEW);
                         }
                         c2 = 3;
-                        return { value: "JSON", done: "JSON" };
+                        return { value: "IconComponent", done: "IconComponent" };
                       }
                     } catch (tmp14) {
                       c2 = 3;
@@ -454,5 +454,5 @@ export default function VerificationModal() {
     obj[PHONE_THEN_EMAIL_INTERSTITIAL] = obj35;
     obj37 = stateFromStores(dependencyMap[15]);
     return obj;
-  }, [])} initialRouteStack={memo} headerBackTitle={intl.string(stateFromStores(1113).t["13/7kX"])} />;
+  }, [])} initialRouteStack={memo} headerBackTitle={intl.string(stateFromStores(1114).t["13/7kX"])} />;
 };

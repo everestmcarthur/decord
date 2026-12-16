@@ -1,18 +1,18 @@
-// Module ID: 13317
-// Function ID: 13318
+// Module ID: 13374
+// Function ID: 13375
 // Name: GiftIconTrinketsAnimation
-// Dependencies: [19, 17, 5308, 21, 5307, 5817, 575, 504, 2159, 13318, 6022, 2]
+// Dependencies: [19, 17, 5311, 21, 5310, 5822, 575, 504, 2160, 13375, 6027, 2]
 
-// Module 13317 (GiftIconTrinketsAnimation)
+// Module 13374 (GiftIconTrinketsAnimation)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import StringUtils from "StringUtils" /* 2159 */;
-import useToken from "useToken" /* 5817 */;
+import StringUtils from "StringUtils" /* 2160 */;
+import useToken from "useToken" /* 5822 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
-import createStyles from "createStyles" /* 5307 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

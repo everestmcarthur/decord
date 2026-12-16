@@ -1,16 +1,16 @@
-// Module ID: 11931
-// Function ID: 11932
+// Module ID: 11937
+// Function ID: 11938
 // Name: useFetchCollectiblesProduct
-// Dependencies: [32, 19, 6693, 8419, 1071, 563, 2118, 8418, 2]
+// Dependencies: [32, 19, 6699, 8425, 1071, 563, 2119, 8424, 2]
 // Exports: useFetchCollectiblesProduct
 
-// Module 11931 (useFetchCollectiblesProduct)
+// Module 11937 (useFetchCollectiblesProduct)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8418 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8424 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import SKUStore from "SKUStore" /* 6693 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8419 */;
+import SKUStore from "SKUStore" /* 6699 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8425 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ export function useFetchCollectiblesProduct(skuId, includeBundles) {
     if (product != null) {
       type = product.type;
     }
-    tmp10 = type === tmp(2118).CollectiblesItemType.BUNDLE;
+    tmp10 = type === tmp(2119).CollectiblesItemType.BUNDLE;
   }
   if (tmp10) {
     tmp10 = 0 === product.items.length;

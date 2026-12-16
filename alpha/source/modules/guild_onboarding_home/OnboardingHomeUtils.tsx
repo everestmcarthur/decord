@@ -1,20 +1,20 @@
-// Module ID: 7828
-// Function ID: 7829
+// Module ID: 7834
+// Function ID: 7835
 // Name: OnboardingHomeUtils
-// Dependencies: [5213, 5155, 5167, 7829, 1071, 5161, 7830, 7831, 563, 5175, 7832, 7539, 2]
+// Dependencies: [5216, 5162, 5174, 7835, 1071, 5168, 7836, 7837, 563, 5182, 7838, 7545, 2]
 // Exports: canSeeOnboardingHome, useCanSeeOnboardingHome
 
-// Module 7828 (OnboardingHomeUtils)
-import ChannelConstants from "ChannelConstants" /* 5161 */;
-import PseudoGuildRegistry from "PseudoGuildRegistry" /* 5175 */;
-import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7539 */;
-import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7830 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7831 */;
-import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7832 */;
-import ImpersonateStore from "ImpersonateStore" /* 5213 */;
-import ChannelStore from "ChannelStore" /* 5155 */;
-import GuildStore from "GuildStore" /* 5167 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7829 */;
+// Module 7834 (OnboardingHomeUtils)
+import ChannelConstants from "ChannelConstants" /* 5168 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5182 */;
+import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7545 */;
+import GuildOnboardingHomeTypes from "GuildOnboardingHomeTypes" /* 7836 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7837 */;
+import guildHasOnboardingHomeDefault from "guildHasOnboardingHome" /* 7838 */;
+import ImpersonateStore from "ImpersonateStore" /* 5216 */;
+import ChannelStore from "ChannelStore" /* 5162 */;
+import GuildStore from "GuildStore" /* 5174 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ export function useCanSeeOnboardingHome(guild_id) {
   const obj = require("useStateFromStores");
   return obj.useStateFromStores(items, () => {
     if (guild_id !== metroImportAll) {
-      const obj2 = PseudoGuildRegistry;
+      const obj2 = PseudoGuildLookup;
       const tmp25 = require;
       if (!obj2.isPseudoGuildViewId(guild_id)) {
         const guild = GuildStore.getGuild(tmp2);
@@ -51,7 +51,7 @@ export function useCanSeeOnboardingHome(guild_id) {
           let tmp11;
           if (ImpersonateStore.isFullServerPreview(guild_id)) {
             const id = guild.id;
-            const tmp25Result = tmp25(7830);
+            const tmp25Result = tmp25(7836);
             const isSettingsEmptyResult = tmp25Result.isSettingsEmpty(GuildOnboardingHomeSettingsStore.getSettings(id));
             let hasItem1 = !isSettingsEmptyResult;
             const enabled = GuildOnboardingHomeSettingsStore.getEnabled(id);
@@ -102,7 +102,7 @@ export function canSeeOnboardingHome(id) {
     return false;
   } else {
     if (id !== metroImportAll) {
-      const obj3 = PseudoGuildRegistry;
+      const obj3 = PseudoGuildLookup;
       if (!obj3.isPseudoGuildViewId(id)) {
         if (tmp2) {
           id = guild.id;

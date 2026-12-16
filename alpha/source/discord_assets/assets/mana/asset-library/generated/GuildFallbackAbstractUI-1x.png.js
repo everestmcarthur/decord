@@ -1,8 +1,8 @@
-// Module ID: 12284
-// Function ID: 12285
+// Module ID: 12343
+// Function ID: 12344
 // Dependencies: [2]
 
-// Module 12284
+// Module 12343
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildFallbackAbstractUI-1x.png.js");

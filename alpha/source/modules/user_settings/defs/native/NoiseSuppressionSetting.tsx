@@ -1,15 +1,15 @@
-// Module ID: 17512
-// Function ID: 17513
+// Module ID: 17528
+// Function ID: 17529
 // Name: NoiseSuppressionSetting
-// Dependencies: [2137, 8555, 504, 14569, 11954, 1113, 2]
+// Dependencies: [2138, 8561, 504, 14579, 11960, 1114, 2]
 
-// Module 17512 (NoiseSuppressionSetting)
+// Module 17528 (NoiseSuppressionSetting)
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8555 */;
-import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14569 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SettingBuilders from "SettingBuilders" /* 11954 */;
+import intl2 from "intl" /* 1114 */;
+import SettingsConstants from "SettingsConstants" /* 8561 */;
+import UserSettingsVoiceUtils from "UserSettingsVoiceUtils" /* 14579 */;
+import MediaEngineStore from "MediaEngineStore" /* 2138 */;
+import SettingBuilders from "SettingBuilders" /* 11960 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

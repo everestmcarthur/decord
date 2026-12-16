@@ -1,9 +1,9 @@
-// Module ID: 10116
-// Function ID: 10117
+// Module ID: 10122
+// Function ID: 10123
 // Name: ScheduledMessageTypes
 // Dependencies: [2]
 
-// Module 10116 (ScheduledMessageTypes)
+// Module 10122 (ScheduledMessageTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/scheduled_messages/ScheduledMessageTypes.tsx");

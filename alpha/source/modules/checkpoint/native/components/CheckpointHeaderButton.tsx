@@ -1,16 +1,16 @@
-// Module ID: 12739
-// Function ID: 12740
+// Module ID: 12798
+// Function ID: 12799
 // Name: CheckpointHeaderButton
-// Dependencies: [19, 17, 6237, 21, 5307, 575, 2]
+// Dependencies: [19, 17, 6243, 21, 5310, 575, 2]
 // Exports: default
 
-// Module 12739 (CheckpointHeaderButton)
+// Module 12798 (CheckpointHeaderButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import CheckpointConstants from "CheckpointConstants" /* 6237 */;
+import CheckpointConstants from "CheckpointConstants" /* 6243 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const Pressable = react_native.Pressable;

@@ -1,15 +1,15 @@
-// Module ID: 18307
-// Function ID: 18308
+// Module ID: 18323
+// Function ID: 18324
 // Name: VEVOOPropBlurAmount
-// Dependencies: [32, 19, 5813, 21, 5307, 8319, 7777, 18308, 2]
+// Dependencies: [32, 19, 5818, 21, 5310, 8325, 7783, 18324, 2]
 
-// Module 18307 (VEVOOPropBlurAmount)
+// Module 18323 (VEVOOPropBlurAmount)
 import Fragment from "Fragment" /* 21 */;
-import _mod8319 from "module_8319" /* 8319 */;
+import _mod8325 from "module_8325" /* 8325 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VEVOOStore from "VEVOOStore" /* 5813 */;
-import createStyles from "createStyles" /* 5307 */;
+import VEVOOStore from "VEVOOStore" /* 5818 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -39,7 +39,7 @@ const memoResult = react.memo(function VEVOOPropBlurAmount() {
     metroRequire(obj);
   }, []);
   let str;
-  const FormRow = _mod8319.FormRow;
+  const FormRow = _mod8325.FormRow;
   if (first != null) {
     str = first.toFixed(3);
   }

@@ -1,21 +1,21 @@
-// Module ID: 14869
-// Function ID: 14870
+// Module ID: 14879
+// Function ID: 14880
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5307, 575, 9015, 1659, 12004, 5852, 1188, 14870, 7088, 1712, 7689, 7722, 14871, 14861, 2]
+// Dependencies: [32, 19, 17, 21, 5310, 575, 9021, 1660, 12010, 5857, 1189, 14880, 7094, 1713, 7695, 7728, 14881, 14871, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14869 (MediaModalOverlayFooter)
+// Module 14879 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5852 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7088 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12004 */;
+import native from "native" /* 1189 */;
+import _mod1713 from "module_1713" /* 1713 */;
+import timing_timing from "timing/timing" /* 5857 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7094 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12010 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let closure_0, closure_1, closure_2, flag, flag2, flag3, obj1, obj4, result2, result3, set, str, str2, tmp23, tmp39, translationY;
@@ -25,10 +25,10 @@ let metroRequire;
 let obj2;
 let tmp;
 let tmp3;
-const _mod1659 = tmp(1659);
+const _mod1660 = tmp(1660);
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "Date" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "fileFinishedImporting" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "assign" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "fileBytes" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 obj2 = { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 };
 let closure_8 = createStyles.createStyles(obj);
 let c9 = -1;
@@ -42,7 +42,7 @@ clamp.__initData = tmp3;
 let closure_11 = { code: "(function MediaModalOverlayFooterTsx2(){let[animationState,NONE,isCollapsed]=this.__closure;animationState.set(NONE);isCollapsed.set(false);})" };
 let closure_12 = { code: "(function MediaModalOverlayFooterTsx3(){let[animationState,NONE,isCollapsed]=this.__closure;animationState.set(NONE);isCollapsed.set(true);})" };
 let closure_13 = { code: "(function MediaModalOverlayFooterTsx4(){let[minFooterHeight,animationState,DRAWER_PANNING,animationDriver,COLLAPSED,interpolate,EXPANDED,EXPANDED_MORE,expandedHeight,MAX_DRAWER_VERTICAL_DRAG]=this.__closure;return{height:minFooterHeight>0&&(animationState.get()===DRAWER_PANNING||animationDriver.get()!==COLLAPSED)?interpolate(animationDriver.get(),[COLLAPSED,EXPANDED,EXPANDED_MORE],[minFooterHeight,Math.max(expandedHeight,minFooterHeight),Math.max(expandedHeight,minFooterHeight)+MAX_DRAWER_VERTICAL_DRAG],'clamp'):undefined,justifyContent:'flex-start'};})" };
-let closure_14 = { code: "(function MediaModalOverlayFooterTsx5(){let[interpolate,animationDriver,COLLAPSED,EXPANDED,thumbnailsElementHeight]=this.__closure;return{opacity:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[1,0],'clamp'),height:interpolate(animationDriver.get(),[EXPANDED,COLLAPSED],[0,thumbnailsElementHeight],'clamp')};})" };
+let closure_14 = { code: "(function MediaModalOverlayFooterTsx5(){let[interpolate,animationDriver,COLLAPSED,EXPANDED,THUMBNAILS_HEIGHT]=this.__closure;return{opacity:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[1,0],'clamp'),height:interpolate(animationDriver.get(),[EXPANDED,COLLAPSED],[0,THUMBNAILS_HEIGHT],'clamp')};})" };
 let closure_15 = { code: "(function MediaModalOverlayFooterTsx6(){let[interpolate,animationDriver,COLLAPSED,EXPANDED]=this.__closure;return{height:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[0,24],'clamp')};})" };
 let closure_16 = { code: "(function MediaModalOverlayFooterTsx7(){let[r,g,b,interpolate,animationDriver,COLLAPSED,EXPANDED,a,DISMISSED]=this.__closure;return{backgroundColor:\"rgba(\"+r+\", \"+g+\", \"+b+\", \"+interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[a,1],'clamp')+\")\",paddingVertical:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[8,0],'clamp'),transform:[{translateY:interpolate(animationDriver.get(),[DISMISSED,COLLAPSED],[100,0],'clamp')}]};})" };
 let closure_17 = { code: "(function MediaModalOverlayFooterTsx8(){let[scheduleOnRN,onFullViewToggled]=this.__closure;scheduleOnRN(onFullViewToggled);})" };
@@ -296,7 +296,7 @@ export function MediaModalOverlayFooter(channelId) {
   items9[2] = sharedValue2;
   items9[3] = 0;
   items9[4] = 1;
-  items9[5] = num2;
+  items9[5] = 60;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -317,7 +317,7 @@ export function MediaModalOverlayFooter(channelId) {
   }
   const items10 = [tmp42, tmp43, tmp44, tmp45, tmp46];
   MediaModalOverlayFooterTsx5.__closure = items10;
-  MediaModalOverlayFooterTsx5.__workletHash = 3232524289494;
+  MediaModalOverlayFooterTsx5.__workletHash = 7001897845270;
   MediaModalOverlayFooterTsx5.__initData = tmp41;
   const items11 = [tmp18, num, num2, sharedValue, sharedValue1];
   const animatedStyle2 = useAnimatedStyle2(MediaModalOverlayFooterTsx5);
@@ -412,7 +412,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items = [closure_17, , ];
     const onStart = FlingResult.direction(LegacyBaseButton.Directions.UP).onStart;
     FlingResult.direction(LegacyBaseButton.Directions.UP);
-    items[1] = _mod1712.scheduleOnRN;
+    items[1] = _mod1713.scheduleOnRN;
     items[2] = callback2;
     let c0;
     let c1;
@@ -458,7 +458,7 @@ export function MediaModalOverlayFooter(channelId) {
     items[5] = native.STANDARD_EASING;
     items[6] = closure_18;
     items[7] = 0;
-    items[8] = _mod1712.scheduleOnRN;
+    items[8] = _mod1713.scheduleOnRN;
     items[9] = callback2;
     let c0;
     let c1;
@@ -565,7 +565,7 @@ export function MediaModalOverlayFooter(channelId) {
     const onUpdate = maxPointersResult.activeOffsetY(10).onUpdate;
     const tmp4 = sharedValue1;
     maxPointersResult.activeOffsetY(10);
-    items[11] = _mod1712.scheduleOnRN;
+    items[11] = _mod1713.scheduleOnRN;
     items[12] = closure_6;
     items[13] = 3;
     items[14] = 40;
@@ -630,12 +630,12 @@ export function MediaModalOverlayFooter(channelId) {
     let items2 = [closure_23, tmp5, 0.75, , , , , , , , , , , , ];
     const onEnd = onUpdate(MediaModalOverlayFooterTsx11).onEnd;
     onUpdate(MediaModalOverlayFooterTsx11);
-    items2[3] = _mod1712.scheduleOnRN;
+    items2[3] = _mod1713.scheduleOnRN;
     items2[4] = closure_6;
     items2[5] = sharedValue;
     items2[6] = 0;
     items2[7] = tmp4;
-    items2[8] = _mod1659.withDelay;
+    items2[8] = _mod1660.withDelay;
     items2[9] = timing_timing.withTiming;
     items2[10] = c9;
     items2[11] = native.STANDARD_EASING;

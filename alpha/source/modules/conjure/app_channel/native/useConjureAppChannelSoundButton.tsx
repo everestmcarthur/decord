@@ -1,19 +1,19 @@
-// Module ID: 14796
-// Function ID: 14797
+// Module ID: 14806
+// Function ID: 14807
 // Name: useConjureAppChannelSoundButton
-// Dependencies: [19, 5497, 5498, 7801, 5499, 14797, 504, 14798, 13009, 6890, 1113, 4443, 6017, 9984, 2]
+// Dependencies: [19, 5500, 5501, 7807, 5502, 14807, 504, 14808, 13068, 6896, 1114, 4451, 6022, 9990, 2]
 // Exports: default
 
-// Module 14796 (useConjureAppChannelSoundButton)
-import intl2 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import FramesConstants from "FramesConstants" /* 5498 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5499 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6017 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9984 */;
-import VoiceXIcon from "VoiceXIcon" /* 13009 */;
+// Module 14806 (useConjureAppChannelSoundButton)
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import FramesConstants from "FramesConstants" /* 5501 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5502 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6022 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
+import VoiceXIcon from "VoiceXIcon" /* 13068 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5497 */;
+import FramesStore from "FramesStore" /* 5500 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function useConjureAppChannelSoundButton(application_id, arg1) {
           onPress() {
                   let intl;
                   if (stateFromStores) {
-                    const obj = { text: intl.string(_modDef4443.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
+                    const obj = { text: intl.string(_modDef4451.W8Q9fy), icon: VoiceXIcon.VoiceXIcon };
                     const open = ToastActionCreatorsDefault.open;
                     ToastActionCreatorsDefault;
                     intl = intl2.intl;

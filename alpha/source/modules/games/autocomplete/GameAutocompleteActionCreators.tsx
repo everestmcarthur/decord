@@ -1,15 +1,15 @@
-// Module ID: 9108
-// Function ID: 9109
+// Module ID: 9114
+// Function ID: 9115
 // Name: GameAutocompleteActionCreators
-// Dependencies: [5, 6897, 1071, 6898, 572, 1287, 2]
+// Dependencies: [5, 6903, 1071, 6904, 572, 1288, 2]
 // Exports: fetchGameAutocomplete
 
-// Module 9108 (GameAutocompleteActionCreators)
+// Module 9114 (GameAutocompleteActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6898 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6904 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6897 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6903 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, closure_5, closure_6, filterGroup;
@@ -31,7 +31,7 @@ let obj = function _fetchGameAutocomplete() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _fetchGameAutocomplete() {
             c7 = 0;
           }
           c9 = 3;
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         } catch (tmp28) {
           closure_6 = tmp28;
           if (0 === c7) {

@@ -1,20 +1,20 @@
-// Module ID: 18294
-// Function ID: 18295
+// Module ID: 18310
+// Function ID: 18311
 // Name: EffectiveNotifSettingsLayout
-// Dependencies: [19, 1233, 502, 15703, 21, 5307, 575, 18295, 5825, 8169, 1113, 3341, 15717, 504, 572, 16826, 7473, 2]
+// Dependencies: [19, 1234, 502, 15716, 21, 5310, 575, 18311, 5830, 8175, 1114, 3349, 15730, 504, 572, 16841, 7479, 2]
 // Exports: default
 
-// Module 18294 (EffectiveNotifSettingsLayout)
+// Module 18310 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3341 from "module_3341" /* 3341 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18295 */;
+import _modDef3349 from "module_3349" /* 3349 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18311 */;
 import react from "react" /* 19 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15703 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 15716 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -51,12 +51,12 @@ function EffectiveSettingsHeader() {
   let tmp8 = null;
   if (unavailable) {
     let obj = { style: tmp.notice, children: closure_7(InlineNotice, obj2) };
-    const Stack = loading(5825).Stack;
-    obj2 = { type: "warning", role: "status", message: intl.string(_modDef3341.Nu2TMI), action: obj3 };
-    InlineNotice = loading(8169).InlineNotice;
-    intl = loading(1113).intl;
-    obj3 = { text: intl2.string(loading(1113).t["5911Lb"]), onPress: callback, loading };
-    intl2 = loading(1113).intl;
+    const Stack = loading(5830).Stack;
+    obj2 = { type: "warning", role: "status", message: intl.string(_modDef3349.Nu2TMI), action: obj3 };
+    InlineNotice = loading(8175).InlineNotice;
+    intl = loading(1114).intl;
+    obj3 = { text: intl2.string(loading(1114).t["5911Lb"]), onPress: callback, loading };
+    intl2 = loading(1114).intl;
     tmp8 = closure_7(Stack, obj);
   }
   children[1] = tmp8;

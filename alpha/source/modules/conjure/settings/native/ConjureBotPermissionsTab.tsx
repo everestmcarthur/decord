@@ -1,16 +1,16 @@
-// Module ID: 19278
-// Function ID: 19279
+// Module ID: 19294
+// Function ID: 19295
 // Name: ConjureBotPermissionsTab
-// Dependencies: [19, 17, 21, 5307, 575, 5826, 1113, 4443, 7012, 7776, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 5831, 1114, 4451, 7018, 7782, 2]
 // Exports: default
 
-// Module 19278 (ConjureBotPermissionsTab)
+// Module 19294 (ConjureBotPermissionsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4443 from "module_4443" /* 4443 */;
+import _modDef4451 from "module_4451" /* 4451 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,10 +48,10 @@ export default function ConjureBotPermissionsTab(permissions) {
   const tmp4 = canChange;
   const tmp5 = dependencyMap;
   let tmp = closure_5;
-  const Text = canChange(5826).Text;
-  let intl = canChange(1113).intl;
+  const Text = canChange(5831).Text;
+  let intl = canChange(1114).intl;
   const formatToPlainString = intl.formatToPlainString;
-  const tmp7 = _modDef4443;
+  const tmp7 = _modDef4451;
   if (canChange) {
     SbFbob = tmp7.SbFbob;
     tmp9 = tmp6;
@@ -63,9 +63,9 @@ export default function ConjureBotPermissionsTab(permissions) {
   const obj2 = { variant: "body-sm/normal", color: "text-subtle", children: formatToPlainString(SbFbob, { server: serverName }) };
   items[0] = tmp3(Text, obj2);
   if (0 === settings.length) {
-    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(tmp9(4443)["5z/H7v"]) };
-    const Text2 = tmp4(5826).Text;
-    intl2 = tmp4(1113).intl;
+    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl2.string(tmp9(4451)["5z/H7v"]) };
+    const Text2 = tmp4(5831).Text;
+    intl2 = tmp4(1114).intl;
     tmp3Result = tmp3(Text2, obj3);
   } else {
     const obj4 = {
@@ -98,28 +98,28 @@ export default function ConjureBotPermissionsTab(permissions) {
             let stringResult1;
             if (label.everyoneHas) {
               const intl2 = tmp2(tmp3[6]).intl;
-              stringResult1 = intl2.string(require("module_4443")["qJ/3eC"]);
+              stringResult1 = intl2.string(require("module_4451")["qJ/3eC"]);
             }
             stringResult = stringResult1;
           }
           let stringResult2;
           if (!label.requested) {
             const intl3 = tmp2(tmp3[6]).intl;
-            stringResult2 = intl3.string(require("module_4443")["Y1cUP+"]);
+            stringResult2 = intl3.string(require("module_4451")["Y1cUP+"]);
           }
           stringResult1 = stringResult2;
         })
     };
-    const TableRowGroup = tmp4(7012).TableRowGroup;
+    const TableRowGroup = tmp4(7018).TableRowGroup;
     tmp3Result = tmp3(TableRowGroup, obj4);
   }
   items[1] = tmp3Result;
   let tmp3Result2 = null;
   if (failed) {
     const obj5 = { accessibilityRole: "alert", children: tmp3(Text3, obj6) };
-    obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp9(4443)["e/Ront"]) };
-    Text3 = tmp4(5826).Text;
-    intl3 = tmp4(1113).intl;
+    obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp9(4451)["e/Ront"]) };
+    Text3 = tmp4(5831).Text;
+    intl3 = tmp4(1114).intl;
     tmp3Result2 = tmp3(tmp2, obj5);
   }
   items[2] = tmp3Result2;

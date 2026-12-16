@@ -1,15 +1,15 @@
-// Module ID: 19189
-// Function ID: 19190
+// Module ID: 19316
+// Function ID: 19317
 // Name: useCanShareConjureProject
-// Dependencies: [7883, 5486, 7940, 7891, 504, 10923, 2]
+// Dependencies: [7889, 5489, 7946, 7897, 504, 10929, 2]
 // Exports: default
 
-// Module 19189 (useCanShareConjureProject)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5486 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10923 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7883 */;
-import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 7940 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7891 */;
+// Module 19316 (useCanShareConjureProject)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5489 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 10929 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7889 */;
+import ConjureLastPublishStatusStore from "ConjureLastPublishStatusStore" /* 7946 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

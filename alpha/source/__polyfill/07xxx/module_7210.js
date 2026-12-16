@@ -1,75 +1,72 @@
 // Module ID: 7210
 // Function ID: 7211
-// Dependencies: [7092, 7093]
+// Dependencies: [7165, 7098, 7138]
+// Exports: useComposedGesture
 
 // Module 7210
-import tagMessage from "tagMessage" /* 7092 */;
-import State from "State" /* 7093 */;
+import _mod7165 from "module_7165" /* 7165 */;
 
-let activate;
-let deactivate;
-let fail;
-let tmp10;
-let tmp11;
-let tmp12;
-let tmp2;
-let tmp3;
-let tmp4;
-let tmp5;
-let tmp6;
-let tmp7;
-let tmp8;
-let tmp9;
-const items = [{ code: "(function pnpm_gestureStateManagerTs1(handlerTag,state){let[tagMessage]=this.__closure;if(globalThis._setGestureStateSync){globalThis._setGestureStateSync(handlerTag,state);}else if(globalThis._setGestureStateAsync){globalThis._setGestureStateAsync(handlerTag,state);}else{throw new Error(tagMessage('Failed to set gesture state'));}})" }, tagMessage.tagMessage];
-[tmp2, tmp3] = items;
-function pnpm_gestureStateManagerTs1(arg0, arg1) {
-  const _globalThis = globalThis;
-  if (globalThis._setGestureStateSync) {
-    _globalThis._setGestureStateSync(arg0, arg1);
-  } else if (_globalThis._setGestureStateAsync) {
-    const _globalThis2 = globalThis;
-    const result = globalThis._setGestureStateAsync(arg0, arg1);
-  } else {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error(_undefined("Failed to set gesture state"));
+const require = globalThis.__r;
+let _require, dependencyMap, handlerTags;
+
+
+export function useComposedGesture(type) {
+  let _undefined;
+  _require = type;
+  const substr = [...arguments].slice();
+  const flatMapResult = substr.flatMap((type) => {
+    const obj = _mod7165;
+    if (obj.isComposedGesture(type)) {
+      let gestures;
+      if (type.type === type) {
+        gestures = type.gestures;
+      }
+      return gestures;
+    }
+    gestures = [type];
+  });
+  dependencyMap = flatMapResult;
+  const flatMapResult1 = flatMapResult.flatMap((handlerTags) => {
+    const obj = type(_undefined[0]);
+    if (obj.isComposedGesture(handlerTags)) {
+      handlerTags = handlerTags.handlerTags;
+    } else {
+      handlerTags = [handlerTags.handlerTag];
+    }
+    return handlerTags;
+  });
+  let tmp2 = _require;
+  const obj2 = require("module_7165");
+  if (obj2.containsDuplicates(flatMapResult1)) {
+    const _Error2 = Error;
+    const self3 = this;
+    const self4 = this;
+    const tmp2Result = tmp2(7098);
+    const error = new Error(tmp2Result.tagMessage("Each gesture can be used only once in the gesture composition."));
     throw error;
+  } else {
+    let obj = { shouldUseReanimatedDetector: flatMapResult.some((config) => config.config.shouldUseReanimatedDetector), dispatchesAnimatedEvents: flatMapResult.some((config) => config.config.dispatchesAnimatedEvents) };
+    if (obj.shouldUseReanimatedDetector) {
+      if (obj.dispatchesAnimatedEvents) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const tmp2Result2 = tmp2(7098);
+        const error1 = new Error(tmp2Result2.tagMessage("Composed gestures cannot use both Reanimated and Animated events at the same time."));
+        throw error1;
+      }
+    }
+    const Reanimated = tmp2(7138).Reanimated;
+    let composedEventHandler;
+    if (Reanimated != null) {
+      composedEventHandler = Reanimated.useComposedEventHandler(flatMapResult.map((detectorCallbacks) => detectorCallbacks.detectorCallbacks.reanimatedEventHandler || null));
+    }
+    const found = flatMapResult.filter((detectorCallbacks) => undefined !== detectorCallbacks.detectorCallbacks.animatedEventHandler);
+    let animatedEventHandler;
+    if (found.length > 0) {
+      animatedEventHandler = found[0].detectorCallbacks.animatedEventHandler;
+    }
+    const obj3 = { handlerTags: flatMapResult1, type, config: obj, detectorCallbacks: obj4, externalSimultaneousHandlers: [], gestures: flatMapResult };
+    return obj3;
   }
 }
-const items1 = [tmp3];
-pnpm_gestureStateManagerTs1.__closure = items1;
-pnpm_gestureStateManagerTs1.__workletHash = 7329582373210;
-pnpm_gestureStateManagerTs1.__initData = tmp2;
-const items2 = [{ code: "(function activate_Pnpm_gestureStateManagerTs2(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.ACTIVE);})" }, pnpm_gestureStateManagerTs1, State.State];
-[tmp4, tmp5, tmp6] = items2;
-const obj = { activate, fail, deactivate };
-activate = function activate(arg0) {
-  _undefined(arg0, _undefined2.ACTIVE);
-};
-const items3 = [tmp5, tmp6];
-activate.__closure = items3;
-activate.__workletHash = 1857335023251;
-activate.__initData = tmp4;
-const items4 = [{ code: "(function fail_Pnpm_gestureStateManagerTs3(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.FAILED);})" }, pnpm_gestureStateManagerTs1, State.State];
-[tmp7, tmp8, tmp9] = items4;
-fail = function fail(arg0) {
-  _undefined(arg0, _undefined2.FAILED);
-};
-const items5 = [tmp8, tmp9];
-fail.__closure = items5;
-fail.__workletHash = 2377190791686;
-fail.__initData = tmp7;
-const items6 = [{ code: "(function deactivate_Pnpm_gestureStateManagerTs4(handlerTag){let[setGestureState,State]=this.__closure;setGestureState(handlerTag,State.END);})" }, pnpm_gestureStateManagerTs1, State.State];
-let c0;
-let c1;
-[tmp10, tmp11, tmp12] = items6;
-deactivate = function deactivate(arg0) {
-  _undefined(arg0, _undefined2.END);
-};
-const items7 = [tmp11, tmp12];
-deactivate.__closure = items7;
-deactivate.__workletHash = 3880091307703;
-deactivate.__initData = tmp10;
-
-export const GestureStateManager = obj;

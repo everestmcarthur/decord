@@ -1,17 +1,17 @@
-// Module ID: 20285
-// Function ID: 20286
+// Module ID: 20305
+// Function ID: 20306
 // Name: VoicePanelNoStageSpeakersCard
-// Dependencies: [19, 21, 5307, 575, 6775, 5826, 1113, 4573, 2]
+// Dependencies: [19, 21, 5310, 575, 6781, 5831, 1114, 4581, 2]
 
-// Module 20285 (VoicePanelNoStageSpeakersCard)
+// Module 20305 (VoicePanelNoStageSpeakersCard)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4573 from "module_4573" /* 4573 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import NativeViewDefault from "NativeView" /* 6775 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4581 from "module_4581" /* 4581 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import NativeViewDefault from "NativeView" /* 6781 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5307 */;
+import createStyles from "createStyles" /* 5310 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -22,7 +22,7 @@ let closure_4 = createStyles.createStyles(obj);
 const memoResult = react.memo(function VoicePanelNoStageSpeakersCard() {
   let intl;
   const tmp = closure_4();
-  ({ style: tmp.label, variant: "heading-sm/semibold", color: "text-overlay-light", children: intl.string(_modDef4573["P63Z/o"]) });
+  ({ style: tmp.label, variant: "heading-sm/semibold", color: "text-overlay-light", children: intl.string(_modDef4581["P63Z/o"]) });
   NativeViewDefault;
   const Heading = Text_Text.Heading;
   intl = intl2.intl;

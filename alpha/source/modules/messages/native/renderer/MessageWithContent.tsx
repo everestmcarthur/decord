@@ -1,15 +1,15 @@
-// Module ID: 8490
-// Function ID: 8491
+// Module ID: 8496
+// Function ID: 8497
 // Name: MessageWithContent
-// Dependencies: [8491, 8486, 8504, 1113, 8746, 2]
+// Dependencies: [8497, 8492, 8510, 1114, 8752, 2]
 // Exports: generateMessageRowData
 
-// Module 8490 (MessageWithContent)
-import intl6 from "intl" /* 1113 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8486 */;
-import createMessageContentDefault from "createMessageContent" /* 8504 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8746 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8491 */;
+// Module 8496 (MessageWithContent)
+import intl6 from "intl" /* 1114 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8492 */;
+import createMessageContentDefault from "createMessageContent" /* 8510 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8752 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8497 */;
 import size from "module_2" /* 2 */;
 
 const RowType = RowGeneratorConstants.RowType;
@@ -74,9 +74,9 @@ export function generateMessageRowData(canShowImages, options, theme) {
     canReply = canShowImages.canReply;
   }
   tmp11 = options.enableSwipeActions && canShowImages.canEdit;
-  intl3 = tmp6(1113).intl;
-  intl4 = tmp6(1113).intl;
-  intl5 = tmp6(1113).intl;
+  intl3 = tmp6(1114).intl;
+  intl4 = tmp6(1114).intl;
+  intl5 = tmp6(1114).intl;
   forcedTheme = options.forcedTheme;
   return obj;
 }

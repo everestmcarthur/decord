@@ -1,16 +1,16 @@
-// Module ID: 11814
-// Function ID: 11815
+// Module ID: 11820
+// Function ID: 11821
 // Name: useLikelyAtoWarning
-// Dependencies: [10755, 11806, 11807, 11808, 11809, 11805, 2]
+// Dependencies: [10761, 11812, 11813, 11814, 11815, 11811, 2]
 // Exports: useLikelyAtoWarning
 
-// Module 11814 (useLikelyAtoWarning)
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10755 */;
-import useStrangerDangerWarning from "useStrangerDangerWarning" /* 11805 */;
-import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 11806 */;
-import useIsMessageRequest from "useIsMessageRequest" /* 11807 */;
-import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11808 */;
-import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11809 */;
+// Module 11820 (useLikelyAtoWarning)
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10761 */;
+import useStrangerDangerWarning from "useStrangerDangerWarning" /* 11811 */;
+import useIsSpamMessageRequest from "useIsSpamMessageRequest" /* 11812 */;
+import useIsMessageRequest from "useIsMessageRequest" /* 11813 */;
+import useChannelSafetyWarning from "useChannelSafetyWarning" /* 11814 */;
+import useInappropriateConversationWarningsForChannel from "useInappropriateConversationWarningsForChannel" /* 11815 */;
 import size from "module_2" /* 2 */;
 
 const SafetyWarningTypes = ChannelSafetyWarningsStore.SafetyWarningTypes;

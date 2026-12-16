@@ -1,12 +1,12 @@
-// Module ID: 10035
-// Function ID: 10036
+// Module ID: 10041
+// Function ID: 10042
 // Name: useIsRemote
-// Dependencies: [5506, 504, 2]
+// Dependencies: [5509, 504, 2]
 // Exports: default
 
-// Module 10035 (useIsRemote)
+// Module 10041 (useIsRemote)
 import get_initialized from "get initialized" /* 504 */;
-import GameConsoleStore from "GameConsoleStore" /* 5506 */;
+import GameConsoleStore from "GameConsoleStore" /* 5509 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_console/hooks/useIsRemote.tsx");

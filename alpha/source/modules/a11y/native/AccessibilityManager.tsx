@@ -1,21 +1,21 @@
-// Module ID: 16451
-// Function ID: 16452
+// Module ID: 16464
+// Function ID: 16465
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5308, 1071, 1196, 16452, 572, 1258, 16455, 11765, 16453, 5366, 5314, 2]
+// Dependencies: [5, 17, 5311, 1071, 1197, 16465, 572, 1259, 16468, 11771, 16466, 5369, 5317, 2]
 
-// Module 16451 (AccessibilityManager)
+// Module 16464 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ThemeConstants from "ThemeConstants" /* 1196 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5366 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11765 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16452 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16453 */;
-import react_native from "react-native" /* 16455 */;
+import ThemeConstants from "ThemeConstants" /* 1197 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5369 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11771 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16465 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16466 */;
+import react_native from "react-native" /* 16468 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5308 */;
+import AccessibilityStore from "AccessibilityStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, set;
@@ -72,7 +72,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "JSON" };
+          return { value: "IconComponent", done: "IconComponent" };
         }
       } else {
         try {
@@ -105,7 +105,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "JSON", done: "JSON" };
+            return { value: "IconComponent", done: "IconComponent" };
           }
         } catch (tmp11) {
           c3 = 3;

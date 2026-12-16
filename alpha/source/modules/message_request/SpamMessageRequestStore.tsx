@@ -1,10 +1,10 @@
-// Module ID: 5494
-// Function ID: 5495
+// Module ID: 5497
+// Function ID: 5498
 // Name: SpamMessageRequestStore
-// Dependencies: [5155, 1070, 2]
+// Dependencies: [5162, 1070, 2]
 
-// Module 5494 (SpamMessageRequestStore)
-import ChannelStore from "ChannelStore" /* 5155 */;
+// Module 5497 (SpamMessageRequestStore)
+import ChannelStore from "ChannelStore" /* 5162 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import size from "module_2" /* 2 */;
 

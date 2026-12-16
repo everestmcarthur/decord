@@ -1,17 +1,17 @@
-// Module ID: 19068
-// Function ID: 19069
+// Module ID: 19084
+// Function ID: 19085
 // Name: ICYMIMessageRowPreview
-// Dependencies: [19, 1071, 21, 9077, 9183, 8487, 6692, 6114, 5307, 575, 5130, 8485, 10131, 8767, 1113, 2]
+// Dependencies: [19, 1071, 21, 9083, 9189, 8493, 6698, 6120, 5310, 575, 5138, 8491, 10137, 8773, 1114, 2]
 
-// Module 19068 (ICYMIMessageRowPreview)
+// Module 19084 (ICYMIMessageRowPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5130 */;
-import createStyles from "createStyles" /* 5307 */;
-import RowGeneratorDefault from "RowGenerator" /* 8485 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8767 */;
-import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9183 */;
+import intl2 from "intl" /* 1114 */;
+import UserSettings from "UserSettings" /* 5138 */;
+import createStyles from "createStyles" /* 5310 */;
+import RowGeneratorDefault from "RowGenerator" /* 8491 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8773 */;
+import ChannelListLayoutTypes from "ChannelListLayoutTypes" /* 9189 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
   if (str === undefined) {
     str = "none";
   }
-  let tmp = messageOptions(6114)();
+  let tmp = messageOptions(6120)();
   let obj = createStyles;
   const obj2 = { seeMoreLabelColor: messageOptions(575).colors.TEXT_DEFAULT };
   dependencyMap = obj.createNativeStyleProperties(obj2)(tmp);
@@ -56,7 +56,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
       arg0.contextType = RowGeneratorTypes.MessageContextType.SEARCH;
       if (null != require) {
         const obj = { numberOfLines: tmp3, expandable: false, seeMoreLabel: intl.string(intl2.t.qCozu3), seeMoreLabelColor: seeMoreLabelColor.seeMoreLabelColor };
-        intl = tmp(1113).intl;
+        intl = tmp(1114).intl;
         arg0.truncation = obj;
       }
     },
@@ -65,7 +65,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     messageSizeCacheRef,
     maxHeight
   };
-  return setting2(messageOptions(10131), obj3);
+  return setting2(messageOptions(10137), obj3);
 }
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
 const jsx = Fragment.jsx;
@@ -164,10 +164,10 @@ const memoResult2 = react.memo(function MessageRowPreview(message) {
     }
     return obj;
   }, items);
-  const tmp3 = merged(6692)(message);
+  const tmp3 = merged(6698)(message);
   const merged1 = Object.assign(memo);
   const obj2 = { ignoreMentioned: true, renderReplies: false, renderThreadEmbeds: false, renderReactions: false, gifAutoPlay: true, animateEmoji: true, renderPolls: true, renderForumPostActions: false, renderAttachments: tmp3, renderEmbeds: tmp3, inlineEmbedMedia: tmp3 };
-  const merged2 = Object.assign(message(8487).DEFAULT_OPTIONS);
+  const merged2 = Object.assign(message(8493).DEFAULT_OPTIONS);
   const merged3 = Object.assign(messageOptions);
   return <ICYMIMessageRowPreview messageOptions={obj2} seeMoreLabel="..." />;
 });

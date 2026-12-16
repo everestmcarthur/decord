@@ -1,18 +1,18 @@
-// Module ID: 19363
-// Function ID: 19364
+// Module ID: 19380
+// Function ID: 19381
 // Name: ConjureEditorTabs
-// Dependencies: [19, 17, 21, 5307, 575, 19179, 1113, 4443, 19364, 19365, 5826, 2]
+// Dependencies: [19, 17, 21, 5310, 575, 19195, 1114, 4451, 19381, 19382, 5831, 2]
 // Exports: default
 
-// Module 19363 (ConjureEditorTabs)
+// Module 19380 (ConjureEditorTabs)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef4443 from "module_4443" /* 4443 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 19179 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4451 from "module_4451" /* 4451 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19195 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -55,7 +55,7 @@ export default function ConjureEditorTabs(arg0) {
     style: tmp.scroll,
     contentContainerStyle: tmp.strip,
     accessibilityRole: "tablist",
-    accessibilityLabel: intl.string(_modDef4443.I2ucou),
+    accessibilityLabel: intl.string(_modDef4451.I2ucou),
     children: targets.map((item) => {
       let items;
       let obj5;

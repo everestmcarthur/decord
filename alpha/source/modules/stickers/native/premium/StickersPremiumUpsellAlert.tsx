@@ -1,26 +1,26 @@
-// Module ID: 11318
-// Function ID: 11319
+// Module ID: 11324
+// Function ID: 11325
 // Name: StickersPremiumUpsellAlert
-// Dependencies: [19, 17, 6104, 1071, 1391, 21, 11319, 1113, 575, 11320, 11321, 5307, 1188, 5826, 10331, 10202, 1500, 7731, 5858, 1258, 10323, 6930, 7986, 6022, 11322, 2]
+// Dependencies: [19, 17, 6110, 1071, 1392, 21, 11325, 1114, 575, 11326, 11327, 5310, 1189, 5831, 10337, 10208, 1501, 7737, 5863, 1259, 10329, 6936, 7992, 6027, 11328, 2]
 // Exports: default
 
-// Module 11318 (StickersPremiumUpsellAlert)
+// Module 11324 (StickersPremiumUpsellAlert)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5826 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10323 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11319 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11320 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 11321 */;
+import intl4 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import Text_Text from "Text/Text" /* 5831 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10329 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11325 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11326 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11327 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import IAPStore from "IAPStore" /* 6104 */;
+import IAPStore from "IAPStore" /* 6110 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5307 */;
+import createStyles_mod from "createStyles" /* 5310 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -119,13 +119,13 @@ export default function StickersPremiumUpsellAlert(arg0) {
       const products = obj.loadProducts();
     }
   }, []);
-  const tmp5 = analyticsLocations(10202)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
+  const tmp5 = analyticsLocations(10208)(PREMIUM_MONTH_TIER_2.PREMIUM_MONTH_TIER_2);
   let priceString;
   if (tmp5 != null) {
     priceString = tmp5.priceString;
   }
-  const height = tmp3(1500)().height;
-  analyticsLocations = tmp3(7731)().analyticsLocations;
+  const height = tmp3(1501)().height;
+  analyticsLocations = tmp3(7737)().analyticsLocations;
   let obj = {
     cancelText: intl.string(intl4.t.f3Pet9),
     confirmColor: native.ButtonColors.GREEN,
@@ -147,7 +147,7 @@ export default function StickersPremiumUpsellAlert(arg0) {
     style: items,
     children: items1
   };
-  const tmp3Result = analyticsLocations(5858);
+  const tmp3Result = analyticsLocations(5863);
   intl = intl4.intl;
   intl2 = intl4.intl;
   items = [tmp.alert, ];
@@ -158,9 +158,9 @@ export default function StickersPremiumUpsellAlert(arg0) {
   items[1] = shortHeightAlert;
   let obj2 = { style: tmp.closeContainer, children: closure_13(PressableOpacity, obj3) };
   obj3 = { accessibilityRole: "button", accessibilityLabel: "close", onPress: onClose, children: closure_13(Icon, obj4) };
-  PressableOpacity = tmp9(6930).PressableOpacity;
-  obj4 = { source: analyticsLocations(7986) };
-  Icon = tmp9(1188).Icon;
+  PressableOpacity = tmp9(6936).PressableOpacity;
+  obj4 = { source: analyticsLocations(7992) };
+  Icon = tmp9(1189).Icon;
   items1 = [closure_13(closure_4, obj2), ];
   const obj5 = {
     style: tmp.content,
@@ -169,14 +169,14 @@ export default function StickersPremiumUpsellAlert(arg0) {
     },
     children: items2
   };
-  const obj6 = { source: analyticsLocations(11322), style: tmp.imageHeader };
-  const tmp3Result2 = analyticsLocations(6022);
+  const obj6 = { source: analyticsLocations(11328), style: tmp.imageHeader };
+  const tmp3Result2 = analyticsLocations(6027);
   items2 = [closure_13(tmp3Result2, obj6), , ];
   const obj7 = { style: tmp.description, variant: "body-md/medium", children: format(TBsJfQ, { monthlyPrice: priceString }) };
-  const Text = tmp9(5826).Text;
-  const intl3 = tmp9(1113).intl;
+  const Text = tmp9(5831).Text;
+  const intl3 = tmp9(1114).intl;
   format = intl3.format;
-  TBsJfQ = tmp9(1113).t.TBsJfQ;
+  TBsJfQ = tmp9(1114).t.TBsJfQ;
   const tmp13 = closure_5;
   if (priceString == null) {
     priceString = closure_12;

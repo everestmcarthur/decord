@@ -1,14 +1,14 @@
-// Module ID: 6120
-// Function ID: 6121
+// Module ID: 6126
+// Function ID: 6127
 // Name: useTrialOffer
-// Dependencies: [32, 19, 1389, 6121, 504, 2180, 5149, 2]
+// Dependencies: [32, 19, 1390, 6127, 504, 2181, 5157, 2]
 // Exports: useTrialOffer
 
-// Module 6120 (useTrialOffer)
+// Module 6126 (useTrialOffer)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6121 */;
+import UserStore from "UserStore" /* 1390 */;
+import UserOfferStore from "UserOfferStore" /* 6127 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ export function useTrialOffer(arg0) {
   }
   const items2 = [tmp7, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f141779 = () => {
+    const f141895 = () => {
       const tmp = closure_3;
       if (!tmp) {
         if (stateFromStores.hasExpired) {
@@ -73,7 +73,7 @@ export function useTrialOffer(arg0) {
         }
         const obj = timeout;
         if (timeout != null) {
-          obj.start(num, f141779);
+          obj.start(num, f141895);
         }
       }
     };
@@ -92,7 +92,7 @@ export function useTrialOffer(arg0) {
             let time = expiresAt.getTime();
             num = time - Date.now();
           }
-          timeout.start(num, f141779);
+          timeout.start(num, f141895);
         }
         return () => timeout.stop();
       }
