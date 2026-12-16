@@ -8471,36 +8471,6 @@
         "width": 271,
         "height": 163
     },
-    "img_top_pattern_dark": {
-        "file": "app/images/native/premium/backgrounds/img_top_pattern_dark.png",
-        "hash": "c7a19747ab5ad0f69954f725ac48a489",
-        "scales": [
-            2,
-            3
-        ],
-        "width": 375,
-        "height": 301
-    },
-    "img_top_pattern_darker": {
-        "file": "app/design/components/Illustration/native/redesign/generated/images/img_top_pattern_darker.png",
-        "hash": "7326675c9312971f0f528c74fa69a335",
-        "scales": [
-            2,
-            3
-        ],
-        "width": 375,
-        "height": 301
-    },
-    "img_top_pattern_light": {
-        "file": "app/images/native/premium/backgrounds/img_top_pattern_light.png",
-        "hash": "66755272db25a38d2c195d1bf5a25e70",
-        "scales": [
-            2,
-            3
-        ],
-        "width": 375,
-        "height": 301
-    },
     "img_transfer_arrow": {
         "file": "app/images/native/img_transfer_arrow.png",
         "hash": "6686c0dca54e6176e93ab454fcbd7545",
@@ -12336,36 +12306,6 @@
         ],
         "width": 24,
         "height": 24
-    },
-    "webhook_empty_dark": {
-        "file": "app/images/native/empties/webhook_empty_dark.png",
-        "hash": "f94bdada98ce42ab7be865282d2b8eba",
-        "scales": [
-            2,
-            3
-        ],
-        "width": 292,
-        "height": 182
-    },
-    "webhook_empty_darker": {
-        "file": "app/design/components/Illustration/native/redesign/generated/images/webhook_empty_darker.png",
-        "hash": "580ec4f595fa69a80ec70eff21ac3c71",
-        "scales": [
-            2,
-            3
-        ],
-        "width": 292,
-        "height": 182
-    },
-    "webhook_empty_light": {
-        "file": "app/images/native/empties/webhook_empty_light.png",
-        "hash": "4eb5c147e02fe50003e9c4d31a0b00b8",
-        "scales": [
-            2,
-            3
-        ],
-        "width": 292,
-        "height": 182
     },
     "WebhookIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/WebhookIcon.png",
