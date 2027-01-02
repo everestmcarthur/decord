@@ -1,9 +1,9 @@
-// Module ID: 15744
-// Function ID: 15745
+// Module ID: 15748
+// Function ID: 15749
 // Name: StageChannelSelfRichPresenceStore
-// Dependencies: [5250, 5262, 5595, 5340, 5302, 1392, 6246, 5254, 6243, 1071, 5335, 10847, 6250, 6023, 6245, 5788, 1348, 504, 572, 2]
+// Dependencies: [5250, 5262, 5595, 5340, 5302, 1392, 6246, 5254, 6243, 1071, 5335, 10848, 6250, 6023, 6245, 5788, 1348, 504, 572, 2]
 
-// Module 15744 (StageChannelSelfRichPresenceStore)
+// Module 15748 (StageChannelSelfRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _modDef1348 from "module_1348" /* 1348 */;
@@ -12,7 +12,7 @@ import useChannelName from "useChannelName" /* 6023 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6243 */;
 import StageMediaHooks from "StageMediaHooks" /* 6245 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10847 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10848 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;

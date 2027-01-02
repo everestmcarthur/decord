@@ -1,15 +1,15 @@
-// Module ID: 18450
-// Function ID: 18451
+// Module ID: 18455
+// Function ID: 18456
 // Name: CaptchaTestModal
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 18451, 18452, 6117, 5926, 1189, 7791, 5940, 5974, 7051, 7535, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 18456, 18457, 6117, 5926, 1189, 7791, 5940, 5974, 7051, 7535, 1114, 2]
 // Exports: default
 
-// Module 18450 (CaptchaTestModal)
+// Module 18455 (CaptchaTestModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import CaptchaTestUtils from "CaptchaTestUtils" /* 18451 */;
-import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18452 */;
+import CaptchaTestUtils from "CaptchaTestUtils" /* 18456 */;
+import CaptchaTestActionCreators from "CaptchaTestActionCreators" /* 18457 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -51,7 +51,7 @@ function CaptchaTestScreen(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c4;
@@ -104,7 +104,7 @@ function CaptchaTestScreen(arg0) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp22) {
             closure_3 = tmp22;
             if (0 === c4) {

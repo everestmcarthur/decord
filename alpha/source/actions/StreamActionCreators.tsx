@@ -1,10 +1,10 @@
-// Module ID: 12740
-// Function ID: 12741
+// Module ID: 12751
+// Function ID: 12752
 // Name: StreamActionCreators
-// Dependencies: [5, 5589, 12741, 12742, 5805, 5987, 502, 5250, 5262, 5302, 5591, 1071, 5984, 572, 5988, 38, 6014, 5970, 12743, 1289, 1088, 5773, 1267, 5804, 6240, 8192, 8194, 2]
+// Dependencies: [5, 5589, 12752, 12753, 5805, 5987, 502, 5250, 5262, 5302, 5591, 1071, 5984, 572, 5988, 38, 6014, 5970, 12754, 1289, 1088, 5773, 1267, 5804, 6240, 8192, 8194, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 12740 (StreamActionCreators)
+// Module 12751 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -16,11 +16,11 @@ import ChannelUtils from "ChannelUtils" /* 6014 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8194 */;
-import transitionToStreamDefault from "transitionToStream" /* 12743 */;
+import transitionToStreamDefault from "transitionToStream" /* 12754 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameConsoleStore from "GameConsoleStore" /* 5589 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12741 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12742 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12752 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12753 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5805 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -113,7 +113,7 @@ let obj = function _fetchStreamPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp40) {
           closure_5 = tmp40;
           if (0 === c6) {
@@ -215,7 +215,7 @@ obj = function _notifyStreamStart() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -254,7 +254,7 @@ obj = function _notifyStreamStart() {
             c4 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp5) {
         let closure_3 = tmp5;

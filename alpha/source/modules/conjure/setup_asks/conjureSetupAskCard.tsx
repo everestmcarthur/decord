@@ -1,11 +1,11 @@
-// Module ID: 19801
-// Function ID: 19802
+// Module ID: 19813
+// Function ID: 19814
 // Name: conjureSetupAskCard
-// Dependencies: [19, 8067, 1114, 4499, 19735, 504, 19733, 19732, 19731, 11275, 2]
+// Dependencies: [19, 8067, 1114, 4499, 19747, 504, 19745, 19744, 19743, 11275, 2]
 // Exports: useConjureSetupAskCard
 
-// Module 19801 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19733 */;
+// Module 19813 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19745 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 8067 */;
 import size from "module_2" /* 2 */;
@@ -91,7 +91,7 @@ export function useConjureSetupAskCard(projectId, merged) {
   const tmp2Result3 = require("conjureSetupAsk");
   const conjureSetupAskStateResult = tmp2Result3.conjureSetupAskState(obj5.ask, stateFromStores);
   let str = obj5.transitionId;
-  const useSecretRequestStatusChanged = tmp2(19731).useSecretRequestStatusChanged;
+  const useSecretRequestStatusChanged = tmp2(19743).useSecretRequestStatusChanged;
   require("ConjureSecretRequestState");
   if (str == null) {
     str = "";

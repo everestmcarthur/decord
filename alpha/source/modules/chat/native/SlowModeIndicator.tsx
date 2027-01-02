@@ -1,14 +1,14 @@
-// Module ID: 13679
-// Function ID: 13680
+// Module ID: 13686
+// Function ID: 13687
 // Name: SlowModeIndicator
-// Dependencies: [32, 19, 10183, 21, 5398, 575, 504, 9244, 8947, 7032, 5926, 12882, 2]
+// Dependencies: [32, 19, 10184, 21, 5398, 575, 504, 9244, 8947, 7032, 5926, 12893, 2]
 
-// Module 13679 (SlowModeIndicator)
+// Module 13686 (SlowModeIndicator)
 import nativeDefault from "native" /* 575 */;
 import SlowmodeUtils from "SlowmodeUtils" /* 9244 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SlowmodeStore from "SlowmodeStore" /* 10183 */;
+import SlowmodeStore from "SlowmodeStore" /* 10184 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

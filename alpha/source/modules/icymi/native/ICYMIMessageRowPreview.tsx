@@ -1,9 +1,9 @@
-// Module ID: 19523
-// Function ID: 19524
+// Module ID: 19548
+// Function ID: 19549
 // Name: ICYMIMessageRowPreview
-// Dependencies: [19, 1071, 21, 9200, 9308, 8591, 6794, 6215, 5398, 575, 5226, 8589, 10259, 8877, 1114, 2]
+// Dependencies: [19, 1071, 21, 9200, 9308, 8591, 6794, 6215, 5398, 575, 5226, 8589, 10260, 8877, 1114, 2]
 
-// Module 19523 (ICYMIMessageRowPreview)
+// Module 19548 (ICYMIMessageRowPreview)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
@@ -65,7 +65,7 @@ function ICYMIMessageRowPreview(pointerEvents) {
     messageSizeCacheRef,
     maxHeight
   };
-  return setting2(messageOptions(10259), obj3);
+  return setting2(messageOptions(10260), obj3);
 }
 const MessageEmbedTypes = Constants.MessageEmbedTypes;
 const jsx = Fragment.jsx;

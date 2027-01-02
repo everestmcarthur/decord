@@ -1,14 +1,14 @@
-// Module ID: 21144
-// Function ID: 21145
+// Module ID: 21157
+// Function ID: 21158
 // Name: GuildSettingsModalIntegrationBotPermissions
-// Dependencies: [19, 21, 5398, 575, 21140, 21136, 1114, 1509, 21114, 7051, 8421, 5925, 7576, 2]
+// Dependencies: [19, 21, 5398, 575, 21153, 21149, 1114, 1509, 21127, 7051, 8421, 5925, 7576, 2]
 // Exports: default
 
-// Module 21144 (GuildSettingsModalIntegrationBotPermissions)
+// Module 21157 (GuildSettingsModalIntegrationBotPermissions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 21136 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 21140 */;
+import GuildSettingsModalIntegrationPermissionListDefault from "GuildSettingsModalIntegrationPermissionList" /* 21149 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 21153 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -67,9 +67,9 @@ export default function GuildSettingsModalIntegrationBotPermissions(arg0) {
   const tmp = closure_7();
   let obj = navigation(1509);
   navigation = obj.useNavigation();
-  ({ guild, integration } = name(21114)(applicationId));
+  ({ guild, integration } = name(21127)(applicationId));
   let application;
-  name(21114)(applicationId);
+  name(21127)(applicationId);
   const tmp5 = name;
   if (integration != null) {
     application = integration.application;

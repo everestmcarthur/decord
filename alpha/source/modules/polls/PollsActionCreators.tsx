@@ -1,15 +1,15 @@
-// Module ID: 12803
-// Function ID: 12804
+// Module ID: 12814
+// Function ID: 12815
 // Name: PollsActionCreators
-// Dependencies: [5, 5331, 8612, 502, 5250, 8450, 6242, 6334, 8457, 12500, 1071, 38, 5833, 1114, 6801, 6805, 12804, 12806, 5786, 12, 504, 572, 8631, 12815, 5405, 12809, 6229, 10188, 6079, 2]
+// Dependencies: [5, 5331, 8612, 502, 5250, 8450, 6242, 6334, 8457, 12511, 1071, 38, 5833, 1114, 6801, 6805, 12815, 12817, 5786, 12, 504, 572, 8631, 12826, 5405, 12820, 6229, 10189, 6079, 2]
 
-// Module 12803 (PollsActionCreators)
+// Module 12814 (PollsActionCreators)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6805 */;
 import DraftStore from "DraftStore" /* 8450 */;
-import PollInteractionUtilsAll from "PollInteractionUtils" /* 12804 */;
+import PollInteractionUtilsAll from "PollInteractionUtils" /* 12815 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8612 */;
@@ -18,7 +18,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildVerificationStore from "GuildVerificationStore" /* 6242 */;
 import MessageStore from "MessageStore" /* 6334 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
-import PollsInteractionStore from "PollsInteractionStore" /* 12500 */;
+import PollsInteractionStore from "PollsInteractionStore" /* 12511 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -236,10 +236,10 @@ let obj = function _optimisticallySetAnswers() {
         obj = { value, done: true };
         return obj;
       }
-      await "JSON";
+      await "Icon";
       closure_2 = tmp;
       ({ channelId: c0, messageId: c1, answerIds: c2 } = channelId);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -397,10 +397,10 @@ obj = function _handlePollSubmitVote() {
           }
         });
       }
-      await "JSON";
+      await "Icon";
       answerIds = tmp5;
       ({ channelId: c0, messageId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -426,7 +426,7 @@ obj = function _handleClearPollVote() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -446,7 +446,7 @@ obj = function _handleClearPollVote() {
               channel = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -485,7 +485,7 @@ obj = function _handleClearPollVote() {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -615,9 +615,9 @@ obj = function _handlePollActionTapped() {
         obj = { value, done: true };
         return obj;
       }
-      await "JSON";
+      await "Icon";
       ({ channelId: c0, messageId: c1, type: c2 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -653,7 +653,7 @@ obj = function _createPoll() {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -681,7 +681,7 @@ obj = function _createPoll() {
                 obj5 = undefined;
                 layout_type = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "Set", done: true };
               }
             } else if (1 === layout_type) {
               if (arg0 === 1) {
@@ -786,7 +786,7 @@ obj = function _createPoll() {
                 duration = 0;
               }
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp33) {
             closure_3 = tmp33;
@@ -845,9 +845,9 @@ obj = function _endPollEarly() {
         c4 = 3;
         return { value, done: true };
       }
-      await "JSON";
+      await "Icon";
       ({ channelId: c0, messageId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

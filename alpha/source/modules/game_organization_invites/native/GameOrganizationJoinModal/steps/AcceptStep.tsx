@@ -1,17 +1,17 @@
-// Module ID: 13013
-// Function ID: 13014
+// Module ID: 13024
+// Function ID: 13025
 // Name: AcceptStep
-// Dependencies: [5, 32, 19, 17, 12160, 13006, 21, 5398, 575, 13001, 13002, 13003, 1267, 1509, 7051, 12860, 13014, 13022, 6117, 1114, 8216, 8218, 5925, 13009, 5926, 2769, 13024, 2771, 13025, 13012, 6258, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 12171, 13017, 21, 5398, 575, 13012, 13013, 13014, 1267, 1509, 7051, 12871, 13025, 13033, 6117, 1114, 8216, 8218, 5925, 13020, 5926, 2769, 13035, 2771, 13036, 13023, 6258, 5940, 2]
 // Exports: AcceptStep
 
-// Module 13013 (AcceptStep)
+// Module 13024 (AcceptStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 13006 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 13017 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12160 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12171 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -71,7 +71,7 @@ export function AcceptStep(code) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c4;
@@ -165,7 +165,7 @@ export function AcceptStep(code) {
             c4 = 0;
             closure_130_5(false);
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp57) {
           closure_3 = tmp57;

@@ -1,9 +1,9 @@
-// Module ID: 17620
-// Function ID: 17621
+// Module ID: 17625
+// Function ID: 17626
 // Name: ConnectedAccount
-// Dependencies: [5, 32, 19, 17, 7642, 5262, 1071, 7860, 21, 5398, 1189, 575, 6011, 7858, 504, 5940, 1114, 5926, 6874, 7644, 7020, 5431, 17621, 12524, 5833, 5958, 8090, 8271, 17622, 17625, 7880, 7859, 12697, 6114, 2198, 8274, 9013, 13066, 3847, 1419, 5405, 9565, 7024, 7023, 2]
+// Dependencies: [5, 32, 19, 17, 7642, 5262, 1071, 7860, 21, 5398, 1189, 575, 6011, 7858, 504, 5940, 1114, 5926, 6874, 7644, 7020, 5431, 17626, 12535, 5833, 5958, 8090, 8271, 17627, 17630, 7880, 7859, 12708, 6114, 2198, 8274, 9013, 13077, 3847, 1419, 5405, 9566, 7024, 7023, 2]
 
-// Module 17620 (ConnectedAccount)
+// Module 17625 (ConnectedAccount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -21,11 +21,11 @@ import Constants2 from "Constants" /* 7860 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
 import authorizeConnectionDefault from "authorizeConnection" /* 8090 */;
 import InlineNotice2 from "InlineNotice" /* 8271 */;
-import XLargeBoldIcon from "XLargeBoldIcon" /* 9565 */;
-import InfoBoxDefault from "InfoBox" /* 12524 */;
-import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17621 */;
-import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17622 */;
-import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17625 */;
+import XLargeBoldIcon from "XLargeBoldIcon" /* 9566 */;
+import InfoBoxDefault from "InfoBox" /* 12535 */;
+import shouldWarnConnectedAccountTwoWayDefault from "shouldWarnConnectedAccountTwoWay" /* 17626 */;
+import XboxTwoWayLinkUpsell from "XboxTwoWayLinkUpsell" /* 17627 */;
+import PlayStationTwoWayLinkUpsell from "PlayStationTwoWayLinkUpsell" /* 17630 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -249,7 +249,7 @@ class ConnectedAccount extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -308,7 +308,7 @@ class ConnectedAccount extends PureComponent {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp19) {
           if (0 === c3) {
@@ -338,7 +338,7 @@ class ConnectedAccount extends PureComponent {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -397,7 +397,7 @@ class ConnectedAccount extends PureComponent {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp19) {
           if (0 === c3) {
@@ -427,7 +427,7 @@ class ConnectedAccount extends PureComponent {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -468,7 +468,7 @@ class ConnectedAccount extends PureComponent {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp10) {
             if (0 === c3) {
@@ -499,7 +499,7 @@ class ConnectedAccount extends PureComponent {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -540,7 +540,7 @@ class ConnectedAccount extends PureComponent {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp10) {
             if (0 === c3) {
@@ -685,35 +685,35 @@ class ConnectedAccount extends PureComponent {
       const type = account.type;
       const tmp5 = MetadataFields;
       if (constants2.REDDIT === type) {
-        const tmp3Result = account(12697);
+        const tmp3Result = account(12708);
         redditMetadataItems = tmp3Result.generateRedditMetadataItems(metadata);
       } else if (constants2.STEAM === type) {
-        const tmp3Result7 = account(12697);
+        const tmp3Result7 = account(12708);
         redditMetadataItems = tmp3Result7.generateSteamMetadataItems(metadata);
       } else if (constants2.LETTERBOXD === type) {
-        const tmp3Result8 = account(12697);
+        const tmp3Result8 = account(12708);
         redditMetadataItems = tmp3Result8.generateLetterboxdMetadataItems(metadata);
       } else {
         if (constants2.BLUESKY !== type) {
           if (constants2.TWITTER !== type) {
             if (constants2.MASTODON !== type) {
               if (constants2.EBAY === type) {
-                const tmp3Result9 = account(12697);
+                const tmp3Result9 = account(12708);
                 redditMetadataItems = tmp3Result9.generateEbayMetadataItems(metadata);
               } else if (constants2.PAYPAL === type) {
-                const tmp3Result10 = account(12697);
+                const tmp3Result10 = account(12708);
                 redditMetadataItems = tmp3Result10.generatePaypalMetadataItems(metadata);
               } else {
                 redditMetadataItems = [];
                 if (constants2.TIKTOK === type) {
-                  const tmp3Result11 = account(12697);
+                  const tmp3Result11 = account(12708);
                   redditMetadataItems = tmp3Result11.generateTikTokMetadataItems(metadata);
                 }
               }
             }
           }
         }
-        const tmp3Result12 = account(12697);
+        const tmp3Result12 = account(12708);
         redditMetadataItems = tmp3Result12.generateTwitterMetadataItems(metadata);
       }
       if (null !== createdAtDate) {
@@ -796,7 +796,7 @@ class ConnectedAccount extends PureComponent {
         if (self.state.metadataAlreadyRefreshed) {
           tmp20Result = tmp20(tmp3(9013).CheckmarkLargeBoldIcon, { size: "sm" });
         } else {
-          tmp20Result = tmp20(tmp3(13066).RefreshIcon, { size: "sm" });
+          tmp20Result = tmp20(tmp3(13077).RefreshIcon, { size: "sm" });
         }
         const obj12 = { size: "sm", variant: "icon-only", icon: tmp20Result, accessibilityLabel: intl2.string(account(1114).t.wzzjk9), onPress: handleRefresh, disabled: self.state.metadataRefreshing || self.state.metadataAlreadyRefreshed };
         intl2 = tmp3(1114).intl;

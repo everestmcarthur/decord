@@ -1,10 +1,10 @@
-// Module ID: 11700
-// Function ID: 11701
+// Module ID: 11711
+// Function ID: 11712
 // Name: showForumComposerCloseAlert
 // Dependencies: [2027, 5835, 5848, 5852, 1114, 2]
 // Exports: default
 
-// Module 11700 (showForumComposerCloseAlert)
+// Module 11711 (showForumComposerCloseAlert)
 import intl5 from "intl" /* 1114 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;

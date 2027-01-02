@@ -1,10 +1,10 @@
-// Module ID: 15436
-// Function ID: 15437
+// Module ID: 15440
+// Function ID: 15441
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 8907, 2118, 1114, 5926, 5953, 8925, 8906, 8908, 504, 5599, 6713, 10670, 10671, 1189, 10877, 7023, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 8907, 2118, 1114, 5926, 5953, 8925, 8906, 8908, 504, 5599, 6713, 10671, 10672, 1189, 10878, 7023, 2]
 // Exports: default
 
-// Module 15436 (NameplateProductPreview)
+// Module 15440 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -62,7 +62,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = react.useMemo(() => {
-    const obj = { user: currentUser, guildId: "isArray", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: null, "aria-hidden": "\u{1FA72}" };
+    const obj = { user: currentUser, guildId: "isArray", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "/assets/design/components/LottieIcon/native/generated/lotties", "aria-hidden": null };
     const Avatar = native.Avatar;
     return metroRequire(Avatar, obj);
   }, items1);

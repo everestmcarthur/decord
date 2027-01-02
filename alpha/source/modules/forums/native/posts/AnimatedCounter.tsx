@@ -1,13 +1,13 @@
-// Module ID: 12177
-// Function ID: 12178
+// Module ID: 12188
+// Function ID: 12189
 // Name: AnimatedCounter
-// Dependencies: [32, 19, 17, 21, 5398, 38, 1662, 5431, 5937, 1715, 5926, 5943, 12178, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 38, 1662, 5431, 5937, 1715, 5926, 5943, 12189, 2]
 
-// Module 12177 (AnimatedCounter)
+// Module 12188 (AnimatedCounter)
 import native from "native" /* 5431 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import springPresets from "springPresets" /* 5943 */;
-import AnimatedCounterUtils from "AnimatedCounterUtils" /* 12178 */;
+import AnimatedCounterUtils from "AnimatedCounterUtils" /* 12189 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,14 +1,14 @@
-// Module ID: 12470
-// Function ID: 12471
+// Module ID: 12481
+// Function ID: 12482
 // Name: ExperimentalWebIcon
-// Dependencies: [19, 21, 575, 6121, 12471, 2]
+// Dependencies: [19, 21, 575, 6121, 12482, 2]
 // Exports: ExperimentalWebIcon
 
-// Module 12470 (ExperimentalWebIcon)
+// Module 12481 (ExperimentalWebIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12471 */;
+import AssetRegistry from "AssetRegistry" /* 12482 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

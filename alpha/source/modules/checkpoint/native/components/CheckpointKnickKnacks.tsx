@@ -1,10 +1,10 @@
-// Module ID: 13574
-// Function ID: 13575
+// Module ID: 13583
+// Function ID: 13584
 // Name: CheckpointKnickKnacks
 // Dependencies: [19, 17, 5399, 6339, 21, 5398, 504, 1383, 5437, 2]
 // Exports: default
 
-// Module 13574 (CheckpointKnickKnacks)
+// Module 13583 (CheckpointKnickKnacks)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;

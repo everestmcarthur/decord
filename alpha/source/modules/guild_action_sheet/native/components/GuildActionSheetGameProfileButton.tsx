@@ -1,17 +1,17 @@
-// Module ID: 16093
-// Function ID: 16094
+// Module ID: 16097
+// Function ID: 16098
 // Name: GuildActionSheetGameProfileButton
-// Dependencies: [19, 21, 9601, 9610, 16091, 16092, 8274, 1114, 8100, 5835, 16094, 16068, 2]
+// Dependencies: [19, 21, 9602, 9611, 16095, 16096, 8274, 1114, 8100, 5835, 16098, 16072, 2]
 // Exports: default
 
-// Module 16093 (GuildActionSheetGameProfileButton)
+// Module 16097 (GuildActionSheetGameProfileButton)
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9601 */;
-import GuildActionSheetUtils from "GuildActionSheetUtils" /* 16068 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 16091 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 16092 */;
-import GameProfilesServerPreviewExperiment from "GameProfilesServerPreviewExperiment" /* 16094 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9602 */;
+import GuildActionSheetUtils from "GuildActionSheetUtils" /* 16072 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 16095 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 16096 */;
+import GameProfilesServerPreviewExperiment from "GameProfilesServerPreviewExperiment" /* 16098 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ function GameProfileButton(applicationId) {
   let closure_1;
   const guildId = applicationId.guildId;
   importDefault = undefined;
-  let obj = { applicationId: applicationId.applicationId, source: guildId(9610).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
+  let obj = { applicationId: applicationId.applicationId, source: guildId(9611).GameProfileSources.GuildActionSheet, trackEntryPointImpression: true };
   let obj2 = {
     onOpened(gameId) {
       const obj = GuildActionSheetAnalyticsUtils;

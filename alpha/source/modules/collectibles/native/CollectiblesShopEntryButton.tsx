@@ -1,13 +1,13 @@
-// Module ID: 15233
-// Function ID: 15234
+// Module ID: 15237
+// Function ID: 15238
 // Name: CollectiblesShopEntryButton
-// Dependencies: [32, 19, 8538, 5245, 21, 9917, 5234, 15210, 13799, 1114, 15234, 563, 15235, 8546, 12099, 2]
+// Dependencies: [32, 19, 8538, 5245, 21, 9918, 5234, 15214, 13806, 1114, 15238, 563, 15239, 8546, 12110, 2]
 // Exports: default
 
-// Module 15233 (CollectiblesShopEntryButton)
+// Module 15237 (CollectiblesShopEntryButton)
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 15210 */;
-import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 15234 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 15214 */;
+import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 15238 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8538 */;
@@ -28,7 +28,7 @@ function CoachmarkVariant(shopButtonRef) {
   let navigateToShop;
   ({ marketing, navigateToShop } = shopButtonRef);
   shopButtonRef = shopButtonRef.shopButtonRef;
-  const obj = navigateToShop(9917);
+  const obj = navigateToShop(9918);
   let tmp = _slicedToArray(obj.useSelectedVersionedDismissibleContent(navigateToShop(5234).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING, marketing.version, undefined, true), 2);
   importDefault = tmp2;
   const tmp3 = tmp[0] === navigateToShop(5234).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
@@ -36,7 +36,7 @@ function CoachmarkVariant(shopButtonRef) {
   const obj2 = { children: items };
   const obj3 = {
     ref: shopButtonRef,
-    IconComponent: navigateToShop(13799).ShopIcon,
+    IconComponent: navigateToShop(13806).ShopIcon,
     accessibilityLabel: intl.string(navigateToShop(1114).t.pWG4ze),
     onPress() {
       const tmp = closure_2;
@@ -97,7 +97,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
     }
     if (tmp4) {
       let type1;
-      const SelectedVersionedDismissibleContent = tmp(12099).SelectedVersionedDismissibleContent;
+      const SelectedVersionedDismissibleContent = tmp(12110).SelectedVersionedDismissibleContent;
       if (stateFromStores != null) {
         type1 = stateFromStores.type;
       }
@@ -116,7 +116,7 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
       tmp15Result = tmp15(SelectedVersionedDismissibleContent, obj3);
     } else {
       let type2;
-      const tmp7 = shopButtonRef(12099);
+      const tmp7 = shopButtonRef(12110);
       if (stateFromStores != null) {
         type2 = stateFromStores.type;
       }

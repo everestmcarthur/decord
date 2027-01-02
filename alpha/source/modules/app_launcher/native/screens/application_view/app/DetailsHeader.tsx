@@ -1,14 +1,14 @@
-// Module ID: 13807
-// Function ID: 13808
+// Module ID: 13814
+// Function ID: 13815
 // Name: DetailsHeader
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 11227, 13808, 10163, 6067, 6876, 5926, 1114, 5952, 6862, 1715, 7091, 5953, 1091, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 11227, 13815, 10164, 6067, 6876, 5926, 1114, 5952, 6862, 1715, 7091, 5953, 1091, 2]
 
-// Module 13807 (DetailsHeader)
+// Module 13814 (DetailsHeader)
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import timingPresets from "timingPresets" /* 6862 */;
-import BioMarkupUtils from "BioMarkupUtils" /* 13808 */;
+import BioMarkupUtils from "BioMarkupUtils" /* 13815 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -148,7 +148,7 @@ const memoResult = react.memo(function DetailsHeader(viewContainerStyle) {
     }
     return result;
   }, items2);
-  const tmp2Result4 = ref(10163);
+  const tmp2Result4 = ref(10164);
   isScreenLandscape = tmp2Result4.useIsScreenLandscape();
   const tmp25 = first;
   const tmp26 = first(6067)(isScreenLandscape);

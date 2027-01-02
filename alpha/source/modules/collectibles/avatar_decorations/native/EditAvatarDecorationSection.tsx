@@ -1,17 +1,17 @@
-// Module ID: 15478
-// Function ID: 15479
+// Module ID: 15482
+// Function ID: 15483
 // Name: EditAvatarDecorationSection
-// Dependencies: [19, 17, 8528, 1420, 21, 5398, 15479, 8895, 15480, 7862, 9031, 2]
+// Dependencies: [19, 17, 8528, 1420, 21, 5398, 15483, 8895, 15484, 7862, 9031, 2]
 
-// Module 15478 (EditAvatarDecorationSection)
+// Module 15482 (EditAvatarDecorationSection)
 import react_native from "react-native" /* 17 */;
 import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1420 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8528 */;
 import useAvatarDecorationSections from "useAvatarDecorationSections" /* 8895 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9031 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 15479 */;
-import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15480 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15483 */;
+import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15484 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -60,7 +60,7 @@ const memoResult = react.memo((size) => {
         return metroImportDefault(CollectiblesEditUserProfileListItems.EditCollectiblesListItemNone, obj2, "none");
       } else if (avatarDecoration === useAvatarDecorationSections.SHOP_ITEM) {
         const obj3 = { size, analyticsSource: AnalyticsLocationDefault.EDIT_AVATAR_DECORATION_SHEET };
-        const EditCollectiblesListItemShop = tmp(15480).EditCollectiblesListItemShop;
+        const EditCollectiblesListItemShop = tmp(15484).EditCollectiblesListItemShop;
         return metroImportDefault(EditCollectiblesListItemShop, obj3, "shop");
       } else if (isAvatarDecorationRecord(avatarDecoration)) {
         const obj4 = { avatarDecoration, isSelected: require === avatarDecoration.skuId, setSelectedAvatarDecoration, isTryItOut, size };

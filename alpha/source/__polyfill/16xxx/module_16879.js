@@ -1,11 +1,7 @@
 // Module ID: 16879
 // Function ID: 16880
-// Dependencies: [16880, 16945]
+// Dependencies: []
 
 // Module 16879
-import _mod16945 from "module_16945" /* 16945 */;
-import module_16880 from "module_16880" /* 16880 */;
 
-const obj = { target: "Object", stat: true, arity: 2, forced: Object.assign !== _mod16945 };
-const obj2 = { assign: _mod16945 };
-module_16880(obj, obj2);
+export const units = ["degree", "acre", "hectare", "percent", "bit", "byte", "gigabit", "gigabyte", "kilobit", "kilobyte", "megabit", "megabyte", "petabyte", "terabit", "terabyte", "day", "hour", "millisecond", "minute", "month", "second", "week", "year", "centimeter", "foot", "inch", "kilometer", "meter", "mile-scandinavian", "mile", "millimeter", "yard", "gram", "kilogram", "ounce", "pound", "stone", "celsius", "fahrenheit", "fluid-ounce", "gallon", "liter", "milliliter"];

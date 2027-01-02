@@ -1,9 +1,9 @@
-// Module ID: 17873
-// Function ID: 17874
+// Module ID: 17878
+// Function ID: 17879
 // Name: QuestDockBlurredContentBackground
 // Dependencies: [19, 17, 21, 5911, 2]
 
-// Module 17873 (QuestDockBlurredContentBackground)
+// Module 17878 (QuestDockBlurredContentBackground)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import VisualEffectViewAnimatedDefault from "VisualEffectViewAnimated" /* 5911 */;

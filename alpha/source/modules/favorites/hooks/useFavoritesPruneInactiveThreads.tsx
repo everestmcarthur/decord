@@ -1,10 +1,10 @@
-// Module ID: 19194
-// Function ID: 19195
+// Module ID: 19219
+// Function ID: 19220
 // Name: useFavoritesPruneInactiveThreads
-// Dependencies: [5, 19, 5981, 5302, 5597, 504, 11002, 2]
+// Dependencies: [5, 19, 5981, 5302, 5597, 504, 11003, 2]
 // Exports: default
 
-// Module 19194 (useFavoritesPruneInactiveThreads)
+// Module 19219 (useFavoritesPruneInactiveThreads)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -48,7 +48,7 @@ export default function useFavoritesPruneInactiveThreads() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c2;
@@ -73,7 +73,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else if (1 === tmp3) {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else if (arg0 === 1) {
               c0 = 3;
               throw value;
@@ -85,7 +85,7 @@ export default function useFavoritesPruneInactiveThreads() {
             } else {
               c2 = 0;
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp6) {
             if (0 === c2) {

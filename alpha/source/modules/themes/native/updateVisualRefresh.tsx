@@ -1,11 +1,11 @@
-// Module ID: 20433
-// Function ID: 20434
+// Module ID: 20446
+// Function ID: 20447
 // Name: react-native
-// Dependencies: [16991, 2]
+// Dependencies: [16996, 2]
 // Exports: updateVisualRefresh
 
-// Module 20433 (react-native)
-import react_nativeDefault from "react-native" /* 16991 */;
+// Module 20446 (react-native)
+import react_nativeDefault from "react-native" /* 16996 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/themes/native/updateVisualRefresh.tsx");

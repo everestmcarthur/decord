@@ -1,9 +1,9 @@
-// Module ID: 19317
-// Function ID: 19318
+// Module ID: 19342
+// Function ID: 19343
 // Name: YouBarAvatar
-// Dependencies: [5, 32, 19, 17, 5399, 7976, 1392, 12338, 1071, 21, 5398, 575, 504, 1189, 5431, 1662, 10136, 9032, 5937, 1715, 5917, 9031, 8893, 19230, 7862, 5837, 8442, 2128, 7190, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 7976, 1392, 12349, 1071, 21, 5398, 575, 504, 1189, 5431, 1662, 10137, 9032, 5937, 1715, 5917, 9031, 8893, 19255, 7862, 5837, 8442, 2128, 7190, 2]
 
-// Module 19317 (YouBarAvatar)
+// Module 19342 (YouBarAvatar)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
@@ -18,7 +18,7 @@ import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
 import UserStore from "UserStore" /* 1392 */;
-import YouBarConstants from "YouBarConstants" /* 12338 */;
+import YouBarConstants from "YouBarConstants" /* 12349 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -153,7 +153,7 @@ function YouBarAvatarLarge(transitionState) {
     }
     set4(diff);
   }, items2);
-  const tmp2Result15 = tmp2(10136);
+  const tmp2Result15 = tmp2(10137);
   const avatarDecoration = tmp2Result15.useAvatarDecoration(stateFromStores);
   const items3 = [AccessibilityStore];
   const items4 = [OFFLINE];
@@ -342,7 +342,7 @@ function YouBarAvatar(transitionState) {
   let items1 = [UserStore];
   const obj2 = transitionState(504);
   const stateFromStores = obj2.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const obj3 = transitionState(10136);
+  const obj3 = transitionState(10137);
   const avatarDecoration = obj3.useAvatarDecoration(stateFromStores);
   const tmp5 = transitionState(1662);
   const useSharedValue = tmp5.useSharedValue;
@@ -541,7 +541,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -576,7 +576,7 @@ const memoResult = react.memo(function YouBarAvatarAnimated(isLargeAvatar) {
           value.openUserSettings();
           closure_128_2(false);
           _undefined = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp8) {
         _undefined = 3;

@@ -1,17 +1,17 @@
-// Module ID: 21461
-// Function ID: 21462
+// Module ID: 21474
+// Function ID: 21475
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1249, 2199, 502, 9145, 1383, 12226, 10035, 504, 10034, 1259, 21462, 1289, 7786, 2]
+// Dependencies: [5, 17, 1249, 2199, 502, 9145, 1383, 12237, 10036, 504, 10035, 1259, 21475, 1289, 7786, 2]
 
-// Module 21461 (NativeExperimentBridgeManager)
+// Module 21474 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
-import react_nativeDefault from "react-native" /* 10035 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21462 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10035 */;
+import react_nativeDefault from "react-native" /* 10036 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21475 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -23,7 +23,7 @@ import size from "module_2" /* 2 */;
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(12226);
+const YYTextReplacementExperiment = tmp(12237);
 function initializeExperiments() {
   return obj(...arguments);
 }
@@ -40,7 +40,7 @@ function syncYYTextReplacementExperiment() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(10035);
+        const tmp5Result = tmp5(10036);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }
@@ -58,7 +58,7 @@ let headers = function _initializeExperiments() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ let headers = function _initializeExperiments() {
           c9 = true;
           closure_128_10();
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp9) {
         c2 = 3;
@@ -112,7 +112,7 @@ function updateIOSExperiments() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(10035);
+        const tmp5Result = tmp5(10036);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }

@@ -1,9 +1,9 @@
-// Module ID: 16645
-// Function ID: 16646
+// Module ID: 16650
+// Function ID: 16651
 // Name: AGC2MobileExperiment
 // Dependencies: [1456, 2]
 
-// Module 16645 (AGC2MobileExperiment)
+// Module 16650 (AGC2MobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

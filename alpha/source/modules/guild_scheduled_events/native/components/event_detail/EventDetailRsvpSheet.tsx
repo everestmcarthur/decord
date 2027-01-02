@@ -1,10 +1,10 @@
-// Module ID: 9492
-// Function ID: 9493
+// Module ID: 9493
+// Function ID: 9494
 // Name: EventDetailRsvpSheet
-// Dependencies: [19, 17, 5787, 1392, 1082, 21, 5398, 575, 6011, 9493, 9496, 5926, 1114, 8421, 6122, 7835, 504, 1189, 9497, 5599, 5978, 9500, 7162, 6868, 7793, 2]
+// Dependencies: [19, 17, 5787, 1392, 1082, 21, 5398, 575, 6011, 9494, 9497, 5926, 1114, 8421, 6122, 7835, 504, 1189, 9498, 5599, 5978, 9501, 7162, 6868, 7793, 2]
 // Exports: default
 
-// Module 9492 (EventDetailRsvpSheet)
+// Module 9493 (EventDetailRsvpSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -14,9 +14,9 @@ import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 59
 import FastImageDefault from "FastImage" /* 6122 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import _mod8421 from "module_8421" /* 8421 */;
-import StageSparkleDefault from "StageSparkle" /* 9493 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9496 */;
-import EventDetailTypes from "EventDetailTypes" /* 9500 */;
+import StageSparkleDefault from "StageSparkle" /* 9494 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9497 */;
+import EventDetailTypes from "EventDetailTypes" /* 9501 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -150,7 +150,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
   const member = eventUser.member;
   obj6 = { user: stateFromStores, nick, usernameStyle: null, nicknameStyle: null };
   nick = undefined;
-  tmp2Result = analyticsLocations(9497);
+  tmp2Result = analyticsLocations(9498);
   if (member != null) {
     nick = member.nick;
   }

@@ -1,14 +1,14 @@
-// Module ID: 15239
-// Function ID: 15240
+// Module ID: 15243
+// Function ID: 15244
 // Name: FireIcon
-// Dependencies: [19, 21, 575, 6121, 15240, 2]
+// Dependencies: [19, 21, 575, 6121, 15244, 2]
 // Exports: FireIcon
 
-// Module 15239 (FireIcon)
+// Module 15243 (FireIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 15240 */;
+import AssetRegistry from "AssetRegistry" /* 15244 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

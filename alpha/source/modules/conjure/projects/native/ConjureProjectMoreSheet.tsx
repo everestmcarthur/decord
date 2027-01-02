@@ -1,23 +1,23 @@
-// Module ID: 19651
-// Function ID: 19652
+// Module ID: 19090
+// Function ID: 19091
 // Name: ConjureProjectMoreSheet
-// Dependencies: [19, 17, 7995, 5552, 21, 5398, 575, 5835, 11493, 15208, 11325, 5926, 1114, 4499, 5599, 7880, 7035, 7023, 7999, 19652, 19641, 19653, 11186, 504, 11052, 19654, 13079, 19659, 11074, 11044, 7877, 19664, 7114, 2]
+// Dependencies: [19, 17, 7995, 5552, 21, 5398, 575, 5835, 11497, 15212, 11325, 5926, 1114, 4499, 5599, 7880, 7035, 7023, 7999, 19091, 19092, 19093, 11186, 504, 9312, 19094, 13090, 19097, 11074, 11045, 7877, 19103, 7114, 2]
 // Exports: default
 
-// Module 19651 (ConjureProjectMoreSheet)
+// Module 19090 (ConjureProjectMoreSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import pinConjureApp from "pinConjureApp" /* 11044 */;
+import pinConjureApp from "pinConjureApp" /* 11045 */;
 import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11074 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11325 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 11493 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 13079 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 15208 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19659 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 11497 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 13090 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15212 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19097 */;
 import react from "react" /* 19 */;
 import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;

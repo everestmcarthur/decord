@@ -1,15 +1,15 @@
-// Module ID: 15642
-// Function ID: 15643
+// Module ID: 15646
+// Function ID: 15647
 // Name: UserProfileApplicationWidgetBottomCollectionLayout
-// Dependencies: [19, 17, 21, 5398, 575, 15633, 11104, 6122, 15634, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15637, 11104, 6122, 15638, 5926, 2]
 // Exports: default
 
-// Module 15642 (UserProfileApplicationWidgetBottomCollectionLayout)
+// Module 15646 (UserProfileApplicationWidgetBottomCollectionLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import _mod11104 from "module_11104" /* 11104 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15633 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15637 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -56,7 +56,7 @@ function CollectionItem(arg0) {
   } else {
     tmp12 = React3;
     const obj6 = { style: tmp.itemImage };
-    tmp13 = React3(tmp2(15634).ImageSkeleton, obj6);
+    tmp13 = React3(tmp2(15638).ImageSkeleton, obj6);
   }
   items1 = [tmp13, ];
   const obj7 = { style: tmp.itemContent, children: items2 };
@@ -64,7 +64,7 @@ function CollectionItem(arg0) {
     const obj8 = { variant: "body-xs/medium", lineClamp: 2, style: emojiOverflowStyle, children: singleStringOrSkeleton.text };
     tmp12Result = tmp12(tmp2(5926).Text, obj8);
   } else {
-    tmp12Result = tmp12(tmp2(15634).TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
+    tmp12Result = tmp12(tmp2(15638).TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
   }
   items2 = [tmp12Result, ];
   if ("value" === singleStringOrSkeleton1.status) {
@@ -73,7 +73,7 @@ function CollectionItem(arg0) {
   } else {
     tmp12Result2 = null;
     if ("skeleton" === singleStringOrSkeleton1.status) {
-      tmp12Result2 = tmp12(tmp2(15634).TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
+      tmp12Result2 = tmp12(tmp2(15638).TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
     }
   }
   items2[1] = tmp12Result2;

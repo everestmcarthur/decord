@@ -1,7 +1,7 @@
 // Module ID: 6238
 // Function ID: 6239
 // Name: SessionHeartbeatScheduler
-// Dependencies: [5, 5981, 502, 6239, 5595, 1071, 1088, 3, 10043, 15821, 15822, 1245, 8471, 15823, 1259, 15824, 510, 9942, 1358, 572, 504, 1273, 2]
+// Dependencies: [5, 5981, 502, 6239, 5595, 1071, 1088, 3, 10044, 15825, 15826, 1245, 8471, 15827, 1259, 15828, 510, 9943, 1358, 572, 504, 1273, 2]
 // Exports: getActiveSessionUnsafe, initSessionHeartbeatScheduler
 
 // Module 6238 (SessionHeartbeatScheduler)
@@ -11,17 +11,17 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import Clickstream from "Clickstream" /* 8471 */;
-import SessionUtils from "SessionUtils" /* 9942 */;
-import MonotonicClock from "MonotonicClock" /* 15822 */;
-import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15824 */;
+import SessionUtils from "SessionUtils" /* 9943 */;
+import MonotonicClock from "MonotonicClock" /* 15826 */;
+import SkippedClientHeartbeatUtil from "SkippedClientHeartbeatUtil" /* 15828 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import IdleStore from "IdleStore" /* 6239 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import Constants from "Constants" /* 1071 */;
-import react_native from "react-native" /* 10043 */;
-import SessionRouteUtils from "SessionRouteUtils" /* 15821 */;
+import react_native from "react-native" /* 10044 */;
+import SessionRouteUtils from "SessionRouteUtils" /* 15825 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ let obj = function _trackHeartbeat() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ let obj = function _trackHeartbeat() {
             obj.captureException(Error("Null session when tracking session heartbeat. Waited " + closure_2 - closure_0 + "ms"));
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp49) {
         c4 = 3;
@@ -145,7 +145,7 @@ function isActive() {
   return items.length > 0;
 }
 function scheduleHeartbeatTracking() {
-  const f131036 = () => {
+  const f131163 = () => {
     trackHeartbeat();
     obj = {
       type: "interval",
@@ -181,8 +181,8 @@ function scheduleHeartbeatTracking() {
       SentryUtilsDefault;
       addBreadcrumb(obj3);
       const _setTimeout = setTimeout;
-      user = { type: "timeout", id: setTimeout(f131036, num) };
-      const obj4 = { type: "timeout", id: setTimeout(f131036, num) };
+      user = { type: "timeout", id: setTimeout(f131163, num) };
+      const obj4 = { type: "timeout", id: setTimeout(f131163, num) };
     }
   } else {
     let flag = false;
@@ -236,7 +236,7 @@ function validateClientSession(version) {
     const tmp2 = require;
     if (version.version !== SessionUtils.CLIENT_SESSION_STORAGE_VERSION) {
       const _HermesInternal = HermesInternal;
-      logger.warn("Throwing away client session with invalid version: " + version.version + ", expected " + tmp2(9942).CLIENT_SESSION_STORAGE_VERSION);
+      logger.warn("Throwing away client session with invalid version: " + version.version + ", expected " + tmp2(9943).CLIENT_SESSION_STORAGE_VERSION);
       tmp4 = null;
     }
     tmp = tmp4;
@@ -260,7 +260,7 @@ obj = function _forceDispatchSessionIdUpdate() {
         obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -299,7 +299,7 @@ obj = function _forceDispatchSessionIdUpdate() {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp15) {
         c3 = 3;
@@ -414,7 +414,7 @@ obj = function _getSession() {
         const obj5 = { value, done: true };
         return obj5;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -445,7 +445,7 @@ obj = function _getSession() {
             uuid1 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else {
           if (1 === tmp4) {

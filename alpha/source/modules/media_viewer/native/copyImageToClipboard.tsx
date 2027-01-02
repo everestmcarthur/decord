@@ -29,7 +29,7 @@ let obj = function _copyImageToClipboard() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -86,7 +86,7 @@ let obj = function _copyImageToClipboard() {
           return obj;
         } else {
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         c3 = 2;
         c4 = 1;

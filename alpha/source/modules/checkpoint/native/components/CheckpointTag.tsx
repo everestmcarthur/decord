@@ -1,10 +1,10 @@
-// Module ID: 13592
-// Function ID: 13593
+// Module ID: 13601
+// Function ID: 13602
 // Name: CheckpointTag
 // Dependencies: [32, 19, 17, 6339, 21, 5398, 575, 8277, 6707, 5926, 2]
 // Exports: default
 
-// Module 13592 (CheckpointTag)
+// Module 13601 (CheckpointTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

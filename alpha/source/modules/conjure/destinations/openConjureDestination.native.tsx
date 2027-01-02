@@ -1,21 +1,21 @@
-// Module ID: 11032
-// Function ID: 11033
+// Module ID: 11033
+// Function ID: 11034
 // Name: openConjureDestination
-// Dependencies: [502, 7995, 8980, 5978, 11033, 11044, 5835, 11053, 2128, 11074, 2]
+// Dependencies: [502, 7995, 8980, 5978, 11034, 11045, 5835, 11053, 2128, 11074, 2]
 // Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureAppSettings, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
 
-// Module 11032 (openConjureDestination)
+// Module 11033 (openConjureDestination)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import Constants from "Constants" /* 8980 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 11033 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 11034 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const pinConjureApp = tmp(11044);
+const pinConjureApp = tmp(11045);
 const UserProfileSections = Constants.UserProfileSections;
 let result = size.fileFinishedImporting("modules/conjure/destinations/openConjureDestination.native.tsx");
 

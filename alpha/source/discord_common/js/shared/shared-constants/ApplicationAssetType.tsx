@@ -1,9 +1,9 @@
-// Module ID: 19873
-// Function ID: 19874
+// Module ID: 19885
+// Function ID: 19886
 // Name: ApplicationAssetType
 // Dependencies: [2]
 
-// Module 19873 (ApplicationAssetType)
+// Module 19885 (ApplicationAssetType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationAssetType.tsx");

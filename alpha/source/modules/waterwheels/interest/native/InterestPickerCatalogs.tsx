@@ -1,10 +1,10 @@
-// Module ID: 15926
-// Function ID: 15927
+// Module ID: 15930
+// Function ID: 15931
 // Name: InterestPickerCatalogs
 // Dependencies: [2]
 // Exports: getInterestPickerCatalog
 
-// Module 15926 (InterestPickerCatalogs)
+// Module 15930 (InterestPickerCatalogs)
 import size from "module_2" /* 2 */;
 
 let set;

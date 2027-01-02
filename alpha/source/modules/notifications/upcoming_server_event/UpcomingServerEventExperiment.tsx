@@ -1,10 +1,10 @@
-// Module ID: 18277
-// Function ID: 18278
+// Module ID: 18282
+// Function ID: 18283
 // Name: UpcomingServerEventExperiment
 // Dependencies: [1456, 2]
 // Exports: isEligibleForUpcomingServerEventNotifications, useUpcomingServerEventExperiment
 
-// Module 18277 (UpcomingServerEventExperiment)
+// Module 18282 (UpcomingServerEventExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

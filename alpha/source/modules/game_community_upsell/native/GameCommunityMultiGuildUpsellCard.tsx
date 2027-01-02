@@ -1,10 +1,10 @@
-// Module ID: 19151
-// Function ID: 19152
+// Module ID: 19176
+// Function ID: 19177
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5399, 5331, 5262, 1071, 21, 5398, 575, 504, 1419, 1453, 1503, 9205, 9204, 6801, 6805, 1114, 9032, 6122, 9591, 1189, 5926, 5940, 10251, 8274, 8088, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 5331, 5262, 1071, 21, 5398, 575, 504, 1419, 1453, 1503, 9205, 9204, 6801, 6805, 1114, 9032, 6122, 9592, 1189, 5926, 5940, 10252, 8274, 8088, 2]
 // Exports: default
 
-// Module 19151 (GameCommunityMultiGuildUpsellCard)
+// Module 19176 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -191,7 +191,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -262,7 +262,7 @@ export default function GameCommunityMultiGuildUpsellCard(guild) {
           closure_129_4(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp37) {
         onDismiss = tmp37;
         if (0 === c3) {

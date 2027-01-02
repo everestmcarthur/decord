@@ -1,21 +1,21 @@
-// Module ID: 10910
-// Function ID: 10911
+// Module ID: 10911
+// Function ID: 10912
 // Name: InstantInvite
-// Dependencies: [19, 17, 5253, 1392, 1071, 21, 5398, 575, 504, 7841, 10911, 10912, 5834, 1114, 10913, 1100, 10915, 7025, 5925, 7845, 5926, 10251, 8274, 10920, 10921, 10923, 10994, 10996, 2]
+// Dependencies: [19, 17, 5253, 1392, 1071, 21, 5398, 575, 504, 7841, 10912, 10913, 5834, 1114, 10914, 1100, 10916, 7025, 5925, 7845, 5926, 10252, 8274, 10921, 10922, 10924, 10995, 10997, 2]
 // Exports: LinkedChannelInvite
 
-// Module 10910 (InstantInvite)
+// Module 10911 (InstantInvite)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
-import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10913 */;
-import InstantInviteIconsDefault from "InstantInviteIcons" /* 10915 */;
-import InstantInviteCreatorDefault from "InstantInviteCreator" /* 10921 */;
-import InviteRolesDisplayDefault from "InviteRolesDisplay" /* 10994 */;
-import InstantInviteUsesLabelDefault from "InstantInviteUsesLabel" /* 10996 */;
+import ArrowSmallRightIcon from "ArrowSmallRightIcon" /* 10914 */;
+import InstantInviteIconsDefault from "InstantInviteIcons" /* 10916 */;
+import InstantInviteCreatorDefault from "InstantInviteCreator" /* 10922 */;
+import InviteRolesDisplayDefault from "InviteRolesDisplay" /* 10995 */;
+import InstantInviteUsesLabelDefault from "InstantInviteUsesLabel" /* 10997 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function InstantInvite(invite) {
   }
   const items = [invite];
   const memo = react.useMemo(() => closure_5(invite.channel), items);
-  let obj = invite(10923);
+  let obj = invite(10924);
   const items1 = [invite.roles];
   const inviteActions = obj.useInviteActions({ invite, onInviteRevoked });
   const memo1 = react.useMemo(() => {
@@ -78,10 +78,10 @@ const memoResult = react.memo(function InstantInvite(invite) {
       return closure_1_8(IconButton, obj);
     }
   };
-  items2[1] = closure_8(invite(10251).ContextMenu, obj4);
+  items2[1] = closure_8(invite(10252).ContextMenu, obj4);
   const items3 = [closure_9(Stack, obj2), , , ];
   const obj5 = { channel: memo, expiresAt: invite.getExpiresAt() };
-  const InstantInviteDetails = tmp4(10920).InstantInviteDetails;
+  const InstantInviteDetails = tmp4(10921).InstantInviteDetails;
   items3[1] = closure_8(InstantInviteDetails, obj5);
   if (tmp9Result) {
     const obj6 = { roleIds: memo1, guildId: id };
@@ -132,11 +132,11 @@ export function LinkedChannelInvite(channel) {
     application_id = linkedLobby.application_id;
   }
   const getOrFetchApplication = useGetOrFetchApplication(application_id);
-  const tmp2Result = channel(10911);
+  const tmp2Result = channel(10912);
   canUnlinkLobbyChannel = tmp2Result.useCanUnlinkLobbyChannel(channel);
   let str;
   const id = channel.id;
-  const tmp10 = canUnlinkLobbyChannel(10912);
+  const tmp10 = canUnlinkLobbyChannel(10913);
   if (getOrFetchApplication != null) {
     str = getOrFetchApplication.name;
   }
@@ -211,10 +211,10 @@ export function LinkedChannelInvite(channel) {
       return closure_1_8(IconButton, obj);
     }
   };
-  items4[1] = closure_8(channel(10251).ContextMenu, obj7);
-  items5 = [closure_9(Stack, obj6), closure_8(tmp2(10920).InstantInviteDetails, { channel }), ];
+  items4[1] = closure_8(channel(10252).ContextMenu, obj7);
+  items5 = [closure_9(Stack, obj6), closure_8(tmp2(10921).InstantInviteDetails, { channel }), ];
   const obj8 = { direction: "horizontal", align: "flex-end", children: closure_8(View, obj9) };
-  obj9 = { style: tmp.creatorWrapper, children: closure_8(canUnlinkLobbyChannel(10921), obj10) };
+  obj9 = { style: tmp.creatorWrapper, children: closure_8(canUnlinkLobbyChannel(10922), obj10) };
   const Stack2 = tmp2(5925).Stack;
   obj10 = { user: stateFromStores, guildId: channel.guild_id };
   items5[2] = closure_8(Stack2, obj8);

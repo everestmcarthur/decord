@@ -1,7 +1,7 @@
 // Module ID: 5249
 // Function ID: 5250
 // Name: EmbeddedActivitiesStore
-// Dependencies: [32, 502, 5250, 5302, 1392, 2153, 5582, 1071, 10134, 10135, 5320, 5584, 16625, 1109, 11246, 572, 11257, 11230, 1383, 2126, 504, 2]
+// Dependencies: [32, 502, 5250, 5302, 1392, 2153, 5582, 1071, 10135, 10136, 5320, 5584, 16630, 1109, 11246, 572, 11257, 11230, 1383, 2126, 504, 2]
 
 // Module 5249 (EmbeddedActivitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -10,8 +10,8 @@ import Server from "Server" /* 2126 */;
 import Constants2 from "Constants" /* 2153 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import getURLForApplicationDefault from "getURLForApplication" /* 5584 */;
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10134 */;
-import ContentClassificationReference from "ContentClassificationReference" /* 10135 */;
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10135 */;
+import ContentClassificationReference from "ContentClassificationReference" /* 10136 */;
 import getPlatformDefault from "getPlatform" /* 11230 */;
 import isVoiceEmbeddedActivityDefault from "isVoiceEmbeddedActivity" /* 11257 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -28,7 +28,7 @@ let embeddedActivitiesForLocationIncludingHidden, importDefault, set3;
 let c10;
 let c9;
 let set1;
-const f91549 = (item) => {
+const f91601 = (item) => {
   closure_1_33(item);
 };
 function participantFromServer(userId) {
@@ -749,7 +749,7 @@ const obj2 = {
     let item = guilds.forEach((activity_instances) => {
       activity_instances = activity_instances.activity_instances;
       if (activity_instances != null) {
-        const item = activity_instances.forEach(f91549);
+        const item = activity_instances.forEach(f91601);
       }
     });
     id = AuthenticationStore.getId();
@@ -779,7 +779,7 @@ const obj2 = {
   GUILD_CREATE: function handleGuildCreate(guild) {
     const activity_instances = guild.guild.activity_instances;
     if (activity_instances != null) {
-      const item = activity_instances.forEach(f91549);
+      const item = activity_instances.forEach(f91601);
     }
   },
   CHANNEL_DELETE: function handleChannelDelete(channel) {

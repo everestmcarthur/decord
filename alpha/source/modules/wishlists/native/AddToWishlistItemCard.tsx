@@ -1,10 +1,10 @@
-// Module ID: 16588
-// Function ID: 16589
+// Module ID: 16593
+// Function ID: 16594
 // Name: AddToWishlistItemCard
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5398, 575, 16586, 8982, 8974, 1259, 8994, 6117, 1114, 8983, 9063, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5398, 575, 16591, 8982, 8974, 1259, 8994, 6117, 1114, 8983, 9063, 2]
 // Exports: default
 
-// Module 16588 (AddToWishlistItemCard)
+// Module 16593 (AddToWishlistItemCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -85,7 +85,7 @@ export default function AddToWishlistItemCard(sku) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -150,7 +150,7 @@ export default function AddToWishlistItemCard(sku) {
           closure_128_7(false);
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp33) {
         analyticsLocations = tmp33;
         if (0 === c3) {

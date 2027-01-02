@@ -1,17 +1,17 @@
-// Module ID: 20701
-// Function ID: 20702
+// Module ID: 20714
+// Function ID: 20715
 // Name: MediaPlaybackPip
-// Dependencies: [32, 19, 17, 5250, 6334, 5340, 1392, 1071, 20486, 21, 20702, 5398, 575, 5917, 504, 6023, 9111, 5926, 20705, 5953, 6229, 7903, 1662, 5952, 1114, 9365, 7055, 10852, 1259, 17119, 5316, 12596, 20699, 9120, 8141, 2]
+// Dependencies: [32, 19, 17, 5250, 6334, 5340, 1392, 1071, 20499, 21, 20715, 5398, 575, 5917, 504, 6023, 9111, 5926, 20718, 5953, 6229, 7903, 1662, 5952, 1114, 9366, 7055, 10853, 1259, 17124, 5316, 12607, 20712, 9120, 8141, 2]
 // Exports: default
 
-// Module 20701 (MediaPlaybackPip)
+// Module 20714 (MediaPlaybackPip)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 17119 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20486 */;
-import CircularProgress from "CircularProgress" /* 20702 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 17124 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20499 */;
+import CircularProgress from "CircularProgress" /* 20715 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -152,7 +152,7 @@ function MediaInfo(message) {
         if (memo) {
           const obj6 = { style: { flex: 1 }, children: items3 };
           const obj7 = { spacing: 20, speed: 0.2, children: tmp14 };
-          items3 = [closure_15(message(20705).Marquee, obj7), ];
+          items3 = [closure_15(message(20718).Marquee, obj7), ];
           const obj8 = { start: { x: 0, y: 0 }, end: { x: 1, y: 0 }, locations: [0, 0.1, 0.2, 0.8, 0.9, 1], colors: items4, style: tmp.infoContainerGradient };
           items4 = [token, `${tmp5}CC`, `${tmp5}00`, `${tmp5}00`, `${tmp5}CC`, token];
           items3[1] = closure_15(first(5953), obj8);
@@ -249,12 +249,12 @@ function PiPControls(message) {
   let obj = { style: items3, children: items4 };
   items3 = [tmp.pipControls, animatedStyle];
   const View = _modDef1662.View;
-  items4 = [closure_15(message(9365).BackgroundBlurFill, { blurAmount: 0.05 }), , ];
+  items4 = [closure_15(message(9366).BackgroundBlurFill, { blurAmount: 0.05 }), , ];
   const obj2 = { disabled: !visible, style: items5, onPress: callback, accessible: true, accessibilityRole: "button", accessibilityLabel: stringResult, children: closure_15(message(7055).ArrowLargeLeftIcon, { size: "sm" }) };
   items5 = [, ];
   ({ pipButton: arr6[0], backButton: arr6[1] } = tmp);
   items4[1] = closure_15(closure_6, obj2);
-  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10852).XLargeIcon, { size: "sm" }) };
+  const obj3 = { disabled: !visible, style: items6, onPress: handleClosePip, accessible: true, accessibilityRole: "button", accessibilityLabel: string2Result, children: closure_15(message(10853).XLargeIcon, { size: "sm" }) };
   items6 = [, ];
   ({ pipButton: arr7[0], dismissButton: arr7[1] } = tmp);
   items4[2] = closure_15(closure_6, obj3);

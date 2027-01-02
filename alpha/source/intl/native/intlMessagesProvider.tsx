@@ -1,13 +1,13 @@
-// Module ID: 21554
-// Function ID: 21555
+// Module ID: 21567
+// Function ID: 21568
 // Name: intlMessagesProvider
-// Dependencies: [21555, 1154, 1114, 2]
+// Dependencies: [21568, 1154, 1114, 2]
 // Exports: default
 
-// Module 21554 (intlMessagesProvider)
+// Module 21567 (intlMessagesProvider)
 import intl2 from "intl" /* 1114 */;
 import _mod1154 from "module_1154" /* 1154 */;
-import react_nativeDefault from "react-native" /* 21555 */;
+import react_nativeDefault from "react-native" /* 21568 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("intl/native/intlMessagesProvider.tsx");

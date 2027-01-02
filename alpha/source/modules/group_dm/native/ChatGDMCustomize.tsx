@@ -1,9 +1,9 @@
-// Module ID: 10904
-// Function ID: 10905
+// Module ID: 10905
+// Function ID: 10906
 // Name: ChatGDMCustomize
-// Dependencies: [5, 32, 19, 17, 5250, 1071, 21, 5398, 575, 7519, 504, 6023, 6885, 1419, 10905, 8192, 1114, 6117, 10906, 7032, 5926, 7136, 5940, 10908, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 1071, 21, 5398, 575, 7519, 504, 6023, 6885, 1419, 10906, 8192, 1114, 6117, 10907, 7032, 5926, 7136, 5940, 10909, 2]
 
-// Module 10904 (ChatGDMCustomize)
+// Module 10905 (ChatGDMCustomize)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -195,7 +195,7 @@ const memoResult = react.memo(function ChatGDMCustomize(channelId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -301,7 +301,7 @@ const memoResult = react.memo(function ChatGDMCustomize(channelId) {
           c3 = 0;
           closure_129_10(false);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         const tmp31 = closure_129_4;
         if (tmp31) {

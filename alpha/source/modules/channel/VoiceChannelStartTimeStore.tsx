@@ -1,9 +1,9 @@
-// Module ID: 12496
-// Function ID: 12497
+// Module ID: 12507
+// Function ID: 12508
 // Name: VoiceChannelStartTimeStore
 // Dependencies: [5981, 1088, 504, 1092, 572, 2]
 
-// Module 12496 (VoiceChannelStartTimeStore)
+// Module 12507 (VoiceChannelStartTimeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

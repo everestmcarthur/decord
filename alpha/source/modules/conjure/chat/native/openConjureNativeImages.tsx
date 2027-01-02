@@ -79,7 +79,7 @@ let obj = function _openConjureNativeImageUris() {
                         } else if (arg0 === 2) {
                           return { value, done: true };
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else {
                         try {
@@ -101,7 +101,7 @@ let obj = function _openConjureNativeImageUris() {
                               tmp = undefined;
                               c5 = 1;
                               c6 = 1;
-                              return { value: "formatToPlainString", done: true };
+                              return { value: "Set", done: true };
                             }
                           } else {
                             let obj5;
@@ -167,7 +167,7 @@ let obj = function _openConjureNativeImageUris() {
         const openMediaModal = tmp9.openMediaModal;
         openMediaModal(obj);
       }
-      await "JSON";
+      await "Icon";
       if (arg0 === 1) {
         throw value;
       }
@@ -177,7 +177,7 @@ let obj = function _openConjureNativeImageUris() {
       if (closure_2 === undefined) {
         const obj4 = {};
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -203,7 +203,7 @@ obj = function _openConjureNativeImages() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -243,7 +243,7 @@ obj = function _openConjureNativeImages() {
                                   const obj2 = { value, done: true };
                                   return obj2;
                                 } else {
-                                  return { value: "JSON", done: null };
+                                  return { value: "Icon", done: null };
                                 }
                               } else {
                                 try {
@@ -265,7 +265,7 @@ obj = function _openConjureNativeImages() {
                                       ({ id: c0, alt: c1 } = closure_0);
                                       c4 = 1;
                                       c5 = 1;
-                                      return { value: "formatToPlainString", done: true };
+                                      return { value: "Set", done: true };
                                     }
                                   } else if (1 === c4) {
                                     if (arg0 === 1) {
@@ -314,7 +314,7 @@ obj = function _openConjureNativeImages() {
           } else if (1 === tmp4) {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (2 === tmp4) {
             if (arg0 === 1) {
               c7 = 3;
@@ -325,7 +325,7 @@ obj = function _openConjureNativeImages() {
               return obj5;
             } else {
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (arg0 === 1) {
             c7 = 3;
@@ -373,7 +373,7 @@ obj = function _openConjureNativeAttachment() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -401,7 +401,7 @@ obj = function _openConjureNativeAttachment() {
             closure_3 = undefined;
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c7) {
           if (arg0 === 1) {
@@ -452,7 +452,7 @@ obj = function _openConjureNativeAttachment() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp20) {
         closure_5 = tmp20;
@@ -487,7 +487,7 @@ obj = function _openConjureNativeVideo() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -514,7 +514,7 @@ obj = function _openConjureNativeVideo() {
           } else if (1 === tmp4) {
             c4 = 0;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -531,7 +531,7 @@ obj = function _openConjureNativeVideo() {
             const obj6 = closure_131_0(closure_131_2[2]);
             obj6.openMediaModal(obj7);
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp9) {
           tmp10 = c4;

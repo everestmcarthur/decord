@@ -1,10 +1,10 @@
-// Module ID: 14538
-// Function ID: 14539
+// Module ID: 14542
+// Function ID: 14543
 // Name: GiftingBadgeConstants
 // Dependencies: [9096, 2]
 // Exports: getNextTierForProgress, getRemainingGiftsToNextTier, getTierForProgress
 
-// Module 14538 (GiftingBadgeConstants)
+// Module 14542 (GiftingBadgeConstants)
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;
 import size from "module_2" /* 2 */;
 

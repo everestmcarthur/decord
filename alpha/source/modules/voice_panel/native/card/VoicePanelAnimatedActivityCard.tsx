@@ -1,9 +1,9 @@
-// Module ID: 20594
-// Function ID: 20595
+// Module ID: 20607
+// Function ID: 20608
 // Name: VoicePanelAnimatedActivityCard
-// Dependencies: [32, 19, 5249, 10142, 5250, 12262, 12260, 1071, 2153, 11221, 21, 5398, 575, 12261, 11363, 504, 20595, 10160, 7841, 13718, 7835, 7862, 11789, 16625, 1662, 1715, 10132, 7190, 2154, 1503, 10127, 20596, 14916, 20597, 20598, 20602, 5431, 2]
+// Dependencies: [32, 19, 5249, 10143, 5250, 12273, 12271, 1071, 2153, 11221, 21, 5398, 575, 12272, 11363, 504, 20608, 10161, 7841, 13725, 7835, 7862, 11800, 16630, 1662, 1715, 10133, 7190, 2154, 1503, 10128, 20609, 14920, 20610, 20611, 20615, 5431, 2]
 
-// Module 20594 (VoicePanelAnimatedActivityCard)
+// Module 20607 (VoicePanelAnimatedActivityCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useWindowDimensions from "useWindowDimensions" /* 1503 */;
@@ -12,15 +12,15 @@ import Constants2 from "Constants" /* 2153 */;
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import native from "native" /* 5431 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import fetchShelf from "fetchShelf" /* 10160 */;
+import fetchShelf from "fetchShelf" /* 10161 */;
 import Constants3 from "Constants" /* 11221 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12260 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12271 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10142 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10143 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 11418
-// Function ID: 11419
+// Module ID: 11415
+// Function ID: 11416
 // Name: conjureArchiveLimits
 // Dependencies: [1114, 4499, 11171, 2]
 // Exports: describeConjureArchiveSizeRejection, isConjureArchiveFileName
 
-// Module 11418 (conjureArchiveLimits)
+// Module 11415 (conjureArchiveLimits)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureAttachmentTypes from "ConjureAttachmentTypes" /* 11171 */;

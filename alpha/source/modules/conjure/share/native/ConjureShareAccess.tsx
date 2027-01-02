@@ -1,10 +1,10 @@
-// Module ID: 13081
-// Function ID: 13082
+// Module ID: 13092
+// Function ID: 13093
 // Name: ConjureShareAccess
-// Dependencies: [19, 17, 21, 5398, 575, 13082, 5835, 11164, 2128, 11164, 1114, 4499, 7114, 7023, 13087, 5925, 5926, 5940, 7869, 6116, 9210, 7035, 6131, 13091, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13093, 5835, 11164, 2128, 11164, 1114, 4499, 7114, 7023, 13098, 5925, 5926, 5940, 7869, 6116, 9210, 7035, 6131, 13102, 2]
 // Exports: default
 
-// Module 13081 (ConjureShareAccess)
+// Module 13092 (ConjureShareAccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -58,7 +58,7 @@ function PublicLinkRows(link) {
   items2 = [closure_5(TableRow, obj2), ];
   const obj4 = { icon: closure_5(TableRowIcon2, obj5), label: intl3.string(link(1114).t.RDE0Sc), disabled, onPress: callback1 };
   const TableRow2 = link(7023).TableRow;
-  obj5 = { IconComponent: link(13091).ShareIcon };
+  obj5 = { IconComponent: link(13102).ShareIcon };
   TableRowIcon2 = link(7035).TableRowIcon;
   intl3 = link(1114).intl;
   items2[1] = closure_5(TableRow2, obj4);

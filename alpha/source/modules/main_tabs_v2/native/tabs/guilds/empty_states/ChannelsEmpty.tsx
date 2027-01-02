@@ -1,18 +1,18 @@
-// Module ID: 19124
-// Function ID: 19125
+// Module ID: 19147
+// Function ID: 19148
 // Name: ChannelsEmpty
-// Dependencies: [19, 17, 5330, 1071, 21, 5398, 5926, 575, 563, 9448, 9405, 12337, 8423, 1189, 19125, 1114, 6122, 19126, 5941, 2]
+// Dependencies: [19, 17, 5330, 1071, 21, 5398, 5926, 575, 563, 9449, 9406, 12348, 8423, 1189, 19148, 1114, 6122, 19149, 5941, 2]
 
-// Module 19124 (ChannelsEmpty)
+// Module 19147 (ChannelsEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9405 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19125 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19126 */;
+import CreateChannelModalActionCreatorsDefault from "CreateChannelModalActionCreators" /* 9406 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9449 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19148 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19149 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function ChannelsEmpty(guild) {
   }, items3);
   const obj3 = { style: items4, children: items5 };
   items4 = [tmp.wrapper, ];
-  const obj2 = guild(12337);
+  const obj2 = guild(12348);
   items4[1] = { paddingBottom: obj2.useYouBarTotalHeight(16) };
   ({ paddingBottom: obj2.useYouBarTotalHeight(16) });
   if (canCustomizeGuild) {

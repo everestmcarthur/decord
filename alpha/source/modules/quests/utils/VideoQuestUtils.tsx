@@ -1,24 +1,24 @@
-// Module ID: 10103
-// Function ID: 10104
+// Module ID: 10104
+// Function ID: 10105
 // Name: VideoQuestUtils
-// Dependencies: [5740, 9899, 9901, 1071, 9906, 9935, 9946, 1114, 9938, 5543, 2, 10104]
+// Dependencies: [5740, 9900, 9902, 1071, 9907, 9936, 9947, 1114, 9939, 5543, 2, 10105]
 // Exports: computeMaxSeekableTime, formatVideoProgressRatio, getVideoOrientation, getVideoQuestModalKey, getVideoQuestProgressRemainingAccessibilityLabel, handleVideoQuestModalClose, isValidDuration, isVideoQuestProgressing, sendVideoProgress
 
-// Module 10103 (VideoQuestUtils)
+// Module 10104 (VideoQuestUtils)
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9906 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9946 */;
-import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10104 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9907 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9947 */;
+import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10105 */;
 import NetworkStore from "NetworkStore" /* 5740 */;
-import QuestStore from "QuestStore" /* 9899 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9901 */;
+import QuestStore from "QuestStore" /* 9900 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9902 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const NavigationRouteUtils = tmp(5543);
-const QuestActionCreators = tmp(9935);
+const QuestActionCreators = tmp(9936);
 const AnalyticEvents = Constants.AnalyticEvents;
 const portrait = "portrait";
 const result = size.fileFinishedImporting("modules/quests/utils/VideoQuestUtils.tsx");
@@ -169,7 +169,7 @@ export function handleVideoQuestModalClose(arg0) {
         isQuestExpiredResult = null != completedAt1;
       }
       if (!isQuestExpiredResult) {
-        const tmp5Result = tmp5(9935);
+        const tmp5Result = tmp5(9936);
         tmp5Result.updateVideoProgress(quest.id, maxTimestampSec);
       }
     }

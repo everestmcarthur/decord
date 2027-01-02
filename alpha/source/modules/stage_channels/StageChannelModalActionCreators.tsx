@@ -1,7 +1,7 @@
 // Module ID: 8178
 // Function ID: 8179
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 5987, 5250, 5262, 5330, 5302, 5257, 8179, 15682, 6801, 15683, 6240, 5988, 12740, 15684, 2]
+// Dependencies: [5, 5987, 5250, 5262, 5330, 5302, 5257, 8179, 15686, 6801, 15687, 6240, 5988, 12751, 15688, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
 // Module 8178 (StageChannelModalActionCreators)
@@ -51,7 +51,7 @@ let obj = function _connectOrLurkStage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -77,7 +77,7 @@ let obj = function _connectOrLurkStage() {
             value2 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

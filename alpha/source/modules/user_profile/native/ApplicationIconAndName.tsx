@@ -1,10 +1,10 @@
-// Module ID: 14266
-// Function ID: 14267
+// Module ID: 14273
+// Function ID: 14274
 // Name: ApplicationIconAndName
 // Dependencies: [21, 5398, 575, 1189, 5926, 2]
 // Exports: default
 
-// Module 14266 (ApplicationIconAndName)
+// Module 14273 (ApplicationIconAndName)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Fragment from "Fragment" /* 21 */;

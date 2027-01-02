@@ -1,10 +1,10 @@
-// Module ID: 11565
-// Function ID: 11566
+// Module ID: 11576
+// Function ID: 11577
 // Name: ChannelActionSheetUtils
 // Dependencies: [6014, 7869, 6116, 2]
 // Exports: copyGuildChannelOrThreadLink
 
-// Module 11565 (ChannelActionSheetUtils)
+// Module 11576 (ChannelActionSheetUtils)
 import ChannelUtils from "ChannelUtils" /* 6014 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;

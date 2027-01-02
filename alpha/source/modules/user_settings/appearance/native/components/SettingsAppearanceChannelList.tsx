@@ -1,17 +1,17 @@
-// Module ID: 18036
-// Function ID: 18037
+// Module ID: 18041
+// Function ID: 18042
 // Name: SettingsAppearanceChannelList
-// Dependencies: [19, 17, 21, 5398, 575, 18037, 18038, 18039, 1662, 1114, 18045, 7793, 18048, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 18042, 18043, 18044, 1662, 1114, 18050, 7793, 18053, 2]
 // Exports: default
 
-// Module 18036 (SettingsAppearanceChannelList)
+// Module 18041 (SettingsAppearanceChannelList)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import SettingsAppearanceChannelRowItemDefault from "SettingsAppearanceChannelRowItem" /* 18037 */;
-import SettingsAppearanceMessagesHeaderItemDefault from "SettingsAppearanceMessagesHeaderItem" /* 18038 */;
-import SettingsAppearanceActivityCardsItemDefault from "SettingsAppearanceActivityCardsItem" /* 18039 */;
-import SettingsAppearanceGradientBackgroundDefault from "SettingsAppearanceGradientBackground" /* 18045 */;
-import SettingsAppearanceChannelListPreviewNitroUpsellDefault from "SettingsAppearanceChannelListPreviewNitroUpsell" /* 18048 */;
+import SettingsAppearanceChannelRowItemDefault from "SettingsAppearanceChannelRowItem" /* 18042 */;
+import SettingsAppearanceMessagesHeaderItemDefault from "SettingsAppearanceMessagesHeaderItem" /* 18043 */;
+import SettingsAppearanceActivityCardsItemDefault from "SettingsAppearanceActivityCardsItem" /* 18044 */;
+import SettingsAppearanceGradientBackgroundDefault from "SettingsAppearanceGradientBackground" /* 18050 */;
+import SettingsAppearanceChannelListPreviewNitroUpsellDefault from "SettingsAppearanceChannelListPreviewNitroUpsell" /* 18053 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

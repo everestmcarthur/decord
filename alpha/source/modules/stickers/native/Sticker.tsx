@@ -1,10 +1,10 @@
-// Module ID: 11665
-// Function ID: 11666
+// Module ID: 11676
+// Function ID: 11677
 // Name: Sticker
 // Dependencies: [19, 17, 1194, 21, 6327, 6721, 1114, 8681, 6122, 5405, 7800, 7801, 2]
 // Exports: default, getStickerAssetUrl
 
-// Module 11665 (Sticker)
+// Module 11676 (Sticker)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;

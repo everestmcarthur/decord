@@ -1,10 +1,10 @@
-// Module ID: 10258
-// Function ID: 10259
+// Module ID: 10259
+// Function ID: 10260
 // Name: ForLaterMessageRow
-// Dependencies: [19, 17, 21, 5398, 575, 6215, 5226, 8589, 10259, 1383, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6215, 5226, 8589, 10260, 1383, 2]
 // Exports: ForLaterMessageRow
 
-// Module 10258 (ForLaterMessageRow)
+// Module 10259 (ForLaterMessageRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

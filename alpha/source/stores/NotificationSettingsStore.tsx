@@ -1,9 +1,9 @@
-// Module ID: 11589
-// Function ID: 11590
+// Module ID: 11600
+// Function ID: 11601
 // Name: NotificationSettingsStore
 // Dependencies: [1071, 1383, 504, 572, 2]
 
-// Module 11589 (NotificationSettingsStore)
+// Module 11600 (NotificationSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

@@ -1,10 +1,10 @@
-// Module ID: 17605
-// Function ID: 17606
+// Module ID: 17610
+// Function ID: 17611
 // Name: FamilyCenterModalDecline
-// Dependencies: [19, 17, 21, 5398, 575, 13293, 5974, 6116, 1114, 13289, 38, 8216, 8218, 17601, 8095, 5926, 2935, 17566, 13012, 6258, 5940, 7051, 12850, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13304, 5974, 6116, 1114, 13300, 38, 8216, 8218, 17606, 8095, 5926, 2935, 17571, 13023, 6258, 5940, 7051, 12861, 2]
 // Exports: default
 
-// Module 17605 (FamilyCenterModalDecline)
+// Module 17610 (FamilyCenterModalDecline)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
@@ -36,7 +36,7 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   otherUser = otherUser.otherUser;
   let declineLinkRequest;
   const tmp = closure_7();
-  const tmp2 = declineLinkRequest(13293)();
+  const tmp2 = declineLinkRequest(13304)();
   const callback = react.useCallback(() => {
     const arr = declineLinkRequest(dependencyMap[6]);
     arr.pop();
@@ -47,7 +47,7 @@ function FamilyCenterModalDeclineScreen(otherUser) {
     const intl = otherUser(dependencyMap[8]).intl;
     presentFailedToast(intl.string(otherUser(dependencyMap[8]).t.R0RpRX));
   }, []);
-  const obj = otherUser(13289);
+  const obj = otherUser(13300);
   const familyCenterActions = obj.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   declineLinkRequest = familyCenterActions.declineLinkRequest;
   const isDeclineLoading = familyCenterActions.isDeclineLoading;
@@ -62,13 +62,13 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   const obj4 = { style: tmp.header, children: items1 };
   const ModalContent = otherUser(8218).ModalContent;
   const obj5 = { otherUser, iconSrc: declineLinkRequest(8095) };
-  const tmp8 = declineLinkRequest(17601);
+  const tmp8 = declineLinkRequest(17606);
   items1 = [closure_5(tmp8, obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(declineLinkRequest(2935).teIRCR) };
   const Text = otherUser(5926).Text;
   intl = otherUser(1114).intl;
   items1[1] = closure_5(Text, obj6);
-  items1[2] = closure_5(declineLinkRequest(17566), { user: otherUser });
+  items1[2] = closure_5(declineLinkRequest(17571), { user: otherUser });
   items2 = [closure_6(View, obj4), ];
   const obj7 = { style: tmp.body, children: items3 };
   const obj8 = { style: tmp.noticeHeader, variant: "body-sm/medium", color: "mobile-text-heading-primary", children: intl2.string(declineLinkRequest(2935).cXgKMD) };
@@ -82,7 +82,7 @@ function FamilyCenterModalDeclineScreen(otherUser) {
   items2[1] = closure_6(View, obj7);
   items4 = [closure_6(ModalContent, obj3), ];
   const obj10 = { children: closure_6(ButtonGroup, obj11) };
-  const ModalFooter = otherUser(13012).ModalFooter;
+  const ModalFooter = otherUser(13023).ModalFooter;
   obj11 = { children: items5 };
   ButtonGroup = otherUser(6258).ButtonGroup;
   const obj12 = { variant: "destructive", disabled: isDeclineLoading, loading: isDeclineLoading, text: intl4.string(declineLinkRequest(2935).dKxFcn), onPress: callback2 };
@@ -132,7 +132,7 @@ export default function FamilyCenterModalDecline(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "DECLINE", screens: memo, headerBackTitle: intl.string(otherUser(1114).t["13/7kX"]) };
-  const Modal = otherUser(12850).Modal;
+  const Modal = otherUser(12861).Modal;
   intl = otherUser(1114).intl;
   return closure_5(Modal, obj);
 };

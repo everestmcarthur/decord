@@ -1,14 +1,14 @@
-// Module ID: 20517
-// Function ID: 20518
+// Module ID: 20530
+// Function ID: 20531
 // Name: ActivityPanelSystemUIManager
-// Dependencies: [19, 5582, 21, 20497, 1383, 10137, 10139, 2]
+// Dependencies: [19, 5582, 21, 20510, 1383, 10138, 10140, 2]
 
-// Module 20517 (ActivityPanelSystemUIManager)
+// Module 20530 (ActivityPanelSystemUIManager)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import StatusBarDefault from "StatusBar" /* 10137 */;
-import HomeIndicatorDefault from "HomeIndicator" /* 10139 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20497 */;
+import StatusBarDefault from "StatusBar" /* 10138 */;
+import HomeIndicatorDefault from "HomeIndicator" /* 10140 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20510 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 20035
-// Function ID: 20036
+// Module ID: 20048
+// Function ID: 20049
 // Name: Separators
 // Dependencies: [19, 17, 9307, 21, 5398, 2]
 // Exports: CardVerticalSeparator, MediaVerticalSeparator, MessageVerticalSeparator
 
-// Module 20035 (Separators)
+// Module 20048 (Separators)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

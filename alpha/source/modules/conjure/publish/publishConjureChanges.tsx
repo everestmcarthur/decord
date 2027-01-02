@@ -1,10 +1,10 @@
-// Module ID: 19701
-// Function ID: 19702
+// Module ID: 19713
+// Function ID: 19714
 // Name: publishConjureChanges
-// Dependencies: [5, 11159, 560, 7990, 11090, 19702, 11161, 19703, 1114, 4499, 2]
+// Dependencies: [5, 11159, 560, 7990, 11090, 19714, 11161, 19715, 1114, 4499, 2]
 // Exports: publishConjureChanges, useConjurePublishStarting
 
-// Module 19701 (publishConjureChanges)
+// Module 19713 (publishConjureChanges)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjurePendingViewPlacementStore from "ConjurePendingViewPlacementStore" /* 11159 */;
 import module_560 from "module_560" /* 560 */;
@@ -42,7 +42,7 @@ let obj = function _publishConjureChanges() {
       let c0;
       let c1;
       function allowBotPermissions(c0, c4) {
-        const f150236 = (arg0, arg1) => {
+        const f150388 = (arg0, arg1) => {
           const timeout = setTimeout(() => {
             const error = new Error("Timed out allowing bot permissions");
             return closure_0(error);
@@ -51,8 +51,8 @@ let obj = function _publishConjureChanges() {
         const items = [, ];
         obj = closure_1_0(closure_1_2[3]);
         items[0] = obj.approveConjureBotPermissions(c0, c4);
-        items[1] = new Promise(f150236);
-        new Promise(f150236);
+        items[1] = new Promise(f150388);
+        new Promise(f150388);
         const raceResult = race(items);
         return raceResult.finally(() => clearTimeout(closure_0));
       }
@@ -234,11 +234,11 @@ let obj = function _publishConjureChanges() {
         c12 = 0;
         closure_138_6(c0, false);
       }
-      await "JSON";
+      await "Icon";
       appChannelRenames = tmp;
       ({ projectId: c0, publishOptions: c1, entryPoint: c2 } = closure_0);
       _null = closure_1;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

@@ -1,11 +1,11 @@
-// Module ID: 14176
-// Function ID: 14177
+// Module ID: 14183
+// Function ID: 14184
 // Name: useGuildPowerupOnDeactivate
-// Dependencies: [19, 14170, 2]
+// Dependencies: [19, 14177, 2]
 // Exports: default
 
-// Module 14176 (useGuildPowerupOnDeactivate)
-import useGuildPowerupOnToggleDefault from "useGuildPowerupOnToggle" /* 14170 */;
+// Module 14183 (useGuildPowerupOnDeactivate)
+import useGuildPowerupOnToggleDefault from "useGuildPowerupOnToggle" /* 14177 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

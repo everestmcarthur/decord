@@ -1,9 +1,9 @@
-// Module ID: 16260
-// Function ID: 16261
+// Module ID: 16264
+// Function ID: 16265
 // Name: ConjureServerProjectActivityStore
 // Dependencies: [504, 572, 2]
 
-// Module 16260 (ConjureServerProjectActivityStore)
+// Module 16264 (ConjureServerProjectActivityStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -16,8 +16,8 @@ let map = new Map();
 let set = new Set();
 const Store = get_initializedDefault.Store;
 class ConjureServerProjectActivityStore extends Store {
-  getTurnStartedAt(arg0) {
-    let value = map.get(arg0);
+  getTurnStartedAt(id) {
+    let value = map.get(id);
     if (value == null) {
       value = null;
     }

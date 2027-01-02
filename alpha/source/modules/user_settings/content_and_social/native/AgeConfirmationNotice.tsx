@@ -1,17 +1,17 @@
-// Module ID: 17493
-// Function ID: 17494
+// Module ID: 17498
+// Function ID: 17499
 // Name: AgeConfirmationNotice
-// Dependencies: [19, 17, 8185, 21, 8514, 17347, 6114, 2198, 8208, 6063, 575, 8271, 1114, 5926, 2]
+// Dependencies: [19, 17, 8185, 21, 8514, 17352, 6114, 2198, 8208, 6063, 575, 8271, 1114, 5926, 2]
 // Exports: default
 
-// Module 17493 (AgeConfirmationNotice)
+// Module 17498 (AgeConfirmationNotice)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinkingDefault from "Linking" /* 6114 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17347 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17352 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 8185 */;
 import size from "module_2" /* 2 */;

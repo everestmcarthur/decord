@@ -1,10 +1,10 @@
-// Module ID: 15578
-// Function ID: 15579
+// Module ID: 15582
+// Function ID: 15583
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 11034, 8980, 21, 5398, 575, 2161, 7023, 2162, 8391, 6122, 13998, 7519, 7586, 504, 15579, 8044, 15580, 9816, 15583, 15581, 15582, 11035, 5407, 1114, 5919, 9095, 9883, 5835, 15577, 7819, 7818, 7587, 6868, 5926, 7592, 2]
+// Dependencies: [32, 19, 17, 502, 11035, 8980, 21, 5398, 575, 2161, 7023, 2162, 8391, 6122, 14005, 7519, 7586, 504, 15583, 8044, 15584, 9817, 15587, 15585, 15586, 11036, 5407, 1114, 5919, 9095, 9884, 5835, 15581, 7819, 7818, 7587, 6868, 5926, 7592, 2]
 // Exports: default
 
-// Module 15578 (UserProfileAddGameActionSheet)
+// Module 15582 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -16,14 +16,14 @@ import TableRow2 from "TableRow" /* 7023 */;
 import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8044 */;
 import Constants from "Constants" /* 8980 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9095 */;
-import _extends from "_extends" /* 9883 */;
-import WidgetUtils from "WidgetUtils" /* 11035 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13998 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15577 */;
+import _extends from "_extends" /* 9884 */;
+import WidgetUtils from "WidgetUtils" /* 11036 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 14005 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15581 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 11034 */;
+import WidgetStore from "WidgetStore" /* 11035 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

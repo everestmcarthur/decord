@@ -1,14 +1,14 @@
-// Module ID: 13003
-// Function ID: 13004
+// Module ID: 13014
+// Function ID: 13015
 // Name: useTrackGameOrganizationInviteJoinImpression
-// Dependencies: [12160, 13004, 5933, 1267, 12993, 2]
+// Dependencies: [12171, 13015, 5933, 1267, 13004, 2]
 // Exports: default
 
-// Module 13003 (useTrackGameOrganizationInviteJoinImpression)
+// Module 13014 (useTrackGameOrganizationInviteJoinImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
-import useGameOrganizationCharacterModeNameDefault from "useGameOrganizationCharacterModeName" /* 13004 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12160 */;
+import useGameOrganizationCharacterModeNameDefault from "useGameOrganizationCharacterModeName" /* 13015 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12171 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -41,7 +41,7 @@ export default function useTrackGameOrganizationInviteJoinImpression(arg0) {
   if (null != invite) {
     if (null != step) {
       const obj2 = { step, account_link_required: accountLinkRequired, join_status: tmp10, join_failure_reason: tmp13, guild_join_status: tmp16 };
-      const merged = Object.assign(tmp(12993)(invite, tmp3Result));
+      const merged = Object.assign(tmp(13004)(invite, tmp3Result));
       tmp10 = undefined;
       if (null != result) {
         tmp10 = React3[result.joinStatus];

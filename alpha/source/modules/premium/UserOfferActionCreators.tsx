@@ -58,7 +58,7 @@ let obj = function _fetchUserOffer() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "diversity" };
+                obj5 = { offerId: "DARK" };
               }
               offerId = undefined;
               payment_gateway = undefined;
@@ -100,7 +100,7 @@ let obj = function _fetchUserOffer() {
               error = undefined;
               c13 = 1;
               c14 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c13) {
             if (arg0 === 1) {
@@ -261,7 +261,7 @@ obj = function _fetchExistingChurnDiscountOffer() {
     await HTTP.get(obj4);
     const obj6 = closure_130_1(closure_130_2[7]);
     obj6.dispatch({ type: "BILLING_USER_OFFER_FETCH_FAIL" });
-    await "JSON";
+    await "Icon";
     const offer = arg1.body.offer;
     let c0 = offer;
     if (offer == null) {

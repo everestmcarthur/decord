@@ -1,9 +1,9 @@
-// Module ID: 20923
-// Function ID: 20924
+// Module ID: 20936
+// Function ID: 20937
 // Name: SelectedChannelManager
 // Dependencies: [2140, 5302, 5768, 1071, 7786, 9205, 6240, 1100, 572, 2]
 
-// Module 20923 (SelectedChannelManager)
+// Module 20936 (SelectedChannelManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import SelectedChannelStore2 from "SelectedChannelStore" /* 5302 */;

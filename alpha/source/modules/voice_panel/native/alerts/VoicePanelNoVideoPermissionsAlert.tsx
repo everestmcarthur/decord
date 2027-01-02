@@ -1,10 +1,10 @@
-// Module ID: 19348
-// Function ID: 19349
+// Module ID: 19373
+// Function ID: 19374
 // Name: VoicePanelNoVideoPermissionsAlert
 // Dependencies: [19, 21, 5852, 5852, 1114, 2]
 // Exports: default
 
-// Module 19348 (VoicePanelNoVideoPermissionsAlert)
+// Module 19373 (VoicePanelNoVideoPermissionsAlert)
 import Fragment from "Fragment" /* 21 */;
 import intl4 from "intl" /* 1114 */;
 import AlertModal2 from "AlertModal" /* 5852 */;

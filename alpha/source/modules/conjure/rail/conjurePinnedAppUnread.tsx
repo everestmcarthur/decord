@@ -1,10 +1,10 @@
-// Module ID: 11048
-// Function ID: 11049
+// Module ID: 11049
+// Function ID: 11050
 // Name: conjurePinnedAppUnread
 // Dependencies: [2174, 5250, 5577, 5552, 7995, 8041, 504, 2]
 // Exports: getPinnedConjureAppDmChannelIds, useConjurePinnedAppDmState
 
-// Module 11048 (conjurePinnedAppUnread)
+// Module 11049 (conjurePinnedAppUnread)
 import conjureAppInServer from "conjureAppInServer" /* 8041 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

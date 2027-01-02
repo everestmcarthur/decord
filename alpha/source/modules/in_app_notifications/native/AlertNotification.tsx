@@ -1,10 +1,10 @@
-// Module ID: 11688
-// Function ID: 11689
+// Module ID: 11699
+// Function ID: 11700
 // Name: AlertNotification
-// Dependencies: [19, 17, 21, 6874, 9032, 575, 5398, 11608, 1114, 5966, 11659, 8272, 11623, 2]
+// Dependencies: [19, 17, 21, 6874, 9032, 575, 5398, 11619, 1114, 5966, 11670, 8272, 11634, 2]
 // Exports: default
 
-// Module 11688 (AlertNotification)
+// Module 11699 (AlertNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -40,7 +40,7 @@ export default function AlertNotification(notification) {
   const guild = notification.guild;
   const key = notification.key;
   const tmp = closure_9();
-  let obj = channel(11608);
+  let obj = channel(11619);
   const incidentData = obj.useGuildIncidentsState(key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
@@ -70,9 +70,9 @@ export default function AlertNotification(notification) {
     const obj = transitionToChannel;
     obj.transitionToChannel(channel.id, { navigationReplace: true });
   }, items1);
-  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(11623).SystemMessageText, { text: stringResult }), onPress: callback, notification };
+  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(11634).SystemMessageText, { text: stringResult }), onPress: callback, notification };
   obj3 = { children: items3 };
-  const NotificationPressable = tmp2(11659).NotificationPressable;
+  const NotificationPressable = tmp2(11670).NotificationPressable;
   const obj4 = { cutouts: items2, children: closure_5(guild(6874), { guild, selected: false }) };
   items2 = [size];
   const tmp8 = guild(9032);

@@ -1,7 +1,7 @@
 // Module ID: 11054
 // Function ID: 11055
 // Name: useConjurePatchNotesComposer
-// Dependencies: [5, 32, 19, 5329, 5403, 504, 7906, 10181, 11055, 11056, 8829, 6229, 2]
+// Dependencies: [5, 32, 19, 5329, 5403, 504, 7906, 10182, 11055, 11056, 8829, 6229, 2]
 // Exports: default
 
 // Module 11054 (useConjurePatchNotesComposer)
@@ -119,7 +119,7 @@ export default function useConjurePatchNotesComposer(projectId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c2;
@@ -147,7 +147,7 @@ export default function useConjurePatchNotesComposer(projectId) {
               c2 = 0;
               if (closure_129_0.cancelled) {
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 closure_1_10(false);
                 closure_1_11(true);
@@ -180,7 +180,7 @@ export default function useConjurePatchNotesComposer(projectId) {
                 }
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp38) {
             if (0 === c2) {
@@ -235,7 +235,7 @@ export default function useConjurePatchNotesComposer(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

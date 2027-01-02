@@ -1,10 +1,10 @@
-// Module ID: 15988
-// Function ID: 15989
+// Module ID: 15992
+// Function ID: 15993
 // Name: GuildRoleSubscriptionsExperimentUtils
 // Dependencies: [5262, 1071, 563, 2]
 // Exports: hasEnabledMonetization, isGuildEligibleForTierTemplates, useGuildEligibleForTierTemplates
 
-// Module 15988 (GuildRoleSubscriptionsExperimentUtils)
+// Module 15992 (GuildRoleSubscriptionsExperimentUtils)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;

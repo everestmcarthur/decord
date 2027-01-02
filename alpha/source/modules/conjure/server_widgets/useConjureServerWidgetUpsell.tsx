@@ -1,17 +1,17 @@
-// Module ID: 16514
-// Function ID: 16515
+// Module ID: 16518
+// Function ID: 16519
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 5, 19, 7991, 1234, 5262, 1392, 8066, 11041, 5231, 1198, 510, 16515, 16520, 504, 5490, 8030, 15579, 8046, 15644, 7841, 11042, 16521, 16522, 1114, 4499, 5791, 11028, 2]
+// Dependencies: [32, 5, 19, 7991, 1234, 5262, 1392, 8066, 11042, 5231, 1198, 510, 16519, 16524, 504, 5490, 8030, 15583, 8046, 15648, 7841, 11043, 16525, 16526, 1114, 4499, 5791, 11029, 2]
 // Exports: dismissServerWidgetUpsell, useConjureCopyWidgetUpsellCard, useConjureCopyWidgetUpsellOffers, useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffers
 
-// Module 16514 (useConjureServerWidgetUpsell)
+// Module 16518 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7991 */;
-import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 11042 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15579 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 16515 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16520 */;
+import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 11043 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15583 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 16519 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16524 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -19,7 +19,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureRemixStore from "ConjureRemixStore" /* 8066 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11041 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11042 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -85,7 +85,7 @@ let obj = function _migrateLegacyServerWidgetUpsellDismissals() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -149,7 +149,7 @@ let obj = function _migrateLegacyServerWidgetUpsellDismissals() {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -277,7 +277,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else {
               try {
@@ -307,7 +307,7 @@ export function useConjureServerWidgetUpsellOffers() {
                 } else {
                   closure_1_6(getLegacyDismissedGuildIds(stateFromStores1));
                   c2 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } catch (tmp13) {
                 c2 = 3;
@@ -441,7 +441,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
   const tmp2 = dependencyMap;
   obj = applicationId(7841);
   const getOrFetchApplication = obj.useGetOrFetchApplication(applicationId);
-  const tmp5 = dismiss(15644)(userId, applicationId);
+  const tmp5 = dismiss(15648)(userId, applicationId);
   let closure_0 = tmp5;
   const items = [tmp5];
   const memo = react.useMemo(() => {
@@ -449,7 +449,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
     const merged = Object.assign(applicationId);
     return obj;
   }, items);
-  let obj2 = applicationId(16521);
+  let obj2 = applicationId(16525);
   const conjureWidgetAdd = obj2.useConjureWidgetAdd(_asyncToGenerator(async (arg0, value) => {
     let closure_0;
     if (c2 === 2) {
@@ -462,7 +462,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -494,7 +494,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
             closure_128_1();
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp10) {
         c2 = 3;
@@ -542,9 +542,9 @@ export function useConjureServerWidgetUpsellDetails(userId, widget, guildId) {
   if (obj4.useIsConjureGuildEnabled(obj5)) {
     tmp6 = stateFromStores1;
   }
-  const tmpResult = tmp(11028);
+  const tmpResult = tmp(11029);
   const messageAuthorUser = tmpResult.useMessageAuthorUser(tmp6);
-  const tmp8 = applicationId(15644)(userId, applicationId);
+  const tmp8 = applicationId(15648)(userId, applicationId);
   _require = tmp8;
   [][0] = tmp8;
   let tmp10 = null;

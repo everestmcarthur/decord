@@ -1,10 +1,10 @@
-// Module ID: 9459
-// Function ID: 9460
+// Module ID: 9460
+// Function ID: 9461
 // Name: getChannelA11yLabel
 // Dependencies: [5340, 1392, 1071, 1114, 6023, 6953, 5599, 8885, 2]
 // Exports: default, getChannelA11yHint, getStatusLabel
 
-// Module 9459 (getChannelA11yLabel)
+// Module 9460 (getChannelA11yLabel)
 import intl20 from "intl" /* 1114 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import useChannelName from "useChannelName" /* 6023 */;

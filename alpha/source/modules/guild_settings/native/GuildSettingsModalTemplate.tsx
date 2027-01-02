@@ -1,10 +1,10 @@
-// Module ID: 21238
-// Function ID: 21239
+// Module ID: 21251
+// Function ID: 21252
 // Name: GuildSettingsModalTemplate
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 21239, 8421, 5926, 1114, 7575, 1509, 5852, 12974, 6079, 7051, 8094, 5925, 7136, 7621, 5940, 7576, 7025, 7851, 7146, 21240, 7869, 6116, 7137, 9365, 6135, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 21252, 8421, 5926, 1114, 7575, 1509, 5852, 12985, 6079, 7051, 8094, 5925, 7136, 7621, 5940, 7576, 7025, 7851, 7146, 21253, 7869, 6116, 7137, 9366, 6135, 2]
 // Exports: default
 
-// Module 21238 (GuildSettingsModalTemplate)
+// Module 21251 (GuildSettingsModalTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -17,9 +17,9 @@ import Card_Card from "Card/Card" /* 7025 */;
 import Input2 from "Input" /* 7137 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
-import native from "native" /* 9365 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12974 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21239 */;
+import native from "native" /* 9366 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12985 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21252 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -92,7 +92,7 @@ function TemplateForm(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -140,7 +140,7 @@ function TemplateForm(guildId) {
             }
             closure_129_10(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp31) {
           closure_2 = tmp31;
@@ -280,7 +280,7 @@ function TemplateForm(guildId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -332,7 +332,7 @@ function TemplateForm(guildId) {
               closure_1_9(false);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp32) {
             closure_2 = tmp32;
             if (0 === c3) {
@@ -582,7 +582,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -629,7 +629,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
             }
             closure_129_4(false);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp27) {
           closure_2 = tmp27;
@@ -662,7 +662,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -708,7 +708,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp25) {
           closure_2 = tmp25;
@@ -725,7 +725,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   };
   [first, _slicedToArray] = react.useState(false);
   const tmp3 = dependencyMap;
-  const tmp4 = guildTemplate(21240)(guildTemplate.code);
+  const tmp4 = guildTemplate(21253)(guildTemplate.code);
   react = tmp4;
   obj = { spacing: guildTemplate(575).space.PX_12, children: items };
   const Stack = Stack_Stack.Stack;

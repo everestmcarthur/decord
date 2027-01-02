@@ -1,17 +1,17 @@
-// Module ID: 16496
-// Function ID: 16497
+// Module ID: 16500
+// Function ID: 16501
 // Name: BadgeDirectoryNuxCoachmark
-// Dependencies: [19, 17, 5245, 21, 5398, 575, 14580, 16497, 16498, 16499, 16494, 16500, 16504, 16508, 1114, 14600, 14576, 12130, 2]
+// Dependencies: [19, 17, 5245, 21, 5398, 575, 14584, 16501, 16502, 16503, 16498, 16504, 16508, 16512, 1114, 14604, 14580, 12141, 2]
 // Exports: default
 
-// Module 16496 (BadgeDirectoryNuxCoachmark)
+// Module 16500 (BadgeDirectoryNuxCoachmark)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14580 */;
-import _modDef16497 from "module_16497" /* 16497 */;
-import _modDef16498 from "module_16498" /* 16498 */;
-import _modDef16499 from "module_16499" /* 16499 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14584 */;
+import _modDef16501 from "module_16501" /* 16501 */;
+import _modDef16502 from "module_16502" /* 16502 */;
+import _modDef16503 from "module_16503" /* 16503 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -30,14 +30,14 @@ function NoProgressGraphic() {
   const obj = { style: items, children: items1 };
   items = [, ];
   ({ graphicRow: arr[0], badgeGraphicRow: arr[1] } = closure_9());
-  const obj2 = { url: _modDef16497, height: 44 };
+  const obj2 = { url: _modDef16501, height: 44 };
   closure_9();
   const tmp2 = BadgeArtImageDefault;
   items1 = [metroRequire(tmp2, obj2), , ];
-  const obj3 = { url: _modDef16498, height: 72 };
+  const obj3 = { url: _modDef16502, height: 72 };
   const tmp3 = BadgeArtImageDefault;
   items1[1] = metroRequire(tmp3, obj3);
-  const obj4 = { url: _modDef16499, height: 44 };
+  const obj4 = { url: _modDef16503, height: 44 };
   const tmp4 = BadgeArtImageDefault;
   items1[2] = metroRequire(tmp4, obj4);
   return metroImportDefault(View, obj);

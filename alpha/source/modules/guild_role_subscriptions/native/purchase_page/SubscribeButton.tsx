@@ -1,10 +1,10 @@
-// Module ID: 19582
-// Function ID: 19583
+// Module ID: 19607
+// Function ID: 19608
 // Name: SubscribeButton
-// Dependencies: [5, 32, 19, 17, 5302, 5324, 1071, 5256, 21, 17964, 504, 10331, 5926, 5834, 1114, 6851, 2178, 1189, 19576, 5835, 19583, 2128, 19572, 6950, 5940, 11760, 2]
+// Dependencies: [5, 32, 19, 17, 5302, 5324, 1071, 5256, 21, 17969, 504, 10332, 5926, 5834, 1114, 6851, 2178, 1189, 19601, 5835, 19608, 2128, 19597, 6950, 5940, 11771, 2]
 // Exports: default
 
-// Module 19582 (SubscribeButton)
+// Module 19607 (SubscribeButton)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -37,7 +37,7 @@ function SwitchTiersButton(activeSubscription) {
   activeSubscription = activeSubscription.activeSubscription;
   const activeListingId = activeSubscription.activeListingId;
   const changeToListingId = activeSubscription.changeToListingId;
-  let obj = changeToListingId(17964);
+  let obj = changeToListingId(17969);
   const first = _slicedToArray(obj.useName(activeListingId), 1)[0];
   const obj3 = { children: items };
   const obj2 = activeListingId(2178)(activeSubscription.currentPeriodEnd);
@@ -53,11 +53,11 @@ function SwitchTiersButton(activeSubscription) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj = { activeSubscription, activeListingId, changeToListingId };
-      const tmp2 = asyncRequire(19583, dependencyMap.paths);
+      const tmp2 = asyncRequire(19608, dependencyMap.paths);
       openLazy(tmp2, "ChangeSubscriptionCard:" + changeToListingId, obj);
     }
   };
-  const ArrowButton = activeSubscription(19576).ArrowButton;
+  const ArrowButton = activeSubscription(19601).ArrowButton;
   intl2 = activeSubscription(1114).intl;
   items[2] = closure_12(ArrowButton, obj6);
   return closure_13(View, obj3);
@@ -129,7 +129,7 @@ export default function SubscribeButton(listingId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -169,7 +169,7 @@ export default function SubscribeButton(listingId) {
           c3 = 0;
           closure_128_1(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp19) {
         closure_2 = tmp19;

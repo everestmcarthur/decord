@@ -1,10 +1,10 @@
-// Module ID: 10704
-// Function ID: 10705
+// Module ID: 10705
+// Function ID: 10706
 // Name: GiftingBadgesUtils
 // Dependencies: [19, 9096, 1392, 1114, 3031, 504, 7934, 5234, 8981, 9101, 2]
 // Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useIsEligibleToShowGiftingBadgeCoachmark
 
-// Module 10704 (GiftingBadgesUtils)
+// Module 10705 (GiftingBadgesUtils)
 import intl2 from "intl" /* 1114 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import BadgeId from "BadgeId" /* 8981 */;

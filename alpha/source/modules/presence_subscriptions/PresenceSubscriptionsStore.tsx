@@ -1,9 +1,9 @@
-// Module ID: 12542
-// Function ID: 12543
+// Module ID: 12553
+// Function ID: 12554
 // Name: PresenceSubscriptionsStore
 // Dependencies: [32, 5787, 2153, 11265, 5246, 504, 572, 2]
 
-// Module 12542 (PresenceSubscriptionsStore)
+// Module 12553 (PresenceSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 2153 */;

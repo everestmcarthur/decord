@@ -1,10 +1,10 @@
-// Module ID: 10554
-// Function ID: 10555
+// Module ID: 10555
+// Function ID: 10556
 // Name: BillingInformation
-// Dependencies: [5, 1071, 10545, 2183, 1363, 1114, 10463, 2]
+// Dependencies: [5, 1071, 10546, 2183, 1363, 1114, 10464, 2]
 // Exports: useBillingInformationNative
 
-// Module 10554 (BillingInformation)
+// Module 10555 (BillingInformation)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -69,7 +69,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 try {
@@ -98,7 +98,7 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
                     return obj;
                   } else {
                     c0 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } catch (tmp6) {
                   c0 = 3;

@@ -1,10 +1,10 @@
-// Module ID: 19164
-// Function ID: 19165
+// Module ID: 19189
+// Function ID: 19190
 // Name: WaterwheelsPostCard
-// Dependencies: [19, 17, 21, 5398, 575, 5431, 9192, 7644, 6122, 1419, 5420, 6131, 1114, 19162, 5926, 5940, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5431, 9192, 7644, 6122, 1419, 5420, 6131, 1114, 19187, 5926, 5940, 2]
 // Exports: default
 
-// Module 19164 (WaterwheelsPostCard)
+// Module 19189 (WaterwheelsPostCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9192 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19162 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19187 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

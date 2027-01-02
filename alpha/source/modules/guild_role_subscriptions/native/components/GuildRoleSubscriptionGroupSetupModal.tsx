@@ -1,19 +1,19 @@
-// Module ID: 21415
-// Function ID: 21416
+// Module ID: 21428
+// Function ID: 21429
 // Name: GuildRoleSubscriptionGroupSetupModal
-// Dependencies: [32, 5, 19, 21374, 17943, 1071, 21, 17950, 17964, 6116, 1114, 1267, 5786, 21385, 21370, 21386, 2]
+// Dependencies: [32, 5, 19, 21387, 17948, 1071, 21, 17955, 17969, 6116, 1114, 1267, 5786, 21398, 21383, 21399, 2]
 
-// Module 21415 (GuildRoleSubscriptionGroupSetupModal)
+// Module 21428 (GuildRoleSubscriptionGroupSetupModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17964 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21374 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17969 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21387 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17943 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17948 */;
 import size from "module_2" /* 2 */;
 
 let c4, c6, dependencyMap, importAll, state;
@@ -36,7 +36,7 @@ let obj = function _createGroupFromStore() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -102,7 +102,7 @@ let obj = function _createGroupFromStore() {
           return obj;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp12) {
         c6 = 3;
         throw tmp12;
@@ -149,7 +149,7 @@ class GuildRoleSubscriptionGroupSetupModal {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -202,7 +202,7 @@ class GuildRoleSubscriptionGroupSetupModal {
                 closure_131_0.onClose();
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
             groupListingId = id;
             if (null != groupListingId) {
@@ -244,9 +244,9 @@ class GuildRoleSubscriptionGroupSetupModal {
     const tmp3 = merged;
     const tmp4 = dependencyMap;
     const tmp2 = _slicedToArray(editStateId.useState(), 2);
-    let obj2 = merged(17950);
+    let obj2 = merged(17955);
     _slicedToArray = obj2.useCreateSubscriptionGroupListing().createSubscriptionGroupListing;
-    let obj3 = merged(17950);
+    let obj3 = merged(17955);
     const updateSubscriptionsSettings = obj3.useUpdateSubscriptionsSettings();
     ({ updateSubscriptionsSettings: c5, error } = updateSubscriptionsSettings);
     [editStateId, closure_7] = editStateId.useState(editStateId);
@@ -293,9 +293,9 @@ class GuildRoleSubscriptionGroupSetupModal {
       obj.trackWithMetadata(AnalyticEvents.GUILD_ROLE_SUBSCRIPTION_SETUP_MODAL_CLOSED, obj2);
     }, items1);
     let obj5 = { guildId, editStateId, groupListingId: null, children: memo(RoleSubscriptionSettingsDisabledContextProvider, obj6) };
-    const EditStateContextProvider = tmp3(21385).EditStateContextProvider;
+    const EditStateContextProvider = tmp3(21398).EditStateContextProvider;
     obj6 = { guildId, children: memo(tmp13, obj7) };
-    RoleSubscriptionSettingsDisabledContextProvider = tmp3(21370).RoleSubscriptionSettingsDisabledContextProvider;
+    RoleSubscriptionSettingsDisabledContextProvider = tmp3(21383).RoleSubscriptionSettingsDisabledContextProvider;
     obj7 = {
       modalKey: error,
       onDone: function handleCreateGroupAndTier() {
@@ -305,7 +305,7 @@ class GuildRoleSubscriptionGroupSetupModal {
       onClose: callback,
       stepScreenPropsMap: memo1
     };
-    tmp13 = guildId(21386);
+    tmp13 = guildId(21399);
     const merged1 = Object.assign(merged);
     return memo(EditStateContextProvider, obj5);
   }

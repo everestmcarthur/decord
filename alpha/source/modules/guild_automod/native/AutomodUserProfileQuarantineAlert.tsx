@@ -1,10 +1,10 @@
-// Module ID: 13244
-// Function ID: 13245
+// Module ID: 13255
+// Function ID: 13256
 // Name: AutomodUserProfileQuarantineAlert
-// Dependencies: [32, 109, 19, 17, 502, 5311, 5262, 13237, 1071, 5317, 21, 5398, 575, 5958, 1114, 1189, 13245, 5926, 13246, 8442, 563, 5336, 5935, 1259, 2]
+// Dependencies: [32, 109, 19, 17, 502, 5311, 5262, 13248, 1071, 5317, 21, 5398, 575, 5958, 1114, 1189, 13256, 5926, 13257, 8442, 563, 5336, 5935, 1259, 2]
 // Exports: default
 
-// Module 13244 (AutomodUserProfileQuarantineAlert)
+// Module 13255 (AutomodUserProfileQuarantineAlert)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -15,7 +15,7 @@ import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5336 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import AlertDefault from "Alert" /* 5958 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import Constants2 from "Constants" /* 13237 */;
+import Constants2 from "Constants" /* 13248 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
@@ -33,7 +33,7 @@ let closure_17;
 let map1;
 let size;
 let tmp4;
-const AssetRegistryDefault = tmp4(13245);
+const AssetRegistryDefault = tmp4(13256);
 function ChatBlockedAlert(arg0) {
   let buttonCta;
   let description;
@@ -85,7 +85,7 @@ function PerServerProfileAlert(arg0) {
     const intl = intl6.intl;
     stringResult = intl.string(intl6.t.TBeZmG);
   }
-  const tmp2Result = tmp2(13246);
+  const tmp2Result = tmp2(13257);
   [closure_129_0, tmp8] = tmp2Result.useOpenFixQuarantinedProfileModal({ guildId });
   _slicedToArray(tmp2Result.useOpenFixQuarantinedProfileModal({ guildId }), 2);
   if (!tmp8) {

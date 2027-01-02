@@ -1,15 +1,15 @@
-// Module ID: 20682
-// Function ID: 20683
+// Module ID: 20695
+// Function ID: 20696
 // Name: VoicePanelControlsDimOverlay
-// Dependencies: [19, 16105, 12262, 12260, 21, 12261, 1662, 20644, 5937, 16988, 5910, 2]
+// Dependencies: [19, 16109, 12273, 12271, 21, 12272, 1662, 20657, 5937, 16993, 5910, 2]
 
-// Module 20682 (VoicePanelControlsDimOverlay)
+// Module 20695 (VoicePanelControlsDimOverlay)
 import Fragment from "Fragment" /* 21 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12260 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
-import BackdropConstants from "BackdropConstants" /* 16105 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12271 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12272 */;
+import BackdropConstants from "BackdropConstants" /* 16109 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -58,7 +58,7 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
   let items = [closure_9, windowDimensions, , , , , , , , , ];
   const useDerivedValue = setControlsMode(1662).useDerivedValue;
   const tmp4 = setControlsMode(1662);
-  items[2] = setControlsMode(20644).getDrawerSpec;
+  items[2] = setControlsMode(20657).getDrawerSpec;
   items[3] = safeArea;
   items[4] = controlsSpecs;
   items[5] = DRAWER;
@@ -121,7 +121,7 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
   items4[1] = setControlsMode(5937).withSpring;
   items4[2] = derivedValue;
   items4[3] = closure_5;
-  items4[4] = setControlsMode(16988).accessibilityPreferencesSharedValue;
+  items4[4] = setControlsMode(16993).accessibilityPreferencesSharedValue;
   items4[5] = derivedValue1;
   c0 = undefined;
   c1 = undefined;

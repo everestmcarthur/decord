@@ -1,9 +1,9 @@
-// Module ID: 9460
-// Function ID: 9461
+// Module ID: 9461
+// Function ID: 9462
 // Name: guildEventDetailsParser
 // Dependencies: [6890, 2]
 
-// Module 9460 (guildEventDetailsParser)
+// Module 9461 (guildEventDetailsParser)
 import MarkupUtils from "MarkupUtils" /* 6890 */;
 import size from "module_2" /* 2 */;
 

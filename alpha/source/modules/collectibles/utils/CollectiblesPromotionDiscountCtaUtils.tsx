@@ -1,10 +1,10 @@
-// Module ID: 15463
-// Function ID: 15464
+// Module ID: 15467
+// Function ID: 15468
 // Name: CollectiblesPromotionDiscountCtaUtils
 // Dependencies: [8960, 8964, 8970, 8966, 1114, 2]
 // Exports: useDiscountPromotionPurchaseCtaText
 
-// Module 15463 (CollectiblesPromotionDiscountCtaUtils)
+// Module 15467 (CollectiblesPromotionDiscountCtaUtils)
 import useCollectiblesPromotionForProduct from "useCollectiblesPromotionForProduct" /* 8960 */;
 import CollectiblesStorefrontPricingIntegrationExperiment from "CollectiblesStorefrontPricingIntegrationExperiment" /* 8964 */;
 import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8966 */;

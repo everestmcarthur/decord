@@ -1,7 +1,7 @@
 // Module ID: 11343
 // Function ID: 11344
 // Name: useConjureRemixFlow
-// Dependencies: [32, 5, 19, 5399, 502, 5262, 5552, 8066, 1114, 4499, 11024, 7990, 11042, 5490, 8030, 11344, 11345, 11346, 11352, 11353, 11354, 572, 2]
+// Dependencies: [32, 5, 19, 5399, 502, 5262, 5552, 8066, 1114, 4499, 11025, 7990, 11043, 5490, 8030, 11344, 11345, 11346, 11352, 11353, 11354, 572, 2]
 // Exports: default
 
 // Module 11343 (useConjureRemixFlow)
@@ -301,7 +301,7 @@ let obj = function _preparePersonalCopyLive() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -378,7 +378,7 @@ let obj = function _preparePersonalCopyLive() {
                 const result = obj.setConjureCopyWidgetOffered(tmp.application_id, true);
               }
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
             if (sameAccount()) {
               const obj8 = closure_133_0(closure_133_2[12]);
@@ -429,7 +429,7 @@ obj = function _watchConversionAfterSetup() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -470,7 +470,7 @@ obj = function _watchConversionAfterSetup() {
             }
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp21) {
         c6 = 3;
@@ -549,7 +549,7 @@ export default function useConjureRemixFlow(remix) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -606,7 +606,7 @@ export default function useConjureRemixFlow(remix) {
               };
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             let updatePhase;
@@ -732,13 +732,13 @@ export default function useConjureRemixFlow(remix) {
                           emitDismissedNotice();
                         }
                       }
-                      yield "JSON";
+                      yield "Icon";
                       ref = tmp;
                       str = closure_4;
                       if (closure_4 === undefined) {
                         str = "ready";
                       }
-                      return "formatToPlainString";
+                      return "Set";
                     })();
                     iter.next();
                     return iter;

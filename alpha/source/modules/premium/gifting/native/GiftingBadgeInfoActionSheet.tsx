@@ -1,10 +1,10 @@
-// Module ID: 10703
-// Function ID: 10704
+// Module ID: 10704
+// Function ID: 10705
 // Name: GiftingBadgeInfoActionSheet
-// Dependencies: [19, 17, 5399, 9096, 1071, 21, 5398, 575, 1637, 504, 8981, 1259, 7819, 5926, 1114, 3031, 10704, 10705, 2]
+// Dependencies: [19, 17, 5399, 9096, 1071, 21, 5398, 575, 1637, 504, 8981, 1259, 7819, 5926, 1114, 3031, 10705, 10706, 2]
 // Exports: default
 
-// Module 10703 (GiftingBadgeInfoActionSheet)
+// Module 10704 (GiftingBadgeInfoActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,8 +12,8 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef3031 from "module_3031" /* 3031 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 9096 */;
-import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10704 */;
-import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10705 */;
+import GiftingBadgesUtils from "GiftingBadgesUtils" /* 10705 */;
+import GiftingBadgeIconDefault from "GiftingBadgeIcon" /* 10706 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,22 +1,22 @@
-// Module ID: 12327
-// Function ID: 12328
+// Module ID: 12342
+// Function ID: 12343
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [12328, 12329, 12330, 1662, 11363, 10151, 11513, 2]
+// Dependencies: [12343, 12344, 12345, 1662, 11363, 10152, 11517, 2]
 // Exports: default
 
-// Module 12327 (usePIPAvoidanceSpecs)
+// Module 12342 (usePIPAvoidanceSpecs)
 import _mod1662 from "module_1662" /* 1662 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11363 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 12328 */;
-import useScreenNameSharedValue from "useScreenNameSharedValue" /* 12329 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 12330 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11517 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 12343 */;
+import useScreenNameSharedValue from "useScreenNameSharedValue" /* 12344 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 12345 */;
 import size from "module_2" /* 2 */;
 
 const useScreenNameSharedValueDefault = useScreenNameSharedValue;
 
 let tmp;
-const cheapWorkletShallowEqual = tmp(10151);
+const cheapWorkletShallowEqual = tmp(10152);
 let closure_3 = { code: "(function usePIPAvoidanceSpecsTsx1(){let[keyboardHeight,workletSafeAreaBottom,screenName]=this.__closure;return{keyboardHeight:keyboardHeight.get(),safeAreaBottom:workletSafeAreaBottom,screenName:screenName.get()};})" };
 let closure_4 = { code: "(function usePIPAvoidanceSpecsTsx2(props,previous){let[cheapWorkletShallowEqual,getPIPBottomOffsetForPIPMode,getAdjustedBottomOffsets,updateSharedValueIfChanged,pipAvoidanceSpecs]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{keyboardHeight:keyboardHeight,safeAreaBottom:safeAreaBottom,screenName:screenName}=props;const screenBottomOffset=getPIPBottomOffsetForPIPMode(screenName);const{bottomOffset:bottomOffset}=getAdjustedBottomOffsets({screenBottomOffset:screenBottomOffset,safeAreaBottom:safeAreaBottom,keyboardHeight:keyboardHeight});updateSharedValueIfChanged(pipAvoidanceSpecs,{top:0,bottom:bottomOffset});})" };
 const result = size.fileFinishedImporting("modules/activities/panel/native/pip/usePIPAvoidanceSpecs.tsx");

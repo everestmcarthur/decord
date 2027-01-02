@@ -1,10 +1,10 @@
-// Module ID: 11024
-// Function ID: 11025
+// Module ID: 11025
+// Function ID: 11026
 // Name: ConjureRemix
-// Dependencies: [5, 5262, 8053, 5553, 7906, 572, 1114, 4499, 11025, 8003, 11026, 7990, 8000, 2]
+// Dependencies: [5, 5262, 8053, 5553, 7906, 572, 1114, 4499, 11026, 8003, 11027, 7990, 8000, 2]
 // Exports: conjureCopyChangesType, createConjureRemix, isConjureRemixCreating, isValidCopyName
 
-// Module 11024 (ConjureRemix)
+// Module 11025 (ConjureRemix)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import ConjureCreateErrors from "ConjureCreateErrors" /* 8000 */;
@@ -157,7 +157,7 @@ function startRemix(id, guildId, arg2, onReserved) {
     tmp4 = tmp7;
   }
   closure_12 = tmp4;
-  const tmpResult3 = tmp(11026);
+  const tmpResult3 = tmp(11027);
   nonce = tmpResult3.createNonce();
   let result = map.set(nonce, (projectId, ws_ticket) => {
     map.delete(nonce);
@@ -304,7 +304,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c6;
@@ -331,7 +331,7 @@ export function createConjureRemix(project, arg1, shareTicket) {
               value = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {

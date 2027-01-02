@@ -1,10 +1,10 @@
-// Module ID: 12304
-// Function ID: 12305
+// Module ID: 12315
+// Function ID: 12316
 // Name: isShareSurface
 // Dependencies: [5581, 2]
 // Exports: default
 
-// Module 12304 (isShareSurface)
+// Module 12315 (isShareSurface)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;
 

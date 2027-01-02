@@ -2,6 +2,7 @@
 // Function ID: 8007
 // Name: ConjurePublishStatusStore
 // Dependencies: [5552, 504, 558, 8007, 572, 2]
+// Exports: samePreviewBot
 
 // Module 8006 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -226,6 +227,10 @@ let obj = {
     if (flag5 === undefined) {
       flag5 = false;
     }
+    let previewBot = previewDevicePermissions.previewBot;
+    if (previewBot === undefined) {
+      previewBot = null;
+    }
     const deleteResult = !flag && map1.delete(projectId);
     const deleteResult1 = !flag && map3.delete(projectId);
     const deleteResult2 = !flag && !set.has(projectId) && map5.delete(projectId);
@@ -337,7 +342,26 @@ let obj = {
                                                   flag9 = false;
                                                 }
                                                 if (flag9 === flag5) {
-                                                  return false;
+                                                  let previewBot1 = value.previewBot;
+                                                  if (previewBot1 == null) {
+                                                    previewBot1 = null;
+                                                  }
+                                                  let tmp32 = previewBot1 === previewBot;
+                                                  if (!tmp32) {
+                                                    let tmp33 = null != previewBot1 && null != previewBot;
+                                                    if (tmp33) {
+                                                      let everyResult = previewBot1.hasBotSurface === previewBot.hasBotSurface && previewBot1.commands.length === previewBot.commands.length;
+                                                      if (everyResult) {
+                                                        const commands = previewBot1.commands;
+                                                        everyResult = commands.every((type, index) => type.type === previewBot.commands[index].type && type.name === previewBot.commands[index].name && type.description === previewBot.commands[index].description && type.dmCapable === previewBot.commands[index].dmCapable);
+                                                      }
+                                                      tmp33 = everyResult;
+                                                    }
+                                                    tmp32 = tmp33;
+                                                  }
+                                                  if (tmp32) {
+                                                    return false;
+                                                  }
                                                 }
                                               }
                                             }
@@ -361,7 +385,7 @@ let obj = {
         }
       }
     }
-    const result = obj.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, externalApp, externalAppDisabled: flag3, externalAppTitle, externalAppBody, views, pendingChangesSummary, pendingChangesSummaryLoading: flag4, coverCleared: flag5 });
+    const result = obj.set(projectId, { publishState, surface, previewAppChannels, newAppChannels, previewDevicePermissions, publishedRevision, publishedAt, publishing: flag, patchNotesSent, newUiUnpublished, safetyHold: flag2, externalApp, externalAppDisabled: flag3, externalAppTitle, externalAppBody, views, pendingChangesSummary, pendingChangesSummaryLoading: flag4, coverCleared: flag5, previewBot });
   },
   CONJURE_PROJECT_PUBLISH_START: function handleProjectPublishStart(arg0) {
     let adds;
@@ -506,3 +530,20 @@ const conjurePublishStatusStore = new ConjurePublishStatusStore(DispatcherDefaul
 let result = size.fileFinishedImporting("modules/conjure/publish/ConjurePublishStatusStore.tsx");
 
 export default conjurePublishStatusStore;
+export function samePreviewBot(hasBotSurface, hasBotSurface2) {
+  let closure_0 = hasBotSurface2;
+  let tmp = hasBotSurface === hasBotSurface2;
+  if (!tmp) {
+    let tmp3 = null != hasBotSurface && null != hasBotSurface2;
+    if (tmp3) {
+      let everyResult = hasBotSurface.hasBotSurface === hasBotSurface2.hasBotSurface && hasBotSurface.commands.length === hasBotSurface2.commands.length;
+      if (everyResult) {
+        const commands = hasBotSurface.commands;
+        everyResult = commands.every((type, index) => type.type === previewBot.commands[index].type && type.name === previewBot.commands[index].name && type.description === previewBot.commands[index].description && type.dmCapable === previewBot.commands[index].dmCapable);
+      }
+      tmp3 = everyResult;
+    }
+    tmp = tmp3;
+  }
+  return tmp;
+}

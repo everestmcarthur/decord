@@ -1,10 +1,10 @@
-// Module ID: 20875
-// Function ID: 20876
+// Module ID: 20888
+// Function ID: 20889
 // Name: setupLoadFromMessageManagerHandlers
 // Dependencies: [8479, 5302, 1088, 2]
 // Exports: default
 
-// Module 20875 (setupLoadFromMessageManagerHandlers)
+// Module 20888 (setupLoadFromMessageManagerHandlers)
 import DurationsDefault from "Durations" /* 1088 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8479 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;

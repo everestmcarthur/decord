@@ -1,10 +1,10 @@
-// Module ID: 14041
-// Function ID: 14042
+// Module ID: 14048
+// Function ID: 14049
 // Name: conjureSuggestedActions
-// Dependencies: [32, 19, 8478, 8609, 5250, 8450, 6334, 13165, 1392, 1071, 504, 2126, 6344, 2]
+// Dependencies: [32, 19, 8478, 8609, 5250, 8450, 6334, 13176, 1392, 1071, 504, 2126, 6344, 2]
 // Exports: checkBotSuggestedAction, clearBotSuggestedActionsState, finishCollapseBotSuggestedAction, formatSuggestedButtonLabel, isBotDMChannel, mapButtonStyleToManaVariant, queueSuggestedActionExecution, stripSuggestedActionRows, useIsBotDMChannel, useLatestBotSuggestedActions
 
-// Module 14041 (conjureSuggestedActions)
+// Module 14048 (conjureSuggestedActions)
 import Constants from "Constants" /* 1071 */;
 import Server from "Server" /* 2126 */;
 import interactions_InteractionTypes from "interactions/InteractionTypes" /* 6344 */;
@@ -15,7 +15,7 @@ import ApplicationCommandStore from "ApplicationCommandStore" /* 8478 */;
 import InteractionStore from "InteractionStore" /* 8609 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;
-import TypingStore from "TypingStore" /* 13165 */;
+import TypingStore from "TypingStore" /* 13176 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

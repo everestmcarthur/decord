@@ -1,12 +1,18 @@
 // Module ID: 16667
 // Function ID: 16668
-// Dependencies: [16655]
+// Dependencies: [16659]
 
 // Module 16667
-import _mod16655 from "module_16655" /* 16655 */;
+import _mod16659 from "module_16659" /* 16659 */;
 
 
-export default (arg0, arg1) => {
-  const tmp = new _mod16655(arg0, arg1);
-  return tmp.patch;
+export default (str, arg1) => {
+  const tmp = _mod16659;
+  str = str.trim();
+  const tmpResult = tmp(str.replace(/^[=v]+/, ""), arg1);
+  let version = null;
+  if (tmpResult) {
+    version = tmpResult.version;
+  }
+  return version;
 };

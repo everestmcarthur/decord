@@ -1,10 +1,10 @@
-// Module ID: 9990
-// Function ID: 9991
+// Module ID: 9991
+// Function ID: 9992
 // Name: GuildMemberSafetySearchUtils
 // Dependencies: [8484, 2]
 // Exports: splitQuery
 
-// Module 9990 (GuildMemberSafetySearchUtils)
+// Module 9991 (GuildMemberSafetySearchUtils)
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
 import size from "module_2" /* 2 */;
 

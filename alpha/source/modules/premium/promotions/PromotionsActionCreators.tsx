@@ -1,20 +1,20 @@
-// Module ID: 9895
-// Function ID: 9896
+// Module ID: 9896
+// Function ID: 9897
 // Name: PromotionsActionCreators
-// Dependencies: [5, 2199, 1392, 9831, 1394, 1071, 572, 9886, 1289, 8574, 5231, 1229, 9894, 2]
+// Dependencies: [5, 2199, 1392, 9832, 1394, 1071, 572, 9887, 1289, 8574, 5231, 1229, 9895, 2]
 // Exports: addClaimedOutboundPromotionCode, clearActivePromotions, dismissOutboundPromotionNotice, fetchClaimedOutboundPromotionCodes, maybeFetchActivePromotions
 
-// Module 9895 (PromotionsActionCreators)
+// Module 9896 (PromotionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import wrappers from "wrappers" /* 1229 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9886 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9887 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import UserStore from "UserStore" /* 1392 */;
-import PromotionsStore from "PromotionsStore" /* 9831 */;
+import PromotionsStore from "PromotionsStore" /* 9832 */;
 import size from "module_2" /* 2 */;
 
 let c3, c5, c6;
@@ -39,7 +39,7 @@ let obj = function _fetchActivePromotions() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c4;
@@ -126,7 +126,7 @@ let obj = function _fetchActivePromotions() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp25) {
           let closure_3 = tmp25;
@@ -174,7 +174,7 @@ obj = function _fetchClaimedOutboundPromotionCodes() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c2;

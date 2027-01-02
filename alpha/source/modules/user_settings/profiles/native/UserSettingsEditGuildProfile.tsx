@@ -1,14 +1,14 @@
-// Module ID: 17332
-// Function ID: 17333
+// Module ID: 17337
+// Function ID: 17338
 // Name: UserSettingsEditGuildProfile
-// Dependencies: [19, 17, 8900, 1392, 21, 5398, 575, 7835, 7862, 504, 17195, 10647, 8996, 17333, 7023, 6874, 15414, 5835, 17335, 2128, 17336, 2]
+// Dependencies: [19, 17, 8900, 1392, 21, 5398, 575, 7835, 7862, 504, 17200, 10648, 8996, 17338, 7023, 6874, 15418, 5835, 17340, 2128, 17341, 2]
 // Exports: default
 
-// Module 17332 (UserSettingsEditGuildProfile)
+// Module 17337 (UserSettingsEditGuildProfile)
 import nativeDefault from "native" /* 575 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10647 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15414 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10648 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15418 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
@@ -67,7 +67,7 @@ export default function UserSettingsEditGuildProfile(arg0) {
   let obj = stateFromStores(504);
   const items = [UserStore];
   stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
-  const tmp7 = guild(17195)();
+  const tmp7 = guild(17200)();
   guild = tmp7.guild;
   ({ resetPending: c2, handleSubmit: c3 } = tmp7);
   let obj2 = stateFromStores(504);
@@ -128,12 +128,12 @@ export default function UserSettingsEditGuildProfile(arg0) {
       items3 = [showGuildSelector, ];
       const _HermesInternal = HermesInternal;
       const obj7 = { currentUser: stateFromStores, header };
-      const tmp2Result2 = tmp2(17336);
+      const tmp2Result2 = tmp2(17341);
       items3[1] = tmp11(tmp2Result2, obj7, "" + stateFromStores.id + "-" + guild.id);
       return tmp15(AnalyticsLocationProvider, obj6);
     }
   }
   const obj8 = { children: items4 };
-  items4 = [header, closure_7(tmp2(17333), {})];
+  items4 = [header, closure_7(tmp2(17338), {})];
   return closure_9(closure_8, obj8);
 };

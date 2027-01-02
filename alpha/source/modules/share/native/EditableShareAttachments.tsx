@@ -1,15 +1,15 @@
-// Module ID: 15998
-// Function ID: 15999
+// Module ID: 16002
+// Function ID: 16003
 // Name: EditableShareAttachments
-// Dependencies: [5, 19, 21, 5398, 6735, 15999, 10187, 7862, 6747, 11424, 11429, 5835, 11423, 2]
+// Dependencies: [5, 19, 21, 5398, 6735, 16003, 10188, 7862, 6747, 11421, 11426, 5835, 11420, 2]
 // Exports: default
 
-// Module 15998 (EditableShareAttachments)
+// Module 16002 (EditableShareAttachments)
 import Fragment from "Fragment" /* 21 */;
 import UploadDefault from "Upload" /* 6735 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10187 */;
-import ShareUtils from "ShareUtils" /* 15999 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10188 */;
+import ShareUtils from "ShareUtils" /* 16003 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -60,7 +60,7 @@ function EditableShareAttachmentTile(attachment) {
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
     let name;
-    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "colors" };
+    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "applicationId" };
     name = uri.filename;
     const id = attachment.id;
     const tmp = onUpdate;
@@ -90,7 +90,7 @@ function EditableShareAttachmentTile(attachment) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -185,7 +185,7 @@ function EditableShareAttachmentTile(attachment) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp29) {
         c4 = 3;
         throw tmp29;

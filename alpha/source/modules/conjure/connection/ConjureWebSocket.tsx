@@ -632,7 +632,7 @@ class ConjureWebSocket {
     if (null != this.socket) {
       const _WebSocket = WebSocket;
       if (self.socket.readyState === WebSocket.OPEN) {
-        const obj2 = { platform: obj3.clientPlatform(), build_number: "36121200000000" };
+        const obj2 = { platform: obj3.clientPlatform(), build_number: "36121300000000" };
         obj3 = ConjureAnalytics;
         try {
           const socket = self.socket;

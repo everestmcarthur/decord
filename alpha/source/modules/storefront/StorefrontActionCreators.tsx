@@ -50,7 +50,7 @@ let obj = function _maybeFetchStorefrontPromotions() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -81,7 +81,7 @@ let obj = function _maybeFetchStorefrontPromotions() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp7) {
         c1 = 3;
         throw tmp7;
@@ -110,7 +110,7 @@ obj = function _fetchStorefrontPromotions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -170,7 +170,7 @@ obj = function _fetchStorefrontPromotions() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp29) {
           if (0 === c3) {
             c5 = 3;
@@ -200,7 +200,7 @@ obj = function _claimStorefrontPromotion() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -291,9 +291,9 @@ obj = function _fetchStorefrontPricesForApplicationId() {
     const iter = (async (arg0) => {
       const obj5 = { type: "application", applicationId };
       await closure_130_18(obj5);
-      await "JSON";
+      await "Icon";
       applicationId = applicationId.applicationId;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -310,9 +310,9 @@ obj = function _fetchStorefrontPricesForSkuIds() {
     const iter = (async (arg0) => {
       const obj5 = { type: "skus", skuIds };
       await closure_130_18(obj5);
-      await "JSON";
+      await "Icon";
       skuIds = skuIds.skuIds;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -335,7 +335,7 @@ obj = function _fetchStorefrontPrices() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c2;
@@ -380,7 +380,7 @@ obj = function _fetchStorefrontPrices() {
           c2 = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp21) {
         if (0 === c2) {
           c4 = 3;

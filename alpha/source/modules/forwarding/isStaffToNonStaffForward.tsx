@@ -18,12 +18,12 @@ const result = size.fileFinishedImporting("modules/forwarding/isStaffToNonStaffF
 
 export default function isStaffToNonStaffForward(channel_id, arr) {
   let constants;
-  const f98717 = (item) => {
+  const f98770 = (item) => {
     user = user.getUser(item);
     const tmp = null != user && user.isStaff();
     return tmp;
   };
-  const f98718 = (item) => {
+  const f98771 = (item) => {
     channel = channel.getChannel(item);
     let tmp = null != channel;
     if (tmp) {
@@ -33,7 +33,7 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
         let everyResult;
         if (channel.isPrivate()) {
           const recipients = channel.recipients;
-          everyResult = recipients.every(f98717);
+          everyResult = recipients.every(f98770);
         } else {
           guild = guild.getGuild(channel.guild_id);
           everyResult = null != guild;
@@ -61,7 +61,7 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
       let everyResult;
       if (channel.isPrivate()) {
         let recipients = channel.recipients;
-        everyResult = recipients.every(f98717);
+        everyResult = recipients.every(f98770);
       } else {
         let guild = GuildStore.getGuild(channel.guild_id);
         everyResult = null != guild;
@@ -70,8 +70,8 @@ export default function isStaffToNonStaffForward(channel_id, arr) {
           everyResult = features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
         }
       }
-      tmp4 = everyResult && arr.some(f98718);
-      const someResult = everyResult && arr.some(f98718);
+      tmp4 = everyResult && arr.some(f98771);
+      const someResult = everyResult && arr.some(f98771);
     }
     return tmp4;
   } else {

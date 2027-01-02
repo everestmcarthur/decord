@@ -1,15 +1,15 @@
-// Module ID: 9782
-// Function ID: 9783
+// Module ID: 9783
+// Function ID: 9784
 // Name: StorefrontCollectionActionCreators
-// Dependencies: [5, 2199, 8969, 8541, 1071, 9778, 6156, 9781, 572, 6080, 2]
+// Dependencies: [5, 2199, 8969, 8541, 1071, 9779, 6156, 9782, 572, 6080, 2]
 // Exports: maybeFetchCollectionsAfter, maybeFetchCollectionsForApplication, maybeFetchCollectionsForApplicationPage, maybeFetchCollectionsWithProducts
 
-// Module 9782 (StorefrontCollectionActionCreators)
+// Module 9783 (StorefrontCollectionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import StoreUtils from "StoreUtils" /* 6156 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9778 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9781 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9779 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9782 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import StorefrontCollectionStore from "StorefrontCollectionStore" /* 8969 */;
@@ -39,7 +39,7 @@ let obj = function _fetchCollectionsWithProducts() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ let obj = function _fetchCollectionsWithProducts() {
               }
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -219,7 +219,7 @@ obj = function _maybeFetchCollectionsWithProducts() {
       obj.dispatch(obj12);
       c5 = 0;
     }
-    await "JSON";
+    await "Icon";
     closure_3 = tmp;
     ({ collectionIds: c0, includeUnpublishedProducts } = closure_0);
     if (includeUnpublishedProducts === undefined) {
@@ -233,7 +233,7 @@ obj = function _maybeFetchCollectionsWithProducts() {
       obj4 = {};
     }
     const flag4 = obj4.retryAfterError ?? false;
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -347,7 +347,7 @@ obj = function _maybeFetchCollectionsForApplicationPage() {
                   const _Date = Date;
                   if (Date.now() - collectionPageFetchedAt <= TWELVE_HOURS_MS) {
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 }
               }
@@ -395,13 +395,13 @@ obj = function _maybeFetchCollectionsForApplicationPage() {
       dispatch2(obj13);
       c5 = 0;
     }
-    await "JSON";
+    await "Icon";
     let obj7 = closure_1;
     if (closure_1 === undefined) {
       obj7 = {};
     }
     flag = obj7.retryAfterError ?? false;
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -444,7 +444,7 @@ obj = function _maybeFetchCollectionsAfter() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -490,7 +490,7 @@ obj = function _maybeFetchCollectionsAfter() {
                         const _Date = Date;
                         if (Date.now() - collectionsAfterFetchedAt <= TWELVE_HOURS_MS) {
                           c6 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       }
                     }
@@ -536,7 +536,7 @@ obj = function _maybeFetchCollectionsAfter() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp46) {
           closure_3 = tmp46;
           if (0 === c4) {
@@ -598,7 +598,7 @@ obj = function _maybeFetchCollectionsForApplication() {
                   }
                 }
                 c6 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
             skuTypes = 1;
@@ -657,7 +657,7 @@ obj = function _maybeFetchCollectionsForApplication() {
       dispatch2(obj14);
       skuTypes = 0;
     }
-    await "JSON";
+    await "Icon";
     ({ applicationId: c0, includeUnpublishedProducts } = closure_0);
     if (includeUnpublishedProducts === undefined) {
       includeUnpublishedProducts = false;
@@ -668,7 +668,7 @@ obj = function _maybeFetchCollectionsForApplication() {
     if (includePricing === undefined) {
       includePricing = false;
     }
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

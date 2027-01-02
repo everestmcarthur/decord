@@ -1,17 +1,17 @@
-// Module ID: 15632
-// Function ID: 15633
+// Module ID: 15636
+// Function ID: 15637
 // Name: UserProfileApplicationWidgetTopHeroLayout
-// Dependencies: [32, 19, 17, 7888, 21, 5398, 575, 11104, 9075, 15633, 15634, 15637, 2]
+// Dependencies: [32, 19, 17, 7888, 21, 5398, 575, 11104, 9075, 15637, 15638, 15641, 2]
 // Exports: default
 
-// Module 15632 (UserProfileApplicationWidgetTopHeroLayout)
+// Module 15636 (UserProfileApplicationWidgetTopHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 7888 */;
 import UserProfileSharedStyles from "UserProfileSharedStyles" /* 9075 */;
 import _mod11104 from "module_11104" /* 11104 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15633 */;
-import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15637 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15637 */;
+import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15641 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -108,7 +108,7 @@ export default function UserProfileApplicationWidgetTopHeroLayout(disableInterac
   if (tmp19Result) {
     const items5 = [tmp.heroImageSkeleton, ];
     let compactHeroImageSkeleton = compact;
-    const ImageSkeleton = tmp8(15634).ImageSkeleton;
+    const ImageSkeleton = tmp8(15638).ImageSkeleton;
     if (compact) {
       compactHeroImageSkeleton = tmp.compactHeroImageSkeleton;
     }

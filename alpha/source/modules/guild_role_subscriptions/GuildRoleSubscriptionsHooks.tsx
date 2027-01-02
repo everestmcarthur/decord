@@ -1,15 +1,15 @@
-// Module ID: 17950
-// Function ID: 17951
+// Module ID: 17955
+// Function ID: 17956
 // Name: GuildRoleSubscriptionsHooks
-// Dependencies: [5, 32, 19, 5981, 5324, 504, 7915, 6876, 17951, 17952, 13868, 1258, 2]
+// Dependencies: [5, 32, 19, 5981, 5324, 504, 7915, 6876, 17956, 17957, 13875, 1258, 2]
 // Exports: useArchiveSubscriptionListing, useCreateSubscriptionGroupListing, useDeleteSubscriptionGroupListing, useDeleteSubscriptionListing, useFetchListingsForSubscriptions, useFetchSubscriptionsSettings, useGroupListingsForGuild, usePublishSubscriptionListing, useSubscriptionGroupListing, useSubscriptionListing, useSubscriptionListingsForGroup, useSubscriptionListingsForGuild, useSubscriptionTrial, useSubscriptionTrialsForGroup, useSubscriptionTrialsForGuild, useSubscriptionsSettings, useUpdateSubscriptionGroupListing, useUpdateSubscriptionsSettings, useUpdateSubscriptionsTrial
 
-// Module 17950 (GuildRoleSubscriptionsHooks)
+// Module 17955 (GuildRoleSubscriptionsHooks)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5324 */;
 import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7915 */;
-import useRequestDefault from "useRequest" /* 13868 */;
-import subscriptionUtils from "subscriptionUtils" /* 17952 */;
+import useRequestDefault from "useRequest" /* 13875 */;
+import subscriptionUtils from "subscriptionUtils" /* 17957 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -98,7 +98,7 @@ export function useCreateSubscriptionGroupListing() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -131,7 +131,7 @@ export function useCreateSubscriptionGroupListing() {
             c5 = 0;
             closure_130_0(false);
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -198,7 +198,7 @@ export function useUpdateSubscriptionGroupListing() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -232,7 +232,7 @@ export function useUpdateSubscriptionGroupListing() {
           c6 = 0;
           closure_0(false);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (arg0 === 1) {
           c7 = 3;
           throw value;
@@ -463,7 +463,7 @@ export function useDeleteSubscriptionListing() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c6;
@@ -497,7 +497,7 @@ export function useDeleteSubscriptionListing() {
             c6 = 0;
             closure_131_0(false);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -568,7 +568,7 @@ export function usePublishSubscriptionListing() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -588,7 +588,7 @@ export function usePublishSubscriptionListing() {
                 ({ guildId: c0, groupListingId: c1, listingId: c2 } = closure_0);
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "Set", done: true };
               }
             } else if (1 === c5) {
               if (arg0 === 1) {
@@ -618,7 +618,7 @@ export function usePublishSubscriptionListing() {
               c4 = 0;
               closure_130_0(false);
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else if (arg0 === 1) {
               c6 = 3;
               throw value;
@@ -700,7 +700,7 @@ export function useUpdateSubscriptionsSettings() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;
@@ -748,7 +748,7 @@ export function useUpdateSubscriptionsSettings() {
           c5 = 0;
           closure_0(false);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp29) {
         closure_4 = tmp29;
@@ -790,7 +790,7 @@ export function useDeleteSubscriptionGroupListing() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -823,7 +823,7 @@ export function useDeleteSubscriptionGroupListing() {
             c5 = 0;
             closure_130_0(false);
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (arg0 === 1) {
             c6 = 3;
             throw value;
@@ -888,7 +888,7 @@ export function useFetchSubscriptionsSettings() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -935,7 +935,7 @@ export function useFetchSubscriptionsSettings() {
           c4 = 0;
           closure_0(false);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp28) {
         closure_3 = tmp28;
@@ -982,7 +982,7 @@ export function useUpdateSubscriptionsTrial() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -1030,7 +1030,7 @@ export function useUpdateSubscriptionsTrial() {
           c6 = 0;
           closure_0(false);
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp30) {
         closure_5 = tmp30;

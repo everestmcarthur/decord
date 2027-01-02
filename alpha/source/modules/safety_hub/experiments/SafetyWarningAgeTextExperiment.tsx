@@ -1,10 +1,10 @@
-// Module ID: 15565
-// Function ID: 15566
+// Module ID: 15569
+// Function ID: 15570
 // Name: SafetyWarningAgeTextExperiment
 // Dependencies: [1456, 2]
 // Exports: getIsSafetyWarningAgeTextEnabled, useIsSafetyWarningAgeTextEnabled
 
-// Module 15565 (SafetyWarningAgeTextExperiment)
+// Module 15569 (SafetyWarningAgeTextExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 11402
-// Function ID: 11403
+// Module ID: 11399
+// Function ID: 11400
 // Name: createConjureProjectAndOpen
-// Dependencies: [5, 11403, 2]
+// Dependencies: [5, 11400, 2]
 // Exports: default
 
-// Module 11402 (createConjureProjectAndOpen)
+// Module 11399 (createConjureProjectAndOpen)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let obj = function _createConjureProjectAndOpen() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -44,7 +44,7 @@ let obj = function _createConjureProjectAndOpen() {
               value = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {

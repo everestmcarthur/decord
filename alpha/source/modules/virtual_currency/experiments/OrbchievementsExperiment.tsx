@@ -1,10 +1,10 @@
-// Module ID: 17691
-// Function ID: 17692
+// Module ID: 17696
+// Function ID: 17697
 // Name: OrbchievementsExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsOrbchievementsEnabled, useIsOrbchievementsMobileEnabled
 
-// Module 17691 (OrbchievementsExperiment)
+// Module 17696 (OrbchievementsExperiment)
 import ApexExperiment_mod from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 14606
-// Function ID: 14607
+// Module ID: 14610
+// Function ID: 14611
 // Name: BadgeSocialComparison
-// Dependencies: [19, 17, 1392, 9096, 21, 5398, 575, 8981, 14607, 1114, 2162, 14580, 5926, 6122, 14608, 1662, 504, 14581, 2]
+// Dependencies: [19, 17, 1392, 9096, 21, 5398, 575, 8981, 14611, 1114, 2162, 14584, 5926, 6122, 14612, 1662, 504, 14585, 2]
 // Exports: default
 
-// Module 14606 (BadgeSocialComparison)
+// Module 14610 (BadgeSocialComparison)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -12,8 +12,8 @@ import StringUtils from "StringUtils" /* 2162 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import BadgeId from "BadgeId" /* 8981 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14580 */;
-import BadgeUtils from "BadgeUtils" /* 14581 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14584 */;
+import BadgeUtils from "BadgeUtils" /* 14585 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;
@@ -35,9 +35,9 @@ function getActivityStatCount(badge) {
   const tmp3 = badge_id === BadgeId.BadgeId.GAME_VARIETY || badge_id === BadgeId.BadgeId.STREAMING || badge_id === BadgeId.BadgeId.GAME_TIME;
   if (tmp3) {
     if (badge.badge_id === BadgeId.BadgeId.GAME_VARIETY) {
-      let HOURS = tmp(14607).BadgeUnit.GAMES;
+      let HOURS = tmp(14611).BadgeUnit.GAMES;
     } else {
-      HOURS = tmp(14607).BadgeUnit.HOURS;
+      HOURS = tmp(14611).BadgeUnit.HOURS;
     }
     const stats = badge.stats;
     let value;
@@ -83,7 +83,7 @@ function EligibleBadgeSocialComparison(arg0) {
   ({ contentOpacity, viewerTier, displayedTier } = arg0);
   const tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = displayedUserId(14608);
+  let obj = displayedUserId(14612);
   const badgeSocialComparisonMobileEnabled = obj.useBadgeSocialComparisonMobileEnabled({ location: "BadgeSocialComparisonMobile" });
   const items = [closure_11, contentOpacity];
   let c0;

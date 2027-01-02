@@ -1,12 +1,12 @@
-// Module ID: 16023
-// Function ID: 16024
+// Module ID: 16027
+// Function ID: 16028
 // Name: GuildBadgeSword
-// Dependencies: [19, 21, 16024, 8277, 2]
+// Dependencies: [19, 21, 16028, 8277, 2]
 // Exports: GuildBadgeSword
 
-// Module 16023 (GuildBadgeSword)
+// Module 16027 (GuildBadgeSword)
 import inlineStyles from "inlineStyles" /* 8277 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 16024 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16028 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

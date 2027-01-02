@@ -1,14 +1,14 @@
-// Module ID: 11590
-// Function ID: 11591
+// Module ID: 11601
+// Function ID: 11602
 // Name: RestrictedScheduleNotificationUtils
-// Dependencies: [12, 2935, 1114, 11591, 2]
+// Dependencies: [12, 2935, 1114, 11602, 2]
 // Exports: diffSchedules, getRestrictedScheduleNotificationSubtitle, getRestrictedScheduleNotificationTitle, restrictedScheduleNotificationKey, toScheduleSnapshot
 
-// Module 11590 (RestrictedScheduleNotificationUtils)
+// Module 11601 (RestrictedScheduleNotificationUtils)
 import _modDef12 from "module_12" /* 12 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11591 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11602 */;
 import size from "module_2" /* 2 */;
 
 let _require, c0, c3, closure_5, dependencyMap, importDefault, set;

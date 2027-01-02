@@ -1,12 +1,12 @@
-// Module ID: 21469
-// Function ID: 21470
+// Module ID: 21482
+// Function ID: 21483
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 16291, 9450, 1071, 7786, 21470, 572, 1289, 1496, 21471, 9204, 2]
+// Dependencies: [5, 16295, 9451, 1071, 7786, 21483, 572, 1289, 1496, 21484, 9204, 2]
 
-// Module 21469 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 21482 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9450 */;
-import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 16291 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9451 */;
+import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 16295 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
@@ -55,7 +55,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -139,7 +139,7 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
             c5 = 0;
           }
           constants = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp41) {
           closure_4 = tmp41;
           if (0 === c5) {
@@ -227,13 +227,13 @@ class GlobalDiscoveryServersFeaturedSearchManager extends AutomaticLifecycleMana
           obj18.dispatch(obj17);
           c4 = 0;
         }
-        await "JSON";
+        await "Icon";
         closure_1 = tmp4;
         ({ categoryId: c0, forceRefresh } = categoryId);
         if (forceRefresh === undefined) {
           forceRefresh = false;
         }
-        return "formatToPlainString";
+        return "Set";
       })();
       iter.next();
       return iter;

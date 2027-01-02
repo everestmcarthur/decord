@@ -1,10 +1,10 @@
-// Module ID: 19446
-// Function ID: 19447
+// Module ID: 19471
+// Function ID: 19472
 // Name: ForYouItemActionButtons
-// Dependencies: [5, 32, 19, 17, 5250, 1392, 1071, 21, 5398, 1109, 1662, 1715, 5952, 5925, 5940, 1114, 563, 8660, 18900, 6150, 6186, 10825, 9292, 8192, 8195, 6117, 12788, 1259, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 1392, 1071, 21, 5398, 1109, 1662, 1715, 5952, 5925, 5940, 1114, 563, 8660, 18905, 6150, 6186, 10826, 9292, 8192, 8195, 6117, 12799, 1259, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
-// Module 19446 (ForYouItemActionButtons)
+// Module 19471 (ForYouItemActionButtons)
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -18,8 +18,8 @@ import handleSupportedURLDefault from "handleSupportedURL" /* 6186 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9292 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18900 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10826 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18905 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -586,7 +586,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -621,7 +621,7 @@ export function useItemActionButtonPropsV2(other_user, callback, navigation, for
         closure_128_1();
         focusChatInput(closure_128_0.message_channel_id);
         navigation = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp17) {
         navigation = 3;
         throw tmp17;

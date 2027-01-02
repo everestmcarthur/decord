@@ -1,9 +1,9 @@
-// Module ID: 21120
-// Function ID: 21121
+// Module ID: 21133
+// Function ID: 21134
 // Name: IntegrationSettingsActionCreators
-// Dependencies: [5, 572, 21121, 9448, 20261, 2]
+// Dependencies: [5, 572, 21134, 9449, 20274, 2]
 
-// Module 21120 (IntegrationSettingsActionCreators)
+// Module 21133 (IntegrationSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -78,7 +78,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -124,7 +124,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp17) {
           closure_2 = tmp17;
@@ -152,7 +152,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -198,7 +198,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp17) {
           closure_2 = tmp17;
@@ -227,7 +227,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -274,7 +274,7 @@ let obj = {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp17) {
           closure_2 = tmp17;

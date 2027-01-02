@@ -1,16 +1,16 @@
-// Module ID: 15033
-// Function ID: 15034
+// Module ID: 15037
+// Function ID: 15038
 // Name: JoinStageView
-// Dependencies: [19, 21, 6256, 6250, 14973, 1114, 8186, 14992, 2]
+// Dependencies: [19, 21, 6256, 6250, 14977, 1114, 8186, 14996, 2]
 // Exports: default
 
-// Module 15033 (JoinStageView)
+// Module 15037 (JoinStageView)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6250 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6256 */;
 import StageChannelUtils from "StageChannelUtils" /* 8186 */;
-import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 14973 */;
+import StageViewWithPromptsDefault from "StageViewWithPrompts" /* 14977 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

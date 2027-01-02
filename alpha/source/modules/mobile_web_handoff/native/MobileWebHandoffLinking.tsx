@@ -1,13 +1,13 @@
-// Module ID: 9809
-// Function ID: 9810
+// Module ID: 9810
+// Function ID: 9811
 // Name: MobileWebHandoffLinking
-// Dependencies: [5, 502, 1071, 5974, 9810, 9812, 1259, 1257, 9813, 1384, 6114, 2]
+// Dependencies: [5, 502, 1071, 5974, 9811, 9813, 1259, 1257, 9814, 1384, 6114, 2]
 
-// Module 9809 (MobileWebHandoffLinking)
+// Module 9810 (MobileWebHandoffLinking)
 import FingerprintUtils from "FingerprintUtils" /* 1257 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import SimpleLoadingModal from "SimpleLoadingModal" /* 9810 */;
-import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9812 */;
+import SimpleLoadingModal from "SimpleLoadingModal" /* 9811 */;
+import MobileWebHandoffUtilsDefault from "MobileWebHandoffUtils" /* 9813 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
@@ -114,7 +114,7 @@ let obj = function _redirectWithHandoffToken() {
     } else {
       obj2.performURLNavigation(uRL.href);
     }
-    await "JSON";
+    await "Icon";
     closure_4 = tmp4;
     let obj7 = closure_1;
     if (closure_1 === undefined) {
@@ -122,7 +122,7 @@ let obj = function _redirectWithHandoffToken() {
     }
     flag2 = obj7.forceExternalBrowser ?? false;
     nonce = Object.assign(obj7, Object.assign({ forceExternalBrowser: 0 }));
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -141,7 +141,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -184,7 +184,7 @@ obj = function _redirectDeveloperPortalWithHandoffToken() {
             const obj5 = closure_131_1(closure_131_2[10]);
             obj5.performURLNavigation(uRL.href);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp6) {
           c5 = 3;

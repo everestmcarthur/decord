@@ -1,13 +1,13 @@
-// Module ID: 10036
-// Function ID: 10037
+// Module ID: 10037
+// Function ID: 10038
 // Name: ArtProfileAnalytics
-// Dependencies: [32, 5, 1071, 10031, 5246, 1259, 2]
+// Dependencies: [32, 5, 1071, 10032, 5246, 1259, 2]
 // Exports: trackAndroidArtProfileSnapshot
 
-// Module 10036 (ArtProfileAnalytics)
+// Module 10037 (ArtProfileAnalytics)
 import Constants from "Constants" /* 1071 */;
 import Timers from "Timers" /* 5246 */;
-import react_nativeDefault from "react-native" /* 10031 */;
+import react_nativeDefault from "react-native" /* 10032 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -29,7 +29,7 @@ let obj = function _trackAndroidArtProfileSnapshotAsync() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -80,7 +80,7 @@ let obj = function _trackAndroidArtProfileSnapshotAsync() {
             const obj6 = closure_131_1(closure_131_2[5]);
             obj6.track(closure_131_5.ANDROID_ART_PROFILE_SNAPSHOT, obj5, { logEventProperties: true });
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp5) {
           c5 = 3;

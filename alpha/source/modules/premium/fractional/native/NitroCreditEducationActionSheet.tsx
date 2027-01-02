@@ -1,10 +1,10 @@
-// Module ID: 14767
-// Function ID: 14768
+// Module ID: 14771
+// Function ID: 14772
 // Name: NitroCreditEducationActionSheet
 // Dependencies: [17, 1071, 21, 5398, 575, 7819, 7140, 5926, 1114, 2198, 2]
 // Exports: default
 
-// Module 14767 (NitroCreditEducationActionSheet)
+// Module 14771 (NitroCreditEducationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

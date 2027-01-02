@@ -1,14 +1,14 @@
-// Module ID: 18683
-// Function ID: 18684
+// Module ID: 18688
+// Function ID: 18689
 // Name: CollectiblesShopViewAllCategoryItems
-// Dependencies: [5, 32, 19, 17, 5929, 8969, 6205, 1073, 1071, 21, 5398, 575, 1509, 504, 18684, 2196, 9749, 10332, 7862, 9765, 18685, 1114, 5926, 5940, 18627, 10632, 7835, 1637, 17768, 1662, 5937, 5943, 1259, 8575, 8941, 10772, 18686, 18646, 18678, 2]
+// Dependencies: [5, 32, 19, 17, 5929, 8969, 6205, 1073, 1071, 21, 5398, 575, 1509, 504, 18689, 2196, 9750, 10333, 7862, 9766, 18690, 1114, 5926, 5940, 18632, 10633, 7835, 1637, 17773, 1662, 5937, 5943, 1259, 8575, 8941, 10773, 18691, 18651, 18683, 2]
 
-// Module 18683 (CollectiblesShopViewAllCategoryItems)
+// Module 18688 (CollectiblesShopViewAllCategoryItems)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import CollectiblesPerfLogging from "CollectiblesPerfLogging" /* 8575 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9749 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9750 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -191,7 +191,7 @@ function CategoryItemsBySku(categorySkuId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c2;
@@ -237,7 +237,7 @@ function CategoryItemsBySku(categorySkuId) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp17) {
             if (0 === c2) {

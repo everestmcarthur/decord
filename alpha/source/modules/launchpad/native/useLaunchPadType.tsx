@@ -1,13 +1,13 @@
-// Module ID: 12536
-// Function ID: 12537
+// Module ID: 12547
+// Function ID: 12548
 // Name: useLaunchPadType
-// Dependencies: [12535, 5226, 1198, 2]
+// Dependencies: [12546, 5226, 1198, 2]
 // Exports: default
 
-// Module 12536 (useLaunchPadType)
+// Module 12547 (useLaunchPadType)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12535 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12546 */;
 import size from "module_2" /* 2 */;
 
 const LaunchPadTypes = LaunchPadConstants.LaunchPadTypes;

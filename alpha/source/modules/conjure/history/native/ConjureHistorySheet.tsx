@@ -1,7 +1,7 @@
 // Module ID: 11292
 // Function ID: 11293
 // Name: ConjureHistorySheet
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 5925, 5926, 5940, 1114, 4499, 6868, 11293, 7114, 7023, 11179, 11294, 7025, 10251, 8274, 8089, 9067, 9483, 11295, 5835, 9382, 2128, 2178, 1637, 11298, 11303, 11301, 5852, 11304, 6117, 6116, 11299, 11305, 11305, 7877, 7818, 7162, 11306, 11302, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 5925, 5926, 5940, 1114, 4499, 6868, 11293, 7114, 7023, 11179, 11294, 7025, 10252, 8274, 8089, 9067, 9484, 11295, 5835, 9383, 2128, 2178, 1637, 11298, 11303, 11301, 5852, 11304, 6117, 6116, 11299, 11305, 11305, 7877, 7818, 7162, 11306, 11302, 2]
 // Exports: default
 
 // Module 11292 (ConjureHistorySheet)
@@ -471,7 +471,7 @@ function HistoryTabs(onChange) {
     items[2] = obj3;
     return items;
   }, []);
-  let obj = onChange(9483);
+  let obj = onChange(9484);
   let obj2 = {
     items: memo,
     pageWidth: num,
@@ -566,7 +566,7 @@ export default function ConjureHistorySheet(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;
@@ -614,7 +614,7 @@ export default function ConjureHistorySheet(projectId) {
           }
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp26) {
         closure_4 = tmp26;
         if (0 === c5) {
@@ -666,7 +666,7 @@ export default function ConjureHistorySheet(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -720,7 +720,7 @@ export default function ConjureHistorySheet(projectId) {
               presentError(string(uyjFNZ));
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp38) {
           c3 = 3;
@@ -782,7 +782,7 @@ export default function ConjureHistorySheet(projectId) {
               });
             }
           };
-          const tmp5 = asyncRequire(9382, dependencyMap.paths);
+          const tmp5 = asyncRequire(9383, dependencyMap.paths);
           intl = intl8.intl;
           [obj.minimumDate, obj.maximumDate] = items;
           openLazy(tmp5, "ConjureHistoryRewindTime", obj, "stack");

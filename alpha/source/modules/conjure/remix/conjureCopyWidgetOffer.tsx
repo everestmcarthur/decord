@@ -1,10 +1,10 @@
-// Module ID: 11042
-// Function ID: 11043
+// Module ID: 11043
+// Function ID: 11044
 // Name: conjureCopyWidgetOffer
 // Dependencies: [5553, 572, 2]
 // Exports: hasProfileWidget, setConjureCopyWidgetOffered
 
-// Module 11042 (conjureCopyWidgetOffer)
+// Module 11043 (conjureCopyWidgetOffer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;

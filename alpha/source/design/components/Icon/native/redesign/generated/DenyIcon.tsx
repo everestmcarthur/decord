@@ -1,14 +1,14 @@
-// Module ID: 12426
-// Function ID: 12427
+// Module ID: 12437
+// Function ID: 12438
 // Name: DenyIcon
-// Dependencies: [19, 21, 575, 6121, 12423, 2]
+// Dependencies: [19, 21, 575, 6121, 12434, 2]
 // Exports: DenyIcon
 
-// Module 12426 (DenyIcon)
+// Module 12437 (DenyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 12423 */;
+import AssetRegistry from "AssetRegistry" /* 12434 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

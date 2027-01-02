@@ -1,8 +1,8 @@
-// Module ID: 16603
-// Function ID: 16604
+// Module ID: 16608
+// Function ID: 16609
 // Dependencies: [2]
 
-// Module 16603
+// Module 16608
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/assets/mobile_wishlist_coachmark.png.js");

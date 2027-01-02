@@ -1,14 +1,14 @@
-// Module ID: 14015
-// Function ID: 14016
+// Module ID: 14022
+// Function ID: 14023
 // Name: ApplicationCommandItem
-// Dependencies: [19, 17, 5311, 11725, 21, 5398, 575, 5947, 504, 13883, 7032, 1114, 6122, 5926, 2]
+// Dependencies: [19, 17, 5311, 11736, 21, 5398, 575, 5947, 504, 13890, 7032, 1114, 6122, 5926, 2]
 // Exports: default
 
-// Module 14015 (ApplicationCommandItem)
+// Module 14022 (ApplicationCommandItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11725 */;
-import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13883 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11736 */;
+import application_commands_ApplicationCommandUtils from "application_commands/ApplicationCommandUtils" /* 13890 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;

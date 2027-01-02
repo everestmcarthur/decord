@@ -1,10 +1,10 @@
-// Module ID: 10627
-// Function ID: 10628
+// Module ID: 10628
+// Function ID: 10629
 // Name: SocialLayerStorefrontActionCreators
-// Dependencies: [5, 8930, 7924, 1071, 1088, 572, 7922, 10511, 10628, 1289, 2162, 559, 2]
+// Dependencies: [5, 8930, 7924, 1071, 1088, 572, 7922, 10512, 10629, 1289, 2162, 559, 2]
 // Exports: fetchSocialLayerSKUPurchaseEligibility, fetchSocialLayerStorefront, fetchSocialLayerStorefrontAnnouncement, fetchSocialLayerStorefrontById, fetchSocialLayerStorefrontConfig, fetchSocialLayerStorefrontEntries, fetchSocialLayerStorefrontForApplication, fetchSocialLayerStorefrontLaunchAnnouncement, fetchSocialLayerStorefrontSku, fetchSocialLayerStorefrontSkuForApplication, setSocialLayerStorefrontState
 
-// Module 10627 (SocialLayerStorefrontActionCreators)
+// Module 10628 (SocialLayerStorefrontActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -178,13 +178,13 @@ let obj = function _fetchSocialLayerStorefront2() {
         }
         c7 = 0;
       }
-      await "JSON";
+      await "Icon";
       eager = tmp4;
       obj6 = closure_2;
       if (closure_2 === undefined) {
         obj6 = {};
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -281,13 +281,13 @@ obj = function _fetchSocialLayerStorefrontSkuWithUrl2() {
           c6 = 0;
         }
       }
-      await "JSON";
+      await "Icon";
       withGoogleSkuIds = tmp;
       obj7 = closure_2;
       if (closure_2 === undefined) {
         obj7 = {};
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -320,7 +320,7 @@ obj = function _fetchSocialLayerStorefrontEntries() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -398,7 +398,7 @@ obj = function _fetchSocialLayerStorefrontEntries() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp24) {
           closure_3 = tmp24;
           if (0 === c4) {
@@ -431,7 +431,7 @@ obj = function _fetchSocialLayerStorefrontById() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -550,7 +550,7 @@ obj = function _fetchSocialLayerStorefrontById() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp62) {
           storefront = tmp62;
           if (0 === c6) {
@@ -585,7 +585,7 @@ obj = function _fetchSocialLayerStorefrontAnnouncement() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -642,7 +642,7 @@ obj = function _fetchSocialLayerStorefrontAnnouncement() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp34) {
           closure_3 = tmp34;
@@ -672,7 +672,7 @@ obj = function _fetchSocialLayerStorefrontConfig() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -776,7 +776,7 @@ obj = function _fetchSocialLayerStorefrontConfig() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp39) {
         if (0 === c3) {
           c5 = 3;
@@ -809,7 +809,7 @@ obj = function _fetchSocialLayerStorefrontLaunchAnnouncement() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c11;
@@ -899,7 +899,7 @@ obj = function _fetchSocialLayerStorefrontLaunchAnnouncement() {
             c11 = 0;
           }
           c13 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp43) {
         closure_10 = tmp43;

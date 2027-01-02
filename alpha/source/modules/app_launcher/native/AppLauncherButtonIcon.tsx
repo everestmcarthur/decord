@@ -1,10 +1,10 @@
-// Module ID: 13895
-// Function ID: 13896
+// Module ID: 13902
+// Function ID: 13903
 // Name: AppLauncherButtonIcon
-// Dependencies: [19, 17, 21, 5994, 1635, 10273, 6997, 2]
+// Dependencies: [19, 17, 21, 5994, 1635, 10274, 6997, 2]
 // Exports: AppLauncherButtonIcon
 
-// Module 13895 (AppLauncherButtonIcon)
+// Module 13902 (AppLauncherButtonIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
@@ -25,7 +25,7 @@ export function AppLauncherButtonIcon(style) {
   const tmp3 = useKeyboardTypeDefault();
   if (tmp3 === KeyboardTypes.KeyboardTypes.APP_LAUNCHER) {
     const obj2 = { style: items };
-    const PlusLargeIcon = tmp6(10273).PlusLargeIcon;
+    const PlusLargeIcon = tmp6(10274).PlusLargeIcon;
     const merged1 = Object.assign(merged);
     items = [style, ];
     const obj3 = { transform: items1 };

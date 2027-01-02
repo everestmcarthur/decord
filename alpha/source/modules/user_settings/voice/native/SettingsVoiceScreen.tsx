@@ -1,10 +1,10 @@
-// Module ID: 17987
-// Function ID: 17988
+// Module ID: 17992
+// Function ID: 17993
 // Name: SettingsVoiceScreen
-// Dependencies: [19, 17, 2140, 8659, 1071, 21, 2198, 5398, 6215, 5405, 15075, 15076, 6122, 1114, 7190, 15074, 5926, 15071, 12539, 17348, 2]
+// Dependencies: [19, 17, 2140, 8659, 1071, 21, 2198, 5398, 6215, 5405, 15079, 15080, 6122, 1114, 7190, 15078, 5926, 15075, 12550, 17353, 2]
 // Exports: default
 
-// Module 17987 (SettingsVoiceScreen)
+// Module 17992 (SettingsVoiceScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1114 */;
@@ -12,10 +12,10 @@ import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import SettingsConstants from "SettingsConstants" /* 8659 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
-import NoiseCancellationUtils from "NoiseCancellationUtils" /* 15071 */;
-import KrispLogo2 from "KrispLogo" /* 15074 */;
-import SettingLayoutDefault from "SettingLayout" /* 17348 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
+import NoiseCancellationUtils from "NoiseCancellationUtils" /* 15075 */;
+import KrispLogo2 from "KrispLogo" /* 15078 */;
+import SettingLayoutDefault from "SettingLayout" /* 17353 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Fragment from "Fragment" /* 21 */;
@@ -40,9 +40,9 @@ function KrispLogo() {
   const tmp4 = useThemeDefault();
   const obj = shared;
   if (obj.isThemeLight(tmp4)) {
-    tmp2Result = tmp2(15075);
+    tmp2Result = tmp2(15079);
   } else {
-    tmp2Result = tmp2(15076);
+    tmp2Result = tmp2(15080);
   }
   const obj2 = { style: tmp.krisp, children: items };
   const obj3 = { style: tmp.logo, source: tmp2Result, accessibilityLabel: intl.string(intl10.t.vFiCSx) };

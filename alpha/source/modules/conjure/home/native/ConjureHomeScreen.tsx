@@ -1,10 +1,10 @@
-// Module ID: 20334
-// Function ID: 20335
+// Module ID: 20347
+// Function ID: 20348
 // Name: ConjureHomeScreen
-// Dependencies: [32, 19, 17, 5981, 21, 5398, 575, 1510, 11371, 504, 19625, 19622, 5926, 1114, 4499, 5940, 5355, 12713, 2]
+// Dependencies: [32, 19, 17, 5981, 21, 5398, 575, 1510, 11368, 504, 19650, 19647, 5926, 1114, 4499, 5940, 5355, 12724, 2]
 // Exports: default
 
-// Module 20334 (ConjureHomeScreen)
+// Module 20347 (ConjureHomeScreen)
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

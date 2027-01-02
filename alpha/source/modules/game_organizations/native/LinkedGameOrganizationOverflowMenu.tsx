@@ -1,13 +1,13 @@
-// Module ID: 21234
-// Function ID: 21235
+// Module ID: 21247
+// Function ID: 21248
 // Name: LinkedGameOrganizationOverflowMenu
-// Dependencies: [5, 19, 21, 16072, 10251, 1114, 2771, 5852, 16071, 21222, 8274, 8089, 2]
+// Dependencies: [5, 19, 21, 16076, 10252, 1114, 2771, 5852, 16075, 21235, 8274, 8089, 2]
 // Exports: default
 
-// Module 21234 (LinkedGameOrganizationOverflowMenu)
+// Module 21247 (LinkedGameOrganizationOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 16072 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 16076 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ export default function LinkedGameOrganizationOverflowMenu(gameOrganization) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -110,7 +110,7 @@ export default function LinkedGameOrganizationOverflowMenu(gameOrganization) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp17) {
             applicationId = tmp17;

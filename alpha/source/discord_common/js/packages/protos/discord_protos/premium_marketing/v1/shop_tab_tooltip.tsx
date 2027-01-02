@@ -1,12 +1,12 @@
-// Module ID: 9866
-// Function ID: 9867
+// Module ID: 9867
+// Function ID: 9868
 // Name: shop_tab_tooltip
-// Dependencies: [32, 1199, 9842, 9838, 2]
+// Dependencies: [32, 1199, 9843, 9839, 2]
 
-// Module 9866 (shop_tab_tooltip)
+// Module 9867 (shop_tab_tooltip)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9838 */;
-import theme_aware_asset from "theme_aware_asset" /* 9842 */;
+import localized_string from "localized_string" /* 9839 */;
+import theme_aware_asset from "theme_aware_asset" /* 9843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

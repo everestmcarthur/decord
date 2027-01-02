@@ -1,10 +1,10 @@
-// Module ID: 15621
-// Function ID: 15622
+// Module ID: 15625
+// Function ID: 15626
 // Name: UserProfileReorderGrid
-// Dependencies: [19, 17, 21, 5398, 1662, 15611, 5952, 6862, 1114, 7190, 7511, 1715, 15612, 2]
+// Dependencies: [19, 17, 21, 5398, 1662, 15615, 5952, 6862, 1114, 7190, 7511, 1715, 15616, 2]
 // Exports: default
 
-// Module 15621 (UserProfileReorderGrid)
+// Module 15625 (UserProfileReorderGrid)
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import timingPresets from "timingPresets" /* 6862 */;
@@ -488,8 +488,8 @@ export default function UserProfileReorderGrid(ids) {
   UserProfileReorderGridTsx8.__workletHash = 1897461921958;
   UserProfileReorderGridTsx8.__initData = tmp12;
   const animatedReaction = useAnimatedReaction(UserProfileReorderGridTsx7, UserProfileReorderGridTsx8);
-  ({ scrollOffset: c19, autoScrollSpeed: c20 } = columns(15612)(scrollRef));
-  columns(15612)(scrollRef);
+  ({ scrollOffset: c19, autoScrollSpeed: c20 } = columns(15616)(scrollRef));
+  columns(15616)(scrollRef);
   const rounded = Math.ceil(ids.length / columns);
   let num = 0;
   if (rounded > 0) {

@@ -1,9 +1,9 @@
-// Module ID: 20139
-// Function ID: 20140
+// Module ID: 20152
+// Function ID: 20153
 // Name: ChannelDetailsNavigationBar
-// Dependencies: [19, 17, 5331, 5332, 5250, 6266, 9305, 10884, 1071, 9306, 21, 5398, 13979, 575, 5917, 504, 1509, 8274, 1114, 11577, 8624, 12613, 12636, 6069, 7589, 10881, 8445, 10950, 20140, 5431, 1662, 5952, 1715, 20008, 6862, 12888, 7032, 7055, 2]
+// Dependencies: [19, 17, 5331, 5332, 5250, 6266, 9305, 10885, 1071, 9306, 21, 5398, 13986, 575, 5917, 504, 1509, 8274, 1114, 11588, 8624, 12624, 12647, 6069, 7589, 10882, 8445, 10951, 20153, 5431, 1662, 5952, 1715, 20021, 6862, 12899, 7032, 7055, 2]
 
-// Module 20139 (ChannelDetailsNavigationBar)
+// Module 20152 (ChannelDetailsNavigationBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -14,19 +14,19 @@ import timing_timing from "timing/timing" /* 5952 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7589 */;
 import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8445 */;
 import TrackingConstants from "TrackingConstants" /* 9306 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import useSearchContext from "useSearchContext" /* 12613 */;
-import TrackingDefault from "Tracking" /* 12636 */;
-import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12888 */;
-import SearchButton2 from "SearchButton" /* 13979 */;
-import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 20008 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10882 */;
+import useSearchContext from "useSearchContext" /* 12624 */;
+import TrackingDefault from "Tracking" /* 12647 */;
+import ChannelDetailsUtils from "ChannelDetailsUtils" /* 12899 */;
+import SearchButton2 from "SearchButton" /* 13986 */;
+import ChannelDetailsSearchBarDefault from "ChannelDetailsSearchBar" /* 20021 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import ChannelDetailsStore from "ChannelDetailsStore" /* 9305 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10885 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -74,7 +74,7 @@ function MuteButton(channelId) {
   const token = obj3.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
   const obj4 = channelId(5917);
   const token1 = obj4.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
-  const obj5 = { accessibilityLabel: intl.string(channelId(1114).t.w4m945), onPress: callback, variant: token1, size: token, icon: navigation(stateFromStores ? 11577 : 8624) };
+  const obj5 = { accessibilityLabel: intl.string(channelId(1114).t.w4m945), onPress: callback, variant: token1, size: token, icon: navigation(stateFromStores ? 11588 : 8624) };
   const IconButton = channelId(8274).IconButton;
   intl = channelId(1114).intl;
   return closure_15(IconButton, obj5, constants.MUTE);
@@ -135,7 +135,7 @@ function SettingsButton(channel) {
   const token = obj2.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_SIZE);
   let obj3 = channel(5917);
   const token1 = obj3.useToken(navigation(575).modules.mobile.CHANNEL_DETAILS_NAV_ICON_BUTTON_VARIANT);
-  let obj4 = { accessibilityLabel: intl.string(channel(1114).t["3D5yo/"]), onPress: callback, accessibilityRole: "button", variant: token1, size: token, icon: navigation(10950) };
+  let obj4 = { accessibilityLabel: intl.string(channel(1114).t["3D5yo/"]), onPress: callback, accessibilityRole: "button", variant: token1, size: token, icon: navigation(10951) };
   const IconButton = channel(8274).IconButton;
   intl = channel(1114).intl;
   return closure_15(IconButton, obj4, constants.SETTINGS);

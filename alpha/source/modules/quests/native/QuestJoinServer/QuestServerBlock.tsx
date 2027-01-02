@@ -1,10 +1,10 @@
-// Module ID: 17868
-// Function ID: 17869
+// Module ID: 17873
+// Function ID: 17874
 // Name: QuestServerBlock
-// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5917, 8533, 8882, 8277, 6215, 9586, 5953, 9584, 5271, 17869, 1419, 504, 5926, 6122, 6874, 9591, 1114, 2]
+// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5917, 8533, 8882, 8277, 6215, 9587, 5953, 9585, 5271, 17874, 1419, 504, 5926, 6122, 6874, 9592, 1114, 2]
 // Exports: default
 
-// Module 17868 (QuestServerBlock)
+// Module 17873 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
@@ -17,9 +17,9 @@ import GuildIconDefault from "GuildIcon" /* 6874 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
 import _modDef8533 from "module_8533" /* 8533 */;
 import useAvatarColorDefault from "useAvatarColor" /* 8882 */;
-import GuildProfileView from "GuildProfileView" /* 9584 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9586 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9591 */;
+import GuildProfileView from "GuildProfileView" /* 9585 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9587 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9592 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -184,7 +184,7 @@ export default function QuestServerBlock(profile) {
     const obj = GuildRecordUtils;
     return obj.fromGuildProfile(profile);
   }, items);
-  const QuestJoinServerBannerExperiment = profile(17869).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17874).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {

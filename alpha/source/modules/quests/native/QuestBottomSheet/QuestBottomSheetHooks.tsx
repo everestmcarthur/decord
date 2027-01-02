@@ -1,17 +1,17 @@
-// Module ID: 17832
-// Function ID: 17833
+// Module ID: 17837
+// Function ID: 17838
 // Name: QuestBottomSheetHooks
-// Dependencies: [5, 19, 6272, 12348, 17826, 5835, 10073, 17833, 9937, 10039, 6279, 9949, 6275, 2]
+// Dependencies: [5, 19, 6272, 12359, 17831, 5835, 10074, 17838, 9938, 10040, 6279, 9950, 6275, 2]
 // Exports: useMobileActivityPressHandler, useWatchTaskPressHandler
 
-// Module 17832 (QuestBottomSheetHooks)
+// Module 17837 (QuestBottomSheetHooks)
 import QuestConstants from "QuestConstants" /* 6272 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9937 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
-import openVideoQuestModalDefault from "openVideoQuestModal" /* 17833 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9938 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10040 */;
+import openVideoQuestModalDefault from "openVideoQuestModal" /* 17838 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ export function useMobileActivityPressHandler(questId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -146,7 +146,7 @@ export function useMobileActivityPressHandler(questId) {
           }
           captureAdUserAction(obj6);
           launchMobileActivity = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         launchMobileActivity = 3;

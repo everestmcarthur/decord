@@ -1,10 +1,10 @@
-// Module ID: 13144
-// Function ID: 13145
+// Module ID: 13155
+// Function ID: 13156
 // Name: AddMediaToOriginalForumPostActionSheet
-// Dependencies: [32, 5, 19, 17, 5250, 8450, 5262, 6334, 1071, 21, 5398, 575, 11708, 6743, 6772, 5835, 10189, 10185, 11, 6737, 10188, 8447, 1289, 13145, 6229, 8852, 5834, 1114, 504, 7835, 8449, 6747, 7819, 13146, 5926, 5941, 2]
+// Dependencies: [32, 5, 19, 17, 5250, 8450, 5262, 6334, 1071, 21, 5398, 575, 11719, 6743, 6772, 5835, 10190, 10186, 11, 6737, 10189, 8447, 1289, 13156, 6229, 8852, 5834, 1114, 504, 7835, 8449, 6747, 7819, 13157, 5926, 5941, 2]
 // Exports: default
 
-// Module 13144 (AddMediaToOriginalForumPostActionSheet)
+// Module 13155 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -57,7 +57,7 @@ let obj = function _upload2() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c7;
@@ -92,7 +92,7 @@ let obj = function _upload2() {
               anyErrorMessage = undefined;
               c8 = 1;
               c9 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c8) {
             if (arg0 === 1) {
@@ -261,7 +261,7 @@ let obj = function _upload2() {
               c7 = 0;
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp72) {
           closure_6 = tmp72;

@@ -1,10 +1,10 @@
-// Module ID: 10877
-// Function ID: 10878
+// Module ID: 10878
+// Function ID: 10879
 // Name: UserNameplateRow
 // Dependencies: [32, 19, 21, 5398, 575, 7024, 5917, 7025, 9037, 7023, 7020, 2]
 // Exports: UserNameplateRow
 
-// Module 10877 (UserNameplateRow)
+// Module 10878 (UserNameplateRow)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import TableRowDivider from "TableRowDivider" /* 7020 */;

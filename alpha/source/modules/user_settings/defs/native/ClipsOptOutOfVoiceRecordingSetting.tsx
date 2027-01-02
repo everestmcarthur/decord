@@ -1,14 +1,14 @@
-// Module ID: 17649
-// Function ID: 17650
+// Module ID: 17654
+// Function ID: 17655
 // Name: ClipsOptOutOfVoiceRecordingSetting
-// Dependencies: [5, 8659, 5226, 572, 12539, 1114, 2]
+// Dependencies: [5, 8659, 5226, 572, 12550, 1114, 2]
 
-// Module 17649 (ClipsOptOutOfVoiceRecordingSetting)
+// Module 17654 (ClipsOptOutOfVoiceRecordingSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8659 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -26,7 +26,7 @@ let obj = function _updateClipsAllowVoiceRecording() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ let obj = function _updateClipsAllowVoiceRecording() {
           obj = closure_129_1(closure_129_2[3]);
           obj.dispatch({ type: "CLIPS_ALLOW_VOICE_RECORDING_UPDATE" });
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         c3 = 3;

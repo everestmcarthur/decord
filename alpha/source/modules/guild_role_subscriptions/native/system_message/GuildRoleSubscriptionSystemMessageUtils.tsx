@@ -1,10 +1,10 @@
-// Module ID: 13195
-// Function ID: 13196
+// Module ID: 13206
+// Function ID: 13207
 // Name: system_message/GuildRoleSubscriptionSystemMessageUtils
 // Dependencies: [1071, 6229, 8674, 5786, 2]
 // Exports: handleRoleSubscriptionPurchaseSystemMessageCtaClicked
 
-// Module 13195 (system_message/GuildRoleSubscriptionSystemMessageUtils)
+// Module 13206 (system_message/GuildRoleSubscriptionSystemMessageUtils)
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;

@@ -1,10 +1,10 @@
-// Module ID: 9484
-// Function ID: 9485
+// Module ID: 9485
+// Function ID: 9486
 // Name: SegmentedControl
-// Dependencies: [19, 17, 21, 5398, 575, 5917, 1662, 5937, 9485, 7190, 1715, 1383, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5917, 1662, 5937, 9486, 7190, 1715, 1383, 2]
 // Exports: SegmentedControl
 
-// Module 9484 (SegmentedControl)
+// Module 9485 (SegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

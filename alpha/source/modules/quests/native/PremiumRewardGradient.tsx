@@ -1,10 +1,10 @@
-// Module ID: 17876
-// Function ID: 17877
+// Module ID: 17881
+// Function ID: 17882
 // Name: PremiumRewardGradient
 // Dependencies: [19, 17, 21, 5398, 5395, 575, 5917, 6215, 5406, 5953, 7091, 2]
 // Exports: default
 
-// Module 17876 (PremiumRewardGradient)
+// Module 17881 (PremiumRewardGradient)
 import nativeDefault from "native" /* 575 */;
 import design_shared from "design/shared" /* 5406 */;
 import useToken from "useToken" /* 5917 */;

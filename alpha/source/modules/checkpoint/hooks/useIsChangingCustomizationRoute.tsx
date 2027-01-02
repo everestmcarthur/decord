@@ -1,11 +1,11 @@
-// Module ID: 13355
-// Function ID: 13356
+// Module ID: 13364
+// Function ID: 13365
 // Name: useIsChangingCustomizationRoute
-// Dependencies: [32, 19, 5399, 13330, 504, 6709, 2]
+// Dependencies: [32, 19, 5399, 13341, 504, 6709, 2]
 // Exports: default
 
-// Module 13355 (useIsChangingCustomizationRoute)
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13330 */;
+// Module 13364 (useIsChangingCustomizationRoute)
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13341 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

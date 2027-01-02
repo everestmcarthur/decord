@@ -1,10 +1,10 @@
-// Module ID: 19735
-// Function ID: 19736
+// Module ID: 19747
+// Function ID: 19748
 // Name: conjureSettingsSummary
 // Dependencies: [1114, 4499, 11192, 11193, 2]
 // Exports: conjureSavedKeysSummary, conjureSettingsSummary
 
-// Module 19735 (conjureSettingsSummary)
+// Module 19747 (conjureSettingsSummary)
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 11192 */;
 import size from "module_2" /* 2 */;

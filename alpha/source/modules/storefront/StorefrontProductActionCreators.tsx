@@ -1,16 +1,16 @@
-// Module ID: 9780
-// Function ID: 9781
+// Module ID: 9781
+// Function ID: 9782
 // Name: StorefrontProductActionCreators
-// Dependencies: [5, 2199, 9776, 8543, 1071, 9781, 572, 6156, 6080, 9778, 2]
+// Dependencies: [5, 2199, 9777, 8543, 1071, 9782, 572, 6156, 6080, 9779, 2]
 // Exports: maybeFetchProductsBySkuIds, maybeFetchProductsWithSkus, shouldFetchProductBySku
 
-// Module 9780 (StorefrontProductActionCreators)
+// Module 9781 (StorefrontProductActionCreators)
 import Constants from "Constants" /* 1071 */;
-import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9778 */;
-import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9781 */;
+import getStorefrontNativeStoreQuery from "getStorefrontNativeStoreQuery" /* 9779 */;
+import StorefrontCacheUtils from "StorefrontCacheUtils" /* 9782 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import StorefrontProductStore from "StorefrontProductStore" /* 9776 */;
+import StorefrontProductStore from "StorefrontProductStore" /* 9777 */;
 import StorefrontProductRecord from "StorefrontProductRecord" /* 8543 */;
 import size from "module_2" /* 2 */;
 
@@ -86,13 +86,13 @@ let obj = function _maybeFetchProductsWithSkus() {
       dispatch(obj);
       c4 = 0;
     }
-    await "JSON";
+    await "Icon";
     length = tmp;
     ({ productIds: c0, ignoreCache } = closure_0);
     if (ignoreCache === undefined) {
       ignoreCache = false;
     }
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -195,13 +195,13 @@ obj = function _maybeFetchProductsBySkuIds() {
       dispatch(obj);
       c4 = 0;
     }
-    await "JSON";
+    await "Icon";
     storefrontNativeStoreQuery = tmp;
     ({ skuIds: c0, ignoreCache } = closure_0);
     if (ignoreCache === undefined) {
       ignoreCache = false;
     }
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

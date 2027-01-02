@@ -1,11 +1,11 @@
-// Module ID: 21530
-// Function ID: 21531
+// Module ID: 21543
+// Function ID: 21544
 // Name: LocalMessageCacheStatsManager
-// Dependencies: [1071, 9969, 1259, 7786, 2]
+// Dependencies: [1071, 9970, 1259, 7786, 2]
 
-// Module 21530 (LocalMessageCacheStatsManager)
+// Module 21543 (LocalMessageCacheStatsManager)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9969 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9970 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;

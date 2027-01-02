@@ -1,9 +1,9 @@
-// Module ID: 19034
-// Function ID: 19035
+// Module ID: 19039
+// Function ID: 19040
 // Name: ChannelsUnreadBar
-// Dependencies: [32, 19, 17, 5963, 1071, 21, 1662, 5398, 575, 1383, 9302, 5947, 5964, 5786, 12337, 1715, 5937, 5943, 6981, 15337, 15335, 5926, 1114, 2]
+// Dependencies: [32, 19, 17, 5963, 1071, 21, 1662, 5398, 575, 1383, 9302, 5947, 5964, 5786, 12348, 1715, 5937, 5943, 6981, 15341, 15339, 5926, 1114, 2]
 
-// Module 19034 (ChannelsUnreadBar)
+// Module 19039 (ChannelsUnreadBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

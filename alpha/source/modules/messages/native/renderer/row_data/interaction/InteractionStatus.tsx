@@ -1,10 +1,10 @@
-// Module ID: 15486
-// Function ID: 15487
+// Module ID: 15490
+// Function ID: 15491
 // Name: InteractionStatus
 // Dependencies: [8866, 1114, 2]
 // Exports: createInteractionStatus
 
-// Module 15486 (InteractionStatus)
+// Module 15490 (InteractionStatus)
 import intl5 from "intl" /* 1114 */;
 import InteractionUtils from "InteractionUtils" /* 8866 */;
 import size from "module_2" /* 2 */;

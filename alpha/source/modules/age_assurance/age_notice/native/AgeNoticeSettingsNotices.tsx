@@ -1,10 +1,10 @@
-// Module ID: 17485
-// Function ID: 17486
+// Module ID: 17490
+// Function ID: 17491
 // Name: AgeNoticeSettingsNotices
-// Dependencies: [19, 17, 1392, 6072, 8185, 21, 5398, 575, 17347, 17376, 8271, 1114, 3751, 6063, 17388, 8208, 17486, 6073, 6066, 6053, 17487, 8515, 2]
+// Dependencies: [19, 17, 1392, 6072, 8185, 21, 5398, 575, 17352, 17381, 8271, 1114, 3751, 6063, 17393, 8208, 17491, 6073, 6066, 6053, 17492, 8515, 2]
 // Exports: ContentFiltersTeenNotice, ContentFiltersUnconfirmedNotice, MessageRequestsNotice, ProfilePrivacyNotice, shouldShowTeenNotice, shouldShowUnconfirmedNotice, useIsEnabled, useMessageRequestsNoticeVariant
 
-// Module 17485 (AgeNoticeSettingsNotices)
+// Module 17490 (AgeNoticeSettingsNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,11 +14,11 @@ import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6066 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6072 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
 import useUserIsTeen from "useUserIsTeen" /* 8515 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17347 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17376 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17388 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17486 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17487 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17352 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17381 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17393 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17491 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17492 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 8185 */;

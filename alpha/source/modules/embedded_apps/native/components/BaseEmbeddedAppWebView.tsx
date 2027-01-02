@@ -1,10 +1,10 @@
-// Module ID: 14943
-// Function ID: 14944
+// Module ID: 14947
+// Function ID: 14948
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5586, 1194, 1071, 21, 5398, 3, 14944, 14945, 8224, 14946, 14497, 1382, 14933, 14947, 14948, 1384, 14949, 563, 5405, 14950, 1259, 5833, 1114, 14956, 14958, 14924, 6067, 2]
+// Dependencies: [32, 5, 19, 5586, 1194, 1071, 21, 5398, 3, 14948, 14949, 8224, 14950, 14501, 1382, 14937, 14951, 14952, 1384, 14953, 563, 5405, 14954, 1259, 5833, 1114, 14960, 14962, 14928, 6067, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14943 (BaseEmbeddedAppWebView)
+// Module 14947 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,9 +13,9 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import WebView2 from "WebView" /* 8224 */;
-import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14924 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14944 */;
-import embeddedWebViewFocus from "embeddedWebViewFocus" /* 14958 */;
+import getPostMessageJavaScriptDefault from "getPostMessageJavaScript" /* 14928 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14948 */;
+import embeddedWebViewFocus from "embeddedWebViewFocus" /* 14962 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -343,7 +343,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -385,7 +385,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp12) {
         if (0 === c3) {

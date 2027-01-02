@@ -1,7 +1,7 @@
 // Module ID: 9175
 // Function ID: 9176
 // Name: MediaShareActions
-// Dependencies: [5, 19, 9176, 5250, 6334, 9206, 1071, 6729, 21, 563, 8852, 8876, 5835, 9110, 6019, 9207, 9106, 6116, 1114, 9210, 7869, 8155, 6114, 9218, 5966, 5547, 12796, 2128, 12781, 9213, 6137, 6135, 9281, 13091, 6131, 15342, 11500, 6972, 7877, 7879, 2]
+// Dependencies: [5, 19, 9176, 5250, 6334, 9206, 1071, 6729, 21, 563, 8852, 8876, 5835, 9110, 6019, 9207, 9106, 6116, 1114, 9210, 7869, 8155, 6114, 9218, 5966, 5547, 12807, 2128, 12792, 9213, 6137, 6135, 9281, 13102, 6131, 15346, 11504, 6972, 7877, 7879, 2]
 // Exports: default
 
 // Module 9175 (MediaShareActions)
@@ -27,9 +27,9 @@ import MediaSourceUtil from "MediaSourceUtil" /* 9110 */;
 import showShareActionSheet from "showShareActionSheet" /* 9210 */;
 import ForwardModalUtils from "ForwardModalUtils" /* 9218 */;
 import ForwardingIconDefault from "ForwardingIcon" /* 9281 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11500 */;
-import ShareIcon from "ShareIcon" /* 13091 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 15342 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11504 */;
+import ShareIcon from "ShareIcon" /* 13102 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 15346 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ICYMIStore from "ICYMIStore" /* 9176 */;
@@ -132,7 +132,7 @@ function useMediaShareActions(source) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -183,7 +183,7 @@ function useMediaShareActions(source) {
           shareable = 0;
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp33) {
         if (0 === shareable) {
           c3 = 3;
@@ -296,7 +296,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12796, tmp2.paths), closure_12, obj2);
+      tmpResult.openLazy(asyncRequire(12807, tmp2.paths), closure_12, obj2);
     }
   }, items9);
   let tmpResult = tmp(tmp2[28]);

@@ -1,7 +1,7 @@
 // Module ID: 5605
 // Function ID: 5606
 // Name: RTCConnection
-// Dependencies: [5, 5606, 5616, 5617, 5618, 5619, 502, 5250, 5262, 2140, 5595, 5622, 5697, 1392, 5591, 1071, 5698, 5699, 5603, 5700, 559, 5607, 5627, 5701, 5702, 1245, 3, 5703, 5704, 5705, 1273, 5707, 5716, 5710, 5717, 1485, 1383, 5212, 1384, 572, 2139, 1410, 5719, 14, 5720, 5721, 5722, 5723, 5724, 5725, 5726, 5727, 5728, 1259, 5404, 5729, 5671, 5730, 5732, 5745, 5741, 5746, 5747, 2183, 5748, 5750, 5751, 5624, 5752, 5808, 5809, 5812, 5813, 5814, 5816, 5765, 5778, 5819, 5821, 5832, 5833, 1114, 551, 5760, 16610, 1254, 2]
+// Dependencies: [5, 5606, 5616, 5617, 5618, 5619, 502, 5250, 5262, 2140, 5595, 5622, 5697, 1392, 5591, 1071, 5698, 5699, 5603, 5700, 559, 5607, 5627, 5701, 5702, 1245, 3, 5703, 5704, 5705, 1273, 5707, 5716, 5710, 5717, 1485, 1383, 5212, 1384, 572, 2139, 1410, 5719, 14, 5720, 5721, 5722, 5723, 5724, 5725, 5726, 5727, 5728, 1259, 5404, 5729, 5671, 5730, 5732, 5745, 5741, 5746, 5747, 2183, 5748, 5750, 5751, 5624, 5752, 5808, 5809, 5812, 5813, 5814, 5816, 5765, 5778, 5819, 5821, 5832, 5833, 1114, 551, 5760, 16615, 1254, 2]
 
 // Module 5605 (RTCConnection)
 import LoggerDefault from "Logger" /* 3 */;
@@ -48,7 +48,7 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5819 */;
 import BandwidthEstimationExperimentDefault from "BandwidthEstimationExperiment" /* 5821 */;
 import DaveMessageValidator from "DaveMessageValidator" /* 5832 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
-import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16610 */;
+import E2eLatencyMeasurementExperiment2 from "E2eLatencyMeasurementExperiment" /* 16615 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import DeviceFrecencyStore from "DeviceFrecencyStore" /* 5606 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5616 */;
@@ -1756,7 +1756,7 @@ class RTCConnection extends TypedEventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -1823,7 +1823,7 @@ class RTCConnection extends TypedEventEmitter {
             track(SPATIAL_AUDIO_SESSION_ENDED, obj);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp28) {
           c4 = 3;
           throw tmp28;
@@ -2287,7 +2287,7 @@ class RTCConnection extends TypedEventEmitter {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -2321,7 +2321,7 @@ class RTCConnection extends TypedEventEmitter {
               const result = setAvx512EntropyHistogram(obj.getIsAvx512EntropyHistogramEnabled("RTCConnection"));
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp15) {
           c2 = 3;

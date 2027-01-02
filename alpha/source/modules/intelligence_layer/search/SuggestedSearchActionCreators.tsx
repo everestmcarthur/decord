@@ -1,16 +1,16 @@
-// Module ID: 12664
-// Function ID: 12665
+// Module ID: 12675
+// Function ID: 12676
 // Name: SuggestedSearchActionCreators
-// Dependencies: [5, 12615, 12616, 1071, 559, 12640, 12644, 572, 1289, 2]
+// Dependencies: [5, 12626, 12627, 1071, 559, 12651, 12655, 572, 1289, 2]
 // Exports: advanceSuggestedSearches, fetchInitialSuggestedSearches
 
-// Module 12664 (SuggestedSearchActionCreators)
+// Module 12675 (SuggestedSearchActionCreators)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 12640 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 12651 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SuggestedSearchStore from "SuggestedSearchStore" /* 12615 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 12616 */;
+import SuggestedSearchStore from "SuggestedSearchStore" /* 12626 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12627 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -96,14 +96,14 @@ let obj = function _performSuggestedSearchesFetch() {
         const result1 = trackSuggestedSearchesReturned2(obj15);
         c7 = 0;
       }
-      await "JSON";
+      await "Icon";
       contextualProperties = tmp;
       let tmp28 = closure_2;
       if (closure_2 === undefined) {
         tmp28 = null;
       }
       windowSize = tmp28;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -124,7 +124,7 @@ obj = function _fetchInitialSuggestedSearches() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -157,7 +157,7 @@ obj = function _fetchInitialSuggestedSearches() {
           return obj;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp9) {
         c2 = 3;
         throw tmp9;

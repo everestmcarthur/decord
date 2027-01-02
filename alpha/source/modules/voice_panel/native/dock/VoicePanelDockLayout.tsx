@@ -1,12 +1,12 @@
-// Module ID: 12284
-// Function ID: 12285
+// Module ID: 12295
+// Function ID: 12296
 // Name: VoicePanelDockLayout
-// Dependencies: [19, 5595, 8180, 12285, 504, 12287, 1637, 12293, 2]
+// Dependencies: [19, 5595, 8180, 12296, 504, 12298, 1637, 12304, 2]
 // Exports: useChannelDockHeight, useVoicePanelDockHeight
 
-// Module 12284 (VoicePanelDockLayout)
+// Module 12295 (VoicePanelDockLayout)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12285 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12296 */;
 import react from "react" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import VoicePanelStore from "VoicePanelStore" /* 8180 */;
@@ -16,13 +16,13 @@ const require = globalThis.__r;
 let _require, importDefault;
 
 let tmp6;
-const MainTabsNavigatorPanelContextDefault = tmp6(12293);
-const f105970 = (voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0;
-const f105971 = () => {
+const MainTabsNavigatorPanelContextDefault = tmp6(12304);
+const f106068 = (voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0;
+const f106069 = () => {
   const tmp = closure_0 && null != RTCConnectionStore.getChannelId();
   return tmp;
 };
-const f105972 = () => {
+const f106070 = () => {
   const obj = closure_0(dependencyMap[5]);
   const dockedCall = obj.getDockedCall();
   let channelId;
@@ -34,7 +34,7 @@ const f105972 = () => {
   }
   return channelId;
 };
-const f105974 = (voicePanelsWithDock) => {
+const f106072 = (voicePanelsWithDock) => {
   const arr = Array.from(voicePanelsWithDock.voicePanelsWithDock);
   return arr.some((item) => {
     const voicePanelsPIP = voicePanelsWithDock.voicePanelsPIP;
@@ -44,14 +44,14 @@ const f105974 = (voicePanelsWithDock) => {
 function useChatDockHeight() {
   let closure_0;
   let closure_1;
-  let tmp = VoicePanelStore(f105970);
+  let tmp = VoicePanelStore(f106068);
   _require = tmp;
   let obj = require("get initialized");
   const items = [RTCConnectionStore];
   const items1 = [tmp];
-  const stateFromStores = obj.useStateFromStores(items, f105971, items1);
+  const stateFromStores = obj.useStateFromStores(items, f106069, items1);
   const obj2 = require("get initialized");
-  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f105972);
+  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f106070);
   const tmp4 = VoicePanelStore((voicePanelsWithDock) => {
     let hasItem = null != closure_1;
     if (hasItem) {
@@ -60,7 +60,7 @@ function useChatDockHeight() {
     }
     return hasItem;
   });
-  VoicePanelStore(f105974);
+  VoicePanelStore(f106072);
   const bottom = useSafeAreaInsetsDefault().bottom;
   if (!stateFromStores) {
     let num;
@@ -81,14 +81,14 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/dock/Voice
 export function useVoicePanelDockHeight() {
   let closure_0;
   let closure_1;
-  const tmp = VoicePanelStore(f105970);
+  const tmp = VoicePanelStore(f106068);
   _require = tmp;
   const items = [RTCConnectionStore];
   const items1 = [tmp];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f105971, items1);
+  const stateFromStores = obj.useStateFromStores(items, f106069, items1);
   const obj2 = require("get initialized");
-  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f105972);
+  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f106070);
   const tmp3 = VoicePanelStore((voicePanelsWithDock) => {
     let hasItem = null != closure_1;
     if (hasItem) {
@@ -97,7 +97,7 @@ export function useVoicePanelDockHeight() {
     }
     return hasItem;
   });
-  VoicePanelStore(f105974);
+  VoicePanelStore(f106072);
   const bottom = useSafeAreaInsetsDefault().bottom;
   if (!stateFromStores) {
     let num;

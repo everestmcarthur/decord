@@ -1,17 +1,17 @@
-// Module ID: 17210
-// Function ID: 17211
+// Module ID: 17215
+// Function ID: 17216
 // Name: EditNameplateActionSheet
-// Dependencies: [32, 19, 17, 8539, 2119, 5311, 1071, 21, 5398, 575, 8910, 7835, 7862, 1259, 8903, 8907, 7819, 7818, 1114, 8919, 8911, 504, 17211, 15477, 8908, 17212, 15482, 15483, 8920, 9036, 5953, 10668, 2]
+// Dependencies: [32, 19, 17, 8539, 2119, 5311, 1071, 21, 5398, 575, 8910, 7835, 7862, 1259, 8903, 8907, 7819, 7818, 1114, 8919, 8911, 504, 17216, 15481, 8908, 17217, 15486, 15487, 8920, 9036, 5953, 10669, 2]
 // Exports: default
 
-// Module 17210 (EditNameplateActionSheet)
+// Module 17215 (EditNameplateActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import NameplateRecord from "NameplateRecord" /* 2119 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8903 */;
 import useShopProductItems from "useShopProductItems" /* 8907 */;
-import EditNameplateSection from "EditNameplateSection" /* 17212 */;
+import EditNameplateSection from "EditNameplateSection" /* 17217 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8539 */;
@@ -179,7 +179,7 @@ function NameplateActionSheetPreview(arg0) {
   const tmp2Result = purchase(5953);
   items2[1] = "" + tmp.nameplatePreviewGradient.color + "00";
   items1[2] = closure_10(tmp2Result, obj4);
-  items3 = [closure_11(View, obj3), closure_10(tmp10(10668).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
+  items3 = [closure_11(View, obj3), closure_10(tmp10(10669).NameplatePreview, { nameplate: memo, user, guildId, animate: true, "aria-hidden": true }), ];
   const obj5 = { style: tmp.nameplateGradientContainer, children: items4 };
   items4 = [closure_10(tmp10(9036).NameplateDummyUserPreview, { width: 140 }), closure_10(tmp10(9036).NameplateDummyUserPreview, { width: 100 }), ];
   const obj6 = { style: tmp.nameplatePreviewGradient, start: { x: 0, y: 0.2 }, end: { x: 0, y: 0.9 }, colors: items5 };

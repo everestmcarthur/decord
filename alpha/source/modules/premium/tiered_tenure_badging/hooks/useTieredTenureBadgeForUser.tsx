@@ -1,11 +1,11 @@
-// Module ID: 14622
-// Function ID: 14623
+// Module ID: 14626
+// Function ID: 14627
 // Name: useTieredTenureBadgeForUser
-// Dependencies: [8042, 1392, 504, 8048, 12867, 2]
+// Dependencies: [8042, 1392, 504, 8048, 12878, 2]
 // Exports: useTieredTenureBadgeForUser
 
-// Module 14622 (useTieredTenureBadgeForUser)
-import PremiumPerkGates from "PremiumPerkGates" /* 12867 */;
+// Module 14626 (useTieredTenureBadgeForUser)
+import PremiumPerkGates from "PremiumPerkGates" /* 12878 */;
 import UserProfileStore from "UserProfileStore" /* 8042 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;

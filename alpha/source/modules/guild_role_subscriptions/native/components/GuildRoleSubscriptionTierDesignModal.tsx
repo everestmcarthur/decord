@@ -1,20 +1,20 @@
-// Module ID: 21410
-// Function ID: 21411
+// Module ID: 21423
+// Function ID: 21424
 // Name: GuildRoleSubscriptionTierDesignModal
-// Dependencies: [32, 19, 17, 17943, 1071, 21, 5398, 575, 5917, 17976, 21375, 21385, 17964, 7868, 21370, 7114, 1114, 21376, 21411, 21377, 2]
+// Dependencies: [32, 19, 17, 17948, 1071, 21, 5398, 575, 5917, 17981, 21388, 21398, 17969, 7868, 21383, 7114, 1114, 21389, 21424, 21390, 2]
 // Exports: GuildRoleSubscriptionTierDesignTab, default
 
-// Module 21410 (GuildRoleSubscriptionTierDesignModal)
+// Module 21423 (GuildRoleSubscriptionTierDesignModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import useToken5 from "useToken" /* 5917 */;
 import RoleIconUtils from "RoleIconUtils" /* 7868 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17943 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17964 */;
-import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17976 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21377 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17948 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17969 */;
+import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17981 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21390 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -72,7 +72,7 @@ function Content() {
   let role;
   let tmp7;
   let tmp8;
-  const tmp3 = role(21375)();
+  const tmp3 = role(21388)();
   let obj = require("EditStateContextProvider");
   const editStateContext = obj.useEditStateContext();
   ({ editStateId, guildId } = editStateContext);
@@ -120,11 +120,11 @@ function Content() {
     },
     disabled: roleSubscriptionSettingsDisabled
   };
-  const tmpResult = role(21376);
+  const tmpResult = role(21389);
   intl2 = tmp4(1114).intl;
   items3[1] = closure_9(tmpResult, obj9);
   items2[1] = closure_10(View, obj7);
-  const obj10 = { title: intl3.string(require("intl").t["W7hH+z"]), hasIcons: true, children: closure_9(role(21411), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled }) };
+  const obj10 = { title: intl3.string(require("intl").t["W7hH+z"]), hasIcons: true, children: closure_9(role(21424), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled }) };
   const TableRowGroup = tmp4(7114).TableRowGroup;
   intl3 = tmp4(1114).intl;
   items2[2] = closure_9(TableRowGroup, obj10);

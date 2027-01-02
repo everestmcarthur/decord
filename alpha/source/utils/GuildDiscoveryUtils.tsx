@@ -157,12 +157,12 @@ let obj = function _startLurking() {
       if (onSuccess != null) {
         tmp118();
       }
-      await "JSON";
+      await "Icon";
       obj4 = closure_2;
       if (closure_2 === undefined) {
         obj4 = {};
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

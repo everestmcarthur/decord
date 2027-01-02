@@ -1,10 +1,10 @@
-// Module ID: 13291
-// Function ID: 13292
+// Module ID: 13302
+// Function ID: 13303
 // Name: FamilyCenterDataConfirmation
-// Dependencies: [19, 21, 5925, 5926, 7114, 7023, 8581, 1114, 2935, 13292, 6125, 10999, 6979, 13294, 8259, 13296, 11822, 6144, 13297, 10949, 7107, 2]
+// Dependencies: [19, 21, 5925, 5926, 7114, 7023, 8581, 1114, 2935, 13303, 6125, 11000, 6979, 13305, 8259, 13307, 11833, 6144, 13308, 10950, 7107, 2]
 // Exports: default
 
-// Module 13291 (FamilyCenterDataConfirmation)
+// Module 13302 (FamilyCenterDataConfirmation)
 import intl37 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
@@ -17,13 +17,13 @@ import XSmallIcon from "XSmallIcon" /* 7107 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import CreditCardIcon from "CreditCardIcon" /* 8259 */;
 import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8581 */;
-import SettingsIcon from "SettingsIcon" /* 10949 */;
-import ServerIcon from "ServerIcon" /* 10999 */;
-import FlagIcon from "FlagIcon" /* 11822 */;
-import useAgeSpecificText12 from "useAgeSpecificText" /* 13292 */;
-import PhoneIcon from "PhoneIcon" /* 13294 */;
-import GiftIcon from "GiftIcon" /* 13296 */;
-import PiggyBankIcon from "PiggyBankIcon" /* 13297 */;
+import SettingsIcon from "SettingsIcon" /* 10950 */;
+import ServerIcon from "ServerIcon" /* 11000 */;
+import FlagIcon from "FlagIcon" /* 11833 */;
+import useAgeSpecificText12 from "useAgeSpecificText" /* 13303 */;
+import PhoneIcon from "PhoneIcon" /* 13305 */;
+import GiftIcon from "GiftIcon" /* 13307 */;
+import PiggyBankIcon from "PiggyBankIcon" /* 13308 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

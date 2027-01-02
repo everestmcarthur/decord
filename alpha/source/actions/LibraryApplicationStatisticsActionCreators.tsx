@@ -1,15 +1,15 @@
-// Module ID: 16533
-// Function ID: 16534
+// Module ID: 16537
+// Function ID: 16538
 // Name: LibraryApplicationStatisticsActionCreators
-// Dependencies: [5, 16532, 1071, 1088, 1289, 572, 2]
+// Dependencies: [5, 16536, 1071, 1088, 1289, 572, 2]
 // Exports: fetchActivityStatistics
 
-// Module 16533 (LibraryApplicationStatisticsActionCreators)
+// Module 16537 (LibraryApplicationStatisticsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16532 */;
+import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16536 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, lastFetched;
@@ -28,7 +28,7 @@ let obj = function _fetchActivityStatistics() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -84,7 +84,7 @@ let obj = function _fetchActivityStatistics() {
           c3 = 0;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp23) {
         closure_2 = tmp23;
         if (0 === c3) {

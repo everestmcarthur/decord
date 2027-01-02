@@ -1,13 +1,13 @@
-// Module ID: 10055
-// Function ID: 10056
+// Module ID: 10056
+// Function ID: 10057
 // Name: QuestOrbMultiplierHooks
-// Dependencies: [1392, 504, 10056, 2183, 2]
+// Dependencies: [1392, 504, 10057, 2183, 2]
 // Exports: useQuestOrbMultiplierEligibility
 
-// Module 10055 (QuestOrbMultiplierHooks)
+// Module 10056 (QuestOrbMultiplierHooks)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10056 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10057 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -22,9 +22,9 @@ function getQuestOrbMultiplierEligibilityForUser(isFractionalPremiumWithNoStanda
       const obj = QuestOrbMultiplierUtils;
       const questOrbMultiplierSource = obj.getQuestOrbMultiplierSource(isFractionalPremiumWithNoStandardSub);
       if (questOrbMultiplierSource === QuestOrbMultiplierUtils.QuestOrbMultiplierSource.XBOX_GAME_PASS) {
-        NITRO = tmp3(10056).QuestOrbMultiplierEligibilityType.XBOX_GAME_PASS;
+        NITRO = tmp3(10057).QuestOrbMultiplierEligibilityType.XBOX_GAME_PASS;
       } else {
-        NITRO = tmp3(10056).QuestOrbMultiplierEligibilityType.NITRO;
+        NITRO = tmp3(10057).QuestOrbMultiplierEligibilityType.NITRO;
       }
       INELIGIBLE = NITRO;
     } else {

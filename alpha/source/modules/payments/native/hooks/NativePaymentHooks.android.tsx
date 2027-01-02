@@ -1,10 +1,10 @@
-// Module ID: 10331
-// Function ID: 10332
+// Module ID: 10332
+// Function ID: 10333
 // Name: NativePaymentHooks
-// Dependencies: [5, 32, 19, 502, 6205, 3, 504, 12, 10332, 2196, 2]
+// Dependencies: [5, 32, 19, 502, 6205, 3, 504, 12, 10333, 2196, 2]
 // Exports: useCancelSubscription, useCreateSubscription, useGoogleSkuIds, useLoadedGoogleSkuIds, useMobileStoreFront, useNativeIAPPayments, useResubscribeSubscription
 
-// Module 10331 (NativePaymentHooks)
+// Module 10332 (NativePaymentHooks)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -67,7 +67,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -127,7 +127,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp30) {
             closure_2 = tmp30;
             if (0 === c3) {

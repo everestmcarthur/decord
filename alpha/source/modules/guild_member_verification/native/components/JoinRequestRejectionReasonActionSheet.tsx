@@ -1,9 +1,9 @@
-// Module ID: 14273
-// Function ID: 14274
+// Module ID: 14280
+// Function ID: 14281
 // Name: JoinRequestRejectionReasonActionSheet
 // Dependencies: [5, 32, 19, 21, 5398, 8910, 6821, 5771, 6117, 1114, 5835, 7819, 7791, 7621, 6258, 5940, 2]
 
-// Module 14273 (JoinRequestRejectionReasonActionSheet)
+// Module 14280 (JoinRequestRejectionReasonActionSheet)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -63,7 +63,7 @@ class JoinRequestRejectionReasonActionSheet {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -116,7 +116,7 @@ class JoinRequestRejectionReasonActionSheet {
             c3 = 0;
             closure_128_5(false);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp20) {
           guildId = tmp20;

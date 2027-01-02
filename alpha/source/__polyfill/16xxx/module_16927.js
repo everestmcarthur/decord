@@ -1,55 +1,25 @@
 // Module ID: 16927
 // Function ID: 16928
-// Dependencies: [16886, 16928, 16932]
+// Dependencies: [16893, 16914, 16928, 16938, 16939]
 
 // Module 16927
-import _mod16886 from "module_16886" /* 16886 */;
-import _mod16928 from "module_16928" /* 16928 */;
+import _mod16893 from "module_16893" /* 16893 */;
+import _mod16914 from "module_16914" /* 16914 */;
+import f2 from "f" /* 16928 */;
+import _mod16938 from "module_16938" /* 16938 */;
+import _mod16939 from "module_16939" /* 16939 */;
 
-let tmp;
-const _mod16932 = tmp(16932);
-const f115421 = (arg0, arg1, arg2) => {
-  const tmp3 = _mod16886(arg0);
-  const tmp4 = _mod16928(tmp3);
-  if (0 === tmp4) {
-    return !c0 && -1;
-  } else {
-    let sum = _mod16932(arg2, tmp4);
-    const tmp16 = c0;
-    if (tmp16) {
-      if (arg1 != arg1) {
-        if (tmp4 > sum) {
-          while (tmp3[+sum] == tmp3[+sum]) {
-            sum = tmp7 + 1;
-          }
-          return true;
-        }
-      }
-      return !c0 && -1;
-    }
-    let sum1 = sum;
-    if (tmp4 > sum) {
-      let num;
-      while (true) {
-        num = c0;
-        if (c0) {
-          if (tmp3[sum1] === arg1) {
-            break;
-          }
-        }
-        sum1 = sum1 + 1;
-      }
-      if (!num) {
-        num = sum1;
-      }
-      if (!num) {
-        num = 0;
-      }
-      return num;
-    }
+function ownKeys(arg0) {
+  const obj = f2;
+  const fResult = obj.f(_mod16938(arg0));
+  const f = _mod16939.f;
+  let tmp2 = fResult;
+  if (f) {
+    tmp2 = closure_2(fResult, f(arg0));
   }
-};
-let c0 = false;
-const obj = { includes: f115421, indexOf: f115421 };
+  return tmp2;
+}
+let closure_2 = _mod16893([].concat);
+_mod16914("Reflect", "ownKeys") || ownKeys;
 
-export default obj;
+export default _mod16914("Reflect", "ownKeys") || ownKeys;

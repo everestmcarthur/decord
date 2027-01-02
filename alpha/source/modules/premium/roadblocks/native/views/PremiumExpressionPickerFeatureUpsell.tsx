@@ -1,10 +1,10 @@
-// Module ID: 11786
-// Function ID: 11787
+// Module ID: 11797
+// Function ID: 11798
 // Name: PremiumExpressionPickerFeatureUpsell
-// Dependencies: [19, 17, 21, 5398, 575, 1637, 7160, 1091, 1662, 11787, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1637, 7160, 1091, 1662, 11798, 2]
 // Exports: default
 
-// Module 11786 (PremiumExpressionPickerFeatureUpsell)
+// Module 11797 (PremiumExpressionPickerFeatureUpsell)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

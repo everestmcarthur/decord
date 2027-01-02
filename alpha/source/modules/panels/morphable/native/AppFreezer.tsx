@@ -1,10 +1,10 @@
-// Module ID: 19548
-// Function ID: 19549
+// Module ID: 19573
+// Function ID: 19574
 // Name: AppFreezer
 // Dependencies: [19, 9134, 21, 6877, 5877, 2]
 // Exports: default
 
-// Module 19548 (AppFreezer)
+// Module 19573 (AppFreezer)
 import Fragment from "Fragment" /* 21 */;
 import react2 from "react" /* 5877 */;
 import NativeViewDefault from "NativeView" /* 6877 */;

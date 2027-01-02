@@ -1,10 +1,10 @@
-// Module ID: 19652
-// Function ID: 19653
+// Module ID: 19091
+// Function ID: 19092
 // Name: useCanShareConjureProject
 // Dependencies: [7997, 5552, 8065, 8006, 504, 11061, 2]
 // Exports: default
 
-// Module 19652 (useCanShareConjureProject)
+// Module 19091 (useCanShareConjureProject)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
 import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7997 */;

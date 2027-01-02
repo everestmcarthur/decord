@@ -1,10 +1,10 @@
-// Module ID: 12224
-// Function ID: 12225
+// Module ID: 12235
+// Function ID: 12236
 // Name: speakOnStage
 // Dependencies: [6249, 8208, 6063, 8184, 2]
 // Exports: default
 
-// Module 12224 (speakOnStage)
+// Module 12235 (speakOnStage)
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6063 */;
 import useStageSpeakingForCurrentUser from "useStageSpeakingForCurrentUser" /* 6249 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8184 */;

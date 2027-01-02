@@ -1,10 +1,10 @@
-// Module ID: 15209
-// Function ID: 15210
+// Module ID: 15213
+// Function ID: 15214
 // Name: useConjureCopyTooltip
 // Dependencies: [19, 11353, 5407, 1114, 4499, 8947, 2]
 // Exports: default
 
-// Module 15209 (useConjureCopyTooltip)
+// Module 15213 (useConjureCopyTooltip)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;

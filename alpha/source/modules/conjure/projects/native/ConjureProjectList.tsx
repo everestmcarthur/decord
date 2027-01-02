@@ -1,10 +1,10 @@
-// Module ID: 19944
-// Function ID: 19945
+// Module ID: 19956
+// Function ID: 19957
 // Name: ConjureProjectList
-// Dependencies: [32, 19, 17, 5262, 21, 575, 5398, 1662, 5952, 6862, 7587, 1114, 4499, 11524, 11376, 5926, 19945, 19946, 7058, 9302, 5917, 5537, 1637, 1383, 504, 19071, 11372, 11371, 11363, 1509, 19947, 5937, 5943, 11557, 19632, 19931, 19939, 19948, 5835, 11022, 19651, 8274, 7589, 5940, 7990, 6868, 10820, 15220, 10768, 7039, 6131, 19950, 13912, 5910, 11393, 2]
+// Dependencies: [32, 19, 17, 5262, 21, 575, 5398, 1662, 5952, 6862, 7587, 1114, 4499, 11530, 11373, 5926, 19957, 19958, 7058, 9302, 5917, 5537, 1637, 1383, 504, 19076, 11369, 11368, 11363, 1509, 19959, 5937, 5943, 11568, 19087, 19943, 19951, 19960, 5835, 11023, 19090, 8274, 7589, 5940, 7990, 6868, 10821, 15224, 10769, 7039, 6131, 19962, 13919, 5910, 11390, 2]
 // Exports: default
 
-// Module 19944 (ConjureProjectList)
+// Module 19956 (ConjureProjectList)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
@@ -13,12 +13,12 @@ import spring_spring from "spring/spring" /* 5937 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11022 */;
-import filterConjureProjectsByName from "filterConjureProjectsByName" /* 11557 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19632 */;
-import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19945 */;
-import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19946 */;
-import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19948 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11023 */;
+import filterConjureProjectsByName from "filterConjureProjectsByName" /* 11568 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19087 */;
+import useConjureCollapsedProjectsDefault from "useConjureCollapsedProjects" /* 19957 */;
+import ConjureServerProjectRowDefault from "ConjureServerProjectRow" /* 19958 */;
+import ConjureWorkVibeyardLinkSheet from "ConjureWorkVibeyardLinkSheet" /* 19960 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -60,12 +60,12 @@ const useSafeAreaInsetsDefault = tmp9(1637);
 const _modDef1662 = tmp9(1662);
 const springPresets = tmp2(5943);
 const timingPresets = tmp2(6862);
-const ThemedGradientDefault = tmp9(10820);
+const ThemedGradientDefault = tmp9(10821);
 const useAnimatedKeyboardHeightDefault = tmp9(11363);
-const ConjureHomePromptComposerDefault = tmp9(11393);
-const ConjureProjectListGradientDefault = tmp9(15220);
-const useConjureServerProjectsDefault = tmp9(19947);
-const ConjureHomeFeaturedProjectsDefault = tmp9(19950);
+const ConjureHomePromptComposerDefault = tmp9(11390);
+const ConjureProjectListGradientDefault = tmp9(15224);
+const useConjureServerProjectsDefault = tmp9(19959);
+const ConjureHomeFeaturedProjectsDefault = tmp9(19962);
 function ExpandingSearchBar(open) {
   let SearchBar;
   let intl;
@@ -157,10 +157,10 @@ function ShowMoreToggle(expanded) {
   const tmp = closure_14();
   let closure_0 = tmp;
   if (expanded) {
-    ChevronSmallDownIcon = tmp2(11524).ChevronSmallUpIcon;
+    ChevronSmallDownIcon = tmp2(11530).ChevronSmallUpIcon;
     tmp4 = tmp2;
   } else {
-    ChevronSmallDownIcon = tmp2(11376).ChevronSmallDownIcon;
+    ChevronSmallDownIcon = tmp2(11373).ChevronSmallDownIcon;
     tmp4 = tmp2;
   }
   const obj = {
@@ -410,12 +410,12 @@ export default function ConjureProjectList(guildId) {
   }
   let result = null != stateFromStores;
   if (result) {
-    const tmpResult12 = tmp(19071);
+    const tmpResult12 = tmp(19076);
     result = tmpResult12.isConjureStaffOnlyServer(stateFromStores);
   }
-  const isConjureEligibleGuild = tmp(11372).isConjureEligibleGuild;
-  tmp(11372);
-  const tmpResult14 = tmp(11371);
+  const isConjureEligibleGuild = tmp(11369).isConjureEligibleGuild;
+  tmp(11369);
+  const tmpResult14 = tmp(11368);
   const result1 = isConjureEligibleGuild(tmpResult14.useConjureEligibleGuilds("ConjureProjectList"), guildId);
   [tmp20, c3] = tmp4(obj2.useState(0), 2);
   let num = 0;
@@ -709,7 +709,7 @@ export default function ConjureProjectList(guildId) {
         const obj14 = { style: tmp8.workHeadingRow, accessible: true, accessibilityRole: "header", children: items23 };
         const obj15 = { style: tmp8.workLogo, children: tmp85(ClydeIcon, obj16) };
         obj16 = { size: "sm", color: nativeDefault.colors.ICON_OVERLAY_LIGHT, accessible: false };
-        ClydeIcon = tmp(10768).ClydeIcon;
+        ClydeIcon = tmp(10769).ClydeIcon;
         items23 = [tmp85(sharedValue, obj15), ];
         const obj17 = { style: tmp8.workHeadingText, children: items25 };
         const obj18 = { style: tmp8.workBrandLine, children: items24 };
@@ -775,7 +775,7 @@ export default function ConjureProjectList(guildId) {
       items29[1] = tmp85Result11;
       items30 = [ref1(sharedValue, obj12), , , , ];
       const obj30 = { title: tmpResult20.conjureHomeYourProjectsTitle(guildId), titleLineClamp: 1, projects: memo, onOpen: callback7, onMore: callback13, onShowLess: callback4 };
-      tmpResult20 = tmp(19947);
+      tmpResult20 = tmp(19959);
       items30[1] = tmp85(first2, obj30);
       const obj31 = { title: intl9.string(_modDef4499["0A2hXa"]), projects: memo1, onOpen: callback7, onMore: callback13, onShowLess: callback4 };
       intl9 = tmp(1114).intl;
@@ -807,7 +807,7 @@ export default function ConjureProjectList(guildId) {
       items34 = [tmp8.bottomStack, animatedStyle1];
       const View2 = _modDef1662.View;
       const obj37 = { scrimBase: gradientValue };
-      items35 = [tmp85(tmp(13912).ChatInputScrimGradient, obj37), ];
+      items35 = [tmp85(tmp(13919).ChatInputScrimGradient, obj37), ];
       const obj38 = { style: tmp22.scrimSpacer };
       items35[1] = tmp85(sharedValue, obj38);
       items21[2] = ref1(View2, obj36);

@@ -1,13 +1,13 @@
 // Module ID: 11354
 // Function ID: 11355
 // Name: publishConjureCopy
-// Dependencies: [5, 502, 5262, 5330, 5552, 1071, 11101, 7990, 7993, 11031, 11090, 11056, 11092, 1114, 4499, 572, 11068, 11355, 11032, 2]
+// Dependencies: [5, 502, 5262, 5330, 5552, 1071, 11101, 7990, 7993, 11032, 11090, 11056, 11092, 1114, 4499, 572, 11068, 11355, 11033, 2]
 // Exports: publishConjureCopy, resolveConjureCopyDestination
 
 // Module 11354 (publishConjureCopy)
 import Constants from "Constants" /* 1071 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
-import openConjureDestination from "openConjureDestination" /* 11032 */;
+import openConjureDestination from "openConjureDestination" /* 11033 */;
 import conjurePreviewModes from "conjurePreviewModes" /* 11101 */;
 import pickPrimaryRemixDestination2 from "pickPrimaryRemixDestination" /* 11355 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -71,7 +71,7 @@ let obj = function _allowConjureRemixPermissions() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -245,7 +245,7 @@ function waitForPreviewReady(arg0, aborted) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             let c2;
@@ -283,7 +283,7 @@ function waitForPreviewReady(arg0, aborted) {
                 }
                 c1();
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp11) {
               if (0 === c2) {
@@ -320,7 +320,7 @@ obj = function _publishConjureCopy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

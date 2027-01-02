@@ -1,10 +1,10 @@
-// Module ID: 19871
-// Function ID: 19872
+// Module ID: 19883
+// Function ID: 19884
 // Name: getGuildPermissionName
 // Dependencies: [7994, 2]
 // Exports: default
 
-// Module 19871 (getGuildPermissionName)
+// Module 19883 (getGuildPermissionName)
 import permissions from "permissions" /* 7994 */;
 import size from "module_2" /* 2 */;
 

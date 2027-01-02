@@ -1,10 +1,10 @@
-// Module ID: 12726
-// Function ID: 12727
+// Module ID: 12737
+// Function ID: 12738
 // Name: ConversationPreviewMessage
-// Dependencies: [19, 17, 5399, 5311, 21, 8589, 8877, 5398, 575, 504, 6022, 8646, 5226, 5223, 1189, 5926, 10259, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 8589, 8877, 5398, 575, 504, 6022, 8646, 5226, 5223, 1189, 5926, 10260, 2]
 // Exports: default
 
-// Module 12726 (ConversationPreviewMessage)
+// Module 12737 (ConversationPreviewMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5223 */;

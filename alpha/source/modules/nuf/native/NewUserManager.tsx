@@ -1,18 +1,18 @@
-// Module ID: 20884
-// Function ID: 20885
+// Module ID: 20897
+// Function ID: 20898
 // Name: NewUserManager
-// Dependencies: [5, 7490, 7642, 1392, 5980, 14340, 1071, 14394, 15916, 14310, 14339, 1091, 10927, 572, 7786, 14317, 14427, 2]
+// Dependencies: [5, 7490, 7642, 1392, 5980, 14344, 1071, 14398, 15920, 14314, 14343, 1091, 10928, 572, 7786, 14321, 14431, 2]
 
-// Module 20884 (NewUserManager)
+// Module 20897 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14310 */;
-import NUFActionCreators from "NUFActionCreators" /* 14339 */;
-import NUFConstants from "NUFConstants" /* 14340 */;
-import HubConstants from "HubConstants" /* 14394 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15916 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10928 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14314 */;
+import NUFActionCreators from "NUFActionCreators" /* 14343 */;
+import NUFConstants from "NUFConstants" /* 14344 */;
+import HubConstants from "HubConstants" /* 14398 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15920 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import PhoneStore from "PhoneStore" /* 7490 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
@@ -183,11 +183,11 @@ class NewUserManager extends AutomaticLifecycleManager {
         const obj = { skip: flag };
         closure_132_1.handleOnboardingStep(obj);
       }
-      await "JSON";
+      await "Icon";
       flag = closure_0.skip ?? false;
       flag2 = tmp80.skipAttempt ?? false;
       flag3 = tmp80.back ?? false;
-      return "formatToPlainString";
+      return "Set";
     });
     applyArgumentsResult.handleOnboardingStep = function() {
       return closure_0(...arguments);

@@ -1,10 +1,10 @@
-// Module ID: 17574
-// Function ID: 17575
+// Module ID: 17579
+// Function ID: 17580
 // Name: FamilyCenterActivityRow
-// Dependencies: [19, 17, 1392, 8517, 8518, 1071, 21, 5398, 575, 1189, 38, 563, 11, 5926, 5599, 8584, 6874, 6878, 1114, 2935, 17575, 17578, 17579, 2]
+// Dependencies: [19, 17, 1392, 8517, 8518, 1071, 21, 5398, 575, 1189, 38, 563, 11, 5926, 5599, 8584, 6874, 6878, 1114, 2935, 17580, 17583, 17584, 2]
 // Exports: default
 
-// Module 17574 (FamilyCenterActivityRow)
+// Module 17579 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -17,9 +17,9 @@ import GuildIconDefault from "GuildIcon" /* 6874 */;
 import GuildBadgeDefault from "GuildBadge" /* 6878 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8518 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8584 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17575 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17578 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17579 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17580 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17583 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17584 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
@@ -65,7 +65,7 @@ const memoResult = react.memo(function(action) {
     const extractTimestampResult = tmp3Result.extractTimestamp(action.event_id);
     const obj2 = { style: tmp.container, children: items1 };
     const obj3 = { style: tmp.avatarContainer, children: closure_8(action(1189).Avatar, obj4) };
-    obj4 = { avatarStyle: tmp.avatar, user: stateFromStores, guildId: "JSON", disablePlaceholder: null, avatarDecoration: stateFromStores.avatarDecoration };
+    obj4 = { avatarStyle: tmp.avatar, user: stateFromStores, guildId: "Icon", disablePlaceholder: null, avatarDecoration: stateFromStores.avatarDecoration };
     items1 = [closure_8(View, obj3), ];
     const obj5 = { style: tmp.textContainer, children: items2 };
     const obj6 = { style: tmp.text, variant: "body-md/semibold", color: "interactive-text-active", ellipsizeMode: "tail", lineClamp: 1, children: tmp3Result2.getName(stateFromStores) };

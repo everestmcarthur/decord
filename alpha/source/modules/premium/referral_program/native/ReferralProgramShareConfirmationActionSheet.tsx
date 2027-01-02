@@ -1,10 +1,10 @@
-// Module ID: 14663
-// Function ID: 14664
+// Module ID: 14667
+// Function ID: 14668
 // Name: ReferralProgramShareConfirmationActionSheet
-// Dependencies: [17, 1071, 21, 5398, 575, 5599, 6225, 1189, 5926, 1114, 5940, 6962, 5835, 8192, 2198, 7819, 7818, 5925, 14664, 2]
+// Dependencies: [17, 1071, 21, 5398, 575, 5599, 6225, 1189, 5926, 1114, 5940, 6962, 5835, 8192, 2198, 7819, 7818, 5925, 14668, 2]
 // Exports: default
 
-// Module 14663 (ReferralProgramShareConfirmationActionSheet)
+// Module 14667 (ReferralProgramShareConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -49,7 +49,7 @@ function SharedUser(user) {
   if (tmp6) {
     erroredAvatar = tmp.erroredAvatar;
   }
-  let obj3 = { style: items, size: tmp5(1189).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "isArray" };
+  let obj3 = { style: items, size: tmp5(1189).AvatarSizes.REFRESH_MEDIUM_32, user, guildId: "t" };
   items[1] = erroredAvatar;
   items1 = [closure_5(Avatar, obj3), , ];
   if (tmp6) {
@@ -131,7 +131,7 @@ export default function ReferralProgramShareConfirmationActionSheet(trialCreatio
   const formatResult = format(AwGSWl, obj);
   const BottomSheet = tmp5(7819).BottomSheet;
   obj4 = { children: items };
-  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14664).FistBumpSpotIllustration, {}) };
+  const obj5 = { style: tmp.headerAsset, children: closure_5(tmp5(14668).FistBumpSpotIllustration, {}) };
   Stack = tmp5(5925).Stack;
   items = [closure_5(View, obj5), , , ];
   const obj6 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.header, children: stringResult };

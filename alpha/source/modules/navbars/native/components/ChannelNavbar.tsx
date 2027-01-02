@@ -1,10 +1,10 @@
-// Module ID: 14455
-// Function ID: 14456
+// Module ID: 14459
+// Function ID: 14460
 // Name: ChannelNavbar
-// Dependencies: [19, 17, 5981, 5253, 5250, 5262, 5787, 5340, 1392, 1071, 5256, 5245, 21, 5398, 6011, 575, 504, 1114, 6921, 6023, 10830, 14456, 14457, 1189, 14458, 14459, 6122, 14460, 11756, 7032, 5926, 5599, 9093, 13253, 7934, 5234, 12099, 14461, 2]
+// Dependencies: [19, 17, 5981, 5253, 5250, 5262, 5787, 5340, 1392, 1071, 5256, 5245, 21, 5398, 6011, 575, 504, 1114, 6921, 6023, 10831, 14460, 14461, 1189, 14462, 14463, 6122, 14464, 11767, 7032, 5926, 5599, 9093, 13264, 7934, 5234, 12110, 14465, 2]
 // Exports: ChannelButtons, ChannelTitleWithoutRoute
 
-// Module 14455 (ChannelNavbar)
+// Module 14459 (ChannelNavbar)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,7 +20,7 @@ import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import Pressables from "Pressables" /* 7032 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import isStreamingDefault from "isStreaming" /* 9093 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10830 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10831 */;
 import react from "react" /* 19 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

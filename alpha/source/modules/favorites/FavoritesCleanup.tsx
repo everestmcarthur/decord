@@ -1,16 +1,16 @@
-// Module ID: 11016
-// Function ID: 11017
+// Module ID: 11017
+// Function ID: 11018
 // Name: FavoritesCleanup
-// Dependencies: [5, 5253, 5250, 5262, 5330, 5577, 5597, 5598, 1082, 1198, 11017, 1088, 6332, 2]
+// Dependencies: [5, 5253, 5250, 5262, 5330, 5577, 5597, 5598, 1082, 1198, 11018, 1088, 6332, 2]
 // Exports: getAutoAddedThreadsCategoryIds, getFavoritesCleanupCandidates, loadFavoriteThreadsForCleanup
 
-// Module 11016 (FavoritesCleanup)
+// Module 11017 (FavoritesCleanup)
 import Constants from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6332 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11017 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11018 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -61,7 +61,7 @@ let obj = function _loadFavoriteThreadsForCleanup() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -90,7 +90,7 @@ let obj = function _loadFavoriteThreadsForCleanup() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp8) {
         c1 = 3;

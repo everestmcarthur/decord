@@ -1,14 +1,14 @@
-// Module ID: 15149
-// Function ID: 15150
+// Module ID: 15153
+// Function ID: 15154
 // Name: ExperimentalJoinStreamAbstractUI
-// Dependencies: [19, 21, 15150, 15151, 15152, 7123, 6122, 2]
+// Dependencies: [19, 21, 15154, 15155, 15156, 7123, 6122, 2]
 
-// Module 15149 (ExperimentalJoinStreamAbstractUI)
+// Module 15153 (ExperimentalJoinStreamAbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef15150 from "module_15150" /* 15150 */;
-import _modDef15151 from "module_15151" /* 15151 */;
-import _modDef15152 from "module_15152" /* 15152 */;
+import _modDef15154 from "module_15154" /* 15154 */;
+import _modDef15155 from "module_15155" /* 15155 */;
+import _modDef15156 from "module_15156" /* 15156 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class ExperimentalJoinStreamAbstractUI {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef15150 };
+let obj2 = { uri: _modDef15154 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef15151 };
+let obj3 = { uri: _modDef15155 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef15152 };
+obj[3] = { uri: _modDef15156 };
 ExperimentalJoinStreamAbstractUI.asset = { kind: "illustration", width: 360, height: 202 };
-({ uri: _modDef15152 });
+({ uri: _modDef15156 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ExperimentalJoinStreamAbstractUI.native.tsx");
 

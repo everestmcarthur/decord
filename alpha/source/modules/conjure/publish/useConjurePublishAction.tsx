@@ -35,7 +35,7 @@ let _require, set;
 
 let closure_14;
 let map1;
-const f102591 = () => {
+const f102643 = () => {
 
 };
 function approvalPending(projectId) {
@@ -178,7 +178,7 @@ let obj = function _requestConjureInstallConsent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;
@@ -393,7 +393,7 @@ obj = function _startPublish() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c7;
@@ -566,7 +566,7 @@ obj = function _startPublish() {
                       closure_1_0(closure_1_2[29]);
                       const tmp2Result5 = closure_1_0(closure_1_2[16]);
                       const profile = fetchProfile(tmp2Result5.conjureProductionBotUserId(closure_4), { withMutualGuilds: true });
-                      profile.catch(f102591);
+                      profile.catch(f102643);
                     }
                     const tmp2Result6 = closure_1_0(closure_1_2[27]);
                     result = tmp2Result6.refreshPublishedProject(tmp6, { isPreview: false });
@@ -613,7 +613,7 @@ obj = function _startPublish() {
               showError(intl.string(closure_133_1(closure_133_2[24])["TD/ze/"]));
             }
             c9 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp94) {
           closure_6 = tmp94;
@@ -653,7 +653,7 @@ obj = function _waitForAppChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -762,7 +762,7 @@ obj = function _runConjurePublishAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -795,7 +795,7 @@ obj = function _runConjurePublishAction() {
               closure_9 = undefined;
               c10 = 1;
               c11 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             if (1 === c10) {
@@ -849,7 +849,7 @@ obj = function _runConjurePublishAction() {
                   }
                 }
                 c11 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else if (2 === c10) {
               c9 = 0;
@@ -1007,7 +1007,7 @@ obj = function _continuePublish() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c8;
@@ -1034,15 +1034,15 @@ obj = function _continuePublish() {
             if (!projectPublishing.isProjectPublishing(closure_0)) {
               if ("consent_then_publish" === tmp53.intent) {
                 const requestConsent = platform.requestConsent;
-                let f146116 = requestConsent;
+                let f146262 = requestConsent;
                 if (requestConsent == null) {
-                  f146116 = (arg0) => closure_2_22(arg0, closure_1_4);
+                  f146262 = (arg0) => closure_2_22(arg0, closure_1_4);
                 }
                 setPreparingPublish(closure_0, true);
                 c8 = 2;
                 c9 = 3;
                 c10 = 1;
-                const obj4 = { value: f146116(closure_0), done: false };
+                const obj4 = { value: f146262(closure_0), done: false };
                 return obj4;
               } else {
                 closure_7 = closure_134_21(closure_0, c4);
@@ -1072,7 +1072,7 @@ obj = function _continuePublish() {
             return obj6;
           } else {
             c10 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (3 === c9) {
           if (arg0 === 1) {
@@ -1097,7 +1097,7 @@ obj = function _continuePublish() {
           return obj;
         }
         c10 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp45) {
         closure_7 = tmp45;
         if (0 === c8) {
@@ -1473,7 +1473,7 @@ export default function useConjurePublishAction(arg0, arg1) {
       UserActionCreators;
       const obj2 = conjureAppInServer;
       const profile = fetchProfile(obj2.conjureProductionBotUserId(tmp), { withMutualGuilds: true });
-      profile.catch(f102591);
+      profile.catch(f102643);
     }
   }, items3);
   application_id = undefined;

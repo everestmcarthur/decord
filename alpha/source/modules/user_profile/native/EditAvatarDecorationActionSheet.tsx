@@ -1,15 +1,15 @@
-// Module ID: 15476
-// Function ID: 15477
+// Module ID: 15480
+// Function ID: 15481
 // Name: EditAvatarDecorationActionSheet
-// Dependencies: [32, 19, 17, 8539, 8528, 5311, 1071, 21, 5398, 10669, 9080, 8910, 7835, 7862, 1259, 8907, 5431, 7819, 7818, 1114, 8919, 8911, 504, 8895, 15477, 8908, 15478, 15482, 15483, 8920, 9092, 1189, 15484, 2]
+// Dependencies: [32, 19, 17, 8539, 8528, 5311, 1071, 21, 5398, 10670, 9080, 8910, 7835, 7862, 1259, 8907, 5431, 7819, 7818, 1114, 8919, 8911, 504, 8895, 15481, 8908, 15482, 15486, 15487, 8920, 9092, 1189, 15488, 2]
 // Exports: default
 
-// Module 15476 (EditAvatarDecorationActionSheet)
+// Module 15480 (EditAvatarDecorationActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8528 */;
 import useShopProductItems from "useShopProductItems" /* 8907 */;
-import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15478 */;
+import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15482 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8539 */;
@@ -169,7 +169,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   }
   const obj3 = { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo, size: tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION };
   const tmp2Result = purchase(9092);
-  items1 = [closure_10(tmp2Result, obj3), closure_10(purchase(15484), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
+  items1 = [closure_10(tmp2Result, obj3), closure_10(purchase(15488), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
   return tmp6(tmp7, obj);
 }
 const View = react_native.View;
@@ -200,7 +200,7 @@ export default function EditAvatarDecorationActionSheet(arg0) {
   ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
   selectedAvatarDecoration = undefined;
   let tmp = closure_13();
-  const tmp4 = selectedAvatarDecoration(10669)({ analyticsLocations, isTryItOut, guildId });
+  const tmp4 = selectedAvatarDecoration(10670)({ analyticsLocations, isTryItOut, guildId });
   const setPendingAvatarDecoration = tmp4.setPendingAvatarDecoration;
   const pendingAvatar = tmp4.pendingAvatar;
   let obj = setPendingAvatarDecoration(9080);

@@ -1,10 +1,10 @@
-// Module ID: 10076
-// Function ID: 10077
+// Module ID: 10077
+// Function ID: 10078
 // Name: AppStoreOverlayTelemetryManager
 // Dependencies: [1071, 7786, 1383, 1091, 2]
 // Exports: clearAppStoreOverlayOpen, setAppStoreOverlayOpen
 
-// Module 10076 (AppStoreOverlayTelemetryManager)
+// Module 10077 (AppStoreOverlayTelemetryManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

@@ -1,19 +1,21 @@
 // Module ID: 8065
 // Function ID: 8066
 // Name: ConjureLastPublishStatusStore
-// Dependencies: [504, 558, 8007, 572, 2]
+// Dependencies: [8006, 504, 558, 8007, 572, 2]
 
 // Module 8065 (ConjureLastPublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
 import conjureViewsStatus from "conjureViewsStatus" /* 8007 */;
 import size from "module_2" /* 2 */;
 
-let closure_3;
+let closure_4;
 
+const samePreviewBot = ConjurePublishStatusStore.samePreviewBot;
 let obj = { statuses: [] };
-const _false = obj;
+const React3 = obj;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class ConjureLastPublishStatusStore extends PersistedStore {
   initialize(arg0) {
@@ -21,14 +23,14 @@ class ConjureLastPublishStatusStore extends PersistedStore {
     if (arg0 == null) {
       tmp = obj;
     }
-    closure_3 = tmp;
+    closure_4 = tmp;
   }
   getState() {
-    return closure_3;
+    return closure_4;
   }
   getPublishStatus(arg0) {
     let closure_0 = arg0;
-    const statuses = closure_3.statuses;
+    const statuses = closure_4.statuses;
     const found = statuses.find((projectId) => projectId.projectId === closure_0);
     let status;
     if (found != null) {
@@ -63,11 +65,15 @@ let obj2 = {
     if (views === undefined) {
       views = null;
     }
-    const statuses = closure_3.statuses;
+    let previewBot = projectId.previewBot;
+    if (previewBot === undefined) {
+      previewBot = null;
+    }
+    const statuses = closure_4.statuses;
     const findIndexResult = statuses.findIndex((projectId) => projectId.projectId === projectId);
     let status;
     if (findIndexResult >= 0) {
-      status = closure_3.statuses[findIndexResult].status;
+      status = closure_4.statuses[findIndexResult].status;
     }
     let result = null != status && status.publishState === publishState && status.surface === surface;
     if (result) {
@@ -98,34 +104,42 @@ let obj2 = {
       result = sameConjureViewsStatus(views1, views);
     }
     if (result) {
-      if (findIndexResult === closure_3.statuses.length - 1) {
+      let previewBot1 = status.previewBot;
+      const tmp14 = samePreviewBot;
+      if (previewBot1 == null) {
+        previewBot1 = null;
+      }
+      result = tmp14(previewBot1, previewBot);
+    }
+    if (result) {
+      if (findIndexResult === closure_4.statuses.length - 1) {
         return false;
       }
     }
     if (!result) {
-      status = { publishState, surface, previewAppChannels, newUiUnpublished, safetyHold: flag, views };
-      const obj2 = { publishState, surface, previewAppChannels, newUiUnpublished, safetyHold: flag, views };
+      status = { publishState, surface, previewAppChannels, newUiUnpublished, safetyHold: flag, views, previewBot };
+      const obj2 = { publishState, surface, previewAppChannels, newUiUnpublished, safetyHold: flag, views, previewBot };
     }
-    const statuses1 = closure_3.statuses;
+    const statuses1 = closure_4.statuses;
     const obj3 = { statuses: items.slice(-20) };
     items = [];
     items[HermesBuiltin.arraySpread(items, statuses1.filter((projectId) => projectId.projectId !== c0), 0)] = { projectId, status };
-    closure_3 = obj3;
+    closure_4 = obj3;
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
     let statuses1;
     projectId = projectId.projectId;
-    const statuses = closure_3.statuses;
+    const statuses = closure_4.statuses;
     if (statuses.some((projectId) => projectId.projectId === projectId)) {
       obj = { statuses: statuses1.filter((projectId) => projectId.projectId !== projectId) };
-      statuses1 = closure_3.statuses;
-      closure_3 = obj;
+      statuses1 = closure_4.statuses;
+      closure_4 = obj;
     } else {
       return false;
     }
   },
   LOGOUT: function handleLogout() {
-    closure_3 = obj;
+    closure_4 = obj;
   }
 };
 const conjureLastPublishStatusStore = new ConjureLastPublishStatusStore(DispatcherDefault, obj2);

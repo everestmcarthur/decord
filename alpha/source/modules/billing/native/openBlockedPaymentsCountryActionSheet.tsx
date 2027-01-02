@@ -1,10 +1,10 @@
-// Module ID: 10488
-// Function ID: 10489
+// Module ID: 10489
+// Function ID: 10490
 // Name: openBlockedPaymentsCountryActionSheet
-// Dependencies: [5835, 10489, 2128, 2]
+// Dependencies: [5835, 10490, 2128, 2]
 // Exports: default
 
-// Module 10488 (openBlockedPaymentsCountryActionSheet)
+// Module 10489 (openBlockedPaymentsCountryActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -15,5 +15,5 @@ export default function openBlockedPaymentsCountryActionSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ActionSheetActionCreatorsDefault;
-  obj2.openLazy(asyncRequire(10489, dependencyMap.paths), "BlockedPaymentsCountryActionSheet");
+  obj2.openLazy(asyncRequire(10490, dependencyMap.paths), "BlockedPaymentsCountryActionSheet");
 };

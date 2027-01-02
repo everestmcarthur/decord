@@ -1,10 +1,10 @@
-// Module ID: 14924
-// Function ID: 14925
+// Module ID: 14928
+// Function ID: 14929
 // Name: getPostMessageJavaScript
 // Dependencies: [8071, 2]
 // Exports: default
 
-// Module 14924 (getPostMessageJavaScript)
+// Module 14928 (getPostMessageJavaScript)
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 11270
 // Function ID: 11271
 // Name: openFrameInAppChannel
-// Dependencies: [5, 11043, 11262, 2]
+// Dependencies: [5, 11044, 11262, 2]
 // Exports: default
 
 // Module 11270 (openFrameInAppChannel)
@@ -53,9 +53,9 @@ let obj = function _openFrameInAppChannel() {
       channel = tmp5;
       const obj7 = { applicationId, channel, analyticsContext, launch };
       closure_130_1(closure_130_2[1])(obj7);
-      await "JSON";
+      await "Icon";
       ({ applicationId: c0, channelId: c1, analyticsContext: c2, launch: c3 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

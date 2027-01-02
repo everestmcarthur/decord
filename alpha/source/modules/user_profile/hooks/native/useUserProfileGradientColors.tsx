@@ -1,10 +1,10 @@
-// Module ID: 15404
-// Function ID: 15405
+// Module ID: 15408
+// Function ID: 15409
 // Name: useUserProfileGradientColors
 // Dependencies: [19, 5399, 504, 5431, 7864, 8985, 2]
 // Exports: useUserProfileGradientColors
 
-// Module 15404 (useUserProfileGradientColors)
+// Module 15408 (useUserProfileGradientColors)
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8985 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

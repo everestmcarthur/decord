@@ -1,19 +1,19 @@
-// Module ID: 9957
-// Function ID: 9958
+// Module ID: 9958
+// Function ID: 9959
 // Name: CacheStore
-// Dependencies: [32, 5, 5981, 502, 5302, 5768, 1071, 3, 510, 5299, 9958, 9969, 9970, 9, 10, 5298, 9971, 9972, 9973, 9974, 9975, 10005, 10024, 504, 572, 5297, 10011, 10017, 10015, 10009, 10025, 1383, 10027, 5294, 2]
+// Dependencies: [32, 5, 5981, 502, 5302, 5768, 1071, 3, 510, 5299, 9959, 9970, 9971, 9, 10, 5298, 9972, 9973, 9974, 9975, 9976, 10006, 10025, 504, 572, 5297, 10012, 10018, 10016, 10010, 10026, 1383, 10028, 5294, 2]
 
-// Module 9957 (CacheStore)
+// Module 9958 (CacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TryLoad from "TryLoad" /* 5297 */;
-import modules_MessagesDefault from "modules/Messages" /* 9958 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9970 */;
-import timeRequireDefault from "timeRequire" /* 9974 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10017 */;
+import modules_MessagesDefault from "modules/Messages" /* 9959 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9971 */;
+import timeRequireDefault from "timeRequire" /* 9975 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10018 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -62,7 +62,7 @@ let obj = function _loadChannelHistory() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -363,7 +363,7 @@ obj = function _loadInitialGuilds() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -511,7 +511,7 @@ obj = function _loadInitialGuildChannels() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -618,7 +618,7 @@ obj = function _loadLateLazyCache() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -893,7 +893,7 @@ obj = function _loadLateLazyCache() {
             }
           });
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp21) {
         c7 = 3;
@@ -914,7 +914,7 @@ function resumeFluxAndSocket(arg0) {
     let dispatcher;
     let obj3;
     try {
-      f149665();
+      f149815();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         let c2 = true;
@@ -1007,7 +1007,7 @@ class CacheStoreClass extends Store {
       }
       function dontLoadLateLazyCache() {
         let _true;
-        const f149665 = () => {
+        const f149815 = () => {
           obj = closure_1(c2[24]);
           return obj.dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
         };
@@ -1018,7 +1018,7 @@ class CacheStoreClass extends Store {
           let dispatcher;
           let obj3;
           try {
-            f149665();
+            f149815();
             dispatcher = dispatcher.dispatcher;
             if (dispatcher.hasStuffToDispatchNow()) {
               let c2 = true;
@@ -1074,7 +1074,7 @@ class CacheStoreClass extends Store {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -1224,7 +1224,7 @@ class CacheStoreClass extends Store {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp34) {
             closure_2 = tmp34;

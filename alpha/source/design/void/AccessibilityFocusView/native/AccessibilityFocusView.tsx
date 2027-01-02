@@ -1,12 +1,12 @@
-// Module ID: 16754
-// Function ID: 16755
+// Module ID: 16759
+// Function ID: 16760
 // Name: AccessibilityFocusView
-// Dependencies: [19, 21, 16755, 2]
+// Dependencies: [19, 21, 16760, 2]
 // Exports: default
 
-// Module 16754 (AccessibilityFocusView)
+// Module 16759 (AccessibilityFocusView)
 import Fragment from "Fragment" /* 21 */;
-import AccessibilityFocusNativeComponentDefault from "AccessibilityFocusNativeComponent" /* 16755 */;
+import AccessibilityFocusNativeComponentDefault from "AccessibilityFocusNativeComponent" /* 16760 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

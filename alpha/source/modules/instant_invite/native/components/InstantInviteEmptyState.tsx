@@ -1,17 +1,17 @@
-// Module ID: 10947
-// Function ID: 10948
+// Module ID: 10948
+// Function ID: 10949
 // Name: InstantInviteEmptyState
-// Dependencies: [19, 17, 10928, 21, 5398, 575, 504, 1189, 10948, 1114, 7486, 7032, 10949, 5926, 10929, 5940, 2]
+// Dependencies: [19, 17, 10929, 21, 5398, 575, 504, 1189, 10949, 1114, 7486, 7032, 10950, 5926, 10930, 5940, 2]
 // Exports: default
 
-// Module 10947 (InstantInviteEmptyState)
+// Module 10948 (InstantInviteEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FreeFormTextInputDefault from "FreeFormTextInput" /* 7486 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10929 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10948 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10930 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10949 */;
 import react from "react" /* 19 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10928 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10929 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ export default function InstantInviteEmptyState(link) {
     str = "";
   }
   items2 = [closure_5(tmp9, obj5), ];
-  const obj6 = { accessibilityLabel: intl3.string(stateFromStores(1114).t["3D5yo/"]), accessibilityRole: "button", onPress: onPressSettings, style: tmp.settingsButton, children: closure_5(stateFromStores(10949).SettingsIcon, {}) };
+  const obj6 = { accessibilityLabel: intl3.string(stateFromStores(1114).t["3D5yo/"]), accessibilityRole: "button", onPress: onPressSettings, style: tmp.settingsButton, children: closure_5(stateFromStores(10950).SettingsIcon, {}) };
   const PressableOpacity = tmp2(7032).PressableOpacity;
   intl3 = tmp2(1114).intl;
   items2[1] = closure_5(PressableOpacity, obj6);
@@ -79,7 +79,7 @@ export default function InstantInviteEmptyState(link) {
       }
       str3 = str4;
     }
-    const getMaxUsesOptions = tmp8(10929).getMaxUsesOptions;
+    const getMaxUsesOptions = tmp8(10930).getMaxUsesOptions;
     const found = getMaxUsesOptions.find((value) => value.value === stateFromStores.maxUses);
     let str5 = "";
     if (null != found) {

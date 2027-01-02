@@ -1,10 +1,10 @@
-// Module ID: 20026
-// Function ID: 20027
+// Module ID: 20039
+// Function ID: 20040
 // Name: useOnPressSearchItem
-// Dependencies: [5, 19, 8613, 5250, 12629, 9307, 20027, 9306, 1071, 5256, 12614, 12645, 1384, 6116, 1114, 8155, 6114, 1509, 14056, 20028, 12617, 12707, 12715, 1109, 6097, 9104, 8192, 5966, 9326, 2128, 6069, 15688, 6904, 6950, 6851, 1100, 12636, 2]
+// Dependencies: [5, 19, 8613, 5250, 12640, 9307, 20040, 9306, 1071, 5256, 12625, 12656, 1384, 6116, 1114, 8155, 6114, 1509, 14063, 20041, 12628, 12718, 12726, 1109, 6097, 9104, 8192, 5966, 9327, 2128, 6069, 15692, 6904, 6950, 6851, 1100, 12647, 2]
 // Exports: useOnPressConversationCitation, useOnPressDMItem, useOnPressGroupDMItem, useOnPressGuildTextChannel, useOnPressGuildVoiceChannel, useOnPressMediaItem, useOnPressMessageItem, useOnPressSearchHistoryText, useOnPressSearchLink
 
-// Module 20026 (useOnPressSearchItem)
+// Module 20039 (useOnPressSearchItem)
 import intl2 from "intl" /* 1114 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
@@ -12,15 +12,15 @@ import ToastUtils from "ToastUtils" /* 6116 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import TrackingConstants from "TrackingConstants" /* 9306 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 12614 */;
-import TrackingDefault from "Tracking" /* 12636 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12645 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 20027 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12625 */;
+import TrackingDefault from "Tracking" /* 12647 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12656 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 20040 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConversationStore from "ConversationStore" /* 8613 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 import SearchConstants from "SearchConstants" /* 9307 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -96,7 +96,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else {
           value.openGuildVoiceModal(closure_0, "Channel List");
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -234,7 +234,7 @@ export function useOnPressConversationCitation(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -301,7 +301,7 @@ export function useOnPressConversationCitation(searchContext) {
               }
             });
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         }
       } catch (tmp9) {
@@ -529,7 +529,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -574,7 +574,7 @@ export function useOnPressGuildVoiceChannel(searchContext) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (arg0 === 1) {
           c3 = 3;

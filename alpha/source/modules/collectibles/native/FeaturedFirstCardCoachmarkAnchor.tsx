@@ -1,12 +1,12 @@
-// Module ID: 18641
-// Function ID: 18642
+// Module ID: 18646
+// Function ID: 18647
 // Name: FeaturedFirstCardCoachmarkAnchor
-// Dependencies: [19, 17, 21, 18642, 2]
+// Dependencies: [19, 17, 21, 18647, 2]
 // Exports: default
 
-// Module 18641 (FeaturedFirstCardCoachmarkAnchor)
+// Module 18646 (FeaturedFirstCardCoachmarkAnchor)
 import react_native from "react-native" /* 17 */;
-import WishlistButtonCoachmarkDefault from "WishlistButtonCoachmark" /* 18642 */;
+import WishlistButtonCoachmarkDefault from "WishlistButtonCoachmark" /* 18647 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

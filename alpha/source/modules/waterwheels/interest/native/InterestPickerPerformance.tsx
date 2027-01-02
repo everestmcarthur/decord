@@ -1,10 +1,10 @@
-// Module ID: 15931
-// Function ID: 15932
+// Module ID: 15935
+// Function ID: 15936
 // Name: InterestPickerPerformance
 // Dependencies: [2]
 // Exports: recordLoadedCover, wasCoverPreviouslyLoaded
 
-// Module 15931 (InterestPickerPerformance)
+// Module 15935 (InterestPickerPerformance)
 import size from "module_2" /* 2 */;
 
 const set = new Set();

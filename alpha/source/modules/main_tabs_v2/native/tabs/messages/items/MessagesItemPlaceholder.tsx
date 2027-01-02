@@ -1,11 +1,11 @@
-// Module ID: 18897
-// Function ID: 18898
+// Module ID: 18902
+// Function ID: 18903
 // Name: MessagesItemPlaceholder
-// Dependencies: [19, 21, 10936, 2]
+// Dependencies: [19, 21, 10937, 2]
 
-// Module 18897 (MessagesItemPlaceholder)
+// Module 18902 (MessagesItemPlaceholder)
 import Fragment from "Fragment" /* 21 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10936 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10937 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

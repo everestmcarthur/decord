@@ -7,10 +7,10 @@
 // Module 1835 (flattenArray)
 
 export function flattenArray(style) {
-  const f129293 = (arr) => {
+  const f129420 = (arr) => {
     if (Array.isArray(arr)) {
       if (typeof _flattenArray === "function") {
-        const item = arr.forEach(f129293);
+        const item = arr.forEach(f129420);
       } else {
         throw new TypeError("Trying to call a non-function");
       }
@@ -23,7 +23,7 @@ export function flattenArray(style) {
     function _flattenArray(arg0) {
 
     }
-    let item = style.forEach(f129293);
+    let item = style.forEach(f129420);
     return items;
   } else {
     const items1 = [style];

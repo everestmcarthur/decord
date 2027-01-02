@@ -1,10 +1,10 @@
-// Module ID: 13611
-// Function ID: 13612
+// Module ID: 13620
+// Function ID: 13621
 // Name: FriendsHeader
-// Dependencies: [17, 6339, 21, 5398, 575, 1114, 3683, 3715, 6120, 13554, 13589, 2]
+// Dependencies: [17, 6339, 21, 5398, 575, 1114, 3683, 3715, 6120, 13563, 13598, 2]
 // Exports: default, getSidekickTitleAccessibilityLabel, getSquadTitleAccessibilityLabel
 
-// Module 13611 (FriendsHeader)
+// Module 13620 (FriendsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import _modDef3683 from "module_3683" /* 3683 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import FriendsIcon from "FriendsIcon" /* 6120 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
-import CheckpointTextDefault from "CheckpointText" /* 13554 */;
-import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13589 */;
+import CheckpointTextDefault from "CheckpointText" /* 13563 */;
+import CheckpointDisplayTextDefault from "CheckpointDisplayText" /* 13598 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

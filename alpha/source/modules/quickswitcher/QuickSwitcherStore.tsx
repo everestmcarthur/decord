@@ -42,7 +42,7 @@ let _null, importDefault, recentlyEditedDrafts, set;
 
 let closure_23;
 let closure_24;
-const f98623 = () => {
+const f98676 = () => {
   if (null != _null) {
     _null.search(_null.query);
   }
@@ -417,7 +417,7 @@ function handleConjureProjectRemoved(projectId) {
   if (null != c3) {
     const tmp = globalThis;
     const _queueMicrotask = queueMicrotask;
-    queueMicrotask(f98623);
+    queueMicrotask(f98676);
   }
   if (recentHistory.length === length) {
     return false;
@@ -426,7 +426,7 @@ function handleConjureProjectRemoved(projectId) {
 function handleConjureProjectsUpdated() {
   if (null != c3) {
     const _queueMicrotask = queueMicrotask;
-    queueMicrotask(f98623);
+    queueMicrotask(f98676);
   }
   return false;
 }

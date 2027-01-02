@@ -1,10 +1,10 @@
-// Module ID: 11025
-// Function ID: 11026
+// Module ID: 11026
+// Function ID: 11027
 // Name: conjureRemixConnection
 // Dependencies: [32, 5, 572, 8003, 1484, 1485, 8002, 2]
 // Exports: acceptRemix, sendRetryRemix
 
-// Module 11025 (conjureRemixConnection)
+// Module 11026 (conjureRemixConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
 import ConjureWorkerTickets from "ConjureWorkerTickets" /* 8003 */;
@@ -34,7 +34,7 @@ let obj = function _acceptRemix() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -69,7 +69,7 @@ let obj = function _acceptRemix() {
               let c9;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -142,7 +142,7 @@ let obj = function _acceptRemix() {
                                 const obj2 = { value, done: true };
                                 return obj2;
                               } else {
-                                return { value: "JSON", done: null };
+                                return { value: "Icon", done: null };
                               }
                             } else {
                               try {
@@ -268,7 +268,7 @@ obj = function _mintUpstreamTicket() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -323,7 +323,7 @@ obj = function _mintUpstreamTicket() {
             c6 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp21) {
         status = tmp21;

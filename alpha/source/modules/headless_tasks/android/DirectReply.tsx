@@ -1,9 +1,9 @@
-// Module ID: 21589
-// Function ID: 21590
+// Module ID: 21602
+// Function ID: 21603
 // Name: DirectReply
-// Dependencies: [5, 17, 5403, 3, 21583, 6229, 2]
+// Dependencies: [5, 17, 5403, 3, 21596, 6229, 2]
 
-// Module 21589 (DirectReply)
+// Module 21602 (DirectReply)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
@@ -46,7 +46,7 @@ export default (arg0) => {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -92,7 +92,7 @@ export default (arg0) => {
                 }
                 closure_0(true);
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp19) {
               c4 = 3;

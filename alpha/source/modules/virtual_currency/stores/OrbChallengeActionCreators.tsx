@@ -1,10 +1,10 @@
-// Module ID: 16343
-// Function ID: 16344
+// Module ID: 16347
+// Function ID: 16348
 // Name: OrbChallengeActionCreators
 // Dependencies: [5, 1071, 572, 1289, 6079, 1245, 2]
 // Exports: ackOrbChallengesUnread, claimOrbChallenge, fetchOrbChallenges, fetchOrbChallengesUnread
 
-// Module 16343 (OrbChallengeActionCreators)
+// Module 16347 (OrbChallengeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -41,7 +41,7 @@ let obj = function _claimOrbChallenge() {
       const obj10 = { type: "ORB_CHALLENGE_CLAIM_FAIL", achievementIdentifier, error: aPIError };
       const obj7 = closure_130_1(closure_130_2[2]);
       obj7.dispatch(obj10);
-      closure_1 = await "JSON";
+      closure_1 = await "Icon";
       const obj13 = { type: "ORB_CHALLENGE_CLAIM_SUCCESS", achievementIdentifier, response: closure_1.body };
       obj = closure_130_1(closure_130_2[2]);
       obj.dispatch(obj13);
@@ -78,7 +78,7 @@ obj = function _fetchOrbChallenges() {
     const obj9 = { type: "ORB_CHALLENGES_LIST_FETCH_FAIL", error: aPIError };
     const obj5 = closure_130_1(closure_130_2[2]);
     obj5.dispatch(obj9);
-    closure_1 = await "JSON";
+    closure_1 = await "Icon";
     const obj13 = { type: "ORB_CHALLENGES_LIST_FETCH_SUCCESS", response: closure_1.body };
     const obj10 = closure_130_1(closure_130_2[2]);
     obj10.dispatch(obj13);
@@ -100,7 +100,7 @@ obj = function _fetchOrbChallengesUnread() {
     const HTTP = HTTPUtils.HTTP;
     const obj4 = { url: constants.ORB_USER_CHALLENGES_UNREAD_STATE, rejectWithError: false };
     await HTTP.get(obj4);
-    let closure_0 = await "JSON";
+    let closure_0 = await "Icon";
     const obj7 = { type: "ORB_CHALLENGES_UNREAD_UPDATE", achievementUnreadState: closure_0.body };
     obj = closure_129_1(closure_129_2[2]);
     obj.dispatch(obj7);
@@ -121,7 +121,7 @@ obj = function _ackOrbChallengesUnread() {
     const HTTP = HTTPUtils.HTTP;
     const obj4 = { url: constants.ORB_USER_CHALLENGES_UNREAD_STATE_ACK, rejectWithError: false };
     await HTTP.post(obj4);
-    let closure_0 = await "JSON";
+    let closure_0 = await "Icon";
     const obj7 = { type: "ORB_CHALLENGES_UNREAD_UPDATE", achievementUnreadState: closure_0.body };
     obj = closure_129_1(closure_129_2[2]);
     obj.dispatch(obj7);

@@ -1,10 +1,10 @@
-// Module ID: 12666
-// Function ID: 12667
+// Module ID: 12677
+// Function ID: 12678
 // Name: handleMessagesTapChannel
-// Dependencies: [5, 5253, 5268, 5250, 5262, 5330, 1071, 9204, 6805, 8160, 7016, 12667, 7903, 6150, 12705, 5971, 9326, 6240, 2]
+// Dependencies: [5, 5253, 5268, 5250, 5262, 5330, 1071, 9204, 6805, 8160, 7016, 12678, 7903, 6150, 12716, 5971, 9327, 6240, 2]
 // Exports: handleMessagesTapChannel
 
-// Module 12666 (handleMessagesTapChannel)
+// Module 12677 (handleMessagesTapChannel)
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9204 */;
@@ -41,7 +41,7 @@ let obj = function _maybeStartLurking() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c7;
@@ -121,7 +121,7 @@ obj = function _handleMessagesTapChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -162,7 +162,7 @@ obj = function _handleMessagesTapChannel() {
             conversationId = undefined;
             v3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else {
           if (1 === v3) {
@@ -193,7 +193,7 @@ obj = function _handleMessagesTapChannel() {
                     closure_130_1(closure_130_3[11])(obj6);
                   }
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               }
               if (null != messageId) {
@@ -215,7 +215,7 @@ obj = function _handleMessagesTapChannel() {
                         if (channel.type === closure_130_10.GUILD_STAGE_VOICE) {
                           if (!closure_130_9.can(closure_130_12.CONNECT, channel)) {
                             c4 = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         }
                         if (v3 != null) {
@@ -282,7 +282,7 @@ obj = function _handleMessagesTapChannel() {
               return obj17;
             } else if (value) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (3 === v3) {
             if (arg0 === 1) {
@@ -321,7 +321,7 @@ obj = function _handleMessagesTapChannel() {
               return obj20;
             } else if (value) {
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (arg0 === 1) {
             c4 = 3;
@@ -332,7 +332,7 @@ obj = function _handleMessagesTapChannel() {
             return obj21;
           } else if (value) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             if (tmp != null) {
               tmp6();

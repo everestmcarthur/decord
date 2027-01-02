@@ -1,18 +1,18 @@
-// Module ID: 19709
-// Function ID: 19710
+// Module ID: 19721
+// Function ID: 19722
 // Name: useConjurePublishReview
-// Dependencies: [5, 32, 19, 5305, 5262, 5330, 1392, 5552, 11159, 8006, 1071, 11081, 11152, 19710, 19711, 504, 11150, 11153, 7993, 8041, 13071, 19704, 11161, 9402, 7990, 8034, 2]
+// Dependencies: [5, 32, 19, 5305, 5262, 5330, 1392, 5552, 11159, 8006, 1071, 11081, 11152, 19722, 19723, 504, 11150, 11153, 7993, 8041, 13082, 19716, 11161, 9403, 7990, 8034, 2]
 // Exports: conjurePublishReviewRequest, default
 
-// Module 19709 (useConjurePublishReview)
+// Module 19721 (useConjurePublishReview)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
 import conjureAppInServer from "conjureAppInServer" /* 8041 */;
-import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9402 */;
+import ChannelPermissionsUtils from "ChannelPermissionsUtils" /* 9403 */;
 import useConjureAppIdentityDraftDefault from "useConjureAppIdentityDraft" /* 11081 */;
-import conjurePublishReview from "conjurePublishReview" /* 13071 */;
-import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19710 */;
-import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19711 */;
+import conjurePublishReview from "conjurePublishReview" /* 13082 */;
+import useConjurePreviewDevicePermissionsDefault from "useConjurePreviewDevicePermissions" /* 19722 */;
+import useConjurePublishRemixDefault from "useConjurePublishRemix" /* 19723 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -32,7 +32,7 @@ let _require, c5, c6, closure_1, closure_2, closure_3, constants, dependencyMap,
 let closure_14;
 let closure_15;
 let tmp;
-const useConjureViewPlacementDefault = tmp(19704);
+const useConjureViewPlacementDefault = tmp(19716);
 let _slicedToArray = _slicedToArray_mod;
 let isProjectOwner = ConjureProjectStore2.isProjectOwner;
 ({ ChannelTypes: closure_14, Permissions: closure_15 } = Constants);
@@ -103,7 +103,7 @@ export default function useConjurePublishReview(id, arg1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c4;
@@ -131,7 +131,7 @@ export default function useConjurePublishReview(id, arg1) {
               loaded = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             if (1 === c5) {
@@ -388,7 +388,7 @@ export default function useConjurePublishReview(id, arg1) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -441,7 +441,7 @@ export default function useConjurePublishReview(id, arg1) {
                     closure_1_9(false);
                   }
                   c5 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else {
                   if (null == id) {
                     closure_1_11(true);
@@ -456,7 +456,7 @@ export default function useConjurePublishReview(id, arg1) {
                 closure_1_9(false);
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp42) {
             closure_2 = tmp42;
@@ -526,7 +526,7 @@ export default function useConjurePublishReview(id, arg1) {
     }
     return items;
   }, items7);
-  const tmp4Result13 = tmp4(13071);
+  const tmp4Result13 = tmp4(13082);
   result2 = tmp4Result13.conjurePublishReviewReason(id, stateFromStores, stateFromStores2);
   const items8 = [closure_12];
   const items9 = [id.id];

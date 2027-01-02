@@ -1,9 +1,9 @@
-// Module ID: 17013
-// Function ID: 17014
+// Module ID: 17018
+// Function ID: 17019
 // Name: ConjureVoiceSessionCoordinator
-// Dependencies: [5579, 502, 2140, 5595, 1392, 5591, 1071, 5755, 5603, 12303, 5588, 12302, 5756, 7965, 1273, 572, 17014, 12, 5753, 17015, 2]
+// Dependencies: [5579, 502, 2140, 5595, 1392, 5591, 1071, 5755, 5603, 12314, 5588, 12313, 5756, 7965, 1273, 572, 17019, 12, 5753, 17020, 2]
 
-// Module 17013 (ConjureVoiceSessionCoordinator)
+// Module 17018 (ConjureVoiceSessionCoordinator)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -11,10 +11,10 @@ import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurfac
 import SpatialAudioConstants from "SpatialAudioConstants" /* 5755 */;
 import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5756 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 12302 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 12303 */;
-import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 17014 */;
-import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 17015 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 12313 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 12314 */;
+import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 17019 */;
+import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 17020 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -219,7 +219,7 @@ class ConjureVoiceSessionCoordinator {
           const obj7 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
           let str = "Only an app running in your voice channel can start a voice session";
           const tmp5 = RPCErrorDefault;
-          const obj3 = handleFrameLifecycleChange(12302);
+          const obj3 = handleFrameLifecycleChange(12313);
           if (obj3.isConjureApplication(applicationId)) {
             str = "This app can only start a voice session in a voice channel in the server it is installed in";
           }
@@ -273,7 +273,7 @@ class ConjureVoiceSessionCoordinator {
         const tmp18 = new RPCErrorDefault(obj3, roomError);
         throw tmp18;
       } else {
-        const tmp9Result = tmp9(17014);
+        const tmp9Result = tmp9(17019);
         validateSessionResult.acoustics = tmp9Result.toSpatialAudioOverrides(acoustics);
         const result = self.syncSpatialAudioOverrides();
       }

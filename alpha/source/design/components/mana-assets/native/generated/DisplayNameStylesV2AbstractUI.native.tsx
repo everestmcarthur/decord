@@ -1,14 +1,14 @@
-// Module ID: 20377
-// Function ID: 20378
+// Module ID: 20390
+// Function ID: 20391
 // Name: DisplayNameStylesV2AbstractUI
-// Dependencies: [19, 21, 20378, 20379, 20380, 7123, 6122, 2]
+// Dependencies: [19, 21, 20391, 20392, 20393, 7123, 6122, 2]
 
-// Module 20377 (DisplayNameStylesV2AbstractUI)
+// Module 20390 (DisplayNameStylesV2AbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef20378 from "module_20378" /* 20378 */;
-import _modDef20379 from "module_20379" /* 20379 */;
-import _modDef20380 from "module_20380" /* 20380 */;
+import _modDef20391 from "module_20391" /* 20391 */;
+import _modDef20392 from "module_20392" /* 20392 */;
+import _modDef20393 from "module_20393" /* 20393 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class DisplayNameStylesV2AbstractUI {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20378 };
+let obj2 = { uri: _modDef20391 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20379 };
+let obj3 = { uri: _modDef20392 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20380 };
+obj[3] = { uri: _modDef20393 };
 DisplayNameStylesV2AbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef20380 });
+({ uri: _modDef20393 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameStylesV2AbstractUI.native.tsx");
 

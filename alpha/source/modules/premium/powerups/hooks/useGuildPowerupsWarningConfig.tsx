@@ -1,14 +1,14 @@
-// Module ID: 14196
-// Function ID: 14197
+// Module ID: 14203
+// Function ID: 14204
 // Name: useGuildPowerupsWarningConfig
-// Dependencies: [19, 14197, 8694, 504, 1114, 2967, 2]
+// Dependencies: [19, 14204, 8694, 504, 1114, 2967, 2]
 // Exports: default
 
-// Module 14196 (useGuildPowerupsWarningConfig)
+// Module 14203 (useGuildPowerupsWarningConfig)
 import intl3 from "intl" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
 import react_mod from "react" /* 19 */;
-import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14197 */;
+import AppliedGuildBoostStore from "AppliedGuildBoostStore" /* 14204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

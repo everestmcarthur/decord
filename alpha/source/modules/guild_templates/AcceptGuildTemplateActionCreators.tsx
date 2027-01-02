@@ -1,9 +1,9 @@
-// Module ID: 12987
-// Function ID: 12988
+// Module ID: 12998
+// Function ID: 12999
 // Name: AcceptGuildTemplateActionCreators
 // Dependencies: [5981, 5262, 1071, 572, 1289, 9205, 2]
 
-// Module 12987 (AcceptGuildTemplateActionCreators)
+// Module 12998 (AcceptGuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;

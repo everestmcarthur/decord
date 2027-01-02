@@ -1,10 +1,10 @@
-// Module ID: 20414
-// Function ID: 20415
+// Module ID: 20427
+// Function ID: 20428
 // Name: HexagonCampaignExpiredPromoSheet
-// Dependencies: [5, 32, 19, 5245, 21, 17192, 6275, 20415, 5935, 6117, 1114, 9949, 17310, 11008, 20418, 4883, 5926, 5940, 2]
+// Dependencies: [5, 32, 19, 5245, 21, 17197, 6275, 20428, 5935, 6117, 1114, 9950, 17315, 11009, 20431, 4883, 5926, 5940, 2]
 // Exports: default
 
-// Module 20414 (HexagonCampaignExpiredPromoSheet)
+// Module 20427 (HexagonCampaignExpiredPromoSheet)
 import Fragment from "Fragment" /* 21 */;
 import _modDef4883 from "module_4883" /* 4883 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
@@ -32,9 +32,9 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
   importDefault = undefined;
   let callback;
   react = undefined;
-  const tmp = markAsDismissed(17192);
+  const tmp = markAsDismissed(17197);
   const useTrackHexagonCampaignContentViewed = tmp.useTrackHexagonCampaignContentViewed;
-  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(markAsDismissed(6275).QuestContent.AD_PERK_MODAL, markAsDismissed(17192).HexagonCampaignContentSurface.EXPIRED_SHEET, true);
+  const trackHexagonCampaignContentViewed = useTrackHexagonCampaignContentViewed(markAsDismissed(6275).QuestContent.AD_PERK_MODAL, markAsDismissed(17197).HexagonCampaignContentSurface.EXPIRED_SHEET, true);
   const tmp3 = callback(react.useState(false), 2);
   [tmp4, c1] = tmp3;
   dependencyMap = react.useRef(false);
@@ -54,7 +54,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -145,7 +145,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -182,7 +182,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
           open("HEXAGON_CAMPAIGN_RESTORE_ERROR", obj);
         }
         ref = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp14) {
         ref = 3;
         throw tmp14;
@@ -199,7 +199,7 @@ export default function HexagonCampaignExpiredPromoSheet(markAsDismissed) {
     const obj3 = markAsDismissed(ref[12]);
     const result1 = obj3.openHexagonCampaignLearnMore();
   }, []);
-  const PromoSheet = markAsDismissed(11008).PromoSheet;
+  const PromoSheet = markAsDismissed(11009).PromoSheet;
   let intl = markAsDismissed(1114).intl;
   const intl2 = markAsDismissed(1114).intl;
   let obj3 = {

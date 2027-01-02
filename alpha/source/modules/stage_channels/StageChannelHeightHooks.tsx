@@ -1,10 +1,10 @@
-// Module ID: 14974
-// Function ID: 14975
+// Module ID: 14978
+// Function ID: 14979
 // Name: StageChannelHeightHooks
 // Dependencies: [8419, 2]
 // Exports: useGetActionBarHeight, useGetStageRTCPanelHeight
 
-// Module 14974 (StageChannelHeightHooks)
+// Module 14978 (StageChannelHeightHooks)
 import useStageBlockedUsersCount from "useStageBlockedUsersCount" /* 8419 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 10686
-// Function ID: 10687
+// Module ID: 10687
+// Function ID: 10688
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 10333, 502, 2188, 6205, 1071, 1082, 1289, 10687, 6079, 10501, 1114, 6081, 5833, 8802, 8794, 504, 6219, 10455, 10688, 10493, 10694, 6195, 5214, 10332, 1259, 2]
+// Dependencies: [109, 5, 19, 10334, 502, 2188, 6205, 1071, 1082, 1289, 10688, 6079, 10502, 1114, 6081, 5833, 8802, 8794, 504, 6219, 10456, 10689, 10494, 10695, 6195, 5214, 10333, 1259, 2]
 // Exports: useHandlePremiumPurchase
 
-// Module 10686 (handlePremiumPurchase)
+// Module 10687 (handlePremiumPurchase)
 import Constants2 from "Constants" /* 1082 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10333 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10334 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -45,7 +45,7 @@ let obj = function _validatePurchase() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -67,7 +67,7 @@ let obj = function _validatePurchase() {
               ({ productId: c0, premiumSubscription: c1, offerId: c2, currency: c3, price: c4, isGift: c5 } = closure_0);
               is_gift = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             let self;
@@ -110,7 +110,7 @@ let obj = function _validatePurchase() {
             } else {
               price = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
         } catch (tmp19) {
@@ -476,7 +476,7 @@ export function useHandlePremiumPurchase() {
       obj = { value, done: true };
       return obj;
     }
-    yield "JSON";
+    yield "Icon";
     closure_5 = tmp;
     ({ productId: c0, skuId: c1, analyticsLoadId: c2, analyticsLocation: c3, analyticsLocations: c4, analyticsData: c5, isGift } = premiumSubscription);
     if (isGift === undefined) {
@@ -485,7 +485,7 @@ export function useHandlePremiumPurchase() {
     flag = tmp207.isOneTimePurchase ?? false;
     flag2 = tmp207.allowPlanChange ?? true;
     ({ applicationId: c9, giftInfoOptions: c10, googleOfferId: c11, onPurchaseComplete: c12, onPurchaseError: c13 } = premiumSubscription);
-    return "formatToPlainString";
+    return "Set";
   });
   const items1 = [tmp5, paymentGatewayPlanId, prop, id, premiumTrialOffer, premiumDiscountOffer, stateFromStores, isEligibleForBogoOffer];
   return useCallback(function() {

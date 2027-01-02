@@ -32,7 +32,7 @@ export function getRunningGameAnalytics(streamApplication) {
   let str3;
   let subgameMetadata;
   if (null == streamApplication) {
-    return { gameName: "code", gameId: "pos", exe: "backgroundColor", distributor: "pointerEvents", sku: "backgroundColor", gameMetadata: "lineClamp", rawExePath: "call" };
+    return { gameName: "id", gameId: "status", exe: "application", distributor: "duration", sku: "lineClamp", gameMetadata: "t", rawExePath: "AnalyticEvents" };
   } else {
     const str = "exePath" in streamApplication ? streamApplication.exePath : streamApplication.exe;
     const id = streamApplication.id;

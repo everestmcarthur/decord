@@ -1,10 +1,10 @@
-// Module ID: 21051
-// Function ID: 21052
+// Module ID: 21064
+// Function ID: 21065
 // Name: GuildSettingsModalIntegrationEmptyCard
 // Dependencies: [19, 21, 5398, 7025, 5926, 2]
 // Exports: default
 
-// Module 21051 (GuildSettingsModalIntegrationEmptyCard)
+// Module 21064 (GuildSettingsModalIntegrationEmptyCard)
 import Fragment from "Fragment" /* 21 */;
 import Card_Card from "Card/Card" /* 7025 */;
 import react from "react" /* 19 */;

@@ -1,11 +1,11 @@
-// Module ID: 20940
-// Function ID: 20941
+// Module ID: 20953
+// Function ID: 20954
 // Name: ThreadManager
-// Dependencies: [502, 5250, 7786, 504, 572, 9320, 2]
+// Dependencies: [502, 5250, 7786, 504, 572, 9321, 2]
 
-// Module 20940 (ThreadManager)
+// Module 20953 (ThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9320 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9321 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;

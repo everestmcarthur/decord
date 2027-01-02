@@ -1,10 +1,10 @@
-// Module ID: 10329
-// Function ID: 10330
+// Module ID: 10330
+// Function ID: 10331
 // Name: PremiumFeaturesCard
-// Dependencies: [32, 19, 17, 5399, 2187, 2188, 1071, 1394, 1082, 21, 5398, 575, 6011, 10330, 2183, 6194, 5926, 1114, 8789, 3911, 1405, 38, 6219, 8801, 10336, 8570, 6218, 10296, 7835, 7862, 504, 10338, 1634, 10348, 10349, 6214, 10351, 10352, 10353, 10355, 10450, 5940, 8917, 6188, 2]
+// Dependencies: [32, 19, 17, 5399, 2187, 2188, 1071, 1394, 1082, 21, 5398, 575, 6011, 10331, 2183, 6194, 5926, 1114, 8789, 3911, 1405, 38, 6219, 8801, 10337, 8570, 6218, 10297, 7835, 7862, 504, 10339, 1634, 10349, 10350, 6214, 10352, 10353, 10354, 10356, 10451, 5940, 8917, 6188, 2]
 // Exports: default
 
-// Module 10329 (PremiumFeaturesCard)
+// Module 10330 (PremiumFeaturesCard)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,11 +17,11 @@ import PriceUtils from "PriceUtils" /* 6194 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8570 */;
 import PremiumGroupUtils from "PremiumGroupUtils" /* 8789 */;
-import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10330 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10338 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10351 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10355 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10450 */;
+import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10331 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10339 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10352 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10356 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10451 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -355,7 +355,7 @@ export default function PremiumFeaturesCard(premiumType) {
   const premiumTrialOffer = obj.usePremiumTrialOffer();
   const obj2 = premiumType(8801);
   const premiumDiscountOffer = obj2.usePremiumDiscountOffer();
-  const obj3 = premiumType(10336);
+  const obj3 = premiumType(10337);
   const discountInfo = obj3.useActiveDiscountState().discountInfo;
   let subscriptionTrial;
   const tmp11 = useFractionalPremiumInfoDefault();
@@ -380,8 +380,8 @@ export default function PremiumFeaturesCard(premiumType) {
   const result = formatIntervalDuration(obj5);
   if (tmp44Result8) {
     let TIER_2;
-    const getTrialCtaOverride = premiumType(10296).getTrialCtaOverride;
-    premiumType(10296);
+    const getTrialCtaOverride = premiumType(10297).getTrialCtaOverride;
+    premiumType(10297);
     if (premiumType === PremiumTypes.TIER_0) {
       TIER_2 = closure_13.TIER_0;
     } else {
@@ -434,7 +434,7 @@ export default function PremiumFeaturesCard(premiumType) {
   if (interval1 == null) {
     interval1 = constants.MONTH;
   }
-  const tmp8Result14 = premiumType(10348);
+  const tmp8Result14 = premiumType(10349);
   premiumBundleWithPredicate = tmp8Result14.getPremiumBundleWithPredicate((additionalPlans) => {
     let interval;
     let numPremiumGuild;
@@ -457,7 +457,7 @@ export default function PremiumFeaturesCard(premiumType) {
   });
   _modDef38(null != premiumBundleWithPredicate, "could not find a premium item");
   const items3 = [premiumBundleWithPredicate];
-  const tmp8Result15 = premiumType(10349);
+  const tmp8Result15 = premiumType(10350);
   const discountedPriceString = tmp8Result15.useDiscountedPremiumProductInfo(premiumDiscountOffer, items3).discountedPriceString;
   let tmp39 = tmp31;
   if (tmp39) {
@@ -483,10 +483,10 @@ export default function PremiumFeaturesCard(premiumType) {
   const obj9 = { style: tmp3.card, children: items5 };
   const tmp4Result2 = PremiumFeaturesBackgroundDefault;
   if (flag3) {
-    tmp44Result = tmp44(tmp4(10352), { width: 185, height: 20, alwaysWhite: true });
+    tmp44Result = tmp44(tmp4(10353), { width: 185, height: 20, alwaysWhite: true });
   } else {
     const obj11 = { premiumType, style: tmp3.logo };
-    tmp44Result = tmp44(tmp4(10353), obj11);
+    tmp44Result = tmp44(tmp4(10354), obj11);
   }
   items5 = [closure_20(analyticsLocations, obj10), closure_20(PremiumFeaturesWumpusDefault, { premiumType }), , , ];
   if (flag3) {

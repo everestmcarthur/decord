@@ -1,10 +1,10 @@
-// Module ID: 17321
-// Function ID: 17322
+// Module ID: 17326
+// Function ID: 17327
 // Name: EditProfileFrameActionSheet
-// Dependencies: [32, 19, 17, 8539, 8530, 1071, 21, 5398, 575, 8999, 8910, 7835, 7862, 1259, 8903, 8907, 7819, 7818, 1114, 8919, 8911, 504, 17322, 15477, 8908, 8996, 17323, 15482, 15483, 8920, 10667, 5953, 2]
+// Dependencies: [32, 19, 17, 8539, 8530, 1071, 21, 5398, 575, 8999, 8910, 7835, 7862, 1259, 8903, 8907, 7819, 7818, 1114, 8919, 8911, 504, 17327, 15481, 8908, 8996, 17328, 15486, 15487, 8920, 10668, 5953, 2]
 // Exports: default
 
-// Module 17321 (EditProfileFrameActionSheet)
+// Module 17326 (EditProfileFrameActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,7 +13,7 @@ import ProfileFrameRecord from "ProfileFrameRecord" /* 8530 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8903 */;
 import useShopProductItems from "useShopProductItems" /* 8907 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
-import EditProfileFrameSection from "EditProfileFrameSection" /* 17323 */;
+import EditProfileFrameSection from "EditProfileFrameSection" /* 17328 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -159,7 +159,7 @@ function ProfileFrameSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  items1 = [closure_9(purchase(10667), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
+  items1 = [closure_9(purchase(10668), { user, guildId, profileFrame: memo, maxWidth: 280 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
   const tmp4 = purchase(5953);

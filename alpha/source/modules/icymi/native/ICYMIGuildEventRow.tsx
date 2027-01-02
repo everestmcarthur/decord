@@ -1,23 +1,23 @@
-// Module ID: 19541
-// Function ID: 19542
+// Module ID: 19566
+// Function ID: 19567
 // Name: ICYMIGuildEventRow
-// Dependencies: [19, 17, 6037, 5250, 5262, 21, 19479, 575, 9346, 1114, 9343, 6023, 9357, 9458, 9188, 9480, 9205, 9470, 19520, 11, 5926, 9460, 6980, 1189, 504, 2]
+// Dependencies: [19, 17, 6037, 5250, 5262, 21, 19504, 575, 9347, 1114, 9344, 6023, 9358, 9459, 9188, 9481, 9205, 9471, 19545, 11, 5926, 9461, 6980, 1189, 504, 2]
 // Exports: default
 
-// Module 19541 (ICYMIGuildEventRow)
+// Module 19566 (ICYMIGuildEventRow)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9188 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;
-import ScheduleUtils from "ScheduleUtils" /* 9343 */;
-import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9480 */;
+import ScheduleUtils from "ScheduleUtils" /* 9344 */;
+import guild_scheduled_events_GuildScheduledEventModalActionCreators from "guild_scheduled_events/GuildScheduledEventModalActionCreators" /* 9481 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6037 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19479 */;
+import createICYMIStyles from "createICYMIStyles" /* 19504 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -52,7 +52,7 @@ function ICYMIGuildEventRow(event) {
   ({ channel, guild } = event);
   react = undefined;
   const tmp = closure_13();
-  const tmp4 = guild(9346)(event, null);
+  const tmp4 = guild(9347)(event, null);
   const tmp5 = closure_7(event);
   dependencyMap = tmp5;
   let toISOStringResult;
@@ -76,13 +76,13 @@ function ICYMIGuildEventRow(event) {
     return eventTimeData;
   }, items).startDateTimeString;
   const tmp7 = guild(6023)(channel);
-  let obj = event(9357);
+  let obj = event(9358);
   const locationFromEvent = obj.getLocationFromEvent(event);
-  let obj2 = event(9458);
+  let obj2 = event(9459);
   const eventLocationIconSource = obj2.getEventLocationIconSource(event, channel, true);
-  let obj3 = event(9458);
+  let obj3 = event(9459);
   const eventLocationIconComponent = obj3.getEventLocationIconComponent(event, channel, true);
-  let obj4 = event(9343);
+  let obj4 = event(9344);
   const items1 = [event];
   const nextRecurrenceIdInEvent = obj4.getNextRecurrenceIdInEvent(event);
   const items2 = [guild.id, event.id];
@@ -107,7 +107,7 @@ function ICYMIGuildEventRow(event) {
   }, items2);
   let title = null != event.description && event.description.length > 0;
   let guild_id;
-  const tmp2Result = guild(9470);
+  const tmp2Result = guild(9471);
   if (event != null) {
     guild_id = event.guild_id;
   }
@@ -117,7 +117,7 @@ function ICYMIGuildEventRow(event) {
   }
   let obj5 = { actionLabel: intl.string(event(1114).t["6pFsLQ"]), id: event.id, interactionType: "guild_event", channelId: id1, guildId: guild.id, timestamp: tmp2Result4.extractTimestamp(event.id), onHeaderPress: callback1, onHeaderLongPress: callback1, children: closure_12(tmp23, obj6) };
   const tmp2ResultResult = tmp2Result(guild_id, id, nextRecurrenceIdInEvent);
-  const tmp2Result3 = guild(19520);
+  const tmp2Result3 = guild(19545);
   intl = tmp8(1114).intl;
   id1 = undefined;
   if (channel != null) {
@@ -144,7 +144,7 @@ function ICYMIGuildEventRow(event) {
     const obj9 = { variant: "body-md/normal", color: "text-subtle", lineClamp: 5, children: tmp8Result.guildEventDetailsParser(event.description, true, obj10) };
     const Text3 = tmp8(5926).Text;
     obj10 = { guildId: guild.id };
-    tmp8Result = event(9460);
+    tmp8Result = event(9461);
     tmp19Result = tmp19(Text3, obj9);
   }
   items3[2] = tmp19Result;
@@ -178,7 +178,7 @@ function ICYMIGuildEventRow(event) {
   if (tmp7 == null) {
     let result = null;
     if (null != locationFromEvent) {
-      const tmp8Result2 = event(9460);
+      const tmp8Result2 = event(9461);
       result = tmp8Result2.guildEventLocationParser(locationFromEvent, true);
     }
     tmp27 = result;

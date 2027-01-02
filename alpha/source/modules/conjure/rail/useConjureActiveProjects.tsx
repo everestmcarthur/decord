@@ -1,10 +1,10 @@
-// Module ID: 15230
-// Function ID: 15231
+// Module ID: 15234
+// Function ID: 15235
 // Name: useConjureActiveProjects
-// Dependencies: [32, 19, 504, 11555, 2]
+// Dependencies: [32, 19, 504, 11566, 2]
 // Exports: default
 
-// Module 15230 (useConjureActiveProjects)
+// Module 15234 (useConjureActiveProjects)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

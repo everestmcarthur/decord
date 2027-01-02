@@ -1,10 +1,10 @@
-// Module ID: 19887
-// Function ID: 19888
+// Module ID: 19899
+// Function ID: 19900
 // Name: useConjureClarificationLinks
-// Dependencies: [5, 32, 19, 5552, 19729, 11287, 504, 5553, 11324, 2]
+// Dependencies: [5, 32, 19, 5552, 19741, 11287, 504, 5553, 11324, 2]
 // Exports: default
 
-// Module 19887 (useConjureClarificationLinks)
+// Module 19899 (useConjureClarificationLinks)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import conjureLinkedAppData from "conjureLinkedAppData" /* 11324 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -72,7 +72,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c5;
@@ -120,7 +120,7 @@ export default function useConjureClarificationLinks(arg0, arg1, arg2) {
                 c5 = 0;
               }
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp14) {
             if (0 === c5) {

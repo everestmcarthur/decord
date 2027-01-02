@@ -1,9 +1,9 @@
-// Module ID: 20750
-// Function ID: 20751
+// Module ID: 20763
+// Function ID: 20764
 // Name: AgeVerificationManager
-// Dependencies: [5, 8479, 5250, 6334, 5302, 1392, 1071, 3, 1093, 13280, 8416, 6229, 12172, 5231, 7786, 6053, 6066, 8511, 6723, 2]
+// Dependencies: [5, 8479, 5250, 6334, 5302, 1392, 1071, 3, 1093, 13291, 8416, 6229, 12183, 5231, 7786, 6053, 6066, 8511, 6723, 2]
 
-// Module 20750 (AgeVerificationManager)
+// Module 20763 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1392 */;
@@ -14,7 +14,7 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6723 */;
 import ManualReviewActionCreators from "ManualReviewActionCreators" /* 8416 */;
 import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8511 */;
-import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13280 */;
+import AgeVerificationSystemNotificationUtils from "AgeVerificationSystemNotificationUtils" /* 13291 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelSectionStore from "ChannelSectionStore" /* 8479 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -82,7 +82,7 @@ let actions = function _handleReloadSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -124,7 +124,7 @@ let actions = function _handleReloadSettings() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp14) {
         closure_2 = tmp14;

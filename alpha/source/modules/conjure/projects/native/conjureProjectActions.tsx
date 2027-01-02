@@ -1,10 +1,10 @@
-// Module ID: 19657
-// Function ID: 19658
+// Module ID: 19095
+// Function ID: 19096
 // Name: conjureProjectActions
-// Dependencies: [5, 8053, 8006, 5552, 11405, 6116, 5852, 1114, 4499, 11420, 7869, 6117, 6135, 11186, 19658, 7990, 2]
+// Dependencies: [5, 8053, 8006, 5552, 11402, 6116, 5852, 1114, 4499, 11417, 7869, 6117, 6135, 11186, 19096, 7990, 2]
 // Exports: canUnpublishConjureUserApp, copyConjureProjectId, deleteConjureProject, exportConjureProject, importConjureProject
 
-// Module 19657 (conjureProjectActions)
+// Module 19095 (conjureProjectActions)
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -13,7 +13,7 @@ import CopyIcon from "CopyIcon" /* 6135 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 11186 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19658 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19096 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 8006 */;
@@ -46,7 +46,7 @@ let obj = function _importIntoProject() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ let obj = function _importIntoProject() {
                       const obj4 = { value, done: true };
                       return obj4;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   } else {
                     let c3;
@@ -162,7 +162,7 @@ let obj = function _importIntoProject() {
                           c3 = 0;
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "Icon", done: null };
                       }
                     } catch (tmp22) {
                       closure_2 = tmp22;
@@ -182,7 +182,7 @@ let obj = function _importIntoProject() {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp34) {
           c5 = 3;

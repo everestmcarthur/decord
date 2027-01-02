@@ -1,17 +1,17 @@
-// Module ID: 21112
-// Function ID: 21113
+// Module ID: 21125
+// Function ID: 21126
 // Name: GuildSettingsModalIntegrationApplication
-// Dependencies: [5, 19, 5330, 21113, 1071, 21, 5398, 575, 1509, 21114, 21044, 15340, 9448, 21115, 504, 5599, 8421, 5925, 12478, 6122, 1419, 5926, 6144, 1114, 11, 11284, 15431, 7114, 7023, 7035, 11172, 7036, 21116, 21117, 21053, 21139, 21141, 21143, 7576, 2]
+// Dependencies: [5, 19, 5330, 21126, 1071, 21, 5398, 575, 1509, 21127, 21057, 15344, 9449, 21128, 504, 5599, 8421, 5925, 12489, 6122, 1419, 5926, 6144, 1114, 11, 11284, 15435, 7114, 7023, 7035, 11172, 7036, 21129, 21130, 21066, 21152, 21154, 21156, 7576, 2]
 // Exports: default
 
-// Module 21112 (GuildSettingsModalIntegrationApplication)
+// Module 21125 (GuildSettingsModalIntegrationApplication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 21143 */;
+import openGuildSettingsRemoveAppAlertDefault from "openGuildSettingsRemoveAppAlert" /* 21156 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
-import GuildSettingsIntegrationsStore from "GuildSettingsIntegrationsStore" /* 21113 */;
+import GuildSettingsIntegrationsStore from "GuildSettingsIntegrationsStore" /* 21126 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -216,7 +216,7 @@ export default function GuildSettingsModalIntegrationApplication(applicationId) 
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else {
                         try {
@@ -249,7 +249,7 @@ export default function GuildSettingsModalIntegrationApplication(applicationId) 
                               closure_128_5.onEdit();
                             }
                             integration = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } catch (tmp11) {
                           integration = 3;

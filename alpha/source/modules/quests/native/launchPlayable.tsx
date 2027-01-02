@@ -1,17 +1,17 @@
-// Module ID: 17937
-// Function ID: 17938
+// Module ID: 17942
+// Function ID: 17943
 // Name: launchPlayable
-// Dependencies: [5, 2174, 5579, 502, 12344, 5580, 3, 5544, 17938, 1114, 10115, 10120, 7836, 12378, 8040, 10110, 2]
+// Dependencies: [5, 2174, 5579, 502, 12355, 5580, 3, 5544, 17943, 1114, 10116, 10121, 7836, 12389, 8040, 10111, 2]
 // Exports: default
 
-// Module 17937 (launchPlayable)
+// Module 17942 (launchPlayable)
 import LoggerDefault from "Logger" /* 3 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PlayableStore from "PlayableStore" /* 12344 */;
+import PlayableStore from "PlayableStore" /* 12355 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ let obj = function _launchPlayable() {
           let obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let frameId;
@@ -106,7 +106,7 @@ let obj = function _launchPlayable() {
                       const obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   } else {
                     try {
@@ -280,7 +280,7 @@ let obj = function _launchPlayable() {
               cleanUpFrame();
               c11 = false;
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               logger.error("Playable launch failed", closure_11);
               cleanUpFrame();
@@ -326,7 +326,7 @@ let obj = function _launchPlayable() {
                 const tmp44 = cleanUpFrame();
                 c11 = false;
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else if (4 === tmp4) {
               frameId = 4;
@@ -359,7 +359,7 @@ let obj = function _launchPlayable() {
             c11 = false;
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp80) {
           user = tmp80;
           if (0 === frameId) {

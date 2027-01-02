@@ -1,10 +1,10 @@
-// Module ID: 10349
-// Function ID: 10350
+// Module ID: 10350
+// Function ID: 10351
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 10350, 8802, 6194, 2]
+// Dependencies: [19, 1082, 10351, 8802, 6194, 2]
 // Exports: useDiscountedPremiumProductInfo
 
-// Module 10349 (useDiscountedPremiumProductInfo)
+// Module 10350 (useDiscountedPremiumProductInfo)
 import Constants from "Constants" /* 1082 */;
 import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8802 */;
 import react from "react" /* 19 */;

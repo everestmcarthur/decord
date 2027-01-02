@@ -1,24 +1,24 @@
-// Module ID: 10625
-// Function ID: 10626
+// Module ID: 10626
+// Function ID: 10627
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9831, 1394, 1071, 9840, 10626, 6188, 8794, 10629, 10678, 7862, 8522, 8442, 14576, 10645, 14611, 2]
+// Dependencies: [9832, 1394, 1071, 9841, 10627, 6188, 8794, 10630, 10679, 7862, 8522, 8442, 14580, 10646, 14615, 2]
 // Exports: getButtonActionHandler
 
-// Module 10625 (PremiumMarketingButtonActions)
+// Module 10626 (PremiumMarketingButtonActions)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6188 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
 import ProductIds from "ProductIds" /* 8794 */;
-import cta_button from "cta_button" /* 9840 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10626 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10629 */;
-import openProfileSettings from "openProfileSettings" /* 10645 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10678 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14576 */;
-import openPhoenixSettings from "openPhoenixSettings" /* 14611 */;
-import PromotionsStore from "PromotionsStore" /* 9831 */;
+import cta_button from "cta_button" /* 9841 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10627 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10630 */;
+import openProfileSettings from "openProfileSettings" /* 10646 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10679 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14580 */;
+import openPhoenixSettings from "openPhoenixSettings" /* 14615 */;
+import PromotionsStore from "PromotionsStore" /* 9832 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

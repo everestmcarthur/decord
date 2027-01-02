@@ -1,7 +1,7 @@
 // Module ID: 11220
 // Function ID: 11221
 // Name: GamesActionCreators
-// Dependencies: [5, 1071, 11221, 11222, 9572, 6114, 572, 1289, 11223, 11225, 11245, 2]
+// Dependencies: [5, 1071, 11221, 11222, 9573, 6114, 572, 1289, 11223, 11225, 11245, 2]
 
 // Module 11220 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -181,7 +181,7 @@ obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

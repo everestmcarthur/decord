@@ -1,7 +1,7 @@
 // Module ID: 8894
 // Function ID: 8895
 // Name: EditAvatarDecorationActionSheetV2
-// Dependencies: [19, 21, 8893, 1189, 8895, 8899, 8905, 8906, 8907, 8908, 2121, 8909, 1114, 7862, 15474, 9031, 2]
+// Dependencies: [19, 21, 8893, 1189, 8895, 8899, 8905, 8906, 8907, 8908, 2121, 8909, 1114, 7862, 15478, 9031, 2]
 // Exports: default
 
 // Module 8894 (EditAvatarDecorationActionSheetV2)
@@ -11,7 +11,7 @@ import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import useShopProductItems from "useShopProductItems" /* 8907 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8908 */;
 import CutoutableAvatarDecorationDefault from "CutoutableAvatarDecoration" /* 9031 */;
-import CollectiblesProductOptionTile2 from "CollectiblesProductOptionTile" /* 15474 */;
+import CollectiblesProductOptionTile2 from "CollectiblesProductOptionTile" /* 15478 */;
 import react_mod from "react" /* 19 */;
 import AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8893 */;
 import size from "module_2" /* 2 */;

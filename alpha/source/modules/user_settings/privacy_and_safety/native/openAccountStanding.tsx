@@ -1,10 +1,10 @@
-// Module ID: 13276
-// Function ID: 13277
+// Module ID: 13287
+// Function ID: 13288
 // Name: openAccountStanding
 // Dependencies: [1071, 8442, 2]
 // Exports: openAccountStanding
 
-// Module 13276 (openAccountStanding)
+// Module 13287 (openAccountStanding)
 import Constants from "Constants" /* 1071 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
 import size from "module_2" /* 2 */;

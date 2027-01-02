@@ -1,10 +1,10 @@
-// Module ID: 11008
-// Function ID: 11009
+// Module ID: 11009
+// Function ID: 11010
 // Name: PromoSheet
-// Dependencies: [109, 19, 17, 21, 5398, 575, 5917, 7819, 9067, 8217, 5953, 1089, 7576, 5925, 11009, 5926, 2]
+// Dependencies: [109, 19, 17, 21, 5398, 575, 5917, 7819, 9067, 8217, 5953, 1089, 7576, 5925, 11010, 5926, 2]
 // Exports: PromoSheet
 
-// Module 11008 (PromoSheet)
+// Module 11009 (PromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
@@ -108,7 +108,7 @@ export function PromoSheet(actions) {
   Stack = tmp2(5925).Stack;
   if (null != graphic) {
     const obj7 = { style: tmp8Result.graphic };
-    const Graphic = tmp2(11009).Graphic;
+    const Graphic = tmp2(11010).Graphic;
     const merged1 = Object.assign(graphic);
     tmp11Result = tmp11(Graphic, obj7);
   } else {

@@ -1,9 +1,9 @@
-// Module ID: 9926
-// Function ID: 9927
+// Module ID: 9927
+// Function ID: 9928
 // Name: ConjureYouBarPinStore
 // Dependencies: [502, 504, 572, 2]
 
-// Module 9926 (ConjureYouBarPinStore)
+// Module 9927 (ConjureYouBarPinStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

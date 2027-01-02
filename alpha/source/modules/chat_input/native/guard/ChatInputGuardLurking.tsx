@@ -1,18 +1,18 @@
-// Module ID: 14089
-// Function ID: 14090
+// Module ID: 14096
+// Function ID: 14097
 // Name: ChatInputGuardLurking
-// Dependencies: [19, 5331, 5250, 11508, 1071, 21, 504, 1100, 5786, 12229, 10937, 1198, 9204, 6801, 6805, 14082, 1114, 2]
+// Dependencies: [19, 5331, 5250, 11512, 1071, 21, 504, 1100, 5786, 12240, 10938, 1198, 9204, 6801, 6805, 14089, 1114, 2]
 
-// Module 14089 (ChatInputGuardLurking)
+// Module 14096 (ChatInputGuardLurking)
 import Fragment from "Fragment" /* 21 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import JoinGuildRefusedError from "JoinGuildRefusedError" /* 6805 */;
 import GuildDiscoveryUtilsAll from "GuildDiscoveryUtils" /* 9204 */;
-import HubProgressActionCreators from "HubProgressActionCreators" /* 10937 */;
-import ChatInputConstants from "ChatInputConstants" /* 11508 */;
-import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 12229 */;
+import HubProgressActionCreators from "HubProgressActionCreators" /* 10938 */;
+import ChatInputConstants from "ChatInputConstants" /* 11512 */;
+import showChannelFollowingActionSheet from "showChannelFollowingActionSheet" /* 12240 */;
 import react from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -99,7 +99,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
     type = lurkingSource.type;
   }
   if (type === constants2.DIRECTORY_ENTRY) {
-    guildId(14082);
+    guildId(14089);
     const intl9 = tmp2(1114).intl;
     const intl10 = tmp2(1114).intl;
     const intl11 = tmp2(1114).intl;
@@ -107,7 +107,7 @@ const memoResult = react.memo(function ChatInputGuardLurking(channel) {
   } else {
     let obj9;
     const tmp15 = jsx;
-    const tmp17 = guildId(14082);
+    const tmp17 = guildId(14089);
     if (null != channel.pendingGameProfileReturn) {
       let obj3 = { type: "button-action", message: intl6.string(tmp2(1114).t.G42YmG), buttonSecondaryText: intl7.string(tmp2(1114).t.DjifDP), buttonSecondaryOnPress: null, buttonSecondaryLoading: null, buttonPrimaryText: intl8.string(tmp2(1114).t.RLch70), buttonPrimaryOnPress: callback2 };
       intl6 = tmp2(1114).intl;

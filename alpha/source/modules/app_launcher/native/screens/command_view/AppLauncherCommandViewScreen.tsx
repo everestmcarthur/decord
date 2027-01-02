@@ -1,10 +1,10 @@
-// Module ID: 13816
-// Function ID: 13817
+// Module ID: 13823
+// Function ID: 13824
 // Name: AppLauncherCommandViewScreen
-// Dependencies: [5, 32, 19, 17, 5399, 10168, 5305, 1508, 1071, 1633, 21, 7123, 13772, 13773, 13774, 13775, 13817, 13818, 13819, 13820, 1662, 5953, 5398, 575, 13821, 504, 5837, 5952, 6862, 1715, 5395, 5941, 1114, 6133, 12927, 5786, 7519, 13823, 8486, 6067, 13707, 1266, 13179, 2126, 11227, 13141, 13178, 1503, 12381, 6871, 11430, 13136, 11431, 6747, 2027, 6735, 13826, 11229, 7162, 5926, 13827, 13828, 13859, 1189, 38, 13788, 11238, 8484, 10173, 11239, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 10169, 5305, 1508, 1071, 1633, 21, 7123, 13779, 13780, 13781, 13782, 13824, 13825, 13826, 13827, 1662, 5953, 5398, 575, 13828, 504, 5837, 5952, 6862, 1715, 5395, 5941, 1114, 6133, 12938, 5786, 7519, 13830, 8486, 6067, 13714, 1266, 13190, 2126, 11227, 13152, 13189, 1503, 12392, 6871, 11427, 13147, 11428, 6747, 2027, 6735, 13833, 11229, 7162, 5926, 13834, 13835, 13866, 1189, 38, 13795, 11238, 8484, 10174, 11239, 2]
 // Exports: default
 
-// Module 13816 (AppLauncherCommandViewScreen)
+// Module 13823 (AppLauncherCommandViewScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -17,33 +17,33 @@ import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11227 */;
 import AppLauncherTypes from "AppLauncherTypes" /* 11229 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11430 */;
-import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11431 */;
-import AppLauncherContext from "AppLauncherContext" /* 12927 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13141 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13707 */;
-import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13821 */;
-import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13823 */;
-import CommandOptionViewDefault from "CommandOptionView" /* 13827 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11427 */;
+import showMediaKeyboardActionSheet from "showMediaKeyboardActionSheet" /* 11428 */;
+import AppLauncherContext from "AppLauncherContext" /* 12938 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13152 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13714 */;
+import AppLauncherCommandViewHeader from "AppLauncherCommandViewHeader" /* 13828 */;
+import ApplicationCommandValidationUtils from "ApplicationCommandValidationUtils" /* 13830 */;
+import CommandOptionViewDefault from "CommandOptionView" /* 13834 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native_mod from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10169 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import "module_13772";
-import metadata_mod from "module_13773" /* 13773 */;
+import "module_13779";
+import metadata_mod from "module_13780" /* 13780 */;
 import react_native_mod2 from "react-native" /* 7123 */;
-import "module_13774";
-import metadata_mod2 from "module_13775" /* 13775 */;
-import "module_13817";
-import metadata_mod3 from "module_13818" /* 13818 */;
-import "module_13819";
-import metadata_mod4 from "module_13820" /* 13820 */;
+import "module_13781";
+import metadata_mod2 from "module_13782" /* 13782 */;
+import "module_13824";
+import metadata_mod3 from "module_13825" /* 13825 */;
+import "module_13826";
+import metadata_mod4 from "module_13827" /* 13827 */;
 import module_1662 from "module_1662" /* 1662 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -742,7 +742,7 @@ function AppLauncherCommandViewInner(command) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -760,7 +760,7 @@ function AppLauncherCommandViewInner(command) {
             if (tmp14) {
               if (null == command) {
                 c2 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 const obj4 = { applicationId: command.applicationId, channel: context.channel, commandIntegrationTypes: command.integration_types, appLauncherContext: obj6 };
                 obj6 = { entrypoint, location: analyticsLocation, sectionName };
@@ -781,11 +781,11 @@ function AppLauncherCommandViewInner(command) {
           return obj;
         } else if (!value.isAuthorized) {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         closure_128_49();
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp10) {
         c2 = 3;
         throw tmp10;

@@ -1,7 +1,7 @@
 // Module ID: 5577
 // Function ID: 5578
 // Name: ReadStateStore
-// Dependencies: [5, 32, 5249, 5578, 5303, 5824, 6037, 5575, 5576, 9291, 6331, 5332, 1234, 5253, 502, 8479, 5250, 6722, 6265, 5262, 6239, 6334, 5330, 5340, 5302, 6266, 1392, 6846, 1071, 5582, 5256, 5255, 6267, 1113, 3, 11, 1088, 572, 6717, 1484, 1289, 5246, 16614, 16615, 10064, 11597, 6096, 5339, 16616, 9294, 9288, 16617, 2128, 1410, 2178, 12, 1258, 5544, 16618, 11596, 5338, 5261, 504, 2127, 8159, 2]
+// Dependencies: [5, 32, 5249, 5578, 5303, 5824, 6037, 5575, 5576, 9291, 6331, 5332, 1234, 5253, 502, 8479, 5250, 6722, 6265, 5262, 6239, 6334, 5330, 5340, 5302, 6266, 1392, 6846, 1071, 5582, 5256, 5255, 6267, 1113, 3, 11, 1088, 572, 6717, 1484, 1289, 5246, 16619, 16620, 10065, 11608, 6096, 5339, 16621, 9294, 9288, 16622, 2128, 1410, 2178, 12, 1258, 5544, 16623, 11607, 5338, 5261, 504, 2127, 8159, 2]
 // Exports: isNonMutedPrivateMessage
 
 // Module 5577 (ReadStateStore)
@@ -26,13 +26,13 @@ import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import isMessageMentioned from "isMessageMentioned" /* 6717 */;
 import isChangelogChannelDefault from "isChangelogChannel" /* 8159 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 10064 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11596 */;
-import isChannelFocused from "isChannelFocused" /* 11597 */;
-import OverlaySupported from "OverlaySupported" /* 16614 */;
-import OverlayVisibility from "OverlayVisibility" /* 16615 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16616 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16618 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10065 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11607 */;
+import isChannelFocused from "isChannelFocused" /* 11608 */;
+import OverlaySupported from "OverlaySupported" /* 16619 */;
+import OverlayVisibility from "OverlayVisibility" /* 16620 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16621 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16623 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -99,11 +99,11 @@ let closure_55;
 let closure_56;
 let tmp;
 const isOptInEnabled = tmp(9294);
-const f92102 = () => {
+const f92154 = () => {
   obj = DispatcherDefault;
   obj.dispatch({ type: "DECAY_READ_STATES" });
 };
-const f92105 = (type) => {
+const f92157 = (type) => {
   let last_pin_timestamp;
   if (closure_1_18(type.type)) {
     const value = closure_1_84.get(type.id);
@@ -143,7 +143,7 @@ function setDecayedReadStateTimer() {
   const timestamp1 = Date.now();
   closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
   clearTimeout(timeout);
-  timeout = setTimeout(f92102, DurationsDefault.Millis.HOUR);
+  timeout = setTimeout(f92154, DurationsDefault.Millis.HOUR);
 }
 function parseTimestamp(arg0) {
   if (null == arg0) {
@@ -195,7 +195,7 @@ let obj = function _processBulkAckQueue() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -244,7 +244,7 @@ let obj = function _processBulkAckQueue() {
           closure_130_68.length = 0;
           c69 = false;
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (2 === c5) {
           if (arg0 === 1) {
             c6 = 3;
@@ -256,7 +256,7 @@ let obj = function _processBulkAckQueue() {
           } else {
             closure_130_80(closure_0);
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -759,7 +759,7 @@ function handleMessageDelete(channelId) {
 }
 function handleLoadArchivedThreadsSuccess(threads) {
   threads = threads.threads;
-  const item = threads.forEach(f92105);
+  const item = threads.forEach(f92157);
 }
 function handleSearchMessagesSuccess(data) {
   data = data.data;
@@ -770,9 +770,9 @@ function handleSearchMessagesSuccess(data) {
     item = messages.forEach((arr) => {
       const mapped = arr.map((thread) => thread.thread);
       const found = mapped.filter(closure_1_0(closure_1_2[56]).isNotNullish);
-      const item = found.forEach(f92105);
+      const item = found.forEach(f92157);
     });
-    const item1 = threads.forEach(f92105);
+    const item1 = threads.forEach(f92157);
   });
 }
 function handleChannelDelete(channel) {
@@ -970,7 +970,7 @@ class ReadState {
     if (arg1 === undefined) {
       CHANNEL = ReadStateTypes.CHANNEL;
     }
-    merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "isArray" });
+    merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "t" });
     merged[0] = ReadStateTypes.CHANNEL;
     merged.channelId = channelId;
     merged.type = CHANNEL;
@@ -1030,7 +1030,7 @@ class ReadState {
         if (CHANNEL === undefined) {
           CHANNEL2 = ReadStateTypes.CHANNEL;
         }
-        merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "isArray" });
+        merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "t" });
         merged[0] = ReadStateTypes.CHANNEL;
         merged.channelId = channelId;
         merged.type = CHANNEL2;
@@ -1843,7 +1843,7 @@ class ReadState {
           const tmp5 = dependencyMap;
           const tmp7 = closure_2;
           if (tmp7) {
-            const promise = asyncRequire(16617, tmp5.paths);
+            const promise = asyncRequire(16622, tmp5.paths);
             promise.then((result) => {
               obj = closure_1_1;
               channelId = channelId.channelId;
@@ -2920,7 +2920,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f92102, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f92154, DurationsDefault.Millis.HOUR);
     token = null;
     const tmp5 = channelId !== selectedChannelId && null != channelId;
     if (tmp5) {
@@ -2950,7 +2950,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f92102, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f92154, DurationsDefault.Millis.HOUR);
     const item = readStates.forEach(function(type) {
       let CHANNEL = type.type;
       if (CHANNEL == null) {
@@ -3059,7 +3059,7 @@ obj = {
     }
     const mapped = messages.map((thread) => thread.thread);
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const item = found.forEach(f92105);
+    const item = found.forEach(f92157);
   },
   MESSAGE_CREATE: function handleIncomingMessage(arg0) {
     let channelId2;
@@ -3341,7 +3341,7 @@ obj = {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     const value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "invalid_path", isExplicitUserAction: true, trackAnalytics: "/assets/images/platforms" });
+    return value.ack({ messageId: "Icon", local: "Icon", immediate: "Set", force: "not_verified", isExplicitUserAction: "OVERLAY_INITIALIZED", trackAnalytics: "RTCConnection" });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(timestamp) {
     timestamp = timestamp.timestamp;
@@ -3741,7 +3741,7 @@ obj = {
     const item = found.forEach((messageId) => {
       messageId = messageId.messageId;
       const value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: "deaf_man_tone4", trackAnalytics: "deaf_man_medium_dark_skin_tone" });
+      value.ack({ messageId, local: true, immediate: "Icon", force: "Set", isExplicitUserAction: "repeat_one", trackAnalytics: "calls" });
     });
     if (context === closure_42) {
       const push = navigation.push;

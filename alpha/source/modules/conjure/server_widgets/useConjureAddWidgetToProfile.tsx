@@ -1,10 +1,10 @@
-// Module ID: 16521
-// Function ID: 16522
+// Module ID: 16525
+// Function ID: 16526
 // Name: useConjureAddWidgetToProfile
-// Dependencies: [5, 32, 19, 8042, 1392, 504, 16522, 5490, 11042, 2]
+// Dependencies: [5, 32, 19, 8042, 1392, 504, 16526, 5490, 11043, 2]
 // Exports: default
 
-// Module 16521 (useConjureAddWidgetToProfile)
+// Module 16525 (useConjureAddWidgetToProfile)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -34,7 +34,7 @@ function useConjureWidgetAdd(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -84,7 +84,7 @@ function useConjureWidgetAdd(arg0) {
             closure_128_3(false);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp25) {
           closure_2 = tmp25;
           if (0 === c3) {
@@ -156,7 +156,7 @@ export default function useConjureAddWidgetToProfile(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -215,7 +215,7 @@ export default function useConjureAddWidgetToProfile(arg0, arg1, arg2) {
           closure_129_1();
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp18) {
         c3 = 3;
         throw tmp18;

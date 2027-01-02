@@ -1,10 +1,10 @@
-// Module ID: 14031
-// Function ID: 14032
+// Module ID: 14038
+// Function ID: 14039
 // Name: PushNotificationActionCreators
-// Dependencies: [5, 14032, 502, 1071, 14033, 6078, 3, 1098, 1289, 1245, 14036, 510, 5773, 1383, 1267, 1258, 572, 2]
+// Dependencies: [5, 14039, 502, 1071, 14040, 6078, 3, 1098, 1289, 1245, 14043, 510, 5773, 1383, 1267, 1258, 572, 2]
 // Exports: setPushNotificationPermissionEligibleForPrompt, setPushPermissionReactivationSeen, setPushPermissionState, updateNotificationAuthorizationStatus
 
-// Module 14031 (PushNotificationActionCreators)
+// Module 14038 (PushNotificationActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -13,9 +13,9 @@ import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 126
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
-import Constants2 from "Constants" /* 14033 */;
+import Constants2 from "Constants" /* 14040 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MultiAccountStore from "MultiAccountStore" /* 14032 */;
+import MultiAccountStore from "MultiAccountStore" /* 14039 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import PushNotificationConstants from "PushNotificationConstants" /* 6078 */;
@@ -47,7 +47,7 @@ let body = function _getOrRefreshPushSyncToken() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -188,7 +188,7 @@ body = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -273,7 +273,7 @@ body = {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp22) {
           c3 = 3;

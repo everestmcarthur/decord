@@ -1,12 +1,12 @@
-// Module ID: 12583
-// Function ID: 12584
+// Module ID: 12594
+// Function ID: 12595
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [32, 19, 5399, 2174, 5250, 5311, 5262, 5330, 1392, 5552, 12584, 6028, 6049, 504, 5791, 1456, 12585, 12588, 11028, 12590, 2]
+// Dependencies: [32, 19, 5399, 2174, 5250, 5311, 5262, 5330, 1392, 5552, 12595, 6028, 6049, 504, 5791, 1456, 12596, 12599, 11029, 12601, 2]
 // Exports: default
 
-// Module 12583 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12585 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12588 */;
+// Module 12594 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12596 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12599 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -17,7 +17,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12584 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12595 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -155,7 +155,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
           }
           if ("ready" === type) {
             if (null == tmp12.creator) {
-              let tmp9Result = tmp9(11028);
+              let tmp9Result = tmp9(11029);
               let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
             }
             let tmp18 = null != tmp12.originalOwnerId;
@@ -163,7 +163,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
               tmp18 = null == tmp12.originalCreator;
             }
             if (tmp18) {
-              let tmp9Result2 = tmp9(11028);
+              let tmp9Result2 = tmp9(11029);
               let messageAuthor1 = tmp9Result2.requestMessageAuthor(tmp12.originalOwnerId);
             }
           }

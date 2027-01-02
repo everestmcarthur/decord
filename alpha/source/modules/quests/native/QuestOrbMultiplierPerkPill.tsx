@@ -1,10 +1,10 @@
-// Module ID: 17877
-// Function ID: 17878
+// Module ID: 17882
+// Function ID: 17883
 // Name: QuestOrbMultiplierPerkPill
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 6215, 5420, 5917, 5395, 9932, 10056, 1114, 8917, 5926, 7032, 17878, 5953, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 6215, 5420, 5917, 5395, 9933, 10057, 1114, 8917, 5926, 7032, 17883, 5953, 2]
 // Exports: QuestOrbMultiplierPerkPill
 
-// Module 17877 (QuestOrbMultiplierPerkPill)
+// Module 17882 (QuestOrbMultiplierPerkPill)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
@@ -12,9 +12,9 @@ import themes from "themes" /* 5420 */;
 import useToken from "useToken" /* 5917 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useTheme from "useTheme" /* 6215 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9932 */;
-import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10056 */;
-import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17878 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9933 */;
+import QuestOrbMultiplierUtils from "QuestOrbMultiplierUtils" /* 10057 */;
+import openQuestOrbMultiplierPerkInfoActionSheetDefault from "openQuestOrbMultiplierPerkInfoActionSheet" /* 17883 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

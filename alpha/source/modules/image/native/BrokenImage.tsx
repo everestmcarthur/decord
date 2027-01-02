@@ -1,10 +1,10 @@
-// Module ID: 13744
-// Function ID: 13745
+// Module ID: 13751
+// Function ID: 13752
 // Name: BrokenImage
 // Dependencies: [19, 21, 8277, 2]
 // Exports: default
 
-// Module 13744 (BrokenImage)
+// Module 13751 (BrokenImage)
 import Fragment from "Fragment" /* 21 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
 import react from "react" /* 19 */;

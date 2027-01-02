@@ -1,26 +1,26 @@
-// Module ID: 20541
-// Function ID: 20542
+// Module ID: 20554
+// Function ID: 20555
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [12262, 12260, 12263, 1662, 11363, 12329, 5917, 575, 10151, 12328, 12330, 12267, 11513, 2]
+// Dependencies: [12273, 12271, 12274, 1662, 11363, 12344, 5917, 575, 10152, 12343, 12345, 12278, 11517, 2]
 // Exports: default
 
-// Module 20541 (usePIPAvoidanceSpecs)
+// Module 20554 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useToken from "useToken" /* 5917 */;
 import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 11363 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12260 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12263 */;
-import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12267 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 12328 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 12329 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 12330 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11517 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12271 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12274 */;
+import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12278 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 12343 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 12344 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 12345 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const cheapWorkletShallowEqual = tmp(10151);
+const cheapWorkletShallowEqual = tmp(10152);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const PIP_WINDOW_OFFSET = MorphablePanelConstants.PIP_WINDOW_OFFSET;

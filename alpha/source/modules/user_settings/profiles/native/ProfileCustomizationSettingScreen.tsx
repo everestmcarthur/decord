@@ -1,23 +1,23 @@
-// Module ID: 17294
-// Function ID: 17295
+// Module ID: 17299
+// Function ID: 17300
 // Name: ProfileCustomizationSettingScreen
-// Dependencies: [109, 19, 17, 10646, 8900, 11034, 1081, 1071, 8980, 21, 5398, 575, 1114, 17295, 17332, 17184, 15619, 5917, 5431, 9067, 17189, 7530, 9483, 17190, 17195, 504, 17199, 5786, 10647, 17200, 15168, 17204, 11295, 14254, 2]
+// Dependencies: [109, 19, 17, 10647, 8900, 11035, 1081, 1071, 8980, 21, 5398, 575, 1114, 17300, 17337, 17189, 15623, 5917, 5431, 9067, 17194, 7530, 9484, 17195, 17200, 504, 17204, 5786, 10648, 17205, 15172, 17209, 11295, 14261, 2]
 
-// Module 17294 (ProfileCustomizationSettingScreen)
+// Module 17299 (ProfileCustomizationSettingScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl2 from "intl" /* 1114 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import Constants2 from "Constants" /* 8980 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10647 */;
-import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17295 */;
-import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17332 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10648 */;
+import UserSettingsEditUserProfileDefault from "UserSettingsEditUserProfile" /* 17300 */;
+import UserSettingsEditGuildProfileDefault from "UserSettingsEditGuildProfile" /* 17337 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10647 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
-import WidgetStore from "WidgetStore" /* 11034 */;
+import WidgetStore from "WidgetStore" /* 11035 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

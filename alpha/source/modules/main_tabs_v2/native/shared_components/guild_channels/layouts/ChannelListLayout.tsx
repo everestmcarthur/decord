@@ -1,15 +1,15 @@
-// Module ID: 11630
-// Function ID: 11631
+// Module ID: 11641
+// Function ID: 11642
 // Name: ChannelListLayout
-// Dependencies: [9308, 11631, 11633, 11634, 5226, 2]
+// Dependencies: [9308, 11642, 11644, 11645, 5226, 2]
 // Exports: getScaledChannelRowHeight, isLayoutCompact, isLayoutCozy, makeSizeStyle, useMessagesTabLayout
 
-// Module 11630 (ChannelListLayout)
+// Module 11641 (ChannelListLayout)
 import UserSettings from "UserSettings" /* 5226 */;
 import ChannelListLayoutTypes2 from "ChannelListLayoutTypes" /* 9308 */;
-import CozyDrawer from "CozyDrawer" /* 11631 */;
-import Compact from "Compact" /* 11633 */;
-import Cozy from "Cozy" /* 11634 */;
+import CozyDrawer from "CozyDrawer" /* 11642 */;
+import Compact from "Compact" /* 11644 */;
+import Cozy from "Cozy" /* 11645 */;
 import size_mod from "module_2" /* 2 */;
 
 function getLayoutStyles(layout, launchpad) {

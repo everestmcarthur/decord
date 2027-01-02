@@ -1,10 +1,10 @@
-// Module ID: 9887
-// Function ID: 9888
+// Module ID: 9888
+// Function ID: 9889
 // Name: resolveLocalizedProperties
 // Dependencies: [32, 2]
 // Exports: resolveLocalizedProperties
 
-// Module 9887 (resolveLocalizedProperties)
+// Module 9888 (resolveLocalizedProperties)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

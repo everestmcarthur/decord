@@ -1,18 +1,18 @@
-// Module ID: 13647
-// Function ID: 13648
+// Module ID: 13656
+// Function ID: 13657
 // Name: useRowManager
-// Dependencies: [9, 13648, 6725, 12154, 13652, 1383, 10034, 12153, 2]
+// Dependencies: [9, 13657, 6725, 12165, 13661, 1383, 10035, 12164, 2]
 // Exports: default
 
-// Module 13647 (useRowManager)
+// Module 13656 (useRowManager)
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import flow_Client from "flow/Client" /* 6725 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10034 */;
-import computeScrollDataDefault from "computeScrollData" /* 12153 */;
-import NativeChatUtils from "NativeChatUtils" /* 12154 */;
-import createChannelStreamDefault from "createChannelStream" /* 13648 */;
-import createConversationHeader from "createConversationHeader" /* 13652 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10035 */;
+import computeScrollDataDefault from "computeScrollData" /* 12164 */;
+import NativeChatUtils from "NativeChatUtils" /* 12165 */;
+import createChannelStreamDefault from "createChannelStream" /* 13657 */;
+import createConversationHeader from "createConversationHeader" /* 13661 */;
 import size from "module_2" /* 2 */;
 
 const NativeChatUtilsDefault = NativeChatUtils;

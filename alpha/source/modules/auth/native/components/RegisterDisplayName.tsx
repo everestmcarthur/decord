@@ -1,18 +1,18 @@
-// Module ID: 18815
-// Function ID: 18816
+// Module ID: 18820
+// Function ID: 18821
 // Name: RegisterDisplayName
-// Dependencies: [5, 32, 19, 17, 17369, 18796, 18797, 21, 5398, 575, 1114, 7491, 1509, 18793, 18811, 18795, 1091, 18810, 16163, 17370, 8094, 7504, 7513, 7136, 5940, 6869, 2]
+// Dependencies: [5, 32, 19, 17, 17374, 18801, 18802, 21, 5398, 575, 1114, 7491, 1509, 18798, 18816, 18800, 1091, 18815, 16167, 17375, 8094, 7504, 7513, 7136, 5940, 6869, 2]
 // Exports: default
 
-// Module 18815 (RegisterDisplayName)
+// Module 18820 (RegisterDisplayName)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17369 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18796 */;
-import RegistrationConstants from "RegistrationConstants" /* 18797 */;
+import UniqueUsernamesStore from "UniqueUsernamesStore" /* 17374 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18801 */;
+import RegistrationConstants from "RegistrationConstants" /* 18802 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -123,7 +123,7 @@ export default function RegisterDisplayName() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -155,7 +155,7 @@ export default function RegisterDisplayName() {
               const obj4 = globalName(str[15]);
               const result = obj4.handleNextOrSubmitRegistration(globalName(str[16]).AuthStates.REGISTER_DISPLAY_NAME, globalName, closure_1_4);
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (arg0 === 1) {
             c3 = 3;

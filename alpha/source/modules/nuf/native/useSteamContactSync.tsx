@@ -1,17 +1,17 @@
-// Module ID: 15923
-// Function ID: 15924
+// Module ID: 15927
+// Function ID: 15928
 // Name: useSteamContactSync
-// Dependencies: [5, 32, 19, 17, 502, 7642, 5340, 1071, 3, 504, 15922, 559, 15880, 15881, 7858, 1289, 6146, 1384, 7859, 8195, 2]
+// Dependencies: [5, 32, 19, 17, 502, 7642, 5340, 1071, 3, 504, 15926, 559, 15884, 15885, 7858, 1289, 6146, 1384, 7859, 8195, 2]
 // Exports: default
 
-// Module 15923 (useSteamContactSync)
+// Module 15927 (useSteamContactSync)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import BrowserManager from "BrowserManager" /* 6146 */;
-import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15880 */;
-import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15881 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15922 */;
+import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15884 */;
+import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15885 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15926 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f113360 = (type) => type.type === constants.STEAM && !type.revoked;
+const f113436 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f113360);
+  return accounts.find(f113436);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -75,7 +75,7 @@ export default function useSteamContactSync(current) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           while (true) {
@@ -128,7 +128,7 @@ export default function useSteamContactSync(current) {
                           closure_130_3.add(userId);
                         } else {
                           c5 = 3;
-                          const obj9 = { value: { v: "diversity" }, done: true };
+                          const obj9 = { value: { v: "DARK" }, done: true };
                           return obj9;
                         }
                       } else if (c5 === 1) {
@@ -158,10 +158,10 @@ export default function useSteamContactSync(current) {
                       } else {
                         c3 = 0;
                         c5 = 3;
-                        obj = { value: { v: "diversity" }, done: true };
+                        obj = { value: { v: "DARK" }, done: true };
                         return obj;
                       }
-                      yield "JSON";
+                      yield "Icon";
                       if (closure_1_17(_undefined)) {
                         const sentIds2 = current.sentIds;
                         if (!sentIds2.has(userId)) {
@@ -184,7 +184,7 @@ export default function useSteamContactSync(current) {
                         });
                         return 0;
                       }
-                      return { v: "diversity" };
+                      return { v: "DARK" };
                     };
                     closure_2 = tmp89;
                     closure_1 = tmp89[Symbol.iterator]();
@@ -228,7 +228,7 @@ export default function useSteamContactSync(current) {
                   }
                 }
                 c14 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else if (1 === tmp5) {
               constants = 0;
@@ -360,7 +360,7 @@ export default function useSteamContactSync(current) {
   [first7, closure_14] = first3.useState(false);
   const ref = first3.useRef(current);
   ref.current = current;
-  let obj3 = { active: false, busy: false, linking: false, linkSucceeded: false, pendingSearchOperation: null, linkStatus: "unknown", browserOpeningOperation: null, browserConnectionPending: false, browserConnectionChecking: false, browserConnectionScheduled: false, browserConnectionDeadline: 0, browserConnectionIds: new Set(), browserConnectionState: null, browserConnectionBackoff: tmp25, appState: str, linkGeneration: 0, linkTimer: null, returnTimer: null, operation: 0, userId: first4.getId(), controller: null, unregisterLinks: new Set(), sentFriendRequest: false, sentIds: new Set(), resultSteamAccountId: "formatToPlainString", needsLinkSettingsSave: null, settingsState: false, routerOwnsSettings: false, exitSaveQueued: null, backoff: tmp28 };
+  let obj3 = { active: false, busy: false, linking: false, linkSucceeded: false, pendingSearchOperation: null, linkStatus: "unknown", browserOpeningOperation: null, browserConnectionPending: false, browserConnectionChecking: false, browserConnectionScheduled: false, browserConnectionDeadline: 0, browserConnectionIds: new Set(), browserConnectionState: null, browserConnectionBackoff: tmp25, appState: str, linkGeneration: 0, linkTimer: null, returnTimer: null, operation: 0, userId: first4.getId(), controller: null, unregisterLinks: new Set(), sentFriendRequest: false, sentIds: new Set(), resultSteamAccountId: "Set", needsLinkSettingsSave: null, settingsState: false, routerOwnsSettings: false, exitSaveQueued: null, backoff: tmp28 };
   const useRef = first3.useRef;
   let tmp24 = importDefault;
   new Set();
@@ -455,7 +455,7 @@ export default function useSteamContactSync(current) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             let c3;
@@ -492,7 +492,7 @@ export default function useSteamContactSync(current) {
                   } else {
                     c3 = 0;
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 }
               } else {
@@ -511,7 +511,7 @@ export default function useSteamContactSync(current) {
                   c3 = 0;
                 }
                 c4 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp12) {
               if (0 === c3) {
@@ -595,7 +595,7 @@ export default function useSteamContactSync(current) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -628,7 +628,7 @@ export default function useSteamContactSync(current) {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } else {
                           try {
@@ -642,7 +642,7 @@ export default function useSteamContactSync(current) {
                               return obj;
                             } else {
                               c0 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "Icon", done: null };
                             }
                           } catch (tmp3) {
                             c0 = 3;
@@ -687,7 +687,7 @@ export default function useSteamContactSync(current) {
             return obj;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp22) {
         c5 = 3;
@@ -739,7 +739,7 @@ export default function useSteamContactSync(current) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let tmp199;
@@ -905,7 +905,7 @@ export default function useSteamContactSync(current) {
                                             const obj2 = { value, done: true };
                                             return obj2;
                                           } else {
-                                            return { value: "JSON", done: null };
+                                            return { value: "Icon", done: null };
                                           }
                                         } else {
                                           try {
@@ -919,7 +919,7 @@ export default function useSteamContactSync(current) {
                                               return obj;
                                             } else {
                                               c0 = 3;
-                                              return { value: "JSON", done: null };
+                                              return { value: "Icon", done: null };
                                             }
                                           } catch (tmp3) {
                                             c0 = 3;
@@ -990,7 +990,7 @@ export default function useSteamContactSync(current) {
                   current.busy = false;
                 }
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
           } else if (5 === tmp4) {
@@ -1026,7 +1026,7 @@ export default function useSteamContactSync(current) {
                   current.busy = false;
                 }
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
           } else {
@@ -1068,7 +1068,7 @@ export default function useSteamContactSync(current) {
                     current.busy = false;
                   }
                   c8 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               }
             } else if (arg0 === 1) {
@@ -1099,7 +1099,7 @@ export default function useSteamContactSync(current) {
           }
         }
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp199) {
         if (0 === c6) {
           c8 = 3;
@@ -1182,7 +1182,7 @@ export default function useSteamContactSync(current) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -1231,7 +1231,7 @@ export default function useSteamContactSync(current) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -1278,7 +1278,7 @@ export default function useSteamContactSync(current) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -1448,7 +1448,7 @@ export default function useSteamContactSync(current) {
                     let obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   let c3;
@@ -1532,7 +1532,7 @@ export default function useSteamContactSync(current) {
                                                       const obj3 = { value, done: true };
                                                       return obj3;
                                                     } else {
-                                                      return { value: "JSON", done: null };
+                                                      return { value: "Icon", done: null };
                                                     }
                                                   } else {
                                                     try {
@@ -1596,7 +1596,7 @@ export default function useSteamContactSync(current) {
                                                         return obj;
                                                       }
                                                       c4 = 3;
-                                                      return { value: "JSON", done: null };
+                                                      return { value: "Icon", done: null };
                                                     } catch (tmp20) {
                                                       c4 = 3;
                                                       throw tmp20;
@@ -1613,7 +1613,7 @@ export default function useSteamContactSync(current) {
                           closure_129_0.browserConnectionChecking = false;
                           const tmp14 = scheduleBrowserConnectionCheck();
                           c5 = 3;
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else if (arg0 === 1) {
                         c5 = 3;
@@ -1633,7 +1633,7 @@ export default function useSteamContactSync(current) {
                       scheduleBrowserConnectionCheck();
                     }
                     c5 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   } catch (tmp47) {
                     closure_2 = tmp47;
                     if (0 === c3) {
@@ -1676,7 +1676,7 @@ export default function useSteamContactSync(current) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -1835,7 +1835,7 @@ export default function useSteamContactSync(current) {
                           } else if (arg0 === 2) {
                             return { value, done: true };
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } else {
                           try {
@@ -1917,7 +1917,7 @@ export default function useSteamContactSync(current) {
               } else {
                 c5 = 0;
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
           } else if (3 === tmp4) {
@@ -1972,7 +1972,7 @@ export default function useSteamContactSync(current) {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp92) {
           searchParams = tmp92;
           if (0 === c5) {
@@ -2084,7 +2084,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f113360)) {
+                      if (null != accounts.find(f113436)) {
                         callback21();
                       } else {
                         callback12();

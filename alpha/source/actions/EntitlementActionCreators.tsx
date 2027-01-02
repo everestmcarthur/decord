@@ -49,9 +49,9 @@ let obj = function _fetchUserEntitlements() {
         obj.dispatch(obj10);
         c4 = 0;
       }
-      await "JSON";
+      await "Icon";
       entitlementType = tmp36.entitlementType;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -72,7 +72,7 @@ obj = function _fetchGiftableEntitlements() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -121,7 +121,7 @@ obj = function _fetchGiftableEntitlements() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp16) {
         let closure_2 = tmp16;

@@ -1,10 +1,10 @@
-// Module ID: 14795
-// Function ID: 14796
+// Module ID: 14799
+// Function ID: 14800
 // Name: PremiumPlanSelectStore
 // Dependencies: [560, 1266, 2]
 // Exports: setIsPurchasing
 
-// Module 14795 (PremiumPlanSelectStore)
+// Module 14799 (PremiumPlanSelectStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

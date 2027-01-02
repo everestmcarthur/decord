@@ -1,9 +1,9 @@
-// Module ID: 12424
-// Function ID: 12425
+// Module ID: 12435
+// Function ID: 12436
 // Name: IgnoreConfirmationActionSheet
-// Dependencies: [32, 19, 17, 5250, 1392, 8196, 12420, 1071, 21, 5398, 575, 12422, 1114, 6141, 7114, 7023, 1189, 1637, 7835, 7862, 504, 1259, 8052, 7819, 7162, 7151, 5926, 6022, 12423, 5835, 12421, 2128, 1267, 5940, 8195, 2198, 6114, 2]
+// Dependencies: [32, 19, 17, 5250, 1392, 8196, 12431, 1071, 21, 5398, 575, 12433, 1114, 6141, 7114, 7023, 1189, 1637, 7835, 7862, 504, 1259, 8052, 7819, 7162, 7151, 5926, 6022, 12434, 5835, 12432, 2128, 1267, 5940, 8195, 2198, 6114, 2]
 
-// Module 12424 (IgnoreConfirmationActionSheet)
+// Module 12435 (IgnoreConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -19,12 +19,12 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import UserActionCreators from "UserActionCreators" /* 8052 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
 import RelationshipConstants from "RelationshipConstants" /* 8196 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12422 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12433 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12420 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12431 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -260,14 +260,14 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
           obj.track(unpackModuleId.USER_REMEDIATION_ACTION, obj2);
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
-          const tmp3 = asyncRequire(12421, dependencyMap.paths);
+          const tmp3 = asyncRequire(12432, dependencyMap.paths);
           const obj3 = { userId, channelId, onBlock: dependencyMap, onIgnore: _slicedToArray, onSuccess: react, impressionName: discord_common_AnalyticsUtils.ImpressionNames.BLOCK_USER_CONFIRMATION };
           openLazy(tmp3, React4, obj3, "replaceTopSheet");
         },
       arrow: true
     };
     TableRow = tmp7(7023).TableRow;
-    obj19 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(12423), color: tmp.destructiveIcon.color };
+    obj19 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(12434), color: tmp.destructiveIcon.color };
     Icon2 = tmp7(1189).Icon;
     intl4 = tmp7(1114).intl;
     obj20 = { variant: "body-xs/medium", color: "text-feedback-critical", children: intl5.string(userId(1114).t.NTnf1T) };

@@ -1,9 +1,9 @@
-// Module ID: 19010
-// Function ID: 19011
+// Module ID: 19015
+// Function ID: 19016
 // Name: LurkerServerPreviewJoinButton
-// Dependencies: [5, 32, 19, 5250, 5331, 1071, 21, 10937, 1198, 6801, 6805, 5940, 1114, 2]
+// Dependencies: [5, 32, 19, 5250, 5331, 1071, 21, 10938, 1198, 6801, 6805, 5940, 1114, 2]
 
-// Module 19010 (LurkerServerPreviewJoinButton)
+// Module 19015 (LurkerServerPreviewJoinButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function LurkerServerPreviewJoinButton(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -130,7 +130,7 @@ const memoResult = react.memo(function LurkerServerPreviewJoinButton(guildId) {
           closure_129_3(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp50) {
         loading = tmp50;
         if (0 === c3) {

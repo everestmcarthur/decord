@@ -1,10 +1,10 @@
-// Module ID: 10762
-// Function ID: 10763
+// Module ID: 10763
+// Function ID: 10764
 // Name: NativeCheckoutStoreProvider
-// Dependencies: [5, 32, 19, 17, 6190, 1071, 6152, 1082, 21, 5398, 6885, 10331, 572, 6201, 6204, 6868, 1273, 1245, 5935, 10508, 1259, 10763, 2]
+// Dependencies: [5, 32, 19, 17, 6190, 1071, 6152, 1082, 21, 5398, 6885, 10332, 572, 6201, 6204, 6868, 1273, 1245, 5935, 10509, 1259, 10764, 2]
 // Exports: default
 
-// Module 10762 (NativeCheckoutStoreProvider)
+// Module 10763 (NativeCheckoutStoreProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import PaymentConstants from "PaymentConstants" /* 6152 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10508 */;
-import OrderUtils from "OrderUtils" /* 10763 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10509 */;
+import OrderUtils from "OrderUtils" /* 10764 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -218,10 +218,10 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
       closure_2(closure_2);
     }
     closure_1_10(false);
-    yield "JSON";
+    yield "Icon";
     closure_2 = tmp4;
     ({ orderLineItems: c0, subscriptionFacet: c1 } = paymentGateway);
-    return "formatToPlainString";
+    return "Set";
   });
   let items = [paymentGateway, onOrderCreated, isGift, mobileStoreFront, tmp4];
   callback = useCallback(function() {
@@ -240,7 +240,7 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -283,7 +283,7 @@ export default function NativeCheckoutStoreProviderWrapper(isGift) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp12) {
         if (0 === c3) {

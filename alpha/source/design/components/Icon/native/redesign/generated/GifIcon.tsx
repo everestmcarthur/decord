@@ -1,10 +1,10 @@
-// Module ID: 11849
-// Function ID: 11850
+// Module ID: 11860
+// Function ID: 11861
 // Name: GifIcon
 // Dependencies: [19, 21, 575, 6121, 8835, 2]
 // Exports: GifIcon
 
-// Module 11849 (GifIcon)
+// Module 11860 (GifIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;

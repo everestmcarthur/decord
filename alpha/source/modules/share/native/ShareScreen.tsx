@@ -1,10 +1,10 @@
-// Module ID: 15996
-// Function ID: 15997
+// Module ID: 16000
+// Function ID: 16001
 // Name: ShareScreen
-// Dependencies: [5, 32, 19, 17, 14032, 15997, 5253, 5250, 5330, 1392, 1071, 9222, 9223, 21, 5398, 575, 1114, 15998, 16000, 11466, 12, 504, 16001, 16002, 9224, 16003, 15999, 1259, 9247, 5966, 1383, 9209, 10188, 15361, 2128, 5848, 16004, 7058, 9284, 7032, 16005, 1189, 1634, 14476, 7575, 16008, 2]
+// Dependencies: [5, 32, 19, 17, 14039, 16001, 5253, 5250, 5330, 1392, 1071, 9222, 9223, 21, 5398, 575, 1114, 16002, 16004, 11463, 12, 504, 16005, 16006, 9224, 16007, 16003, 1259, 9247, 5966, 1383, 9209, 10189, 15365, 2128, 5848, 16008, 7058, 9284, 7032, 16009, 1189, 1634, 14480, 7575, 16012, 2]
 // Exports: default
 
-// Module 15996 (ShareScreen)
+// Module 16000 (ShareScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -12,14 +12,14 @@ import native from "native" /* 1189 */;
 import Pressables from "Pressables" /* 7032 */;
 import ForwardConstants from "ForwardConstants" /* 9222 */;
 import UserRowConstants from "UserRowConstants" /* 9223 */;
-import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 15998 */;
-import ShareAttachmentsDefault from "ShareAttachments" /* 16000 */;
-import ShareEmbedDefault from "ShareEmbed" /* 16004 */;
+import EditableShareAttachmentsDefault from "EditableShareAttachments" /* 16002 */;
+import ShareAttachmentsDefault from "ShareAttachments" /* 16004 */;
+import ShareEmbedDefault from "ShareEmbed" /* 16008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MultiAccountStore from "MultiAccountStore" /* 14032 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15997 */;
+import MultiAccountStore from "MultiAccountStore" /* 14039 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 16001 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -260,7 +260,7 @@ function ShareScreenContent(appEntryKey) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -369,7 +369,7 @@ function ShareScreenContent(appEntryKey) {
                                   } else if (arg0 === 2) {
                                     return { value, done: true };
                                   } else {
-                                    return { value: "JSON", done: null };
+                                    return { value: "Icon", done: null };
                                   }
                                 } else {
                                   try {
@@ -390,7 +390,7 @@ function ShareScreenContent(appEntryKey) {
                                         tmp = undefined;
                                         c5 = 1;
                                         c6 = 1;
-                                        return { value: "formatToPlainString", done: true };
+                                        return { value: "Set", done: true };
                                       }
                                     } else if (1 === c5) {
                                       if (arg0 === 1) {
@@ -503,7 +503,7 @@ function ShareScreenContent(appEntryKey) {
                 closure_129_12(false);
                 closure_129_13.current = false;
                 initialSelectedDestinations = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
             closure_9 = initialSelectedDestinations.lazy(() => closure_1_0(paths[34])(paths[33], paths.paths));
@@ -545,7 +545,7 @@ function ShareScreenContent(appEntryKey) {
           return obj20;
         }
         initialSelectedDestinations = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp102) {
         paths = tmp102;
         if (0 === c3) {

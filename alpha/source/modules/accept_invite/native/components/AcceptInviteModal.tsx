@@ -1,10 +1,10 @@
-// Module ID: 20739
-// Function ID: 20740
+// Module ID: 20752
+// Function ID: 20753
 // Name: AcceptInviteModal
-// Dependencies: [19, 7518, 21, 1267, 6026, 14389, 9715, 7535, 2]
+// Dependencies: [19, 7518, 21, 1267, 6026, 14393, 9716, 7535, 2]
 // Exports: default
 
-// Module 20739 (AcceptInviteModal)
+// Module 20752 (AcceptInviteModal)
 import Fragment from "Fragment" /* 21 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import InviteCodeUtils from "InviteCodeUtils" /* 6026 */;

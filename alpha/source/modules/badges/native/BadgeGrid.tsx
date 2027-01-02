@@ -1,10 +1,10 @@
-// Module ID: 17243
-// Function ID: 17244
+// Module ID: 17248
+// Function ID: 17249
 // Name: BadgeGrid
 // Dependencies: [575, 2]
 // Exports: getBadgeTileSize
 
-// Module 17243 (BadgeGrid)
+// Module 17248 (BadgeGrid)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

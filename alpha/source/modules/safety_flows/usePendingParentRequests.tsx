@@ -1,13 +1,13 @@
-// Module ID: 21520
-// Function ID: 21521
+// Module ID: 21533
+// Function ID: 21534
 // Name: usePendingParentRequests
-// Dependencies: [32, 19, 8517, 1392, 8518, 504, 8516, 13289, 2]
+// Dependencies: [32, 19, 8517, 1392, 8518, 504, 8516, 13300, 2]
 // Exports: useDerivedPendingRequests, usePendingRequestListController, usePendingRequestResolution
 
-// Module 21520 (usePendingParentRequests)
+// Module 21533 (usePendingParentRequests)
 import useUserLinks from "useUserLinks" /* 8516 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8518 */;
-import useFamilyCenterActions from "useFamilyCenterActions" /* 13289 */;
+import useFamilyCenterActions from "useFamilyCenterActions" /* 13300 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
@@ -118,7 +118,7 @@ export function usePendingRequestListController(pendingRequests) {
   let tmp15;
   let tmp16;
   let tmp4;
-  const f127293 = () => {
+  const f127420 = () => {
     set = new Set();
     return set;
   };
@@ -147,8 +147,8 @@ export function usePendingRequestListController(pendingRequests) {
   const declineLinkRequest = familyCenterActions.declineLinkRequest;
   ({ isAcceptLoading, isDeclineLoading } = familyCenterActions);
   let closure_5 = tmp6;
-  [c6, c7] = tmp2(react.useState(f127293), 2);
-  tmp2(react.useState(f127293), 2);
+  [c6, c7] = tmp2(react.useState(f127420), 2);
+  tmp2(react.useState(f127420), 2);
   const callback = obj2.useCallback((arg0) => {
     let closure_0 = arg0;
     let tmp = _undefined3(function(has) {
@@ -231,7 +231,7 @@ export function usePendingRequestResolution(parent_id) {
   let stateFromStores;
   let tmp3;
   let tmp4;
-  const f127300 = () => {
+  const f127427 = () => {
     let str = "connected";
     if (stateFromStores !== UserLinkStatus.ACTIVE) {
       let str2;
@@ -255,8 +255,8 @@ export function usePendingRequestResolution(parent_id) {
     }
     return link_status;
   });
-  [tmp3, tmp4] = _slicedToArray(react.useState(f127300), 2);
-  const tmp2 = _slicedToArray(react.useState(f127300), 2);
+  [tmp3, tmp4] = _slicedToArray(react.useState(f127427), 2);
+  const tmp2 = _slicedToArray(react.useState(f127427), 2);
   const tmp5 = _slicedToArray(react.useState(stateFromStores), 2);
   const first = tmp5[0];
   if (stateFromStores !== first) {

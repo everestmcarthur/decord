@@ -1,10 +1,10 @@
-// Module ID: 21121
-// Function ID: 21122
+// Module ID: 21134
+// Function ID: 21135
 // Name: IntegrationPermissionActionCreators
 // Dependencies: [5, 1071, 572, 1289, 8476, 12, 8485, 8486, 8484, 2]
 // Exports: clearIntegrationPermissions, editPermissions, getApplicationCommandPermissions, getApplicationCommands, initIntegrationPermissions, resetPermissions, saveApplicationPermissions, saveCommandPermissions
 
-// Module 21121 (IntegrationPermissionActionCreators)
+// Module 21134 (IntegrationPermissionActionCreators)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -33,7 +33,7 @@ let obj = function _getApplicationCommandPermissions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -85,7 +85,7 @@ let obj = function _getApplicationCommandPermissions() {
             closure_132_1(closure_132_3[2]);
             dispatch(obj9);
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp25) {
           status = tmp25;
@@ -150,9 +150,9 @@ obj = function _updateApplicationCommandPermissions() {
       obj = closure_130_1(closure_130_3[2]);
       const obj8 = { type: "INTEGRATION_PERMISSION_SETTINGS_COMMAND_UPDATE", applicationId, commandId, guildId, permissions: body.body.permissions };
       obj.dispatch(obj8);
-      await "JSON";
+      await "Icon";
       ({ applicationId: c0, commandId: c1, defaultEveryoneValue: c2, defaultEverywhereValue: c3, guildId: c4, permissions: c5 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

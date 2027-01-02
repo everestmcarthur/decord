@@ -1,17 +1,17 @@
-// Module ID: 10748
-// Function ID: 10749
+// Module ID: 10749
+// Function ID: 10750
 // Name: PremiumGiftWishlistBanner
-// Dependencies: [5, 19, 17, 7923, 1394, 1071, 1073, 8980, 21, 575, 5398, 9732, 8986, 10749, 10753, 7835, 7862, 1259, 5978, 10701, 10754, 5544, 6117, 1114, 8522, 14516, 5599, 5926, 14542, 14547, 2]
+// Dependencies: [5, 19, 17, 7923, 1394, 1071, 1073, 8980, 21, 575, 5398, 9733, 8986, 10750, 10754, 7835, 7862, 1259, 5978, 10702, 10755, 5544, 6117, 1114, 8522, 14520, 5599, 5926, 14546, 14551, 2]
 // Exports: PremiumGiftWishlistBanner
 
-// Module 10748 (PremiumGiftWishlistBanner)
+// Module 10749 (PremiumGiftWishlistBanner)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7923 */;
 import Constants2 from "Constants" /* 8980 */;
-import WishlistBannerUtils from "WishlistBannerUtils" /* 10753 */;
+import WishlistBannerUtils from "WishlistBannerUtils" /* 10754 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -155,7 +155,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -230,7 +230,7 @@ export function PremiumGiftWishlistBanner(giftRecipient) {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp23) {
           c2 = 3;
           throw tmp23;

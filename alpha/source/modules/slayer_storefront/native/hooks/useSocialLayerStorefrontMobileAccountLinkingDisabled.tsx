@@ -1,10 +1,10 @@
-// Module ID: 12517
-// Function ID: 12518
+// Module ID: 12528
+// Function ID: 12529
 // Name: useSocialLayerStorefrontMobileAccountLinkingDisabled
 // Dependencies: [7924, 504, 2]
 // Exports: useSocialLayerStorefrontMobileAccountLinkingDisabled
 
-// Module 12517 (useSocialLayerStorefrontMobileAccountLinkingDisabled)
+// Module 12528 (useSocialLayerStorefrontMobileAccountLinkingDisabled)
 import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7924 */;
 import size from "module_2" /* 2 */;
 

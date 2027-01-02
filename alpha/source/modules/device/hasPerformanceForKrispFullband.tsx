@@ -1,10 +1,10 @@
-// Module ID: 16702
-// Function ID: 16703
+// Module ID: 16707
+// Function ID: 16708
 // Name: hasPerformanceForKrispFullband
 // Dependencies: [5729, 2]
 // Exports: default
 
-// Module 16702 (hasPerformanceForKrispFullband)
+// Module 16707 (hasPerformanceForKrispFullband)
 import getMediaPerformanceClassDefault from "getMediaPerformanceClass" /* 5729 */;
 import size from "module_2" /* 2 */;
 

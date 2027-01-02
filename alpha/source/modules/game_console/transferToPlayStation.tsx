@@ -1,15 +1,15 @@
-// Module ID: 15093
-// Function ID: 15094
+// Module ID: 15097
+// Function ID: 15098
 // Name: transferToPlayStation
-// Dependencies: [5, 1071, 15094, 15090, 15097, 572, 1289, 15098, 2]
+// Dependencies: [5, 1071, 15098, 15094, 15101, 572, 1289, 15102, 2]
 // Exports: transferToPlayStation
 
-// Module 15093 (transferToPlayStation)
+// Module 15097 (transferToPlayStation)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15094 */;
-import ConsoleCommands from "ConsoleCommands" /* 15098 */;
+import GameConsoleAlertUtilsDefault from "GameConsoleAlertUtils" /* 15098 */;
+import ConsoleCommands from "ConsoleCommands" /* 15102 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _transferToPlayStation() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -110,7 +110,7 @@ let obj = function _transferToPlayStation() {
           } else {
             closure_132_1(closure_132_2[4])(id.id, closure_0);
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp28) {
           c6 = 3;
@@ -139,7 +139,7 @@ obj = function _sendConnectVoiceCommand() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

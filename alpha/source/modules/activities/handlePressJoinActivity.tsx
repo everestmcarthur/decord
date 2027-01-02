@@ -1,14 +1,14 @@
-// Module ID: 14915
-// Function ID: 14916
+// Module ID: 14919
+// Function ID: 14920
 // Name: handlePressJoinActivity
-// Dependencies: [5, 2151, 5250, 5262, 5330, 1392, 5591, 5249, 14913, 14852, 5833, 1114, 7836, 6069, 10158, 11245, 2]
+// Dependencies: [5, 2151, 5250, 5262, 5330, 1392, 5591, 5249, 14917, 14856, 5833, 1114, 7836, 6069, 10159, 11245, 2]
 // Exports: maybeJoinEmbeddedActivity
 
-// Module 14915 (handlePressJoinActivity)
+// Module 14919 (handlePressJoinActivity)
 import intl11 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
-import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14852 */;
-import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14913 */;
+import showActivitiesInvalidPermissionsAlert from "showActivitiesInvalidPermissionsAlert" /* 14856 */;
+import getEmbeddedActivityJoinability from "getEmbeddedActivityJoinability" /* 14917 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -155,7 +155,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
           tmp50(obj9);
         }
       }
-      await "JSON";
+      await "Icon";
       if (arg0 === 1) {
         throw value;
       }
@@ -182,7 +182,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -211,7 +211,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
                 return obj;
               }
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } catch (tmp12) {
               c0 = 3;
               throw tmp12;
@@ -220,7 +220,7 @@ let obj = function _maybeJoinEmbeddedActivity() {
         });
         return obj(...arguments);
       };
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

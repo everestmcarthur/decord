@@ -1,10 +1,10 @@
-// Module ID: 18102
-// Function ID: 18103
+// Module ID: 18107
+// Function ID: 18108
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5399, 8900, 21, 5398, 575, 8908, 2118, 504, 9080, 9072, 1114, 3491, 10668, 18103, 15419, 10136, 10669, 5223, 1189, 9083, 10670, 10671, 5926, 2]
+// Dependencies: [19, 17, 5399, 8900, 21, 5398, 575, 8908, 2118, 504, 9080, 9072, 1114, 3491, 10669, 18108, 15423, 10137, 10670, 5223, 1189, 9083, 10671, 10672, 5926, 2]
 // Exports: default
 
-// Module 18102 (DisplayNameStylesEditPreview)
+// Module 18107 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,11 +13,11 @@ import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import RecentAvatarUtils from "RecentAvatarUtils" /* 9080 */;
 import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9083 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10136 */;
-import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10669 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import types from "types" /* 10671 */;
-import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15419 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10137 */;
+import usePendingAvatarSettingsDefault from "usePendingAvatarSettings" /* 10670 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10671 */;
+import types from "types" /* 10672 */;
+import useMaxDisplayNameLineHeight from "useMaxDisplayNameLineHeight" /* 15423 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;

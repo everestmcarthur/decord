@@ -1,9 +1,9 @@
-// Module ID: 20684
-// Function ID: 20685
+// Module ID: 20697
+// Function ID: 20698
 // Name: VoicePanelVoiceControls
-// Dependencies: [19, 17, 5250, 12260, 21, 5398, 575, 1662, 12261, 20679, 13640, 5226, 20558, 15047, 15285, 12221, 19344, 15031, 5925, 20685, 7114, 20695, 1114, 15069, 504, 13762, 5909, 7190, 1634, 6877, 7791, 13923, 2]
+// Dependencies: [19, 17, 5250, 12271, 21, 5398, 575, 1662, 12272, 20692, 13649, 5226, 20571, 15051, 15289, 12232, 19369, 15035, 5925, 20698, 7114, 20708, 1114, 15073, 504, 13769, 5909, 7190, 1634, 6877, 7791, 13930, 2]
 
-// Module 20684 (VoicePanelVoiceControls)
+// Module 20697 (VoicePanelVoiceControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,18 +11,18 @@ import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7190 */;
-import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12221 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12260 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12261 */;
-import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13640 */;
-import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 15031 */;
-import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 15047 */;
-import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 15069 */;
-import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 15285 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 19344 */;
-import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20558 */;
-import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20679 */;
-import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20685 */;
+import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12232 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12271 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12272 */;
+import getEmbeddedActivityLaunchability from "getEmbeddedActivityLaunchability" /* 13649 */;
+import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 15035 */;
+import MobileAudioOutputExperimentDefault from "MobileAudioOutputExperiment" /* 15051 */;
+import UserSettingsVoiceProcessing from "UserSettingsVoiceProcessing" /* 15073 */;
+import useSelectedActiveStreamDefault from "useSelectedActiveStream" /* 15289 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 19369 */;
+import MobileGoLiveEntrypointExperiment from "MobileGoLiveEntrypointExperiment" /* 20571 */;
+import useShowConnectedControlsDefault from "useShowConnectedControls" /* 20692 */;
+import VoicePanelVoiceControlsButtons from "VoicePanelVoiceControlsButtons" /* 20698 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
@@ -38,7 +38,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp;
-const StreamVolumeMovedNoticeDefault = tmp(20695);
+const StreamVolumeMovedNoticeDefault = tmp(20708);
 function NOOP() {
 
 }
@@ -84,7 +84,7 @@ let closure_10 = react.memo(function ListItems(arg0) {
   }
   if (tmp12) {
     const obj6 = { channel, openTab };
-    tmp12 = hasOwnProperty(tmp4(20685).StageButtons, obj6);
+    tmp12 = hasOwnProperty(tmp4(20698).StageButtons, obj6);
   }
   const children = [tmp12, , , , , , , ];
   let tmp11Result = tmp3 && !isStageUnifiedCall;
@@ -95,13 +95,13 @@ let closure_10 = react.memo(function ListItems(arg0) {
     const items1 = [hasOwnProperty(VoicePanelVoiceControlsButtons.ActivitiesButton, obj7), ];
     if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT === treatment) {
       const obj8 = { openTab };
-      tmp15Result = tmp15(tmp4(20685).ChatButton, obj8);
+      tmp15Result = tmp15(tmp4(20698).ChatButton, obj8);
     } else if (MobileGoLiveEntrypointExperiment.MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_SOUNDBOARD === treatment) {
       const obj9 = { channel };
-      tmp15Result = tmp15(tmp4(20685).SoundboardButton, obj9);
+      tmp15Result = tmp15(tmp4(20698).SoundboardButton, obj9);
     } else {
       const obj10 = { channel };
-      tmp15Result = tmp15(tmp4(20685).ScreenshareButton, obj10);
+      tmp15Result = tmp15(tmp4(20698).ScreenshareButton, obj10);
     }
     const obj11 = { hasIcons: true, children: items1 };
     items1[1] = tmp15Result;
@@ -111,11 +111,11 @@ let closure_10 = react.memo(function ListItems(arg0) {
   let tmp17 = !isStageUnifiedCall;
   if (tmp17) {
     const obj12 = { channel, connected: tmp3 };
-    tmp17 = hasOwnProperty(tmp4(20685).GameConsoles, obj12);
+    tmp17 = hasOwnProperty(tmp4(20698).GameConsoles, obj12);
   }
   children[2] = tmp17;
   if (nonContextualStreamOutputPresent) {
-    StreamVolumeItem = tmp4(20685).StreamVolumeItem;
+    StreamVolumeItem = tmp4(20698).StreamVolumeItem;
   } else {
     StreamVolumeItem = StreamVolumeMovedNoticeDefault;
   }
@@ -127,14 +127,14 @@ let closure_10 = react.memo(function ListItems(arg0) {
   let tmp19Result = !isStageUnifiedCall;
   if (tmp19Result) {
     const obj14 = { channelId };
-    tmp19Result = tmp19(tmp4(20685).HideNonVideoParticipants, obj14);
+    tmp19Result = tmp19(tmp4(20698).HideNonVideoParticipants, obj14);
   }
   items2[2] = tmp19Result;
   items2[3] = hasOwnProperty(VoicePanelVoiceControlsButtons.HideSelfVideo, {});
   let tmp19Result3 = tmp3 && canInviteMembers && !tmp10;
   if (tmp19Result3) {
     const obj15 = { channel, connected: tmp3 };
-    tmp19Result3 = tmp19(tmp4(20685).InviteButton, obj15);
+    tmp19Result3 = tmp19(tmp4(20698).InviteButton, obj15);
   }
   items2[4] = tmp19Result3;
   children[4] = metroRequire(TableRowGroup2, obj13);
@@ -146,7 +146,7 @@ let closure_10 = react.memo(function ListItems(arg0) {
   let tmp19Result4 = null != tmp7;
   if (tmp19Result4) {
     const obj17 = { stream: tmp7 };
-    tmp19Result4 = tmp19(tmp4(20685).ReportStreamIssueButton, obj17);
+    tmp19Result4 = tmp19(tmp4(20698).ReportStreamIssueButton, obj17);
   }
   items3[1] = tmp19Result4;
   children[6] = metroRequire(TableRowGroup3, { hasIcons: true, children: items3 });

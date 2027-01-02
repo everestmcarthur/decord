@@ -1,11 +1,11 @@
-// Module ID: 9535
-// Function ID: 9536
+// Module ID: 9536
+// Function ID: 9537
 // Name: PairwiseFingerprint
-// Dependencies: [5, 9534, 9536, 2]
+// Dependencies: [5, 9535, 9537, 2]
 // Exports: generatePairwiseFingerprint
 
-// Module 9535 (PairwiseFingerprint)
-import _asyncToGenerator2 from "_asyncToGenerator" /* 9534 */;
+// Module 9536 (PairwiseFingerprint)
+import _asyncToGenerator2 from "_asyncToGenerator" /* 9535 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ let obj = function _generatePairwiseFingerprint() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

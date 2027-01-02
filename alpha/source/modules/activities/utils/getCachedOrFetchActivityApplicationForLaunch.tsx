@@ -1,11 +1,11 @@
 // Module ID: 11247
 // Function ID: 11248
 // Name: getCachedOrFetchActivityApplicationForLaunch
-// Dependencies: [5, 2174, 2151, 5250, 10160, 11248, 11249, 2]
+// Dependencies: [5, 2174, 2151, 5250, 10161, 11248, 11249, 2]
 // Exports: default
 
 // Module 11247 (getCachedOrFetchActivityApplicationForLaunch)
-import fetchShelf from "fetchShelf" /* 10160 */;
+import fetchShelf from "fetchShelf" /* 10161 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
@@ -31,7 +31,7 @@ let obj = function _getCachedOrFetchActivityApplicationForLaunch() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

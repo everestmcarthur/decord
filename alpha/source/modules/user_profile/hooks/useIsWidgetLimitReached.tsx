@@ -1,13 +1,13 @@
-// Module ID: 16520
-// Function ID: 16521
+// Module ID: 16524
+// Function ID: 16525
 // Name: useIsWidgetLimitReached
-// Dependencies: [502, 504, 15579, 11035, 2]
+// Dependencies: [502, 504, 15583, 11036, 2]
 // Exports: default
 
-// Module 16520 (useIsWidgetLimitReached)
+// Module 16524 (useIsWidgetLimitReached)
 import get_initialized from "get initialized" /* 504 */;
-import WidgetUtils from "WidgetUtils" /* 11035 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15579 */;
+import WidgetUtils from "WidgetUtils" /* 11036 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15583 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

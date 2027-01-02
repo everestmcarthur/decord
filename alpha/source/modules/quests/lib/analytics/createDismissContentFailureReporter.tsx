@@ -1,17 +1,17 @@
-// Module ID: 10041
-// Function ID: 10042
+// Module ID: 10042
+// Function ID: 10043
 // Name: createDismissContentFailureReporter
-// Dependencies: [1071, 3, 6279, 9949, 9943, 9941, 1259, 9955, 6238, 2]
+// Dependencies: [1071, 3, 6279, 9950, 9944, 9942, 1259, 9956, 6238, 2]
 // Exports: createDismissContentFailureReporter
 
-// Module 10041 (createDismissContentFailureReporter)
+// Module 10042 (createDismissContentFailureReporter)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6238 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9941 */;
-import QuestDataUtils from "QuestDataUtils" /* 9943 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9955 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9942 */;
+import QuestDataUtils from "QuestDataUtils" /* 9944 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9956 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -93,8 +93,8 @@ export function createDismissContentFailureReporter(adCreativeId, QUEST, content
   if (QUEST === require("AdCreativeType").AdCreativeType.QUEST) {
     tmp4 = adCreativeId;
   }
-  tmp2Result = tmp2(9949);
-  const tmp2Result2 = tmp2(9943);
+  tmp2Result = tmp2(9950);
+  const tmp2Result2 = tmp2(9944);
   questPlacementFromQuestContent = tmp2Result2.getQuestPlacementFromQuestContent(content_id);
   if (questPlacementFromQuestContent == null) {
     questPlacementFromQuestContent = null;

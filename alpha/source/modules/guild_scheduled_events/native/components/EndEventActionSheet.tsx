@@ -1,17 +1,17 @@
-// Module ID: 9501
-// Function ID: 9502
+// Module ID: 9502
+// Function ID: 9503
 // Name: EndEventActionSheet
-// Dependencies: [19, 17, 5255, 1071, 21, 5398, 575, 9340, 5835, 9502, 15258, 1189, 1114, 5926, 5940, 9355, 2]
+// Dependencies: [19, 17, 5255, 1071, 21, 5398, 575, 9341, 5835, 9503, 15262, 1189, 1114, 5926, 5940, 9356, 2]
 // Exports: default
 
-// Module 9501 (EndEventActionSheet)
+// Module 9502 (EndEventActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9355 */;
-import CallsUtils from "CallsUtils" /* 9502 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9356 */;
+import CallsUtils from "CallsUtils" /* 9503 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -42,7 +42,7 @@ export default function EndEventActionSheet(channel) {
   let obj9;
   channel = channel.channel;
   const tmp = closure_7();
-  let obj = channel(9340);
+  let obj = channel(9341);
   const activeEvent = obj.useActiveEvent(channel.id);
   if (null == activeEvent) {
     return null;
@@ -55,7 +55,7 @@ export default function EndEventActionSheet(channel) {
     }
     let obj2 = { children: closure_6(View, obj3) };
     obj3 = { style: tmp.container, children: items };
-    const tmp7 = activeEvent(15258);
+    const tmp7 = activeEvent(15262);
     const obj4 = { style: tmp.title, accessibilityRole: "header", children: intl.string(channel(1114).t["4Ao8LC"]) };
     const LegacyText = tmp2(1189).LegacyText;
     intl = tmp2(1114).intl;

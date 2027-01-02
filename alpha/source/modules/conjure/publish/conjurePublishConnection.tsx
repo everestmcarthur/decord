@@ -27,7 +27,7 @@ let _require, c3, paths;
 
 let tmp;
 const requestConjureDevicePermissionsDefault = tmp(11057);
-const f102485 = () => {
+const f102537 = () => {
   const safetyRecheck = ConjurePublishStatusStore.getSafetyRecheck(projectId);
   let status;
   if (safetyRecheck != null) {
@@ -42,7 +42,7 @@ const f102485 = () => {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(tmp, setTimeout(f102485, 180000));
+      const result = obj4.set(tmp, setTimeout(f102537, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -63,6 +63,62 @@ function rejectPendingPatchNotesDraft(projectId, arg1) {
     const error = new Error(arg1);
     reject(error);
   }
+}
+function parsePreviewBot(preview_bot) {
+  if (null != preview_bot) {
+    if (typeof preview_bot === "object") {
+      if (typeof preview_bot.has_bot_surface !== "boolean") {
+        return null;
+      } else {
+        const items = [];
+        const _Array = Array;
+        if (Array.isArray(preview_bot.commands)) {
+          const commands = preview_bot.commands;
+          const iter = commands[Symbol.iterator]();
+          const nextResult = iter.next();
+          while (iter !== undefined) {
+            let tmp5 = nextResult;
+            if (null != nextResult) {
+              if (typeof tmp5 === "object") {
+                let tmp23 = tmp5;
+                let type = tmp5.type;
+                let tmp24 = type;
+                let tmp7 = 1 !== type;
+                if (tmp7) {
+                  tmp7 = 2 !== tmp24;
+                }
+                if (tmp7) {
+                  tmp7 = 3 !== tmp24;
+                }
+                if (!tmp7) {
+                  tmp7 = typeof tmp23.name !== "string";
+                }
+                if (!tmp7) {
+                  tmp7 = "" === tmp23.name;
+                }
+                if (!tmp7) {
+                  let obj = { type: tmp24, name: tmp23.name };
+                  if (typeof tmp23.description === "string") {
+                    if ("" !== tmp23.description) {
+                      let obj2 = { description: tmp23.description };
+                      let obj3 = obj2;
+                      let merged = Object.assign(obj3);
+                      obj.dmCapable = true === tmp23.dm_capable;
+                      let tmp11Result = tmp11(obj);
+                    }
+                  }
+                  obj3 = {};
+                }
+              }
+            }
+            continue;
+          }
+        }
+        return { hasBotSurface: preview_bot.has_bot_surface, commands: items };
+      }
+    }
+  }
+  return null;
 }
 function rejectPendingPublishOptions(arg0, arg1) {
   const value = map3.get(arg0);
@@ -133,7 +189,7 @@ let obj2 = {
         }
         if ("pending" === status1) {
           const _setTimeout = setTimeout;
-          const result = obj6.set(projectId, setTimeout(f102485, 180000));
+          const result = obj6.set(projectId, setTimeout(f102537, 180000));
         }
         const obj10 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
         const obj3 = DispatcherDefault;
@@ -213,7 +269,7 @@ let obj2 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -235,7 +291,7 @@ let obj2 = {
                 const tmp12 = projectId;
                 if (publishApprovalUrl.getPublishApprovalUrl(projectId) === tmp.approval_url) {
                   c3 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else {
                   let approval_body;
                   let approval_title;
@@ -270,7 +326,7 @@ let obj2 = {
             const result = value.promptPublishApproval(closure_129_0.approval_url, obj5);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp20) {
           c3 = 3;
           throw tmp20;
@@ -345,7 +401,7 @@ let obj2 = {
       published_revision = publishState.published_revision;
     }
     const publishing = publishState.publishing;
-    let obj = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId, publishState: publishState.publish_state, surface: tmp5, previewAppChannels: found, newAppChannels: found1, previewDevicePermissions: found2, publishedRevision: published_revision, publishedAt: published_at, publishing: true === publishing, patchNotesSent: flatMapResult, newUiUnpublished: true === publishState.new_ui_unpublished, safetyHold: true === publishState.safety_hold, externalApp: external_app, externalAppDisabled: true === publishState.external_app_disabled, externalAppTitle: external_app_title, externalAppBody: external_app_body, voiceChannelPin: obj2.parseVoiceChannelPinOutcome(publishState.voice_channel_pin), views: obj3.parseConjureViewsStatus(publishState), pendingChangesSummary: found3, pendingChangesSummaryLoading: true === publishState.pending_changes_summary_loading, coverCleared: true === publishState.cover_cleared };
+    let obj = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId, publishState: publishState.publish_state, surface: tmp5, previewAppChannels: found, newAppChannels: found1, previewDevicePermissions: found2, publishedRevision: published_revision, publishedAt: published_at, publishing: true === publishing, patchNotesSent: flatMapResult, newUiUnpublished: true === publishState.new_ui_unpublished, safetyHold: true === publishState.safety_hold, externalApp: external_app, externalAppDisabled: true === publishState.external_app_disabled, externalAppTitle: external_app_title, externalAppBody: external_app_body, voiceChannelPin: obj2.parseVoiceChannelPinOutcome(publishState.voice_channel_pin), views: obj3.parseConjureViewsStatus(publishState), pendingChangesSummary: found3, pendingChangesSummaryLoading: true === publishState.pending_changes_summary_loading, coverCleared: true === publishState.cover_cleared, previewBot: parsePreviewBot(publishState.preview_bot) };
     const surface = publishState.surface;
     tmp5 = null;
     const dispatch = DispatcherDefault.dispatch;
@@ -574,7 +630,7 @@ export function failPendingSafetyRecheck(projectId) {
     const obj4 = map;
     if ("pending" === obj2.status) {
       const _setTimeout = setTimeout;
-      const result = obj4.set(projectId, setTimeout(f102485, 180000));
+      const result = obj4.set(projectId, setTimeout(f102537, 180000));
     }
     const obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: obj2 };
     const obj = DispatcherDefault;
@@ -613,7 +669,7 @@ export function requestConjureSafetyRecheck(projectId) {
     map.delete(projectId);
     if ("pending" === tmp3.status) {
       let _setTimeout = setTimeout;
-      let result = obj.set(projectId, setTimeout(f102485, 180000));
+      let result = obj.set(projectId, setTimeout(f102537, 180000));
     }
     let obj2 = DispatcherDefault;
     let obj3 = { type: "CONJURE_PROJECT_SAFETY_RECHECK", projectId, recheck: tmp3 };

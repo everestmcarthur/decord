@@ -1,9 +1,9 @@
-// Module ID: 12349
-// Function ID: 12350
+// Module ID: 12360
+// Function ID: 12361
 // Name: MobileQuestDockClosedStateExperiment
 // Dependencies: [1456, 2]
 
-// Module 12349 (MobileQuestDockClosedStateExperiment)
+// Module 12360 (MobileQuestDockClosedStateExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

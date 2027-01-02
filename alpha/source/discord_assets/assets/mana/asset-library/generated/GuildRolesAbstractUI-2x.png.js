@@ -1,8 +1,8 @@
-// Module ID: 13030
-// Function ID: 13031
+// Module ID: 13041
+// Function ID: 13042
 // Dependencies: [2]
 
-// Module 13030
+// Module 13041
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/GuildRolesAbstractUI-2x.png.js");

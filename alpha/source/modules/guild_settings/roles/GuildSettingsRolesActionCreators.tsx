@@ -1,10 +1,10 @@
-// Module ID: 21173
-// Function ID: 21174
+// Module ID: 21186
+// Function ID: 21187
 // Name: GuildSettingsRolesActionCreators
-// Dependencies: [5, 1071, 572, 6801, 12695, 1109, 2]
+// Dependencies: [5, 1071, 572, 6801, 12706, 1109, 2]
 // Exports: clearRolePermissions, commitSectionChanges, discardConnectionsChanges, discardSectionChanges, init, saveRoleSettings, toggleRoleSettings, updateRoleColor, updateRoleColors, updateRoleConnectionConfigurations, updateRoleDescription, updateRoleIcon, updateRoleName, updateRolePermissionSet, updateRolePermissions, updateRoleSort, updateRoleStyles
 
-// Module 21173 (GuildSettingsRolesActionCreators)
+// Module 21186 (GuildSettingsRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -160,7 +160,7 @@ let obj = function _saveRoleSettings() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -198,7 +198,7 @@ let obj = function _saveRoleSettings() {
                 closure_14 = undefined;
                 c20 = 1;
                 c21 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "Set", done: true };
               }
               break;
             }
@@ -253,7 +253,7 @@ let obj = function _saveRoleSettings() {
                     obj19.dispatch({ type: "GUILD_SETTINGS_ROLES_SAVE_SUCCESS" });
                     c18 = 0;
                     c21 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   } else {
                     c18 = 2;
                     c7 = tmp137;

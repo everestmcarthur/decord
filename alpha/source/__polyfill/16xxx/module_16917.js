@@ -1,26 +1,20 @@
 // Module ID: 16917
 // Function ID: 16918
-// Dependencies: [16906, 16881]
+// Dependencies: [16912, 16918]
 
 // Module 16917
-import _mod16881 from "module_16881" /* 16881 */;
-import module_16906 from "module_16906" /* 16906 */;
+import _mod16912 from "module_16912" /* 16912 */;
 
-let _moduleResult = module_16906(_mod16881.document);
-if (_moduleResult) {
-  const _module1 = module_16906;
-  _moduleResult = _module1(_mod16881.document.createElement);
-}
-let c2 = _moduleResult;
+let tmp;
+const _mod16918 = tmp(16918);
 
-export default (arg0) => {
-  let element;
-  const tmp = c2;
-  if (tmp) {
-    const _document = _mod16881.document;
-    element = _document.createElement(arg0);
+export default function(arg0) {
+  if (_mod16912(arg0)) {
+    return arg0;
   } else {
-    element = {};
+    const self = this;
+    const self2 = this;
+    const tmp4 = new TypeError(_mod16918(arg0) + " is not a function");
+    throw tmp4;
   }
-  return element;
 };

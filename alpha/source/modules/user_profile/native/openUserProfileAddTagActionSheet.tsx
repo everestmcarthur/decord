@@ -1,10 +1,10 @@
-// Module ID: 15603
-// Function ID: 15604
+// Module ID: 15607
+// Function ID: 15608
 // Name: openUserProfileAddTagActionSheet
-// Dependencies: [502, 8980, 5851, 9095, 5835, 15604, 2128, 2]
+// Dependencies: [502, 8980, 5851, 9095, 5835, 15608, 2128, 2]
 // Exports: default
 
-// Module 15603 (openUserProfileAddTagActionSheet)
+// Module 15607 (openUserProfileAddTagActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import react_nativeDefault from "react-native" /* 5851 */;
@@ -23,6 +23,6 @@ export default function openUserProfileAddTagActionSheet(widgetEdited) {
   const obj2 = { userId: AuthenticationStore.getId(), action: constants.PRESS_ADD_TAG, widgetEdited: widgetEdited.widgetType };
   const result = obj.trackUserProfileEditAction(obj2);
   const obj3 = ActionSheetActionCreatorsDefault;
-  obj3.openLazy(asyncRequire(15604, dependencyMap.paths), UserProfileAddTagActionSheet, widgetEdited);
+  obj3.openLazy(asyncRequire(15608, dependencyMap.paths), UserProfileAddTagActionSheet, widgetEdited);
 };
 export const USER_PROFILE_ADD_TAG_ACTION_SHEET_KEY = "UserProfileAddTagActionSheet";

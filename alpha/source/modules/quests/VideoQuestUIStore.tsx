@@ -1,9 +1,9 @@
-// Module ID: 9901
-// Function ID: 9902
+// Module ID: 9902
+// Function ID: 9903
 // Name: VideoQuestUIStore
-// Dependencies: [109, 1261, 5997, 9902, 1266, 9903, 2]
+// Dependencies: [109, 1261, 5997, 9903, 1266, 9904, 2]
 
-// Module 9901 (VideoQuestUIStore)
+// Module 9902 (VideoQuestUIStore)
 import react_native from "react-native" /* 1266 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import module_1261_mod from "module_1261" /* 1261 */;

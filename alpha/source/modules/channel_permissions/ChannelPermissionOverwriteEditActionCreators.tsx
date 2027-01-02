@@ -1,15 +1,15 @@
-// Module ID: 20255
-// Function ID: 20256
+// Module ID: 20268
+// Function ID: 20269
 // Name: ChannelPermissionOverwriteEditActionCreators
-// Dependencies: [5, 5250, 20250, 572, 6117, 1114, 20251, 8192, 2]
+// Dependencies: [5, 5250, 20263, 572, 6117, 1114, 20264, 8192, 2]
 // Exports: updateChannelPermissionOverwrite
 
-// Module 20255 (ChannelPermissionOverwriteEditActionCreators)
+// Module 20268 (ChannelPermissionOverwriteEditActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 20250 */;
-import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20251 */;
+import ChannelPermissionOverwriteEditStore2 from "ChannelPermissionOverwriteEditStore" /* 20263 */;
+import ChannelPermissionOverwriteEditUtils from "ChannelPermissionOverwriteEditUtils" /* 20264 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ let obj = function _runEditValidation() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _runEditValidation() {
                   closure_133_12(channelId, overwriteId);
                   c6 = 0;
                   c8 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else if (arg0 === 1) {
                 c8 = 3;
@@ -117,7 +117,7 @@ let obj = function _runEditValidation() {
                 c6 = 0;
               }
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
             c6 = 2;
             const items = [closure_2];
@@ -170,7 +170,7 @@ obj = function _runEditDrain() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -269,7 +269,7 @@ obj = function _runEditDrain() {
             closure_132_12(closure_0, closure_1);
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp94) {
         closure_5 = tmp94;
@@ -302,7 +302,7 @@ obj = function _drainPendingEdits() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c7;
@@ -340,7 +340,7 @@ obj = function _drainPendingEdits() {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 try {
@@ -364,7 +364,7 @@ obj = function _drainPendingEdits() {
                       readyEdits = c5.getReadyEdits(closure_0, pendingEdits);
                       if (0 === readyEdits.length) {
                         c7 = 3;
-                        const obj4 = { value: { v: "diversity" }, done: true };
+                        const obj4 = { value: { v: "DARK" }, done: true };
                         return obj4;
                       } else {
                         mapped = readyEdits.map((editId) => {
@@ -411,7 +411,7 @@ obj = function _drainPendingEdits() {
                       return obj7;
                     } else {
                       c7 = 3;
-                      const obj8 = { value: { v: "diversity" }, done: true };
+                      const obj8 = { value: { v: "DARK" }, done: true };
                       return obj8;
                     }
                   } else if (2 === c6) {
@@ -459,7 +459,7 @@ obj = function _drainPendingEdits() {
                       return obj14;
                     } else {
                       c7 = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   } else if (arg0 === 1) {
                     c7 = 3;

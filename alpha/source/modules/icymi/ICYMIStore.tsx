@@ -42,7 +42,7 @@ let closure_24;
 let closure_25;
 let metroImportAll;
 let metroImportDefault;
-const f98498 = (id) => id.id;
+const f98551 = (id) => id.id;
 function handleDiscoverSessionReset() {
   set1.clear();
   const discoverRequestGuard = DiscoverRequestState.discoverRequestGuard;
@@ -523,7 +523,7 @@ function getNewUnreadItems(arr10, channelId) {
 }
 function maybeFilterChannelItems(channelId, score) {
   let closure_30;
-  const f98513 = (data) => {
+  const f98566 = (data) => {
     obj = channelId(dependencyMap[22]);
     const isGuildItemResult = obj.isGuildItem(data);
     let tmp2 = !isGuildItemResult;
@@ -536,17 +536,17 @@ function maybeFilterChannelItems(channelId, score) {
   const numberToCustomScoreResult = obj.numberToCustomScore(score);
   if (numberToCustomScoreResult === require("ICYMIUtils").ICYMICustomScore.MUTED) {
     let tmp2 = channelId;
-    dehydratedItems = dehydratedItems.filter(f98513);
-    closure_48 = closure_48.filter(f98513);
-    closure_49 = closure_49.filter(f98513);
-    closure_33 = closure_33.filter(f98513);
+    dehydratedItems = dehydratedItems.filter(f98566);
+    closure_48 = closure_48.filter(f98566);
+    closure_49 = closure_49.filter(f98566);
+    closure_33 = closure_33.filter(f98566);
     _require = channelId;
-    closure_34 = closure_34.filter(f98513);
+    closure_34 = closure_34.filter(f98566);
   }
 }
 function maybeFilterGuildItems(guildId, guildScore) {
   let closure_30;
-  const f98514 = (data) => {
+  const f98567 = (data) => {
     obj = guildId(dependencyMap[22]);
     const isGuildItemResult = obj.isGuildItem(data);
     let tmp2 = !isGuildItemResult;
@@ -559,12 +559,12 @@ function maybeFilterGuildItems(guildId, guildScore) {
   const numberToCustomScoreResult = obj.numberToCustomScore(guildScore);
   if (numberToCustomScoreResult === require("ICYMIUtils").ICYMICustomScore.MUTED) {
     let tmp2 = guildId;
-    dehydratedItems = dehydratedItems.filter(f98514);
-    closure_48 = closure_48.filter(f98514);
-    closure_49 = closure_49.filter(f98514);
-    closure_33 = closure_33.filter(f98514);
+    dehydratedItems = dehydratedItems.filter(f98567);
+    closure_48 = closure_48.filter(f98567);
+    closure_49 = closure_49.filter(f98567);
+    closure_33 = closure_33.filter(f98567);
     _require = guildId;
-    closure_34 = closure_34.filter(f98514);
+    closure_34 = closure_34.filter(f98567);
   }
 }
 function handleReaction(colors) {
@@ -664,7 +664,7 @@ function handleAck(channelId) {
         const _Set = Set;
         const self = this;
         const self2 = this;
-        new Set(items1.map(f98498));
+        new Set(items1.map(f98551));
         const substr = arr9.slice(0, 20);
         flag = substr.filter((id) => set1.has(id.id)).length >= 3;
       }
@@ -1450,7 +1450,7 @@ obj = {
           const _Set = Set;
           const self2 = this;
           const self3 = this;
-          set1 = new Set(arr10.map(f98498));
+          set1 = new Set(arr10.map(f98551));
           const substr = arr14.slice(0, 20);
           flag3 = substr.filter((id) => set1.has(id.id)).length >= 3;
         }

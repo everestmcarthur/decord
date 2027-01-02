@@ -1,18 +1,18 @@
-// Module ID: 10843
-// Function ID: 10844
+// Module ID: 10844
+// Function ID: 10845
 // Name: getActivityStatusText
-// Dependencies: [5788, 10844, 9571, 5789, 10845, 1114, 10846, 10847, 9007, 2]
+// Dependencies: [5788, 10845, 9572, 5789, 10846, 1114, 10847, 10848, 9007, 2]
 // Exports: default
 
-// Module 10843 (getActivityStatusText)
+// Module 10844 (getActivityStatusText)
 import intl9 from "intl" /* 1114 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import conjurePresenceActivity from "conjurePresenceActivity" /* 5789 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 9007 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9571 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10844 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10846 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10847 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9572 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10845 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10847 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10848 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activity_status/getActivityStatusText.tsx");
@@ -210,6 +210,6 @@ export default function getActivityStatusText(name) {
       obj17 = {};
     }
   }
-  const text = tmp20(10845)(tmp2);
+  const text = tmp20(10846)(tmp2);
   return { text, tooltip: text };
 };

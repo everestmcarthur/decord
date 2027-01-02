@@ -1,11 +1,11 @@
-// Module ID: 19706
-// Function ID: 19707
+// Module ID: 19718
+// Function ID: 19719
 // Name: showConjurePublishSheet
-// Dependencies: [5, 8062, 5552, 8006, 560, 19701, 11090, 5835, 19707, 2128, 19702, 13071, 8041, 5544, 11056, 19719, 1114, 4499, 2]
+// Dependencies: [5, 8062, 5552, 8006, 560, 19713, 11090, 5835, 19719, 2128, 19714, 13082, 8041, 5544, 11056, 19731, 1114, 4499, 2]
 // Exports: default
 
-// Module 19706 (showConjurePublishSheet)
-import publishConjureChanges from "publishConjureChanges" /* 19701 */;
+// Module 19718 (showConjurePublishSheet)
+import publishConjureChanges from "publishConjureChanges" /* 19713 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -45,7 +45,7 @@ let obj = function _showConjurePublishSheet() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c7;
@@ -78,7 +78,7 @@ let obj = function _showConjurePublishSheet() {
             key = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {

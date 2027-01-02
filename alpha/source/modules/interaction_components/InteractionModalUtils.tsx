@@ -1,10 +1,10 @@
-// Module ID: 13129
-// Function ID: 13130
+// Module ID: 13140
+// Function ID: 13141
 // Name: InteractionModalUtils
-// Dependencies: [5, 32, 19, 502, 5250, 8450, 5311, 5768, 8457, 13130, 8864, 1071, 8863, 2126, 1419, 5584, 7914, 504, 6885, 11, 572, 10185, 1114, 38, 6338, 11242, 8867, 6343, 6737, 1289, 1088, 2]
+// Dependencies: [5, 32, 19, 502, 5250, 8450, 5311, 5768, 8457, 13141, 8864, 1071, 8863, 2126, 1419, 5584, 7914, 504, 6885, 11, 572, 10186, 1114, 38, 6338, 11242, 8867, 6343, 6737, 1289, 1088, 2]
 // Exports: useIframeModalState, useIsFirstTextInputInModal, useModalState
 
-// Module 13129 (InteractionModalUtils)
+// Module 13140 (InteractionModalUtils)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import Server from "Server" /* 2126 */;
 import DraftStore from "DraftStore" /* 8450 */;
 import ComponentStateContext from "ComponentStateContext" /* 8863 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import InteractionModalStore2 from "InteractionModalStore" /* 13130 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10186 */;
+import InteractionModalStore2 from "InteractionModalStore" /* 13141 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -33,7 +33,7 @@ let _require, c0, c1, c5, c6, importDefault, set;
 let tmp5;
 const getURLForApplicationDefault = tmp5(5584);
 function getData(arg0, arr, arg2) {
-  const f107962 = (type) => {
+  const f108064 = (type) => {
     let components;
     let items;
     let mapped;
@@ -46,7 +46,7 @@ function getData(arg0, arr, arg2) {
     let values2;
     type = type.type;
     if (Server.ComponentType.ACTION_ROW === type) {
-      const obj5 = { type: type.type, components: components.map(f107962) };
+      const obj5 = { type: type.type, components: components.map(f108064) };
       components = type.components;
       return obj5;
     } else if (Server.ComponentType.TEXT_INPUT === type) {
@@ -107,7 +107,7 @@ function getData(arg0, arr, arg2) {
               if (Server.ComponentType.TEXT_DISPLAY === type) {
                 return { type: type.type };
               } else if (Server.ComponentType.LABEL === type) {
-                const obj23 = { type: type.type, component: items.map(f107962)[0] };
+                const obj23 = { type: type.type, component: items.map(f108064)[0] };
                 items = [type.component];
                 return obj23;
               } else if (Server.ComponentType.RADIO_GROUP === type) {
@@ -182,7 +182,7 @@ function getData(arg0, arr, arg2) {
   };
   let closure_0 = arg0;
   let closure_1 = arg2;
-  return arr.map(f107962);
+  return arr.map(f108064);
 }
 function getUploadsForModal(id, arg1) {
   let closure_0 = arg1;
@@ -220,7 +220,7 @@ let obj = function _submitModal() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -312,7 +312,7 @@ let obj = function _submitModal() {
             }
             send();
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp10) {
           c6 = 3;
@@ -415,7 +415,7 @@ export function useModalState(components, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -452,7 +452,7 @@ export function useModalState(components, arg1) {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp12) {
         c0 = 3;
         throw tmp12;

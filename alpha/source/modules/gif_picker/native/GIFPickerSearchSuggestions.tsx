@@ -1,13 +1,13 @@
-// Module ID: 11841
-// Function ID: 11842
+// Module ID: 11852
+// Function ID: 11853
 // Name: GIFPickerSearchSuggestions
-// Dependencies: [19, 17, 11831, 21, 5398, 575, 504, 5926, 1114, 5940, 2]
+// Dependencies: [19, 17, 11842, 21, 5398, 575, 504, 5926, 1114, 5940, 2]
 
-// Module 11841 (GIFPickerSearchSuggestions)
+// Module 11852 (GIFPickerSearchSuggestions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11831 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11842 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

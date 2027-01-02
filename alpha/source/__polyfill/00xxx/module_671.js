@@ -13,10 +13,10 @@ let fn = function n() {
     obj = chroma$k(color);
     const rgbResult = obj.rgb();
     obj2 = chroma$k(color);
-    return chroma$k.rgb(f128284(rgbResult, obj2.rgb()));
+    return chroma$k.rgb(f128411(rgbResult, obj2.rgb()));
   };
-  const f1282842 = (arg0, arg1) => {
-    const items = [f128284(arg0[0], arg1[0]), f128284(arg0[1], arg1[1]), f128284(arg0[2], arg1[2])];
+  const f1284112 = (arg0, arg1) => {
+    const items = [f128411(arg0[0], arg1[0]), f128411(arg0[1], arg1[1]), f128411(arg0[2], arg1[2])];
     return items;
   };
   let obj = {};
@@ -3773,13 +3773,13 @@ let fn = function n() {
       throw error;
     }
   }
-  const f83623 = (arg0) => arg0;
+  const f83675 = (arg0) => arg0;
   blend.normal = normal;
-  const f83624 = (arg0, arg1) => arg0 * arg1 / 255;
+  const f83676 = (arg0, arg1) => arg0 * arg1 / 255;
   blend.multiply = normal;
-  const f83625 = (arg0, arg1) => 255 * (1 - (1 - arg0 / 255) * (1 - arg1 / 255));
+  const f83677 = (arg0, arg1) => 255 * (1 - (1 - arg0 / 255) * (1 - arg1 / 255));
   blend.screen = normal;
-  const f83626 = (arg0, arg1) => {
+  const f83678 = (arg0, arg1) => {
     if (arg1 < 128) {
       result = 2 * arg0 * arg1 / 255;
     } else {
@@ -3788,7 +3788,7 @@ let fn = function n() {
     return result;
   };
   blend.overlay = normal;
-  const f83627 = (arg0, arg1) => {
+  const f83679 = (arg0, arg1) => {
     let tmp = arg0;
     if (arg0 > arg1) {
       tmp = arg1;
@@ -3796,7 +3796,7 @@ let fn = function n() {
     return tmp;
   };
   blend.darken = normal;
-  const f83628 = (arg0, arg1) => {
+  const f83680 = (arg0, arg1) => {
     let tmp = arg1;
     if (arg0 > arg1) {
       tmp = arg0;
@@ -3804,7 +3804,7 @@ let fn = function n() {
     return tmp;
   };
   blend.lighten = normal;
-  const f83629 = (arg0, arg1) => {
+  const f83681 = (arg0, arg1) => {
     let num = 255;
     if (255 !== arg0) {
       result = arg1 / 255 * 255 / (1 - arg0 / 255);
@@ -3816,8 +3816,8 @@ let fn = function n() {
     return num;
   };
   blend.dodge = normal;
-  const f83630 = (arg0, arg1) => 255 * (1 - (1 - arg1 / 255) / (arg0 / 255));
-  const f128284 = f1282842;
+  const f83682 = (arg0, arg1) => 255 * (1 - (1 - arg1 / 255) / (arg0 / 255));
+  const f128411 = f1284112;
   blend.burn = normal;
   pow = Math.pow;
   sin = Math.sin;

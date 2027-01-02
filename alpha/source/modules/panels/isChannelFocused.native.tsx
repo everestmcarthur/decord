@@ -1,18 +1,18 @@
-// Module ID: 11597
-// Function ID: 11598
+// Module ID: 11608
+// Function ID: 11609
 // Name: isChannelFocused
-// Dependencies: [32, 19, 9311, 5578, 11598, 8180, 5545, 5543, 5544, 5547, 11599, 11600, 2]
+// Dependencies: [32, 19, 9311, 5578, 11609, 8180, 5545, 5543, 5544, 5547, 11610, 11611, 2]
 // Exports: isChannelFocused, isChannelFocusedForReadStateAck, useIsChannelFocused
 
-// Module 11597 (isChannelFocused)
+// Module 11608 (isChannelFocused)
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import getInitialNavigationStateDefault from "getInitialNavigationState" /* 5545 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
-import AppChannelInlineChatStore from "AppChannelInlineChatStore" /* 9311 */;
-import NavigationHistoryStore2 from "NavigationHistoryStore" /* 11598 */;
-import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 11599 */;
-import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11600 */;
+import AppChannelChatPanelStore from "AppChannelChatPanelStore" /* 9311 */;
+import NavigationHistoryStore2 from "NavigationHistoryStore" /* 11609 */;
+import getChannelDetailsFromRouteDefault from "getChannelDetailsFromRoute" /* 11610 */;
+import hasSecondaryViewChatDefault from "hasSecondaryViewChat" /* 11611 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -149,7 +149,7 @@ function getFocusedChannelId() {
   }
   return tmp9;
 }
-let closure_5 = AppChannelInlineChatStore.isAppChannelInlineChatOpen;
+const isAppChannelChatPanelOpen = AppChannelChatPanelStore.isAppChannelChatPanelOpen;
 const CHANNEL_PREFIX = NavigationHistoryStore2.CHANNEL_PREFIX;
 let channelId2 = null;
 let result = size.fileFinishedImporting("modules/panels/isChannelFocused.native.tsx");
@@ -189,7 +189,7 @@ export function isChannelFocusedForReadStateAck(channelId, arg1) {
     if (state.isVoicePanelFullscreen()) {
       return false;
     } else if (hasSecondaryViewChatDefault(channelId)) {
-      if (closure_5(channelId)) {
+      if (isAppChannelChatPanelOpen(channelId)) {
         if (getFocusedChannelId() === channelId) {
           return true;
         }

@@ -1,9 +1,9 @@
-// Module ID: 9449
-// Function ID: 9450
+// Module ID: 9450
+// Function ID: 9451
 // Name: GuildSettingsStore
-// Dependencies: [5263, 9418, 5253, 5268, 8165, 1411, 5262, 1392, 1071, 9450, 8733, 11, 9451, 1289, 572, 9452, 5271, 9453, 2178, 9454, 504, 12, 510, 2]
+// Dependencies: [5263, 9419, 5253, 5268, 8165, 1411, 5262, 1392, 1071, 9451, 8733, 11, 9452, 1289, 572, 9453, 5271, 9454, 2178, 9455, 504, 12, 510, 2]
 
-// Module 9449 (GuildSettingsStore)
+// Module 9450 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -15,12 +15,12 @@ import ChannelRecord from "ChannelRecord" /* 5253 */;
 import PlainRecord from "PlainRecord" /* 5263 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9450 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9451 */;
-import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9452 */;
-import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9453 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9454 */;
-import GuildProfileStore from "GuildProfileStore" /* 9418 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9451 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9452 */;
+import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9453 */;
+import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9454 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9455 */;
+import GuildProfileStore from "GuildProfileStore" /* 9419 */;
 import InviteRecord from "InviteRecord" /* 8165 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import GuildStore from "GuildStore" /* 5262 */;

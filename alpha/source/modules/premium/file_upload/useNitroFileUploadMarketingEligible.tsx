@@ -1,13 +1,13 @@
-// Module ID: 20427
-// Function ID: 20428
+// Module ID: 20440
+// Function ID: 20441
 // Name: useNitroFileUploadMarketingEligible
-// Dependencies: [1394, 15421, 6738, 2]
+// Dependencies: [1394, 15425, 6738, 2]
 // Exports: useNitroFileUploadAnnouncementEligible, useNitroFileUploadUpsellEligible
 
-// Module 20427 (useNitroFileUploadMarketingEligible)
+// Module 20440 (useNitroFileUploadMarketingEligible)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6738 */;
-import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 15421 */;
+import useIsPremiumSubscriber from "useIsPremiumSubscriber" /* 15425 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

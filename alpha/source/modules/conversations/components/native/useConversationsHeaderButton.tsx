@@ -1,16 +1,16 @@
-// Module ID: 15293
-// Function ID: 15294
+// Module ID: 15297
+// Function ID: 15298
 // Name: useConversationsHeaderButton
-// Dependencies: [5, 19, 12708, 5972, 12641, 1092, 12727, 12707, 504, 15294, 12710, 12712, 1114, 2]
+// Dependencies: [5, 19, 12719, 5972, 12652, 1092, 12738, 12718, 504, 15298, 12721, 12723, 1114, 2]
 // Exports: useConversationsHeaderButton
 
-// Module 15293 (useConversationsHeaderButton)
+// Module 15297 (useConversationsHeaderButton)
 import intl2 from "intl" /* 1114 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12707 */;
-import PaperIcon from "PaperIcon" /* 15294 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12718 */;
+import PaperIcon from "PaperIcon" /* 15298 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12708 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12719 */;
 import ConversationConstants from "ConversationConstants" /* 5972 */;
 import size from "module_2" /* 2 */;
 
@@ -54,7 +54,7 @@ export function useConversationsHeaderButton(channel) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ export function useConversationsHeaderButton(channel) {
           ref = 0;
           if (ref.current !== current) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             current.fail(closure_129_1);
           }
@@ -104,13 +104,13 @@ export function useConversationsHeaderButton(channel) {
         } else if (ref.current !== current) {
           ref = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else {
           current.succeed();
           ref = 0;
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp27) {
         tmp28 = ref;
         if (0 === ref) {

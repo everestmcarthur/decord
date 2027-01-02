@@ -1,10 +1,10 @@
-// Module ID: 14232
-// Function ID: 14233
+// Module ID: 14239
+// Function ID: 14240
 // Name: getApplicationFromBotUserId
 // Dependencies: [8042, 1071, 504, 2]
 // Exports: default
 
-// Module 14232 (getApplicationFromBotUserId)
+// Module 14239 (getApplicationFromBotUserId)
 import Constants from "Constants" /* 1071 */;
 import UserProfileStore from "UserProfileStore" /* 8042 */;
 import size from "module_2" /* 2 */;

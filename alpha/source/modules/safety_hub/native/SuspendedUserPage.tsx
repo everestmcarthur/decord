@@ -1,10 +1,10 @@
-// Module ID: 20335
-// Function ID: 20336
+// Module ID: 20348
+// Function ID: 20349
 // Name: SuspendedUserPage
-// Dependencies: [19, 17, 8240, 8214, 21, 5398, 575, 504, 5974, 572, 7791, 8274, 1114, 6075, 8095, 5926, 6114, 17402, 2]
+// Dependencies: [19, 17, 8240, 8214, 21, 5398, 575, 504, 5974, 572, 7791, 8274, 1114, 6075, 8095, 5926, 6114, 17407, 2]
 // Exports: default
 
-// Module 20335 (SuspendedUserPage)
+// Module 20348 (SuspendedUserPage)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,7 +14,7 @@ import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /
 import LinkingDefault from "Linking" /* 6114 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7791 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8095 */;
-import SafetyHubPageDefault from "SafetyHubPage" /* 17402 */;
+import SafetyHubPageDefault from "SafetyHubPage" /* 17407 */;
 import react from "react" /* 19 */;
 import SafetyHubStore from "SafetyHubStore" /* 8240 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 8214 */;

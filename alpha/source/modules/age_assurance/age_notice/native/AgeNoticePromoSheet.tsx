@@ -1,10 +1,10 @@
-// Module ID: 17381
-// Function ID: 17382
+// Module ID: 17386
+// Function ID: 17387
 // Name: AgeNoticePromoSheet
-// Dependencies: [19, 6072, 1071, 5245, 21, 5398, 575, 6053, 17382, 5835, 17380, 8208, 6063, 2198, 8442, 1114, 3751, 11008, 6122, 17383, 6258, 5940, 2]
+// Dependencies: [19, 6072, 1071, 5245, 21, 5398, 575, 6053, 17387, 5835, 17385, 8208, 6063, 2198, 8442, 1114, 3751, 11009, 6122, 17388, 6258, 5940, 2]
 // Exports: default
 
-// Module 17381 (AgeNoticePromoSheet)
+// Module 17386 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3751 from "module_3751" /* 3751 */;
@@ -14,7 +14,7 @@ import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 606
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6072 */;
 import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8208 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17380 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17385 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,7 +52,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   const tmp = closure_10();
   let obj = dismissOnce(6053);
   const isVerifiedTeen = obj.useIsVerifiedTeen();
-  let obj2 = dismissOnce(17382);
+  let obj2 = dismissOnce(17387);
   dismissOnce = obj2.useDismissOnce(markAsDismissed);
   const items = [dismissOnce];
   const items1 = [dismissOnce];
@@ -112,8 +112,8 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
     tmp15 = obj3;
   }
   const obj4 = { illustration: closure_8(tmp14Result, obj5), title: intl2.string(tmp14(3751).GdTVPF), description: formatResult, onDismiss: callback, actions: closure_9(ButtonGroup, obj8) };
-  const PromoSheet = tmp2(11008).PromoSheet;
-  obj5 = { source: tmp14(17383), style: tmp.illustration, resizeMode: "contain" };
+  const PromoSheet = tmp2(11009).PromoSheet;
+  obj5 = { source: tmp14(17388), style: tmp.illustration, resizeMode: "contain" };
   tmp14Result = tmp14(6122);
   intl2 = tmp2(1114).intl;
   const intl3 = tmp2(1114).intl;

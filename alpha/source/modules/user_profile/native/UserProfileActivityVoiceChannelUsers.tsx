@@ -1,14 +1,14 @@
-// Module ID: 16457
-// Function ID: 16458
+// Module ID: 16461
+// Function ID: 16462
 // Name: UserProfileActivityVoiceChannelUsers
-// Dependencies: [19, 5787, 21, 10136, 504, 7023, 6022, 1189, 14244, 1114, 2]
+// Dependencies: [19, 5787, 21, 10137, 504, 7023, 6022, 1189, 14251, 1114, 2]
 // Exports: default
 
-// Module 16457 (UserProfileActivityVoiceChannelUsers)
+// Module 16461 (UserProfileActivityVoiceChannelUsers)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6022 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 14244 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 14251 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import size from "module_2" /* 2 */;
@@ -23,7 +23,7 @@ function UserRow(user) {
   user = user.user;
   const channel = user.channel;
   ({ onPress, start, end } = user);
-  let obj = user(10136);
+  let obj = user(10137);
   const avatarDecoration = obj.useAvatarDecoration(user, channel.guild_id);
   const items = [PresenceStore];
   const obj2 = user(504);

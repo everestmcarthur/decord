@@ -1,8 +1,8 @@
-// Module ID: 13385
-// Function ID: 13386
+// Module ID: 13394
+// Function ID: 13395
 // Dependencies: [2]
 
-// Module 13385
+// Module 13394
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_10_magnetic.webp.js");

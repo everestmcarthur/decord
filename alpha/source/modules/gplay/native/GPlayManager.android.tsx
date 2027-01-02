@@ -1,9 +1,9 @@
-// Module ID: 10694
-// Function ID: 10695
+// Module ID: 10695
+// Function ID: 10696
 // Name: GPlayManager
-// Dependencies: [109, 5, 19, 17, 10462, 6187, 502, 2188, 6205, 10333, 6206, 1071, 6152, 1394, 21, 3, 8794, 572, 10332, 11, 1254, 10695, 2178, 6201, 5214, 6157, 1259, 5834, 1114, 10494, 2128, 5974, 10453, 2]
+// Dependencies: [109, 5, 19, 17, 10463, 6187, 502, 2188, 6205, 10334, 6206, 1071, 6152, 1394, 21, 3, 8794, 572, 10333, 11, 1254, 10696, 2178, 6201, 5214, 6157, 1259, 5834, 1114, 10495, 2128, 5974, 10454, 2]
 
-// Module 10694 (GPlayManager)
+// Module 10695 (GPlayManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,13 +11,13 @@ import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PaymentConstants from "PaymentConstants" /* 6152 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6157 */;
 import ProductIds from "ProductIds" /* 8794 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10332 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10333 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10333 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10334 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10462 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10463 */;
 import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6187 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
@@ -91,7 +91,7 @@ let obj = function _handlePurchaseUpdated() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -127,7 +127,7 @@ let obj = function _handlePurchaseUpdated() {
                 closure_11 = undefined;
                 c6 = 1;
                 c7 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "Set", done: true };
               }
               break;
             }
@@ -141,7 +141,7 @@ let obj = function _handlePurchaseUpdated() {
                 return { value, done: true };
               } else if (closure_131_11.isPurchasingProduct(purchase.productId)) {
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 closure_1 = closure_131_12.getState().analyticsByProductId[purchase.productId];
                 giftOptionsForKey = closure_131_25[purchase.productId];
@@ -194,7 +194,7 @@ let obj = function _handlePurchaseUpdated() {
                   const obj50 = closure_131_1(closure_131_2[17]);
                   obj50.dispatch(obj17);
                   c7 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else {
                   c6 = 7;
                   c7 = 1;
@@ -478,9 +478,9 @@ obj = function _handleDowngradeCommand() {
         c4 = 3;
         return { value, done: true };
       }
-      await "JSON";
+      await "Icon";
       downgradeCommand = downgradeCommand.downgradeCommand;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -503,7 +503,7 @@ obj = function _executePendingDowngrade() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -600,7 +600,7 @@ obj = function _executePendingDowngrade() {
           obj9.dispatch({ type: "GPLAY_UPDATE_IS_DOWNGRADING", isDowngrading: false });
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp62) {
         closure_2 = tmp62;
         if (0 === c3) {
@@ -635,7 +635,7 @@ obj = function _fetchAndAlertActiveSubscription() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -704,7 +704,7 @@ obj = function _fetchAndAlertActiveSubscription() {
               obj.openLazy(obj2);
             });
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         }
       } catch (tmp21) {
@@ -765,9 +765,9 @@ obj = function _handleAppStateUpdated() {
       } else {
         c4 = 0;
       }
-      await "JSON";
+      await "Icon";
       state = state.state;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

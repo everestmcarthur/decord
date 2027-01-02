@@ -1,18 +1,18 @@
-// Module ID: 16986
-// Function ID: 16987
+// Module ID: 16991
+// Function ID: 16992
 // Name: AccessibilityManager
-// Dependencies: [5, 17, 5399, 1071, 1197, 16987, 572, 1259, 16990, 11513, 16988, 5430, 5405, 2]
+// Dependencies: [5, 17, 5399, 1071, 1197, 16992, 572, 1259, 16995, 11517, 16993, 5430, 5405, 2]
 
-// Module 16986 (AccessibilityManager)
+// Module 16991 (AccessibilityManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ThemeActionCreators from "ThemeActionCreators" /* 5430 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11513 */;
-import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16987 */;
-import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16988 */;
-import react_native from "react-native" /* 16990 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11517 */;
+import AccessibilitySystemFeaturesDefault from "AccessibilitySystemFeatures" /* 16992 */;
+import AccessibilityPreferencesSharedValue from "AccessibilityPreferencesSharedValue" /* 16993 */;
+import react_native from "react-native" /* 16995 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native2 from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -72,7 +72,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -105,7 +105,7 @@ let obj = {
             closure_0 = value;
             const result = closure_129_0.updateScreenReaderEnabled(closure_0);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp11) {
           c3 = 3;

@@ -5,7 +5,7 @@
 // Exports: default
 
 // Module 79 (insetsDiffer)
-let closure_0 = { top: "add", left: "_oneway", right: "_oneway", bottom: "_oneway" };
+let closure_0 = { top: "t", left: "formatToPlainString", right: "Array", bottom: "Icon" };
 
 export default function insetsDiffer(arg0, arg1) {
   const rect = arg0 || closure_0;

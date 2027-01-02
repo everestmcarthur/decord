@@ -1,10 +1,10 @@
-// Module ID: 13876
-// Function ID: 13877
+// Module ID: 13883
+// Function ID: 13884
 // Name: PollAnswerInput
-// Dependencies: [32, 19, 17, 5250, 8450, 8632, 1395, 21, 5398, 575, 13877, 1114, 8628, 7032, 1189, 12124, 10185, 7156, 5835, 13878, 2128, 9726, 8421, 6143, 13882, 2]
+// Dependencies: [32, 19, 17, 5250, 8450, 8632, 1395, 21, 5398, 575, 13884, 1114, 8628, 7032, 1189, 12135, 10186, 7156, 5835, 13885, 2128, 9727, 8421, 6143, 13889, 2]
 // Exports: default
 
-// Module 13876 (PollAnswerInput)
+// Module 13883 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
@@ -12,8 +12,8 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import DraftStore from "DraftStore" /* 8450 */;
 import PollsUtils from "PollsUtils" /* 8628 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10186 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12135 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -211,7 +211,7 @@ export default function PollAnswerInput(answer) {
     openImageInputActionSheet() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker };
-      obj.openLazy(asyncRequire(13878, dependencyMap.paths), unpackModuleId, obj2);
+      obj.openLazy(asyncRequire(13885, dependencyMap.paths), unpackModuleId, obj2);
     },
     iconSrc: index(channelId[21]),
     containerStyle: tmp.defaultImageContainer,
@@ -238,14 +238,14 @@ export default function PollAnswerInput(answer) {
     },
     submitBehavior: "submit",
     style: tmp.pollAnswerTextInput,
-    selectionColor: "unicodeVersion",
-    textContentType: false,
+    selectionColor: "id",
+    textContentType: "location",
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: false,
-    required: false,
-    autoCorrect: false,
+    returnKeyType: "AnalyticEvents",
+    required: "IconComponent",
+    autoCorrect: "t",
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

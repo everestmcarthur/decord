@@ -1,10 +1,10 @@
-// Module ID: 19662
-// Function ID: 19663
+// Module ID: 19101
+// Function ID: 19102
 // Name: useConjureMoveProgress
-// Dependencies: [5, 32, 19, 5399, 5262, 1114, 4499, 19660, 11352, 2]
+// Dependencies: [5, 32, 19, 5399, 5262, 1114, 4499, 19098, 11352, 2]
 // Exports: default
 
-// Module 19662 (useConjureMoveProgress)
+// Module 19101 (useConjureMoveProgress)
 import intl11 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProgressSteps from "ConjureProgressSteps" /* 11352 */;
@@ -142,7 +142,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -262,7 +262,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: null };
+                        return { value: "Icon", done: null };
                       }
                     } else {
                       let c3;
@@ -331,7 +331,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else {
                         try {
@@ -384,7 +384,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                               closure_1_8(2);
                             }
                             c2 = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } catch (tmp31) {
                           c2 = 3;

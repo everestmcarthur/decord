@@ -1,10 +1,10 @@
-// Module ID: 18469
-// Function ID: 18470
+// Module ID: 18474
+// Function ID: 18475
 // Name: OrbCheckoutMenu
-// Dependencies: [32, 19, 21, 5398, 5974, 15453, 2128, 6117, 7025, 5926, 7136, 5940, 2]
+// Dependencies: [32, 19, 21, 5398, 5974, 15457, 2128, 6117, 7025, 5926, 7136, 5940, 2]
 // Exports: default
 
-// Module 18469 (OrbCheckoutMenu)
+// Module 18474 (OrbCheckoutMenu)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -37,7 +37,7 @@ export default function OrbCheckoutMenu() {
             obj.open("ORB_CHECKOUT_SUCCESS", { text: "Successfully redeemed item with Orbs" });
           }
       };
-      obj.pushLazy(asyncRequire(15453, dependencyMap.paths), obj2);
+      obj.pushLazy(asyncRequire(15457, dependencyMap.paths), obj2);
     }
   }, items);
   let obj = { children: items1 };

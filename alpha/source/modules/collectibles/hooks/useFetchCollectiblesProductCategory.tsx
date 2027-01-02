@@ -1,10 +1,10 @@
-// Module ID: 10635
-// Function ID: 10636
+// Module ID: 10636
+// Function ID: 10637
 // Name: useFetchCollectiblesProductCategory
 // Dependencies: [32, 8523, 8912, 563, 2]
 // Exports: useFetchCollectiblesProductCategory
 
-// Module 10635 (useFetchCollectiblesProductCategory)
+// Module 10636 (useFetchCollectiblesProductCategory)
 import useMaybeFetchCollectiblesCategoriesDefault from "useMaybeFetchCollectiblesCategories" /* 8912 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8523 */;

@@ -1,10 +1,10 @@
-// Module ID: 14661
-// Function ID: 14662
+// Module ID: 14665
+// Function ID: 14666
 // Name: useReferralProgramEligibleUsers
 // Dependencies: [5, 32, 19, 6224, 504, 38, 6225, 8052, 2]
 // Exports: useReferralProgramEligibleUsers
 
-// Module 14661 (useReferralProgramEligibleUsers)
+// Module 14665 (useReferralProgramEligibleUsers)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -38,7 +38,7 @@ export function useReferralProgramEligibleUsers(searchQuery) {
           obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         while (true) {
@@ -69,7 +69,7 @@ export function useReferralProgramEligibleUsers(searchQuery) {
                 let _Array = Array;
                 let tmp34 = closure_131_7(Array.from(map.values()));
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 c5 = 1;
                 c1 = tmp17;
@@ -126,7 +126,7 @@ export function useReferralProgramEligibleUsers(searchQuery) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         while (true) {
@@ -265,7 +265,7 @@ export function useReferralProgramEligibleUsers(searchQuery) {
             let tmp36 = closure_134_9(false);
           }
           c10 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       }
     });

@@ -1,10 +1,10 @@
-// Module ID: 18661
-// Function ID: 18662
+// Module ID: 18666
+// Function ID: 18667
 // Name: useFilterState
-// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5997, 1342, 18662, 17766, 2]
+// Dependencies: [5, 19, 1073, 1076, 1077, 560, 5997, 1342, 18667, 17771, 2]
 // Exports: useFilterStateSubscription
 
-// Module 18661 (useFilterState)
+// Module 18666 (useFilterState)
 import CollectibleSearchSortType from "CollectibleSearchSortType" /* 1076 */;
 import CollectibleSearchSortDirection from "CollectibleSearchSortDirection" /* 1077 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -410,7 +410,7 @@ export function useFilterStateSubscription(arg0) {
             obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c5;
@@ -499,7 +499,7 @@ export function useFilterStateSubscription(arg0) {
               c5 = 0;
               tmp37(false);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp37) {
             if (0 === c5) {
@@ -547,7 +547,7 @@ export function useFilterStateSubscription(arg0) {
               obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             let c5;
@@ -636,7 +636,7 @@ export function useFilterStateSubscription(arg0) {
                 c5 = 0;
                 tmp37(false);
                 c7 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp37) {
               if (0 === c5) {

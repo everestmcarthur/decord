@@ -1,9 +1,9 @@
-// Module ID: 15047
-// Function ID: 15048
+// Module ID: 15051
+// Function ID: 15052
 // Name: MobileAudioOutputExperiment
 // Dependencies: [1456, 2]
 
-// Module 15047 (MobileAudioOutputExperiment)
+// Module 15051 (MobileAudioOutputExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

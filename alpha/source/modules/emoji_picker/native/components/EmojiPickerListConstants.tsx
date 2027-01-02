@@ -1,9 +1,9 @@
-// Module ID: 11752
-// Function ID: 11753
+// Module ID: 11763
+// Function ID: 11764
 // Name: EmojiPickerListConstants
 // Dependencies: [1230, 2]
 
-// Module 11752 (EmojiPickerListConstants)
+// Module 11763 (EmojiPickerListConstants)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import size from "module_2" /* 2 */;
 

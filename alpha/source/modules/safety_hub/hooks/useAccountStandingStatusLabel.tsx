@@ -1,14 +1,14 @@
-// Module ID: 17398
-// Function ID: 17399
+// Module ID: 17403
+// Function ID: 17404
 // Name: useAccountStandingStatusLabel
-// Dependencies: [13256, 13277, 17399, 1114, 17400, 2]
+// Dependencies: [13267, 13288, 17404, 1114, 17405, 2]
 // Exports: useAccountStandingStatusLabel
 
-// Module 17398 (useAccountStandingStatusLabel)
+// Module 17403 (useAccountStandingStatusLabel)
 import intl2 from "intl" /* 1114 */;
-import useSafetyHubAccountStanding from "useSafetyHubAccountStanding" /* 13256 */;
-import useSafetyHubInitialized from "useSafetyHubInitialized" /* 13277 */;
-import useSafetyHubFetchError from "useSafetyHubFetchError" /* 17399 */;
+import useSafetyHubAccountStanding from "useSafetyHubAccountStanding" /* 13267 */;
+import useSafetyHubInitialized from "useSafetyHubInitialized" /* 13288 */;
+import useSafetyHubFetchError from "useSafetyHubFetchError" /* 17404 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safety_hub/hooks/useAccountStandingStatusLabel.tsx");
@@ -28,7 +28,7 @@ export function useAccountStandingStatusLabel() {
           return arg0;
         }
     };
-    formatToPlainStringResult = intl.formatToPlainString(tmp(17400).ACCOUNT_STANDING_SHORT_STATUS[safetyHubAccountStanding.state], obj4);
+    formatToPlainStringResult = intl.formatToPlainString(tmp(17405).ACCOUNT_STANDING_SHORT_STATUS[safetyHubAccountStanding.state], obj4);
   } else {
     let ZTNur7;
     const string = intl.string;

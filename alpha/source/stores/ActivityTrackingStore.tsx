@@ -1,9 +1,9 @@
-// Module ID: 16346
-// Function ID: 16347
+// Module ID: 16350
+// Function ID: 16351
 // Name: ActivityTrackingStore
 // Dependencies: [2148, 1234, 502, 2168, 2172, 5595, 5302, 1071, 1088, 510, 8572, 11265, 5246, 6104, 504, 572, 2]
 
-// Module 16346 (ActivityTrackingStore)
+// Module 16350 (ActivityTrackingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

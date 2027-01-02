@@ -1,10 +1,10 @@
-// Module ID: 14506
-// Function ID: 14507
+// Module ID: 14510
+// Function ID: 14511
 // Name: useIsGuildOwner
 // Dependencies: [5268, 1392, 504, 38, 2]
 // Exports: default
 
-// Module 14506 (useIsGuildOwner)
+// Module 14510 (useIsGuildOwner)
 import _modDef38 from "module_38" /* 38 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import UserStore from "UserStore" /* 1392 */;

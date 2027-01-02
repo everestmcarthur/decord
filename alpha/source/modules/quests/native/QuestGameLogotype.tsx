@@ -1,9 +1,9 @@
-// Module ID: 17858
-// Function ID: 17859
+// Module ID: 17863
+// Function ID: 17864
 // Name: QuestGameLogotype
 // Dependencies: [32, 19, 17, 21, 5943, 5398, 575, 7793, 1662, 5937, 8277, 6122, 2]
 
-// Module 17858 (QuestGameLogotype)
+// Module 17863 (QuestGameLogotype)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import springPresets from "springPresets" /* 5943 */;

@@ -1,16 +1,16 @@
-// Module ID: 20299
-// Function ID: 20300
+// Module ID: 20312
+// Function ID: 20313
 // Name: MessageRequestRowSenderDetails
-// Dependencies: [19, 17, 5340, 21, 5398, 1189, 575, 504, 5599, 20300, 1421, 5926, 1114, 20301, 20302, 2]
+// Dependencies: [19, 17, 5340, 21, 5398, 1189, 575, 504, 5599, 20313, 1421, 5926, 1114, 20314, 20315, 2]
 // Exports: default
 
-// Module 20299 (MessageRequestRowSenderDetails)
+// Module 20312 (MessageRequestRowSenderDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import utils_AvatarUtilsDefault from "utils/AvatarUtils" /* 1421 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 20302 */;
+import MessageRequestMutualServersDefault from "MessageRequestMutualServers" /* 20315 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
     }
     return tmp2;
   });
-  const obj2 = otherUser(20300);
+  const obj2 = otherUser(20313);
   const messageRequestRelativeTimestampText = obj2.useMessageRequestRelativeTimestampText(channel);
   const random = Math.random();
   const obj3 = { style: tmp.avatarContainer, children: closure_5(Avatar, obj5) };
@@ -74,7 +74,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
   Avatar = otherUser(1189).Avatar;
   const tmp11 = closure_7;
   if (null != otherUser) {
-    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "JSON", disablePlaceholder: null, avatarDecoration };
+    const obj4 = { avatarStyle: tmp.avatar, user: otherUser, guildId: "Icon", disablePlaceholder: null, avatarDecoration };
     avatarDecoration = undefined;
     if (otherUser != null) {
       avatarDecoration = otherUser.avatarDecoration;
@@ -121,7 +121,7 @@ export default function MessageRequestRowSenderDetails(isRestricted) {
   let tmp12Result = !flag;
   if (tmp12Result) {
     const obj12 = { style: tmp.messagePreview, channel };
-    tmp12Result = tmp12(tmp7(20301), obj12);
+    tmp12Result = tmp12(tmp7(20314), obj12);
   }
   items5[1] = tmp12Result;
   if (flag) {

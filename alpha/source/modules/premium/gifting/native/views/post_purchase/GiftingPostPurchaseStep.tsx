@@ -1,14 +1,14 @@
-// Module ID: 14559
-// Function ID: 14560
+// Module ID: 14563
+// Function ID: 14564
 // Name: GiftingPostPurchaseStep
-// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 14560, 7058, 1637, 1509, 10681, 7835, 7862, 504, 14561, 1114, 3037, 10678, 8217, 14562, 14566, 14568, 5940, 8834, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 14564, 7058, 1637, 1509, 10682, 7835, 7862, 504, 14565, 1114, 3037, 10679, 8217, 14566, 14570, 14572, 5940, 8834, 2]
 // Exports: default
 
-// Module 14559 (GiftingPostPurchaseStep)
+// Module 14563 (GiftingPostPurchaseStep)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3037 from "module_3037" /* 3037 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10678 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10679 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

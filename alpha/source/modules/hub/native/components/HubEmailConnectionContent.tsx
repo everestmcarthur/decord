@@ -1,10 +1,10 @@
-// Module ID: 14408
-// Function ID: 14409
+// Module ID: 14412
+// Function ID: 14413
 // Name: HubEmailConnectionContent
-// Dependencies: [5, 32, 19, 17, 5250, 14394, 1071, 21, 5398, 575, 5412, 1509, 7519, 5835, 14409, 2128, 5919, 14410, 6079, 1114, 5926, 14404, 14411, 7136, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 14398, 1071, 21, 5398, 575, 5412, 1509, 7519, 5835, 14413, 2128, 5919, 14414, 6079, 1114, 5926, 14408, 14415, 7136, 5940, 2]
 // Exports: default
 
-// Module 14408 (HubEmailConnectionContent)
+// Module 14412 (HubEmailConnectionContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1114 */;
@@ -17,7 +17,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import HubConstants from "HubConstants" /* 14394 */;
+import HubConstants from "HubConstants" /* 14398 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -35,8 +35,8 @@ let tmp;
 const Text_Text = tmp(5926);
 const components_Button_Button = tmp(5940);
 const TextInput_TextInput = tmp(7136);
-const HubEmailConnectionModal = tmp(14404);
-const InkQuillSpotIllustration = tmp(14411);
+const HubEmailConnectionModal = tmp(14408);
+const InkQuillSpotIllustration = tmp(14415);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ HubEmailConnectionSteps: c9, INVITE_ROUTING_HUB_GUILD_ID: c10 } = HubConstants);
@@ -89,7 +89,7 @@ export default function HubEmailConnectionContent(arg0) {
         return obj.setAccessibilityFocus(obj2);
       }
     };
-    obj.openLazy(asyncRequire(14409, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
+    obj.openLazy(asyncRequire(14413, dependencyMap.paths), "HubEmailConnectionDescriptionActionsheet", obj2);
   }
   let obj = function _signup() {
     obj = _asyncToGenerator(async function(arg0, value) {
@@ -104,7 +104,7 @@ export default function HubEmailConnectionContent(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -232,7 +232,7 @@ export default function HubEmailConnectionContent(arg0) {
             c5 = 0;
             closure_131_5(false);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp78) {
           closure_4 = tmp78;

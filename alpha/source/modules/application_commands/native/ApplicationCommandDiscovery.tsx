@@ -1,10 +1,10 @@
-// Module ID: 14009
-// Function ID: 14010
+// Module ID: 14016
+// Function ID: 14017
 // Name: ApplicationCommandDiscovery
-// Dependencies: [32, 19, 17, 6896, 14010, 11725, 1071, 21, 14011, 5398, 575, 5947, 14012, 11238, 2126, 10174, 5407, 1114, 5786, 12, 14013, 8486, 14014, 14015, 1189, 11888, 2]
+// Dependencies: [32, 19, 17, 6896, 14017, 11736, 1071, 21, 14018, 5398, 575, 5947, 14019, 11238, 2126, 10175, 5407, 1114, 5786, 12, 14020, 8486, 14021, 14022, 1189, 11899, 2]
 // Exports: default
 
-// Module 14009 (ApplicationCommandDiscovery)
+// Module 14016 (ApplicationCommandDiscovery)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,13 +12,13 @@ import native from "native" /* 1189 */;
 import Server from "Server" /* 2126 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import useFontScale from "useFontScale" /* 5947 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10174 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11725 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11888 */;
-import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 14010 */;
-import ApplicationSectionHeader from "ApplicationSectionHeader" /* 14011 */;
-import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 14012 */;
-import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 14013 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10175 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11736 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11899 */;
+import ApplicationCommandsCategoriesConstants from "ApplicationCommandsCategoriesConstants" /* 14017 */;
+import ApplicationSectionHeader from "ApplicationSectionHeader" /* 14018 */;
+import ApplicationCommandDiscoveryManager from "ApplicationCommandDiscoveryManager" /* 14019 */;
+import ApplicationCommandsCategoriesDefault from "ApplicationCommandsCategories" /* 14020 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

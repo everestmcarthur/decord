@@ -1,10 +1,10 @@
-// Module ID: 17174
-// Function ID: 17175
+// Module ID: 17179
+// Function ID: 17180
 // Name: UserProfileEditBannerButton
-// Dependencies: [19, 17, 10646, 8980, 21, 5398, 575, 7835, 9094, 9095, 5978, 7032, 1114, 5926, 10250, 9067, 16378, 9082, 17175, 2]
+// Dependencies: [19, 17, 10647, 8980, 21, 5398, 575, 7835, 9094, 9095, 5978, 7032, 1114, 5926, 10251, 9067, 16382, 9082, 17180, 2]
 // Exports: default
 
-// Module 17174 (UserProfileEditBannerButton)
+// Module 17179 (UserProfileEditBannerButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
@@ -13,10 +13,10 @@ import Constants from "Constants" /* 8980 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
 import UserProfileBannerDefault from "UserProfileBanner" /* 9082 */;
 import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9095 */;
-import PencilIcon2 from "PencilIcon" /* 10250 */;
-import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16378 */;
+import PencilIcon2 from "PencilIcon" /* 10251 */;
+import useUserProfileBannerHeightDefault from "useUserProfileBannerHeight" /* 16382 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10647 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let metroImportDefault;
 let rect;
 let size;
 let tmp2;
-const EditButtonDefault = tmp2(17175);
+const EditButtonDefault = tmp2(17180);
 function ProfilePreviewButton(userId) {
   let Text;
   let constants;

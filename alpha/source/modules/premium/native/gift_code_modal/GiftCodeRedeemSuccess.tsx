@@ -1,16 +1,16 @@
-// Module ID: 12529
-// Function ID: 12530
+// Module ID: 12540
+// Function ID: 12541
 // Name: GiftCodeRedeemSuccess
-// Dependencies: [32, 19, 17, 6795, 21, 5398, 575, 504, 12512, 7841, 12516, 8535, 2121, 8907, 10636, 7791, 7922, 9058, 7845, 9017, 6179, 1189, 9071, 10667, 10668, 12525, 5926, 1114, 6180, 2999, 6154, 5940, 5974, 2]
+// Dependencies: [32, 19, 17, 6795, 21, 5398, 575, 504, 12523, 7841, 12527, 8535, 2121, 8907, 10637, 7791, 7922, 9058, 7845, 9017, 6179, 1189, 9071, 10668, 10669, 12536, 5926, 1114, 6180, 2999, 6154, 5940, 5974, 2]
 // Exports: default
 
-// Module 12529 (GiftCodeRedeemSuccess)
+// Module 12540 (GiftCodeRedeemSuccess)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 9071 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10667 */;
-import NameplatePreview from "NameplatePreview" /* 10668 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12525 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10668 */;
+import NameplatePreview from "NameplatePreview" /* 10669 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12536 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -76,12 +76,12 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   let obj = giftCode(504);
   const items = [SKUStore];
   const stateFromStores = obj.useStateFromStores(items, () => SKUStore.get(giftCode.skuId));
-  let obj2 = giftCode(12512);
+  let obj2 = giftCode(12523);
   const getOrFetchSubscriptionPlan = obj2.useGetOrFetchSubscriptionPlan(giftCode.subscriptionPlanId);
   const obj3 = giftCode(7841);
   const getOrFetchApplication = obj3.useGetOrFetchApplication(giftCode.applicationId);
-  const useFetchCollectiblesProduct = giftCode(12516).useFetchCollectiblesProduct;
-  giftCode(12516);
+  const useFetchCollectiblesProduct = giftCode(12527).useFetchCollectiblesProduct;
+  giftCode(12527);
   let skuId = null;
   const obj4 = giftCode(8535);
   if (obj4.isCollectiblesGiftCode(giftCode)) {
@@ -107,8 +107,8 @@ export default function GiftCodeRedeemSuccess(giftCode) {
   const shopProductItems = useShopProductItems(tmp12);
   ({ firstAvatarDecoration, firstProfileEffect, firstNameplate } = shopProductItems);
   let tmp15 = product;
-  const useHandleUseNow = tmp2(10636).useHandleUseNow;
-  tmp2(10636);
+  const useHandleUseNow = tmp2(10637).useHandleUseNow;
+  tmp2(10637);
   if (product == null) {
     tmp15 = { skuId: "", type: tmp2(2121).CollectiblesItemType.BUNDLE, items: [] };
     const obj6 = { skuId: "", type: tmp2(2121).CollectiblesItemType.BUNDLE, items: [] };

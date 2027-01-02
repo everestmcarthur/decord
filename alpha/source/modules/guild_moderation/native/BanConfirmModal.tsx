@@ -1,12 +1,12 @@
-// Module ID: 13233
-// Function ID: 13234
+// Module ID: 13244
+// Function ID: 13245
 // Name: BanConfirmModal
-// Dependencies: [19, 21, 10890, 10892, 1114, 13224, 2]
+// Dependencies: [19, 21, 10891, 10893, 1114, 13235, 2]
 // Exports: default
 
-// Module 13233 (BanConfirmModal)
+// Module 13244 (BanConfirmModal)
 import Fragment from "Fragment" /* 21 */;
-import BanConfirmDefault from "BanConfirm" /* 13224 */;
+import BanConfirmDefault from "BanConfirm" /* 13235 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

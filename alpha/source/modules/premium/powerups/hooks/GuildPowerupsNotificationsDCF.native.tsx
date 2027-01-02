@@ -1,13 +1,13 @@
-// Module ID: 14137
-// Function ID: 14138
+// Module ID: 14144
+// Function ID: 14145
 // Name: GuildPowerupsNotificationsDCF
-// Dependencies: [9917, 5234, 14133, 14138, 2]
+// Dependencies: [9918, 5234, 14140, 14145, 2]
 // Exports: useBoostToUnlockCoachmarkDCF, useGuildPowerupNotificationDCF, useNewPerkAvailableCoachmarkDCF, usePerksCoachmarkDCF
 
-// Module 14137 (GuildPowerupsNotificationsDCF)
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9917 */;
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 14133 */;
-import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 14138 */;
+// Module 14144 (GuildPowerupsNotificationsDCF)
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9918 */;
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 14140 */;
+import BoostToUnlockMobileCoachmarkExperimentDefault from "BoostToUnlockMobileCoachmarkExperiment" /* 14145 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

@@ -1,11 +1,11 @@
-// Module ID: 19179
-// Function ID: 19180
+// Module ID: 19204
+// Function ID: 19205
 // Name: openWaterwheelsInterestPicker
-// Dependencies: [5, 502, 9189, 19180, 19166, 572, 15898, 5974, 19181, 2128, 2]
+// Dependencies: [5, 502, 9189, 19205, 19191, 572, 15902, 5974, 19206, 2128, 2]
 // Exports: default
 
-// Module 19179 (openWaterwheelsInterestPicker)
-import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 19180 */;
+// Module 19204 (openWaterwheelsInterestPicker)
+import WaterwheelsInterestPickerModalConstants from "WaterwheelsInterestPickerModalConstants" /* 19205 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9189 */;
@@ -83,7 +83,7 @@ let obj = function _openWaterwheelsInterestPicker() {
       c4 = 0;
       cleanup();
     }
-    await "JSON";
+    await "Icon";
     flag = closure_0;
     if (closure_0 === undefined) {
       flag = false;
@@ -108,7 +108,7 @@ let obj = function _openWaterwheelsInterestPicker() {
         assert.dispose();
       }
     };
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

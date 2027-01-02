@@ -1,9 +1,9 @@
-// Module ID: 9886
-// Function ID: 9887
+// Module ID: 9887
+// Function ID: 9888
 // Name: MarketingComponentPlatform
 // Dependencies: [2]
 
-// Module 9886 (MarketingComponentPlatform)
+// Module 9887 (MarketingComponentPlatform)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/MarketingComponentPlatform.tsx");

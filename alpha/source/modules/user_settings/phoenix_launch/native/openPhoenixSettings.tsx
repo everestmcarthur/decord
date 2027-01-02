@@ -1,12 +1,12 @@
-// Module ID: 14611
-// Function ID: 14612
+// Module ID: 14615
+// Function ID: 14616
 // Name: openPhoenixSettings
-// Dependencies: [5, 1071, 14612, 8442, 2]
+// Dependencies: [5, 1071, 14616, 8442, 2]
 // Exports: openPhoenixSettings
 
-// Module 14611 (openPhoenixSettings)
+// Module 14615 (openPhoenixSettings)
 import Constants from "Constants" /* 1071 */;
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14612 */;
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14616 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let obj = function _openPhoenixSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -66,7 +66,7 @@ let obj = function _openPhoenixSettings() {
           }
           openUserSettings(tmp9);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp17) {
         c3 = 3;

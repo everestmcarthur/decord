@@ -1,10 +1,10 @@
-// Module ID: 19013
-// Function ID: 19014
+// Module ID: 19018
+// Function ID: 19019
 // Name: GuildThemeNuxActionSheet
-// Dependencies: [5, 32, 19, 17, 5768, 10003, 5245, 21, 3, 5398, 575, 19014, 6725, 504, 5835, 1114, 7819, 19015, 5926, 7112, 7115, 8271, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 5768, 10004, 5245, 21, 3, 5398, 575, 19019, 6725, 504, 5835, 1114, 7819, 19020, 5926, 7112, 7115, 8271, 5940, 2]
 // Exports: default
 
-// Module 19013 (GuildThemeNuxActionSheet)
+// Module 19018 (GuildThemeNuxActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
-import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 10003 */;
+import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 10004 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   const tmp = closure_14();
   let tmp2 = guildId;
   const tmp3 = dependencyMap;
-  const tmp4 = _slicedToArray(react.useState(guildId(19014).getInitialGuildThemeNuxSelection), 2);
+  const tmp4 = _slicedToArray(react.useState(guildId(19019).getInitialGuildThemeNuxSelection), 2);
   [tmp5, c2] = tmp4;
   [tmp7, c3] = _slicedToArray(react.useState(null), 2);
   const tmp6 = _slicedToArray(react.useState(null), 2);
@@ -153,7 +153,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -205,7 +205,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
           obj.hideActionSheet(GuildThemeNuxActionSheet_str);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp36) {
         closure_2 = tmp36;
         if (0 === v0) {
@@ -231,7 +231,7 @@ export default function GuildThemeNuxActionSheet(guildId) {
   let obj3 = { startExpanded: true, dismissAccessibilityLabel: intl2.string(tmp2(1114).t.cpT0Cq), onDismiss: callback3, contentStyles: tmp.container, children: items7 };
   const BottomSheet = tmp2(7819).BottomSheet;
   intl2 = tmp2(1114).intl;
-  items7 = [closure_10(markAsDismissed(19015), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
+  items7 = [closure_10(markAsDismissed(19020), { themeSettings: stateFromStores1, isPersonal: tmp10 }), , , , , , ];
   let obj4 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl3.string(tmp2(1114).t.Q9zFy9) };
   const Text = tmp2(5926).Text;
   intl3 = tmp2(1114).intl;

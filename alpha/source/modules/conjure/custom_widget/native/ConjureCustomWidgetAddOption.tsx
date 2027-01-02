@@ -1,18 +1,18 @@
-// Module ID: 16542
-// Function ID: 16543
+// Module ID: 16547
+// Function ID: 16548
 // Name: ConjureCustomWidgetAddOption
-// Dependencies: [19, 17, 21, 5398, 575, 11367, 9927, 11361, 8423, 11172, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 16541, 9928, 11361, 8423, 11172, 1114, 4499, 2]
 // Exports: default
 
-// Module 16542 (ConjureCustomWidgetAddOption)
+// Module 16547 (ConjureCustomWidgetAddOption)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9928 */;
 import MagicWandIcon from "MagicWandIcon" /* 11172 */;
 import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11361 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 11367 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 16541 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

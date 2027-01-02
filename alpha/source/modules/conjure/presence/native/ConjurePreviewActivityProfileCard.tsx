@@ -1,21 +1,21 @@
-// Module ID: 19075
-// Function ID: 19076
+// Module ID: 19080
+// Function ID: 19081
 // Name: ConjurePreviewActivityProfileCard
-// Dependencies: [32, 19, 17, 2174, 11050, 5552, 19074, 21, 5398, 575, 1384, 8155, 1189, 504, 8010, 16441, 16424, 19076, 10840, 9571, 1114, 5553, 4499, 19077, 7887, 5926, 6122, 1419, 8099, 16431, 16434, 16454, 5940, 13185, 19078, 2]
+// Dependencies: [32, 19, 17, 2174, 11051, 5552, 19079, 21, 5398, 575, 1384, 8155, 1189, 504, 8010, 16445, 16428, 19081, 10841, 9572, 1114, 5553, 4499, 19082, 7887, 5926, 6122, 1419, 8099, 16435, 16438, 16458, 5940, 13196, 19083, 2]
 // Exports: default
 
-// Module 19075 (ConjurePreviewActivityProfileCard)
+// Module 19080 (ConjurePreviewActivityProfileCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
-import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19077 */;
+import joinConjurePreviewActivityDefault from "joinConjurePreviewActivity" /* 19082 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11050 */;
+import ConjurePreviewPauseStore from "ConjurePreviewPauseStore" /* 11051 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19074 */;
+import ConjurePreviewPresenceStore from "ConjurePreviewPresenceStore" /* 19079 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -36,7 +36,7 @@ let size1;
 let size2;
 let tmp3;
 let unpackModuleId;
-const LinkExternalSmallIcon = tmp3(13185);
+const LinkExternalSmallIcon = tmp3(13196);
 function MaybeLink(href) {
   href = href.href;
   const children = href.children;
@@ -377,7 +377,7 @@ function ConjurePreviewActivityProfileCardContent(projectId) {
             let tmp26Result14 = null;
             const tmp39 = closure_12;
             if (!(!stateFromStores1 && null != previewApplicationId && null != previewFrameId)) {
-              const obj30 = { variant: "body-xs/normal", color: "text-muted", style: tmp.hint, children: intl4.string(previewApplicationId(onClose[22]).WWGzqz) };
+              const obj30 = { variant: "body-xs/normal", color: "text-muted", style: tmp.hint, children: intl4.string(previewApplicationId(onClose[22]).y6yM5N) };
               const Text2 = tmp4(tmp5[25]).Text;
               intl4 = tmp4(tmp5[20]).intl;
               tmp26Result14 = tmp26(Text2, obj30);

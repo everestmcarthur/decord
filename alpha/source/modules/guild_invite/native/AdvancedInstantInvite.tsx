@@ -1,10 +1,10 @@
-// Module ID: 21437
-// Function ID: 21438
+// Module ID: 21450
+// Function ID: 21451
 // Name: AdvancedInstantInvite
-// Dependencies: [19, 17, 5340, 1392, 21, 5398, 6921, 6023, 21438, 10931, 21439, 5835, 21440, 2128, 13088, 1114, 6874, 7035, 5925, 575, 7114, 7023, 7880, 1410, 8177, 2]
+// Dependencies: [19, 17, 5340, 1392, 21, 5398, 6921, 6023, 21451, 10932, 21452, 5835, 21453, 2128, 13099, 1114, 6874, 7035, 5925, 575, 7114, 7023, 7880, 1410, 8177, 2]
 // Exports: default
 
-// Module 21437 (AdvancedInstantInvite)
+// Module 21450 (AdvancedInstantInvite)
 import react_native from "react-native" /* 17 */;
 import intl13 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
@@ -69,7 +69,7 @@ export default function AdvancedInstantInvite(maxAge) {
   let tmp29;
   let tmp33Result;
   let tmp33Result5;
-  const f127094 = (value) => value.value === maxUses;
+  const f127221 = (value) => value.value === maxUses;
   ({ channel, guild } = maxAge);
   maxAge = maxAge.maxAge;
   const onChangeMaxAge = maxAge.onChangeMaxAge;
@@ -122,7 +122,7 @@ export default function AdvancedInstantInvite(maxAge) {
     if (tmp) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { assignableRoles, selectedRoleIds: roleIds, onSave: onChangeRoleIds };
-      obj.openLazy(asyncRequire(21440, dependencyMap.paths), "SelectInviteRolesActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequire(21453, dependencyMap.paths), "SelectInviteRolesActionSheet", obj2, "stack");
     }
   }, items);
   const items2 = [maxUses, maxUsesOptions, onChangeMaxUses];
@@ -130,7 +130,7 @@ export default function AdvancedInstantInvite(maxAge) {
     let intl;
     if (null != onChangeMaxAge) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-      const tmp6 = asyncRequire(13088, dependencyMap.paths);
+      const tmp6 = asyncRequire(13099, dependencyMap.paths);
       const obj = { title: intl.string(intl13.t.gKmKP0), options: maxAgeOptions, value: maxAge, onChange: tmp };
       intl = intl13.intl;
       openLazy(tmp6, "InviteMaxAgeActionSheet", obj, "stack");
@@ -141,7 +141,7 @@ export default function AdvancedInstantInvite(maxAge) {
     let intl;
     if (null != onChangeMaxUses) {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-      const tmp6 = asyncRequire(13088, dependencyMap.paths);
+      const tmp6 = asyncRequire(13099, dependencyMap.paths);
       const obj = { title: intl.string(intl13.t["+3vH1h"]), options: maxUsesOptions, value: maxUses, onChange: tmp };
       intl = intl13.intl;
       openLazy(tmp6, "InviteMaxUsesActionSheet", obj, "stack");
@@ -156,12 +156,12 @@ export default function AdvancedInstantInvite(maxAge) {
     const obj4 = { count: memo };
     formatToPlainStringResult = intl.formatToPlainString(guild(onChangeMaxAge[15]).t["eXU3/V"], obj4);
   }
-  const found = maxAgeOptions.find(f127094);
+  const found = maxAgeOptions.find(f127221);
   let label;
   if (found != null) {
     label = found.label;
   }
-  const found1 = maxUsesOptions.find(f127094);
+  const found1 = maxUsesOptions.find(f127221);
   let label1;
   if (found1 != null) {
     label1 = found1.label;

@@ -1,10 +1,10 @@
-// Module ID: 11722
-// Function ID: 11723
+// Module ID: 11733
+// Function ID: 11734
 // Name: react
 // Dependencies: [19, 2]
 // Exports: usePressEmojiHandler, usePressGIFHandler
 
-// Module 11722 (react)
+// Module 11733 (react)
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

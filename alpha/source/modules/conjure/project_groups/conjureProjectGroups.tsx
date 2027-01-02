@@ -1,12 +1,12 @@
-// Module ID: 11556
-// Function ID: 11557
+// Module ID: 11567
+// Function ID: 11568
 // Name: conjureProjectGroups
-// Dependencies: [32, 11552, 5554, 2]
+// Dependencies: [32, 11563, 5554, 2]
 // Exports: groupConjureProjects
 
-// Module 11556 (conjureProjectGroups)
+// Module 11567 (conjureProjectGroups)
 import conjureServerProject from "conjureServerProject" /* 5554 */;
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11552 */;
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11563 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

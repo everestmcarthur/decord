@@ -1,10 +1,10 @@
-// Module ID: 17304
-// Function ID: 17305
+// Module ID: 17309
+// Function ID: 17310
 // Name: DisplayNameStylesColorSwatch
-// Dependencies: [17, 21, 5398, 575, 1403, 17305, 5953, 1089, 2]
+// Dependencies: [17, 21, 5398, 575, 1403, 17310, 5953, 1089, 2]
 // Exports: default
 
-// Module 17304 (DisplayNameStylesColorSwatch)
+// Module 17309 (DisplayNameStylesColorSwatch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

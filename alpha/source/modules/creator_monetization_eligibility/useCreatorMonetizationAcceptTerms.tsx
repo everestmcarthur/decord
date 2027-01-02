@@ -1,10 +1,10 @@
-// Module ID: 21304
-// Function ID: 21305
+// Module ID: 21317
+// Function ID: 21318
 // Name: useCreatorMonetizationAcceptTerms
-// Dependencies: [5, 32, 19, 5268, 5262, 1392, 504, 7921, 21305, 6080, 2]
+// Dependencies: [5, 32, 19, 5268, 5262, 1392, 504, 7921, 21318, 6080, 2]
 // Exports: default
 
-// Module 21304 (useCreatorMonetizationAcceptTerms)
+// Module 21317 (useCreatorMonetizationAcceptTerms)
 import GuildRecord from "GuildRecord" /* 5268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -60,7 +60,7 @@ export default function useCreateCreatorMonetizationAcceptTermsRequest(arg0, arg
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -135,7 +135,7 @@ export default function useCreateCreatorMonetizationAcceptTermsRequest(arg0, arg
             closure_129_4(false);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp41) {
           if (0 === c3) {
             c5 = 3;

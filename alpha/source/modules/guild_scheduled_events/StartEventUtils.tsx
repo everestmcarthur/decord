@@ -1,10 +1,10 @@
-// Module ID: 15264
-// Function ID: 15265
+// Module ID: 15268
+// Function ID: 15269
 // Name: StartEventUtils
-// Dependencies: [5, 5253, 5250, 5262, 5255, 1071, 9401, 38, 8206, 9355, 2]
+// Dependencies: [5, 5253, 5250, 5262, 5255, 1071, 9402, 38, 8206, 9356, 2]
 // Exports: preStartEventActions, setEventAsActive
 
-// Module 15264 (StartEventUtils)
+// Module 15268 (StartEventUtils)
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -37,7 +37,7 @@ let obj = function _createStageChannelForEvent() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -61,7 +61,7 @@ let obj = function _createStageChannelForEvent() {
               closure_4 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -149,7 +149,7 @@ obj = function _preStartEventActions() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -183,7 +183,7 @@ obj = function _preStartEventActions() {
             closure_131_1(closure_131_2[7])(null != entity_type, "could not find or create channel");
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp16) {
           c5 = 3;
           throw tmp16;
@@ -263,12 +263,12 @@ obj = function _setEventAsActive() {
         c5 = 3;
         return { value, done: true };
       }
-      await "JSON";
+      await "Icon";
       flag = closure_1;
       if (closure_1 === undefined) {
         flag = false;
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

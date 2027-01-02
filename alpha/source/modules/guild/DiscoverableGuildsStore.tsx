@@ -1,9 +1,9 @@
-// Module ID: 9819
-// Function ID: 9820
+// Module ID: 9820
+// Function ID: 9821
 // Name: DiscoverableGuildsStore
 // Dependencies: [502, 9204, 504, 1258, 572, 2]
 
-// Module 9819 (DiscoverableGuildsStore)
+// Module 9820 (DiscoverableGuildsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

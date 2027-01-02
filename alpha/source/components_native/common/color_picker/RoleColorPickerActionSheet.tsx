@@ -1,14 +1,14 @@
-// Module ID: 19212
-// Function ID: 19213
+// Module ID: 19237
+// Function ID: 19238
 // Name: RoleColorPickerActionSheet
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 13190, 9324, 5835, 13188, 7819, 7818, 1114, 5940, 18097, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 13201, 9325, 5835, 13199, 7819, 7818, 1114, 5940, 18102, 2]
 // Exports: default
 
-// Module 19212 (RoleColorPickerActionSheet)
+// Module 19237 (RoleColorPickerActionSheet)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13188 */;
-import ColorBlockDefault from "ColorBlock" /* 13190 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13199 */;
+import ColorBlockDefault from "ColorBlock" /* 13201 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

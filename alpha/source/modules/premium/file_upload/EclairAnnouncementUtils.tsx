@@ -1,16 +1,16 @@
-// Module ID: 20398
-// Function ID: 20399
+// Module ID: 20411
+// Function ID: 20412
 // Name: EclairAnnouncementUtils
-// Dependencies: [1394, 7934, 5234, 6085, 20399, 1114, 3071, 2]
+// Dependencies: [1394, 7934, 5234, 6085, 20412, 1114, 3071, 2]
 // Exports: dismissEclairAnnouncementAfterUpsellAction, getEclairAnnouncementCopy
 
-// Module 20398 (EclairAnnouncementUtils)
+// Module 20411 (EclairAnnouncementUtils)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _modDef3071 from "module_3071" /* 3071 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import FileSizeUtils from "FileSizeUtils" /* 6085 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
-import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20399 */;
+import EclairAnnouncementVariant from "EclairAnnouncementVariant" /* 20412 */;
 import size from "module_2" /* 2 */;
 
 const MAX_ECLAIR_SIZE = PremiumConstants.MAX_ECLAIR_SIZE;

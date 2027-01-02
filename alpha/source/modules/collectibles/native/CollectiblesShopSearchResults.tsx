@@ -1,10 +1,10 @@
-// Module ID: 18668
-// Function ID: 18669
+// Module ID: 18673
+// Function ID: 18674
 // Name: CollectiblesShopSearchResults
-// Dependencies: [32, 19, 17, 21, 575, 12, 18666, 5398, 1637, 6122, 5926, 5940, 1114, 6868, 18669, 9773, 18662, 18670, 18672, 18673, 7793, 2]
+// Dependencies: [32, 19, 17, 21, 575, 12, 18671, 5398, 1637, 6122, 5926, 5940, 1114, 6868, 18674, 9774, 18667, 18675, 18677, 18678, 7793, 2]
 // Exports: default
 
-// Module 18668 (CollectiblesShopSearchResults)
+// Module 18673 (CollectiblesShopSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -13,9 +13,9 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9773 */;
-import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18666 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18669 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9774 */;
+import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18671 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18674 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

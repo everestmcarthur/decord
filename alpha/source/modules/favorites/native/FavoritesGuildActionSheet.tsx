@@ -1,16 +1,16 @@
-// Module ID: 18991
-// Function ID: 18992
+// Module ID: 18996
+// Function ID: 18997
 // Name: FavoritesGuildActionSheet
-// Dependencies: [19, 5597, 21, 18992, 18993, 504, 7877, 7818, 1114, 7879, 4077, 6964, 5974, 18994, 2128, 13814, 18996, 7150, 6142, 2]
+// Dependencies: [19, 5597, 21, 18997, 18998, 504, 7877, 7818, 1114, 7879, 4077, 6964, 5974, 18999, 2128, 13821, 19001, 7150, 6142, 2]
 // Exports: default
 
-// Module 18991 (FavoritesGuildActionSheet)
+// Module 18996 (FavoritesGuildActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import _modDef4077 from "module_4077" /* 4077 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18992 */;
-import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18993 */;
-import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18996 */;
+import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18997 */;
+import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18998 */;
+import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 19001 */;
 import react from "react" /* 19 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
 import Fragment from "Fragment" /* 21 */;
@@ -65,7 +65,7 @@ export default function FavoritesGuildActionSheet(onClose) {
     onPress() {
       onClose();
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(18994, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
+      obj.pushLazy(asyncRequire(18999, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
     }
   };
   ActionSheetRow = onClose(7879).ActionSheetRow;
@@ -87,7 +87,7 @@ export default function FavoritesGuildActionSheet(onClose) {
     };
     ActionSheetRow2 = tmp4(7879).ActionSheetRow;
     intl3 = tmp4(1114).intl;
-    obj9 = { IconComponent: onClose(13814).ArrowsUpDownIcon };
+    obj9 = { IconComponent: onClose(13821).ArrowsUpDownIcon };
     Icon2 = tmp4(7879).ActionSheetRow.Icon;
     tmp7Result = tmp7(Group2, obj7);
   }

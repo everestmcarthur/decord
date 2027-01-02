@@ -1,17 +1,17 @@
-// Module ID: 17034
-// Function ID: 17035
+// Module ID: 17039
+// Function ID: 17040
 // Name: channels
-// Dependencies: [32, 5, 5253, 5250, 5262, 5330, 5595, 5302, 6247, 5591, 6084, 1071, 12302, 5581, 7965, 11057, 17016, 12305, 17020, 6043, 7968, 12, 7959, 5588, 6240, 6014, 1100, 8163, 2]
+// Dependencies: [32, 5, 5253, 5250, 5262, 5330, 5595, 5302, 6247, 5591, 6084, 1071, 12313, 5581, 7965, 11057, 17021, 12316, 17025, 6043, 7968, 12, 7959, 5588, 6240, 6014, 1100, 8163, 2]
 
-// Module 17034 (channels)
+// Module 17039 (channels)
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import isPostMessageSocketDefault from "isPostMessageSocket" /* 7959 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
 import botScopedAccess from "botScopedAccess" /* 7968 */;
 import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8163 */;
-import RPCHelpers from "RPCHelpers" /* 12305 */;
-import guildVoice from "guildVoice" /* 17016 */;
+import RPCHelpers from "RPCHelpers" /* 12316 */;
+import guildVoice from "guildVoice" /* 17021 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
@@ -24,7 +24,7 @@ import SpeakingStore from "SpeakingStore" /* 6247 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 17020 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 17025 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, speaking_available, state;
@@ -65,10 +65,10 @@ let obj = function _validateUserAllowsJoiningVoice() {
         const tmp11 = new closure_130_1(closure_130_2[14])(obj, "The user has not allowed this app to join voice channels");
         throw tmp11;
       }
-      await "JSON";
+      await "Icon";
       closure_2 = tmp4;
       ({ frame: c0, iframeId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -90,7 +90,7 @@ obj = function _getGuildVoiceSnapshot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -271,7 +271,7 @@ let obj4 = {
     const socket = args.socket;
     let guild;
     const botScopeOnly = args.botScopeOnly;
-    obj = socket(17016);
+    obj = socket(17021);
     if (obj.isGuildVoiceSocket(socket)) {
       const self3 = this;
       const self4 = this;
@@ -393,7 +393,7 @@ let obj8 = {
   handler(args) {
     let server;
     let socket;
-    const f115693 = function(type) {
+    const f115770 = function(type) {
       if (null == type) {
         const _HermesInternal = HermesInternal;
         const self5 = this;
@@ -611,8 +611,8 @@ let obj8 = {
           const tmp = new channel_id(flag2[14])(obj, "Request to select voice channel timed out.");
           throw tmp;
         });
-        const then = catchPromise.then(f115693).then;
-        catchPromise.then(f115693);
+        const then = catchPromise.then(f115770).then;
+        catchPromise.then(f115770);
         let closure_0 = obj9(function*(arg0, value) {
           function validateUserAllowsJoiningVoice() {
             return closure_1_18(...arguments);
@@ -628,7 +628,7 @@ let obj8 = {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -671,7 +671,7 @@ let obj8 = {
                   }
                   c5 = 1;
                   c6 = 1;
-                  return { value: "formatToPlainString", done: true };
+                  return { value: "Set", done: true };
                 }
               } else {
                 if (1 === c5) {

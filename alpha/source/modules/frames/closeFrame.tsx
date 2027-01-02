@@ -1,14 +1,14 @@
-// Module ID: 12315
-// Function ID: 12316
+// Module ID: 12326
+// Function ID: 12327
 // Name: closeFrame
-// Dependencies: [5579, 12316, 5581, 12311, 8040, 2]
+// Dependencies: [5579, 12327, 5581, 12322, 8040, 2]
 // Exports: default
 
-// Module 12315 (closeFrame)
+// Module 12326 (closeFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import leaveFrame from "leaveFrame" /* 8040 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 12311 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 12316 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 12322 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 12327 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 

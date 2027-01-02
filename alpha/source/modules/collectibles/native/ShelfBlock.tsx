@@ -1,10 +1,10 @@
-// Module ID: 18655
-// Function ID: 18656
+// Module ID: 18660
+// Function ID: 18661
 // Name: ShelfBlock
-// Dependencies: [19, 17, 8523, 1073, 1071, 21, 5398, 575, 1509, 9765, 8941, 18638, 7835, 7862, 504, 18640, 17768, 1259, 8522, 9732, 6122, 5926, 5940, 1114, 7827, 7793, 2]
+// Dependencies: [19, 17, 8523, 1073, 1071, 21, 5398, 575, 1509, 9766, 8941, 18643, 7835, 7862, 504, 18645, 17773, 1259, 8522, 9733, 6122, 5926, 5940, 1114, 7827, 7793, 2]
 // Exports: default
 
-// Module 18655 (ShelfBlock)
+// Module 18660 (ShelfBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -12,7 +12,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8941 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9732 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9733 */;
 import react from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8523 */;
 import Constants from "Constants" /* 1071 */;

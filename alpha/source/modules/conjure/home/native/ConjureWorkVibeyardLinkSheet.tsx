@@ -1,10 +1,10 @@
-// Module ID: 19948
-// Function ID: 19949
+// Module ID: 19960
+// Function ID: 19961
 // Name: ConjureWorkVibeyardLinkSheet
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11062, 11066, 6118, 5835, 19639, 19949, 1114, 4499, 7877, 7818, 7136, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11062, 11066, 6118, 5835, 19664, 19961, 1114, 4499, 7877, 7818, 7136, 5940, 2]
 // Exports: showConjureWorkVibeyardLinkSheet
 
-// Module 19948 (ConjureWorkVibeyardLinkSheet)
+// Module 19960 (ConjureWorkVibeyardLinkSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
@@ -102,7 +102,7 @@ class ConjureWorkVibeyardLinkSheet {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -213,7 +213,7 @@ class ConjureWorkVibeyardLinkSheet {
             }
           }
           _undefined2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp78) {
           closure_2 = tmp78;
           if (0 === c3) {

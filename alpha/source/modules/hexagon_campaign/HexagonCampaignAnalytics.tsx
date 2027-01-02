@@ -1,16 +1,16 @@
-// Module ID: 17192
-// Function ID: 17193
+// Module ID: 17197
+// Function ID: 17198
 // Name: HexagonCampaignAnalytics
-// Dependencies: [5, 19, 5423, 1071, 9938, 6279, 9949, 9955, 1259, 2]
+// Dependencies: [5, 19, 5423, 1071, 9939, 6279, 9950, 9956, 1259, 2]
 // Exports: trackHexagonCampaignContentClicked, trackHexagonCampaignContentViewed, trackHexagonCampaignPerkAction, useTrackHexagonCampaignContentViewed
 
-// Module 17192 (HexagonCampaignAnalytics)
+// Module 17197 (HexagonCampaignAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9955 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9956 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
@@ -38,7 +38,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -63,7 +63,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
               }
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             let obj5;
@@ -97,7 +97,7 @@ let obj = function _trackHexagonCampaignContentClicked() {
               obj5.sourceQuestContent = sourceQuestContent;
               trackAdContentEvent(obj5);
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
         } catch (tmp12) {

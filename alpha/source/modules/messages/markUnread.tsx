@@ -1,10 +1,10 @@
-// Module ID: 11575
-// Function ID: 11576
+// Module ID: 11586
+// Function ID: 11587
 // Name: markUnread
 // Dependencies: [5, 5332, 5250, 6334, 5577, 1392, 1071, 3, 11, 8447, 1289, 2]
 // Exports: default
 
-// Module 11575 (markUnread)
+// Module 11586 (markUnread)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
@@ -37,7 +37,7 @@ let body = function _markUnread() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -100,7 +100,7 @@ let body = function _markUnread() {
                 closure_131_12(channelId, id, c4);
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {

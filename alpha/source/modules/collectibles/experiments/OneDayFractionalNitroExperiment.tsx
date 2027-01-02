@@ -1,11 +1,11 @@
-// Module ID: 9771
-// Function ID: 9772
+// Module ID: 9772
+// Function ID: 9773
 // Name: OneDayFractionalNitroExperiment
-// Dependencies: [1456, 9772, 2]
+// Dependencies: [1456, 9773, 2]
 // Exports: useOneDayFractionalNitroEnabled
 
-// Module 9771 (OneDayFractionalNitroExperiment)
-import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9772 */;
+// Module 9772 (OneDayFractionalNitroExperiment)
+import PremiumGroupExperimentDefault from "PremiumGroupExperiment" /* 9773 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

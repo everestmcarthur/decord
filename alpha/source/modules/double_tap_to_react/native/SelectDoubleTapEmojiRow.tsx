@@ -1,16 +1,16 @@
-// Module ID: 13992
-// Function ID: 13993
+// Module ID: 13999
+// Function ID: 14000
 // Name: SelectDoubleTapEmojiRow
-// Dependencies: [19, 17, 5399, 7820, 1395, 21, 5398, 1383, 575, 504, 7032, 7799, 1419, 11748, 1503, 5348, 8653, 12124, 8631, 9725, 2]
+// Dependencies: [19, 17, 5399, 7820, 1395, 21, 5398, 1383, 575, 504, 7032, 7799, 1419, 11759, 1503, 5348, 8653, 12135, 8631, 9726, 2]
 
-// Module 13992 (SelectDoubleTapEmojiRow)
+// Module 13999 (SelectDoubleTapEmojiRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiDefault from "Emoji" /* 7799 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7820 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8631 */;
-import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 12124 */;
+import openEmojiPickerActionSheet2 from "openEmojiPickerActionSheet" /* 12135 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;

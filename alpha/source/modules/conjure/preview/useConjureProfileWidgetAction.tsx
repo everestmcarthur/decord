@@ -1,10 +1,10 @@
-// Module ID: 19679
-// Function ID: 19680
+// Module ID: 19688
+// Function ID: 19689
 // Name: useConjureProfileWidgetAction
 // Dependencies: [19, 8042, 502, 7997, 5552, 11075, 504, 5553, 5490, 8052, 8046, 2]
 // Exports: default
 
-// Module 19679 (useConjureProfileWidgetAction)
+// Module 19688 (useConjureProfileWidgetAction)
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import UserActionCreators from "UserActionCreators" /* 8052 */;
 import react from "react" /* 19 */;

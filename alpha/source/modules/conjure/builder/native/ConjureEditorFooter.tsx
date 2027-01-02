@@ -1,19 +1,19 @@
-// Module ID: 19697
-// Function ID: 19698
+// Module ID: 19707
+// Function ID: 19708
 // Name: ConjureEditorFooter
-// Dependencies: [109, 19, 17, 21, 1662, 575, 5945, 5398, 19698, 5917, 15222, 7998, 1114, 4499, 5926, 5946, 8088, 5953, 15213, 11378, 19655, 2]
+// Dependencies: [109, 19, 17, 21, 1662, 575, 5945, 5398, 19708, 5917, 15226, 7998, 1114, 4499, 5926, 5946, 8088, 5953, 15217, 11375, 19709, 2]
 // Exports: default
 
-// Module 19697 (ConjureEditorFooter)
+// Module 19707 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ButtonConstants from "ButtonConstants" /* 5945 */;
-import ConjureShimmerDefault from "ConjureShimmer" /* 11378 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15213 */;
-import useConjureActivityLineDefault from "useConjureActivityLine" /* 15222 */;
-import ExperimentalDirectSelectIcon2 from "ExperimentalDirectSelectIcon" /* 19655 */;
-import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19698 */;
+import ConjureShimmerDefault from "ConjureShimmer" /* 11375 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15217 */;
+import useConjureActivityLineDefault from "useConjureActivityLine" /* 15226 */;
+import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19708 */;
+import ExperimentalDirectSelectIcon2 from "ExperimentalDirectSelectIcon" /* 19709 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

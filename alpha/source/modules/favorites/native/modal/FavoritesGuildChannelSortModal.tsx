@@ -1,19 +1,19 @@
-// Module ID: 18997
-// Function ID: 18998
+// Module ID: 19002
+// Function ID: 19003
 // Name: FavoritesGuildChannelSortModal
-// Dependencies: [19, 18998, 5253, 1071, 21, 18999, 1637, 1114, 19000, 18996, 7535, 2]
+// Dependencies: [19, 19003, 5253, 1071, 21, 19004, 1637, 1114, 19005, 19001, 7535, 2]
 // Exports: default
 
-// Module 18997 (FavoritesGuildChannelSortModal)
+// Module 19002 (FavoritesGuildChannelSortModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18999 */;
-import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 19000 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 19004 */;
+import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 19005 */;
 import react from "react" /* 19 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18998 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 19003 */;
 import size from "module_2" /* 2 */;
 
 const ALL_CHANNEL_TYPES = ChannelRecord.ALL_CHANNEL_TYPES;

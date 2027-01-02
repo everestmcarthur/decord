@@ -1,10 +1,10 @@
-// Module ID: 16538
-// Function ID: 16539
+// Module ID: 16543
+// Function ID: 16544
 // Name: UserProfileWidgetAddActionSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 1114, 1637, 7162, 16536, 16527, 11367, 9927, 16537, 5835, 7841, 7023, 12655, 4499, 16525, 7114, 16520, 16539, 16515, 9483, 7877, 7818, 11037, 11295, 14254, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 1114, 1637, 7162, 16540, 16531, 16541, 9928, 16542, 5835, 7841, 7023, 12666, 4499, 16529, 7114, 16524, 16544, 16519, 9484, 7877, 7818, 11038, 11295, 14261, 2]
 // Exports: default
 
-// Module 16538 (UserProfileWidgetAddActionSheet)
+// Module 16543 (UserProfileWidgetAddActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
@@ -14,19 +14,19 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import Text_Text from "Text/Text" /* 5926 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
-import SegmentedControlState from "SegmentedControlState" /* 9483 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
-import UserWidgetLimits from "UserWidgetLimits" /* 11037 */;
+import SegmentedControlState from "SegmentedControlState" /* 9484 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9928 */;
+import UserWidgetLimits from "UserWidgetLimits" /* 11038 */;
 import Tabs from "Tabs" /* 11295 */;
-import ConjureCustomWidget from "ConjureCustomWidget" /* 11367 */;
-import SegmentedControlPages from "SegmentedControlPages" /* 14254 */;
-import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 16515 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16520 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16525 */;
-import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 16527 */;
-import useAddProfileWidgetDefault from "useAddProfileWidget" /* 16536 */;
-import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 16537 */;
-import useWidgetPickerCategoriesDefault from "useWidgetPickerCategories" /* 16539 */;
+import SegmentedControlPages from "SegmentedControlPages" /* 14261 */;
+import useConjureServerWidgetOffersDefault from "useConjureServerWidgetOffers" /* 16519 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16524 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16529 */;
+import UserProfileWidgetOptionAddButtonDefault from "UserProfileWidgetOptionAddButton" /* 16531 */;
+import useAddProfileWidgetDefault from "useAddProfileWidget" /* 16540 */;
+import ConjureCustomWidget from "ConjureCustomWidget" /* 16541 */;
+import UserProfileWidgetOptionConjureButtonDefault from "UserProfileWidgetOptionConjureButton" /* 16542 */;
+import useWidgetPickerCategoriesDefault from "useWidgetPickerCategories" /* 16544 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -143,7 +143,7 @@ function ServerWidgetOptionRow(widget) {
     }
   };
   const TableRow = tmp(7023).TableRow;
-  obj3 = { IconComponent: widget(12655).CirclePlusIcon };
+  obj3 = { IconComponent: widget(12666).CirclePlusIcon };
   Icon = tmp(7023).TableRow.Icon;
   intl = tmp(1114).intl;
   return closure_6(TableRow, obj2);

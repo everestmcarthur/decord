@@ -1,22 +1,22 @@
-// Module ID: 11608
-// Function ID: 11609
+// Module ID: 11619
+// Function ID: 11620
 // Name: GuildAntiRaidHooks
-// Dependencies: [1234, 5262, 5330, 5768, 1392, 11588, 8713, 1071, 563, 11, 8712, 1083, 5335, 11609, 2]
+// Dependencies: [1234, 5262, 5330, 5768, 1392, 11599, 8713, 1071, 563, 11, 8712, 1083, 5335, 11620, 2]
 // Exports: getDisabledActions, shouldShowRaidInAppNotification, shouldShowRaidNotificationNagbar, useDisabledActions, useFirstGuildIncidentId, useGuildIncidentsState, useShowAntiRaidInGuildNotifSettings
 
-// Module 11608 (GuildAntiRaidHooks)
+// Module 11619 (GuildAntiRaidHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import GuildAntiRaidUtils from "GuildAntiRaidUtils" /* 8712 */;
 import GuildAntiRaidConstants from "GuildAntiRaidConstants" /* 8713 */;
-import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 11609 */;
+import GuildAntiRaidPermissionsUtils from "GuildAntiRaidPermissionsUtils" /* 11620 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11588 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11599 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

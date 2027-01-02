@@ -1,10 +1,10 @@
-// Module ID: 19653
-// Function ID: 19654
+// Module ID: 19093
+// Function ID: 19094
 // Name: conjureAdminUnpublish
 // Dependencies: [5, 19, 2174, 8042, 5329, 5262, 5330, 1392, 5552, 8041, 504, 8052, 11186, 2]
 // Exports: conjureAdminUnpublishTarget, useConjureAdminUnpublishLookup, useConjureAdminUnpublishTarget
 
-// Module 19653 (conjureAdminUnpublish)
+// Module 19093 (conjureAdminUnpublish)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -34,7 +34,7 @@ let obj = function _loadBotServers() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -71,7 +71,7 @@ let obj = function _loadBotServers() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp7) {
         if (0 === c3) {

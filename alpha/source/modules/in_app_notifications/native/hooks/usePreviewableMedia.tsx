@@ -1,17 +1,17 @@
-// Module ID: 11644
-// Function ID: 11645
+// Module ID: 11655
+// Function ID: 11656
 // Name: usePreviewableMedia
-// Dependencies: [19, 17, 1071, 21, 5398, 5917, 575, 8277, 9652, 11645, 6019, 11212, 6794, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 5917, 575, 8277, 9653, 11656, 6019, 11212, 6794, 2]
 // Exports: usePreviewableMedia
 
-// Module 11644 (usePreviewableMedia)
+// Module 11655 (usePreviewableMedia)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5917 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6019 */;
 import isForwardMessageDefault from "isForwardMessage" /* 6794 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9652 */;
-import WaveformIcon from "WaveformIcon" /* 11645 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9653 */;
+import WaveformIcon from "WaveformIcon" /* 11656 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -109,7 +109,7 @@ function getBasePreviewableMedia(arg0) {
               obj5.id = "" + id + "-" + tmp13.AUDIO;
               obj5.type = tmp13.AUDIO;
               obj5.media = tmp6;
-              obj5.icon = metroImportDefault(tmp8(9652).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
+              obj5.icon = metroImportDefault(tmp8(9653).CirclePlayIcon, { size: "lg", color: "background-brand", secondaryColor: "white" });
               let str5 = null;
               if (isForward) {
                 str5 = "forward";

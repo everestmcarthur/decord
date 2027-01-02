@@ -1,10 +1,10 @@
-// Module ID: 11591
-// Function ID: 11592
+// Module ID: 11602
+// Function ID: 11603
 // Name: FamilyCenterRestrictedHoursUtils
 // Dependencies: [1405, 1114, 2935, 2]
 // Exports: computeOverlappingInfo, formatDuration, formatRestrictedScheduleInAppSubtitle, formatTime, getDayLabels, sortRulesByStartTime, timeToMinutes, toTimeProto
 
-// Module 11591 (FamilyCenterRestrictedHoursUtils)
+// Module 11602 (FamilyCenterRestrictedHoursUtils)
 import intl4 from "intl" /* 1114 */;
 import user from "user" /* 1405 */;
 import _modDef2935 from "module_2935" /* 2935 */;

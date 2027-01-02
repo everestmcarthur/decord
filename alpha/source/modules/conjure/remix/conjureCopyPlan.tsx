@@ -1,14 +1,14 @@
 // Module ID: 11346
 // Function ID: 11347
 // Name: conjureCopyPlan
-// Dependencies: [8053, 1114, 4499, 11347, 11024, 11075, 11344, 11348, 2]
+// Dependencies: [8053, 1114, 4499, 11347, 11025, 11075, 11344, 11348, 2]
 // Exports: conjureCopyAutoPublishes, conjureCopyChangesMaxLength, conjureCopyConversionMessage, conjureCopyKeepsUpdates, sendConjureCopyFirstMessage
 
 // Module 11346 (conjureCopyPlan)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
-import ConjureRemix from "ConjureRemix" /* 11024 */;
+import ConjureRemix from "ConjureRemix" /* 11025 */;
 import useIsConjureProjectLive from "useIsConjureProjectLive" /* 11075 */;
 import conjureMoveSettling from "conjureMoveSettling" /* 11344 */;
 import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11347 */;

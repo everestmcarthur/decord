@@ -1,10 +1,10 @@
-// Module ID: 9786
-// Function ID: 9787
+// Module ID: 9787
+// Function ID: 9788
 // Name: GameProfileDetails
-// Dependencies: [19, 17, 9184, 21, 9005, 9787, 7507, 9632, 9789, 9791, 9622, 5398, 575, 6114, 9793, 9794, 9643, 1114, 2126, 5223, 9795, 5926, 2]
+// Dependencies: [19, 17, 9184, 21, 9005, 9788, 7507, 9633, 9790, 9792, 9623, 5398, 575, 6114, 9794, 9795, 9644, 1114, 2126, 5223, 9796, 5926, 2]
 // Exports: default
 
-// Module 9786 (GameProfileDetails)
+// Module 9787 (GameProfileDetails)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1114 */;
 import Server from "Server" /* 2126 */;
@@ -14,12 +14,12 @@ import LinkingDefault from "Linking" /* 6114 */;
 import MobilePhoneIcon from "MobilePhoneIcon" /* 7507 */;
 import PlatformType from "PlatformType" /* 9005 */;
 import ContentInventoryConstants from "ContentInventoryConstants" /* 9184 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9622 */;
-import XboxNeutralIcon from "XboxNeutralIcon" /* 9632 */;
-import SKUUtils from "SKUUtils" /* 9643 */;
-import ScreenIcon from "ScreenIcon" /* 9787 */;
-import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9789 */;
-import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9791 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9623 */;
+import XboxNeutralIcon from "XboxNeutralIcon" /* 9633 */;
+import SKUUtils from "SKUUtils" /* 9644 */;
+import ScreenIcon from "ScreenIcon" /* 9788 */;
+import PlaystationNeutralIcon from "PlaystationNeutralIcon" /* 9790 */;
+import NintendoSwitchNeutralIcon from "NintendoSwitchNeutralIcon" /* 9792 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -95,9 +95,9 @@ export default function GameProfileDetails(game) {
   dependencyMap = tmp;
   let tmp2 = game;
   const tmp3 = dependencyMap;
-  obj = game(9793);
+  obj = game(9794);
   const gameProfileLinks = obj.useGameProfileLinks(game);
-  const tmp5 = trackAction(9794)(game);
+  const tmp5 = trackAction(9795)(game);
   const length = tmp5;
   let items = [, , , , , , ];
   ({ linksContainer: arr[0], platformsContainer: arr[1] } = tmp);

@@ -1,9 +1,9 @@
-// Module ID: 10022
-// Function ID: 10023
+// Module ID: 10023
+// Function ID: 10024
 // Name: FriendSuggestionActionCreators
 // Dependencies: [5, 1392, 1071, 572, 1289, 2]
 
-// Module 10022 (FriendSuggestionActionCreators)
+// Module 10023 (FriendSuggestionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -33,7 +33,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -105,7 +105,7 @@ let obj = {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (3 === c4) {
             if (arg0 === 1) {
               c5 = 3;
@@ -136,7 +136,7 @@ let obj = {
               }
               c3 = 0;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             if (4 === c4) {
@@ -160,7 +160,7 @@ let obj = {
               return obj;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp32) {
           body = tmp32;

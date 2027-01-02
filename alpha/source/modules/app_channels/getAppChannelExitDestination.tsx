@@ -1,10 +1,10 @@
-// Module ID: 14468
-// Function ID: 14469
+// Module ID: 14472
+// Function ID: 14473
 // Name: getAppChannelExitDestination
 // Dependencies: [5250, 5329, 5330, 5302, 1071, 5967, 5270, 2]
 // Exports: default
 
-// Module 14468 (getAppChannelExitDestination)
+// Module 14472 (getAppChannelExitDestination)
 import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5967 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;

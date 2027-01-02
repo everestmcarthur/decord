@@ -1,12 +1,12 @@
-// Module ID: 17857
-// Function ID: 17858
+// Module ID: 17862
+// Function ID: 17863
 // Name: VideoQuestModalReward
-// Dependencies: [19, 21, 5398, 17835, 9932, 9929, 5925, 575, 17840, 5926, 1114, 2]
+// Dependencies: [19, 21, 5398, 17840, 9933, 9930, 5925, 575, 17845, 5926, 1114, 2]
 
-// Module 17857 (VideoQuestModalReward)
+// Module 17862 (VideoQuestModalReward)
 import nativeDefault from "native" /* 575 */;
-import QuestUtils from "QuestUtils" /* 9929 */;
-import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17840 */;
+import QuestUtils from "QuestUtils" /* 9930 */;
+import QuestProgressIndicatorDefault from "QuestProgressIndicator" /* 17845 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -39,9 +39,9 @@ const memoResult = react.memo(function VideoQuestModalReward(withQuestName) {
     str = size;
   }
   ({ withRewardTileAnimation, onTextBlockLayout } = withQuestName);
-  let obj = quest(17835);
+  let obj = quest(17840);
   quest = obj.useVideoQuestModalContext().quest;
-  let obj2 = quest(9932);
+  let obj2 = quest(9933);
   const items = [quest.id];
   const questTaskDetails = obj2.useQuestTaskDetails(quest);
   const callback = react.useCallback(() => {

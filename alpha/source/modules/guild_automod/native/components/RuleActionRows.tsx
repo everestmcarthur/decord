@@ -1,17 +1,17 @@
-// Module ID: 21016
-// Function ID: 21017
+// Module ID: 21029
+// Function ID: 21030
 // Name: RuleActionRows
-// Dependencies: [19, 5250, 5329, 13237, 21, 5398, 575, 20993, 12233, 1114, 5835, 21017, 2128, 21018, 20996, 5533, 7023, 5925, 5926, 7042, 20990, 7114, 2]
+// Dependencies: [19, 5250, 5329, 13248, 21, 5398, 575, 21006, 12244, 1114, 5835, 21030, 2128, 21031, 21009, 5533, 7023, 5925, 5926, 7042, 21003, 7114, 2]
 // Exports: default
 
-// Module 21016 (RuleActionRows)
+// Module 21029 (RuleActionRows)
 import nativeDefault from "native" /* 575 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import getNodeText from "getNodeText" /* 5533 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import FormCheckbox from "FormCheckbox" /* 7042 */;
-import Constants from "Constants" /* 13237 */;
-import getActionInfo from "getActionInfo" /* 20996 */;
+import Constants from "Constants" /* 13248 */;
+import getActionInfo from "getActionInfo" /* 21009 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
@@ -93,7 +93,7 @@ export default function RuleActionRows(rule) {
   const onChangeRule = rule.onChangeRule;
   let tmp = rule;
   let tmp2 = dependencyMap;
-  let obj = rule(20990);
+  let obj = rule(21003);
   const availableActionTypes = obj.getAvailableActionTypes(rule.triggerType);
   let tmp3 = null;
   if (0 !== availableActionTypes.length) {

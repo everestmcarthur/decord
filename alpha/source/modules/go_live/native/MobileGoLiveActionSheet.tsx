@@ -1,10 +1,10 @@
-// Module ID: 12960
-// Function ID: 12961
+// Module ID: 12971
+// Function ID: 12972
 // Name: MobileGoLiveActionSheet
-// Dependencies: [32, 19, 5805, 5987, 5250, 5262, 5302, 1392, 5698, 1071, 5603, 21, 5398, 575, 1363, 5835, 12960, 2128, 1267, 504, 12961, 12965, 7835, 7862, 1662, 12740, 5753, 7507, 1114, 2705, 12966, 12968, 6877, 5926, 6121, 10277, 7819, 7162, 7791, 7114, 7112, 10194, 1091, 7115, 11787, 10233, 10278, 7880, 5940, 12959, 2]
+// Dependencies: [32, 19, 5805, 5987, 5250, 5262, 5302, 1392, 5698, 1071, 5603, 21, 5398, 575, 1363, 5835, 12971, 2128, 1267, 504, 12972, 12976, 7835, 7862, 1662, 12751, 5753, 7507, 1114, 2705, 12977, 12979, 6877, 5926, 6121, 10278, 7819, 7162, 7791, 7114, 7112, 10195, 1091, 7115, 11798, 10234, 10279, 7880, 5940, 12970, 2]
 // Exports: showMobileGoLiveActionSheet
 
-// Module 12960 (MobileGoLiveActionSheet)
+// Module 12971 (MobileGoLiveActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
@@ -18,12 +18,12 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import NativeViewDefault from "NativeView" /* 6877 */;
 import TableRadioRow2 from "TableRadioRow" /* 7115 */;
 import MobilePhoneIcon from "MobilePhoneIcon" /* 7507 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10194 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10277 */;
-import StreamActionCreators from "StreamActionCreators" /* 12740 */;
-import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12961 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12966 */;
-import ImageSparkleIcon from "ImageSparkleIcon" /* 12968 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10195 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10278 */;
+import StreamActionCreators from "StreamActionCreators" /* 12751 */;
+import getStreamSettingsForPreset from "getStreamSettingsForPreset" /* 12972 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12977 */;
+import ImageSparkleIcon from "ImageSparkleIcon" /* 12979 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5805 */;
@@ -398,6 +398,6 @@ export function showMobileGoLiveActionSheet(location_stack) {
   const obj = { impressionName: discord_common_AnalyticsUtils.ImpressionNames.MOBILE_GO_LIVE_ACTION_SHEET, impressionProperties: obj2 };
   ActionSheetActionCreatorsDefault;
   obj2 = { location_stack };
-  const tmp2 = asyncRequire(12960, dependencyMap.paths);
+  const tmp2 = asyncRequire(12971, dependencyMap.paths);
   openLazy(tmp2, MobileGoLiveActionSheet_str, obj);
 }

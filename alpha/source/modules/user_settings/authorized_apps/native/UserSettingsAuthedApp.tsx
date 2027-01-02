@@ -1,10 +1,10 @@
-// Module ID: 17627
-// Function ID: 17628
+// Module ID: 17632
+// Function ID: 17633
 // Name: UserSettingsAuthedApp
-// Dependencies: [19, 17, 5249, 7775, 5250, 5340, 6266, 2199, 1071, 10884, 12420, 21, 5398, 575, 6139, 5926, 1509, 1510, 1114, 7843, 10114, 8081, 504, 14239, 1419, 5848, 14237, 5835, 12421, 2128, 1267, 8195, 8190, 7527, 7531, 8155, 5544, 7787, 7782, 11, 13712, 13808, 7114, 7880, 2440, 7023, 2]
+// Dependencies: [19, 17, 5249, 7775, 5250, 5340, 6266, 2199, 1071, 10885, 12431, 21, 5398, 575, 6139, 5926, 1509, 1510, 1114, 7843, 10115, 8081, 504, 14246, 1419, 5848, 14244, 5835, 12432, 2128, 1267, 8195, 8190, 7527, 7531, 8155, 5544, 7787, 7782, 11, 13719, 13815, 7114, 7880, 2440, 7023, 2]
 // Exports: default, handleDeleteApp
 
-// Module 17627 (UserSettingsAuthedApp)
+// Module 17632 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1114 */;
 import Link from "Link" /* 1510 */;
@@ -18,10 +18,10 @@ import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7782 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7787 */;
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7843 */;
 import MaskedLinkUtils from "MaskedLinkUtils" /* 8155 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10114 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12420 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 14237 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10115 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10885 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12431 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 14244 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;

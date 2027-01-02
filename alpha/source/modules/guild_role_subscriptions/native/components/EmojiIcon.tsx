@@ -1,15 +1,15 @@
-// Module ID: 17979
-// Function ID: 17980
+// Module ID: 17984
+// Function ID: 17985
 // Name: EmojiIcon
-// Dependencies: [19, 21, 17980, 6122, 11761, 7799, 1419, 2]
+// Dependencies: [19, 21, 17985, 6122, 11772, 7799, 1419, 2]
 // Exports: default
 
-// Module 17979 (EmojiIcon)
+// Module 17984 (EmojiIcon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import EmojiDefault from "Emoji" /* 7799 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11761 */;
-import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17980 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11772 */;
+import useEmojiByIdOrName from "useEmojiByIdOrName" /* 17985 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

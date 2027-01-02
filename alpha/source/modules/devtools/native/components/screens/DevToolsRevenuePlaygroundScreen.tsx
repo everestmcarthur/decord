@@ -1,10 +1,10 @@
-// Module ID: 18453
-// Function ID: 18454
+// Module ID: 18458
+// Function ID: 18459
 // Name: DevToolsRevenuePlaygroundScreen
-// Dependencies: [5, 32, 19, 17, 8825, 8817, 1234, 5250, 5302, 1392, 5929, 1394, 21, 572, 563, 1289, 6117, 7023, 7036, 7114, 7875, 6229, 1189, 575, 10700, 5398, 6219, 5835, 18454, 2128, 7880, 18461, 10463, 11684, 5974, 18462, 6188, 7862, 18465, 18470, 18472, 18475, 2]
+// Dependencies: [5, 32, 19, 17, 8825, 8817, 1234, 5250, 5302, 1392, 5929, 1394, 21, 572, 563, 1289, 6117, 7023, 7036, 7114, 7875, 6229, 1189, 575, 10701, 5398, 6219, 5835, 18459, 2128, 7880, 18466, 10464, 11695, 5974, 18467, 6188, 7862, 18470, 18475, 18477, 18480, 2]
 // Exports: default
 
-// Module 18453 (DevToolsRevenuePlaygroundScreen)
+// Module 18458 (DevToolsRevenuePlaygroundScreen)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,9 +19,9 @@ import TableRowGroup4 from "TableRowGroup" /* 7114 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7875 */;
 import TableSwitchRow2 from "TableSwitchRow" /* 7880 */;
-import IAPUtils from "IAPUtils" /* 10463 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11684 */;
-import DevSettingsActions from "DevSettingsActions" /* 18461 */;
+import IAPUtils from "IAPUtils" /* 10464 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11695 */;
+import DevSettingsActions from "DevSettingsActions" /* 18466 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -246,7 +246,7 @@ function FriendAnniversary() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -317,7 +317,7 @@ function FriendAnniversary() {
           c4 = 0;
           closure_130_7(false);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp49) {
         closure_3 = tmp49;
@@ -353,7 +353,7 @@ function FriendAnniversary() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -420,7 +420,7 @@ function FriendAnniversary() {
             c5 = 0;
             closure_1_8(false);
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp40) {
           closure_4 = tmp40;
@@ -701,7 +701,7 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(18454, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(18459, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };
@@ -716,7 +716,7 @@ function TrialOfferSheetExample() {
       if (null != premiumTrialOffer) {
         const obj2 = { fallbackPremiumType: tmp, userTrialOffer: tmp2, markAsDismissed };
         const obj = ActionSheetActionCreatorsDefault;
-        obj.openLazy(asyncRequire(18454, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
+        obj.openLazy(asyncRequire(18459, dependencyMap.paths), "PremiumTrialOfferActionSheet", obj2);
       }
     }
   };

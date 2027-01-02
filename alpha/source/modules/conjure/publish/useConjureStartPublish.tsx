@@ -1,10 +1,10 @@
-// Module ID: 19700
-// Function ID: 19701
+// Module ID: 19712
+// Function ID: 19713
 // Name: useConjureStartPublish
-// Dependencies: [5, 19, 8062, 5552, 8006, 11090, 19701, 11061, 13071, 8041, 19705, 2]
+// Dependencies: [5, 19, 8062, 5552, 8006, 11090, 19713, 11061, 13082, 8041, 19717, 2]
 // Exports: default
 
-// Module 19700 (useConjureStartPublish)
+// Module 19712 (useConjureStartPublish)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8062 */;
@@ -34,7 +34,7 @@ let obj = function _publishNow() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -71,7 +71,7 @@ let obj = function _publishNow() {
             c6 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp10) {
         let closure_5 = tmp10;
@@ -123,7 +123,7 @@ obj = function _startConjurePublish() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -213,7 +213,7 @@ obj = function _startConjurePublish() {
           return obj;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp33) {
         c7 = 3;
         throw tmp33;

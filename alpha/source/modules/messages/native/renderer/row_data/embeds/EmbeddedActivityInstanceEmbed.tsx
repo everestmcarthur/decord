@@ -1,20 +1,20 @@
-// Module ID: 15542
-// Function ID: 15543
+// Module ID: 15546
+// Function ID: 15547
 // Name: EmbeddedActivityInstanceEmbed
-// Dependencies: [5249, 2174, 502, 5250, 5787, 1392, 13636, 13637, 1114, 13638, 15525, 15543, 13639, 13641, 7836, 13792, 2]
+// Dependencies: [5249, 2174, 502, 5250, 5787, 1392, 13645, 13646, 1114, 13647, 15529, 15547, 13648, 13650, 7836, 13799, 2]
 // Exports: createActivityInstanceEmbed
 
-// Module 15542 (EmbeddedActivityInstanceEmbed)
+// Module 15546 (EmbeddedActivityInstanceEmbed)
 import intl10 from "intl" /* 1114 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7836 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13636 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13637 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13638 */;
-import getPlayInContext from "getPlayInContext" /* 13639 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13641 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13792 */;
-import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15525 */;
-import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 15543 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13645 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13646 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13647 */;
+import getPlayInContext from "getPlayInContext" /* 13648 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13650 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13799 */;
+import useEmbeddedActivityParticipantAvatarUris from "useEmbeddedActivityParticipantAvatarUris" /* 15529 */;
+import EmbeddedApplicationInstanceUtils from "EmbeddedApplicationInstanceUtils" /* 15547 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

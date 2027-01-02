@@ -1,11 +1,11 @@
-// Module ID: 17177
-// Function ID: 17178
+// Module ID: 17182
+// Function ID: 17183
 // Name: useProfileEditorBadges
-// Dependencies: [19, 9096, 9081, 17178, 504, 17179, 16555, 2]
+// Dependencies: [19, 9096, 9081, 17183, 504, 17184, 16560, 2]
 // Exports: default
 
-// Module 17177 (useProfileEditorBadges)
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16555 */;
+// Module 17182 (useProfileEditorBadges)
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16560 */;
 import react from "react" /* 19 */;
 import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9096 */;
 import size from "module_2" /* 2 */;

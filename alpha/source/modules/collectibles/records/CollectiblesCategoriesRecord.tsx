@@ -8,24 +8,24 @@ import StorefrontCollectionRecord from "StorefrontCollectionRecord" /* 8541 */;
 import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8524 */;
 import size from "module_2" /* 2 */;
 
-const f97612 = (item) => CollectiblesCategoryRecord.fromServer(item);
-const f97613 = (item) => StorefrontCollectionRecord.fromServer(item);
+const f97665 = (item) => CollectiblesCategoryRecord.fromServer(item);
+const f97666 = (item) => StorefrontCollectionRecord.fromServer(item);
 class CollectiblesCategoriesRecord {
   constructor(categories) {
     const obj = Object.create(new.target.prototype);
     categories = categories.categories;
-    obj.categories = categories.map(f97612);
+    obj.categories = categories.map(f97665);
     const collections = categories.collections;
-    obj.collections = collections.map(f97613);
+    obj.collections = collections.map(f97666);
     return obj;
   }
   static fromServer(categories) {
     if (typeof CollectiblesCategoriesRecord === "function") {
       const obj = Object.create(tmp.prototype);
       categories = categories.categories;
-      obj.categories = categories.map(f97612);
+      obj.categories = categories.map(f97665);
       const collections = categories.collections;
-      obj.collections = collections.map(f97613);
+      obj.collections = collections.map(f97666);
       return obj;
     } else {
       throw new TypeError("Trying to call a non-function");

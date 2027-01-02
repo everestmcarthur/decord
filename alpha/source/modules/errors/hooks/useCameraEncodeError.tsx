@@ -1,13 +1,13 @@
-// Module ID: 20588
-// Function ID: 20589
+// Module ID: 20601
+// Function ID: 20602
 // Name: useCameraEncodeError
-// Dependencies: [502, 14861, 504, 5812, 2]
+// Dependencies: [502, 14865, 504, 5812, 2]
 // Exports: default
 
-// Module 20588 (useCameraEncodeError)
+// Module 20601 (useCameraEncodeError)
 import AVError from "AVError" /* 5812 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AVErrorStore from "AVErrorStore" /* 14861 */;
+import AVErrorStore from "AVErrorStore" /* 14865 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

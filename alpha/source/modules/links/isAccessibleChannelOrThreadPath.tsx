@@ -1,7 +1,7 @@
 // Module ID: 7905
 // Function ID: 7906
 // Name: isAccessibleChannelOrThreadPath
-// Dependencies: [5, 5573, 5250, 5305, 5262, 1071, 5256, 7906, 7910, 7919, 7922, 7932, 7937, 7938, 7943, 7945, 7946, 7947, 10859, 1258, 11017, 8192, 15752, 2]
+// Dependencies: [5, 5573, 5250, 5305, 5262, 1071, 5256, 7906, 7910, 7919, 7922, 7932, 7937, 7938, 7943, 7945, 7946, 7947, 10860, 1258, 11018, 8192, 15756, 2]
 // Exports: default
 
 // Module 7905 (isAccessibleChannelOrThreadPath)
@@ -47,7 +47,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -71,7 +71,7 @@ let obj = function _isAccessibleChannelOrThreadPath() {
               channel2 = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             let tmp14;

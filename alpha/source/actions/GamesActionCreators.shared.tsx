@@ -1,7 +1,7 @@
 // Module ID: 11225
 // Function ID: 11226
 // Name: tryJoinAsFrame
-// Dependencies: [5, 5249, 5578, 5250, 5787, 1071, 5580, 9572, 11226, 11222, 11245, 5320, 11261, 2160, 5581, 11269, 11271, 10110, 10132, 11272, 11273, 8192, 2]
+// Dependencies: [5, 5249, 5578, 5250, 5787, 1071, 5580, 9573, 11226, 11222, 11245, 5320, 11261, 2160, 5581, 11269, 11271, 10111, 10133, 11272, 11273, 8192, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
 // Module 11225 (tryJoinAsFrame)
@@ -48,7 +48,7 @@ let obj = function _tryJoinAsFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -195,7 +195,7 @@ obj = function _startFrame() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -242,7 +242,7 @@ obj = function _startFrame() {
               frameParticipantId = undefined;
               referrerId = 1;
               source = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === referrerId) {
             if (arg0 === 1) {
@@ -349,7 +349,7 @@ obj = function _startActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;

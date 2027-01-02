@@ -1,10 +1,10 @@
-// Module ID: 17492
-// Function ID: 17493
+// Module ID: 17497
+// Function ID: 17498
 // Name: FamilyCenterSaveErrorUtils
 // Dependencies: [5, 8185, 8190, 2]
 // Exports: showToastIfSaveFails
 
-// Module 17492 (FamilyCenterSaveErrorUtils)
+// Module 17497 (FamilyCenterSaveErrorUtils)
 import Constants from "Constants" /* 8185 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -26,7 +26,7 @@ let obj = function _showToastIfSaveFails() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -61,7 +61,7 @@ let obj = function _showToastIfSaveFails() {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp10) {
           if (0 === c3) {

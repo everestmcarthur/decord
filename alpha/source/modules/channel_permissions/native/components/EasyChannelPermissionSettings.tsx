@@ -1,23 +1,23 @@
-// Module ID: 20241
-// Function ID: 20242
+// Module ID: 20254
+// Function ID: 20255
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 20242, 5250, 5311, 5305, 5262, 5330, 5340, 1392, 8187, 1071, 21, 5398, 575, 1509, 12887, 504, 9402, 9403, 9404, 1114, 6023, 5833, 9431, 5335, 5925, 7114, 7880, 8271, 7023, 12655, 12885, 7057, 5786, 9483, 9484, 20243, 20245, 2]
+// Dependencies: [32, 5, 19, 17, 20255, 5250, 5311, 5305, 5262, 5330, 5340, 1392, 8187, 1071, 21, 5398, 575, 1509, 12898, 504, 9403, 9404, 9405, 1114, 6023, 5833, 9432, 5335, 5925, 7114, 7880, 8271, 7023, 12666, 12896, 7057, 5786, 9484, 9485, 20256, 20258, 2]
 // Exports: default
 
-// Module 20241 (EasyChannelPermissionSettings)
+// Module 20254 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8187 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9402 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9403 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9431 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12885 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9403 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9404 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9432 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12896 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20242 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20255 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -82,7 +82,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -139,7 +139,7 @@ function ChannelPermissionSettingsBasicView(channel) {
             return obj;
           } else {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
           const items = [tmp];
           c2 = 2;
@@ -170,7 +170,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -211,7 +211,7 @@ function ChannelPermissionSettingsBasicView(channel) {
             return obj;
           } else if (!value) {
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
           const intl = title(c3[23]).intl;
           const string = intl.string;
@@ -255,7 +255,7 @@ function ChannelPermissionSettingsBasicView(channel) {
           intl4 = title(c3[23]).intl;
           show(obj9);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp54) {
           c3 = 3;
           throw tmp54;
@@ -287,7 +287,7 @@ function ChannelPermissionSettingsBasicView(channel) {
   const sortedGuildRoles = stateFromStoresObject.sortedGuildRoles;
   const items1 = [navigation];
   const layoutEffect = togglePrivateChannel.useLayoutEffect(() => {
-    navigation.setOptions({ headerRight: "diversity" });
+    navigation.setOptions({ headerRight: "DARK" });
   }, items1);
   const items2 = [guild, sortedGuildRoles, channel];
   const memo = togglePrivateChannel.useMemo(() => {

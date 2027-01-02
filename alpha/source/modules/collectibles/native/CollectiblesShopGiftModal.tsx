@@ -1,10 +1,10 @@
-// Module ID: 14517
-// Function ID: 14518
+// Module ID: 14521
+// Function ID: 14522
 // Name: CollectiblesShopGiftModal
-// Dependencies: [19, 17, 8523, 1071, 1082, 21, 8926, 1383, 2196, 14518, 14516, 10772, 10762, 10776, 14519, 14522, 7535, 1114, 7051, 1189, 12140, 9101, 8981, 504, 9775, 7835, 7862, 2162, 8522, 10775, 2]
+// Dependencies: [19, 17, 8523, 1071, 1082, 21, 8926, 1383, 2196, 14522, 14520, 10773, 10763, 10777, 14523, 14526, 7535, 1114, 7051, 1189, 12151, 9101, 8981, 504, 9776, 7835, 7862, 2162, 8522, 10776, 2]
 // Exports: default
 
-// Module 14517 (CollectiblesShopGiftModal)
+// Module 14521 (CollectiblesShopGiftModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -13,10 +13,10 @@ import native from "native" /* 1189 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import Navigator2 from "Navigator" /* 7535 */;
-import NoResults from "NoResults" /* 12140 */;
-import openGiftModal from "openGiftModal" /* 14516 */;
-import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14519 */;
-import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14522 */;
+import NoResults from "NoResults" /* 12151 */;
+import openGiftModal from "openGiftModal" /* 14520 */;
+import CollectiblesShopCheckoutDetailsDefault from "CollectiblesShopCheckoutDetails" /* 14523 */;
+import CollectiblesShopGiftPurchaseSectionDefault from "CollectiblesShopGiftPurchaseSection" /* 14526 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8523 */;
@@ -136,7 +136,7 @@ export default function CollectiblesShopGiftModal(skuId) {
   const items = [CollectiblesCategoryStore];
   const items1 = [skuId];
   const stateFromStores = obj.useStateFromStores(items, () => CollectiblesCategoryStore.getProduct(skuId), items1);
-  const obj2 = skuId(9775);
+  const obj2 = skuId(9776);
   const obj3 = { needsCategory: false, seedCategoryStore: true, shouldFetchProduct: null == stateFromStores };
   const state = obj2.useCollectiblesShopProduct(skuId, obj3).state;
   const items2 = [];
@@ -159,7 +159,7 @@ export default function CollectiblesShopGiftModal(skuId) {
       tmp16Result = tmp16(CollectiblesShopGiftModalContent, obj5);
     } else {
       const obj6 = { onDismiss: onGiftModalDismiss, title: intl.string(tmp3(1114).t["JCFN/y"]) };
-      const tmp6Result = tmp6(10775);
+      const tmp6Result = tmp6(10776);
       intl = tmp3(1114).intl;
       tmp16Result = tmp16(tmp6Result, obj6);
     }

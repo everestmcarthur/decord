@@ -1,12 +1,12 @@
-// Module ID: 18546
-// Function ID: 18547
+// Module ID: 18551
+// Function ID: 18552
 // Name: DesignSystemsTableRowSetting
-// Dependencies: [8659, 1071, 12539, 18547, 2]
+// Dependencies: [8659, 1071, 12550, 18552, 2]
 
-// Module 18546 (DesignSystemsTableRowSetting)
+// Module 18551 (DesignSystemsTableRowSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8659 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -10,7 +10,7 @@ import conjureAgentNeedsPreview from "conjureAgentNeedsPreview" /* 8038 */;
 import leaveFrame from "leaveFrame" /* 8040 */;
 import size from "module_2" /* 2 */;
 
-const f96389 = () => {
+const f96442 = () => {
   map.delete(closure_0);
   const value = map1.get(closure_0);
   num = undefined;
@@ -50,7 +50,7 @@ const f96389 = () => {
           const _Date3 = Date;
           closure_3 = Date.now() + num3;
           const _setTimeout2 = setTimeout;
-          const result = obj.set(tmp, setTimeout(f96389, num3));
+          const result = obj.set(tmp, setTimeout(f96442, num3));
         }
       }
     }
@@ -82,7 +82,7 @@ const f96389 = () => {
         const _Date2 = Date;
         closure_3 = Date.now() + num5;
         const _setTimeout = setTimeout;
-        const result1 = obj.set(tmp, setTimeout(f96389, num5));
+        const result1 = obj.set(tmp, setTimeout(f96442, num5));
       }
     } else {
       releaseConjurePreviewFrame(closure_0);
@@ -187,7 +187,7 @@ export function releaseConjurePreviewFrameHold(previewAppId, projectId1, current
       let _Date = Date;
       map1 = Date.now() + num;
       let _setTimeout = setTimeout;
-      let result = obj3.set(previewAppId, setTimeout(f96389, num));
+      let result = obj3.set(previewAppId, setTimeout(f96442, num));
     }
   }
 }
@@ -218,6 +218,6 @@ export function scheduleConjurePreviewFrameRelease(arg0, arg1) {
     const _Date = Date;
     map1 = Date.now() + num;
     const _setTimeout = setTimeout;
-    const result = obj.set(arg0, setTimeout(f96389, num));
+    const result = obj.set(arg0, setTimeout(f96442, num));
   }
 }

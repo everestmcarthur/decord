@@ -1,24 +1,24 @@
-// Module ID: 18938
-// Function ID: 18939
+// Module ID: 18943
+// Function ID: 18944
 // Name: HappeningNowCardActivitySubtitle
-// Dependencies: [19, 17, 5250, 21, 5398, 504, 6023, 18042, 9459, 5788, 1114, 9093, 10846, 2]
+// Dependencies: [19, 17, 5250, 21, 5398, 504, 6023, 18047, 9460, 5788, 1114, 9093, 10847, 2]
 // Exports: HappeningNowActivityCardSubtitle, HappeningNowVoiceCardSubtitle
 
-// Module 18938 (HappeningNowCardActivitySubtitle)
+// Module 18943 (HappeningNowCardActivitySubtitle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import isStreamingDefault from "isStreaming" /* 9093 */;
-import HappeningNowCard from "HappeningNowCard" /* 18042 */;
+import HappeningNowCard from "HappeningNowCard" /* 18047 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const getChannelA11yLabelDefault = tmp4(9459);
+const getChannelA11yLabelDefault = tmp4(9460);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles({ cardDetails: { marginTop: 2, flexDirection: "row", alignItems: "center" } });
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
   const obj = voiceState(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(voiceState.channelId));
   useChannelNameDefault(stateFromStores);
-  const HappeningNowCardSubtitle = voiceState(18042).HappeningNowCardSubtitle;
+  const HappeningNowCardSubtitle = voiceState(18047).HappeningNowCardSubtitle;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
     getChannelA11yLabelDefault(obj3);
@@ -82,7 +82,7 @@ export function HappeningNowActivityCardSubtitle(activity) {
         }
         name2 = activity.name;
       } else {
-        if (tmp5(10846)(activity)) {
+        if (tmp5(10847)(activity)) {
           if (null != activity.details) {
             if (null != activity.state) {
               const _HermesInternal = HermesInternal;

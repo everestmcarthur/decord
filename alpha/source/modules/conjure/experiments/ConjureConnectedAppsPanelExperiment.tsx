@@ -1,10 +1,10 @@
-// Module ID: 12324
-// Function ID: 12325
+// Module ID: 12335
+// Function ID: 12336
 // Name: ConjureConnectedAppsPanelExperiment
 // Dependencies: [1456, 504, 2]
 // Exports: isConjureConnectedAppsPanelEnabled, useIsConjureConnectedAppsPanelEnabled
 
-// Module 12324 (ConjureConnectedAppsPanelExperiment)
+// Module 12335 (ConjureConnectedAppsPanelExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

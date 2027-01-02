@@ -1,18 +1,18 @@
-// Module ID: 18822
-// Function ID: 18823
+// Module ID: 18827
+// Function ID: 18828
 // Name: VerifyPhone
-// Dependencies: [5, 32, 19, 18796, 18797, 1071, 21, 18793, 18811, 5935, 7582, 1114, 7615, 18823, 7616, 2]
+// Dependencies: [5, 32, 19, 18801, 18802, 1071, 21, 18798, 18816, 5935, 7582, 1114, 7615, 18828, 7616, 2]
 // Exports: default
 
-// Module 18822 (VerifyPhone)
+// Module 18827 (VerifyPhone)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18796 */;
-import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18823 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18801 */;
+import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18828 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationConstants from "RegistrationConstants" /* 18797 */;
+import RegistrationConstants from "RegistrationConstants" /* 18802 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4, closure_3;
@@ -53,8 +53,8 @@ export default function VerifyPhone(phone) {
   [tmp6, c6] = _slicedToArray(react.useState(false), 2);
   const tmp5 = _slicedToArray(react.useState(false), 2);
   let closure_7 = react.useRef(false);
-  const context = react.useContext(phone(18793).TrackRegistrationContext);
-  const tmp8 = onPhoneTokenReceived(18811);
+  const context = react.useContext(phone(18798).TrackRegistrationContext);
+  const tmp8 = onPhoneTokenReceived(18816);
   tmp8(closure_7(sourceState));
   const items = [context];
   const effect = react.useEffect(() => {
@@ -88,7 +88,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ export default function VerifyPhone(phone) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp41) {
         closure_3 = tmp41;
@@ -186,7 +186,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -217,7 +217,7 @@ export default function VerifyPhone(phone) {
         } else {
           _undefined(false);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         c3 = 3;

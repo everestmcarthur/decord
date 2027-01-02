@@ -1,10 +1,10 @@
-// Module ID: 10109
-// Function ID: 10110
+// Module ID: 10110
+// Function ID: 10111
 // Name: useRefocusOrLaunchActivity
-// Dependencies: [5, 19, 5579, 5249, 5580, 7836, 504, 10110, 10121, 11220, 2]
+// Dependencies: [5, 19, 5579, 5249, 5580, 7836, 504, 10111, 10122, 11220, 2]
 // Exports: default
 
-// Module 10109 (useRefocusOrLaunchActivity)
+// Module 10110 (useRefocusOrLaunchActivity)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -45,7 +45,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -113,7 +113,7 @@ export default function useRefocusOrLaunchActivity(applicationId) {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp22) {
         runBeforeLaunchAttempt = tmp22;
         if (0 === c3) {

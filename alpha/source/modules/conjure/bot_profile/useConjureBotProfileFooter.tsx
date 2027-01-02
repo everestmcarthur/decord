@@ -1,16 +1,16 @@
-// Module ID: 16375
-// Function ID: 16376
+// Module ID: 16379
+// Function ID: 16380
 // Name: useConjureBotProfileFooter
-// Dependencies: [11360, 9927, 14499, 2]
+// Dependencies: [11360, 9928, 14503, 2]
 // Exports: default
 
-// Module 16375 (useConjureBotProfileFooter)
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9927 */;
+// Module 16379 (useConjureBotProfileFooter)
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9928 */;
 import useCanShowConjureContextualEntryPointDefault from "useCanShowConjureContextualEntryPoint" /* 11360 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const useConjureAppCreatorDefault = tmp(14499);
+const useConjureAppCreatorDefault = tmp(14503);
 const ConjureBotProfileFooter = "ConjureBotProfileFooter";
 const result = size.fileFinishedImporting("modules/conjure/bot_profile/useConjureBotProfileFooter.tsx");
 

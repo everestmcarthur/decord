@@ -1,9 +1,9 @@
-// Module ID: 16386
-// Function ID: 16387
+// Module ID: 16390
+// Function ID: 16391
 // Name: BotUserProfileContent
-// Dependencies: [5, 19, 17, 1392, 7888, 7820, 21, 9075, 16378, 16384, 9094, 504, 6022, 5599, 13794, 13806, 11529, 9081, 15417, 9073, 8984, 7869, 6116, 16385, 1662, 16387, 9091, 15405, 5835, 15416, 2128, 15418, 1114, 16418, 16419, 11244, 16420, 5940, 6962, 575, 5974, 8192, 16421, 15430, 16477, 7865, 16478, 16481, 2]
+// Dependencies: [5, 19, 17, 1392, 7888, 7820, 21, 9075, 16382, 16388, 9094, 504, 6022, 5599, 13801, 13813, 11535, 9081, 15421, 9073, 8984, 7869, 6116, 16389, 1662, 16391, 9091, 15409, 5835, 15420, 2128, 15422, 1114, 16422, 16423, 11244, 16424, 5940, 6962, 575, 5974, 8192, 16425, 15434, 16481, 7865, 16482, 16485, 2]
 
-// Module 16386 (BotUserProfileContent)
+// Module 16390 (BotUserProfileContent)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -77,8 +77,8 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
   ({ disableMessage, scrollPosition } = user);
   const tmp3 = channel(9075)();
   const tmp4 = ACTION_SHEET_MAX_WIDTH;
-  const tmp5 = channel(16378)(ACTION_SHEET_MAX_WIDTH);
-  const tmp6 = channel(16384)({ scrollPosition, bannerHeight: tmp5 });
+  const tmp5 = channel(16382)(ACTION_SHEET_MAX_WIDTH);
+  const tmp6 = channel(16388)({ scrollPosition, bannerHeight: tmp5 });
   const bannerAnimatedStyle = tmp6.bannerAnimatedStyle;
   ({ bannerImageAnimatedStyle, contentAnimatedStyle, blurAnimatedProps, showBlur } = tmp6);
   let obj = user(9094);
@@ -103,9 +103,9 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
   if (displayProfile != null) {
     application = displayProfile.application;
   }
-  let result = tmp(13794)(application);
+  let result = tmp(13801)(application);
   guild_id = undefined;
-  const tmpResult7 = tmp(13806);
+  const tmpResult7 = tmp(13813);
   const tmpResult1Result = tmpResult7(channel);
   if (channel != null) {
     guild_id = channel.guild_id;
@@ -121,10 +121,10 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
       return {};
     }
   }, items1);
-  const tmp7Result = user(11529);
+  const tmp7Result = user(11535);
   const subscribeGuildMembers = tmp7Result.useSubscribeGuildMembers(memo, "BotUserProfileContent");
   const tmp21 = tmp(9081)(displayProfile);
-  const tmp22 = tmp(15417)(user.id);
+  const tmp22 = tmp(15421)(user.id);
   ({ primaryColor, theme, secondaryColor } = tmp(9073)({ user, displayProfile }));
   tmp(9073)({ user, displayProfile });
   const tmp7Result3 = user(8984);
@@ -133,8 +133,8 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
   if (null != user) {
     if (null != stateFromStores) {
       let obj3 = { user, displayProfile, bannerHeight: tmp5, bannerAnimatedStyle, bannerImageAnimatedStyle, blurAnimatedProps, showBlur };
-      const items2 = [closure_9(tmp(16385), obj3), , ];
-      let obj4 = { style: items3, children: closure_9(tmp(16387), obj5) };
+      const items2 = [closure_9(tmp(16389), obj3), , ];
+      let obj4 = { style: items3, children: closure_9(tmp(16391), obj5) };
       items3 = [tmp3.bannerButtons, bannerAnimatedStyle];
       View = tmp(1662).View;
       obj5 = { user, currentUser: stateFromStores, application, displayProfile, channel };
@@ -167,7 +167,7 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
               ActionSheetActionCreatorsDefault;
               const obj = { user, guildId: guild_id, channelId: id };
               id = undefined;
-              const tmp2 = asyncRequire(15416, dependencyMap.paths);
+              const tmp2 = asyncRequire(15420, dependencyMap.paths);
               if (channel != null) {
                 id = channel.id;
               }
@@ -177,11 +177,11 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
         emojiOnlyStyle: null
       };
       ({ customStatusBubble: obj9.style, emojiOnlyCustomStatusBubble: obj9.emojiOnlyStyle } = tmp3);
-      items6 = [closure_9(tmp(15405), obj12), , ];
+      items6 = [closure_9(tmp(15409), obj12), , ];
       const obj13 = { style: tmp3.primaryInfo, children: items7 };
       const obj14 = { user, guildId: guild_id, displayName: name, pronouns, badges: tmp21, badgeContainerBackground: containerBackground, displayNameAccessibilityHint: intl.string(user(1114).t.y5MwJy), onPressDisplayName: handleCopyUsername, onPressUserTag: handleCopyUsername, onPressPronouns: handlePressPronouns, showBadgeToastOnPress: true };
       pronouns = undefined;
-      const tmpResult8 = tmp(15418);
+      const tmpResult8 = tmp(15422);
       if (displayProfile != null) {
         pronouns = displayProfile.pronouns;
       }
@@ -200,10 +200,10 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
       intl = tmp7(1114).intl;
       items7 = [closure_9(tmpResult8, obj14), , ];
       const obj15 = { user };
-      items7[1] = closure_9(tmp(16418), obj15);
+      items7[1] = closure_9(tmp(16422), obj15);
       const obj16 = { style: tmp3.primaryButtons, maxWidth: tmp4, primaryButton: tmp43Result, secondaryButton: closure_9(Button, obj18) };
       tmp43Result = undefined;
-      const tmpResult9 = tmp(16419);
+      const tmpResult9 = tmp(16423);
       if (null != application) {
         if (tmpResult1Result) {
           const tmp7Result4 = user(11244);
@@ -211,7 +211,7 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
         }
         if (result) {
           const obj17 = { application, botUserId: user.id, channel: tmp34, guildId: tmp35 };
-          const tmpResult10 = tmp(16420);
+          const tmpResult10 = tmp(16424);
           tmp43Result = tmp43(tmpResult10, obj17);
           tmp34 = channel;
           tmp35 = guild_id;
@@ -239,7 +239,7 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 let c3;
@@ -286,7 +286,7 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
                       c3 = 0;
                     }
                     c5 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } catch (tmp13) {
                   navigationReplace = tmp13;
@@ -318,18 +318,18 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
         const obj21 = { style: tmp3.cards, children: items9 };
         const obj23 = { backgroundColor: containerBackground };
         items8[1] = obj23;
-        items9 = [closure_9(tmp(16421), obj22), , , , ];
+        items9 = [closure_9(tmp(16425), obj22), , , , ];
         const obj24 = { userId: user.id, displayProfile, channel };
-        items9[1] = closure_9(tmp(15430), obj24);
+        items9[1] = closure_9(tmp(15434), obj24);
         const obj25 = { user, guildId: guild_id };
-        items9[2] = closure_9(tmp(16477), obj25);
+        items9[2] = closure_9(tmp(16481), obj25);
         let tmp41Result = null != guild_id;
         if (tmp41Result) {
           const obj26 = { userId: user.id, guildId: guild_id };
           const items10 = [closure_9(tmp(7865), obj26), ];
           const obj27 = { user, currentUser: stateFromStores, guildId: guild_id, channelId: id1, showUserProfile: showUserProfileActionSheet };
           id1 = undefined;
-          const tmpResult12 = tmp(16478);
+          const tmpResult12 = tmp(16482);
           if (channel != null) {
             id1 = channel.id;
           }
@@ -339,7 +339,7 @@ const memoResult = react.memo(function BotUserProfileContent(user) {
         }
         items9[3] = tmp41Result;
         const obj29 = { userId: user.id, onBack: showUserProfileActionSheet };
-        items9[4] = closure_9(tmp(16481), obj29);
+        items9[4] = closure_9(tmp(16485), obj29);
         tmp41Result2 = tmp41(tmp28, obj21);
       }
       const obj30 = { children: items2 };

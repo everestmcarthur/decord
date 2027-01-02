@@ -1,9 +1,9 @@
-// Module ID: 9401
-// Function ID: 9402
+// Module ID: 9402
+// Function ID: 9403
 // Name: CreateChannelActionCreators
 // Dependencies: [6266, 1071, 1081, 572, 5773, 1267, 5261, 1289, 7787, 7782, 8204, 2]
 
-// Module 9401 (CreateChannelActionCreators)
+// Module 9402 (CreateChannelActionCreators)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

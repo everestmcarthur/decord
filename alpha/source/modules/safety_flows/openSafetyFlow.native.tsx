@@ -1,10 +1,10 @@
-// Module ID: 21505
-// Function ID: 21506
+// Module ID: 21518
+// Function ID: 21519
 // Name: openSafetyFlow
-// Dependencies: [5, 5244, 1071, 21506, 15884, 20952, 5974, 20893, 21507, 21508, 2128, 2]
+// Dependencies: [5, 5244, 1071, 21519, 15888, 20965, 5974, 20906, 21520, 21521, 2128, 2]
 // Exports: openSafetyFlow
 
-// Module 21505 (openSafetyFlow)
+// Module 21518 (openSafetyFlow)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
@@ -85,7 +85,7 @@ let obj = function _openSafetyFlow() {
       } else {
         c5 = 0;
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else if (arg0 === 1) {
       c7 = 3;
@@ -100,7 +100,7 @@ let obj = function _openSafetyFlow() {
       if (null == task) {
         c5 = 0;
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } else {
         let initialScreen = getInitialScreenForTask(task);
         const pushLazy2 = closure_131_1(closure_131_2[6]).pushLazy;
@@ -111,7 +111,7 @@ let obj = function _openSafetyFlow() {
         c5 = 0;
       }
     }
-    await "JSON";
+    await "Icon";
     initialScreen = tmp;
     task = tmp4;
     let obj5 = closure_0;
@@ -119,7 +119,7 @@ let obj = function _openSafetyFlow() {
       obj5 = {};
     }
     requiredAction = obj5.requiredAction;
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

@@ -1,11 +1,11 @@
-// Module ID: 16310
-// Function ID: 16311
+// Module ID: 16314
+// Function ID: 16315
 // Name: LocalAppDetectionUtils
-// Dependencies: [5, 6077, 1071, 16309, 1363, 6108, 1259, 572, 2]
+// Dependencies: [5, 6077, 1071, 16313, 1363, 6108, 1259, 572, 2]
 // Exports: detectLocalApps
 
-// Module 16310 (LocalAppDetectionUtils)
-import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16309 */;
+// Module 16314 (LocalAppDetectionUtils)
+import LocalAppDetectionTypes from "LocalAppDetectionTypes" /* 16313 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConsentStore from "ConsentStore" /* 6077 */;
 import Constants from "Constants" /* 1071 */;
@@ -68,7 +68,7 @@ let obj = function _detectLocalApps() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         while (true) {
@@ -115,7 +115,7 @@ let obj = function _detectLocalApps() {
               let obj7 = { type: "LOCAL_APP_DETECTION_COMPLETE", result };
               let dispatchResult = obj6.dispatch(obj7);
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (1 === tmp5) {
             c6 = 0;

@@ -1,7 +1,7 @@
 // Module ID: 11261
 // Function ID: 11262
 // Name: joinFrameActivity
-// Dependencies: [5, 2174, 5250, 5591, 5580, 1071, 11221, 572, 11226, 5581, 11262, 10120, 1114, 11258, 11263, 11265, 10115, 6080, 11266, 11043, 7956, 8192, 11267, 2]
+// Dependencies: [5, 2174, 5250, 5591, 5580, 1071, 11221, 572, 11226, 5581, 11262, 10121, 1114, 11258, 11263, 11265, 10116, 6080, 11266, 11044, 7956, 8192, 11267, 2]
 // Exports: default
 
 // Module 11261 (joinFrameActivity)
@@ -48,7 +48,7 @@ let obj = function _joinFrameActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c8;
@@ -106,7 +106,7 @@ let obj = function _joinFrameActivity() {
                 };
                 preferredChannelId = 1;
                 c10 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "Set", done: true };
               }
               break;
             }
@@ -474,7 +474,7 @@ obj = function _getVoiceChannelAppChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -564,7 +564,7 @@ obj = function _getActivityChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -591,7 +591,7 @@ obj = function _getActivityChannelId() {
         } else if (1 === c3) {
           c4 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

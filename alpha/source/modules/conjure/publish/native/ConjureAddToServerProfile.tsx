@@ -1,10 +1,10 @@
-// Module ID: 19714
-// Function ID: 19715
+// Module ID: 19726
+// Function ID: 19727
 // Name: ConjureAddToServerProfile
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 5926, 6117, 11170, 1114, 4499, 6122, 10251, 7025, 11188, 6868, 11175, 11153, 9436, 5553, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 5926, 6117, 11170, 1114, 4499, 6122, 10252, 7025, 11188, 6868, 11175, 11153, 9437, 5553, 2]
 // Exports: default
 
-// Module 19714 (ConjureAddToServerProfile)
+// Module 19726 (ConjureAddToServerProfile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -239,7 +239,7 @@ export default function ConjureAddToServerProfile(review) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -293,7 +293,7 @@ export default function ConjureAddToServerProfile(review) {
           c3 = 0;
           closure_129_3(false);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp40) {
         identity = tmp40;

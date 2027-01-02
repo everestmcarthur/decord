@@ -1,16 +1,16 @@
-// Module ID: 19633
-// Function ID: 19634
+// Module ID: 19658
+// Function ID: 19659
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 5262, 5330, 8053, 5552, 1071, 1114, 4499, 7993, 11090, 15740, 5553, 504, 2]
+// Dependencies: [32, 5, 19, 5262, 5330, 8053, 5552, 1071, 1114, 4499, 7993, 11090, 15744, 5553, 504, 2]
 // Exports: conjurePreviewBotInstallFailedMessage, default, retryConjurePreviewBot
 
-// Module 19633 (useConjurePreviewBot)
+// Module 19658 (useConjurePreviewBot)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
 import useConjurePublishAction from "useConjurePublishAction" /* 11090 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15740 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15744 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -38,7 +38,7 @@ let obj = function _retryConjurePreviewBot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

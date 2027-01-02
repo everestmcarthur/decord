@@ -1,10 +1,10 @@
-// Module ID: 17714
-// Function ID: 17715
+// Module ID: 17719
+// Function ID: 17720
 // Name: BountyRewardClaimErrorUtils
 // Dependencies: [1114, 2]
 // Exports: resolveBountyRewardClaimErrorMessage
 
-// Module 17714 (BountyRewardClaimErrorUtils)
+// Module 17719 (BountyRewardClaimErrorUtils)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

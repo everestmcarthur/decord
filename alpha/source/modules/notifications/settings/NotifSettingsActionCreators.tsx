@@ -1,17 +1,17 @@
-// Module ID: 18781
-// Function ID: 18782
+// Module ID: 18786
+// Function ID: 18787
 // Name: NotifSettingsActionCreators
-// Dependencies: [5, 16234, 1071, 3, 572, 1236, 16235, 1289, 16237, 1088, 16248, 16233, 2]
+// Dependencies: [5, 16238, 1071, 3, 572, 1236, 16239, 1289, 16241, 1088, 16252, 16237, 2]
 // Exports: schedulePersistPendingEditsIfNeeded, updateNotifSettingRadioValue, updateNotifSettingToggleValue
 
-// Module 18781 (NotifSettingsActionCreators)
+// Module 18786 (NotifSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 16233 */;
-import notification_settings from "notification_settings" /* 16235 */;
-import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16248 */;
+import settings_NotifSettingsUtils from "settings/NotifSettingsUtils" /* 16237 */;
+import notification_settings from "notification_settings" /* 16239 */;
+import DeclarativeNotificationSettingsRedesignExperiment from "DeclarativeNotificationSettingsRedesignExperiment" /* 16252 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16234 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16238 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -46,7 +46,7 @@ let obj = function _persistPendingEdit() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c7;
@@ -92,7 +92,7 @@ let obj = function _persistPendingEdit() {
                 logger.log("Unable to take ownership of notification settings apply");
                 skipEdit(pendingEdit);
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 const obj13 = require("user_settings/UserSettingsUtils");
                 const protoToB64Result = obj13.protoToB64(require("notification_settings").DeclarativeSettings, pendingEdit.partialSettings);
@@ -114,7 +114,7 @@ let obj = function _persistPendingEdit() {
                 logger.log("Not persisting proto because there is nothing to change");
                 skipEdit(pendingEdit);
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
           }
@@ -125,7 +125,7 @@ let obj = function _persistPendingEdit() {
             let body = versions;
             if (closure_133_4.applyingEdit !== pendingEdit) {
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               status = closure_133_0;
               let tmp45;
@@ -191,7 +191,7 @@ let obj = function _persistPendingEdit() {
             if (closure_133_4.applyingEdit !== pendingEdit) {
               c7 = 0;
               c9 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               resetAnyPending = status.declarative_settings_out_of_date;
               const tmp114 = resetAnyPending;
@@ -248,7 +248,7 @@ let obj = function _persistPendingEdit() {
           }
         }
         c9 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp100) {
         versions = tmp100;
         if (0 === c7) {
@@ -275,7 +275,7 @@ obj = function _reload() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;

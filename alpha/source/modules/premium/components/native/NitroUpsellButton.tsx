@@ -1,9 +1,9 @@
-// Module ID: 10278
-// Function ID: 10279
+// Module ID: 10279
+// Function ID: 10280
 // Name: NitroUpsellButton
 // Dependencies: [19, 5399, 21, 504, 5940, 8917, 575, 2]
 
-// Module 10278 (NitroUpsellButton)
+// Module 10279 (NitroUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

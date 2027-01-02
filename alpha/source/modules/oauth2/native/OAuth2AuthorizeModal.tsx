@@ -1,7 +1,7 @@
 // Module ID: 8074
 // Function ID: 8075
 // Name: OAuth2AuthorizeModal
-// Dependencies: [19, 17, 21, 5398, 575, 8075, 1637, 1662, 5937, 7032, 1114, 13569, 7107, 5926, 7791, 15722, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8075, 1637, 1662, 5937, 7032, 1114, 13578, 7107, 5926, 7791, 15726, 2]
 // Exports: default
 
 // Module 8074 (OAuth2AuthorizeModal)
@@ -113,7 +113,7 @@ export default function OAuth2AuthorizeModal(arg0) {
   };
   if (null != tmp4.backStep) {
     const obj7 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    const ArrowSmallLeftIcon = tmp5(13569).ArrowSmallLeftIcon;
+    const ArrowSmallLeftIcon = tmp5(13578).ArrowSmallLeftIcon;
     tmp13Result = tmp13(ArrowSmallLeftIcon, obj7);
   } else {
     const obj8 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
@@ -133,7 +133,7 @@ export default function OAuth2AuthorizeModal(arg0) {
   const obj12 = { bottom: true, style: tmp.contentContainer, children: closure_5(tmp2Result, obj13) };
   const SafeAreaPaddingView = tmp5(7791).SafeAreaPaddingView;
   obj13 = { onScroll: callback, centerContent: true };
-  tmp2Result = tmp2(15722);
+  tmp2Result = tmp2(15726);
   const merged = Object.assign(tmp4);
   items6[1] = closure_5(SafeAreaPaddingView, obj12);
   return closure_6(View, obj3);

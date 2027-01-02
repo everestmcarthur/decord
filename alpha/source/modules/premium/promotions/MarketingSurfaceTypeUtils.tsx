@@ -1,11 +1,11 @@
-// Module ID: 9834
-// Function ID: 9835
+// Module ID: 9835
+// Function ID: 9836
 // Name: MarketingSurfaceTypeUtils
-// Dependencies: [9835, 2]
+// Dependencies: [9836, 2]
 // Exports: classifyMarketingSurfaceType, isMarketingSurface
 
-// Module 9834 (MarketingSurfaceTypeUtils)
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9835 */;
+// Module 9835 (MarketingSurfaceTypeUtils)
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9836 */;
 import size from "module_2" /* 2 */;
 
 function isMarketingSurfaceType(items) {

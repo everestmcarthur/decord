@@ -1,13 +1,13 @@
-// Module ID: 14060
-// Function ID: 14061
+// Module ID: 14067
+// Function ID: 14068
 // Name: useVoicePanelDockLevelProps
-// Dependencies: [19, 5250, 2140, 5302, 6247, 14061, 1071, 12290, 504, 14062, 14063, 2]
+// Dependencies: [19, 5250, 2140, 5302, 6247, 14068, 1071, 12301, 504, 14069, 14070, 2]
 // Exports: useVoicePanelDockGlowLevelProps, useVoicePanelDockSpeakerLevelProps
 
-// Module 14060 (useVoicePanelDockLevelProps)
+// Module 14067 (useVoicePanelDockLevelProps)
 import Constants from "Constants" /* 1071 */;
 import MediaEngineStore2 from "MediaEngineStore" /* 2140 */;
-import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 14061 */;
+import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 14068 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -34,13 +34,13 @@ export function useVoicePanelDockGlowLevelProps() {
   let voiceChannelId;
   let obj = react;
   const context = react.useContext(closure_9);
-  const obj2 = num2(12290);
+  const obj2 = num2(12301);
   const shouldAnimateSpeakerLevels = obj2.useShouldAnimateSpeakerLevels("VoicePanelDock");
   const items = [SelectedChannelStore, ChannelStore];
   const obj3 = num2(504);
   const stateFromStores = obj3.useStateFromStores(items, () => channel.getChannel(voiceChannelId.getVoiceChannelId()));
-  const obj4 = num2(14062);
-  const mute = obj4.createMuteHandler(floorDb(14063)(stateFromStores)).mute;
+  const obj4 = num2(14069);
+  const mute = obj4.createMuteHandler(floorDb(14070)(stateFromStores)).mute;
   const items1 = [MediaEngineStore, SpeakingStore];
   const obj5 = num2(504);
   const stateFromStoresObject = obj5.useStateFromStoresObject(items1, () => {

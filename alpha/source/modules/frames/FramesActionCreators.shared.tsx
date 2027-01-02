@@ -1,16 +1,16 @@
-// Module ID: 10112
-// Function ID: 10113
+// Module ID: 10113
+// Function ID: 10114
 // Name: launchFrame
-// Dependencies: [32, 5, 5579, 5580, 5582, 8017, 8028, 10113, 572, 5588, 5581, 8029, 8018, 10115, 10120, 8040, 2]
+// Dependencies: [32, 5, 5579, 5580, 5582, 8017, 8028, 10114, 572, 5588, 5581, 8029, 8018, 10116, 10121, 8040, 2]
 // Exports: attachFrameHostWindow, attachFrameIframe, detachFrameHostWindow, detachFrameIframe, getPendingExplicitRefresh, launchFrame, refreshProxyTicket, resetFrameLayoutModes, setFrameRunsInBackground, setFrameUserMuted, updateFramePanelMode
 
-// Module 10112 (launchFrame)
+// Module 10113 (launchFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import getChannelIdForEmbeddedSurface from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import createProxyTicket2 from "createProxyTicket" /* 8029 */;
 import leaveFrame from "leaveFrame" /* 8040 */;
-import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10113 */;
+import leaveCurrentEmbeddedActivity from "leaveCurrentEmbeddedActivity" /* 10114 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -49,7 +49,7 @@ let obj = function _launchFrame() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -98,7 +98,7 @@ let obj = function _launchFrame() {
               message = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {
@@ -158,7 +158,7 @@ let obj = function _launchFrame() {
                         } else if (arg0 === 2) {
                           return { value, done: true };
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else {
                         try {
@@ -391,7 +391,7 @@ obj = function _refreshProxyTicket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;
@@ -422,7 +422,7 @@ obj = function _refreshProxyTicket() {
             value = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -511,7 +511,7 @@ obj = function _requestProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

@@ -1,10 +1,10 @@
-// Module ID: 19698
-// Function ID: 19699
+// Module ID: 19708
+// Function ID: 19709
 // Name: ConjureEditorIconButton
 // Dependencies: [109, 19, 17, 21, 575, 1662, 5398, 5945, 5946, 2]
 // Exports: default
 
-// Module 19698 (ConjureEditorIconButton)
+// Module 19708 (ConjureEditorIconButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

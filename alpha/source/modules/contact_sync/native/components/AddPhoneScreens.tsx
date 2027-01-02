@@ -1,18 +1,18 @@
-// Module ID: 14338
-// Function ID: 14339
+// Module ID: 14342
+// Function ID: 14343
 // Name: AddPhoneScreens
-// Dependencies: [5, 32, 19, 17, 1392, 14311, 21, 5398, 7109, 575, 1509, 5926, 1114, 7581, 7582, 14310, 563, 7574, 38, 7614, 7529, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 14315, 21, 5398, 7109, 575, 1509, 5926, 1114, 7581, 7582, 14314, 563, 7574, 38, 7614, 7529, 2]
 // Exports: AddPhoneScreen, VerifyPasswordScreen, VerifyPhoneScreen
 
-// Module 14338 (AddPhoneScreens)
+// Module 14342 (AddPhoneScreens)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7574 */;
 import AddPhoneDefault from "AddPhone" /* 7581 */;
 import PhoneActionCreators from "PhoneActionCreators" /* 7582 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14310 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 14311 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14314 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 14315 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -87,7 +87,7 @@ export function VerifyPhoneScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

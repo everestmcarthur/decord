@@ -1,13 +1,13 @@
-// Module ID: 12409
-// Function ID: 12410
+// Module ID: 12420
+// Function ID: 12421
 // Name: SafetyTipsSection
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 12410, 5926, 1114, 12414, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 12421, 5926, 1114, 12425, 2]
 // Exports: default
 
-// Module 12409 (SafetyTipsSection)
+// Module 12420 (SafetyTipsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import SafetyTipsRowDefault from "SafetyTipsRow" /* 12414 */;
+import SafetyTipsRowDefault from "SafetyTipsRow" /* 12425 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -30,7 +30,7 @@ export default function SafetyTipsContainer(safetyTips) {
   let showHeader = safetyTips.showHeader;
   const description = safetyTips.description;
   const tmp = closure_6();
-  let obj = { style: tmp.image, children: closure_4(safetyTips(12410).SafetyBookletSpotIllustration, {}) };
+  let obj = { style: tmp.image, children: closure_4(safetyTips(12421).SafetyBookletSpotIllustration, {}) };
   const Stack = safetyTips(5925).Stack;
   const items = [closure_4(View, obj), , ];
   const Stack2 = safetyTips(5925).Stack;

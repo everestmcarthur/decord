@@ -1,21 +1,21 @@
-// Module ID: 14287
-// Function ID: 14288
+// Module ID: 11556
+// Function ID: 11557
 // Name: VoiceMessageChat
-// Dependencies: [32, 19, 17, 5399, 13658, 13659, 21, 1662, 5398, 575, 1383, 5937, 5943, 5952, 5917, 6779, 5926, 2]
+// Dependencies: [32, 19, 17, 5399, 11557, 11493, 21, 1662, 5398, 575, 1383, 5937, 5943, 5952, 5917, 6779, 5926, 2]
 
-// Module 14287 (VoiceMessageChat)
+// Module 11556 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5937 */;
 import springPresets from "springPresets" /* 5943 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import utils_TimeUtils from "utils/TimeUtils" /* 6779 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13658 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 11557 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13659 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 11493 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
@@ -98,30 +98,32 @@ function WaveformBar(value) {
   items4 = [tmp.waveformBar, animatedStyle];
   return closure_13(sharedValue(tmp2[7]).View, obj5);
 }
-function ScrollingWaveform(waveform) {
-  let _undefined;
-  let c0;
-  let substr;
-  let tmp3;
-  waveform = waveform.waveform;
-  c0 = undefined;
-  const tmp = closure_17();
-  const tmp2 = _slicedToArray(react.useState(0), 2);
-  [tmp3, c0] = tmp2;
-  const obj = {
-    style: tmp.waveformContainer,
-    onLayout: react.useCallback((nativeEvent) => {
-      _undefined(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
-    }, []),
-    children: substr.map((item) => {
-      let tmp;
-      let tmp2;
-      [tmp, tmp2] = item;
-      return closure_1_13(WaveformBar, { value }, tmp2);
-    })
-  };
-  substr = waveform.slice(-tmp3);
-  return closure_13(closure_5, obj);
+class ScrollingWaveform {
+  constructor(waveform) {
+    let _undefined;
+    let c0;
+    let substr;
+    let tmp3;
+    waveform = waveform.waveform;
+    c0 = undefined;
+    const tmp = closure_17();
+    const tmp2 = _slicedToArray(react.useState(0), 2);
+    [tmp3, c0] = tmp2;
+    const obj = {
+      style: tmp.waveformContainer,
+      onLayout: react.useCallback((nativeEvent) => {
+        _undefined(Math.round(nativeEvent.nativeEvent.layout.width / 6) + 2);
+      }, []),
+      children: substr.map((item) => {
+        let tmp;
+        let tmp2;
+        [tmp, tmp2] = item;
+        return closure_1_13(WaveformBar, { value }, tmp2);
+      })
+    };
+    substr = waveform.slice(-tmp3);
+    return closure_13(closure_5, obj);
+  }
 }
 function VoiceMessageStoreWaveform() {
   useVoiceMessagesUIStore((waveformVersion) => waveformVersion.waveformVersion);
@@ -189,7 +191,7 @@ function VoiceMessageStoreDuration(animationValue) {
   const items1 = [first];
   const effect1 = react.useEffect(() => {
     let flash;
-    const f146847 = (arg0) => !arg0;
+    const f146451 = (arg0) => !arg0;
     if (null != flash) {
       if (flash !== constants.ENDED) {
         let num = 1000;
@@ -201,10 +203,10 @@ function VoiceMessageStoreDuration(animationValue) {
           num = num2;
         }
         flash = function flash() {
-          closure_5(f146847);
+          closure_5(f146451);
           const timeout = setTimeout(flash, num);
         };
-        closure_5(f146847);
+        closure_5(f146451);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {
@@ -314,7 +316,7 @@ str = undefined;
 if (PlatformUtils.isAndroid()) {
   str = "center";
 }
-let closure_17 = createStyles(obj);
+const authStore4 = createStyles(obj);
 let closure_18 = { code: "(function VoiceMessageChatTsx1(){let[animatedHeight,animatedWidth,animatedMargin]=this.__closure;return{height:animatedHeight.get(),width:animatedWidth.get(),marginRight:animatedMargin.get()};})" };
 let closure_22 = { WARN: 0, [0]: "WARN", REALLY_WARN: 1, [1]: "REALLY_WARN", ENDED: 2, [2]: "ENDED" };
 let closure_24 = { code: "(function VoiceMessageChatTsx2(){let[animationValue]=this.__closure;return{opacity:animationValue.get()};})" };
@@ -489,3 +491,4 @@ export const WAVE_WIDTH = 2;
 export const WAVE_PADDING = 4;
 export const WAVE_MIN_HEIGHT = 2;
 export const WAVEFORM_SCALE_FACTOR = 1.25;
+export { ScrollingWaveform };

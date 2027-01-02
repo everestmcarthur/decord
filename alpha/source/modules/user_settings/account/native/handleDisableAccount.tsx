@@ -1,11 +1,11 @@
-// Module ID: 17477
-// Function ID: 17478
+// Module ID: 17482
+// Function ID: 17483
 // Name: handleDisableAccount
-// Dependencies: [5, 5262, 1392, 17478, 1114, 7522, 5833, 17434, 2]
+// Dependencies: [5, 5262, 1392, 17483, 1114, 7522, 5833, 17439, 2]
 // Exports: default
 
-// Module 17477 (handleDisableAccount)
-import TeamActionCreatorsDefault from "TeamActionCreators" /* 17478 */;
+// Module 17482 (handleDisableAccount)
+import TeamActionCreatorsDefault from "TeamActionCreators" /* 17483 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -28,7 +28,7 @@ let obj = function _hasOwnedTeams() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c2;
@@ -159,7 +159,7 @@ obj = function _showAccountRemovalAlert() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -231,7 +231,7 @@ obj = function _showAccountRemovalAlert() {
             return obj;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp42) {
         c4 = 3;
@@ -287,14 +287,14 @@ obj = function _handleDisableAccount() {
       c4 = 0;
       c7 = false;
     }
-    await "JSON";
+    await "Icon";
     closure_2 = tmp;
     let closure_1 = tmp7;
     flag = closure_0;
     if (closure_0 === undefined) {
       flag = false;
     }
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

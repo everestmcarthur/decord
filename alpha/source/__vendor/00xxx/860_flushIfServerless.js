@@ -28,7 +28,7 @@ let obj = function _flushWithTimeout() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -74,7 +74,7 @@ let obj = function _flushWithTimeout() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp23) {
         closure_3 = tmp23;
@@ -177,12 +177,12 @@ obj = function _flushIfServerless() {
       obj = { value, done: true };
       return obj;
     }
-    await "JSON";
+    await "Icon";
     obj5 = closure_0;
     if (closure_0 === undefined) {
       obj5 = {};
     }
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

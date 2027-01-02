@@ -1,17 +1,18 @@
-// Module ID: 19667
-// Function ID: 19668
+// Module ID: 19676
+// Function ID: 19677
 // Name: conjurePreviewTabIcon
-// Dependencies: [5581, 6997, 6992, 13073, 10346, 8099, 12830, 2]
+// Dependencies: [5581, 6997, 6992, 13084, 10347, 8099, 12936, 12841, 2]
 // Exports: previewTabIcon
 
-// Module 19667 (conjurePreviewTabIcon)
+// Module 19676 (conjurePreviewTabIcon)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6992 */;
 import AppsIcon from "AppsIcon" /* 6997 */;
 import GameControllerIcon from "GameControllerIcon" /* 8099 */;
-import UserSquareIcon from "UserSquareIcon" /* 10346 */;
-import RobotIcon from "RobotIcon" /* 12830 */;
-import ActivitiesIcon from "ActivitiesIcon" /* 13073 */;
+import UserSquareIcon from "UserSquareIcon" /* 10347 */;
+import RobotIcon2 from "RobotIcon" /* 12841 */;
+import SlashBoxIcon from "SlashBoxIcon" /* 12936 */;
+import ActivitiesIcon from "ActivitiesIcon" /* 13084 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};
@@ -29,6 +30,12 @@ export function previewTabIcon(mode) {
   } else if ("overlay" === mode) {
     return GameControllerIcon.GameControllerIcon;
   } else if ("bot" === mode) {
-    return RobotIcon.RobotIcon;
+    let RobotIcon;
+    if (true === mode.commandsOnly) {
+      RobotIcon = SlashBoxIcon.SlashBoxIcon;
+    } else {
+      RobotIcon = RobotIcon2.RobotIcon;
+    }
+    return RobotIcon;
   }
 }

@@ -1,24 +1,24 @@
-// Module ID: 18790
-// Function ID: 18791
+// Module ID: 18795
+// Function ID: 18796
 // Name: MainNavigator
-// Dependencies: [32, 19, 17, 502, 18791, 1071, 21, 5398, 1383, 5355, 16162, 18792, 18793, 18850, 20150, 20157, 20189, 20221, 12712, 20286, 20287, 20290, 20294, 20296, 20328, 20334, 20335, 5992, 1507, 1635, 20336, 20347, 5786, 9285, 20351, 20432, 563, 10139, 5547, 7535, 12591, 20202, 20435, 20466, 14980, 20468, 10903, 2]
+// Dependencies: [32, 19, 17, 502, 18796, 1071, 21, 5398, 1383, 5355, 16166, 18797, 18798, 18855, 20163, 20170, 20202, 20234, 12723, 20299, 20300, 20303, 20307, 20309, 20341, 20347, 20348, 5992, 1507, 1635, 20349, 20360, 5786, 9285, 20364, 20445, 563, 10140, 5547, 7535, 12602, 20215, 20448, 20479, 14984, 20481, 10904, 2]
 // Exports: getChannelScreen
 
-// Module 18790 (MainNavigator)
+// Module 18795 (MainNavigator)
 import react_native from "react-native" /* 17 */;
 import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import ChatInputUtils from "ChatInputUtils" /* 5992 */;
-import StartupProfiler from "StartupProfiler" /* 12591 */;
-import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14980 */;
-import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16162 */;
-import NavigationConstants from "NavigationConstants" /* 18791 */;
-import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18792 */;
-import AutoAnalytics from "AutoAnalytics" /* 20150 */;
-import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20202 */;
-import LaunchPadContainerDefault from "LaunchPadContainer" /* 20435 */;
-import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20466 */;
+import StartupProfiler from "StartupProfiler" /* 12602 */;
+import GlobalStatusIndicatorDefault from "GlobalStatusIndicator" /* 14984 */;
+import createAccessibleNativeStackNavigatorDefault from "createAccessibleNativeStackNavigator" /* 16166 */;
+import NavigationConstants from "NavigationConstants" /* 18796 */;
+import createChatPanelNativeStackNavigatorDefault from "createChatPanelNativeStackNavigator" /* 18797 */;
+import AutoAnalytics from "AutoAnalytics" /* 20163 */;
+import VisualEffectViewTargetDefault from "VisualEffectViewTarget" /* 20215 */;
+import LaunchPadContainerDefault from "LaunchPadContainer" /* 20448 */;
+import ParentalConsentWarningBannerDefault from "ParentalConsentWarningBanner" /* 20479 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -38,7 +38,7 @@ let closure_12;
 let metroImportAll;
 let tmp2;
 let unpackModuleId;
-const getNavigationModalPresentationDefault = tmp2(10903);
+const getNavigationModalPresentationDefault = tmp2(10904);
 function getId(params) {
   return params.params.screenKey;
 }
@@ -202,11 +202,12 @@ const memoResult = react.memo(function StackNavigator() {
     let fn;
     let items1;
     let items2;
-    let obj12;
-    let obj18;
+    let obj10;
+    let obj13;
     let obj19;
     let obj2;
-    let obj25;
+    let obj20;
+    let obj26;
     let obj4;
     let obj9;
     let tmp6;
@@ -227,7 +228,7 @@ const memoResult = react.memo(function StackNavigator() {
       tmpResult = tmp(WrappedAutoAnalytics, {});
     }
     let items = [tmpResult, ];
-    let obj3 = { profile: tmp5(12591).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
+    let obj3 = { profile: tmp5(12602).Profiles.StackNavigator, children: tmp6(Navigator, obj4) };
     obj4 = {
       id: "root",
       screenOptions() {
@@ -309,28 +310,24 @@ const memoResult = react.memo(function StackNavigator() {
       }
     };
     items1[2] = tmp(closure_16.Screen, obj7);
-    const obj8 = {
-      name: "channel-secondary-view-chat",
-      getComponent: getChannelSecondaryViewChatComponent,
-      options() {
-        return stateFromStores(first[46])();
-      },
-      listeners: obj9
-    };
-    obj9 = { beforeRemove: resetChatKeyboard };
-    items1[3] = tmp(closure_16.Screen, obj8);
-    const obj10 = { name: "auth", getComponent: getAuthComponent, options };
-    items1[4] = tmp(closure_16.Screen, obj10);
+    const obj8 = { name: "channel-secondary-view-chat", getComponent: getChannelSecondaryViewChatComponent, options: obj9, listeners: obj10 };
     Screen = closure_16.Screen;
-    const obj11 = { name: "account-standing", getComponent: getAccountStanding, options: obj12 };
-    obj12 = { presentation: "fullScreenModal", gestureEnabled: false };
-    let merged = Object.assign(options);
-    items1[5] = tmp(Screen, obj11);
-    const obj13 = { name: "playable-game", getComponent: getPlayableGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
-    items1[6] = tmp(closure_16.Screen, obj13);
-    const obj14 = { name: "orbs-arcade-game", getComponent: getOrbsArcadeGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
-    items1[7] = tmp(closure_16.Screen, obj14);
-    const obj15 = {
+    obj9 = { gestureEnabled: true };
+    let merged = Object.assign(animation2);
+    obj10 = { beforeRemove: resetChatKeyboard };
+    items1[3] = tmp(Screen, obj8);
+    const obj11 = { name: "auth", getComponent: getAuthComponent, options };
+    items1[4] = tmp(closure_16.Screen, obj11);
+    const Screen2 = closure_16.Screen;
+    const obj12 = { name: "account-standing", getComponent: getAccountStanding, options: obj13 };
+    obj13 = { presentation: "fullScreenModal", gestureEnabled: false };
+    let merged1 = Object.assign(options);
+    items1[5] = tmp(Screen2, obj12);
+    const obj14 = { name: "playable-game", getComponent: getPlayableGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
+    items1[6] = tmp(closure_16.Screen, obj14);
+    const obj15 = { name: "orbs-arcade-game", getComponent: getOrbsArcadeGameComponent, options: { presentation: "fullScreenModal", animation: "slide_from_bottom", gestureEnabled: false, orientation: "portrait" } };
+    items1[7] = tmp(closure_16.Screen, obj15);
+    const obj16 = {
       name: "you",
       options() {
         let obj4;
@@ -364,9 +361,9 @@ const memoResult = react.memo(function StackNavigator() {
       },
       getComponent: getYouComponent
     };
-    items1[8] = tmp(closure_16.Screen, obj15);
-    const Screen2 = closure_16.Screen;
-    const obj16 = {
+    items1[8] = tmp(closure_16.Screen, obj16);
+    const Screen3 = closure_16.Screen;
+    const obj17 = {
       name: "friends",
       options(route) {
         let presentation;
@@ -399,6 +396,7 @@ const memoResult = react.memo(function StackNavigator() {
       getComponent: getFriendsNavigatorComponent
     };
     fn = undefined;
+    const tmp15 = animation2;
     const tmp5Result = PlatformUtils;
     if (!tmp5Result.isAndroid()) {
       fn = () => {
@@ -406,11 +404,11 @@ const memoResult = react.memo(function StackNavigator() {
         const timerId = setTimeout(() => closure_1_3(animation2.animation), closure_2_7.duration);
       };
     }
-    const obj17 = { children: tmp(tmp9, obj18) };
-    obj18 = { children: tmp6(tmp10, obj19) };
-    obj19 = { children: items };
-    items1[9] = tmp(Screen2, obj16);
-    const obj20 = {
+    const obj18 = { children: tmp(tmp9, obj19) };
+    obj19 = { children: tmp6(tmp10, obj20) };
+    obj20 = { children: items };
+    items1[9] = tmp(Screen3, obj17);
+    const obj21 = {
       name: "settings",
       options() {
         let obj2;
@@ -430,25 +428,25 @@ const memoResult = react.memo(function StackNavigator() {
       },
       getComponent: getSettingsComponent
     };
-    items1[10] = tmp(closure_16.Screen, obj20);
-    const obj21 = {
+    items1[10] = tmp(closure_16.Screen, obj21);
+    const obj22 = {
       name: "sidebar",
       getComponent: getChannelDetailsComponent,
       options() {
         return stateFromStores(first[46])({ lockOrientation: false });
       }
     };
-    items1[11] = tmp(closure_16.Screen, obj21);
-    const obj22 = { name: "message-requests", options: getNavigationModalPresentationDefault(), getComponent: getMessageRequestsComponent };
-    items1[12] = tmp(closure_16.Screen, obj22);
-    const obj23 = { name: "context-menu-commands", options: getNavigationModalPresentationDefault(), getComponent: getContextMenuCommandNavigatorComponent };
-    items1[13] = tmp(closure_16.Screen, obj23);
-    const obj24 = { name: "conjure", options: obj25, getComponent: getConjureHomeComponent };
-    const Screen3 = tmp14.Screen;
-    obj25 = { gestureEnabled: true };
-    let merged1 = Object.assign(animation2);
-    items1[14] = tmp(Screen3, obj24);
-    const obj26 = {
+    items1[11] = tmp(closure_16.Screen, obj22);
+    const obj23 = { name: "message-requests", options: getNavigationModalPresentationDefault(), getComponent: getMessageRequestsComponent };
+    items1[12] = tmp(closure_16.Screen, obj23);
+    const obj24 = { name: "context-menu-commands", options: getNavigationModalPresentationDefault(), getComponent: getContextMenuCommandNavigatorComponent };
+    items1[13] = tmp(closure_16.Screen, obj24);
+    const obj25 = { name: "conjure", options: obj26, getComponent: getConjureHomeComponent };
+    const Screen4 = tmp14.Screen;
+    obj26 = { gestureEnabled: true };
+    const merged2 = Object.assign(tmp15);
+    items1[14] = tmp(Screen4, obj25);
+    const obj27 = {
       name: "modal",
       getId(params) {
         return params.params.modal.key;
@@ -475,9 +473,9 @@ const memoResult = react.memo(function StackNavigator() {
       },
       getComponent: getModalComponent
     };
-    items1[15] = tmp(closure_16.Screen, obj26);
+    items1[15] = tmp(closure_16.Screen, obj27);
     items[1] = tmp(tmp2Result, obj3);
-    items2 = [tmp(tmp8, obj17), tmp5(20468).APP_EXTRA_COMPONENTS, tmp5(20468).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(20468).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
+    items2 = [tmp(tmp8, obj18), tmp5(20481).APP_EXTRA_COMPONENTS, tmp5(20481).APP_EXTRA_COMPONENTS_NEVER_FREEZE, tmp5(20481).APP_EXTRA_COMPONENTS_EXTERNAL_PIP];
     return tmp(tmp4, obj);
   }, items1);
 });

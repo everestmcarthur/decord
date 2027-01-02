@@ -1,12 +1,12 @@
-// Module ID: 16042
-// Function ID: 16043
+// Module ID: 16046
+// Function ID: 16047
 // Name: GuildBadgeSnow
-// Dependencies: [19, 21, 16024, 8277, 2]
+// Dependencies: [19, 21, 16028, 8277, 2]
 // Exports: GuildBadgeSnow
 
-// Module 16042 (GuildBadgeSnow)
+// Module 16046 (GuildBadgeSnow)
 import inlineStyles from "inlineStyles" /* 8277 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 16024 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16028 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

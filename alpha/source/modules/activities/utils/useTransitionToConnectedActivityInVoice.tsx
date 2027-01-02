@@ -1,10 +1,10 @@
-// Module ID: 20529
-// Function ID: 20530
+// Module ID: 20542
+// Function ID: 20543
 // Name: useTransitionToConnectedActivityInVoice
-// Dependencies: [5, 19, 5250, 5302, 1071, 5320, 11257, 11258, 10121, 1109, 2]
+// Dependencies: [5, 19, 5250, 5302, 1071, 5320, 11257, 11258, 10122, 1109, 2]
 // Exports: default
 
-// Module 20529 (useTransitionToConnectedActivityInVoice)
+// Module 20542 (useTransitionToConnectedActivityInVoice)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -43,7 +43,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -62,7 +62,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                   guild_id = undefined;
                   c3 = 1;
                   c4 = 1;
-                  return { value: "formatToPlainString", done: true };
+                  return { value: "Set", done: true };
                 }
               } else {
                 if (1 === c3) {
@@ -87,7 +87,7 @@ export default function useTransitionToConnectedActivityInVoice(onTransition) {
                       }
                     }
                     c4 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else if (arg0 === 1) {
                   c4 = 3;

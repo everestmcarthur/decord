@@ -1,10 +1,10 @@
-// Module ID: 19382
-// Function ID: 19383
+// Module ID: 19407
+// Function ID: 19408
 // Name: normalizeDeviceModel
 // Dependencies: [2]
 // Exports: normalizeDeviceModel
 
-// Module 19382 (normalizeDeviceModel)
+// Module 19407 (normalizeDeviceModel)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["system product name", "system manufacturer", "to be filled by oem", "default string", "not applicable", "none", "unknown", "oem"]);

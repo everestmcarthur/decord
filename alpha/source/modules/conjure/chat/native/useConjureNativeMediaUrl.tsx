@@ -1,10 +1,10 @@
-// Module ID: 19790
-// Function ID: 19791
+// Module ID: 19802
+// Function ID: 19803
 // Name: useConjureNativeMediaUrl
 // Dependencies: [5, 32, 19, 11210, 2]
 // Exports: useConjureNativeMediaUrl
 
-// Module 19790 (useConjureNativeMediaUrl)
+// Module 19802 (useConjureNativeMediaUrl)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -98,7 +98,7 @@ export function useConjureNativeMediaUrl(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -220,7 +220,7 @@ export function useConjureNativeMediaUrl(projectId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;

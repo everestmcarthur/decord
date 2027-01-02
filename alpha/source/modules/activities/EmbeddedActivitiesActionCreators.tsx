@@ -1,10 +1,10 @@
-// Module ID: 10167
-// Function ID: 10168
+// Module ID: 10168
+// Function ID: 10169
 // Name: EmbeddedActivitiesActionCreators
-// Dependencies: [32, 5, 10168, 2174, 5578, 12741, 502, 5250, 5262, 5330, 1392, 5591, 5249, 2153, 1071, 1368, 5245, 12378, 11026, 10110, 11271, 11269, 14850, 11251, 572, 14851, 8029, 8019, 12956, 8027, 6080, 6342, 2160, 5581, 11259, 13781, 2126, 13178, 11250, 11231, 1259, 11247, 13640, 6069, 14852, 5833, 1114, 11257, 11258, 1267, 5773, 5320, 10132, 5970, 1289, 8163, 6039, 6229, 8192, 8829, 5235, 5234, 2]
+// Dependencies: [32, 5, 10169, 2174, 5578, 12752, 502, 5250, 5262, 5330, 1392, 5591, 5249, 2153, 1071, 1368, 5245, 12389, 11027, 10111, 11271, 11269, 14854, 11251, 572, 14855, 8029, 8019, 12967, 8027, 6080, 6342, 2160, 5581, 11259, 13788, 2126, 13189, 11250, 11231, 1259, 11247, 13649, 6069, 14856, 5833, 1114, 11257, 11258, 1267, 5773, 5320, 10133, 5970, 1289, 8163, 6039, 6229, 8192, 8829, 5235, 5234, 2]
 // Exports: consumeRequestToReactToSeriousThermalState, dismissNewActivityIndicator, disregardSeriousThermalState, maybeDisconnectFromCurrentActivity, refreshProxyTicket, requestRespondToSeriousThermalState, runPrimaryAppCommandOrJoinEmbeddedActivity, sendEmbeddedActivityInvite, sendEmbeddedActivityInviteUser, updateActivityPanelMode, updateActivityPopoutWindowLayout, updateFocusedActivityLayout, uploadImageAttachment, validateTestMode
 
-// Module 10167 (EmbeddedActivitiesActionCreators)
+// Module 10168 (EmbeddedActivitiesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ApplicationConstants from "ApplicationConstants" /* 1368 */;
@@ -14,13 +14,13 @@ import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
 import createProxyTicket2 from "createProxyTicket" /* 8029 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10133 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10169 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12741 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12752 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -106,7 +106,7 @@ let obj = function _runPrimaryAppCommandOrJoinEmbeddedActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c16;
@@ -156,7 +156,7 @@ let obj = function _runPrimaryAppCommandOrJoinEmbeddedActivity() {
               PRIVATE_CHANNEL = undefined;
               c17 = 1;
               c18 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c17) {
             if (arg0 === 1) {
@@ -488,7 +488,7 @@ obj = function _maybeSendPrimaryAppCommand() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -528,7 +528,7 @@ obj = function _maybeSendPrimaryAppCommand() {
               user = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -799,7 +799,7 @@ obj = function _joinEmbeddedActivity() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -848,7 +848,7 @@ obj = function _joinEmbeddedActivity() {
             obj33 = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {
@@ -1094,7 +1094,7 @@ function stopEmbeddedActivity(showFeedback) {
         if ("" !== id) {
           const obj4 = { applicationId, instanceId: compositeInstanceId };
           compositeInstanceId = undefined;
-          const getEmbeddedActivityParticipantId = tmp7(10132).getEmbeddedActivityParticipantId;
+          const getEmbeddedActivityParticipantId = tmp7(10133).getEmbeddedActivityParticipantId;
           ChannelRTCParticipants;
           if (found != null) {
             compositeInstanceId = found.compositeInstanceId;
@@ -1124,7 +1124,7 @@ obj = function _uploadImageAttachment() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -1222,9 +1222,9 @@ obj = function _sendEmbeddedActivityInvite() {
       obj = closure_130_1(closure_130_2[57]);
       obj.sendInvite(c1, code.code, c3, c4);
     }
-    await "JSON";
+    await "Icon";
     ({ activityChannelId: c0, invitedChannelId: c1, applicationId: c2, location: c3, inviteAnalyticsMetadata: c4 } = closure_0);
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -1248,7 +1248,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -1280,7 +1280,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
             content = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -1340,7 +1340,7 @@ obj = function _sendEmbeddedActivityInviteUser() {
             const obj2 = closure_130_1(closure_130_2[57]);
             obj2.sendInvite(closure_7, code.code, c3, c4, content);
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         }
       } catch (tmp30) {
@@ -1364,7 +1364,7 @@ obj = function _validateTestMode() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -1434,7 +1434,7 @@ obj = function _refreshProxyTicket() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

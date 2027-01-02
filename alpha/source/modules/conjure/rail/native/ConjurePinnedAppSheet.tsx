@@ -1,19 +1,19 @@
-// Module ID: 19236
-// Function ID: 19237
+// Module ID: 19261
+// Function ID: 19262
 // Name: ConjurePinnedAppSheet
-// Dependencies: [19, 17, 21, 5398, 575, 5835, 11052, 15333, 7877, 1114, 4499, 11325, 5926, 7114, 7023, 7035, 6997, 11044, 6962, 11284, 11032, 13814, 15334, 11172, 10949, 11074, 15218, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5835, 9312, 15337, 7877, 1114, 4499, 11325, 5926, 7114, 7023, 7035, 6997, 11045, 6962, 11284, 11033, 13821, 15338, 11172, 10950, 11074, 15222, 2]
 // Exports: default
 
-// Module 19236 (ConjurePinnedAppSheet)
+// Module 19261 (ConjurePinnedAppSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import pinConjureApp from "pinConjureApp" /* 11044 */;
+import pinConjureApp from "pinConjureApp" /* 11045 */;
 import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11074 */;
 import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11325 */;
-import useConjureProjectInteractiveTargetsDefault from "useConjureProjectInteractiveTargets" /* 15333 */;
-import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15334 */;
+import useConjureProjectInteractiveTargetsDefault from "useConjureProjectInteractiveTargets" /* 15337 */;
+import ConjureSurfaceOrderSheet from "ConjureSurfaceOrderSheet" /* 15338 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -59,11 +59,11 @@ export default function ConjurePinnedAppSheet(project) {
   let obj8;
   project = project.project;
   const tmp = closure_7();
-  let obj = project(11052);
+  let obj = project(9312);
   let result = obj.projectHasFrameSurface(project);
-  let obj2 = project(11052);
+  let obj2 = project(9312);
   const projectHasBotSurfaceResult = obj2.projectHasBotSurface(project);
-  const obj3 = project(11052);
+  const obj3 = project(9312);
   const result1 = obj3.projectHasProfileWidgetSurface(project);
   const canReorder = useConjureProjectInteractiveTargetsDefault(project, { connect: false }).canReorder;
   const obj4 = { dismissAccessibilityLabel: intl.string(_modDef4499.OsD9T0), children: null };
@@ -95,7 +95,7 @@ export default function ConjurePinnedAppSheet(project) {
       };
       const TableRow4 = tmp2(7023).TableRow;
       intl5 = tmp2(1114).intl;
-      obj8 = { IconComponent: project(13814).ArrowsUpDownIcon };
+      obj8 = { IconComponent: project(13821).ArrowsUpDownIcon };
       TableRowIcon4 = tmp2(7035).TableRowIcon;
       tmp9Result = tmp9(TableRow4, obj7);
     }
@@ -128,7 +128,7 @@ export default function ConjurePinnedAppSheet(project) {
     };
     const TableRow6 = tmp2(7023).TableRow;
     intl7 = tmp2(1114).intl;
-    obj13 = { IconComponent: project(10949).SettingsIcon };
+    obj13 = { IconComponent: project(10950).SettingsIcon };
     TableRowIcon6 = tmp2(7035).TableRowIcon;
     items2[2] = closure_4(TableRow6, obj12);
     items1[2] = closure_5(TableRowGroup2, obj9);
@@ -146,7 +146,7 @@ export default function ConjurePinnedAppSheet(project) {
     };
     TableRow7 = tmp2(7023).TableRow;
     intl8 = tmp2(1114).intl;
-    obj16 = { IconComponent: project(15218).PinUprightSlashIcon };
+    obj16 = { IconComponent: project(15222).PinUprightSlashIcon };
     TableRowIcon7 = tmp2(7035).TableRowIcon;
     items1[3] = closure_4(TableRowGroup3, obj14);
     obj4.children = items1;

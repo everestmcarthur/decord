@@ -1,16 +1,16 @@
-// Module ID: 20290
-// Function ID: 20291
+// Module ID: 20303
+// Function ID: 20304
 // Name: ContextMenuCommandNavigator
-// Dependencies: [19, 21, 10893, 5398, 575, 9956, 7535, 12713, 9285, 1114, 20291, 20293, 2]
+// Dependencies: [19, 21, 10894, 5398, 575, 9957, 7535, 12724, 9285, 1114, 20304, 20306, 2]
 // Exports: default
 
-// Module 20290 (ContextMenuCommandNavigator)
+// Module 20303 (ContextMenuCommandNavigator)
 import nativeDefault from "native" /* 575 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12713 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12724 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10893 */;
+import NativeStackView from "NativeStackView" /* 10894 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

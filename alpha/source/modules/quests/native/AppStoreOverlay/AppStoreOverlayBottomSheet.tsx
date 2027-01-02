@@ -1,14 +1,14 @@
-// Module ID: 10081
-// Function ID: 10082
+// Module ID: 10082
+// Function ID: 10083
 // Name: AppStoreOverlayBottomSheet
-// Dependencies: [32, 19, 21, 5398, 1503, 8910, 5935, 9938, 6110, 10077, 10082, 7819, 7824, 7162, 2]
+// Dependencies: [32, 19, 21, 5398, 1503, 8910, 5935, 9939, 6110, 10078, 10083, 7819, 7824, 7162, 2]
 // Exports: default
 
-// Module 10081 (AppStoreOverlayBottomSheet)
+// Module 10082 (AppStoreOverlayBottomSheet)
 import openURLDefault from "openURL" /* 6110 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 10077 */;
-import AppStoreOverlayBody from "AppStoreOverlayBody" /* 10082 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 10078 */;
+import AppStoreOverlayBody from "AppStoreOverlayBody" /* 10083 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

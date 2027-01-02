@@ -1,17 +1,17 @@
-// Module ID: 11044
-// Function ID: 11045
+// Module ID: 11045
+// Function ID: 11046
 // Name: pinConjureApp
-// Dependencies: [5, 8009, 5552, 8001, 6117, 1114, 4499, 7996, 11045, 11047, 2128, 11048, 11049, 11052, 7908, 5966, 2]
+// Dependencies: [5, 8009, 5552, 8001, 6117, 1114, 4499, 7996, 11046, 11048, 2128, 11049, 11050, 9312, 7908, 5966, 2]
 // Exports: openConjurePinnedAppNative, pinConjureApp
 
-// Module 11044 (pinConjureApp)
+// Module 11045 (pinConjureApp)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import ConjureRailActionCreators from "ConjureRailActionCreators" /* 8001 */;
-import PinUprightIcon from "PinUprightIcon" /* 11045 */;
-import conjurePinnedAppUnread from "conjurePinnedAppUnread" /* 11048 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11049 */;
+import PinUprightIcon from "PinUprightIcon" /* 11046 */;
+import conjurePinnedAppUnread from "conjurePinnedAppUnread" /* 11049 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 11050 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjurePreviewSurfaceOrderStore from "ConjurePreviewSurfaceOrderStore" /* 8009 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -37,7 +37,7 @@ let obj = function _openConjureEditorScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -67,7 +67,7 @@ let obj = function _openConjureEditorScreen() {
         } else {
           value.default(closure_0, { entryPoint: "app_channel" });
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -93,7 +93,7 @@ obj = function _openConjurePinnedAppNative() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -207,7 +207,7 @@ obj = function _openConjurePinnedAppNative() {
           c4 = 0;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp55) {
         if (0 === c4) {
           c6 = 3;

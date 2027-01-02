@@ -1,11 +1,11 @@
-// Module ID: 9869
-// Function ID: 9870
+// Module ID: 9870
+// Function ID: 9871
 // Name: outbound_promotion_popover
-// Dependencies: [32, 1199, 9842, 2]
+// Dependencies: [32, 1199, 9843, 2]
 
-// Module 9869 (outbound_promotion_popover)
+// Module 9870 (outbound_promotion_popover)
 import _mod1199 from "module_1199" /* 1199 */;
-import theme_aware_asset from "theme_aware_asset" /* 9842 */;
+import theme_aware_asset from "theme_aware_asset" /* 9843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 17237
-// Function ID: 17238
+// Module ID: 17242
+// Function ID: 17243
 // Name: UserPrimaryGuildListBottomSheet
-// Dependencies: [32, 19, 17, 8617, 21, 5398, 1383, 575, 8904, 5432, 7023, 5835, 1114, 6874, 12426, 9579, 7116, 15246, 12, 5407, 15249, 15250, 7862, 7877, 7818, 5940, 7587, 7819, 5926, 7793, 8421, 2]
+// Dependencies: [32, 19, 17, 8617, 21, 5398, 1383, 575, 8904, 5432, 7023, 5835, 1114, 6874, 12437, 9580, 7116, 15250, 12, 5407, 15253, 15254, 7862, 7877, 7818, 5940, 7587, 7819, 5926, 7793, 8421, 2]
 // Exports: default
 
-// Module 17237 (UserPrimaryGuildListBottomSheet)
+// Module 17242 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import GuildIconDefault from "GuildIcon" /* 6874 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import _mod8421 from "module_8421" /* 8421 */;
 import GuildTagConstants from "GuildTagConstants" /* 8617 */;
-import GuildTagAnalytics from "GuildTagAnalytics" /* 15249 */;
-import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15250 */;
+import GuildTagAnalytics from "GuildTagAnalytics" /* 15253 */;
+import openGuildTagCreateFlowDefault from "openGuildTagCreateFlow" /* 15254 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -114,7 +114,7 @@ let closure_11 = react.memo(function Item(item) {
   } else {
     tmp11Result = null;
     if (showNoneIcon) {
-      const obj4 = { IconComponent: item(12426).DenyIcon };
+      const obj4 = { IconComponent: item(12437).DenyIcon };
       const Icon = tmp8(7023).TableRow.Icon;
       tmp11Result = tmp11(Icon, obj4);
     }
@@ -130,7 +130,7 @@ let closure_11 = react.memo(function Item(item) {
     const obj11 = { containerStyles: null, textStyle: null, guildTag: tag, guildBadge: guildTagBadgeUrl, badgeSize: GuildTagBadgeSize.SIZE_16, textVariant: "heading-sm/semibold", textColor: "text-strong" };
     ({ tag: obj6.containerStyles, tagStyles: obj6.textStyle } = tmp);
     tag = profile.tag;
-    const BaseGuildTagChiplet = tmp8(9579).BaseGuildTagChiplet;
+    const BaseGuildTagChiplet = tmp8(9580).BaseGuildTagChiplet;
     tmp11Result2 = tmp11(BaseGuildTagChiplet, obj11);
   }
   items = [tmp11Result2, closure_7(item(7116).FormRadio, { selected })];
@@ -202,7 +202,7 @@ export default function UserPrimaryGuildListBottomSheet(availableGuilds) {
   first = tmp7[0];
   const tmp9 = tmp7[1];
   ref = react.useRef(null);
-  const tmp6Result = tmp6(15246);
+  const tmp6Result = tmp6(15250);
   const guildTagCreationUpsell = tmp6Result.useGuildTagCreationUpsell(UserPrimaryGuildListBottomSheet_str);
   ({ creatableGuilds: c7, isUpsellVisible } = guildTagCreationUpsell);
   let items = [availableGuilds];

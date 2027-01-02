@@ -1,9 +1,9 @@
-// Module ID: 9548
-// Function ID: 9549
+// Module ID: 9549
+// Function ID: 9550
 // Name: SecureFramesActionCreators
 // Dependencies: [572, 2]
 
-// Module 9548 (SecureFramesActionCreators)
+// Module 9549 (SecureFramesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

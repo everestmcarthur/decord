@@ -1,7 +1,7 @@
 // Module ID: 11231
 // Function ID: 11232
 // Name: executeCommand
-// Dependencies: [5, 6284, 11232, 2199, 5262, 5577, 8457, 1392, 8478, 1071, 5403, 8486, 572, 8447, 8484, 2126, 11233, 11235, 38, 11236, 5786, 7778, 8476, 10185, 5344, 1258, 11026, 8867, 6343, 6731, 8866, 11238, 8052, 11241, 6229, 6772, 6743, 6737, 1114, 11242, 2]
+// Dependencies: [5, 6284, 11232, 2199, 5262, 5577, 8457, 1392, 8478, 1071, 5403, 8486, 572, 8447, 8484, 2126, 11233, 11235, 38, 11236, 5786, 7778, 8476, 10186, 5344, 1258, 11027, 8867, 6343, 6731, 8866, 11238, 8052, 11241, 6229, 6772, 6743, 6737, 1114, 11242, 2]
 // Exports: default, retryCommandMessage
 
 // Module 11231 (executeCommand)
@@ -60,7 +60,7 @@ let obj = function _executeCommand() {
           let obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         while (true) {
@@ -142,7 +142,7 @@ let obj = function _executeCommand() {
               let closure_36;
               c15 = 1;
               c16 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             if (1 === tmp4) {
@@ -707,7 +707,7 @@ let obj = function _executeCommand() {
               }
             }
             c16 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         }
       }
@@ -733,7 +733,7 @@ obj = function _retryCommandMessage() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -773,7 +773,7 @@ obj = function _retryCommandMessage() {
             closure_4(obj5);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp12) {
           c6 = 3;
           throw tmp12;
@@ -808,7 +808,7 @@ function enqueueCommandInteraction(interactionLifecycleOptions) {
     message = { applicationId, channelId: id, guildId: id1, data: tmp, nonce, attachments, maxSizeCallback, analytics_location: tmp2, sectionName: tmp3, source: tmp4 };
     nonce = interactionLifecycleOptions.nonce;
     if (nonce == null) {
-      const obj2 = onMessageSuccess(11026);
+      const obj2 = onMessageSuccess(11027);
       nonce = obj2.createNonce();
     }
     const obj4 = { messageId: null, onCreate: null, onSuccess: null, onFailure: null, data: obj5 };
@@ -897,7 +897,7 @@ obj = function _displayInteractionLifecycleInChat() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -1071,7 +1071,7 @@ obj = function _getMaxAndTotalFileSize() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         while (true) {

@@ -1,14 +1,14 @@
-// Module ID: 19482
-// Function ID: 19483
+// Module ID: 19507
+// Function ID: 19508
 // Name: ICYMICustomScoresModal
-// Dependencies: [19, 21, 10893, 5398, 575, 7535, 9285, 1114, 10903, 19483, 19484, 2]
+// Dependencies: [19, 21, 10894, 5398, 575, 7535, 9285, 1114, 10904, 19508, 19509, 2]
 // Exports: default
 
-// Module 19482 (ICYMICustomScoresModal)
+// Module 19507 (ICYMICustomScoresModal)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10893 */;
+import NativeStackView from "NativeStackView" /* 10894 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

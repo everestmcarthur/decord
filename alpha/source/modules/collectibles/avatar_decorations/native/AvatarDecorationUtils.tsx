@@ -1,7 +1,7 @@
 // Module ID: 8893
 // Function ID: 8894
 // Name: avatar_decorations/AvatarDecorationUtils
-// Dependencies: [1420, 1189, 5835, 8894, 2128, 15475, 15476, 2]
+// Dependencies: [1420, 1189, 5835, 8894, 2128, 15479, 15480, 2]
 // Exports: getDecorationCutoutForAvatarCutout, getDecorationSizeForAvatarSize, openAvatarDecorationActionSheet
 
 // Module 8893 (avatar_decorations/AvatarDecorationUtils)
@@ -9,7 +9,7 @@ import native from "native" /* 1189 */;
 import AvatarDecorationConstants from "AvatarDecorationConstants" /* 1420 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import UserProfileCosmeticSheetKeys from "UserProfileCosmeticSheetKeys" /* 15475 */;
+import UserProfileCosmeticSheetKeys from "UserProfileCosmeticSheetKeys" /* 15479 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = AvatarDecorationConstants.DECORATION_TO_AVATAR_RATIO;
@@ -71,5 +71,5 @@ export function openAvatarDecorationActionSheet(currentAvatarDecoration) {
     }
   }
   const tmpResult2 = ActionSheetActionCreatorsDefault;
-  tmpResult2.openLazy(asyncRequire(15476, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations });
+  tmpResult2.openLazy(asyncRequire(15480, dependencyMap.paths), "Edit Avatar Decoration", { user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations });
 }

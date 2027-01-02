@@ -1,10 +1,10 @@
-// Module ID: 21516
-// Function ID: 21517
+// Module ID: 21529
+// Function ID: 21530
 // Name: ResendVerificationCodeButton
-// Dependencies: [5, 32, 19, 17, 21, 21507, 6116, 6117, 1114, 3363, 5926, 2]
+// Dependencies: [5, 32, 19, 17, 21, 21520, 6116, 6117, 1114, 3363, 5926, 2]
 // Exports: default
 
-// Module 21516 (ResendVerificationCodeButton)
+// Module 21529 (ResendVerificationCodeButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
@@ -61,7 +61,7 @@ export default function ResendVerificationCodeButton(flowId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -115,7 +115,7 @@ export default function ResendVerificationCodeButton(flowId) {
             closure_128_1(false);
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp37) {
           countdown = tmp37;
           if (0 === c3) {

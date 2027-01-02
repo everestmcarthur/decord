@@ -1,7 +1,7 @@
 // Module ID: 11074
 // Function ID: 11075
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 8053, 8063, 5552, 21, 4499, 5398, 575, 5835, 9067, 504, 11075, 11076, 11190, 11286, 11288, 11289, 11291, 11047, 11292, 2128, 11292, 5940, 1114, 7877, 7818, 11195, 7878, 5926, 7791, 5925, 11318, 11323, 11331, 11333, 11334, 6868, 9483, 11295, 9484, 2]
+// Dependencies: [5, 32, 19, 17, 8053, 8063, 5552, 21, 4499, 5398, 575, 5835, 9067, 504, 11075, 11076, 11190, 11286, 11288, 11289, 11291, 11048, 11292, 2128, 11292, 5940, 1114, 7877, 7818, 11195, 7878, 5926, 7791, 5925, 11318, 11323, 11331, 11333, 11334, 6868, 9484, 11295, 9485, 2]
 // Exports: openConjureProjectSettings
 
 // Module 11074 (ConjureSettingsSheet)
@@ -32,7 +32,7 @@ let c9;
 let closure_12;
 let map1;
 let tmp;
-const openConjureHomeScreenDefault = tmp(11047);
+const openConjureHomeScreenDefault = tmp(11048);
 function openLinkedAppSettings(projectId) {
   let obj3;
   obj = ActionSheetActionCreatorsDefault;
@@ -271,7 +271,7 @@ class ConjureSettingsSheet {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -365,7 +365,7 @@ class ConjureSettingsSheet {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp31) {
           c3 = 3;
           throw tmp31;

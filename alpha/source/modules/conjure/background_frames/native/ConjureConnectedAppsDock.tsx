@@ -1,10 +1,10 @@
-// Module ID: 12294
-// Function ID: 12295
+// Module ID: 12305
+// Function ID: 12306
 // Name: ConjureConnectedAppsDock
-// Dependencies: [19, 17, 5579, 12295, 5302, 5256, 5580, 12297, 21, 575, 5398, 11326, 5581, 5588, 12293, 12298, 504, 12322, 12324, 5917, 7841, 12325, 1419, 12331, 12332, 1114, 4499, 6122, 11328, 5926, 8274, 7107, 12315, 12335, 5549, 1637, 12284, 12337, 12339, 12343, 7160, 2]
+// Dependencies: [19, 17, 5579, 12306, 5302, 5256, 5580, 12308, 21, 575, 5398, 11326, 5581, 5588, 12304, 12309, 504, 12333, 12335, 5917, 7841, 1419, 12336, 12337, 1114, 4499, 12340, 6122, 11328, 5926, 8274, 7107, 12326, 12346, 5549, 1637, 12295, 12348, 12350, 12354, 7160, 2]
 // Exports: useConnectedConjureAppsDockHeight
 
-// Module 12294 (ConjureConnectedAppsDock)
+// Module 12305 (ConjureConnectedAppsDock)
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -15,21 +15,21 @@ import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5588 */;
 import useToken from "useToken" /* 5917 */;
 import useKeyboardIsOpenDefault from "useKeyboardIsOpen" /* 7160 */;
-import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12284 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12293 */;
-import QuestDockConstants from "QuestDockConstants" /* 12297 */;
-import conjureConnectedAppFrames from "conjureConnectedAppFrames" /* 12298 */;
-import closeFrameDefault from "closeFrame" /* 12315 */;
-import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 12322 */;
-import AppChannelTransition from "AppChannelTransition" /* 12325 */;
-import useDrawerWidth from "useDrawerWidth" /* 12335 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12337 */;
-import useYouBarMargins from "useYouBarMargins" /* 12339 */;
-import QuestHooks from "QuestHooks" /* 12343 */;
+import VoicePanelDockLayout from "VoicePanelDockLayout" /* 12295 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12304 */;
+import QuestDockConstants from "QuestDockConstants" /* 12308 */;
+import conjureConnectedAppFrames from "conjureConnectedAppFrames" /* 12309 */;
+import closeFrameDefault from "closeFrame" /* 12326 */;
+import useIsDockCoveredByActivityDefault from "useIsDockCoveredByActivity" /* 12333 */;
+import AppChannelTransition from "AppChannelTransition" /* 12340 */;
+import useDrawerWidth from "useDrawerWidth" /* 12346 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12348 */;
+import useYouBarMargins from "useYouBarMargins" /* 12350 */;
+import QuestHooks from "QuestHooks" /* 12354 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import QuestDockStore from "QuestDockStore" /* 12295 */;
+import QuestDockStore from "QuestDockStore" /* 12306 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -62,7 +62,7 @@ function useConnectedConjureAppsChatInset(id) {
   let tmp = id;
   const context = react.useContext(MainTabsNavigatorPanelContextDefault);
   ({ isInMainTabs, isNavigatorPanelsBesideChannelList } = context);
-  const obj = stateFromStores(12298);
+  const obj = stateFromStores(12309);
   const connectedConjureAppFrameIds = obj.useConnectedConjureAppFrameIds();
   const items = [SelectedChannelStore];
   const obj2 = stateFromStores(504);
@@ -91,8 +91,8 @@ function useConnectedConjureAppsChatInset(id) {
       });
     }
   }
-  const useIsConjureConnectedAppsPanelEnabled = tmp4(12324).useIsConjureConnectedAppsPanelEnabled;
-  stateFromStores(12324);
+  const useIsConjureConnectedAppsPanelEnabled = tmp4(12335).useIsConjureConnectedAppsPanelEnabled;
+  stateFromStores(12335);
   if (isInMainTabs) {
     isInMainTabs = !isNavigatorPanelsBesideChannelList;
   }
@@ -118,54 +118,39 @@ function useConnectedConjureAppsChatInset(id) {
 function ConnectedAppRow(frameId) {
   let closure_1;
   let deviceMuted;
-  let items3;
   let items4;
   let items5;
   let items6;
-  let tmp28Result;
-  let tmp3Result6;
+  let tmp25Result;
+  let tmp2Result6;
   frameId = frameId.frameId;
   let rowDivider = frameId.hasDivider;
   let stateFromStores;
-  let closure_4;
-  let captureOrigin;
   const tmp = closure_17();
   importDefault = tmp;
-  const ref = stateFromStores.useRef(null);
-  let obj = frameId(ref[16]);
   let items = [FramesStore];
   const items1 = [frameId];
+  const obj = frameId(stateFromStores[16]);
   stateFromStores = obj.useStateFromStores(items, () => asLaunched(FramesStore.getFrame(frameId)), items1);
-  let obj2 = frameId(ref[16]);
   const items2 = [FramesStore];
+  const obj2 = frameId(stateFromStores[16]);
   const stateFromStores1 = obj2.useStateFromStores(items2, () => deviceMuted.isDeviceMuted());
   let applicationId;
-  const useGetOrFetchApplication = frameId(ref[20]).useGetOrFetchApplication;
-  const tmp7 = frameId(ref[20]);
+  const useGetOrFetchApplication = frameId(stateFromStores[20]).useGetOrFetchApplication;
+  const tmp6 = frameId(stateFromStores[20]);
   if (stateFromStores != null) {
     applicationId = stateFromStores.applicationId;
   }
   const getOrFetchApplication = useGetOrFetchApplication(applicationId);
-  const tmp3Result = frameId(ref[15]);
-  const conjureConnectedAppOriginLabel = tmp3Result.useConjureConnectedAppOriginLabel(stateFromStores);
+  let tmp2Result = tmp2(tmp3[15]);
+  const conjureConnectedAppOriginLabel = tmp2Result.useConjureConnectedAppOriginLabel(stateFromStores);
   if (null == stateFromStores) {
     return null;
   } else {
     let IconComponent;
     let formatToPlainStringResult;
-    let tmp18;
-    let tmp24Result;
-    let tmp12 = null;
-    if (stateFromStores.surface.type === frameId(ref[12]).EmbeddedSurfaceType.APP_CHANNEL) {
-      tmp12 = require("getChannelIdForEmbeddedSurface")(stateFromStores.surface);
-    }
-    closure_4 = tmp12;
-    captureOrigin = function captureOrigin() {
-      if (null != closure_4) {
-        const obj = AppChannelTransition;
-        const result = obj.measureAppChannelTransitionOrigin(tmp, ref.current);
-      }
-    };
+    let tmp15;
+    let tmp21Result;
     let str;
     if (getOrFetchApplication != null) {
       str = getOrFetchApplication.name;
@@ -185,45 +170,45 @@ function ConnectedAppRow(frameId) {
       applicationIconURL = obj4.getApplicationIconURL(obj3);
     }
     let conjureAppSoundToggle = null;
-    const tmp3Result4 = frameId(ref[23]);
-    if (tmp3Result4.showsFrameSoundToggle(stateFromStores)) {
-      const tmp3Result5 = frameId(ref[24]);
-      conjureAppSoundToggle = tmp3Result5.getConjureAppSoundToggle(stateFromStores.id, stateFromStores.data.userMuted, stateFromStores1);
+    const tmp2Result4 = frameId(stateFromStores[22]);
+    if (tmp2Result4.showsFrameSoundToggle(stateFromStores)) {
+      const tmp2Result5 = frameId(stateFromStores[23]);
+      conjureAppSoundToggle = tmp2Result5.getConjureAppSoundToggle(stateFromStores.id, stateFromStores.data.userMuted, stateFromStores1);
     }
     if (conjureAppSoundToggle != null) {
       IconComponent = conjureAppSoundToggle.IconComponent;
     }
     if (null != conjureConnectedAppOriginLabel) {
-      const intl2 = tmp3(tmp4[25]).intl;
+      const intl2 = tmp2(tmp3[24]).intl;
       const obj6 = { appName: str, origin: conjureConnectedAppOriginLabel };
       formatToPlainStringResult = intl2.formatToPlainString(require("module_4499").Xn5l1z, obj6);
-      tmp18 = importDefault;
+      tmp15 = importDefault;
     } else {
-      const intl = tmp3(tmp4[25]).intl;
-      tmp18 = importDefault;
+      const intl = tmp2(tmp3[24]).intl;
+      tmp15 = importDefault;
       const obj7 = { appName: str };
       formatToPlainStringResult = intl.formatToPlainString(require("module_4499").MQSMW3, obj7);
     }
-    const intl3 = tmp3(tmp4[25]).intl;
+    const intl3 = tmp2(tmp3[24]).intl;
     const obj8 = { appName: str };
-    const formatToPlainStringResult1 = intl3.formatToPlainString(tmp18(ref[26])["3mrTGA"], obj8);
+    const formatToPlainStringResult1 = intl3.formatToPlainString(tmp15(stateFromStores[25])["3mrTGA"], obj8);
     if (null != conjureAppSoundToggle) {
-      const intl4 = tmp3(tmp4[25]).intl;
+      const intl4 = tmp2(tmp3[24]).intl;
       if (!stateFromStores.data.userMuted) {
         let MnGj7G;
         if (!stateFromStores1) {
-          MnGj7G = tmp18(tmp4[26]).oKzkvl;
+          MnGj7G = tmp15(tmp3[25]).oKzkvl;
         }
         const obj9 = { appName: str };
-        tmp24Result = tmp24(MnGj7G, obj9);
+        tmp21Result = tmp21(MnGj7G, obj9);
       }
-      MnGj7G = tmp18(tmp4[26]).MnGj7G;
+      MnGj7G = tmp15(tmp3[25]).MnGj7G;
     }
-    const obj10 = { ref, collapsable: false, style: items3, children: items5 };
-    items3 = [tmp.row, ];
+    const items3 = [tmp.row, ];
     if (rowDivider) {
       rowDivider = tmp.rowDivider;
     }
+    const obj10 = { style: items3, children: items5 };
     items3[1] = rowDivider;
     const obj11 = {
       style(pressed) {
@@ -237,60 +222,58 @@ function ConnectedAppRow(frameId) {
         },
       accessibilityRole: "button",
       accessibilityLabel: formatToPlainStringResult,
-      onPressIn: captureOrigin,
       onPress() {
-          if (typeof captureOrigin === "function") {
-            if (null != closure_4) {
-              const obj = AppChannelTransition;
-              const result = obj.measureAppChannelTransitionOrigin(tmp, ref.current);
+          if (stateFromStores.surface.type === EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL) {
+            const tmp5 = getChannelIdForEmbeddedSurfaceDefault(stateFromStores.surface);
+            if (null != tmp5) {
+              const tmp2Result = AppChannelTransition;
+              const result = tmp2Result.captureAppChannelPipOrigin(tmp5);
             }
-            const obj2 = conjureConnectedAppFrames;
-            const result1 = obj2.openConnectedConjureAppFrame(stateFromStores);
-          } else {
-            throw new TypeError("Trying to call a non-function");
           }
+          const tmp2Result2 = conjureConnectedAppFrames;
+          const result1 = tmp2Result2.openConnectedConjureAppFrame(tmp);
         },
       children: items4
     };
-    const obj12 = { style: tmp.iconFrame, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp28Result };
-    const tmp27 = closure_4;
+    const obj12 = { style: tmp.iconFrame, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: tmp25Result };
+    const tmp24 = closure_4;
     if (null != applicationIconURL) {
-      const obj13 = { source: tmp3Result6.makeSource(applicationIconURL), style: tmp.iconImage };
-      const tmp18Result = tmp18(ref[27]);
-      tmp3Result6 = frameId(ref[22]);
-      tmp28Result = tmp28(tmp18Result, obj13);
+      const obj13 = { source: tmp2Result6.makeSource(applicationIconURL), style: tmp.iconImage };
+      const tmp15Result = tmp15(stateFromStores[27]);
+      tmp2Result6 = frameId(stateFromStores[21]);
+      tmp25Result = tmp25(tmp15Result, obj13);
     } else {
       const obj14 = { applicationId: stateFromStores.applicationId, name: str, size };
-      tmp28Result = tmp28(tmp18(tmp4[28]), obj14);
+      tmp25Result = tmp25(tmp15(tmp3[28]), obj14);
     }
     items4 = [closure_13(closure_6, obj12), ];
     const obj15 = { variant: "body-xs/semibold", color: "text-strong", lineClamp: 1, style: tmp.appName, children: str };
-    items4[1] = closure_13(frameId(ref[29]).Text, obj15);
-    items5 = [closure_14(tmp27, obj11), ];
-    let tmp28Result2 = null;
+    items4[1] = closure_13(frameId(stateFromStores[29]).Text, obj15);
+    items5 = [closure_14(tmp24, obj11), ];
+    let tmp25Result2 = null;
     const obj16 = { style: tmp.actions, children: items6 };
     if (null != conjureAppSoundToggle) {
-      tmp28Result2 = null;
+      tmp25Result2 = null;
       if (null != IconComponent) {
-        tmp28Result2 = null;
-        if (null != tmp24Result) {
-          const obj17 = { size: "sm", variant: "tertiary", accessibilityLabel: tmp24Result, icon: closure_13(IconComponent, { size: "sm" }), onPress: conjureAppSoundToggle.onPress };
-          const IconButton = tmp3(tmp4[30]).IconButton;
-          tmp28Result2 = tmp28(IconButton, obj17);
+        tmp25Result2 = null;
+        if (null != tmp21Result) {
+          const obj17 = { size: "sm", variant: "tertiary", accessibilityLabel: tmp21Result, icon: closure_13(IconComponent, { size: "sm" }), onPress: conjureAppSoundToggle.onPress };
+          const IconButton = tmp2(tmp3[30]).IconButton;
+          tmp25Result2 = tmp25(IconButton, obj17);
         }
       }
     }
-    items6 = [tmp28Result2, ];
+    items6 = [tmp25Result2, ];
     const obj18 = {
       size: "sm",
       variant: "tertiary",
       accessibilityLabel: formatToPlainStringResult1,
-      icon: closure_13(frameId(ref[31]).XSmallIcon, { size: "sm" }),
+      icon: closure_13(frameId(stateFromStores[31]).XSmallIcon, { size: "sm" }),
       onPress() {
           return closeFrameDefault(stateFromStores.id);
         }
     };
-    const IconButton2 = tmp3(tmp4[30]).IconButton;
+    const IconButton2 = tmp2(tmp3[30]).IconButton;
     items6[1] = closure_13(IconButton2, obj18);
     items5[1] = closure_14(closure_6, obj16);
     return closure_14(closure_6, obj10);
@@ -390,7 +373,7 @@ const memoResult = react.memo(function ConjureConnectedAppsDock(activeChannelId)
   activeChannelId = activeChannelId.activeChannelId;
   const isNavigatorPanelsBesideChannelList = react.useContext(MainTabsNavigatorPanelContextDefault).isNavigatorPanelsBesideChannelList;
   let tmp2 = activeChannelId;
-  const obj = activeChannelId(12298);
+  const obj = activeChannelId(12309);
   const connectedConjureAppFrameIds = obj.useConnectedConjureAppFrameIds();
   const tmp3 = useKeyboardIsOpenDefault({ includeCustomKeyboard: true });
   const items = [QuestDockStore];
@@ -419,8 +402,8 @@ const memoResult = react.memo(function ConjureConnectedAppsDock(activeChannelId)
     }
   }
   let tmp8 = isNavigatorPanelsBesideChannelList === ("channel-list" === placement);
-  const useIsConjureConnectedAppsPanelEnabled = tmp2(12324).useIsConjureConnectedAppsPanelEnabled;
-  tmp2(12324);
+  const useIsConjureConnectedAppsPanelEnabled = tmp2(12335).useIsConjureConnectedAppsPanelEnabled;
+  tmp2(12335);
   if (tmp8) {
     tmp8 = items1.length > 0;
   }

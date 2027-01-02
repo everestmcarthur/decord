@@ -1,10 +1,10 @@
-// Module ID: 13140
-// Function ID: 13141
+// Module ID: 13151
+// Function ID: 13152
 // Name: ChatInputCommandOptionParser
-// Dependencies: [32, 17, 5399, 6284, 5305, 5330, 1071, 6897, 1395, 11489, 5348, 13141, 2161, 2162, 8392, 6916, 11724, 5226, 575, 6023, 2]
+// Dependencies: [32, 17, 5399, 6284, 5305, 5330, 1071, 6897, 1395, 11486, 5348, 13152, 2161, 2162, 8392, 6916, 11735, 5226, 575, 6023, 2]
 // Exports: formatTimestampPillText, getChannelHighlightNodes, getCommandOptionValueEnd, getEmojiHighlightNodes, getGameHighlightNodes, getGameMentionInputNodes, getMatchedOptionsWithValue, getRoleHighlightNodes, getSilentHighlightNodes, getTextBeforeFirstOption, getTimestampHighlightNodes, getTimestampMentionInputNodes, getUsernameHighlightNodes, serializeComposerGameMentions, serializeComposerTimestampMentions, uniqueTimestampPillText
 
-// Module 13140 (ChatInputCommandOptionParser)
+// Module 13151 (ChatInputCommandOptionParser)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
@@ -12,8 +12,8 @@ import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
 import useChannelName from "useChannelName" /* 6023 */;
-import ChatInputParser from "ChatInputParser" /* 11489 */;
-import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13141 */;
+import ChatInputParser from "ChatInputParser" /* 11486 */;
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 13152 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
@@ -350,32 +350,32 @@ export function getEmojiHighlightNodes(channel, arg1) {
   }
 }
 export function getUsernameHighlightNodes(channel, arg1) {
-  const f146595 = (text) => _require(text.text) === closure_0;
+  const f146748 = (text) => _require(text.text) === closure_0;
   const items = [];
   const obj = ApplicationCommandOptionValueParser;
   const users = obj.getUsers(channel);
-  const f108012 = (arg0) => arg0;
+  const f108114 = (arg0) => arg0;
   let match = re17.exec(arg1);
   const obj2 = re17;
   if (null != match) {
     do {
       let str = match[1];
       let closure_0 = str.trim();
-      if (null != users.find(f146595)) {
+      if (null != users.find(f146748)) {
         let obj3 = { location: match.index, length: match[0].length };
         let arr = items.push(obj3);
       }
       match = obj2.exec(arg1);
     } while (null != match);
   }
-  const f108013 = (arg0) => arg0.split("#")[0];
+  const f108115 = (arg0) => arg0.split("#")[0];
   let match1 = re18.exec(arg1);
   const obj4 = re18;
   if (null != match1) {
     do {
       let str2 = match1[1];
       closure_0 = str2.trim();
-      if (null != users.find(f146595)) {
+      if (null != users.find(f146748)) {
         let obj5 = { location: match1.index, length: match1[0].length };
         let arr2 = items.push(obj5);
       }

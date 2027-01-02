@@ -1,9 +1,9 @@
-// Module ID: 20781
-// Function ID: 20782
+// Module ID: 20794
+// Function ID: 20795
 // Name: ConjurePinnedAppsMigrationManager
 // Dependencies: [5, 1234, 502, 5552, 7995, 1081, 572, 7996, 5231, 8001, 7786, 2]
 
-// Module 20781 (ConjurePinnedAppsMigrationManager)
+// Module 20794 (ConjurePinnedAppsMigrationManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import conjureLegacyPinnedApps from "conjureLegacyPinnedApps" /* 7996 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -28,7 +28,7 @@ let obj = function _deferNotifyLegacyUpdated() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -59,7 +59,7 @@ let obj = function _deferNotifyLegacyUpdated() {
           obj = closure_128_1(closure_128_2[6]);
           obj.dispatch({ type: "CONJURE_RAIL_LEGACY_PINS_UPDATED" });
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp9) {
         c2 = 3;
@@ -153,7 +153,7 @@ obj = function _deferMigrateForUser() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -186,7 +186,7 @@ obj = function _deferMigrateForUser() {
             closure_130_11();
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp14) {
         c4 = 3;
@@ -226,12 +226,12 @@ obj = function _deferUnpinForUser() {
         const result = obj.unpinConjureAppFromRail(closure_1);
       }
     }
-    await "JSON";
+    await "Icon";
     flag = closure_2;
     if (closure_2 === undefined) {
       flag = false;
     }
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

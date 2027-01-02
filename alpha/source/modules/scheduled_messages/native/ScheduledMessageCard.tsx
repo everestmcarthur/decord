@@ -1,17 +1,17 @@
-// Module ID: 10248
-// Function ID: 10249
+// Module ID: 10249
+// Function ID: 10250
 // Name: ScheduledMessageCard
-// Dependencies: [19, 17, 5250, 1071, 21, 5398, 575, 504, 1100, 5974, 10249, 7025, 1114, 10256, 6868, 10258, 10263, 5926, 10243, 10265, 10266, 2]
+// Dependencies: [19, 17, 5250, 1071, 21, 5398, 575, 504, 1100, 5974, 10250, 7025, 1114, 10257, 6868, 10259, 10264, 5926, 10244, 10266, 10267, 2]
 
-// Module 10248 (ScheduledMessageCard)
+// Module 10249 (ScheduledMessageCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10243 */;
-import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 10265 */;
-import CalendarPlusIcon from "CalendarPlusIcon" /* 10266 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10244 */;
+import ForLaterCardStatusHeader2 from "ForLaterCardStatusHeader" /* 10266 */;
+import CalendarPlusIcon from "CalendarPlusIcon" /* 10267 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;

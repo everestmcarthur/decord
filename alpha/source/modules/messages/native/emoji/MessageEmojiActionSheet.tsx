@@ -1,10 +1,10 @@
-// Module ID: 11792
-// Function ID: 11793
+// Module ID: 11803
+// Function ID: 11804
 // Name: MessageEmojiActionSheet
-// Dependencies: [19, 17, 1071, 21, 5398, 1383, 1273, 7819, 1259, 11793, 11800, 11801, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 1383, 1273, 7819, 1259, 11804, 11811, 11812, 2]
 // Exports: default
 
-// Module 11792 (MessageEmojiActionSheet)
+// Module 11803 (MessageEmojiActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

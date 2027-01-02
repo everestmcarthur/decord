@@ -1,10 +1,10 @@
-// Module ID: 16597
-// Function ID: 16598
+// Module ID: 16602
+// Function ID: 16603
 // Name: UserProfileRemediatedNotice
 // Dependencies: [19, 17, 5340, 1071, 21, 5398, 575, 9075, 563, 5926, 1114, 8195, 2]
 // Exports: default
 
-// Module 16597 (UserProfileRemediatedNotice)
+// Module 16602 (UserProfileRemediatedNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

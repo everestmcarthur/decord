@@ -1,18 +1,18 @@
-// Module ID: 17086
-// Function ID: 17087
+// Module ID: 17091
+// Function ID: 17092
 // Name: commands/activities
-// Dependencies: [5, 6084, 1071, 6748, 17020, 6043, 17047, 7965, 10927, 17038, 7959, 5588, 8010, 6749, 6755, 10167, 6080, 2]
+// Dependencies: [5, 6084, 1071, 6748, 17025, 6043, 17052, 7965, 10928, 17043, 7959, 5588, 8010, 6749, 6755, 10168, 6080, 2]
 
-// Module 17086 (commands/activities)
+// Module 17091 (commands/activities)
 import OAuth2Scopes from "OAuth2Scopes" /* 6043 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import RPCErrorDefault from "RPCError" /* 7965 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 17047 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10928 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 17052 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 6084 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 17020 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 17025 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(10927).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10928).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }
@@ -84,7 +84,7 @@ let obj4 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

@@ -1,10 +1,10 @@
-// Module ID: 19056
-// Function ID: 19057
+// Module ID: 19061
+// Function ID: 19062
 // Name: handleFavoritesGuildAddSuggestedChannel
-// Dependencies: [5, 9224, 11002, 1114, 2]
+// Dependencies: [5, 9224, 11003, 1114, 2]
 // Exports: default
 
-// Module 19056 (handleFavoritesGuildAddSuggestedChannel)
+// Module 19061 (handleFavoritesGuildAddSuggestedChannel)
 import formatResults from "formatResults" /* 9224 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ let obj = function _handleFavoritesGuildAddSuggestedChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -82,7 +82,7 @@ let obj = function _handleFavoritesGuildAddSuggestedChannel() {
             return obj;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp18) {
         c4 = 3;

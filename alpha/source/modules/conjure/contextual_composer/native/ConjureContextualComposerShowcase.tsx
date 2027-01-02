@@ -1,10 +1,10 @@
-// Module ID: 11373
-// Function ID: 11374
+// Module ID: 11370
+// Function ID: 11371
 // Name: ConjureContextualComposerShowcase
-// Dependencies: [19, 17, 21, 5398, 575, 1114, 4499, 11374, 11385, 8099, 5926, 10855, 9648, 11387, 11389, 8976, 6997, 6122, 1419, 11391, 6992, 11392, 6986, 7802, 11366, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1114, 4499, 11371, 11382, 8099, 5926, 10856, 9649, 11384, 11386, 8976, 6997, 6122, 1419, 11388, 6992, 11389, 6986, 7802, 11366, 2]
 // Exports: default
 
-// Module 11373 (ConjureContextualComposerShowcase)
+// Module 11370 (ConjureContextualComposerShowcase)
 import nativeDefault from "native" /* 575 */;
 import intl32 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -12,10 +12,10 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import CheckmarkSmallIcon3 from "CheckmarkSmallIcon" /* 7802 */;
-import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 11374 */;
-import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 11385 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11391 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11392 */;
+import ConjurePlanBotPreviewDefault from "ConjurePlanBotPreview" /* 11371 */;
+import ConjurePlanAutomodExamplesDefault from "ConjurePlanAutomodExamples" /* 11382 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11388 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11389 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

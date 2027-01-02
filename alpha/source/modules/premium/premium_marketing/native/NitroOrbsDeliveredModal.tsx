@@ -1,10 +1,10 @@
-// Module ID: 15852
-// Function ID: 15853
+// Module ID: 15856
+// Function ID: 15857
 // Name: NitroOrbsDeliveredModal
-// Dependencies: [32, 19, 17, 1071, 1073, 21, 5398, 575, 5933, 1267, 8522, 7862, 8442, 15199, 7791, 7878, 6122, 15853, 5926, 1114, 5940, 2]
+// Dependencies: [32, 19, 17, 1071, 1073, 21, 5398, 575, 5933, 1267, 8522, 7862, 8442, 15203, 7791, 7878, 6122, 15857, 5926, 1114, 5940, 2]
 // Exports: default
 
-// Module 15852 (NitroOrbsDeliveredModal)
+// Module 15856 (NitroOrbsDeliveredModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -13,7 +13,7 @@ import FastImageDefault from "FastImage" /* 6122 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8522 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15853 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15857 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -97,7 +97,7 @@ export default function NitroOrbsDeliveredModal(arg0) {
   }, items1);
   [tmp10, c1] = react.useState(false);
   let obj2 = { style: tmp.root, children: items2 };
-  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(15199).OrbsRewardBackground, obj4) };
+  const obj3 = { style: StyleSheet.absoluteFill, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(onClose(15203).OrbsRewardBackground, obj4) };
   _slicedToArray(react.useState(false), 2);
   const callback2 = react.useCallback(() => _undefined(true), []);
   obj4 = { style: tmp.background, onReady: callback2 };

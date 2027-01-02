@@ -1,10 +1,10 @@
-// Module ID: 14464
-// Function ID: 14465
+// Module ID: 14468
+// Function ID: 14469
 // Name: openAppChannelToChat
 // Dependencies: [5966, 9310, 2]
 // Exports: default
 
-// Module 14464 (openAppChannelToChat)
+// Module 14468 (openAppChannelToChat)
 import transitionToChannel from "transitionToChannel" /* 5966 */;
 import openChannelSecondaryViewChatDefault from "openChannelSecondaryViewChat" /* 9310 */;
 import size from "module_2" /* 2 */;

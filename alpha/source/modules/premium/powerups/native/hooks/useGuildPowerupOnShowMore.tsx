@@ -1,11 +1,11 @@
-// Module ID: 14202
-// Function ID: 14203
+// Module ID: 14209
+// Function ID: 14210
 // Name: useGuildPowerupOnShowMore
-// Dependencies: [19, 14149, 2]
+// Dependencies: [19, 14156, 2]
 // Exports: default
 
-// Module 14202 (useGuildPowerupOnShowMore)
-import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 14149 */;
+// Module 14209 (useGuildPowerupOnShowMore)
+import openGuildPowerupsBottomSheetDefault from "openGuildPowerupsBottomSheet" /* 14156 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

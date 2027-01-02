@@ -1,25 +1,25 @@
-// Module ID: 13725
-// Function ID: 13726
+// Module ID: 13732
+// Function ID: 13733
 // Name: AppLauncherSearchUtils
-// Dependencies: [32, 19, 10170, 10168, 10169, 13726, 6896, 6897, 10173, 2126, 11227, 11239, 13695, 13728, 12, 11229, 504, 8072, 13727, 13729, 2]
+// Dependencies: [32, 19, 10171, 10169, 10170, 13733, 6896, 6897, 10174, 2126, 11227, 11239, 13702, 13735, 12, 11229, 504, 8072, 13734, 13736, 2]
 // Exports: bucketApplicationDescriptionContains, bucketApplicationDescriptionStartsWith, bucketApplicationNameContains, bucketApplicationNameStartsWith, bucketCommandNameContains, bucketCommandOptionNameContains, bucketCommandSectionNameContains, bucketCommandSectionNameStartsWith, bucketFullCommandNameStartsWith, bucketOptionNameStartsWithOrCommandAndOptionStartsWith, bucketRootCommandNameStartsWith, defaultApplicationBucketing, defaultCommandBucketing, defaultCommandsSort, filterApplicationAllowed, filterCommandAllowed, sortCommandsByFreceny, useApplicationCommandsInContext, useGlobalSearchResults, useLocalSearchResults
 
-// Module 13725 (AppLauncherSearchUtils)
+// Module 13732 (AppLauncherSearchUtils)
 import Server from "Server" /* 2126 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6896 */;
 import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6897 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10173 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10174 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11227 */;
-import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13726 */;
-import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13727 */;
-import ArraySearch from "ArraySearch" /* 13728 */;
-import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13729 */;
+import ApplicationDirectorySearchStore2 from "ApplicationDirectorySearchStore" /* 13733 */;
+import SearchAppsRequestSource from "SearchAppsRequestSource" /* 13734 */;
+import ArraySearch from "ArraySearch" /* 13735 */;
+import ApplicationDirectoryActionCreatorsAll from "ApplicationDirectoryActionCreators" /* 13736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10170 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10171 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10169 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,8 +46,8 @@ function useApplicationsInContext(allowFetch) {
   if ("channel" === context.type) {
     channel = context.channel;
   }
-  const usePermissionContext = onlyWithCommands(10173).usePermissionContext;
-  const tmp2 = onlyWithCommands(10173);
+  const usePermissionContext = onlyWithCommands(10174).usePermissionContext;
+  const tmp2 = onlyWithCommands(10174);
   const items = [onlyWithCommands(2126).ApplicationCommandType.CHAT];
   const hasBaseAccessPermissions = usePermissionContext(channel, items).hasBaseAccessPermissions;
   let tmp3 = closure_9(context, hasBaseAccessPermissions, flag);

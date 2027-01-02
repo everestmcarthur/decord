@@ -1,20 +1,20 @@
-// Module ID: 11703
-// Function ID: 11704
+// Module ID: 11714
+// Function ID: 11715
 // Name: ReportToModUtils
-// Dependencies: [8452, 5250, 5262, 6334, 1392, 11704, 11705, 7945, 10001, 7943, 1083, 5335, 8853, 8846, 8849, 11706, 2]
+// Dependencies: [8452, 5250, 5262, 6334, 1392, 11715, 11716, 7945, 10002, 7943, 1083, 5335, 8853, 8846, 8849, 11717, 2]
 // Exports: canAccessReportsChannel, canReportMessageToMods, getReportToModChannelId, isModeratorReportChannel, isModeratorReportChannelId, isModeratorReportMessage, isModeratorReportOrPostChannel, isModeratorReportOrPostChannelId, isModeratorReportPostChannel, isModeratorReportPostChannelId, isModeratorReportThreadStarterMessage, isSafeToTransitionToReportForCurrentUser, isUserAuthorOfReportedMessage, sortedModeratorReportTags
 
-// Module 11703 (ReportToModUtils)
+// Module 11714 (ReportToModUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7943 */;
 import getGuildModeratorReportingEnabledDefault from "getGuildModeratorReportingEnabled" /* 7945 */;
 import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8846 */;
 import SelfModUtils from "SelfModUtils" /* 8853 */;
-import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 10001 */;
-import ReportToModConstants from "ReportToModConstants" /* 11704 */;
-import ReportUtils from "ReportUtils" /* 11705 */;
-import ForumChannelTypes from "ForumChannelTypes" /* 11706 */;
+import getGuildModeratorReportChannelIdDefault from "getGuildModeratorReportChannelId" /* 10002 */;
+import ReportToModConstants from "ReportToModConstants" /* 11715 */;
+import ReportUtils from "ReportUtils" /* 11716 */;
+import ForumChannelTypes from "ForumChannelTypes" /* 11717 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8452 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

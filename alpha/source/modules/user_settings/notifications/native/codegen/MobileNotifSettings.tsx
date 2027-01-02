@@ -1,9 +1,9 @@
-// Module ID: 18238
-// Function ID: 18239
+// Module ID: 18243
+// Function ID: 18244
 // Name: MobileNotifSettings
 // Dependencies: [2]
 
-// Module 18238 (MobileNotifSettings)
+// Module 18243 (MobileNotifSettings)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/notifications/native/codegen/MobileNotifSettings.tsx");

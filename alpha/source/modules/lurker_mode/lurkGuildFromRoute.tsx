@@ -1,10 +1,10 @@
-// Module ID: 12711
-// Function ID: 12712
+// Module ID: 12722
+// Function ID: 12723
 // Name: lurkGuildFromRoute
 // Dependencies: [5, 502, 5262, 6801, 5270, 5570, 2]
 // Exports: default
 
-// Module 12711 (lurkGuildFromRoute)
+// Module 12722 (lurkGuildFromRoute)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -28,7 +28,7 @@ let obj = function _lurk() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;

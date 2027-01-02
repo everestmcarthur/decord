@@ -1,10 +1,10 @@
-// Module ID: 12812
-// Function ID: 12813
+// Module ID: 12823
+// Function ID: 12824
 // Name: useVoteReactors
 // Dependencies: [8629, 1071, 504, 8631, 1348, 2]
 // Exports: default
 
-// Module 12812 (useVoteReactors)
+// Module 12823 (useVoteReactors)
 import Constants from "Constants" /* 1071 */;
 import MessageReactionsTypes from "MessageReactionsTypes" /* 8631 */;
 import MessageReactionsStore from "MessageReactionsStore" /* 8629 */;

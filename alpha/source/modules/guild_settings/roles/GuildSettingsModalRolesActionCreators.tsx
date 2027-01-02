@@ -1,9 +1,9 @@
-// Module ID: 21162
-// Function ID: 21163
+// Module ID: 21175
+// Function ID: 21176
 // Name: GuildSettingsModalRolesActionCreators
 // Dependencies: [5, 1071, 1289, 8204, 572, 2]
 
-// Module 21162 (GuildSettingsModalRolesActionCreators)
+// Module 21175 (GuildSettingsModalRolesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -35,7 +35,7 @@ let obj = function _updateGuildRole() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let obj = function _updateGuildRole() {
             value = undefined;
             c4 = 1;
             hoist = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

@@ -1,10 +1,10 @@
-// Module ID: 18678
-// Function ID: 18679
+// Module ID: 18683
+// Function ID: 18684
 // Name: TwelveDaysNotice
-// Dependencies: [32, 19, 17, 1071, 5245, 21, 5927, 5398, 575, 5234, 8941, 7835, 5933, 1267, 5953, 1091, 1509, 18679, 9917, 7032, 1114, 9064, 5926, 8274, 7107, 2]
+// Dependencies: [32, 19, 17, 1071, 5245, 21, 5927, 5398, 575, 5234, 8941, 7835, 5933, 1267, 5953, 1091, 1509, 18684, 9918, 7032, 1114, 9064, 5926, 8274, 7107, 2]
 // Exports: TwelveDaysHomeNagbar, TwelveDaysIndexNotice
 
-// Module 18678 (TwelveDaysNotice)
+// Module 18683 (TwelveDaysNotice)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

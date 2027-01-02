@@ -1,10 +1,10 @@
-// Module ID: 12195
-// Function ID: 12196
+// Module ID: 12206
+// Function ID: 12207
 // Name: SavedMessageUtils
 // Dependencies: [5, 19, 5253, 502, 5250, 1071, 1114, 2178, 504, 8192, 7903, 5543, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 12195 (SavedMessageUtils)
+// Module 12206 (SavedMessageUtils)
 import intl2 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
@@ -38,7 +38,7 @@ let obj = function _savedMessageJumpToMessage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;
@@ -85,11 +85,11 @@ let obj = function _savedMessageJumpToMessage() {
             if (null == guildId.recipients) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else if (guildId.recipients.length > 1) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               const recipients = guildId.recipients;
               const obj2 = closure_131_1(closure_131_2[9]);
@@ -126,7 +126,7 @@ let obj = function _savedMessageJumpToMessage() {
         const obj11 = { openChannel: true, navigationReplace: !guildId };
         guildId = safeTransitionToForDirectNavigation(CHANNELResult, obj11);
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp29) {
         let closure_4 = tmp29;
         if (0 === c5) {

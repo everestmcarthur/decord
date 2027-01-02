@@ -1,10 +1,10 @@
-// Module ID: 19876
-// Function ID: 19877
+// Module ID: 19888
+// Function ID: 19889
 // Name: ConjurePlanExperiences
-// Dependencies: [19, 17, 21, 8099, 13059, 10885, 12830, 11387, 5398, 575, 5926, 6997, 19864, 1114, 4499, 19877, 19883, 19870, 2]
+// Dependencies: [19, 17, 21, 8099, 13070, 10886, 12841, 11384, 5398, 575, 5926, 6997, 19876, 1114, 4499, 19889, 19895, 19882, 2]
 // Exports: default
 
-// Module 19876 (ConjurePlanExperiences)
+// Module 19888 (ConjurePlanExperiences)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -12,14 +12,14 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import AppsIcon2 from "AppsIcon" /* 6997 */;
 import GameControllerIcon from "GameControllerIcon" /* 8099 */;
-import UserCircleIcon from "UserCircleIcon" /* 10885 */;
-import ShieldIcon from "ShieldIcon" /* 11387 */;
-import RobotIcon from "RobotIcon" /* 12830 */;
-import WindowTopIcon from "WindowTopIcon" /* 13059 */;
-import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19864 */;
-import conjurePlanFormat from "conjurePlanFormat" /* 19870 */;
-import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19877 */;
-import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19883 */;
+import UserCircleIcon from "UserCircleIcon" /* 10886 */;
+import ShieldIcon from "ShieldIcon" /* 11384 */;
+import RobotIcon from "RobotIcon" /* 12841 */;
+import WindowTopIcon from "WindowTopIcon" /* 13070 */;
+import conjurePlanExperienceSurfaces from "conjurePlanExperienceSurfaces" /* 19876 */;
+import conjurePlanFormat from "conjurePlanFormat" /* 19882 */;
+import conjurePlanExperienceSections from "conjurePlanExperienceSections" /* 19889 */;
+import ConjurePlanCommandText from "ConjurePlanCommandText" /* 19895 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

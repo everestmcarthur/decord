@@ -1,22 +1,22 @@
-// Module ID: 21423
-// Function ID: 21424
+// Module ID: 21436
+// Function ID: 21437
 // Name: GuildSettingsRoleSubscriptionTierTemplateSelection
-// Dependencies: [32, 19, 17, 17971, 21374, 1071, 21, 575, 5398, 5926, 7793, 21424, 563, 17950, 17951, 13868, 21430, 1637, 1509, 1259, 5786, 21383, 10250, 1114, 7051, 5933, 1267, 21370, 1189, 2]
+// Dependencies: [32, 19, 17, 17976, 21387, 1071, 21, 575, 5398, 5926, 7793, 21437, 563, 17955, 17956, 13875, 21443, 1637, 1509, 1259, 5786, 21396, 10251, 1114, 7051, 5933, 1267, 21383, 1189, 2]
 // Exports: default
 
-// Module 21423 (GuildSettingsRoleSubscriptionTierTemplateSelection)
+// Module 21436 (GuildSettingsRoleSubscriptionTierTemplateSelection)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5786 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17951 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21374 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21383 */;
-import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 21424 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17956 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21387 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21396 */;
+import GuildRoleSubscriptionTierTemplatePreviewCardDefault from "GuildRoleSubscriptionTierTemplatePreviewCard" /* 21437 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17971 */;
+import GuildRoleSubscriptionTierTemplatesStore from "GuildRoleSubscriptionTierTemplatesStore" /* 17976 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -74,7 +74,7 @@ function TierTemplatesRenderer(groupListingId) {
                   return closure_1_13(closure_1_8, obj);
                 },
           decelerationRate: "fast",
-          snapToInterval: guildId(21424).CARD_WIDTH + PX_16,
+          snapToInterval: guildId(21437).CARD_WIDTH + PX_16,
           renderItem(template) {
                   const obj = { template: template.item, priceTiers: tiers, guildId, groupListingId, editGroupId: guildId };
                   return map1(GuildRoleSubscriptionTierTemplatePreviewCardDefault, obj);

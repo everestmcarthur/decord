@@ -1,7 +1,7 @@
 // Module ID: 6270
 // Function ID: 6271
 // Name: AutocompleteUtils
-// Dependencies: [32, 6271, 6284, 5594, 6324, 6325, 6330, 5332, 5253, 5306, 1411, 5250, 6333, 5329, 5311, 5305, 5262, 6334, 5330, 5787, 5340, 5302, 5768, 1392, 6795, 1071, 6796, 5256, 3, 6797, 5271, 5973, 6798, 2162, 5599, 6799, 6327, 12, 2170, 1258, 6800, 5335, 6023, 15754, 1114, 11, 9883, 5226, 7938, 12669, 15755, 5231, 11857, 12518, 6910, 15756, 2]
+// Dependencies: [32, 6271, 6284, 5594, 6324, 6325, 6330, 5332, 5253, 5306, 1411, 5250, 6333, 5329, 5311, 5305, 5262, 6334, 5330, 5787, 5340, 5302, 5768, 1392, 6795, 1071, 6796, 5256, 3, 6797, 5271, 5973, 6798, 2162, 5599, 6799, 6327, 12, 2170, 1258, 6800, 5335, 6023, 15758, 1114, 11, 9884, 5226, 7938, 12680, 15759, 5231, 11868, 12529, 6910, 15760, 2]
 // Exports: getBoosterMap, getGameProfileMatchTier
 
 // Module 6270 (AutocompleteUtils)
@@ -26,8 +26,8 @@ import sortByMatchScoreDefault from "sortByMatchScore" /* 6799 */;
 import GuildUtilsDefault from "GuildUtils" /* 6800 */;
 import isSoundValidDefault from "isSoundValid" /* 6910 */;
 import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7938 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12669 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15755 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12680 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15759 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import InAppNavigationRecord from "InAppNavigationRecord" /* 6271 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
@@ -73,8 +73,8 @@ let closure_42;
 let hasOwnProperty;
 let map1;
 let metroRequire;
-const f93834 = (author) => author.author.id;
-const f93835 = (author) => user.getUser(author.author.id);
+const f93886 = (author) => author.author.id;
+const f93887 = (author) => user.getUser(author.author.id);
 function NOOP() {
   return true;
 }
@@ -874,8 +874,8 @@ let obj = {
                   const messages = MessageStore.getMessages(id);
                   const tmp16Result = tmp16(messages.toArray());
                   const reversed = tmp16Result.reverse();
-                  const uniqByResult = reversed.uniqBy(f93834);
-                  const mapped1 = uniqByResult.map(f93835);
+                  const uniqByResult = reversed.uniqBy(f93886);
+                  const mapped1 = uniqByResult.map(f93887);
                   const found = mapped1.filter((isNonUserBot) => {
                     if (null == isNonUserBot) {
                       return false;
@@ -986,8 +986,8 @@ let obj = {
               const messages = MessageStore.getMessages(channelId);
               const tmp14Result = tmp14(messages.toArray());
               const reversed = tmp14Result.reverse();
-              const uniqByResult = reversed.uniqBy(f93834);
-              const mapped = uniqByResult.map(f93835);
+              const uniqByResult = reversed.uniqBy(f93886);
+              const mapped = uniqByResult.map(f93887);
               const found = mapped.filter((isNonUserBot) => {
                 if (null == isNonUserBot) {
                   return false;
@@ -1731,8 +1731,8 @@ let obj = {
         const messages = MessageStore.getMessages(channelId1);
         const tmp6Result = tmp6(messages.toArray());
         const reversed = tmp6Result.reverse();
-        const uniqByResult = reversed.uniqBy(f93834);
-        const mapped = uniqByResult.map(f93835);
+        const uniqByResult = reversed.uniqBy(f93886);
+        const mapped = uniqByResult.map(f93887);
         const found = mapped.filter((isNonUserBot) => {
           if (null == isNonUserBot) {
             return false;
@@ -2263,7 +2263,7 @@ let obj = {
       query,
       guildId: channel.getGuildId(),
       limit: "DARK",
-      fuzzy: "JSON",
+      fuzzy: "Icon",
       filter(type) {
         let hasItem = null == channelTypes;
         const obj = channelTypes;
@@ -2273,7 +2273,7 @@ let obj = {
         return hasItem;
       },
       type,
-      allowEmptyQueries: "Lithuanian"
+      allowEmptyQueries: null
     };
     queryChannelsResult = this.queryChannels(obj2);
     return obj;

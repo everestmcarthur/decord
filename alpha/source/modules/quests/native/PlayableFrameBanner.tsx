@@ -1,10 +1,10 @@
-// Module ID: 20339
-// Function ID: 20340
+// Module ID: 20352
+// Function ID: 20353
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 12344, 1071, 21, 3, 575, 5398, 1637, 504, 10073, 6146, 1109, 572, 10062, 10075, 6279, 9949, 6275, 17739, 17738, 2]
+// Dependencies: [5, 32, 19, 12355, 1071, 21, 3, 575, 5398, 1637, 504, 10074, 6146, 1109, 572, 10063, 10076, 6279, 9950, 6275, 17744, 17743, 2]
 // Exports: default
 
-// Module 20339 (PlayableFrameBanner)
+// Module 20352 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,11 +12,11 @@ import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
-import PlayableTypes from "PlayableTypes" /* 10062 */;
+import PlayableTypes from "PlayableTypes" /* 10063 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 12344 */;
+import PlayableStore from "PlayableStore" /* 12355 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -112,7 +112,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         ref2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp35) {
         if (0 === c4) {
           ref2 = 3;

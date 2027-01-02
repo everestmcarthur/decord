@@ -1,16 +1,16 @@
-// Module ID: 12629
-// Function ID: 12630
+// Module ID: 12640
+// Function ID: 12641
 // Name: SearchQueryStore
-// Dependencies: [5250, 5340, 1392, 9307, 9306, 1071, 6023, 1114, 12622, 12630, 2170, 504, 572, 2]
+// Dependencies: [5250, 5340, 1392, 9307, 9306, 1071, 6023, 1114, 12633, 12641, 2170, 504, 572, 2]
 
-// Module 12629 (SearchQueryStore)
+// Module 12640 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import useChannelName from "useChannelName" /* 6023 */;
 import TrackingConstants from "TrackingConstants" /* 9306 */;
-import SearchUtils from "SearchUtils" /* 12622 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12630 */;
+import SearchUtils from "SearchUtils" /* 12633 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12641 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;

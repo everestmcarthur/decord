@@ -1,9 +1,9 @@
-// Module ID: 19686
-// Function ID: 19687
+// Module ID: 19695
+// Function ID: 19696
 // Name: MediaKeyboardFloatingSend
-// Dependencies: [32, 19, 17, 8457, 21, 5398, 575, 504, 1662, 1637, 5937, 5943, 671, 5953, 9372, 1114, 6133, 2]
+// Dependencies: [32, 19, 17, 8457, 21, 5398, 575, 504, 1662, 1637, 5937, 5943, 671, 5953, 9373, 1114, 6133, 2]
 
-// Module 19686 (MediaKeyboardFloatingSend)
+// Module 19695 (MediaKeyboardFloatingSend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -187,7 +187,7 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   const merged = Object.assign(memo);
   items12 = [closure_6(tmp2Result, obj6), ];
   const obj7 = { accessibilityLabel: intl.string(require("intl").t.TXNS7S), icon: closure_6(require("SendMessageIcon").SendMessageIcon, {}), onPress: onSend, positionBottom: bottom };
-  const FloatingActionButton = tmp6(9372).FloatingActionButton;
+  const FloatingActionButton = tmp6(9373).FloatingActionButton;
   intl = tmp6(1114).intl;
   items12[1] = closure_6(FloatingActionButton, obj7);
   return closure_7(View, obj5);

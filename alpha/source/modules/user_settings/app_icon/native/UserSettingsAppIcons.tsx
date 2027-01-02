@@ -1,16 +1,16 @@
-// Module ID: 18284
-// Function ID: 18285
+// Module ID: 18289
+// Function ID: 18290
 // Name: UserSettingsAppIcons
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 10299, 5423, 21, 5398, 504, 14676, 2117, 7835, 17191, 6117, 1114, 17192, 6275, 5424, 5426, 5427, 10452, 10328, 10194, 8421, 18285, 10278, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 10300, 5423, 21, 5398, 504, 14680, 2117, 7835, 17196, 6117, 1114, 17197, 6275, 5424, 5426, 5427, 10453, 10329, 10195, 8421, 18290, 10279, 2]
 
-// Module 18284 (UserSettingsAppIcons)
+// Module 18289 (UserSettingsAppIcons)
 import react_native from "react-native" /* 17 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
-import AppIconConstants from "AppIconConstants" /* 10299 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
-import AppIconRowsDefault from "AppIconRows" /* 18285 */;
+import AppIconConstants from "AppIconConstants" /* 10300 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10329 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10453 */;
+import AppIconRowsDefault from "AppIconRows" /* 18290 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -28,7 +28,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp6;
-const NitroUpsellButtonDefault = tmp6(10278);
+const NitroUpsellButtonDefault = tmp6(10279);
 const View = react_native.View;
 ({ UpsellTypes: metroImportAll, AnalyticsPages: c9 } = Constants);
 const getIconById = AppIconConstants.getIconById;
@@ -64,7 +64,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c5;
@@ -170,7 +170,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             c5 = 0;
             closure_132_7(null);
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp68) {
           closure_6 = tmp68;
@@ -204,7 +204,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -305,7 +305,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
             return obj;
           }
           c1 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp23) {
           c1 = 3;
           throw tmp23;
@@ -320,7 +320,7 @@ const memoResult = react.memo(function UserSettingsAppIcons() {
   obj = stateFromStores(504);
   let items = [setPending];
   stateFromStores = obj.useStateFromStores(items, () => setPending.getCurrentUser());
-  let obj2 = stateFromStores(14676);
+  let obj2 = stateFromStores(14680);
   importDefault = obj2.useCurrentAppIcon();
   let obj3 = stateFromStores(2117);
   const isPremiumResult = obj3.isPremium(stateFromStores);

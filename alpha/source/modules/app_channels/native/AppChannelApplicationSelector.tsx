@@ -1,14 +1,14 @@
-// Module ID: 9410
-// Function ID: 9411
+// Module ID: 9411
+// Function ID: 9412
 // Name: AppChannelApplicationSelector
-// Dependencies: [19, 21, 5581, 1114, 9411, 4597, 7114, 7023, 9413, 5835, 9414, 2128, 9414, 2]
+// Dependencies: [19, 21, 5581, 1114, 9412, 4597, 7114, 7023, 9414, 5835, 9415, 2128, 9415, 2]
 // Exports: default
 
-// Module 9410 (AppChannelApplicationSelector)
+// Module 9411 (AppChannelApplicationSelector)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9414 */;
+import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9415 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -90,7 +90,7 @@ export default function AppChannelApplicationSelector(surface) {
       ActionSheetActionCreatorsDefault;
       const obj = { surface: APP_CHANNEL, label: tmp3, guildId, channelId, selectedApplicationId, onChange };
       tmp3 = undefined;
-      const tmp2 = asyncRequire(9414, dependencyMap.paths);
+      const tmp2 = asyncRequire(9415, dependencyMap.paths);
       const APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY = AppChannelApplicationActionSheet.APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY;
       if (closure_6) {
         tmp3 = label;

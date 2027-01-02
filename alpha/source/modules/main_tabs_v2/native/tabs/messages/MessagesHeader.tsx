@@ -1,10 +1,10 @@
-// Module ID: 18884
-// Function ID: 18885
+// Module ID: 18889
+// Function ID: 18890
 // Name: MessagesHeader
-// Dependencies: [19, 17, 1071, 21, 575, 13854, 5964, 5945, 5398, 1662, 5937, 5943, 18879, 5544, 12614, 7052, 8274, 10273, 1114, 5926, 7589, 18885, 5940, 6126, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 13861, 5964, 5945, 5398, 1662, 5937, 5943, 18884, 5544, 12625, 7052, 8274, 10274, 1114, 5926, 7589, 18890, 5940, 6126, 2]
 // Exports: getMessagesHeaderHeight
 
-// Module 18884 (MessagesHeader)
+// Module 18889 (MessagesHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef1662 from "module_1662" /* 1662 */;
@@ -13,8 +13,8 @@ import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import AssetRegistryDefault from "AssetRegistry" /* 6126 */;
 import HeaderDebugOverlayDefault from "HeaderDebugOverlay" /* 7052 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7589 */;
-import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13854 */;
-import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18885 */;
+import MobileVisualRefreshExperiment from "MobileVisualRefreshExperiment" /* 13861 */;
+import MessageRequestsButtonDefault from "MessageRequestsButton" /* 18890 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -101,7 +101,7 @@ const memoResult = react.memo(function MessagesHeader(height) {
   MessagesHeaderTsx1.__workletHash = 7032090280260;
   MessagesHeaderTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(MessagesHeaderTsx1);
-  const tmp3Result = height(18879);
+  const tmp3Result = height(18884);
   const isHomeDrawerEnabled = tmp3Result.useIsHomeDrawerEnabled();
   const callback = obj.useCallback(() => {
     const obj = height(dependencyMap[13]);
@@ -143,7 +143,7 @@ const memoResult = react.memo(function MessagesHeader(height) {
   const tmp17 = HeaderDebugOverlayDefault("bespoke");
   const IconButton = tmp3(8274).IconButton;
   obj3 = { size: "sm", color: nativeDefault.colors.WHITE };
-  PlusLargeIcon = tmp3(10273).PlusLargeIcon;
+  PlusLargeIcon = tmp3(10274).PlusLargeIcon;
   intl = tmp3(1114).intl;
   const obj4 = { style: memo, children: items3 };
   const obj5 = { style: tmp.headerPanelTitle, children: closure_6(Text, { color: "mobile-text-heading-primary", variant: "heading-lg/semibold", maxFontSizeMultiplier: 1.75, accessibilityRole: "header", children: stringResult }) };

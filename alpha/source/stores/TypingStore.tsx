@@ -1,15 +1,15 @@
-// Module ID: 13165
-// Function ID: 13166
+// Module ID: 13176
+// Function ID: 13177
 // Name: TypingStore
-// Dependencies: [502, 5250, 10183, 1071, 1088, 8633, 1289, 572, 504, 2]
+// Dependencies: [502, 5250, 10184, 1071, 1088, 8633, 1289, 572, 504, 2]
 
-// Module 13165 (TypingStore)
+// Module 13176 (TypingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import SlowmodeStore from "SlowmodeStore" /* 10183 */;
+import SlowmodeStore from "SlowmodeStore" /* 10184 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

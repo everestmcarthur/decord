@@ -23,7 +23,7 @@ let _encode;
 let _encodeAsync;
 let _parse;
 let _parseAsync;
-const f102958 = (item) => {
+const f103010 = (item) => {
   const items = [item, item];
   return items;
 };
@@ -237,7 +237,7 @@ function _enum(arr, zodLazy) {
   let fromEntriesResult = arr;
   if (Array.isArray(arr)) {
     const _Object = Object;
-    fromEntriesResult = Object.fromEntries(arr.map(f102958));
+    fromEntriesResult = Object.fromEntries(arr.map(f103010));
   }
   const ZodEnum = exports.ZodEnum;
   const obj = { type: "enum", entries: fromEntriesResult };
@@ -588,7 +588,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -643,7 +643,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -682,7 +682,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -1186,7 +1186,7 @@ const obj7 = {
     let fromEntriesResult = keys;
     if (Array.isArray(keys)) {
       const _Object = Object;
-      fromEntriesResult = Object.fromEntries(keys.map(f102958));
+      fromEntriesResult = Object.fromEntries(keys.map(f103010));
     }
     const ZodEnum = exports.ZodEnum;
     const obj = { type: "enum", entries: fromEntriesResult };
@@ -1222,7 +1222,7 @@ const obj7 = {
   strip() {
     const clone = this.clone;
     util = require("util").util;
-    return clone(util.mergeDefs(this._zod.def, { catchall: "diversity" }));
+    return clone(util.mergeDefs(this._zod.def, { catchall: "DARK" }));
   },
   extend(arg0) {
     util = require("util").util;
@@ -1663,7 +1663,7 @@ export function keyof(_zod) {
   let fromEntriesResult = keys;
   if (Array.isArray(keys)) {
     const _Object = Object;
-    fromEntriesResult = Object.fromEntries(keys.map(f102958));
+    fromEntriesResult = Object.fromEntries(keys.map(f103010));
   }
   const ZodEnum = exports.ZodEnum;
   const obj = { type: "enum", entries: fromEntriesResult };

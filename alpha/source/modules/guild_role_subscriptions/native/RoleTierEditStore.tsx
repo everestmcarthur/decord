@@ -1,14 +1,14 @@
-// Module ID: 21374
-// Function ID: 21375
+// Module ID: 21387
+// Function ID: 21388
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1266, 1261, 7916, 5314, 5935, 17950, 2]
+// Dependencies: [32, 5, 1266, 1261, 7916, 5314, 5935, 17955, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 21374 (RoleTierEditStore)
+// Module 21387 (RoleTierEditStore)
 import react_native from "react-native" /* 1266 */;
 import _slicedToArray2 from "_slicedToArray" /* 5314 */;
 import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7916 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17950 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17955 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1261 from "module_1261" /* 1261 */;
@@ -91,7 +91,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0) => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c2;
@@ -147,7 +147,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0) => {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp21) {
             if (0 === c2) {

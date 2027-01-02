@@ -1,10 +1,10 @@
-// Module ID: 18924
-// Function ID: 18925
+// Module ID: 18929
+// Function ID: 18930
 // Name: isActivityTemporaryCustomStatus
 // Dependencies: [5788, 2]
 // Exports: isActivityTemporaryCustomStatus
 
-// Module 18924 (isActivityTemporaryCustomStatus)
+// Module 18929 (isActivityTemporaryCustomStatus)
 import ActivityTypes from "ActivityTypes" /* 5788 */;
 import size from "module_2" /* 2 */;
 

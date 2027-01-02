@@ -1,13 +1,13 @@
-// Module ID: 19732
-// Function ID: 19733
+// Module ID: 19744
+// Function ID: 19745
 // Name: conjureSetupAsk
-// Dependencies: [5, 19, 8067, 19733, 11192, 7982, 19731, 504, 8035, 572, 8070, 1114, 4499, 2]
+// Dependencies: [5, 19, 8067, 19745, 11192, 7982, 19743, 504, 8035, 572, 8070, 1114, 4499, 2]
 // Exports: useConjureSetupAskBar
 
-// Module 19732 (conjureSetupAsk)
+// Module 19744 (conjureSetupAsk)
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import conjureSettingsRequest from "conjureSettingsRequest" /* 11192 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19733 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19745 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ConjureSettingsStore from "ConjureSettingsStore" /* 8067 */;
@@ -105,7 +105,7 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
           if (null != secretRequest) {
             if (secretRequest.fields.length > 0) {
               let obj = { kind: "keys", request: secretRequest, status: str };
-              let tmp16Result = tmp16(19731);
+              let tmp16Result = tmp16(19743);
               let secrets;
               let secretRequestStatuses = tmp16Result.secretRequestStatuses;
               if (stateFromStores != null) {
@@ -122,14 +122,14 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
               }
             }
           }
-          let tmp16Result6 = tmp16(19733);
+          let tmp16Result6 = tmp16(19745);
           let result1 = tmp16Result6.messageSettingsRequest(tmp3);
           tmp7 = null;
           if (null != result1) {
             let obj3 = { kind: "settings", request: result1, askId: null, canceled: null, saved: tmp16Result7.conjureSettingsRequestSaved(tmp3.id, message, tmp), superseded: result2.has(tmp3.id) };
             ({ id: obj2.askId, setupRequestCanceled: obj2.canceled } = tmp3);
-            tmp16Result7 = tmp16(19733);
-            let tmp16Result8 = tmp16(19733);
+            tmp16Result7 = tmp16(19745);
+            let tmp16Result8 = tmp16(19745);
             result2 = tmp16Result8.supersededSettingsRequests(message);
             tmp7 = obj3;
           }
@@ -206,7 +206,7 @@ export function useConjureSetupAskBar(projectId, memo) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -269,7 +269,7 @@ export function useConjureSetupAskBar(projectId, memo) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp36) {
           if (0 === stateFromStores) {
             c4 = 3;

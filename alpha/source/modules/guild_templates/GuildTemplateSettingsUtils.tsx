@@ -1,10 +1,10 @@
-// Module ID: 21239
-// Function ID: 21240
+// Module ID: 21252
+// Function ID: 21253
 // Name: GuildTemplateSettingsUtils
 // Dependencies: [5, 32, 19, 5250, 5330, 6232, 1071, 504, 8205, 6079, 2]
 // Exports: isGuildTemplateNameValid, useCanViewAllChannels, useGuildTemplate
 
-// Module 21239 (GuildTemplateSettingsUtils)
+// Module 21252 (GuildTemplateSettingsUtils)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -62,7 +62,7 @@ export function useGuildTemplate(guildId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c4;
@@ -108,7 +108,7 @@ export function useGuildTemplate(guildId) {
               }
               closure_1(closure_0);
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp26) {
             closure_3 = tmp26;

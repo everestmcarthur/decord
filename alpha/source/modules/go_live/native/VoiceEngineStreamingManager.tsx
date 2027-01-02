@@ -1,9 +1,9 @@
-// Module ID: 16168
-// Function ID: 16169
+// Module ID: 16172
+// Function ID: 16173
 // Name: VoiceEngineStreamingManager
-// Dependencies: [5, 5987, 5250, 5302, 1071, 3, 5246, 5226, 572, 1289, 16169, 2130, 2142, 38, 1114, 12740, 5970, 5988, 1503, 1383, 12959, 14025, 2]
+// Dependencies: [5, 5987, 5250, 5302, 1071, 3, 5246, 5226, 572, 1289, 16173, 2130, 2142, 38, 1114, 12751, 5970, 5988, 1503, 1383, 12970, 14032, 2]
 
-// Module 16168 (VoiceEngineStreamingManager)
+// Module 16172 (VoiceEngineStreamingManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,9 +14,9 @@ import inject from "inject" /* 2142 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import Timers from "Timers" /* 5246 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import StreamActionCreators from "StreamActionCreators" /* 12740 */;
-import PushNotificationDefault from "PushNotification" /* 14025 */;
-import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16169 */;
+import StreamActionCreators from "StreamActionCreators" /* 12751 */;
+import PushNotificationDefault from "PushNotification" /* 14032 */;
+import AndroidStopAndPauseVideoExperimentDefault from "AndroidStopAndPauseVideoExperiment" /* 16173 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -33,7 +33,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const useScreenshareUtils = tmp2(12959);
+const useScreenshareUtils = tmp2(12970);
 function handleThumbnailUpload() {
   return obj(...arguments);
 }
@@ -53,7 +53,7 @@ let obj = function _handleThumbnailUpload() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;
@@ -109,7 +109,7 @@ let obj = function _handleThumbnailUpload() {
           c5 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp21) {
         closure_4 = tmp21;
         if (0 === c5) {

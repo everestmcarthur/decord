@@ -1,10 +1,10 @@
-// Module ID: 20369
-// Function ID: 20370
+// Module ID: 20382
+// Function ID: 20383
 // Name: MainViewTooltipActionSheetsV2
-// Dependencies: [5, 32, 19, 5836, 1234, 1071, 5245, 21, 20370, 2128, 20371, 20372, 18482, 20374, 18454, 20376, 20382, 20384, 20391, 20396, 20397, 20400, 13666, 20401, 20408, 20414, 20422, 5234, 5241, 1259, 5238, 12100, 7934, 5235, 20423, 5543, 504, 12099, 2]
+// Dependencies: [5, 32, 19, 5836, 1234, 1071, 5245, 21, 20383, 2128, 20384, 20385, 18487, 20387, 18459, 20389, 20395, 20397, 20404, 20409, 20410, 20413, 13673, 20414, 20421, 20427, 20435, 5234, 5241, 1259, 5238, 12111, 7934, 5235, 20436, 5543, 504, 12110, 2]
 // Exports: default
 
-// Module 20369 (MainViewTooltipActionSheetsV2)
+// Module 20382 (MainViewTooltipActionSheetsV2)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -27,45 +27,45 @@ let metroImportDefault;
 let metroRequire;
 let tmp3;
 function GiftingBadgesCoachmarkImporter() {
-  return asyncRequire(20382, dependencyMap.paths);
+  return asyncRequire(20395, dependencyMap.paths);
 }
 function RobloxConnectionCoachmarkImporter() {
-  return asyncRequire(20371, dependencyMap.paths);
-}
-function DisplayNameStylesFlywheelMobileActionSheetImporter() {
-  return asyncRequire(20376, dependencyMap.paths);
-}
-function CollectiblesMobileAnnouncementActionSheetImporter() {
   return asyncRequire(20384, dependencyMap.paths);
 }
-function NitroFileUploadAnnouncementPromoSheetImporter() {
-  return asyncRequire(20391, dependencyMap.paths);
+function DisplayNameStylesFlywheelMobileActionSheetImporter() {
+  return asyncRequire(20389, dependencyMap.paths);
 }
-function NitroFileUploadUpsellPromoSheetImporter() {
-  return asyncRequire(20396, dependencyMap.paths);
-}
-function EclairAnnouncementPromoSheetImporter() {
+function CollectiblesMobileAnnouncementActionSheetImporter() {
   return asyncRequire(20397, dependencyMap.paths);
 }
+function NitroFileUploadAnnouncementPromoSheetImporter() {
+  return asyncRequire(20404, dependencyMap.paths);
+}
+function NitroFileUploadUpsellPromoSheetImporter() {
+  return asyncRequire(20409, dependencyMap.paths);
+}
+function EclairAnnouncementPromoSheetImporter() {
+  return asyncRequire(20410, dependencyMap.paths);
+}
 function EclairUpsellPromoSheetImporter() {
-  return asyncRequire(20400, dependencyMap.paths);
+  return asyncRequire(20413, dependencyMap.paths);
 }
 function BloonsTDBattlesAccountLinkUpsellImporter() {
-  return asyncRequire(20408, dependencyMap.paths);
+  return asyncRequire(20421, dependencyMap.paths);
 }
 class GiftingPromotionCoachmarkImporter {
   constructor() {
-    return asyncRequire(20370, dependencyMap.paths);
+    return asyncRequire(20383, dependencyMap.paths);
   }
 }
 class PremiumMarketingMomentActionSheetImporter {
   constructor() {
-    return asyncRequire(18482, dependencyMap.paths);
+    return asyncRequire(18487, dependencyMap.paths);
   }
 }
 class CustomTypingIndicatorAnnounceActionSheetImporter {
   constructor() {
-    return asyncRequire(13666, dependencyMap.paths);
+    return asyncRequire(13673, dependencyMap.paths);
   }
 }
 function trackActionSheetImpression(actionSheetConfig) {
@@ -106,7 +106,7 @@ function TrackedDismissibleActionSheet(actionSheetConfig) {
       trackActionSheetImpression(actionSheetConfig);
     }
   }, items);
-  const DismissibleActionSheet = actionSheetConfig(12100).DismissibleActionSheet;
+  const DismissibleActionSheet = actionSheetConfig(12111).DismissibleActionSheet;
   const merged1 = Object.assign(merged);
   return <DismissibleActionSheet />;
 }
@@ -120,28 +120,28 @@ const MainViewTooltipActionSheets = "MainViewTooltipActionSheets";
 let obj = {
   id: dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
   importer: function HexagonCampaignExpiredPromoSheetImporter() {
-    return asyncRequire(20414, dependencyMap.paths);
+    return asyncRequire(20427, dependencyMap.paths);
   }
 };
 let items = [obj, , , ];
 let obj2 = {
   id: dismissible_content.DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
   importer: function GooglePlayPriceChangeActionSheetImporter() {
-    return asyncRequire(20372, dependencyMap.paths);
+    return asyncRequire(20385, dependencyMap.paths);
   }
 };
 items[1] = obj2;
 let obj3 = {
   id: dismissible_content.DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
   importer: function PremiumDiscountOfferActionSheetImporter() {
-    return asyncRequire(20374, dependencyMap.paths);
+    return asyncRequire(20387, dependencyMap.paths);
   }
 };
 items[2] = obj3;
 let obj4 = {
   id: dismissible_content.DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
   importer: function PremiumTrialOfferActionSheetImporter() {
-    return asyncRequire(18454, dependencyMap.paths);
+    return asyncRequire(18459, dependencyMap.paths);
   }
 };
 items[3] = obj4;
@@ -149,7 +149,7 @@ let items1 = [...items];
 let obj5 = {
   id: dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
   importer: function HexagonCampaignExpiringPromoSheetImporter() {
-    return asyncRequire(20422, dependencyMap.paths);
+    return asyncRequire(20435, dependencyMap.paths);
   }
 };
 items1[tmp3] = obj5;
@@ -163,7 +163,7 @@ const sum2 = sum1 + 1;
 let obj8 = {
   id: dismissible_content.DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
   importer: function LaunchAccountLinkingCampaignActionSheetImporter() {
-    return asyncRequire(20401, dependencyMap.paths);
+    return asyncRequire(20414, dependencyMap.paths);
   }
 };
 items1[sum2] = obj8;
@@ -369,7 +369,7 @@ export default function MainViewTooltipActionSheetsV2() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -420,7 +420,7 @@ export default function MainViewTooltipActionSheetsV2() {
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } catch (tmp23) {
               c3 = 3;
               throw tmp23;

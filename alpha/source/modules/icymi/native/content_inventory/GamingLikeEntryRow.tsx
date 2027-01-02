@@ -1,22 +1,22 @@
-// Module ID: 19528
-// Function ID: 19529
+// Module ID: 19553
+// Function ID: 19554
 // Name: GamingLikeEntryRow
-// Dependencies: [19, 17, 1392, 21, 16435, 8885, 16440, 19479, 575, 504, 6713, 9568, 7841, 8883, 9601, 9610, 8881, 19529, 2128, 9188, 9220, 19531, 1114, 19533, 5926, 5599, 9293, 11, 671, 7032, 6122, 19534, 2]
+// Dependencies: [19, 17, 1392, 21, 16439, 8885, 16444, 19504, 575, 504, 6713, 9569, 7841, 8883, 9602, 9611, 8881, 19554, 2128, 9188, 9220, 19556, 1114, 19558, 5926, 5599, 9293, 11, 671, 7032, 6122, 19559, 2]
 // Exports: default
 
-// Module 19528 (GamingLikeEntryRow)
+// Module 19553 (GamingLikeEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8881 */;
 import utils from "utils" /* 8885 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9188 */;
-import BadgesAll from "Badges" /* 16435 */;
-import TrendingType from "TrendingType" /* 16440 */;
+import BadgesAll from "Badges" /* 16439 */;
+import TrendingType from "TrendingType" /* 16444 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19479 */;
+import createICYMIStyles from "createICYMIStyles" /* 19504 */;
 import size_mod from "module_2" /* 2 */;
 
 let Badge, GameShareModal;
@@ -165,7 +165,7 @@ export default function GamingLikeEntryRow(content) {
   }, items2);
   const items3 = [content];
   const callback1 = react.useCallback(() => {
-    const promise = asyncRequire(19529, dependencyMap.paths);
+    const promise = asyncRequire(19554, dependencyMap.paths);
     promise.then((GameShareModal) => {
       GameShareModal = GameShareModal.GameShareModal;
       if (null != GameShareModal) {

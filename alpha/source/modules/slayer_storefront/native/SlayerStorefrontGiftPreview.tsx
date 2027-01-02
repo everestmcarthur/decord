@@ -1,15 +1,15 @@
-// Module ID: 12523
-// Function ID: 12524
+// Module ID: 12534
+// Function ID: 12535
 // Name: SlayerStorefrontGiftPreview
-// Dependencies: [19, 17, 21, 5398, 9058, 5926, 1114, 12524, 4369, 2]
+// Dependencies: [19, 17, 21, 5398, 9058, 5926, 1114, 12535, 4369, 2]
 // Exports: default
 
-// Module 12523 (SlayerStorefrontGiftPreview)
+// Module 12534 (SlayerStorefrontGiftPreview)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9058 */;
-import InfoBox from "InfoBox" /* 12524 */;
+import InfoBox from "InfoBox" /* 12535 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

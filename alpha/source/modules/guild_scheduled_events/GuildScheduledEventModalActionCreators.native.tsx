@@ -1,21 +1,21 @@
-// Module ID: 9480
-// Function ID: 9481
+// Module ID: 9481
+// Function ID: 9482
 // Name: guild_scheduled_events/GuildScheduledEventModalActionCreators
-// Dependencies: [5, 5255, 9351, 5835, 9481, 2128, 9343, 9501, 2]
+// Dependencies: [5, 5255, 9352, 5835, 9482, 2128, 9344, 9502, 2]
 // Exports: openEndEventModal, transitionToEventDetailsFromInvite
 
-// Module 9480 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
+// Module 9481 (guild_scheduled_events/GuildScheduledEventModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9351 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9352 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;
 
 let tmp3;
-const ScheduleUtils = tmp3(9343);
+const ScheduleUtils = tmp3(9344);
 function openGuildEventDetails(arg0) {
   let event;
   let eventId;
@@ -26,7 +26,7 @@ function openGuildEventDetails(arg0) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   obj = { eventId, event, onCloseActionSheet: onClose, recurrenceId };
-  const tmp4 = asyncRequire(9481, dependencyMap.paths);
+  const tmp4 = asyncRequire(9482, dependencyMap.paths);
   const tmp5 = closure_5;
   if (recurrenceId == null) {
     const tmp3Result = ScheduleUtils;
@@ -49,7 +49,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -84,7 +84,7 @@ let obj = function _transitionToEventDetailsFromInvite() {
             }
             tmp7(obj);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp16) {
           c5 = 3;
@@ -106,5 +106,5 @@ export function transitionToEventDetailsFromInvite() {
 export function openEndEventModal(channel) {
   obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel };
-  obj.openLazy(asyncRequire(9501, dependencyMap.paths), closure_4, obj2);
+  obj.openLazy(asyncRequire(9502, dependencyMap.paths), closure_4, obj2);
 }

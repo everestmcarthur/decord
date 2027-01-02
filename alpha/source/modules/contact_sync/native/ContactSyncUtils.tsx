@@ -1,10 +1,10 @@
-// Module ID: 14314
-// Function ID: 14315
+// Module ID: 14318
+// Function ID: 14319
 // Name: ContactSyncUtils
-// Dependencies: [5, 17, 7642, 14313, 14312, 1071, 1363, 5773, 1267, 572, 14315, 5226, 1245, 504, 1410, 2198, 6114, 5974, 2]
+// Dependencies: [5, 17, 7642, 14317, 14316, 1071, 1363, 5773, 1267, 572, 14319, 5226, 1245, 504, 1410, 2198, 6114, 5974, 2]
 // Exports: adminDeleteContactSync, bulkAddFriends, checkContactPermissions, getContacts, getImageForContactId, getOpenLearnMoreUrl, getStoredContacts, handleOpenLearnMoreLink, isContactSyncAvailable, isContactSyncEnabled, transitionToAddFriendsLandingPage, uploadContacts, useContactSyncAccount, useContactSyncEnabled, useContactSyncUserIsDiscoverable
 
-// Module 14314 (ContactSyncUtils)
+// Module 14318 (ContactSyncUtils)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
@@ -16,11 +16,11 @@ import UserSettings from "UserSettings" /* 5226 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import LinkingDefault from "Linking" /* 6114 */;
-import ContactSyncManager from "ContactSyncManager" /* 14315 */;
+import ContactSyncManager from "ContactSyncManager" /* 14319 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
-import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 14313 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14312 */;
+import ContactSyncPersistedStore from "ContactSyncPersistedStore" /* 14317 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 14316 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -52,7 +52,7 @@ let obj = function _uploadContacts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -79,7 +79,7 @@ let obj = function _uploadContacts() {
             body = undefined;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c4) {
           if (arg0 === 1) {

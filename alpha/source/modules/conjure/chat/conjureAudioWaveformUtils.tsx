@@ -1,12 +1,12 @@
-// Module ID: 19792
-// Function ID: 19793
+// Module ID: 19804
+// Function ID: 19805
 // Name: conjureAudioWaveformUtils
-// Dependencies: [13659, 206, 2]
+// Dependencies: [11493, 206, 2]
 // Exports: buildPlaceholderWaveform, encodeConjureWaveform, extractPeakAmplitudes, formatAudioClock
 
-// Module 19792 (conjureAudioWaveformUtils)
+// Module 19804 (conjureAudioWaveformUtils)
 import byteLengthDefault from "byteLength" /* 206 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13659 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 11493 */;
 import size from "module_2" /* 2 */;
 
 const WAVEFORM_WAVE_MAX_VALUE = VoiceMessageConstants.WAVEFORM_WAVE_MAX_VALUE;

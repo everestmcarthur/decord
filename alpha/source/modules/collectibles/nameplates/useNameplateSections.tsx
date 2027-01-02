@@ -1,10 +1,10 @@
-// Module ID: 17211
-// Function ID: 17212
+// Module ID: 17216
+// Function ID: 17217
 // Name: useNameplateSections
 // Dependencies: [32, 19, 8523, 8539, 1073, 563, 8535, 1114, 8896, 2]
 // Exports: default
 
-// Module 17211 (useNameplateSections)
+// Module 17216 (useNameplateSections)
 import react from "react" /* 19 */;
 import intl4 from "intl" /* 1114 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;

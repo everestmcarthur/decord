@@ -1,10 +1,10 @@
-// Module ID: 12346
-// Function ID: 12347
+// Module ID: 12357
+// Function ID: 12358
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 12295, 6272, 12297, 504, 12347, 12348, 12350, 12339, 12337, 1662, 10151, 1715, 12296, 1088, 6275, 10073, 9937, 10039, 12352, 9949, 5835, 12353, 2128, 5919, 1503, 10048, 9301, 5917, 575, 2]
+// Dependencies: [32, 19, 12306, 6272, 12308, 504, 12358, 12359, 12361, 12350, 12348, 1662, 10152, 1715, 12307, 1088, 6275, 10074, 9938, 10040, 12363, 9950, 5835, 12364, 2128, 5919, 1503, 10049, 9301, 5917, 575, 2]
 // Exports: useActionSheetPressHandlerWithFocus, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
-// Module 12346 (QuestDockHooks)
+// Module 12357 (QuestDockHooks)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -15,21 +15,21 @@ import useToken from "useToken" /* 5917 */;
 import react_native from "react-native" /* 5919 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import ClientThemesOverrides from "ClientThemesOverrides" /* 9301 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9937 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
-import AssetUtils from "AssetUtils" /* 10048 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12337 */;
-import useYouBarMargins from "useYouBarMargins" /* 12339 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 12347 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12348 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12350 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 12352 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9938 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10040 */;
+import AssetUtils from "AssetUtils" /* 10049 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 12348 */;
+import useYouBarMargins from "useYouBarMargins" /* 12350 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 12358 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 12359 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12361 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 12363 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 12295 */;
+import QuestDockStore from "QuestDockStore" /* 12306 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
-import QuestDockConstants from "QuestDockConstants" /* 12297 */;
+import QuestDockConstants from "QuestDockConstants" /* 12308 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,8 +50,8 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const _mod1715 = tmp(1715);
-const cheapWorkletShallowEqual = tmp(10151);
-const QuestDockUtils = tmp(12296);
+const cheapWorkletShallowEqual = tmp(10152);
+const QuestDockUtils = tmp(12307);
 function useActionSheetPressHandler(bountyCreative, stack, arg2) {
   let creative;
   _require = bountyCreative;
@@ -83,7 +83,7 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
     captureAdUserAction(obj);
     const obj3 = ActionSheetActionCreatorsDefault;
     const obj4 = { creative, impressionId: questImpressionId, onClose, onNavigateAway };
-    obj3.openLazy(asyncRequire(12353, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
+    obj3.openLazy(asyncRequire(12364, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
   }, items);
 }
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode } = QuestConstants);

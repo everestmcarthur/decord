@@ -1,10 +1,10 @@
-// Module ID: 15256
-// Function ID: 15257
+// Module ID: 15260
+// Function ID: 15261
 // Name: useOnConnectToConsole
-// Dependencies: [19, 1071, 7934, 5234, 8091, 8126, 15089, 2]
+// Dependencies: [19, 1071, 7934, 5234, 8091, 8126, 15093, 2]
 // Exports: onConnectToConsole, useOnConnectToConsole
 
-// Module 15256 (useOnConnectToConsole)
+// Module 15260 (useOnConnectToConsole)
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7934 */;
 import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8091 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const beginConsoleTransfer = tmp(15089);
+const beginConsoleTransfer = tmp(15093);
 ({ AnalyticsLocations: closure_4, PlatformTypes: hasOwnProperty } = Constants);
 let result = size.fileFinishedImporting("modules/video_calls/native/useOnConnectToConsole.tsx");
 

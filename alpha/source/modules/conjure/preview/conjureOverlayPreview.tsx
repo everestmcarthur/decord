@@ -1,10 +1,10 @@
-// Module ID: 19866
-// Function ID: 19867
+// Module ID: 19878
+// Function ID: 19879
 // Name: conjureOverlayPreview
 // Dependencies: [5553, 2]
 // Exports: overlayWidgetPlacement, overlayWidgetPreviewScale, overlayWidgetPreviewSize, previewOverlayWidgetSize, previewSupportsOverlay
 
-// Module 19866 (conjureOverlayPreview)
+// Module 19878 (conjureOverlayPreview)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size_mod from "module_2" /* 2 */;
 

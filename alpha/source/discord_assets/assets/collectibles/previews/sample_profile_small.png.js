@@ -1,8 +1,8 @@
-// Module ID: 14520
-// Function ID: 14521
+// Module ID: 14524
+// Function ID: 14525
 // Dependencies: [2]
 
-// Module 14520
+// Module 14524
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/collectibles/previews/sample_profile_small.png.js");

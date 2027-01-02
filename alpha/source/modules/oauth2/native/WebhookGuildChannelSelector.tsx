@@ -1,10 +1,10 @@
-// Module ID: 15716
-// Function ID: 15717
+// Module ID: 15720
+// Function ID: 15721
 // Name: WebhookGuildChannelSelector
-// Dependencies: [5, 32, 19, 17, 5253, 5340, 1392, 21, 5398, 575, 5835, 9375, 2128, 1114, 6023, 8082, 5926, 1189, 8421, 2]
+// Dependencies: [5, 32, 19, 17, 5253, 5340, 1392, 21, 5398, 575, 5835, 9376, 2128, 1114, 6023, 8082, 5926, 1189, 8421, 2]
 // Exports: default
 
-// Module 15716 (WebhookGuildChannelSelector)
+// Module 15720 (WebhookGuildChannelSelector)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -85,7 +85,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
         hasIcons: false
       };
       ActionSheetActionCreatorsDefault;
-      const tmp8 = asyncRequire(9375, dependencyMap.paths);
+      const tmp8 = asyncRequire(9376, dependencyMap.paths);
       intl = intl4.intl;
       channels = tmp.channels;
       openLazy(tmp8, WebhookGuildChannelSelector_str, obj);
@@ -111,7 +111,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
             } else if (arg0 === 2) {
               return { value, done: true };
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -150,7 +150,7 @@ export default function WebhookGuildChannelSelector(selectedGuildId) {
                   closure_1_5.current = true;
                 }
                 v3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp19) {
               v3 = 3;

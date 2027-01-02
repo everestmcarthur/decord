@@ -1,10 +1,10 @@
-// Module ID: 15387
-// Function ID: 15388
+// Module ID: 15391
+// Function ID: 15392
 // Name: EmbedIFrameConfig
 // Dependencies: [1071, 1384, 2]
 // Exports: formatProviderSrc
 
-// Module 15387 (EmbedIFrameConfig)
+// Module 15391 (EmbedIFrameConfig)
 import Constants from "Constants" /* 1071 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;

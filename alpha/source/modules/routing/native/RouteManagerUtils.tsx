@@ -1,10 +1,10 @@
-// Module ID: 15170
-// Function ID: 15171
+// Module ID: 15174
+// Function ID: 15175
 // Name: RouteManagerUtils
-// Dependencies: [109, 10122, 5253, 5250, 5546, 5329, 5302, 1071, 10123, 3, 5570, 15171, 6240, 1100, 15176, 5974, 9326, 6801, 11600, 9310, 12221, 5543, 572, 5970, 6725, 15177, 15180, 2]
+// Dependencies: [109, 10123, 5253, 5250, 5546, 5329, 5302, 1071, 10124, 3, 5570, 15175, 6240, 1100, 15180, 5974, 9327, 6801, 11611, 9310, 12232, 5543, 572, 5970, 6725, 15181, 15184, 2]
 // Exports: cleanupRouteManager, extractParamsFromVoiceModalRoute, initializeRouteManagerIfNeeded, popVoiceRoute, transitionToVoiceRoute
 
-// Module 15170 (RouteManagerUtils)
+// Module 15174 (RouteManagerUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -15,13 +15,13 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import flow_Client from "flow/Client" /* 6725 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import ChannelCallStore from "ChannelCallStore" /* 10122 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 10123 */;
-import _mod15171 from "module_15171" /* 15171 */;
-import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 15176 */;
-import RouteManagerDefault from "RouteManager" /* 15177 */;
-import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 15180 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9327 */;
+import ChannelCallStore from "ChannelCallStore" /* 10123 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10124 */;
+import _mod15175 from "module_15175" /* 15175 */;
+import DefaultRouteActionCreators from "DefaultRouteActionCreators" /* 15180 */;
+import RouteManagerDefault from "RouteManager" /* 15181 */;
+import conjureRouteRewriterDefault from "conjureRouteRewriter" /* 15184 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DefaultRouteStore from "DefaultRouteStore" /* 5546 */;
@@ -40,7 +40,7 @@ function voiceRouteRewriter(location) {
   let state;
   const obj = { match: obj2.matchPath(pathname, obj3), location };
   ({ state, pathname } = location);
-  obj2 = _mod15171;
+  obj2 = _mod15175;
   obj3 = { path: items, strict: false, exact: false };
   const tmp = extractParams(obj);
   ({ channelId, guildId } = tmp);
@@ -95,7 +95,7 @@ function saveLastRouteListener(pathname) {
 }
 function saveLastNonVoiceRouteListener(pathname) {
   pathname = pathname.pathname;
-  const obj = _mod15171;
+  const obj = _mod15175;
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(pathname, obj2);
   let channelId;
@@ -140,7 +140,7 @@ function updateSelectedChannelListener(location, arg1) {
   let voiceMessageId;
   let voiceMessageId2;
   const pathname = location.pathname;
-  let obj = channel1(15171);
+  let obj = channel1(15175);
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(pathname, obj2);
   let params;
@@ -182,7 +182,7 @@ function updateSelectedChannelListener(location, arg1) {
       if (isGuildVoiceResult) {
         const popWithKey = ModalActionCreatorsDefault.popWithKey;
         ModalActionCreatorsDefault;
-        const tmpResult = channel1(9326);
+        const tmpResult = channel1(9327);
         popWithKey(tmpResult.getVoiceChannelKey(channel.id));
       }
       const obj18 = GuildActionCreatorsDefault;
@@ -197,7 +197,7 @@ function updateSelectedChannelListener(location, arg1) {
       }
       tmp55 = true === location.isAppStartupNavigation && "POP" !== arg1;
       const channel2 = selectChannel2(obj6);
-      const tmp57 = null != messageId && null != guildId && null != channelId && tmp50(11600)(channelId);
+      const tmp57 = null != messageId && null != guildId && null != channelId && tmp50(11611)(channelId);
       if (tmp57) {
         const tmpResult6 = channel1(9310);
         const result = tmpResult6.presentChannelSecondaryViewChat(guildId, channelId);
@@ -243,7 +243,7 @@ function updateSelectedChannelListener(location, arg1) {
   }
   let isGuildStageVoiceResult1 = channel1.isGuildStageVoice() && SelectedChannelStore.getVoiceChannelId() === channel1.id;
   if (isGuildStageVoiceResult1) {
-    const tmpResult7 = channel1(12221);
+    const tmpResult7 = channel1(12232);
     isGuildStageVoiceResult1 = !tmpResult7.isStageUnifiedCall(channel1, "RouteManagerUtils");
   }
   if (isGuildStageVoiceResult1) {
@@ -260,11 +260,11 @@ function updateSelectedChannelListener(location, arg1) {
   }
   const isModalOpen = channel1(5543).isModalOpen;
   channel1(5543);
-  const tmpResult9 = channel1(9326);
+  const tmpResult9 = channel1(9327);
   if (!isModalOpen(tmpResult9.getVoiceChannelKey(channel1.id))) {
     const popAboveKey = ModalActionCreatorsDefault.popAboveKey;
     ModalActionCreatorsDefault;
-    const tmpResult10 = channel1(9326);
+    const tmpResult10 = channel1(9327);
     popAboveKey(tmpResult10.getVoiceChannelKey(channel1.id));
     const obj13 = DispatcherDefault;
     obj13.wait(() => {
@@ -346,7 +346,7 @@ export function extractParamsFromVoiceModalRoute(location) {
   let voiceGuildId;
   let voiceMessageId;
   const pathname = location.pathname;
-  const obj = _mod15171;
+  const obj = _mod15175;
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(pathname, obj2);
   let params;
@@ -401,7 +401,7 @@ export function popVoiceRoute(guildId) {
 }
 export function transitionToVoiceRoute(arg0, arg1) {
   const defaultRoute = DefaultRouteStore.defaultRoute;
-  const obj = _mod15171;
+  const obj = _mod15175;
   const obj2 = { path: items, strict: false, exact: false };
   const matchPathResult = obj.matchPath(defaultRoute, obj2);
   let params;

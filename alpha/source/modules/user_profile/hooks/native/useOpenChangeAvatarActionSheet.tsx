@@ -1,10 +1,10 @@
-// Module ID: 17217
-// Function ID: 17218
+// Module ID: 17222
+// Function ID: 17223
 // Name: useOpenChangeAvatarActionSheet
-// Dependencies: [19, 5311, 2183, 10669, 504, 17181, 5835, 17182, 2128, 17173, 17173, 8893, 8908, 2]
+// Dependencies: [19, 5311, 2183, 10670, 504, 17186, 5835, 17187, 2128, 17178, 17178, 8893, 8908, 2]
 // Exports: default
 
-// Module 17217 (useOpenChangeAvatarActionSheet)
+// Module 17222 (useOpenChangeAvatarActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import react from "react" /* 19 */;
@@ -106,7 +106,7 @@ export default function useOpenChangeAvatarActionSheet(user) {
       analyticsLocations
     };
     editAvatarDecoration = undefined;
-    const tmp4 = asyncRequire(17182, dependencyMap.paths);
+    const tmp4 = asyncRequire(17187, dependencyMap.paths);
     if (!isTryItOut) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(analyticsLocations[11]);

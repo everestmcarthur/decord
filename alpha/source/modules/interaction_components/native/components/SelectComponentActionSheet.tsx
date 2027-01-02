@@ -1,7 +1,7 @@
 // Module ID: 11277
 // Function ID: 11278
 // Name: SelectComponentActionSheet
-// Dependencies: [19, 17, 5250, 5302, 7820, 21, 5398, 575, 7818, 1114, 5940, 9435, 5432, 7023, 7042, 9499, 7519, 5407, 1637, 1503, 7109, 504, 5835, 7819, 7793, 2]
+// Dependencies: [19, 17, 5250, 5302, 7820, 21, 5398, 575, 7818, 1114, 5940, 9436, 5432, 7023, 7042, 9500, 7519, 5407, 1637, 1503, 7109, 504, 5835, 7819, 7793, 2]
 // Exports: default
 
 // Module 11277 (SelectComponentActionSheet)
@@ -129,7 +129,7 @@ function SelectionHeader(renderIcon) {
             }
       };
       tmp5Result3 = undefined;
-      const tmp13 = selectedOptions(9435);
+      const tmp13 = selectedOptions(9436);
       if (tmp2) {
         if (0 !== memo.length) {
           tmp5Result3 = tmp5(onQueryChange, {});
@@ -243,7 +243,7 @@ function SelectionOptionItem(item) {
   } else {
     tmp8Result2 = null;
     if (true === selected) {
-      tmp8Result2 = tmp8(tmp2(9499).CheckmarkSmallBoldIcon, { color: "text-brand" });
+      tmp8Result2 = tmp8(tmp2(9500).CheckmarkSmallBoldIcon, { color: "text-brand" });
     }
   }
   items1[1] = tmp8Result2;

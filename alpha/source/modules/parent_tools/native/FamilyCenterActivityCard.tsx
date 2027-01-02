@@ -1,10 +1,10 @@
-// Module ID: 17563
-// Function ID: 17564
+// Module ID: 17568
+// Function ID: 17569
 // Name: FamilyCenterActivityCard
-// Dependencies: [19, 17, 8518, 1071, 21, 5398, 575, 13293, 8516, 8584, 13292, 1114, 2935, 1189, 17564, 5926, 13253, 5974, 17565, 2128, 10552, 17566, 17567, 13289, 5835, 6116, 5599, 9375, 1259, 14106, 17568, 17569, 17570, 17573, 17580, 2]
+// Dependencies: [19, 17, 8518, 1071, 21, 5398, 575, 13304, 8516, 8584, 13303, 1114, 2935, 1189, 17569, 5926, 13264, 5974, 17570, 2128, 10553, 17571, 17572, 13300, 5835, 6116, 5599, 9376, 1259, 14113, 17573, 17574, 17575, 17578, 17585, 2]
 // Exports: default
 
-// Module 17563 (FamilyCenterActivityCard)
+// Module 17568 (FamilyCenterActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,16 +15,16 @@ import _modDef2935 from "module_2935" /* 2935 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import useUserLinks from "useUserLinks" /* 8516 */;
 import FamilyCenterUtils from "FamilyCenterUtils" /* 8584 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10552 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 13292 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13293 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17564 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17566 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17567 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17569 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17570 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17573 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10553 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13264 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 13303 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13304 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17569 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17571 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17572 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17574 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17575 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17578 */;
 import react_mod from "react" /* 19 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8518 */;
 import Fragment from "Fragment" /* 21 */;
@@ -223,7 +223,7 @@ class FamilyCenterActivityCardAccountSelect {
                 selectedItem: tmp.id,
                 hasIcons: false
               };
-              const tmp6 = asyncRequire(9375, dependencyMap.paths);
+              const tmp6 = asyncRequire(9376, dependencyMap.paths);
               intl = intl5.intl;
               openLazy(tmp6, FamilyCenterTeenAccountSelect, obj);
             }
@@ -283,7 +283,7 @@ const memoResult = react.memo((arg0) => {
   }
   const obj = { style: tmp.header, children: items };
   const obj2 = { style: tmp.avatarContainer, children: metroImportAll(tmp4(1189).Avatar, obj3) };
-  obj3 = { avatarStyle: tmp.avatar, user, guildId: "JSON", disablePlaceholder: null, avatarDecoration: user.avatarDecoration, size: NORMAL };
+  obj3 = { avatarStyle: tmp.avatar, user, guildId: "Icon", disablePlaceholder: null, avatarDecoration: user.avatarDecoration, size: NORMAL };
   items = [metroImportAll(View, obj2), ];
   const items1 = [tmp.userHeader, ];
   let nonSelectorHeader;
@@ -383,7 +383,7 @@ export default function FamilyCenterActivityCard() {
     items2[2] = tmp11Result;
     items1[1] = closure_9(View, obj5);
     items[1] = closure_9(View, obj4);
-    const obj8 = { style: tmp.settingsControls, children: closure_8(tmp14(17580), {}) };
+    const obj8 = { style: tmp.settingsControls, children: closure_8(tmp14(17585), {}) };
     items[2] = closure_8(View, obj8);
     return closure_9(View, obj2);
   }

@@ -1,10 +1,10 @@
-// Module ID: 15369
-// Function ID: 15370
+// Module ID: 15373
+// Function ID: 15374
 // Name: MediaModalOverlayHeader
-// Dependencies: [19, 17, 9212, 21, 5398, 15366, 9175, 12782, 5543, 1662, 5952, 9216, 9217, 1114, 7107, 1189, 575, 5926, 15370, 10251, 1383, 15371, 8088, 2]
+// Dependencies: [19, 17, 9212, 21, 5398, 15370, 9175, 12793, 5543, 1662, 5952, 9216, 9217, 1114, 7107, 1189, 575, 5926, 15374, 10252, 1383, 15375, 8088, 2]
 // Exports: MediaModalOverlayHeader
 
-// Module 15369 (MediaModalOverlayHeader)
+// Module 15373 (MediaModalOverlayHeader)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -13,9 +13,9 @@ import timing_timing from "timing/timing" /* 5952 */;
 import MediaShareActions from "MediaShareActions" /* 9175 */;
 import SharePreparingModalConstants from "SharePreparingModalConstants" /* 9212 */;
 import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9217 */;
-import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12782 */;
-import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15366 */;
-import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15370 */;
+import useShouldHideMediaOptionsDefault from "useShouldHideMediaOptions" /* 12793 */;
+import useOverlayLayoutDriver from "useOverlayLayoutDriver" /* 15370 */;
+import MediaViewerOverlayButtonFavoriteGIFDefault from "MediaViewerOverlayButtonFavoriteGIF" /* 15374 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -32,7 +32,7 @@ const native = tmp2(1189);
 const Text_Text = tmp2(5926);
 const XSmallIcon = tmp2(7107);
 const MediaModalOverlayHeaderWrapper2 = tmp2(9216);
-const ContextMenu = tmp2(10251);
+const ContextMenu = tmp2(10252);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 const SHARE_PREPARING_MODAL_KEY = SharePreparingModalConstants.SHARE_PREPARING_MODAL_KEY;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);

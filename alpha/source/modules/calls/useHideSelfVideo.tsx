@@ -1,10 +1,10 @@
-// Module ID: 20688
-// Function ID: 20689
+// Module ID: 20701
+// Function ID: 20702
 // Name: useHideSelfVideo
 // Dependencies: [502, 2140, 1071, 5603, 504, 5753, 2]
 // Exports: default
 
-// Module 20688 (useHideSelfVideo)
+// Module 20701 (useHideSelfVideo)
 import Constants2 from "Constants" /* 1071 */;
 import AudioActionCreatorsDefault from "AudioActionCreators" /* 5753 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

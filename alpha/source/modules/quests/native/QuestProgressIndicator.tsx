@@ -1,9 +1,9 @@
-// Module ID: 17840
-// Function ID: 17841
+// Module ID: 17845
+// Function ID: 17846
 // Name: QuestProgressIndicator
-// Dependencies: [19, 17, 5399, 21, 1662, 8277, 5398, 575, 504, 5952, 7032, 1383, 1114, 6809, 17797, 15184, 2]
+// Dependencies: [19, 17, 5399, 21, 1662, 8277, 5398, 575, 504, 5952, 7032, 1383, 1114, 6809, 17802, 15188, 2]
 
-// Module 17840 (QuestProgressIndicator)
+// Module 17845 (QuestProgressIndicator)
 import nativeDefault from "native" /* 575 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import inlineStyles from "inlineStyles" /* 8277 */;

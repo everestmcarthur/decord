@@ -1,12 +1,12 @@
-// Module ID: 16995
-// Function ID: 16996
+// Module ID: 17000
+// Function ID: 17001
 // Name: SystemTelecomUtils
-// Dependencies: [5250, 1071, 16993, 2]
+// Dependencies: [5250, 1071, 16998, 2]
 // Exports: isSystemTelecomEnabled, isSystemTelecomEnabledForChannel
 
-// Module 16995 (SystemTelecomUtils)
+// Module 17000 (SystemTelecomUtils)
 import Constants from "Constants" /* 1071 */;
-import react_nativeDefault from "react-native" /* 16993 */;
+import react_nativeDefault from "react-native" /* 16998 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

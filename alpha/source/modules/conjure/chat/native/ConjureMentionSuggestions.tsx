@@ -1,10 +1,10 @@
-// Module ID: 11521
-// Function ID: 11522
+// Module ID: 11527
+// Function ID: 11528
 // Name: ConjureMentionSuggestions
 // Dependencies: [19, 21, 5398, 575, 7114, 1114, 4499, 7023, 1189, 5599, 11211, 2]
 // Exports: default
 
-// Module 11521 (ConjureMentionSuggestions)
+// Module 11527 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;

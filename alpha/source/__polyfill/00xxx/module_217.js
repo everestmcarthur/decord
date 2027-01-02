@@ -41,7 +41,7 @@ function _isNativeReflectConstruct() {
 let closure_3 = ["headers"];
 let closure_9 = 0;
 class WebSocket {
-  constructor(url, str, arg2) {
+  constructor(uRL, str, arg2) {
     let constructResult;
     const self = this;
     _classCallCheck(this, WebSocket);
@@ -60,7 +60,7 @@ class WebSocket {
     tmp3Result.CLOSING = 2;
     tmp3Result.CLOSED = 3;
     tmp3Result.readyState = 0;
-    tmp3Result.url = url;
+    tmp3Result.url = uRL;
     let tmp6 = str;
     if (typeof str === "string") {
       const items = [str];
@@ -96,7 +96,7 @@ class WebSocket {
     tmp3Result._registerEvents();
     const obj2 = { headers };
     const obj5 = WebSocketModuleDefault;
-    obj5.connect(url, tmp13, obj2, tmp3Result._socketId);
+    obj5.connect(uRL, tmp13, obj2, tmp3Result._socketId);
     return tmp3Result;
   }
 }

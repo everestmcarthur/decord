@@ -1,7 +1,7 @@
 // Module ID: 11362
 // Function ID: 11363
 // Name: ConjureContextualComposerSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 8217, 1637, 1383, 11363, 1662, 11366, 11370, 11047, 1114, 4499, 5407, 7877, 7162, 11172, 5926, 11373, 5910, 11393, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 8217, 1637, 1383, 11363, 1662, 11366, 11367, 11048, 1114, 4499, 5407, 7877, 7162, 11172, 5926, 11370, 5910, 11390, 2]
 // Exports: default
 
 // Module 11362 (ConjureContextualComposerSheet)
@@ -85,6 +85,7 @@ export default function ConjureContextualComposerSheet(target) {
   let tmp18;
   let tmp19;
   let tmp30;
+  let tmp4Result4;
   let tmp8;
   let tmp9;
   target = target.target;
@@ -116,8 +117,8 @@ export default function ConjureContextualComposerSheet(target) {
   ConjureContextualComposerSheetTsx1.__workletHash = 16357678138352;
   ConjureContextualComposerSheetTsx1.__initData = tmp8;
   const animatedStyle = tmp4Result.useAnimatedStyle(ConjureContextualComposerSheetTsx1);
-  const tmp4Result2 = setTarget(ref[11]);
-  const conjureContextualComposerConfig = tmp4Result2.getConjureContextualComposerConfig(target.surface);
+  const tmp4Result3 = setTarget(ref[11]);
+  const conjureContextualComposerConfig = tmp4Result3.getConjureContextualComposerConfig(target.surface);
   const tmp13 = require("useConjureContextualComposerTarget")(target, "ConjureContextualComposerSheet");
   setTarget = tmp13.setTarget;
   ({ target: target2, guilds, canChangeTarget } = tmp13);
@@ -203,7 +204,7 @@ export default function ConjureContextualComposerSheet(target) {
     tmp24Result2 = tmp24(tmp26, obj17);
   }
   items8 = [tmp24Result2, ];
-  const obj19 = { target: target2, guilds, onChangeTarget: tmp30, targetPlaceholder: intl5.string(require("module_4499").BRveuj), onTargetRequired: callback3, composePrompt: conjureContextualComposerConfig.composePrompt, onCreated: callback1, onFocusChange: tmp19, placeholder: intl6.string(conjureContextualComposerConfig.placeholder), ref };
+  const obj19 = { target: target2, guilds, onChangeTarget: tmp30, targetPlaceholder: intl5.string(require("module_4499").BRveuj), onTargetRequired: callback3, onCreated: callback1, onFocusChange: tmp19, placeholder: intl6.string(conjureContextualComposerConfig.placeholder), initialPrompt: tmp4Result4.getConjureContextualComposerPrefill(target.surface), clearable: true, ref };
   tmp30 = undefined;
   const tmp2Result = require("ConjureHomePromptComposer");
   if (canChangeTarget) {
@@ -211,6 +212,7 @@ export default function ConjureContextualComposerSheet(target) {
   }
   intl5 = tmp4(tmp3[14]).intl;
   intl6 = tmp4(tmp3[14]).intl;
+  tmp4Result4 = setTarget(ref[11]);
   items8[1] = closure_6(tmp2Result, obj19);
   items7[2] = closure_7(View, obj16);
   return closure_6(ActionSheet, obj2);

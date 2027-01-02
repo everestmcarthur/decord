@@ -1,9 +1,9 @@
-// Module ID: 10326
-// Function ID: 10327
+// Module ID: 10327
+// Function ID: 10328
 // Name: Carousel
 // Dependencies: [19, 17, 21, 5398, 575, 5431, 1189, 7190, 2]
 
-// Module 10326 (Carousel)
+// Module 10327 (Carousel)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import native2 from "native" /* 5431 */;

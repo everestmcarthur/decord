@@ -1,17 +1,17 @@
-// Module ID: 14940
-// Function ID: 14941
+// Module ID: 14944
+// Function ID: 14945
 // Name: conjureHeaderOverlayBridge
-// Dependencies: [5, 5579, 14941, 5580, 5587, 1384, 8224, 14924, 2]
+// Dependencies: [5, 5579, 14945, 5580, 5587, 1384, 8224, 14928, 2]
 // Exports: handleConjureHeaderOverlayMessage, postConjureHeaderInsets, queryConjureHeaderOverlay
 
-// Module 14940 (conjureHeaderOverlayBridge)
+// Module 14944 (conjureHeaderOverlayBridge)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5587 */;
 import WebView from "WebView" /* 8224 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
-import ConjureAppChannelHeaderOverlayStore from "ConjureAppChannelHeaderOverlayStore" /* 14941 */;
+import ConjureAppChannelHeaderOverlayStore from "ConjureAppChannelHeaderOverlayStore" /* 14945 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, frame;
@@ -39,7 +39,7 @@ let obj = function _injectToFrame() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -93,7 +93,7 @@ let obj = function _injectToFrame() {
           c4 = 0;
         }
         c2 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp10) {
         if (0 === c4) {
           c2 = 3;

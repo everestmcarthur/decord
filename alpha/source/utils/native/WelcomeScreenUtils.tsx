@@ -1,14 +1,14 @@
-// Module ID: 14293
-// Function ID: 14294
+// Module ID: 14297
+// Function ID: 14298
 // Name: WelcomeScreenUtils
-// Dependencies: [19, 14294, 5329, 5262, 5563, 14295, 504, 14296, 5835, 14297, 2128, 2]
+// Dependencies: [19, 14298, 5329, 5262, 5563, 14299, 504, 14300, 5835, 14301, 2128, 2]
 // Exports: openWelcomeActionSheet, useShowWelcomeModal
 
-// Module 14293 (WelcomeScreenUtils)
+// Module 14297 (WelcomeScreenUtils)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import WelcomeScreenStore2 from "WelcomeScreenStore" /* 14294 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 14296 */;
+import WelcomeScreenStore2 from "WelcomeScreenStore" /* 14298 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 14300 */;
 import react_mod from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -86,6 +86,6 @@ export function openWelcomeActionSheet(guildId) {
   const onHide = guildId.onHide;
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
-  const tmp2 = asyncRequire(14297, dependencyMap.paths);
+  const tmp2 = asyncRequire(14301, dependencyMap.paths);
   openLazy(tmp2, "GuildWelcomeActionSheet" + guildId, { guildId, onHide });
 }

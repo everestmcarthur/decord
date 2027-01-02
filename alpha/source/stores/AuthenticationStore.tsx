@@ -1,7 +1,7 @@
 // Module ID: 502
 // Function ID: 503
 // Name: AuthenticationStore
-// Dependencies: [5, 503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1100, 1259, 16774, 572, 16775, 12568, 2128, 7495, 6080, 1257, 1245, 14034, 504, 16776, 9970, 2126, 2]
+// Dependencies: [5, 503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1100, 1259, 16779, 572, 16780, 12579, 2128, 7495, 6080, 1257, 1245, 14041, 504, 16781, 9971, 2126, 2]
 
 // Module 502 (AuthenticationStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -17,8 +17,8 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Server from "Server" /* 2126 */;
 import APIErrorDefault from "APIError" /* 6080 */;
 import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7495 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9970 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 14034 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9971 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 14041 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
@@ -37,7 +37,7 @@ let c9;
 let closure_12;
 let map1;
 let unpackModuleId;
-const f83382 = () => {
+const f83434 = () => {
   obj = require("router_utils");
   obj.transitionTo(constants.REGISTER);
 };
@@ -174,7 +174,7 @@ function fetchFingerprint(arg0) {
                 obj = { value, done: true };
                 return obj;
               }
-              await "JSON";
+              await "Icon";
               const obj12 = tmp(c3[13]);
               obj12.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
             });
@@ -224,7 +224,7 @@ let obj = function _fetchInitialInstallationExperiments() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -281,7 +281,7 @@ let obj = function _fetchInitialInstallationExperiments() {
               return { value, done: true };
             } else {
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
             c4 = 2;
             c5 = 1;
@@ -318,7 +318,7 @@ obj = function _refreshInstallationExperiments() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -363,7 +363,7 @@ obj = function _refreshInstallationExperiments() {
           return obj;
         } else {
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp10) {
         c2 = 3;
@@ -792,7 +792,7 @@ obj = {
         c28 = true;
         handleLogout();
         const obj4 = Dispatcher;
-        obj4.wait(f83382);
+        obj4.wait(f83434);
       } else {
         const obj3 = { user_id: Storage2.get(user_id_cache) };
         const track = AnalyticsUtilsDefault.track;
@@ -1143,7 +1143,7 @@ obj = {
           obj = { value, done: true };
           return obj;
         }
-        await "JSON";
+        await "Icon";
         const obj12 = tmp(c3[13]);
         obj12.dispatch({ type: "EXPERIMENTS_FETCH_FAILURE" });
       });
@@ -1187,7 +1187,7 @@ obj = {
     c28 = true;
     handleLogout();
     obj = Dispatcher;
-    obj.wait(f83382);
+    obj.wait(f83434);
   },
   CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
     c36 = null;

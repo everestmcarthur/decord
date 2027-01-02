@@ -1,18 +1,15 @@
 // Module ID: 16907
 // Function ID: 16908
-// Dependencies: []
+// Dependencies: [16886]
 
 // Module 16907
-let all = typeof document === "object";
-if (typeof document === "object") {
-  const _document = document;
-  all = document.all;
+import _mod16886 from "module_16886" /* 16886 */;
+
+const tmp = _mod16886.navigator && _mod16886.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
 }
-if (undefined === all) {
-  let fn;
-  if (undefined !== all) {
-    fn = (fn) => typeof fn === "function" || fn === all;
-  }
-  module.exports = fn;
-}
-fn = (fn) => typeof fn === "function";
+
+export default str;

@@ -1,10 +1,10 @@
-// Module ID: 16454
-// Function ID: 16455
+// Module ID: 16458
+// Function ID: 16459
 // Name: UserProfileActivityTimebar
 // Dependencies: [19, 17, 21, 5398, 575, 9119, 5926, 2]
 // Exports: default
 
-// Module 16454 (UserProfileActivityTimebar)
+// Module 16458 (UserProfileActivityTimebar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5926 */;

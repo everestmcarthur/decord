@@ -1,10 +1,10 @@
-// Module ID: 14942
-// Function ID: 14943
+// Module ID: 14946
+// Function ID: 14947
 // Name: makeShellBridgeSecret
 // Dependencies: [1273, 2]
 // Exports: default
 
-// Module 14942 (makeShellBridgeSecret)
+// Module 14946 (makeShellBridgeSecret)
 import v1 from "v1" /* 1273 */;
 import size from "module_2" /* 2 */;
 

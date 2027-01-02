@@ -1,29 +1,14 @@
 // Module ID: 16941
 // Function ID: 16942
-// Dependencies: [16884, 16904]
+// Dependencies: [16889, 16890]
 
 // Module 16941
-import _mod16904 from "module_16904" /* 16904 */;
-import getOwnPropertyDescriptor_mod from "module_16884" /* 16884 */;
+import _mod16889 from "module_16889" /* 16889 */;
+import _mod16890 from "module_16890" /* 16890 */;
 
-let getOwnPropertyDescriptor = getOwnPropertyDescriptor_mod;
-if (getOwnPropertyDescriptor) {
-  const _Object = Object;
-  getOwnPropertyDescriptor = Object.getOwnPropertyDescriptor;
-}
-const tmp = _mod16904(prototype, "name");
-let tmp3 = tmp;
-const tmp2 = tmp && "something" === (function something() {
+const f70359 = () => 42 !== Object.defineProperty(() => {
 
-}).name;
-if (tmp3) {
-  const _module = getOwnPropertyDescriptor;
-  let tmp5 = !_module;
-  if (_module) {
-    tmp5 = getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-    getOwnPropertyDescriptor && getOwnPropertyDescriptor(prototype, "name").configurable;
-  }
-  tmp3 = tmp5;
-}
+}, "prototype", { value: 42, writable: false }).prototype;
+_mod16889 && _mod16890(f70359);
 
-export default { EXISTS: tmp, PROPER: tmp2, CONFIGURABLE: tmp3 };
+export default _mod16889 && _mod16890(f70359);

@@ -1,10 +1,10 @@
-// Module ID: 18332
-// Function ID: 18333
+// Module ID: 18337
+// Function ID: 18338
 // Name: CacheActionsStorageDiagnostics
-// Dependencies: [5, 32, 19, 21, 6117, 6139, 18330, 1114, 5925, 5926, 5940, 2]
+// Dependencies: [5, 32, 19, 21, 6117, 6139, 18335, 1114, 5925, 5926, 5940, 2]
 // Exports: default
 
-// Module 18332 (CacheActionsStorageDiagnostics)
+// Module 18337 (CacheActionsStorageDiagnostics)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6139 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -49,7 +49,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -124,7 +124,7 @@ export default function CacheActionsStorageDiagnostics(onBusyChange) {
             closure_129_0(false);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp41) {
           ref = tmp41;
           if (0 === c3) {

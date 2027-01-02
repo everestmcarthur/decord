@@ -1,20 +1,20 @@
-// Module ID: 19678
-// Function ID: 19679
+// Module ID: 19687
+// Function ID: 19688
 // Name: ConjureProfileWidgetActionButton
-// Dependencies: [19, 17, 5552, 1071, 21, 5398, 575, 19679, 16521, 11032, 16525, 1114, 4499, 5940, 5926, 504, 2]
+// Dependencies: [19, 17, 5552, 1071, 21, 5398, 575, 19688, 16525, 11033, 16529, 1114, 4499, 5940, 5926, 504, 2]
 // Exports: default
 
-// Module 19678 (ConjureProfileWidgetActionButton)
+// Module 19687 (ConjureProfileWidgetActionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
-import openConjureDestination from "openConjureDestination" /* 11032 */;
-import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16521 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16525 */;
-import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19679 */;
+import openConjureDestination from "openConjureDestination" /* 11033 */;
+import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16525 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16529 */;
+import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19688 */;
 import react from "react" /* 19 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Fragment from "Fragment" /* 21 */;

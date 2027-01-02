@@ -1,10 +1,10 @@
-// Module ID: 20825
-// Function ID: 20826
+// Module ID: 20838
+// Function ID: 20839
 // Name: getInAppReportsFeedbackOptions
 // Dependencies: [1114, 2]
 // Exports: default
 
-// Module 20825 (getInAppReportsFeedbackOptions)
+// Module 20838 (getInAppReportsFeedbackOptions)
 import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

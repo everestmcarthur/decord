@@ -1,10 +1,10 @@
-// Module ID: 10279
-// Function ID: 10280
+// Module ID: 10280
+// Function ID: 10281
 // Name: ScheduledMessageEditContentModal
-// Dependencies: [5, 32, 19, 17, 5250, 21, 5398, 575, 1637, 10181, 504, 8829, 10243, 10242, 5974, 1114, 7058, 9285, 1383, 7051, 7032, 5926, 7621, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 21, 5398, 575, 1637, 10182, 504, 8829, 10244, 10243, 5974, 1114, 7058, 9285, 1383, 7051, 7032, 5926, 7621, 2]
 // Exports: default
 
-// Module 10279 (ScheduledMessageEditContentModal)
+// Module 10280 (ScheduledMessageEditContentModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import Pressables from "Pressables" /* 7032 */;
 import MessageParserDefault from "MessageParser" /* 8829 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
-import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10243 */;
+import ScheduledMessageUtils from "ScheduledMessageUtils" /* 10244 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -84,7 +84,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -120,7 +120,7 @@ export default function ScheduledMessageEditContentModal(scheduledMessage) {
             arr.pop();
           }
           stateFromStores = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp8) {
         stateFromStores = 3;

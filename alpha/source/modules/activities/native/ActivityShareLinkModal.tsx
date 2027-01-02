@@ -1,10 +1,10 @@
-// Module ID: 17054
-// Function ID: 17055
+// Module ID: 17059
+// Function ID: 17060
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5250, 1392, 5249, 9223, 5403, 21, 5398, 575, 504, 9224, 13792, 17053, 7841, 1258, 17055, 6229, 8829, 6117, 1114, 7869, 6116, 1503, 1383, 9284, 8094, 6131, 10820, 14476, 14486, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 1392, 5249, 9223, 5403, 21, 5398, 575, 504, 9224, 13799, 17058, 7841, 1258, 17060, 6229, 8829, 6117, 1114, 7869, 6116, 1503, 1383, 9284, 8094, 6131, 10821, 14480, 14490, 2]
 // Exports: default
 
-// Module 17054 (ActivityShareLinkModal)
+// Module 17059 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -16,8 +16,8 @@ import ClipboardUtils from "ClipboardUtils" /* 7869 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
 import UserRowConstants from "UserRowConstants" /* 9223 */;
 import formatResults from "formatResults" /* 9224 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13792 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 17053 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13799 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 17058 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -132,7 +132,7 @@ export default function ActivityShareLinkModal(applicationId) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -186,7 +186,7 @@ export default function ActivityShareLinkModal(applicationId) {
                     const obj3 = { value, done: true };
                     return obj3;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -221,7 +221,7 @@ export default function ActivityShareLinkModal(applicationId) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   } catch (tmp12) {
                     c1 = 3;
                     throw tmp12;
@@ -243,7 +243,7 @@ export default function ActivityShareLinkModal(applicationId) {
             const result = obj8.closeActivityShareLinkModal();
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp10) {
           c3 = 3;
           throw tmp10;

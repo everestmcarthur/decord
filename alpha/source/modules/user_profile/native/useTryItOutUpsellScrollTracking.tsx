@@ -1,10 +1,10 @@
-// Module ID: 17299
-// Function ID: 17300
+// Module ID: 17304
+// Function ID: 17305
 // Name: useTryItOutUpsellScrollTracking
 // Dependencies: [19, 1662, 2]
 // Exports: default
 
-// Module 17299 (useTryItOutUpsellScrollTracking)
+// Module 17304 (useTryItOutUpsellScrollTracking)
 import _mod1662 from "module_1662" /* 1662 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

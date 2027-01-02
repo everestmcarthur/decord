@@ -1,15 +1,15 @@
-// Module ID: 20523
-// Function ID: 20524
+// Module ID: 20536
+// Function ID: 20537
 // Name: FramePanelFocusedView
-// Dependencies: [19, 5579, 5580, 5582, 21, 504, 20520, 1503, 1637, 20504, 10110, 20524, 19997, 13068, 12319, 2]
+// Dependencies: [19, 5579, 5580, 5582, 21, 504, 20533, 1503, 1637, 20517, 10111, 20537, 20009, 13079, 12330, 2]
 
-// Module 20523 (FramePanelFocusedView)
+// Module 20536 (FramePanelFocusedView)
 import Fragment from "Fragment" /* 21 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 13068 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19997 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20504 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20520 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10111 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 13079 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 20009 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20517 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20533 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
@@ -22,7 +22,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const FrameStackLevel = tmp2(12319);
+const FrameStackLevel = tmp2(12330);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: metroRequire } = FramesConstants);
 ({ ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: metroImportDefault, ActivityPanelModes: metroImportAll, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: c9 } = ActivityPanelConstants);
 const jsx = Fragment.jsx;

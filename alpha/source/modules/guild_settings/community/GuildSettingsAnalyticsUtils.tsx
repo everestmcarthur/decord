@@ -1,17 +1,17 @@
-// Module ID: 21277
-// Function ID: 21278
+// Module ID: 21290
+// Function ID: 21291
 // Name: GuildSettingsAnalyticsUtils
-// Dependencies: [19, 5767, 5262, 21278, 1071, 504, 1114, 21295, 2034, 2]
+// Dependencies: [19, 5767, 5262, 21291, 1071, 504, 1114, 21308, 2034, 2]
 // Exports: getGuildAnalyticsCardProps, useGuildAnalyticsOverview
 
-// Module 21277 (GuildSettingsAnalyticsUtils)
+// Module 21290 (GuildSettingsAnalyticsUtils)
 import intl4 from "intl" /* 1114 */;
 import NumberUtils from "NumberUtils" /* 2034 */;
-import GuildSettingsAnalyticsActionCreators from "GuildSettingsAnalyticsActionCreators" /* 21295 */;
+import GuildSettingsAnalyticsActionCreators from "GuildSettingsAnalyticsActionCreators" /* 21308 */;
 import react from "react" /* 19 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5767 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsAnalyticsStore from "GuildSettingsAnalyticsStore" /* 21278 */;
+import GuildSettingsAnalyticsStore from "GuildSettingsAnalyticsStore" /* 21291 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

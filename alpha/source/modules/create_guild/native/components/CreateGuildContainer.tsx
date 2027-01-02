@@ -1,10 +1,10 @@
-// Module ID: 13973
-// Function ID: 13974
+// Module ID: 13980
+// Function ID: 13981
 // Name: CreateGuildContainer
-// Dependencies: [5, 32, 19, 5329, 1392, 1071, 21, 5398, 7109, 6800, 6747, 13960, 6801, 5271, 10942, 7791, 13974, 2]
+// Dependencies: [5, 32, 19, 5329, 1392, 1071, 21, 5398, 7109, 6800, 6747, 13967, 6801, 5271, 10943, 7791, 13981, 2]
 // Exports: default
 
-// Module 13973 (CreateGuildContainer)
+// Module 13980 (CreateGuildContainer)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
@@ -86,7 +86,7 @@ export default function CreateGuildContainer(onCreate) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -123,7 +123,7 @@ export default function CreateGuildContainer(onCreate) {
             closure_129_6(base64);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp16) {
         c3 = 3;
@@ -146,7 +146,7 @@ export default function CreateGuildContainer(onCreate) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -258,7 +258,7 @@ export default function CreateGuildContainer(onCreate) {
         }
         closure_129_7(false);
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp36) {
         channel = tmp36;
         if (0 === c3) {

@@ -1,10 +1,10 @@
-// Module ID: 16189
-// Function ID: 16190
+// Module ID: 16193
+// Function ID: 16194
 // Name: GatewaySocket
-// Dependencies: [5, 109, 1365, 1071, 3, 16190, 16192, 1088, 16193, 559, 16194, 16200, 16202, 16221, 10, 9, 5404, 16199, 1383, 1289, 1259, 38, 504, 16222, 500, 16223, 16205, 1357, 6162, 6167, 1245, 572, 2]
+// Dependencies: [5, 109, 1365, 1071, 3, 16194, 16196, 1088, 16197, 559, 16198, 16204, 16206, 16225, 10, 9, 5404, 16203, 1383, 1289, 1259, 38, 504, 16226, 500, 16227, 16209, 1357, 6162, 6167, 1245, 572, 2]
 // Exports: setAccountSwitchUserId
 
-// Module 16189 (GatewaySocket)
+// Module 16193 (GatewaySocket)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -18,13 +18,13 @@ import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1357 */;
 import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5404 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
-import GatewayEncodingDefault from "GatewayEncoding" /* 16190 */;
-import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 16193 */;
-import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 16194 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16199 */;
-import ConnectionStateDefault from "ConnectionState" /* 16200 */;
-import GatewayCompressionHandler from "GatewayCompressionHandler" /* 16202 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16221 */;
+import GatewayEncodingDefault from "GatewayEncoding" /* 16194 */;
+import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 16197 */;
+import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 16198 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16203 */;
+import ConnectionStateDefault from "ConnectionState" /* 16204 */;
+import GatewayCompressionHandler from "GatewayCompressionHandler" /* 16206 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16225 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
@@ -300,7 +300,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         closure_10.info("Skipping _connect because socket is paused");
       } else {
         let tmp5 = self;
-        self.connectionState = self(16200).CONNECTING;
+        self.connectionState = self(16204).CONNECTING;
         let flag = false;
         self.nextReconnectIsImmediate = false;
         let compressionHandler = self.compressionHandler;
@@ -397,7 +397,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         };
         ({ compressionHandler: compressionHandler2, _handleClose } = self);
         let closure_1 = _handleClose.bind(self);
-        const f113882 = (byteLength, compressed_byte_size) => {
+        const f113958 = (byteLength, compressed_byte_size) => {
           let compressionHandler;
           let d;
           let num3;
@@ -472,7 +472,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         let closure_3 = 0;
         compressionHandler2.dataReady((arg0) => {
           try {
-            f113882(arg0, closure_3);
+            f113958(arg0, closure_3);
             closure_3 = 0;
           } catch (tmp5) {
             closure_3 = 0;
@@ -825,7 +825,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -919,7 +919,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
             closure_1_10.warn("Skipping identify because connectionState or identifyStartTime has changed");
           }
           qos_token = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp67) {
           qos_token = 3;
           throw tmp67;
@@ -1011,7 +1011,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
   }
   isConnected() {
     const self = this;
-    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(16200).RESUMING || self.connectionState === tmp(16200).SESSION_ESTABLISHED;
+    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(16204).RESUMING || self.connectionState === tmp(16204).SESSION_ESTABLISHED;
     return tmp3;
   }
   connect() {

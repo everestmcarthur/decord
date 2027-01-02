@@ -1,21 +1,21 @@
-// Module ID: 12707
-// Function ID: 12708
+// Module ID: 12718
+// Function ID: 12719
 // Name: ConversationsActionCreators
-// Dependencies: [5, 12708, 8613, 12571, 12709, 5972, 1071, 12641, 572, 1289, 6229, 12710, 5765, 5778, 2]
+// Dependencies: [5, 12719, 8613, 12582, 12720, 5972, 1071, 12652, 572, 1289, 6229, 12721, 5765, 5778, 2]
 // Exports: clearConversationSelection, fetchChannelConversations, requestConversationFocus, setConversationFeedbackRating, setSelectedConversation, toggleConversationHighlighting, trackTopicalNavigationEntrypointImpression
 
-// Module 12707 (ConversationsActionCreators)
+// Module 12718 (ConversationsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5765 */;
 import ConversationConstants from "ConversationConstants" /* 5972 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12710 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12721 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12708 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12719 */;
 import ConversationStore from "ConversationStore" /* 8613 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12571 */;
-import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 12709 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12582 */;
+import TopicalNavigationSurveyStore from "TopicalNavigationSurveyStore" /* 12720 */;
 import size from "module_2" /* 2 */;
 
 let _false, _undefined, body, c4, dependencyMap, guildId, importDefault, isJump, requestKey;
@@ -118,7 +118,7 @@ let obj = function _fetchChannelConversations() {
           }
         } else {
           requestId = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else if (arg0 === 1) {
         requestId = 3;
@@ -145,10 +145,10 @@ let obj = function _fetchChannelConversations() {
         } else {
           c7 = 0;
           requestId = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       }
-      await "JSON";
+      await "Icon";
       ({ channelId: c0, guildId: c1, direction: c2, anchor: c3, limit: limit2 } = closure_0);
       if (limit2 === undefined) {
         limit2 = FETCH_LIMIT;
@@ -158,7 +158,7 @@ let obj = function _fetchChannelConversations() {
         throwOnError = false;
       }
       hydrateMessages = tmp113.hydrateMessages;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -205,7 +205,7 @@ function fetchConversation(c0, c1) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -256,7 +256,7 @@ function fetchConversation(c0, c1) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 const obj6 = { type: "CONVERSATION_FETCH_FAILURE", conversationId: closure_129_1, requestId: closure_129_2 };
                 const obj8 = tmp(sum[8]);
@@ -291,7 +291,7 @@ function fetchConversation(c0, c1) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 const obj9 = { type: "CONVERSATION_FETCH_SUCCESS", channelId: closure_129_0, rawConversation: channelId.body, requestId: closure_129_2 };
                 obj = tmp(sum[8]);
@@ -309,7 +309,7 @@ function fetchConversation(c0, c1) {
               map.delete(closure_129_1);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp74) {
           sum = tmp74;
@@ -365,7 +365,7 @@ function loadConversation(channelId, conversationId) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -416,7 +416,7 @@ function loadConversation(channelId, conversationId) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 const obj6 = { type: "CONVERSATION_FETCH_FAILURE", conversationId: closure_129_1, requestId: closure_129_2 };
                 const obj8 = tmp(sum[8]);
@@ -451,7 +451,7 @@ function loadConversation(channelId, conversationId) {
                   map.delete(closure_129_1);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 const obj9 = { type: "CONVERSATION_FETCH_SUCCESS", channelId: closure_129_0, rawConversation: channelId.body, requestId: closure_129_2 };
                 obj = tmp(sum[8]);
@@ -469,7 +469,7 @@ function loadConversation(channelId, conversationId) {
               map.delete(closure_129_1);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp74) {
           sum = tmp74;
@@ -504,7 +504,7 @@ obj = function _hydrateSelectedConversation() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -543,7 +543,7 @@ obj = function _hydrateSelectedConversation() {
             closure_132_16(closure_0, closure_1, {});
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp23) {
         c6 = 3;
@@ -577,7 +577,7 @@ obj = function _fetchConversationMessages() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -634,7 +634,7 @@ obj = function _fetchConversationMessages() {
             c5 = 0;
             if (closure_132_5.getHydrationRequestId(conversationId, previewLimit) !== requestId) {
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               const obj9 = { type: "CONVERSATION_MESSAGES_FETCH_FAILURE", requestId, channelId, conversationId, full: previewLimit };
               const obj2 = closure_132_1(closure_132_2[8]);
@@ -652,7 +652,7 @@ obj = function _fetchConversationMessages() {
             if (closure_132_5.getHydrationRequestId(conversationId, previewLimit) !== requestId) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             } else {
               const obj10 = { type: "CONVERSATION_MESSAGES_FETCH_SUCCESS", requestId, channelId, conversationId, messages: tmp.body.messages, messageReferences: tmp.body.reference_messages, fullyHydrated: previewLimit };
               const obj11 = closure_132_1(closure_132_2[8]);
@@ -661,7 +661,7 @@ obj = function _fetchConversationMessages() {
             }
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp32) {
           if (0 === c5) {
             c7 = 3;

@@ -1,15 +1,15 @@
-// Module ID: 9420
-// Function ID: 9421
+// Module ID: 9421
+// Function ID: 9422
 // Name: GuildProfileActionCreators
-// Dependencies: [5, 5769, 5311, 9418, 1071, 572, 1289, 6827, 6079, 1259, 2]
+// Dependencies: [5, 5769, 5311, 9419, 1071, 572, 1289, 6827, 6079, 1259, 2]
 // Exports: fetchGuildTopGames, getGuildProfile, saveGuildProfile, setGuildProfileVisibility, trackGuildProfileViewed
 
-// Module 9420 (GuildProfileActionCreators)
+// Module 9421 (GuildProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6079 */;
 import GuildProfileBuilders from "GuildProfileBuilders" /* 6827 */;
-import GuildProfileStore2 from "GuildProfileStore" /* 9418 */;
+import GuildProfileStore2 from "GuildProfileStore" /* 9419 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5769 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -38,7 +38,7 @@ let obj = function _fetchGuildTopGames() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

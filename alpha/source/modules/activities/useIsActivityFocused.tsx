@@ -1,11 +1,11 @@
-// Module ID: 10131
-// Function ID: 10132
+// Module ID: 10132
+// Function ID: 10133
 // Name: useIsActivityFocused
-// Dependencies: [5578, 5249, 10132, 504, 2]
+// Dependencies: [5578, 5249, 10133, 504, 2]
 // Exports: default, isActivityFocused
 
-// Module 10131 (useIsActivityFocused)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10132 */;
+// Module 10132 (useIsActivityFocused)
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10133 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import size from "module_2" /* 2 */;

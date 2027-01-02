@@ -72,13 +72,13 @@ let obj = function _stageAttachmentFiles() {
     });
     let tmp7 = globalThis;
     await Promise.all(constants);
-    await "JSON";
+    await "Icon";
     constants = tmp;
     let flag = closure_1;
     if (closure_1 === undefined) {
       flag = false;
     }
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

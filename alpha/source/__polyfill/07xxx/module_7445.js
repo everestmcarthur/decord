@@ -465,14 +465,14 @@ export function useRecyclerViewController(recyclerViewManager, arg1, arg2, arg3)
             current.scrollToEnd(obj);
           }
         }, 0);
-        yield "JSON";
+        yield "Icon";
         index = tmp4;
         let obj4 = engagedIndices;
         if (engagedIndices === undefined) {
           obj4 = {};
         }
         animated = obj4.animated;
-        return "formatToPlainString";
+        return "Set";
       })();
       iter.next();
       return iter;

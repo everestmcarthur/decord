@@ -1,10 +1,10 @@
-// Module ID: 19121
-// Function ID: 19122
+// Module ID: 19144
+// Function ID: 19145
 // Name: OnboardingV2Utils
 // Dependencies: [5268, 5262, 1392, 1071, 504, 7920, 2]
 // Exports: canSeeCreatorMonetizationOnboardingV2Upsell, useCanSeeCreatorMonetizationOnboardingV2Upsell
 
-// Module 19121 (OnboardingV2Utils)
+// Module 19144 (OnboardingV2Utils)
 import Constants from "Constants" /* 1071 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7920 */;

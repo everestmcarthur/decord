@@ -1,18 +1,18 @@
-// Module ID: 20896
-// Function ID: 20897
+// Module ID: 20909
+// Function ID: 20910
 // Name: ConnectGuardianShareModal
-// Dependencies: [19, 17, 8517, 21, 5398, 575, 1114, 2935, 6116, 5974, 13289, 563, 17557, 8216, 8218, 5925, 5926, 15965, 6868, 7051, 12850, 2]
+// Dependencies: [19, 17, 8517, 21, 5398, 575, 1114, 2935, 6116, 5974, 13300, 563, 17562, 8216, 8218, 5925, 5926, 15969, 6868, 7051, 12861, 2]
 // Exports: default
 
-// Module 20896 (ConnectGuardianShareModal)
+// Module 20909 (ConnectGuardianShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
-import Modal2 from "Modal" /* 12850 */;
-import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17557 */;
+import Modal2 from "Modal" /* 12861 */;
+import useOnNewPendingRequestDefault from "useOnNewPendingRequest" /* 17562 */;
 import react from "react" /* 19 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
 import Fragment from "Fragment" /* 21 */;
@@ -40,7 +40,7 @@ function ConnectGuardianShareScreen() {
     const arr = ModalActionCreatorsDefault;
     arr.pop();
   }, []);
-  const obj2 = getLinkCode(13289);
+  const obj2 = getLinkCode(13300);
   getLinkCode = obj2.useFamilyCenterActions({ onError: callback }).getLinkCode;
   const items = [FamilyCenterStore];
   const obj3 = getLinkCode(563);
@@ -78,7 +78,7 @@ function ConnectGuardianShareScreen() {
     let tmp11Result;
     if (null != stateFromStores1) {
       const obj11 = { shareActions: "full", linkCode: stateFromStores, expiresAt: stateFromStores1, onRefresh: getLinkCode };
-      tmp11Result = tmp11(tmp2(15965).ConnectGuardianCard, obj11);
+      tmp11Result = tmp11(tmp2(15969).ConnectGuardianCard, obj11);
     }
     const obj12 = { children: closure_6(ModalContent, obj13) };
     items4[1] = tmp11Result;

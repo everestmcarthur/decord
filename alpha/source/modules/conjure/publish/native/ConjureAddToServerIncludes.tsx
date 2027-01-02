@@ -1,10 +1,10 @@
-// Module ID: 19715
-// Function ID: 19716
+// Module ID: 19727
+// Function ID: 19728
 // Name: ConjureAddToServerIncludes
-// Dependencies: [32, 19, 17, 7021, 5250, 21, 575, 5398, 5926, 1114, 4499, 9436, 8008, 7114, 6997, 7023, 504, 6023, 19716, 6996, 13072, 7880, 2]
+// Dependencies: [32, 19, 17, 7021, 5250, 21, 575, 5398, 5926, 1114, 4499, 9437, 8008, 7114, 6997, 7023, 504, 6023, 19728, 6996, 13083, 7880, 2]
 // Exports: default
 
-// Module 19715 (ConjureAddToServerIncludes)
+// Module 19727 (ConjureAddToServerIncludes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -16,8 +16,8 @@ import AppsIcon2 from "AppsIcon" /* 6997 */;
 import TableRowConstants from "TableRowConstants" /* 7021 */;
 import TableRow2 from "TableRow" /* 7023 */;
 import ConjureViewsTypes from "ConjureViewsTypes" /* 8008 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13072 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19716 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 13083 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19728 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -72,7 +72,7 @@ function ChannelName(placement) {
       return _undefined(null);
     }
   };
-  const BottomSheetTextInput = tmp4(9436).BottomSheetTextInput;
+  const BottomSheetTextInput = tmp4(9437).BottomSheetTextInput;
   const children = [metroImportDefault(BottomSheetTextInput, obj), ];
   let tmp10Result = null;
   const tmp8 = React4;

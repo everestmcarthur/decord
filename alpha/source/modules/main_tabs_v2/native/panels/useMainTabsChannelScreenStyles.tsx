@@ -1,10 +1,10 @@
-// Module ID: 19560
-// Function ID: 19561
+// Module ID: 19585
+// Function ID: 19586
 // Name: useMainTabsChannelScreenStyles
 // Dependencies: [19, 17, 5398, 575, 1662, 2]
 // Exports: useMainTabsChannelScreenStyles
 
-// Module 19560 (useMainTabsChannelScreenStyles)
+// Module 19585 (useMainTabsChannelScreenStyles)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -24,7 +24,7 @@ let closure_3 = createStyles(obj);
 let closure_4 = { code: "(function useMainTabsChannelScreenStylesTsx1(){let[freezeValue,translateX,useZoomTransition,maxWidth,isCompletelyCovered,isDragging,workletElevationStyleShadowOpacity,workletElevationStyleElevation]=this.__closure;var _freezeValue,_isCompletelyCovered2;(_freezeValue=freezeValue)===null||_freezeValue===void 0||_freezeValue.get();const currentTranslateX=translateX.get();if(useZoomTransition){var _isCompletelyCovered;if(currentTranslateX>=maxWidth){return{transform:[{translateX:maxWidth}],shadowOpacity:0,elevation:0,opacity:0};}return{transform:[{translateX:0}],shadowOpacity:0,elevation:0,opacity:(_isCompletelyCovered=isCompletelyCovered)!==null&&_isCompletelyCovered!==void 0&&_isCompletelyCovered.get()?0:1};}const showBorder=isDragging.get()||currentTranslateX!==0&&currentTranslateX!==maxWidth;return{transform:[{translateX:currentTranslateX}],shadowOpacity:showBorder?workletElevationStyleShadowOpacity:0,elevation:showBorder?workletElevationStyleElevation:0,opacity:(_isCompletelyCovered2=isCompletelyCovered)!==null&&_isCompletelyCovered2!==void 0&&_isCompletelyCovered2.get()?0:1};})" };
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/useMainTabsChannelScreenStyles.tsx");
 
-export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth, arg3) {
+export function useMainTabsChannelScreenStyles(isDragging, derivedValue1, maxWidth, arg3) {
   let elevation;
   let freezeValue;
   let isCompletelyCovered;
@@ -52,7 +52,7 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
   let closure_0 = tmp2;
   ({ elevation, shadowOpacity } = tmp2.elevation);
   let obj2 = _mod1662;
-  let items = [closure_4, freezeValue, translateX, tmp, maxWidth, isCompletelyCovered, isDragging, shadowOpacity, elevation];
+  let items = [closure_4, freezeValue, derivedValue1, tmp, maxWidth, isCompletelyCovered, isDragging, shadowOpacity, elevation];
   let c0;
   let c1;
   let c2;

@@ -1,10 +1,10 @@
-// Module ID: 14584
-// Function ID: 14585
+// Module ID: 14588
+// Function ID: 14589
 // Name: openBadgeDetailsSheet
-// Dependencies: [5835, 14585, 2128, 2]
+// Dependencies: [5835, 14589, 2128, 2]
 // Exports: openBadgeDetailsSheet
 
-// Module 14584 (openBadgeDetailsSheet)
+// Module 14588 (openBadgeDetailsSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/badges/native/openBadgeDetail
 export const BADGE_DETAILS_SHEET_KEY = "badge-details";
 export function openBadgeDetailsSheet(arg0) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(14585, dependencyMap.paths), c3, arg0);
+  obj.openLazy(asyncRequire(14589, dependencyMap.paths), c3, arg0);
 }

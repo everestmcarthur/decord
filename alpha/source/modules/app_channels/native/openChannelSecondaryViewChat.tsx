@@ -11,7 +11,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import MessageManagerDefault from "MessageManager" /* 9247 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import AppChannelInlineChatStore from "AppChannelInlineChatStore" /* 9311 */;
+import AppChannelChatPanelStore from "AppChannelChatPanelStore" /* 9311 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f99071 = (item) => {
+const f99124 = (item) => {
   const obj = NavigationRouteUtils;
   const result = obj.coerceChannelSecondaryViewChatRoute(item);
   let channelId;
@@ -31,7 +31,7 @@ const f99071 = (item) => {
   }
   return channelId === id;
 };
-const f99072 = () => {
+const f99125 = () => {
   const obj = RootNavigationRef;
   const rootNavigationRef = obj.getRootNavigationRef();
   if (rootNavigationRef != null) {
@@ -52,7 +52,7 @@ function dismissChannelSecondaryViewChat(id) {
     num = -1;
     if (rootNavigationRef1.isReady()) {
       const routes = rootNavigationRef1.getRootState().routes;
-      num = routes.findIndex(f99071);
+      num = routes.findIndex(f99124);
     }
   }
   if (null != rootNavigationRef) {
@@ -66,7 +66,7 @@ function dismissChannelSecondaryViewChat(id) {
     }
   }
 }
-({ closeAppChannelInlineChat: hasOwnProperty, openAppChannelInlineChat: metroRequire } = AppChannelInlineChatStore);
+({ closeAppChannelChatPanel: hasOwnProperty, openAppChannelChatPanel: metroRequire } = AppChannelChatPanelStore);
 ({ ChannelTypes: metroImportDefault, ME: metroImportAll } = Constants);
 let result = size.fileFinishedImporting("modules/app_channels/native/openChannelSecondaryViewChat.tsx");
 
@@ -82,6 +82,7 @@ export default function openChannelSecondaryViewChat(guildId, channelId) {
   importDefault = channelId;
   let obj2 = ChannelStore;
   let basicChannel = ChannelStore.getBasicChannel(channelId);
+  const tmp5 = closure_6;
   if (basicChannel == null) {
     basicChannel = obj2.getChannel(channelId);
   }
@@ -89,11 +90,10 @@ export default function openChannelSecondaryViewChat(guildId, channelId) {
   if (basicChannel != null) {
     type = basicChannel.type;
   }
-  if (type === constants.GUILD_APP) {
-    closure_6(channelId);
-  } else {
-    const obj3 = require("RootNavigationRef");
-    const result = obj3.runWhenRootNavigationReady(f99072);
+  const obj3 = { queueIfUnmounted: type === constants.GUILD_APP };
+  if (!tmp5(channelId, obj3)) {
+    const obj4 = require("RootNavigationRef");
+    const result = obj4.runWhenRootNavigationReady(f99125);
   }
 };
 export function getChannelSecondaryViewChatIndex(channelId) {
@@ -105,7 +105,7 @@ export function getChannelSecondaryViewChatIndex(channelId) {
     num = -1;
     if (rootNavigationRef.isReady()) {
       const routes = rootNavigationRef.getRootState().routes;
-      num = routes.findIndex(f99071);
+      num = routes.findIndex(f99124);
     }
   }
   return num;
@@ -115,6 +115,7 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
   let closure_1 = channelId;
   let basicChannel = ChannelStore.getBasicChannel(channelId);
   const obj = ChannelStore;
+  const tmp = closure_6;
   if (basicChannel == null) {
     basicChannel = obj.getChannel(channelId);
   }
@@ -122,11 +123,10 @@ export function presentChannelSecondaryViewChat(guildId, channelId) {
   if (basicChannel != null) {
     type = basicChannel.type;
   }
-  if (type === constants.GUILD_APP) {
-    closure_6(channelId);
-  } else {
-    const obj2 = require("RootNavigationRef");
-    const result = obj2.runWhenRootNavigationReady(f99072);
+  const obj2 = { queueIfUnmounted: type === constants.GUILD_APP };
+  if (!tmp(channelId, obj2)) {
+    const obj3 = require("RootNavigationRef");
+    const result = obj3.runWhenRootNavigationReady(f99125);
   }
 }
 export { dismissChannelSecondaryViewChat };

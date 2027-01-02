@@ -1,9 +1,9 @@
-// Module ID: 9531
-// Function ID: 9532
-// Dependencies: [2, 9532]
+// Module ID: 9532
+// Function ID: 9533
+// Dependencies: [2, 9533]
 
-// Module 9531
-import generateDisplayableCode from "generateDisplayableCode" /* 9532 */;
+// Module 9532
+import generateDisplayableCode from "generateDisplayableCode" /* 9533 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdave/index.tsx");

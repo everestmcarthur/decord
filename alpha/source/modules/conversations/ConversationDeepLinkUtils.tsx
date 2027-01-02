@@ -1,10 +1,10 @@
-// Module ID: 12706
-// Function ID: 12707
+// Module ID: 12717
+// Function ID: 12718
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5979, 8613, 5972, 6014, 12707, 5971, 11, 12711, 2]
+// Dependencies: [5, 5979, 8613, 5972, 6014, 12718, 5971, 11, 12722, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 12706 (ConversationDeepLinkUtils)
+// Module 12717 (ConversationDeepLinkUtils)
 import ConversationConstants from "ConversationConstants" /* 5972 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5979 */;
 import ChannelUtils from "ChannelUtils" /* 6014 */;
@@ -34,7 +34,7 @@ let obj = function _resolveConversationFocusLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ let obj = function _resolveConversationFocusLink() {
             conversation = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "Set", done: true };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -177,7 +177,7 @@ export function consumeConversationFocusParam(state) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 try {
@@ -225,7 +225,7 @@ export function consumeConversationFocusParam(state) {
                       const conversationFocus = obj.requestConversationFocus();
                     }
                     guildId = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } catch (tmp16) {
                   guildId = 3;

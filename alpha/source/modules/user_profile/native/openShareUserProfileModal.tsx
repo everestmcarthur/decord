@@ -1,10 +1,10 @@
-// Module ID: 16405
-// Function ID: 16406
+// Module ID: 16409
+// Function ID: 16410
 // Name: openShareUserProfileModal
-// Dependencies: [9220, 16406, 2128, 5974, 2]
+// Dependencies: [9220, 16410, 2128, 5974, 2]
 // Exports: closeShareUserProfileModal, openShareUserProfileModal
 
-// Module 16405 (openShareUserProfileModal)
+// Module 16409 (openShareUserProfileModal)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import showSearchableDestinationListModalDefault from "showSearchableDestinationListModal" /* 9220 */;
@@ -19,7 +19,7 @@ export function openShareUserProfileModal(arg0) {
   let userId;
   ({ userId, initialSelectedDestinations } = arg0);
   const tmp = showSearchableDestinationListModalDefault;
-  tmp(asyncRequire(16406, dependencyMap.paths), { userId, initialSelectedDestinations }, c3);
+  tmp(asyncRequire(16410, dependencyMap.paths), { userId, initialSelectedDestinations }, c3);
 }
 export function closeShareUserProfileModal() {
   const obj = ModalActionCreatorsDefault;

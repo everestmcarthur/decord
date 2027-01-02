@@ -1,14 +1,14 @@
-// Module ID: 19775
-// Function ID: 19776
+// Module ID: 19787
+// Function ID: 19788
 // Name: ConjureRepliedMessage
-// Dependencies: [19, 17, 21, 11375, 5398, 575, 11028, 5599, 1114, 4499, 11520, 11201, 11488, 19776, 1189, 5926, 19782, 2]
+// Dependencies: [19, 17, 21, 11372, 5398, 575, 11029, 5599, 1114, 4499, 11526, 11201, 11485, 19788, 1189, 5926, 19794, 2]
 // Exports: default
 
-// Module 19775 (ConjureRepliedMessage)
+// Module 19787 (ConjureRepliedMessage)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 11375 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 11520 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 11372 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 11526 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -22,7 +22,7 @@ let metroRequire;
 let obj2;
 let rect;
 let tmp18;
-const ConjureSelectedMentionDefault = tmp18(19782);
+const ConjureSelectedMentionDefault = tmp18(19794);
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const diff = ConjureNativeStatusLine.MESSAGE_EDGE_INSET + ConjureNativeStatusLine.MESSAGE_AVATAR_SIZE / 2 - 1;
@@ -47,8 +47,8 @@ export default function ConjureRepliedMessage(replied) {
   const onJump = replied.onJump;
   const tmp = closure_8();
   let userId;
-  const useMessageAuthorUser = replied(11028).useMessageAuthorUser;
-  replied(11028);
+  const useMessageAuthorUser = replied(11029).useMessageAuthorUser;
+  replied(11029);
   if ("assistant" !== replied.role) {
     userId = replied.userId;
   }
@@ -81,7 +81,7 @@ export default function ConjureRepliedMessage(replied) {
   const str2 = stripConjureDeepLinks(body);
   const str3 = str2.replace(/\s+/g, " ");
   const trimmed = str3.trim();
-  const tmp3Result4 = replied(11488);
+  const tmp3Result4 = replied(11485);
   let conjureMentionNames = tmp3Result4.useConjureMentionNames(trimmed);
   if ("" === conjureMentionNames) {
     let str4 = replied.previewFallback;
@@ -97,14 +97,14 @@ export default function ConjureRepliedMessage(replied) {
   items1[0] = closure_6(closure_5, obj2);
   const tmp17 = closure_4;
   if ("assistant" === replied.role) {
-    const obj3 = { style: tmp.avatar, children: closure_6(replied(19776).ConjureAvatar, { size: 16 }) };
+    const obj3 = { style: tmp.avatar, children: closure_6(replied(19788).ConjureAvatar, { size: 16 }) };
     tmp19Result = tmp19(tmp20, obj3);
   } else {
     tmp19Result = null;
     if (null != messageAuthorUser) {
       const obj4 = { style: tmp.avatar, children: closure_6(ConjureUserAvatar, obj5) };
       obj5 = { userId: replied.userId, size: replied(1189).AvatarSizes.SIZE_16 };
-      ConjureUserAvatar = tmp3(19776).ConjureUserAvatar;
+      ConjureUserAvatar = tmp3(19788).ConjureUserAvatar;
       tmp19Result = tmp19(tmp20, obj4);
     }
   }

@@ -1,18 +1,18 @@
-// Module ID: 9457
-// Function ID: 9458
+// Module ID: 9458
+// Function ID: 9459
 // Name: EditGuildEventPreview
-// Dependencies: [19, 17, 5250, 1071, 21, 5398, 575, 1383, 504, 6023, 9357, 9458, 5926, 1114, 9459, 1189, 9460, 9356, 7791, 9461, 5940, 9343, 5834, 9477, 2128, 2]
+// Dependencies: [19, 17, 5250, 1071, 21, 5398, 575, 1383, 504, 6023, 9358, 9459, 5926, 1114, 9460, 1189, 9461, 9357, 7791, 9462, 5940, 9344, 5834, 9478, 2128, 2]
 // Exports: default
 
-// Module 9457 (EditGuildEventPreview)
+// Module 9458 (EditGuildEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import ScheduleUtils from "ScheduleUtils" /* 9343 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9356 */;
+import ScheduleUtils from "ScheduleUtils" /* 9344 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9357 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment_mod from "Fragment" /* 21 */;
@@ -31,7 +31,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp9;
-const guildEventDetailsParser = tmp9(9460);
+const guildEventDetailsParser = tmp9(9461);
 function PreviewBody(event) {
   let channelContainer;
   let closure_2;
@@ -63,7 +63,7 @@ function PreviewBody(event) {
     tmp8 = locationFromEvent;
   }
   locationFromEvent = tmp8;
-  let tmp2Result = tmp2(9458);
+  let tmp2Result = tmp2(9459);
   eventLocationIconSource = tmp2Result.getEventLocationIconSource(event, stateFromStores, true);
   let obj3 = { style: tmp.header, children: items2 };
   let tmp9 = closure_7;
@@ -79,7 +79,7 @@ function PreviewBody(event) {
   if (null != stateFromStores) {
     const intl2 = tmp2(1114).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const obj6 = { channelName: tmp5(9459)(obj7) };
+    const obj6 = { channelName: tmp5(9460)(obj7) };
     const sxcQPE = tmp2(1114).t.sxcQPE;
     obj7 = { channel: stateFromStores };
     formatToPlainStringResult = formatToPlainString(sxcQPE, obj6);

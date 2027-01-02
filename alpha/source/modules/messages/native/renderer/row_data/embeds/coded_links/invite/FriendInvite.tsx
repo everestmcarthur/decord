@@ -1,10 +1,10 @@
-// Module ID: 15520
-// Function ID: 15521
+// Module ID: 15524
+// Function ID: 15525
 // Name: FriendInvite
 // Dependencies: [17, 5340, 6038, 8619, 1114, 5599, 1419, 2]
 // Exports: createFriendInvite
 
-// Module 15520 (FriendInvite)
+// Module 15524 (FriendInvite)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;

@@ -1,10 +1,10 @@
-// Module ID: 19949
-// Function ID: 19950
+// Module ID: 19961
+// Function ID: 19962
 // Name: createConjureVibeyardLinkProject
 // Dependencies: [5, 8053, 8006, 1114, 4499, 11068, 11090, 572, 7990, 8000, 11056, 11062, 11092, 2]
 // Exports: default
 
-// Module 19949 (createConjureVibeyardLinkProject)
+// Module 19961 (createConjureVibeyardLinkProject)
 import ConjureConnectionStore2 from "ConjureConnectionStore" /* 8053 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11068 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -30,7 +30,7 @@ let obj = function _finishLinkedChannelRefresh() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _finishLinkedChannelRefresh() {
             closure_132_1(closure_132_2[7]);
             dispatch(obj15);
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp36) {
           closure_5 = tmp36;
@@ -211,7 +211,7 @@ obj = function _createConjureVibeyardLinkProject() {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -242,7 +242,7 @@ obj = function _createConjureVibeyardLinkProject() {
                 message = undefined;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "Set", done: true };
               }
             } else if (1 === tmp4) {
               if (arg0 === 1) {

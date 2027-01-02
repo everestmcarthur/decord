@@ -1,10 +1,10 @@
-// Module ID: 10668
-// Function ID: 10669
+// Module ID: 10669
+// Function ID: 10670
 // Name: NameplatePreview
-// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 2118, 10136, 10669, 504, 5599, 6713, 1189, 9083, 9037, 10670, 10671, 5926, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 2118, 10137, 10670, 504, 5599, 6713, 1189, 9083, 9037, 10671, 10672, 5926, 2]
 // Exports: NameplatePreview
 
-// Module 10668 (NameplatePreview)
+// Module 10669 (NameplatePreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

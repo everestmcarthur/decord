@@ -1,10 +1,10 @@
-// Module ID: 19483
-// Function ID: 19484
+// Module ID: 19508
+// Function ID: 19509
 // Name: ICYMICustomScoresOverviewScreen
 // Dependencies: [19, 17, 5262, 6263, 9176, 21, 5398, 575, 504, 1637, 7114, 7023, 6874, 9187, 1114, 2]
 // Exports: default
 
-// Module 19483 (ICYMICustomScoresOverviewScreen)
+// Module 19508 (ICYMICustomScoresOverviewScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

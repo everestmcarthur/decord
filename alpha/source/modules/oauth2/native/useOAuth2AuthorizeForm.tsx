@@ -1,7 +1,7 @@
 // Module ID: 8075
 // Function ID: 8076
 // Name: useOAuth2AuthorizeForm
-// Dependencies: [5, 32, 19, 17, 5345, 5399, 2151, 7642, 1392, 8076, 1071, 21, 5398, 5335, 504, 5909, 1662, 5952, 7836, 6041, 6042, 1083, 8077, 1289, 1273, 8078, 8080, 8082, 8072, 7843, 1245, 8083, 8084, 5786, 7994, 5920, 8085, 5940, 1114, 6868, 7644, 8087, 15709, 6043, 8081, 15710, 15714, 15713, 15715, 15716, 15717, 15718, 15721, 7799, 2]
+// Dependencies: [5, 32, 19, 17, 5345, 5399, 2151, 7642, 1392, 8076, 1071, 21, 5398, 5335, 504, 5909, 1662, 5952, 7836, 6041, 6042, 1083, 8077, 1289, 1273, 8078, 8080, 8082, 8072, 7843, 1245, 8083, 8084, 5786, 7994, 5920, 8085, 5940, 1114, 6868, 7644, 8087, 15713, 6043, 8081, 15714, 15718, 15717, 15719, 15720, 15721, 15722, 15725, 7799, 2]
 // Exports: default
 
 // Module 8075 (useOAuth2AuthorizeForm)
@@ -456,7 +456,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -530,7 +530,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
               c3 = 0;
               closure_1_48.current = false;
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp42) {
             body = tmp42;
@@ -724,10 +724,10 @@ export default function useOAuth2AuthorizeForm(clientId) {
       codeChallengeMethod = 0;
       closure_1_24(false);
     }
-    yield "JSON";
+    yield "Icon";
     responseType = tmp4;
     ({ isAuthorized: c0, overrideSuccessCallback: c1, canceled: c2 } = clientId);
-    return "formatToPlainString";
+    return "Set";
   });
   const items15 = [first7, callbackWithoutPost, clientId, requestedScopes, responseType, redirectUri, codeChallenge, codeChallengeMethod, tmp59, nonce, memo4, first6, first4, first5, first12, dismissOAuthModal, callback, flag5, , , ];
   let application;
@@ -819,7 +819,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -909,7 +909,7 @@ export default function useOAuth2AuthorizeForm(clientId) {
           closure_130_56.current = false;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp57) {
         body = tmp57;
         if (0 === c4) {

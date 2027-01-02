@@ -27,14 +27,14 @@ let body, closure_3, closure_4, context, dependencyMap;
 
 let c10;
 let c9;
-const f91523 = (item) => {
+const f91575 = (item) => {
   content = undefined;
   if (content != null) {
     content = content.content;
   }
   return item !== content;
 };
-const f91525 = () => {
+const f91577 = () => {
   state.setState(() => {
     obj = { candidates: new Map(), deferredExclusiveCandidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: true };
     new Map();
@@ -135,7 +135,7 @@ let obj = function _arbitrateCandidates() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -265,7 +265,7 @@ function withUpdateWinner(candidates, arg1) {
             const items2 = [];
             HermesBuiltin.arraySpread(items2, candidates3.keys(), 0);
             const shownFatigableCandidate = candidates.shownFatigableCandidate;
-            const found = items2.filter(f91523);
+            const found = items2.filter(f91575);
             const tmp14 = withContent;
             if (null != shownFatigableCandidate) {
               if (null != shownFatigableCandidate.content) {
@@ -465,7 +465,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     }
   } else {
     try {
@@ -594,7 +594,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
                   const items1 = [];
                   HermesBuiltin.arraySpread(items1, candidates.keys(), 0);
                   const shownFatigableCandidate = obj.shownFatigableCandidate;
-                  let found = items1.filter(f91523);
+                  let found = items1.filter(f91575);
                   if (null != shownFatigableCandidate) {
                     if (null != shownFatigableCandidate.content) {
                       const currentlyShown = obj.currentlyShown;
@@ -642,7 +642,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         }
       }
       c4 = 3;
-      return { value: "JSON", done: null };
+      return { value: "Icon", done: null };
     } catch (tmp25) {
       c4 = 3;
       throw tmp25;
@@ -669,7 +669,7 @@ DismissibleContentShownStateStore.displayName = "DismissibleContentShownStateSto
 obj = {
   CONNECTION_OPEN() {
     obj = react_native;
-    obj.batchUpdates(f91525);
+    obj.batchUpdates(f91577);
     closure_12 = {};
     c13 = null;
     closure_11.succeed();
@@ -678,7 +678,7 @@ obj = {
   LOGOUT() {
     let state;
     obj = react_native;
-    obj.batchUpdates(f91525);
+    obj.batchUpdates(f91577);
     closure_12 = {};
     c13 = null;
     closure_11.succeed();
@@ -942,7 +942,7 @@ export function getCurrentlyShownCounts() {
 }
 export function reset() {
   obj = react_native;
-  obj.batchUpdates(f91525);
+  obj.batchUpdates(f91577);
   closure_12 = {};
   c13 = null;
   closure_11.succeed();

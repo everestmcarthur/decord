@@ -1,10 +1,10 @@
-// Module ID: 15937
-// Function ID: 15938
+// Module ID: 15941
+// Function ID: 15942
 // Name: InterestGuildJoinButton
-// Dependencies: [5, 32, 19, 17, 5252, 21, 5398, 575, 504, 6824, 5771, 9085, 15938, 1114, 2773, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 5252, 21, 5398, 575, 504, 6824, 5771, 9085, 15942, 1114, 2773, 5940, 2]
 // Exports: default
 
-// Module 15937 (InterestGuildJoinButton)
+// Module 15941 (InterestGuildJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -64,7 +64,7 @@ export default function InterestGuildJoinButton(guildId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -121,7 +121,7 @@ export default function InterestGuildJoinButton(guildId) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp31) {
           closure_2 = tmp31;
           if (0 === c3) {

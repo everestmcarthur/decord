@@ -1,17 +1,17 @@
-// Module ID: 18257
-// Function ID: 18258
+// Module ID: 18262
+// Function ID: 18263
 // Name: UserSettingsCommunityNotifications
-// Dependencies: [19, 11588, 21, 5398, 575, 504, 11, 8421, 5925, 7114, 7880, 1114, 5231, 2]
+// Dependencies: [19, 11599, 21, 5398, 575, 504, 11, 8421, 5925, 7114, 7880, 1114, 5231, 2]
 // Exports: default
 
-// Module 18257 (UserSettingsCommunityNotifications)
+// Module 18262 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7880 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11588 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11599 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

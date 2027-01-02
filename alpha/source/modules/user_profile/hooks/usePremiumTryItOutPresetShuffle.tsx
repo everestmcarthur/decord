@@ -1,18 +1,18 @@
-// Module ID: 17256
-// Function ID: 17257
+// Module ID: 17261
+// Function ID: 17262
 // Name: usePremiumTryItOutPresetShuffle
-// Dependencies: [19, 8900, 1071, 6215, 5405, 17257, 10641, 15914, 7526, 1259, 1114, 2]
+// Dependencies: [19, 8900, 1071, 6215, 5405, 17262, 10642, 15918, 7526, 1259, 1114, 2]
 // Exports: default
 
-// Module 17256 (usePremiumTryItOutPresetShuffle)
+// Module 17261 (usePremiumTryItOutPresetShuffle)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import shared from "shared" /* 5405 */;
 import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7526 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 10641 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15914 */;
-import TryItOutPresets from "TryItOutPresets" /* 17257 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10642 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15918 */;
+import TryItOutPresets from "TryItOutPresets" /* 17262 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import size from "module_2" /* 2 */;
@@ -38,7 +38,7 @@ export default function usePremiumTryItOutPresetShuffle() {
     UserProfileActionCreators;
     obj4 = ProfilePendingImageUtils;
     themeColors = tryItOutPresetConfig.themeColors;
-    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "getGuild" };
+    obj3 = { assetOrigin: ProfilePendingImageTypes.AssetOriginTypes.NEW_ASSET, imageUri: tryItOutPresetConfig.getBannerSrc(false), staticImageUri: tryItOutPresetConfig.getBannerSrc(true), description: tryItOutPresetConfig.getBannerAltText(), originalAsset: "t" };
     setTryItOutPreset(obj2);
   }, items);
   const items1 = [callback];

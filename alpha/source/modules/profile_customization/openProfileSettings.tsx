@@ -1,16 +1,16 @@
-// Module ID: 10645
-// Function ID: 10646
+// Module ID: 10646
+// Function ID: 10647
 // Name: openProfileSettings
-// Dependencies: [1392, 10646, 1071, 1081, 8900, 10647, 8442, 2]
+// Dependencies: [1392, 10647, 1071, 1081, 8900, 10648, 8442, 2]
 // Exports: openProfileSettings
 
-// Module 10645 (openProfileSettings)
+// Module 10646 (openProfileSettings)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10647 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10648 */;
 import UserStore from "UserStore" /* 1392 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10646 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10647 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 11891
-// Function ID: 11892
+// Module ID: 11902
+// Function ID: 11903
 // Name: HorizontalAutocompleteWrapper
-// Dependencies: [19, 1071, 21, 11892, 12095, 12098, 1662, 5952, 7793, 2]
+// Dependencies: [19, 1071, 21, 11903, 12106, 12109, 1662, 5952, 7793, 2]
 // Exports: default
 
-// Module 11891 (HorizontalAutocompleteWrapper)
+// Module 11902 (HorizontalAutocompleteWrapper)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;

@@ -1,20 +1,20 @@
-// Module ID: 21111
-// Function ID: 21112
+// Module ID: 21124
+// Function ID: 21125
 // Name: GuildSettingsModalIntegrationPlatform
-// Dependencies: [19, 17, 9449, 1071, 21, 5398, 575, 21041, 21013, 7644, 6122, 1419, 5405, 7114, 7023, 7880, 1114, 9448, 5834, 5958, 5917, 1509, 504, 6215, 8442, 2198, 8421, 5925, 5926, 7576, 2]
+// Dependencies: [19, 17, 9450, 1071, 21, 5398, 575, 21054, 21026, 7644, 6122, 1419, 5405, 7114, 7023, 7880, 1114, 9449, 5834, 5958, 5917, 1509, 504, 6215, 8442, 2198, 8421, 5925, 5926, 7576, 2]
 // Exports: default
 
-// Module 21111 (GuildSettingsModalIntegrationPlatform)
+// Module 21124 (GuildSettingsModalIntegrationPlatform)
 import nativeDefault from "native" /* 575 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import AlertDefault from "Alert" /* 5958 */;
 import PlatformsDefault from "Platforms" /* 7644 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 21041 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9449 */;
+import GuildSettingsModalIntegrations from "GuildSettingsModalIntegrations" /* 21054 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -39,7 +39,7 @@ const shared = tmp(5405);
 const TableRow2 = tmp(7023);
 const TableRowGroup2 = tmp(7114);
 const TableSwitchRow2 = tmp(7880);
-const IntegrationTypes = tmp(21013);
+const IntegrationTypes = tmp(21026);
 ({ ActivityIndicator: closure_4, View: hasOwnProperty } = react_native);
 ({ GuildSettingsSections: metroImportDefault, HelpdeskArticles: metroImportAll, PlatformTypes: c9, UserSettingsSections: c10 } = Constants);
 ({ jsx: unpackModuleId, jsxs: closure_12, Fragment: map1 } = Fragment);

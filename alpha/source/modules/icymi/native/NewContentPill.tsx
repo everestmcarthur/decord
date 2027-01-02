@@ -1,10 +1,10 @@
-// Module ID: 19547
-// Function ID: 19548
+// Module ID: 19572
+// Function ID: 19573
 // Name: NewContentPill
-// Dependencies: [32, 19, 17, 5262, 9176, 21, 5398, 575, 9032, 6874, 504, 6215, 9181, 9187, 1662, 5937, 1512, 7032, 15335, 5926, 1114, 5405, 2]
+// Dependencies: [32, 19, 17, 5262, 9176, 21, 5398, 575, 9032, 6874, 504, 6215, 9181, 9187, 1662, 5937, 1512, 7032, 15339, 5926, 1114, 5405, 2]
 // Exports: default
 
-// Module 19547 (NewContentPill)
+// Module 19572 (NewContentPill)
 import nativeDefault from "native" /* 575 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import ClipView from "ClipView" /* 9032 */;

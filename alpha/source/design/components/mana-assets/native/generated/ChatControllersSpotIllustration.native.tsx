@@ -1,14 +1,14 @@
-// Module ID: 19141
-// Function ID: 19142
+// Module ID: 19166
+// Function ID: 19167
 // Name: ChatControllersSpotIllustration
-// Dependencies: [19, 21, 19142, 19143, 19144, 7123, 6122, 2]
+// Dependencies: [19, 21, 19167, 19168, 19169, 7123, 6122, 2]
 
-// Module 19141 (ChatControllersSpotIllustration)
+// Module 19166 (ChatControllersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7123 */;
-import _modDef19142 from "module_19142" /* 19142 */;
-import _modDef19143 from "module_19143" /* 19143 */;
-import _modDef19144 from "module_19144" /* 19144 */;
+import _modDef19167 from "module_19167" /* 19167 */;
+import _modDef19168 from "module_19168" /* 19168 */;
+import _modDef19169 from "module_19169" /* 19169 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class ChatControllersSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19142 };
+let obj2 = { uri: _modDef19167 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19143 };
+let obj3 = { uri: _modDef19168 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19144 };
+obj[3] = { uri: _modDef19169 };
 ChatControllersSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef19144 });
+({ uri: _modDef19169 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ChatControllersSpotIllustration.native.tsx");
 

@@ -1,15 +1,15 @@
-// Module ID: 10951
-// Function ID: 10952
+// Module ID: 10952
+// Function ID: 10953
 // Name: InstantInviteShareApps
-// Dependencies: [32, 19, 17, 10952, 21, 5398, 575, 5947, 7190, 10987, 8274, 9465, 2]
+// Dependencies: [32, 19, 17, 10953, 21, 5398, 575, 5947, 7190, 10988, 8274, 9466, 2]
 
-// Module 10951 (InstantInviteShareApps)
+// Module 10952 (InstantInviteShareApps)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InstantInviteConstants from "components/InstantInviteConstants" /* 10952 */;
+import InstantInviteConstants from "components/InstantInviteConstants" /* 10953 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

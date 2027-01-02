@@ -1,12 +1,12 @@
-// Module ID: 9612
-// Function ID: 9613
+// Module ID: 9613
+// Function ID: 9614
 // Name: useGameProfileStoreWebsites
-// Dependencies: [19, 9613, 9614, 9616, 9615, 2]
+// Dependencies: [19, 9614, 9615, 9617, 9616, 2]
 // Exports: useGameProfileStoreWebsites
 
-// Module 9612 (useGameProfileStoreWebsites)
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9613 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9615 */;
+// Module 9613 (useGameProfileStoreWebsites)
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9614 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9616 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

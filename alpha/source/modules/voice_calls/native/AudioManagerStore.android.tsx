@@ -1,9 +1,9 @@
-// Module ID: 9503
-// Function ID: 9504
+// Module ID: 9504
+// Function ID: 9505
 // Name: AudioManagerStore
-// Dependencies: [5, 17, 5302, 1071, 5603, 9504, 3, 12, 1245, 504, 572, 2]
+// Dependencies: [5, 17, 5302, 1071, 5603, 9505, 3, 12, 1245, 504, 572, 2]
 
-// Module 9503 (AudioManagerStore)
+// Module 9504 (AudioManagerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -12,7 +12,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import Constants2 from "Constants" /* 5603 */;
-import NativeAudioManagerModuleDefault from "NativeAudioManagerModule" /* 9504 */;
+import NativeAudioManagerModuleDefault from "NativeAudioManagerModule" /* 9505 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import size from "module_2" /* 2 */;
@@ -45,7 +45,7 @@ let obj = function _setCommunicationModeOn() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -92,7 +92,7 @@ let obj = function _setCommunicationModeOn() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp17) {
         closure_3 = tmp17;
@@ -126,7 +126,7 @@ obj = function _setActiveAudioDevice() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -180,7 +180,7 @@ obj = function _setActiveAudioDevice() {
           c4 = 0;
         }
         c6 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp21) {
         closure_3 = tmp21;
         if (0 === c4) {

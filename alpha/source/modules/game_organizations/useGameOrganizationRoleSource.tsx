@@ -1,10 +1,10 @@
-// Module ID: 21168
-// Function ID: 21169
+// Module ID: 21181
+// Function ID: 21182
 // Name: useGameOrganizationRoleSource
-// Dependencies: [19, 2174, 16069, 504, 12893, 13002, 21169, 12894, 2]
+// Dependencies: [19, 2174, 16073, 504, 12904, 13013, 21182, 12905, 2]
 // Exports: default
 
-// Module 21168 (useGameOrganizationRoleSource)
+// Module 21181 (useGameOrganizationRoleSource)
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;

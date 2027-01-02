@@ -1,19 +1,19 @@
-// Module ID: 20524
-// Function ID: 20525
+// Module ID: 20537
+// Function ID: 20538
 // Name: FramePanelHeader
-// Dependencies: [32, 19, 17, 5579, 5580, 21, 7841, 20505, 20507, 20511, 20512, 20525, 504, 20520, 2]
+// Dependencies: [32, 19, 17, 5579, 5580, 21, 7841, 20518, 20520, 20524, 20525, 20538, 504, 20533, 2]
 
-// Module 20524 (FramePanelHeader)
+// Module 20537 (FramePanelHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
-import ActivityPanelHeader from "ActivityPanelHeader" /* 20505 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20507 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20511 */;
-import QuestActivityButtonDefault from "QuestActivityButton" /* 20512 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20520 */;
-import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 20525 */;
+import ActivityPanelHeader from "ActivityPanelHeader" /* 20518 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20520 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20524 */;
+import QuestActivityButtonDefault from "QuestActivityButton" /* 20525 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20533 */;
+import panel_LeaveActivityButtonDefault from "panel/LeaveActivityButton" /* 20538 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;

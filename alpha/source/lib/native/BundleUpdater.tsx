@@ -1,9 +1,9 @@
-// Module ID: 11684
-// Function ID: 11685
+// Module ID: 11695
+// Function ID: 11696
 // Name: BundleUpdater
 // Dependencies: [5, 17, 1071, 3, 1383, 81, 2128, 6179, 1259, 6162, 2]
 
-// Module 11684 (BundleUpdater)
+// Module 11695 (BundleUpdater)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -68,7 +68,7 @@ class BundleUpdater {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -123,7 +123,7 @@ class BundleUpdater {
             });
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp15) {
           c3 = 3;
           throw tmp15;

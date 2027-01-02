@@ -1,9 +1,9 @@
-// Module ID: 15994
-// Function ID: 15995
+// Module ID: 15998
+// Function ID: 15999
 // Name: MobileShareSheetAttachmentEditingExperiment
 // Dependencies: [1456, 2]
 
-// Module 15994 (MobileShareSheetAttachmentEditingExperiment)
+// Module 15998 (MobileShareSheetAttachmentEditingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

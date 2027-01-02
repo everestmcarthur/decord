@@ -1,17 +1,17 @@
-// Module ID: 14877
-// Function ID: 14878
+// Module ID: 14881
+// Function ID: 14882
 // Name: StreamQualityLiveIndicator
-// Dependencies: [19, 17, 1071, 1394, 5603, 21, 5398, 575, 10130, 11789, 7835, 1662, 5952, 1189, 5804, 14878, 1259, 10452, 10328, 2183, 7032, 6122, 10327, 2]
+// Dependencies: [19, 17, 1071, 1394, 5603, 21, 5398, 575, 10131, 11800, 7835, 1662, 5952, 1189, 5804, 14882, 1259, 10453, 10329, 2183, 7032, 6122, 10328, 2]
 // Exports: default
 
-// Module 14877 (StreamQualityLiveIndicator)
+// Module 14881 (StreamQualityLiveIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Constants2 from "Constants" /* 5603 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10452 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10329 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10453 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;

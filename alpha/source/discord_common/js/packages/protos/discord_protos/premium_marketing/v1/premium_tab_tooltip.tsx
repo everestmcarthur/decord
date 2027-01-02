@@ -1,12 +1,12 @@
-// Module ID: 9855
-// Function ID: 9856
+// Module ID: 9856
+// Function ID: 9857
 // Name: premium_tab_tooltip
-// Dependencies: [32, 1199, 9842, 9838, 2]
+// Dependencies: [32, 1199, 9843, 9839, 2]
 
-// Module 9855 (premium_tab_tooltip)
+// Module 9856 (premium_tab_tooltip)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9838 */;
-import theme_aware_asset from "theme_aware_asset" /* 9842 */;
+import localized_string from "localized_string" /* 9839 */;
+import theme_aware_asset from "theme_aware_asset" /* 9843 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

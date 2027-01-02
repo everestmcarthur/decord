@@ -1,14 +1,14 @@
-// Module ID: 11494
-// Function ID: 11495
+// Module ID: 11498
+// Function ID: 11499
 // Name: ImagesIcon
-// Dependencies: [19, 21, 575, 6121, 11495, 2]
+// Dependencies: [19, 21, 575, 6121, 11499, 2]
 // Exports: ImagesIcon
 
-// Module 11494 (ImagesIcon)
+// Module 11498 (ImagesIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 11495 */;
+import AssetRegistry from "AssetRegistry" /* 11499 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

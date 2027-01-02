@@ -1,23 +1,23 @@
-// Module ID: 20221
-// Function ID: 20222
+// Module ID: 20234
+// Function ID: 20235
 // Name: ChannelDetailsNavigator
-// Dependencies: [19, 17, 5250, 10884, 1071, 20027, 21, 10893, 563, 7949, 11459, 9285, 1114, 14454, 1259, 8445, 20222, 7535, 7057, 5544, 20281, 1383, 20282, 20283, 12715, 12716, 12728, 20284, 20285, 20114, 12713, 2]
+// Dependencies: [19, 17, 5250, 10885, 1071, 20040, 21, 10894, 563, 7949, 11456, 9285, 1114, 14458, 1259, 8445, 20235, 7535, 7057, 5544, 20294, 1383, 20295, 20296, 12726, 12727, 12739, 20297, 20298, 20127, 12724, 2]
 
-// Module 20221 (ChannelDetailsNavigator)
+// Module 20234 (ChannelDetailsNavigator)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
-import navigateToThreadCreation from "navigateToThreadCreation" /* 11459 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14454 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 20027 */;
-import ChannelSettingsModal from "ChannelSettingsModal" /* 20222 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10885 */;
+import navigateToThreadCreation from "navigateToThreadCreation" /* 11456 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14458 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 20040 */;
+import ChannelSettingsModal from "ChannelSettingsModal" /* 20235 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10893 */;
+import NativeStackView from "NativeStackView" /* 10894 */;
 import size from "module_2" /* 2 */;
 
 let c10;

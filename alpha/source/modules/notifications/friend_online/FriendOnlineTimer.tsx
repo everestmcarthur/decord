@@ -1,9 +1,9 @@
-// Module ID: 21451
-// Function ID: 21452
+// Module ID: 21464
+// Function ID: 21465
 // Name: FriendOnlineTimer
-// Dependencies: [5, 502, 7976, 21452, 1071, 1082, 1088, 1289, 1245, 572, 7786, 5226, 2]
+// Dependencies: [5, 502, 7976, 21465, 1071, 1082, 1088, 1289, 1245, 572, 7786, 5226, 2]
 
-// Module 21451 (FriendOnlineTimer)
+// Module 21464 (FriendOnlineTimer)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -12,7 +12,7 @@ import UserSettings from "UserSettings" /* 5226 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SelfPresenceStore from "SelfPresenceStore" /* 7976 */;
-import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21452 */;
+import FriendOnlineTimerStore from "FriendOnlineTimerStore" /* 21465 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _reportSessionMeaningfullyOnline() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -84,7 +84,7 @@ let obj = function _reportSessionMeaningfullyOnline() {
           const tmp17 = closure_129_1(closure_129_2[9]);
           dispatch(obj9);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp28) {
         closure_2 = tmp28;

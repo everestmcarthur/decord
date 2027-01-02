@@ -1,10 +1,10 @@
-// Module ID: 13631
-// Function ID: 13632
+// Module ID: 13640
+// Function ID: 13641
 // Name: FinalizeTraitActionSheet
 // Dependencies: [21, 7877, 7818, 1114, 3715, 7112, 5835, 6707, 7115, 2]
 // Exports: default
 
-// Module 13631 (FinalizeTraitActionSheet)
+// Module 13640 (FinalizeTraitActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import _modDef3715 from "module_3715" /* 3715 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;

@@ -1,10 +1,10 @@
-// Module ID: 17570
-// Function ID: 17571
+// Module ID: 17575
+// Function ID: 17576
 // Name: FamilyCenterTopActivity
-// Dependencies: [19, 17, 1392, 8517, 21, 5398, 575, 563, 5835, 17571, 2128, 17572, 13253, 1114, 2935, 5926, 1189, 6874, 2]
+// Dependencies: [19, 17, 1392, 8517, 21, 5398, 575, 563, 5835, 17576, 2128, 17577, 13264, 1114, 2935, 5926, 1189, 6874, 2]
 // Exports: default
 
-// Module 17570 (FamilyCenterTopActivity)
+// Module 17575 (FamilyCenterTopActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -66,7 +66,7 @@ export default function FamilyCenterTopActivity() {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { topUserActivities: stateFromStores };
-    obj.openLazy(asyncRequire(17571, dependencyMap.paths), "FamilyCenterTopUsers", obj2);
+    obj.openLazy(asyncRequire(17576, dependencyMap.paths), "FamilyCenterTopUsers", obj2);
   }, items2);
   if (0 !== stateFromStores.length) {
     let tmp9 = stateFromStores.length > 0;

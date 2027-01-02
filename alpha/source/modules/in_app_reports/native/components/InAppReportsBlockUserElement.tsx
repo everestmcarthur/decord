@@ -1,10 +1,10 @@
-// Module ID: 15674
-// Function ID: 15675
+// Module ID: 15678
+// Function ID: 15679
 // Name: InAppReportsBlockUserElement
-// Dependencies: [19, 5250, 5340, 1071, 21, 504, 6022, 5786, 8195, 8190, 15671, 1114, 12426, 2]
+// Dependencies: [19, 5250, 5340, 1071, 21, 504, 6022, 5786, 8195, 8190, 15675, 1114, 12437, 2]
 // Exports: default
 
-// Module 15674 (InAppReportsBlockUserElement)
+// Module 15678 (InAppReportsBlockUserElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;

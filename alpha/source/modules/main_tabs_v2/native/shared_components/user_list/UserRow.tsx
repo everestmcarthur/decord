@@ -1,9 +1,9 @@
-// Module ID: 10823
-// Function ID: 10824
+// Module ID: 10824
+// Function ID: 10825
 // Name: UserRow
-// Dependencies: [5, 19, 17, 5399, 2174, 10021, 5250, 5787, 5340, 9223, 1071, 21, 1363, 5398, 575, 8192, 38, 10824, 6803, 6116, 10825, 10826, 8195, 10022, 504, 1189, 5926, 5599, 10830, 7835, 10136, 1114, 10851, 10852, 7046, 5940, 2163, 9312, 6962, 5978, 2128, 10854, 10855, 10344, 6900, 8646, 6713, 9568, 10670, 9498, 10857, 9579, 10858, 7022, 10877, 7023, 2]
+// Dependencies: [5, 19, 17, 5399, 2174, 10022, 5250, 5787, 5340, 9223, 1071, 21, 1363, 5398, 575, 8192, 38, 10825, 6803, 6116, 10826, 10827, 8195, 10023, 504, 1189, 5926, 5599, 10831, 7835, 10137, 1114, 10852, 10853, 7046, 5940, 2163, 9313, 6962, 5978, 2128, 10855, 10856, 10345, 6900, 8646, 6713, 9569, 10671, 9499, 10858, 9580, 10859, 7022, 10878, 7023, 2]
 
-// Module 10823 (UserRow)
+// Module 10824 (UserRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,20 +19,20 @@ import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7046 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
 import UserRowConstants from "UserRowConstants" /* 9223 */;
-import PhoneCallIcon from "PhoneCallIcon" /* 9312 */;
-import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 10022 */;
-import BoostGemIcon2 from "BoostGemIcon" /* 10344 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
-import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10826 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10830 */;
-import ActionButtonDefault from "ActionButton" /* 10851 */;
-import XLargeIcon from "XLargeIcon" /* 10852 */;
-import CrownIcon2 from "CrownIcon" /* 10855 */;
+import PhoneCallIcon from "PhoneCallIcon" /* 9313 */;
+import FriendSuggestionActionCreatorsDefault from "FriendSuggestionActionCreators" /* 10023 */;
+import BoostGemIcon2 from "BoostGemIcon" /* 10345 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10826 */;
+import GameRelationshipActionCreatorsDefault from "GameRelationshipActionCreators" /* 10827 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10831 */;
+import ActionButtonDefault from "ActionButton" /* 10852 */;
+import XLargeIcon from "XLargeIcon" /* 10853 */;
+import CrownIcon2 from "CrownIcon" /* 10856 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 10021 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 10022 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PresenceStore from "PresenceStore" /* 5787 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
@@ -75,7 +75,7 @@ let obj = function _handleCall() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let tmp44;
@@ -160,7 +160,7 @@ let obj = function _handleCall() {
               v0 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp44) {
           if (0 === v0) {
@@ -237,7 +237,7 @@ const UserRowModes = UserRowConstants.UserRowModes;
 ({ jsx: closure_16, jsxs: closure_17, Fragment: closure_18 } = Fragment);
 obj = undefined;
 if (PlatformUtils.isIOS()) {
-  obj = { lineHeight: "diversity" };
+  obj = { lineHeight: "DARK" };
 }
 let closure_20 = { CALL: "call", MESSAGE: "message", ACCEPT: "accept", DECLINE: "decline", CANCEL: "cancel", ACCEPT_SUGGESTION: "accept-suggestion", IGNORE_SUGGESTION: "ignore-suggestion", TOGGLE: "toggle" };
 let createStyles = createStyles_mod;
@@ -554,7 +554,7 @@ const memoResult = react.memo(function UserRow(type) {
           onPress() {
                 let obj3;
                 const current = closure_1_26.current;
-                const obj2 = { userId: current.id, context: obj3, type: "JSON", fromFriendSuggestion: null };
+                const obj2 = { userId: current.id, context: obj3, type: "Icon", fromFriendSuggestion: null };
                 obj3 = { location: status };
                 obj = user(NONE[22]);
                 obj.addRelationship(obj2);
@@ -661,7 +661,7 @@ const memoResult = react.memo(function UserRow(type) {
       if (roleStyle.DECLINE !== actionName) {
         if (roleStyle.CANCEL !== actionName) {
           if (roleStyle.ACCEPT_SUGGESTION === actionName) {
-            const obj4 = { userId: user.id, context: obj7, type: "JSON", fromFriendSuggestion: null };
+            const obj4 = { userId: user.id, context: obj7, type: "Icon", fromFriendSuggestion: null };
             obj7 = { location: Friends_v2 };
             const obj2 = RelationshipActionCreatorsDefault;
             obj2.addRelationship(obj4);

@@ -1,10 +1,10 @@
-// Module ID: 18597
-// Function ID: 18598
+// Module ID: 18602
+// Function ID: 18603
 // Name: AnimatedAssetAndroidMaskedVideoExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsAnimatedAssetAndroidMaskedVideoEnabled
 
-// Module 18597 (AnimatedAssetAndroidMaskedVideoExperiment)
+// Module 18602 (AnimatedAssetAndroidMaskedVideoExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

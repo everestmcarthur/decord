@@ -1,10 +1,10 @@
-// Module ID: 21299
-// Function ID: 21300
+// Module ID: 21312
+// Function ID: 21313
 // Name: useGuildApplication
 // Dependencies: [5, 32, 19, 2174, 504, 7836, 6079, 2]
 // Exports: default
 
-// Module 21299 (useGuildApplication)
+// Module 21312 (useGuildApplication)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -46,7 +46,7 @@ export default function useGuildApplication(arg0, arg1) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -105,7 +105,7 @@ export default function useGuildApplication(arg0, arg1) {
           closure_129_3(false);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp35) {
         application = tmp35;
         if (0 === c3) {

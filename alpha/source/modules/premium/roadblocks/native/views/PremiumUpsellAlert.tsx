@@ -1,9 +1,9 @@
-// Module ID: 10298
-// Function ID: 10299
+// Module ID: 10299
+// Function ID: 10300
 // Name: PremiumUpsellAlert
-// Dependencies: [32, 19, 17, 1196, 1392, 1394, 1071, 10299, 21, 5398, 575, 6122, 7123, 5431, 5926, 6219, 1114, 2183, 10197, 10198, 6215, 5405, 10181, 504, 7880, 5794, 10194, 1503, 7835, 7862, 5935, 1259, 10196, 10326, 5958, 1189, 10327, 2]
+// Dependencies: [32, 19, 17, 1196, 1392, 1394, 1071, 10300, 21, 5398, 575, 6122, 7123, 5431, 5926, 6219, 1114, 2183, 10198, 10199, 6215, 5405, 10182, 504, 7880, 5794, 10195, 1503, 7835, 7862, 5935, 1259, 10197, 10327, 5958, 1189, 10328, 2]
 
-// Module 10298 (PremiumUpsellAlert)
+// Module 10299 (PremiumUpsellAlert)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -17,11 +17,11 @@ import Text_Text from "Text/Text" /* 5926 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useThemeDefault from "useTheme" /* 6215 */;
 import usePremiumTrialOffer from "usePremiumTrialOffer" /* 6219 */;
-import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10181 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10197 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10198 */;
-import AppIconConstants from "AppIconConstants" /* 10299 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10327 */;
+import useMessageMaxLengthDefault from "useMessageMaxLength" /* 10182 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10198 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10199 */;
+import AppIconConstants from "AppIconConstants" /* 10300 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10328 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

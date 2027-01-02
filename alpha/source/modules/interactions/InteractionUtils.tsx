@@ -70,7 +70,7 @@ let obj = function _executeMessageComponentInteraction() {
       } else if (2 === tmp4) {
         custom_id = 0;
         application_id = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           application_id = 3;
@@ -129,9 +129,9 @@ let obj = function _executeMessageComponentInteraction() {
         obj = { value, done: true };
         return obj;
       }
-      await "JSON";
+      await "Icon";
       ({ componentType: c0, messageId: c1, messageFlags: c2, customId: c3, componentId: c4, applicationId: c5, channelId: c6, guildId: c7, localState: c8 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

@@ -1,9 +1,9 @@
-// Module ID: 12866
-// Function ID: 12867
+// Module ID: 12877
+// Function ID: 12878
 // Name: GroupDMConstants
 // Dependencies: [2]
 
-// Module 12866 (GroupDMConstants)
+// Module 12877 (GroupDMConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/group_dm/GroupDMConstants.tsx");

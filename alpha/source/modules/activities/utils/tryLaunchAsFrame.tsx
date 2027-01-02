@@ -1,13 +1,13 @@
 // Module ID: 11269
 // Function ID: 11270
 // Name: tryLaunchAsFrame
-// Dependencies: [2174, 5580, 11226, 5581, 11270, 10110, 2]
+// Dependencies: [2174, 5580, 11226, 5581, 11270, 10111, 2]
 // Exports: tryLaunchAsFrame
 
 // Module 11269 (tryLaunchAsFrame)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10111 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 11226 */;
 import openFrameInAppChannelDefault from "openFrameInAppChannel" /* 11270 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

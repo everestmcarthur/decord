@@ -1,14 +1,14 @@
-// Module ID: 18900
-// Function ID: 18901
+// Module ID: 18905
+// Function ID: 18906
 // Name: AddFriendsScreenUtils
-// Dependencies: [5, 5250, 1071, 5403, 10825, 8192, 6116, 1114, 13915, 6229, 8195, 2]
+// Dependencies: [5, 5250, 1071, 5403, 10826, 8192, 6116, 1114, 13922, 6229, 8195, 2]
 // Exports: acceptIncomingRequest, addContactSuggestion, dismissIncomingRequest, sendWave
 
-// Module 18900 (AddFriendsScreenUtils)
+// Module 18905 (AddFriendsScreenUtils)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10825 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10826 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
@@ -100,13 +100,13 @@ let obj = function _sendWave() {
           obj.openPrivateChannel(obj15);
         }
       }
-      await "JSON";
+      await "Icon";
       channelId = tmp4;
       flag = closure_1;
       if (closure_1 === undefined) {
         flag = true;
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -138,7 +138,7 @@ export function sendWave() {
 }
 export function addContactSuggestion(user) {
   let obj3;
-  const obj2 = { userId: user.id, context: obj3, type: "JSON", fromFriendSuggestion: null };
+  const obj2 = { userId: user.id, context: obj3, type: "Icon", fromFriendSuggestion: null };
   obj3 = { location: AnalyticsSections.FRIENDS_ADD_FRIENDS_MODAL };
   obj = RelationshipActionCreatorsDefault;
   obj.addRelationship(obj2);

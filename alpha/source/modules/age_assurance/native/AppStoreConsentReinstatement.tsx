@@ -1,10 +1,10 @@
-// Module ID: 20893
-// Function ID: 20894
+// Module ID: 20906
+// Function ID: 20907
 // Name: AppStoreConsentReinstatement
 // Dependencies: [5, 6054, 1392, 3, 8395, 1383, 8407, 8408, 2]
 // Exports: beginAppStoreConsentReinstatement, cancelAppStoreConsentReinstatement, settleAppStoreConsentReinstatement
 
-// Module 20893 (AppStoreConsentReinstatement)
+// Module 20906 (AppStoreConsentReinstatement)
 import LoggerDefault from "Logger" /* 3 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AppStoreAgeSignalReport from "AppStoreAgeSignalReport" /* 8395 */;
@@ -24,7 +24,7 @@ function isStillCurrentUser(arg0) {
   return id === arg0;
 }
 function getConsentSession() {
-  const f125703 = (arg0) => {
+  const f125830 = (arg0) => {
     let closure_1_1 = arg0;
   };
   const currentUser = UserStore.getCurrentUser();
@@ -65,11 +65,11 @@ function getConsentSession() {
         reinstatement: null,
         settled: false,
         cancelled: false,
-        cancellation: new Promise(f125703),
+        cancellation: new Promise(f125830),
         cancel
       };
       _null = obj;
-      const promise2 = new Promise(f125703);
+      const promise2 = new Promise(f125830);
       const obj3 = AppStoreAgeSignalReport;
       let result = obj3.isAppStoreAgeSignalLaunchPending();
       const tmp18 = require;
@@ -97,7 +97,7 @@ let obj = function _settleAppStoreConsentReinstatement() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -180,7 +180,7 @@ let obj = function _settleAppStoreConsentReinstatement() {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: null };
+                          return { value: "Icon", done: null };
                         }
                       } else {
                         try {
@@ -231,7 +231,7 @@ let obj = function _settleAppStoreConsentReinstatement() {
                               return obj;
                             }
                             c3 = 3;
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } catch (tmp14) {
                           c3 = 3;
@@ -366,7 +366,7 @@ export function beginAppStoreConsentReinstatement() {
                   let obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 let c3;
@@ -406,7 +406,7 @@ export function beginAppStoreConsentReinstatement() {
                                         const obj2 = { value, done: true };
                                         return obj2;
                                       } else {
-                                        return { value: "JSON", done: null };
+                                        return { value: "Icon", done: null };
                                       }
                                     } else {
                                       try {
@@ -482,7 +482,7 @@ export function beginAppStoreConsentReinstatement() {
                                           logger.info("Consent reinstatement completed", obj13);
                                         }
                                         c3 = 3;
-                                        return { value: "JSON", done: null };
+                                        return { value: "Icon", done: null };
                                       } catch (tmp36) {
                                         c3 = 3;
                                         throw tmp36;
@@ -527,7 +527,7 @@ export function beginAppStoreConsentReinstatement() {
                     c3 = 0;
                     closure_129_0.settled = true;
                     c5 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } catch (tmp28) {
                   if (0 === c3) {

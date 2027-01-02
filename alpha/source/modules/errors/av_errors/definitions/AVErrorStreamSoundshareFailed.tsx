@@ -1,13 +1,13 @@
-// Module ID: 21484
-// Function ID: 21485
+// Module ID: 21497
+// Function ID: 21498
 // Name: AVErrorStreamSoundshareFailed
-// Dependencies: [5987, 6100, 1071, 5812, 21476, 5988, 2]
+// Dependencies: [5987, 6100, 1071, 5812, 21489, 5988, 2]
 
-// Module 21484 (AVErrorStreamSoundshareFailed)
+// Module 21497 (AVErrorStreamSoundshareFailed)
 import Constants from "Constants" /* 1071 */;
 import AVError from "AVError" /* 5812 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5988 */;
-import AVErrorContext from "AVErrorContext" /* 21476 */;
+import AVErrorContext from "AVErrorContext" /* 21489 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import HookErrorStore from "HookErrorStore" /* 6100 */;
 import size from "module_2" /* 2 */;

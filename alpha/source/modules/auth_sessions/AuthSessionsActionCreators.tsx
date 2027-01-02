@@ -1,10 +1,10 @@
-// Module ID: 17640
-// Function ID: 17641
+// Module ID: 17645
+// Function ID: 17646
 // Name: AuthSessionsActionCreators
 // Dependencies: [5, 1071, 1289, 572, 2]
 // Exports: clearAuthSessions, fetchAuthSessions, logOutSessions
 
-// Module 17640 (AuthSessionsActionCreators)
+// Module 17645 (AuthSessionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -51,7 +51,7 @@ obj = function _logOutSessions() {
       items = arr2;
       if (0 === length.length) {
         let c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       items = [length];

@@ -1,10 +1,10 @@
-// Module ID: 18870
-// Function ID: 18871
+// Module ID: 18875
+// Function ID: 18876
 // Name: TabsPerformanceTracker
 // Dependencies: [19, 1071, 3, 1259, 1715, 2]
 // Exports: trackTabPressed, useTrackTabPerformance
 
-// Module 18870 (TabsPerformanceTracker)
+// Module 18875 (TabsPerformanceTracker)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

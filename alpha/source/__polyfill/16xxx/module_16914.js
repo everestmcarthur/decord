@@ -1,17 +1,27 @@
 // Module ID: 16914
 // Function ID: 16915
-// Dependencies: [16889]
+// Dependencies: [16912, 16886]
 
 // Module 16914
-import _mod16889 from "module_16889" /* 16889 */;
+import _mod16886 from "module_16886" /* 16886 */;
+import _mod16912 from "module_16912" /* 16912 */;
 
-let fn;
-if (_mod16889) {
-  fn = call.bind(call);
-} else {
-  fn = function() {
-    return call(...arguments);
-  };
-}
 
-export default fn;
+export default function(arg0, arg1) {
+  let tmp3;
+  if (arguments.length < 2) {
+    const tmp7 = _mod16886[arg0];
+    let tmp8;
+    if (_mod16912(tmp7)) {
+      tmp8 = tmp7;
+    }
+    tmp3 = tmp8;
+  } else {
+    tmp3 = _mod16886[arg0];
+    const tmp = require;
+    if (tmp3) {
+      tmp3 = tmp(16886)[arg0][arg1];
+    }
+  }
+  return tmp3;
+};

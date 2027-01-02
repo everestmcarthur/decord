@@ -47,7 +47,7 @@ const obj2 = {
     const statuses = closure_1.statuses;
     obj = { statuses: items.slice(-20) };
     items = [];
-    items[HermesBuiltin.arraySpread(items, statuses.filter((projectId) => projectId.projectId !== sent), 0)] = { projectId, status: projectId.integrationStatus };
+    items[HermesBuiltin.arraySpread(items, statuses.filter((projectId) => projectId.projectId !== previewBot), 0)] = { projectId, status: projectId.integrationStatus };
     closure_1 = obj;
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {

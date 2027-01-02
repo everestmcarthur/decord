@@ -1,13 +1,13 @@
-// Module ID: 19923
-// Function ID: 19924
+// Module ID: 19935
+// Function ID: 19936
 // Name: ConjureSetupAskBar
-// Dependencies: [19, 17, 21, 5398, 575, 19802, 11188, 5926, 1114, 4499, 5940, 8274, 7107, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19814, 11188, 5926, 1114, 4499, 5940, 8274, 7107, 2]
 // Exports: default
 
-// Module 19923 (ConjureSetupAskBar)
+// Module 19935 (ConjureSetupAskBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19802 */;
+import openConjureSetupAskFormDefault from "openConjureSetupAskForm" /* 19814 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

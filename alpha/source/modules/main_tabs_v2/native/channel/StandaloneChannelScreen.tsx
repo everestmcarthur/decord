@@ -1,9 +1,9 @@
-// Module ID: 19562
-// Function ID: 19563
+// Module ID: 19587
+// Function ID: 19588
 // Name: StandaloneChannelScreen
-// Dependencies: [19, 17, 5250, 9286, 1071, 5256, 21, 5398, 575, 1637, 504, 5602, 10999, 1114, 5543, 10251, 9287, 7827, 12456, 15316, 9304, 19563, 1510, 12537, 6904, 7938, 6215, 5547, 9301, 12482, 7908, 9310, 1189, 10820, 19568, 14439, 19585, 19604, 19622, 19987, 19668, 19991, 12250, 20004, 20005, 13653, 2]
+// Dependencies: [19, 17, 5250, 9286, 1071, 5256, 21, 5398, 575, 1637, 504, 5602, 11000, 1114, 5543, 10252, 9287, 7827, 12467, 15320, 9304, 19588, 1510, 12548, 6904, 7938, 6215, 5547, 9301, 12493, 7908, 9310, 1189, 10821, 19593, 14443, 19610, 19629, 19647, 19999, 19677, 20003, 12261, 20017, 20018, 13662, 2]
 
-// Module 19562 (StandaloneChannelScreen)
+// Module 19587 (StandaloneChannelScreen)
 import nativeDefault from "native" /* 575 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
@@ -221,8 +221,8 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
   let obj19;
   let obj26;
   let subRouteId;
-  let tmp54;
-  let tmp68;
+  let tmp55;
+  let tmp69;
   guildId = guildId.guildId;
   const channelId = guildId.channelId;
   ({ subRouteId, isActive, isNavigationTTIVisible, isNavigationScreen } = guildId);
@@ -236,7 +236,8 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
   let onBackPress;
   let stateFromStores;
   let c14;
-  let tmp = closure_15();
+  let minimizeAppChannel;
+  let tmp = minimizeAppChannel();
   let closure_6 = tmp;
   let tmp2 = guildId;
   let obj = guildId(isNavigationScreen[22]);
@@ -396,13 +397,13 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
           if (channelId === StaticChannelRoute.GUILD_HOME) {
             const obj4 = { style: memo, children: items5 };
             items5 = [renderHeader(), ];
-            let tmp61 = null;
+            let tmp62 = null;
             const obj5 = { style: contentContainer, children: items6 };
             if (canSeeOnboardingHome) {
               const obj6 = { guildId };
-              tmp61 = onBackPress(tmp6(tmp3[36]), obj6);
+              tmp62 = onBackPress(tmp6(tmp3[36]), obj6);
             }
-            items6 = [tmp61, onBackPress(channelId(tmp3[35]), {})];
+            items6 = [tmp62, onBackPress(channelId(tmp3[35]), {})];
             items5[1] = stateFromStores(showCreateThread, obj5);
             return stateFromStores(showCreateThread, obj4);
           } else if (channelId === StaticChannelRoute.MEMBER_SAFETY) {
@@ -413,18 +414,18 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
             items7[2] = onBackPress(channelId(isNavigationScreen[35]), {});
             return stateFromStores(showCreateThread, obj7);
           } else if (channelId === StaticChannelRoute.CONJURE_PROJECT) {
-            const obj9 = { guildId, projectId: subRouteId, inline: true, onBack: tmp54 };
-            tmp54 = undefined;
-            const tmp52 = onBackPress;
+            const obj9 = { guildId, projectId: subRouteId, inline: true, onBack: tmp55 };
+            tmp55 = undefined;
+            const tmp53 = onBackPress;
             const tmp6Result = channelId(isNavigationScreen[38]);
             if (tmp16) {
-              tmp54 = onBackPress;
+              tmp55 = onBackPress;
             }
             if (subRouteId == null) {
               subRouteId = "";
             }
             const _HermesInternal = HermesInternal;
-            return tmp52(tmp6Result, obj9, "" + guildId + ":" + subRouteId);
+            return tmp53(tmp6Result, obj9, "" + guildId + ":" + subRouteId);
           } else if (showCreateThread) {
             const obj10 = { style: contentContainer, children: items8 };
             items8 = [renderHeader(), ];
@@ -435,8 +436,7 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
             let tmp36Result;
             if (null != stateFromStores) {
               if (tmp25) {
-                let fn;
-                let fn2;
+                let tmp43;
                 let result = tmp22;
                 if (result) {
                   const tmp2Result12 = tmp2(isNavigationScreen[30]);
@@ -445,29 +445,37 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
                 if (tmp22) {
                   let container2;
                   if (!result) {
-                    fn = () => {
+                    minimizeAppChannel = () => {
                       const obj = conjureDMAppChannel;
                       return obj.closeDMAppChannel(stateFromStores.id);
                     };
                   }
                   let container = memo;
-                  const tmp43 = stateFromStores;
+                  const tmp44 = stateFromStores;
                   if (stateFromStores.type === navigation.GUILD_APP || tmp22) {
                     container = memo;
                     if (!isChatBesideChannelList) {
                       container = tmp.container;
                     }
                   }
-                  let tmp45 = null;
-                  const obj12 = { style: container, children: items9 };
+                  let tmp46 = null;
+                  const obj12 = {
+                    style: container,
+                    onAccessibilityEscape() {
+                                      if (fn != null) {
+                                        tmp();
+                                      }
+                                    },
+                    children: items9
+                  };
                   if (null != gradientTop) {
-                    tmp45 = null;
+                    tmp46 = null;
                     if (!(stateFromStores.type === navigation.GUILD_APP || tmp22)) {
                       const obj13 = { framed: null != tmp32 };
-                      tmp45 = onBackPress(tmp6(tmp3[40]), obj13);
+                      tmp46 = onBackPress(tmp6(tmp3[40]), obj13);
                     }
                   }
-                  items9 = [tmp45, , ];
+                  items9 = [tmp46, , ];
                   let renderHeaderResult = null;
                   if (!(stateFromStores.type === navigation.GUILD_APP || tmp22)) {
                     const obj14 = { hideBottomBorder: stateFromStores.type === navigation.GUILD_APP, appChannelGradient: null != gradientTop };
@@ -480,29 +488,18 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
                     container2 = contentContainer;
                   }
                   const obj15 = { style: container2, children: onBackPress(channelId(isNavigationScreen[41]), obj16) };
-                  obj16 = { channel: stateFromStores, headerVisible: !(stateFromStores.type === navigation.GUILD_APP || tmp22), isActive, useBottomNavBar: stateFromStores.type === navigation.GUILD_APP || tmp22, minimizeAppChannel: fn, isNavigationScreen, screenIndex };
+                  obj16 = { channel: stateFromStores, headerVisible: !(stateFromStores.type === navigation.GUILD_APP || tmp22), isActive, useBottomNavBar: stateFromStores.type === navigation.GUILD_APP || tmp22, minimizeAppChannel, isNavigationScreen, screenIndex };
                   items9[2] = onBackPress(showCreateThread, obj15);
-                  return tmp43(showCreateThread, obj12);
+                  return tmp44(showCreateThread, obj12);
                 }
                 if (result) {
                   if (tmp16) {
                     if (isNavigationScreen) {
-                      fn2 = () => {
-                        const obj = conjureDMAppChannel;
-                        obj.closeDMAppChannel(stateFromStores.id);
-                        callback();
-                      };
-                    }
-                    fn = fn2;
-                  }
-                }
-                if (stateFromStores.type === navigation.GUILD_APP) {
-                  if (tmp16) {
-                    if (isNavigationScreen) {
-                      fn2 = onBackPress;
+                      tmp43 = onBackPress;
                     }
                   }
                 }
+                minimizeAppChannel = tmp43;
               }
             }
             const obj17 = { children: items10 };
@@ -544,11 +541,11 @@ const memoResult = react.memo(function StandaloneChannelScreen(guildId) {
       items11 = [renderHeader(), ];
       const obj23 = { style: contentContainer, children: items12 };
       items12 = [onBackPress(channelId(tmp3[33]), { absolute: true }), , ];
-      const obj24 = { guildId, gatedChannelId: tmp68 };
-      tmp68 = undefined;
+      const obj24 = { guildId, gatedChannelId: tmp69 };
+      tmp69 = undefined;
       const tmp6Result2 = channelId(isNavigationScreen[34]);
       if (needSubscriptionToAccess) {
-        tmp68 = channelId;
+        tmp69 = channelId;
       }
       items12[1] = onBackPress(tmp6Result2, obj24);
       items12[2] = onBackPress(channelId(isNavigationScreen[35]), {});

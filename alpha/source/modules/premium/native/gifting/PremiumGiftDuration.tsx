@@ -1,17 +1,17 @@
-// Module ID: 14553
-// Function ID: 14554
+// Module ID: 14557
+// Function ID: 14558
 // Name: PremiumGiftDuration
-// Dependencies: [19, 17, 1394, 21, 5398, 575, 10681, 7023, 8423, 10707, 5432, 5926, 1114, 2]
+// Dependencies: [19, 17, 1394, 21, 5398, 575, 10682, 7023, 8423, 10708, 5432, 5926, 1114, 2]
 // Exports: default
 
-// Module 14553 (PremiumGiftDuration)
+// Module 14557 (PremiumGiftDuration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import react_native2 from "react-native" /* 5432 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import NativeGiftContext from "NativeGiftContext" /* 10681 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10707 */;
+import NativeGiftContext from "NativeGiftContext" /* 10682 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10708 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
@@ -126,7 +126,7 @@ export default function PremiumGiftDuration() {
   let intl;
   let planInterval;
   const tmp = closure_11();
-  let obj = planInterval(10681);
+  let obj = planInterval(10682);
   planInterval = obj.useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: items };
   const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: intl.string(planInterval(1114).t["8XT6Nf"]) };

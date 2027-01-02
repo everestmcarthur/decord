@@ -1,10 +1,10 @@
-// Module ID: 10641
-// Function ID: 10642
+// Module ID: 10642
+// Function ID: 10643
 // Name: UserProfileActionCreators
-// Dependencies: [5, 1392, 1071, 1394, 1109, 5405, 1114, 1259, 10642, 8829, 572, 7523, 1289, 6780, 6079, 2]
+// Dependencies: [5, 1392, 1071, 1394, 1109, 5405, 1114, 1259, 10643, 8829, 572, 7523, 1289, 6780, 6079, 2]
 // Exports: notifyUnsavedUserProfileChangesInModal, pinUserProfileBadgesOnClient, resetAllPendingChanges, resetAllTryItOutChanges, resetPendingProfileChanges, saveProfileChanges, setTryItOutAvatar, setTryItOutAvatarDecoration, setTryItOutBanner, setTryItOutCustomTypingIndicatorStyle, setTryItOutDisplayNameStyles, setTryItOutPreset, setTryItOutProfileEffect, setTryItOutThemeColors
 
-// Module 10641 (UserProfileActionCreators)
+// Module 10642 (UserProfileActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,7 +14,7 @@ import shared from "shared" /* 5405 */;
 import InlineUploaderDefault from "InlineUploader" /* 6780 */;
 import safetyScannedUploadSurfaces from "safetyScannedUploadSurfaces" /* 7523 */;
 import MessageParserDefault from "MessageParser" /* 8829 */;
-import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 10642 */;
+import useShouldConvertBioEmoji from "useShouldConvertBioEmoji" /* 10643 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -49,7 +49,7 @@ let obj = function _saveProfileChanges() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -108,7 +108,7 @@ let obj = function _saveProfileChanges() {
                 return obj12;
               } else {
                 c9 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             }
           } else if (1 === c8) {

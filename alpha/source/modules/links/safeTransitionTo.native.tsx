@@ -1,7 +1,7 @@
 // Module ID: 7903
 // Function ID: 7904
 // Name: safeTransitionTo
-// Dependencies: [5, 5262, 1071, 5971, 7904, 1100, 7905, 5834, 1114, 11703, 3201, 14390, 6185, 2]
+// Dependencies: [5, 5262, 1071, 5971, 7904, 1100, 7905, 5834, 1114, 11714, 3201, 14394, 6185, 2]
 // Exports: safeTransitionToForDirectNavigation
 
 // Module 7903 (safeTransitionTo)
@@ -43,7 +43,7 @@ let obj = function _safeTransitionTo() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -142,7 +142,7 @@ let obj = function _safeTransitionTo() {
             obj2.transitionTo(closure_0, closure_1);
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         if (null != c2) {
           if (null != c2.guildId) {
@@ -169,7 +169,7 @@ let obj = function _safeTransitionTo() {
         const maybePerformRoleSubscriptionUpsellRedirect = closure_132_1(closure_132_2[11]).maybePerformRoleSubscriptionUpsellRedirect;
         const tmp68 = closure_132_1(closure_132_2[11]);
         if (c2 == null) {
-          closure_2 = { guildId: "diversity" };
+          closure_2 = { guildId: "DARK" };
         }
         c5 = 2;
         c6 = 1;

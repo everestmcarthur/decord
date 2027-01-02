@@ -1,17 +1,17 @@
-// Module ID: 18676
-// Function ID: 18677
+// Module ID: 18681
+// Function ID: 18682
 // Name: ShopFlashList
-// Dependencies: [19, 21, 5398, 575, 18628, 7793, 1189, 12140, 1114, 2]
+// Dependencies: [19, 21, 5398, 575, 18633, 7793, 1189, 12151, 1114, 2]
 // Exports: default
 
-// Module 18676 (ShopFlashList)
+// Module 18681 (ShopFlashList)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7793 */;
-import NoResults from "NoResults" /* 12140 */;
-import react2 from "react" /* 18628 */;
+import NoResults from "NoResults" /* 12151 */;
+import react2 from "react" /* 18633 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

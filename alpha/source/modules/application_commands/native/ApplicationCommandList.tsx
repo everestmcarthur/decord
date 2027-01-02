@@ -1,12 +1,12 @@
-// Module ID: 14016
-// Function ID: 14017
+// Module ID: 14023
+// Function ID: 14024
 // Name: ApplicationCommandList
-// Dependencies: [19, 11725, 21, 11238, 2126, 10174, 8486, 14014, 14015, 7793, 2]
+// Dependencies: [19, 11736, 21, 11238, 2126, 10175, 8486, 14021, 14022, 7793, 2]
 // Exports: default
 
-// Module 14016 (ApplicationCommandList)
+// Module 14023 (ApplicationCommandList)
 import Fragment from "Fragment" /* 21 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11725 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11736 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

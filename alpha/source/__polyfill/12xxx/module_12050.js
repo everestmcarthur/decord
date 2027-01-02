@@ -1,9 +1,9 @@
 // Module ID: 12050
 // Function ID: 12051
-// Dependencies: [41, 42, 93, 95, 98, 11921]
+// Dependencies: [41, 42, 93, 95, 98, 11935]
 
 // Module 12050
-import _mod11921 from "module_11921" /* 11921 */;
+import _mod11935 from "module_11935" /* 11935 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 import map from "_possibleConstructorReturn" /* 93 */;
@@ -42,12 +42,12 @@ if (!fn) {
     return tmp2;
   };
 }
-class ESMergeDateRangeRefiner {
+class RUMergeDateTimeRefiner {
   constructor() {
     let constructResult;
     const self = this;
-    _classCallCheck(this, ESMergeDateRangeRefiner);
-    const obj = _getPrototypeOf(ESMergeDateRangeRefiner);
+    _classCallCheck(this, RUMergeDateTimeRefiner);
+    const obj = _getPrototypeOf(RUMergeDateTimeRefiner);
     const tmp2 = _getPrototypeOf;
     const tmp3 = map;
     if (_isNativeReflectConstruct()) {
@@ -59,13 +59,14 @@ class ESMergeDateRangeRefiner {
     return tmp3(self, constructResult);
   }
 }
-_inherits(ESMergeDateRangeRefiner, fn(_mod11921).default);
+_inherits(RUMergeDateTimeRefiner, fn(_mod11935).default);
 const entry = {
   key: "patternBetween",
   value: function patternBetween() {
-    return /^\s*(?:-)\s*$/i;
+    const regExp = new RegExp("^\\s*(T|\u0432|,|-)?\\s*$");
+    return regExp;
   }
 };
 const items = [entry];
 
-export default _createClass(ESMergeDateRangeRefiner, items);
+export default _createClass(RUMergeDateTimeRefiner, items);

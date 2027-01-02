@@ -1,7 +1,7 @@
 // Module ID: 6189
 // Function ID: 6190
 // Name: PremiumPlanSelectionActionSheet
-// Dependencies: [109, 5, 32, 19, 17, 6190, 2199, 6205, 6187, 1394, 1071, 1193, 6152, 1082, 21, 5398, 575, 2183, 5926, 1114, 38, 6207, 2034, 504, 14807, 6194, 5940, 7862, 15848, 5909, 5919, 10686, 10459, 6215, 6219, 8801, 10349, 8910, 7835, 6885, 10493, 6182, 5935, 10508, 1259, 5835, 10556, 1634, 5834, 10687, 6157, 10348, 5405, 10356, 10497, 10498, 1383, 2198, 7819, 10490, 7824, 10357, 8430, 15849, 1189, 8271, 10688, 10762, 2]
+// Dependencies: [109, 5, 32, 19, 17, 6190, 2199, 6205, 6187, 1394, 1071, 1193, 6152, 1082, 21, 5398, 575, 2183, 5926, 1114, 38, 6207, 2034, 504, 14811, 6194, 5940, 7862, 15852, 5909, 5919, 10687, 10460, 6215, 6219, 8801, 10350, 8910, 7835, 6885, 10494, 6182, 5935, 10509, 1259, 5835, 10557, 1634, 5834, 10688, 6157, 10349, 5405, 10357, 10498, 10499, 1383, 2198, 7819, 10491, 7824, 10358, 8430, 15853, 1189, 8271, 10689, 10763, 2]
 // Exports: getItemsByPremiumTypePredicate
 
 // Module 6189 (PremiumPlanSelectionActionSheet)
@@ -19,8 +19,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import NativeCheckoutStore from "NativeCheckoutStore" /* 6190 */;
 import PremiumPlanActionSheetHeaderDefault from "PremiumPlanActionSheetHeader" /* 6207 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10508 */;
-import NativeCheckoutStoreProviderDefault from "NativeCheckoutStoreProvider" /* 10762 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10509 */;
+import NativeCheckoutStoreProviderDefault from "NativeCheckoutStoreProvider" /* 10763 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -82,12 +82,12 @@ function Header(arg0) {
   let premiumType;
   let selectedPremiumType;
   let trialOffer;
-  const f93525 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
+  const f93577 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
   ({ premiumType, isPaymentSuccess, trialOffer } = arg0);
   ({ selectedPremiumType, discountOffer } = arg0);
   const tmp = closure_38();
-  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f93525));
-  useNativeCheckoutStore(f93525);
+  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f93577));
+  useNativeCheckoutStore(f93577);
   if (null == premiumType) {
     if (!isPaymentSuccess) {
       const obj = { style: tmp.headerText, variant: "body-md/semibold", color: "text-default", accessibilityRole: "header", children: intl.string(intl12.t.vLz3Zs) };
@@ -201,7 +201,7 @@ function PlanOption(premiumItem) {
   let trialOffer;
   let userIsEligibleForBogoPromotion;
   let v02Gmgm;
-  const f93527 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
+  const f93579 = (orderRequired) => ({ orderRequired: orderRequired.orderRequired, orderRecord: orderRequired.orderRecord });
   premiumItem = premiumItem.premiumItem;
   ({ customBadgeComponent, trialOffer, discountOffer, userIsEligibleForBogoPromotion } = premiumItem);
   ({ selectedProductId, optionNeedsProductNameLabel, discountedPriceString } = premiumItem);
@@ -217,21 +217,21 @@ function PlanOption(premiumItem) {
   const items = [IAPStore];
   const obj = premiumItem(504);
   const stateFromStores = obj.useStateFromStores(items, () => IAPStore.getProduct(premiumItem.productId));
-  const obj2 = premiumItem(14807);
+  const obj2 = premiumItem(14811);
   let checkoutPlanPriceString = obj2.useCheckoutPlanPriceString(premiumItem.productId, stateFromStores);
   const obj3 = { discountedPriceString, regularPriceString: priceString };
   priceString = undefined;
-  const useCheckoutPlanDiscountPrices = premiumItem(14807).useCheckoutPlanDiscountPrices;
+  const useCheckoutPlanDiscountPrices = premiumItem(14811).useCheckoutPlanDiscountPrices;
   const productId = premiumItem.productId;
-  premiumItem(14807);
+  premiumItem(14811);
   if (stateFromStores != null) {
     priceString = stateFromStores.priceString;
   }
   const checkoutPlanDiscountPrices = useCheckoutPlanDiscountPrices(productId, obj3);
-  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f93527));
+  ({ orderRequired, orderRecord } = useNativeCheckoutStore(f93579));
   const premiumTier = premiumItem.premiumTier;
   let tmp12 = null != trialOffer && null != premiumTier;
-  useNativeCheckoutStore(f93527);
+  useNativeCheckoutStore(f93579);
   if (tmp12) {
     const subscriptionTrial = trialOffer.subscriptionTrial;
     let skuId;
@@ -610,7 +610,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c4;
@@ -663,7 +663,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
                 }
               }
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (1 === c5) {
             c4 = 0;
@@ -682,7 +682,7 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
             c4 = 0;
             closure_130_23.current = false;
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
           closure_130_22(found);
           c4 = 0;
@@ -984,14 +984,14 @@ function PremiumPlanSelectionActionSheet(premiumItems) {
     } else {
       c4 = 0;
     }
-    yield "JSON";
+    yield "Icon";
     premiumItems = tmp;
     let obj6 = application_id;
     if (application_id === undefined) {
       obj6 = { shouldRedirectToMobileWeb: false };
     }
     shouldRedirectToMobileWeb = obj6.shouldRedirectToMobileWeb;
-    return "formatToPlainString";
+    return "Set";
   }), items7);
   memo1 = obj4.useMemo(() => {
     let obj2;
@@ -1455,13 +1455,13 @@ class PremiumPlanSelectionActionSheetWithOrderCTX {
       tmp12 = obj2;
       obj4 = { subscription_trial_id: premiumTrialOffer.trialId };
     }
-    const tmpResult6 = tmp(10688);
+    const tmpResult6 = tmp(10689);
     const isEligibleForBogoOffer = tmpResult6.useIsEligibleForBogoOffer();
     if (null == sortFn) {
-      const tmpResult7 = tmp(10348);
+      const tmpResult7 = tmp(10349);
       premiumBundlesWithPredicate = tmpResult7.getPremiumBundlesWithPredicate(fn);
     } else {
-      const tmpResult8 = tmp(10348);
+      const tmpResult8 = tmp(10349);
       const premiumBundlesWithPredicate1 = tmpResult8.getPremiumBundlesWithPredicate(fn);
       premiumBundlesWithPredicate = premiumBundlesWithPredicate1.sort(sortFn);
     }
@@ -1473,7 +1473,7 @@ class PremiumPlanSelectionActionSheetWithOrderCTX {
       found = premiumBundlesWithPredicate.find(fn2);
     }
     if (null != found) {
-      const tmpResult9 = tmp(10348);
+      const tmpResult9 = tmp(10349);
       const subscriptionItemsForProduct = tmpResult9.getSubscriptionItemsForProduct(found.productId);
       mapped = subscriptionItemsForProduct.map((planId) => {
         let castPremiumSubscriptionAsSkuId;

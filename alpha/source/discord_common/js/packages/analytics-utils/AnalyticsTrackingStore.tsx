@@ -19,7 +19,7 @@ let MAX_SAFE_INTEGER, closure_15, closure_16, event_queue_batch_count, event_que
 let closure_4;
 let hasOwnProperty;
 function defaultGetSessionId() {
-  return Promise.resolve({ sessionId: "diversity" });
+  return Promise.resolve({ sessionId: "DARK" });
 }
 ({ TelemetryEndpoints: closure_4, TelemetryEvents: hasOwnProperty } = Constants);
 let c6 = "x-science-test";
@@ -244,7 +244,7 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
             const warnResult = logger.warn("Dropping analytics group that cannot fit in one request");
           }
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         if (2 === tmp4) {
@@ -338,7 +338,7 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
           });
         }
       };
-      return "formatToPlainString";
+      return "Set";
     });
     return obj(...arguments);
   };
@@ -494,14 +494,14 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
       obj = {
         type: "timeout",
         id: setTimeout(() => {
-            const f148976 = () => {
+            const f149126 = () => {
               event_queue_rejection_count();
               if (typeof scheduleNextHeartbeat === "function") {
                 const result = 0.1 * scheduleDrain;
                 const _Math = Math;
                 const _Math2 = Math;
                 const _Math3 = Math;
-                ({ type: "timeout", id: setTimeout(f148976, Math.max(scheduleDrain + (Math.floor(Math.random() * result * 2) - result), drainEventsQueue)) });
+                ({ type: "timeout", id: setTimeout(f149126, Math.max(scheduleDrain + (Math.floor(Math.random() * result * 2) - result), drainEventsQueue)) });
                 const _setTimeout = setTimeout;
               } else {
                 throw new TypeError("Trying to call a non-function");
@@ -513,7 +513,7 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
               let _Math = Math;
               let _Math2 = Math;
               let _Math3 = Math;
-              obj = { type: "timeout", id: setTimeout(f148976, Math.max(c9 + (Math.floor(Math.random() * result * 2) - result), c10)) };
+              obj = { type: "timeout", id: setTimeout(f149126, Math.max(c9 + (Math.floor(Math.random() * result * 2) - result), c10)) };
               let _setTimeout = setTimeout;
             } else {
               throw new TypeError("Trying to call a non-function");

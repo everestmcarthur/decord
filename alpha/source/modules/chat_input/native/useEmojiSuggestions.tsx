@@ -1,16 +1,16 @@
-// Module ID: 14048
-// Function ID: 14049
+// Module ID: 14055
+// Function ID: 14056
 // Name: useEmojiSuggestions
-// Dependencies: [32, 19, 6284, 14049, 1395, 5347, 6270, 13660, 504, 2]
+// Dependencies: [32, 19, 6284, 14056, 1395, 5347, 6270, 13667, 504, 2]
 // Exports: default
 
-// Module 14048 (useEmojiSuggestions)
+// Module 14055 (useEmojiSuggestions)
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import EmojiStore2 from "EmojiStore" /* 6284 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EnglishEmojiSuggestionsConstants from "EnglishEmojiSuggestionsConstants" /* 14049 */;
+import EnglishEmojiSuggestionsConstants from "EnglishEmojiSuggestionsConstants" /* 14056 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 15717
-// Function ID: 15718
+// Module ID: 15721
+// Function ID: 15722
 // Name: BotPermissions
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5335, 1083, 7994, 13183, 5925, 7107, 5926, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5335, 1083, 7994, 13194, 5925, 7107, 5926, 1114, 2]
 // Exports: default
 
-// Module 15717 (BotPermissions)
+// Module 15721 (BotPermissions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;

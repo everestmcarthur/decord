@@ -1,7 +1,7 @@
 // Module ID: 11239
 // Function ID: 11240
 // Name: CommandPermissionUtils
-// Dependencies: [5253, 5262, 6896, 1071, 11240, 10173, 8486, 2126, 1083, 8072, 38, 8484, 8485, 2]
+// Dependencies: [5253, 5262, 6896, 1071, 11240, 10174, 8486, 2126, 1083, 8072, 38, 8484, 8485, 2]
 // Exports: computeAllowedForChannel, hasAccess
 
 // Module 11239 (CommandPermissionUtils)
@@ -15,7 +15,7 @@ import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8485 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10173 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10174 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 

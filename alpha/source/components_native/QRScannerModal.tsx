@@ -1,10 +1,10 @@
-// Module ID: 15875
-// Function ID: 15876
+// Module ID: 15879
+// Function ID: 15880
 // Name: QRScannerModal
-// Dependencies: [32, 19, 17, 1071, 8518, 21, 1383, 15876, 575, 7574, 1637, 1384, 6181, 5974, 15866, 2128, 8442, 13286, 6114, 5834, 1114, 13253, 7625, 1189, 2]
+// Dependencies: [32, 19, 17, 1071, 8518, 21, 1383, 15880, 575, 7574, 1637, 1384, 6181, 5974, 15870, 2128, 8442, 13297, 6114, 5834, 1114, 13264, 7625, 1189, 2]
 // Exports: default
 
-// Module 15875 (QRScannerModal)
+// Module 15879 (QRScannerModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -17,9 +17,9 @@ import LinkingDefault from "Linking" /* 6114 */;
 import QRLoginUtils from "QRLoginUtils" /* 6181 */;
 import openUserSettings from "openUserSettings" /* 8442 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8518 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
-import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 13286 */;
-import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15876 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13264 */;
+import FamilyCenterNativeUtils from "FamilyCenterNativeUtils" /* 13297 */;
+import QRScannerNativeComponentDefault from "QRScannerNativeComponent" /* 15880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -125,7 +125,7 @@ export default function QRScannerModal(showHelp) {
                 tmp22Result.pop();
                 const obj2 = { remoteAuthFingerprint: result };
                 const tmp22Result4 = ModalActionCreatorsDefault;
-                tmp22Result4.pushLazy(asyncRequire(15866, dependencyMap.paths), obj2);
+                tmp22Result4.pushLazy(asyncRequire(15870, dependencyMap.paths), obj2);
               } else {
                 let match;
                 if (url.pathname != null) {

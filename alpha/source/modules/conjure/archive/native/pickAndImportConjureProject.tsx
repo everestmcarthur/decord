@@ -1,10 +1,10 @@
-// Module ID: 11404
-// Function ID: 11405
+// Module ID: 11401
+// Function ID: 11402
 // Name: pickAndImportConjureProject
-// Dependencies: [5, 11405, 6116, 11419, 1114, 4499, 2]
+// Dependencies: [5, 11402, 6116, 11416, 1114, 4499, 2]
 // Exports: default, importPickedConjureArchiveFile
 
-// Module 11404 (pickAndImportConjureProject)
+// Module 11401 (pickAndImportConjureProject)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -32,7 +32,7 @@ let obj = function _importArchiveBlob() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -54,7 +54,7 @@ let obj = function _importArchiveBlob() {
               closure_4 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -146,7 +146,7 @@ obj = function _pickAndImportConjureProject() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -169,7 +169,7 @@ obj = function _pickAndImportConjureProject() {
               archive = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {
@@ -247,7 +247,7 @@ obj = function _importPickedConjureArchiveFile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -271,7 +271,7 @@ obj = function _importPickedConjureArchiveFile() {
               combined = undefined;
               c4 = 1;
               c5 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c4) {
             if (arg0 === 1) {

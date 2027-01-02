@@ -1,9 +1,9 @@
-// Module ID: 20829
-// Function ID: 20830
+// Module ID: 20842
+// Function ID: 20843
 // Name: FrecencyUserSettingsManager
-// Dependencies: [5, 10170, 10169, 6284, 5594, 6324, 6333, 1234, 1081, 1368, 1088, 7786, 5231, 1235, 1236, 12, 2]
+// Dependencies: [5, 10171, 10170, 6284, 5594, 6324, 6333, 1234, 1081, 1368, 1088, 7786, 5231, 1235, 1236, 12, 2]
 
-// Module 20829 (FrecencyUserSettingsManager)
+// Module 20842 (FrecencyUserSettingsManager)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
@@ -12,8 +12,8 @@ import ApplicationConstants from "ApplicationConstants" /* 1368 */;
 import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
 import FrecencyStore2 from "FrecencyStore" /* 6333 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10170 */;
-import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10169 */;
+import ApplicationCommandFrecencyStore from "ApplicationCommandFrecencyStore" /* 10171 */;
+import ApplicationFrecencyStore from "ApplicationFrecencyStore" /* 10170 */;
 import EmojiStore from "EmojiStore" /* 6284 */;
 import SoundboardStore from "SoundboardStore" /* 5594 */;
 import StickersPersistedStore from "StickersPersistedStore" /* 6324 */;
@@ -76,7 +76,7 @@ let actions = function _saveProtos() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -108,12 +108,12 @@ let actions = function _saveProtos() {
               }
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (1 === tmp4) {
           c3 = 0;
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

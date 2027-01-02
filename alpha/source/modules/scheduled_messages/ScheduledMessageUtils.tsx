@@ -1,10 +1,10 @@
-// Module ID: 10243
-// Function ID: 10244
+// Module ID: 10244
+// Function ID: 10245
 // Name: ScheduledMessageUtils
-// Dependencies: [32, 5330, 1392, 1071, 1394, 10232, 3, 8831, 1410, 1259, 504, 2178, 1114, 11, 2117, 6336, 10244, 1258, 2]
+// Dependencies: [32, 5330, 1392, 1071, 1394, 10233, 3, 8831, 1410, 1259, 504, 2178, 1114, 11, 2117, 6336, 10245, 1258, 2]
 // Exports: canSendScheduledMessagesInChannel, convertServerScheduledMessageCreateArgs, convertServerScheduledMessageSend, getDefaultScheduledTime, getEarliestScheduledTime, getLatestScheduledTime, getMessageForState, getPresetScheduledTimes, getScheduledMessagesLimit, getScheduledTimeError, parseContentAndFlagsForSilentMessage, trackScheduledMessageTimePickerOpened, unparseContentAndFlagsForSilentMessage, useCanSendScheduledMessagesInChannel, useScheduledMessagesLimit
 
-// Module 10243 (ScheduledMessageUtils)
+// Module 10244 (ScheduledMessageUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
@@ -17,12 +17,12 @@ import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6336 */;
 import parseContentForSuppressNotificationsDefault from "parseContentForSuppressNotifications" /* 8831 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10244 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10245 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 10232 */;
+import ScheduledMessagesConstants from "ScheduledMessagesConstants" /* 10233 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

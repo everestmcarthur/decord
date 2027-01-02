@@ -1,9 +1,9 @@
-// Module ID: 10826
-// Function ID: 10827
+// Module ID: 10827
+// Function ID: 10828
 // Name: GameRelationshipActionCreators
 // Dependencies: [5, 1071, 6079, 5833, 1114, 1289, 5405, 2]
 
-// Module 10826 (GameRelationshipActionCreators)
+// Module 10827 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
@@ -58,10 +58,10 @@ let obj = function _deleteGameRelationship() {
       tmp();
       c4 = 0;
     }
-    await "JSON";
+    await "Icon";
     let closure_2 = tmp;
     ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -85,9 +85,9 @@ obj = function _removeGameFriend() {
         }
       };
       await closure_130_7(obj5);
-      await "JSON";
+      await "Icon";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -114,9 +114,9 @@ obj = function _cancelGameFriendRequest() {
         }
       };
       await closure_130_7(obj5);
-      await "JSON";
+      await "Icon";
       ({ userId: c0, applicationId: c1 } = closure_0);
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

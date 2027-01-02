@@ -1,18 +1,18 @@
-// Module ID: 20961
-// Function ID: 20962
+// Module ID: 20974
+// Function ID: 20975
 // Name: NewTermsModal
-// Dependencies: [5, 32, 19, 17, 5244, 1071, 21, 5398, 575, 7874, 1114, 6075, 1637, 7057, 5920, 8052, 5933, 1267, 5926, 5940, 13253, 9491, 2]
+// Dependencies: [5, 32, 19, 17, 5244, 1071, 21, 5398, 575, 7874, 1114, 6075, 1637, 7057, 5920, 8052, 5933, 1267, 5926, 5940, 13264, 9492, 2]
 // Exports: default
 
-// Module 20961 (NewTermsModal)
+// Module 20974 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5933 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7874 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9491 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13253 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9492 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13264 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -120,7 +120,7 @@ export default function NewTermsModal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -154,7 +154,7 @@ export default function NewTermsModal() {
           tmp = value;
           closure_129_1(tmp);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp14) {
         c3 = 3;

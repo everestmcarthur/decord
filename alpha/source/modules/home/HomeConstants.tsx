@@ -1,9 +1,9 @@
-// Module ID: 16298
-// Function ID: 16299
+// Module ID: 16302
+// Function ID: 16303
 // Name: HomeConstants
 // Dependencies: [1088, 2]
 
-// Module 16298 (HomeConstants)
+// Module 16302 (HomeConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

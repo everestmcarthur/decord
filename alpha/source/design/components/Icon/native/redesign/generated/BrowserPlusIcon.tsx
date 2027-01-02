@@ -1,14 +1,14 @@
-// Module ID: 11498
-// Function ID: 11499
+// Module ID: 11502
+// Function ID: 11503
 // Name: BrowserPlusIcon
-// Dependencies: [19, 21, 575, 6121, 11499, 2]
+// Dependencies: [19, 21, 575, 6121, 11503, 2]
 // Exports: BrowserPlusIcon
 
-// Module 11498 (BrowserPlusIcon)
+// Module 11502 (BrowserPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6121 */;
-import AssetRegistry from "AssetRegistry" /* 11499 */;
+import AssetRegistry from "AssetRegistry" /* 11503 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

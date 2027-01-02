@@ -1,17 +1,17 @@
-// Module ID: 19759
-// Function ID: 19760
+// Module ID: 19771
+// Function ID: 19772
 // Name: useConjureTipContext
-// Dependencies: [32, 19, 1392, 5552, 8006, 7992, 8067, 11090, 19720, 504, 19760, 11098, 11097, 11093, 11061, 7993, 19737, 19761, 11083, 19758, 19756, 2]
+// Dependencies: [32, 19, 1392, 5552, 8006, 7992, 8067, 11090, 19732, 504, 19772, 11098, 11097, 11093, 11061, 7993, 19749, 19773, 11083, 19770, 19768, 2]
 // Exports: default
 
-// Module 19759 (useConjureTipContext)
+// Module 19771 (useConjureTipContext)
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
 import ConjurePublishTypes from "ConjurePublishTypes" /* 11061 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11090 */;
-import useConjurePublishUpdateDefault from "useConjurePublishUpdate" /* 19720 */;
-import conjureTipDismissals from "conjureTipDismissals" /* 19756 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19758 */;
-import conjureTipTurn from "conjureTipTurn" /* 19760 */;
+import useConjurePublishUpdateDefault from "useConjurePublishUpdate" /* 19732 */;
+import conjureTipDismissals from "conjureTipDismissals" /* 19768 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19770 */;
+import conjureTipTurn from "conjureTipTurn" /* 19772 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -25,7 +25,7 @@ const require = globalThis.__r;
 let _require, currentUser, dependencyMap, importDefault;
 
 let tmp;
-const useConjureRemixSettingsRequestDefault = tmp(19761);
+const useConjureRemixSettingsRequestDefault = tmp(19773);
 let result = size.fileFinishedImporting("modules/conjure/tips/useConjureTipContext.tsx");
 
 export default function useConjureTipContext(projectId, arr, draftHasText, onAskForIdeas, memo) {
@@ -35,7 +35,7 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   let num5;
   let tmp18;
   let tmp19;
-  const f122521 = () => {
+  const f122645 = () => {
     const project = ConjureProjectStore.getProject(projectId);
     let install_scope;
     const obj = ConjureProjectStore;
@@ -140,8 +140,8 @@ export default function useConjureTipContext(projectId, arr, draftHasText, onAsk
   const items6 = [projectId];
   const tmp5Result24 = require("get initialized");
   const items7 = [arr];
-  [tmp18, tmp19] = num2(tmp5Result24.useStateFromStoresArray(items5, f122521, items6), 2);
-  num2(tmp5Result24.useStateFromStoresArray(items5, f122521, items6), 2);
+  [tmp18, tmp19] = num2(tmp5Result24.useStateFromStoresArray(items5, f122645, items6), 2);
+  num2(tmp5Result24.useStateFromStoresArray(items5, f122645, items6), 2);
   memo = react.useMemo(() => {
     const obj = conjureTipTurn;
     return obj.countSettledTurns(arr);

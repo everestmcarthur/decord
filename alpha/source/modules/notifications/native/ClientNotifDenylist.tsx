@@ -1,20 +1,20 @@
-// Module ID: 17001
-// Function ID: 17002
+// Module ID: 17006
+// Function ID: 17007
 // Name: ClientNotifDenylist
-// Dependencies: [32, 17, 1249, 502, 16234, 16999, 17002, 1245, 16235, 572, 2]
+// Dependencies: [32, 17, 1249, 502, 16238, 17004, 17007, 1245, 16239, 572, 2]
 // Exports: getClientDisabledNotifTypes, initializeClientNotifDenylist
 
-// Module 17001 (ClientNotifDenylist)
+// Module 17006 (ClientNotifDenylist)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import notification_settings from "notification_settings" /* 16235 */;
-import NotifSettings from "NotifSettings" /* 16999 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 17002 */;
+import notification_settings from "notification_settings" /* 16239 */;
+import NotifSettings from "NotifSettings" /* 17004 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 17007 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16234 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16238 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

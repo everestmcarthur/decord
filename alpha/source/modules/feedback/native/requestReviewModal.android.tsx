@@ -1,12 +1,12 @@
-// Module ID: 16283
-// Function ID: 16284
+// Module ID: 16287
+// Function ID: 16288
 // Name: requestReviewModal
-// Dependencies: [5, 3, 16284, 2]
+// Dependencies: [5, 3, 16288, 2]
 // Exports: default
 
-// Module 16283 (requestReviewModal)
+// Module 16287 (requestReviewModal)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 16284 */;
+import react_nativeDefault from "react-native" /* 16288 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let obj = function _requestReviewModal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;

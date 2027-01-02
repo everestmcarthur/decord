@@ -216,7 +216,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -324,7 +324,7 @@ let obj = {
       } else {
         logger.error("Two-way link: missing authorize location");
       }
-      await "JSON";
+      await "Icon";
       return arg1;
     })();
   },

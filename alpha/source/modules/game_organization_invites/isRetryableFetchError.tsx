@@ -1,10 +1,10 @@
-// Module ID: 12859
-// Function ID: 12860
+// Module ID: 12870
+// Function ID: 12871
 // Name: isRetryableFetchError
 // Dependencies: [2]
 // Exports: default
 
-// Module 12859 (isRetryableFetchError)
+// Module 12870 (isRetryableFetchError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/isRetryableFetchError.tsx");

@@ -1,13 +1,13 @@
-// Module ID: 10336
-// Function ID: 10337
+// Module ID: 10337
+// Function ID: 10338
 // Name: useActiveDiscountState
-// Dependencies: [2188, 504, 8799, 10337, 2]
+// Dependencies: [2188, 504, 8799, 10338, 2]
 // Exports: useActiveDiscountState
 
-// Module 10336 (useActiveDiscountState)
+// Module 10337 (useActiveDiscountState)
 import get_initialized from "get initialized" /* 504 */;
 import PremiumSubscriptionOfferUtil from "PremiumSubscriptionOfferUtil" /* 8799 */;
-import RedeemedDiscountFromApiExperimentDefault from "RedeemedDiscountFromApiExperiment" /* 10337 */;
+import RedeemedDiscountFromApiExperimentDefault from "RedeemedDiscountFromApiExperiment" /* 10338 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 20548
-// Function ID: 20549
+// Module ID: 20561
+// Function ID: 20562
 // Name: useExternalPIPModeRestore
-// Dependencies: [19, 12262, 5711, 2]
+// Dependencies: [19, 12273, 5711, 2]
 // Exports: default
 
-// Module 20548 (useExternalPIPModeRestore)
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
+// Module 20561 (useExternalPIPModeRestore)
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

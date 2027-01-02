@@ -1,10 +1,10 @@
-// Module ID: 10820
-// Function ID: 10821
+// Module ID: 10821
+// Function ID: 10822
 // Name: ThemedGradient
-// Dependencies: [19, 17, 5422, 21, 5398, 5405, 5396, 5537, 5395, 1503, 5953, 6215, 575, 5540, 671, 1245, 563, 5542, 10821, 1244, 2]
+// Dependencies: [19, 17, 5422, 21, 5398, 5405, 5396, 5537, 5395, 1503, 5953, 6215, 575, 5540, 671, 1245, 563, 5542, 10822, 1244, 2]
 // Exports: CustomThemedGradient, default, validateColors
 
-// Module 10820 (ThemedGradient)
+// Module 10821 (ThemedGradient)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -20,7 +20,7 @@ import GuildThemePresets from "GuildThemePresets" /* 5540 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5542 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10821 */;
+import useCustomThemeDisplaySettings from "useCustomThemeDisplaySettings" /* 10822 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import Fragment from "Fragment" /* 21 */;
@@ -285,7 +285,7 @@ function CustomThemesGradient(arg0) {
   let theme;
   let wide;
   let width;
-  const f102074 = function(item) {
+  const f102129 = function(item) {
     let b;
     let g;
     let r;
@@ -374,7 +374,7 @@ function CustomThemesGradient(arg0) {
   ({ mixColorOverride: c2, theme: c3 } = obj);
   let mapped = colors2;
   if (mix2) {
-    mapped = colors2.map(f102074);
+    mapped = colors2.map(f102129);
   }
   let obj2 = mapped;
   if (1 === mapped.length) {
@@ -402,7 +402,7 @@ function CustomThemesGradient(arg0) {
     ({ mixColorOverride: c2, theme: c3 } = obj3);
     let mapped1 = colors3;
     if (mix3) {
-      mapped1 = colors3.map(f102074);
+      mapped1 = colors3.map(f102129);
     }
     let tmp9 = mapped1;
     if (1 === mapped1.length) {

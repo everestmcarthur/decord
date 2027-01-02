@@ -1,11 +1,11 @@
-// Module ID: 18479
-// Function ID: 18480
+// Module ID: 18484
+// Function ID: 18485
 // Name: useCampaignDismissibleContent
-// Dependencies: [32, 5, 19, 1234, 5231, 11018, 504, 9882, 2]
+// Dependencies: [32, 5, 19, 1234, 5231, 11019, 504, 9883, 2]
 // Exports: default
 
-// Module 18479 (useCampaignDismissibleContent)
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9882 */;
+// Module 18484 (useCampaignDismissibleContent)
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9883 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -29,7 +29,7 @@ let obj = function _resetCampaignDismissibleContent() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -61,7 +61,7 @@ let obj = function _resetCampaignDismissibleContent() {
           obj = closure_129_0(closure_129_1[5]);
           const result = obj.overrideDCFLastDCDismissed(null);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp12) {
         c3 = 3;
@@ -98,7 +98,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c9;
@@ -142,7 +142,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -157,7 +157,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                         return obj3;
                       } else if (c0 !== ref.current) {
                         c1 = 3;
-                        const obj4 = { value: { v: "diversity" }, done: true };
+                        const obj4 = { value: { v: "DARK" }, done: true };
                         return obj4;
                       } else if (closure_1_5.some((content) => content.content === closure_0)) {
                         c2 = 1;
@@ -174,7 +174,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
                       return obj;
                     }
                     c1 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   } catch (tmp5) {
                     c1 = 3;
                     throw tmp5;
@@ -312,7 +312,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
             closure_136_2(false);
           }
           c12 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp75) {
           closure_10 = tmp75;
           if (0 === c9) {
@@ -352,7 +352,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
   if (null == arg0) {
     items2 = [];
   } else {
-    const tmpResult = tmp(9882);
+    const tmpResult = tmp(9883);
     const result = tmpResult.campaignDismissibleContents(arg1);
     items2 = result.map((content) => {
       let campaignPromotionDismissalStatus;

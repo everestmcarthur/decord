@@ -1,10 +1,10 @@
-// Module ID: 13025
-// Function ID: 13026
+// Module ID: 13036
+// Function ID: 13037
 // Name: GameOrganizationBenefitsCarousel
-// Dependencies: [32, 19, 17, 21, 575, 5398, 7025, 5925, 5926, 5917, 671, 10326, 13026, 1114, 13027, 5953, 1091, 1189, 1503, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5398, 7025, 5925, 5926, 5917, 671, 10327, 13037, 1114, 13038, 5953, 1091, 1189, 1503, 2]
 // Exports: default
 
-// Module 13025 (GameOrganizationBenefitsCarousel)
+// Module 13036 (GameOrganizationBenefitsCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -13,9 +13,9 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import LinearGradientDefault from "LinearGradient" /* 5953 */;
 import Card_Card from "Card/Card" /* 7025 */;
-import CarouselDefault from "Carousel" /* 10326 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 13026 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 13027 */;
+import CarouselDefault from "Carousel" /* 10327 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 13037 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 13038 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -148,7 +148,7 @@ function BenefitsCarousel(cardWidth) {
   };
   _slicedToArray(react.useState(0), 2);
   const tmp23 = CarouselDefault;
-  prop = cardWidth(13026).GAME_ORGANIZATION_BENEFITS;
+  prop = cardWidth(13037).GAME_ORGANIZATION_BENEFITS;
   items = [c6(tmp23, obj5), , ];
   if (tmp22Result) {
     const obj6 = { colors: items1, start: cardWidth(1091).HorizontalGradient.START, end: cardWidth(1091).HorizontalGradient.END, style: items2, pointerEvents: "none" };
@@ -171,12 +171,12 @@ function BenefitsCarousel(cardWidth) {
   items[2] = tmp22Result3;
   items5 = [c7(closure_5, obj4), ];
   let tmp22Result4 = null;
-  if (cardWidth(13026).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(13037).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp22Result4 = null;
     if (tmp17 > 0) {
       tmp22Result4 = null;
       if (tmp19 > tmp17) {
-        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: cardWidth(13026).GAME_ORGANIZATION_BENEFITS.length, currentIndex: first };
+        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: cardWidth(13037).GAME_ORGANIZATION_BENEFITS.length, currentIndex: first };
         const CarouselPagination = tmp11(1189).CarouselPagination;
         tmp22Result4 = tmp22(CarouselPagination, obj8);
       }

@@ -1,9 +1,9 @@
-// Module ID: 16287
-// Function ID: 16288
+// Module ID: 16291
+// Function ID: 16292
 // Name: FriendGroupsStore
 // Dependencies: [8817, 6077, 5340, 1392, 504, 572, 2]
 
-// Module 16287 (FriendGroupsStore)
+// Module 16291 (FriendGroupsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8817 */;
@@ -80,11 +80,11 @@ let obj = {
     return false;
   },
   CREATE_FRIEND_GROUP: function handleCreateFriendGroup(groupId) {
-    const f114347 = (id) => id.id === groupId;
+    const f114423 = (id) => id.id === groupId;
     groupId = groupId.groupId;
     const name = groupId.name;
-    let flag = !found.some(f114347);
-    found.some(f114347);
+    let flag = !found.some(f114423);
+    found.some(f114423);
     if (flag) {
       const obj = { id: groupId, name, userIds: [] };
       found.push(obj);

@@ -1,13 +1,13 @@
-// Module ID: 18491
-// Function ID: 18492
+// Module ID: 18496
+// Function ID: 18497
 // Name: SlayerStorefrontDevTools
-// Dependencies: [32, 5, 19, 17, 1392, 6795, 6205, 1071, 21, 5398, 575, 1289, 7519, 504, 10627, 1383, 10754, 10332, 5925, 7114, 7136, 7023, 2]
+// Dependencies: [32, 5, 19, 17, 1392, 6795, 6205, 1071, 21, 5398, 575, 1289, 7519, 504, 10628, 1383, 10755, 10333, 5925, 7114, 7136, 7023, 2]
 // Exports: default
 
-// Module 18491 (SlayerStorefrontDevTools)
+// Module 18496 (SlayerStorefrontDevTools)
 import nativeDefault from "native" /* 575 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import GPlayActionCreators from "GPlayActionCreators" /* 10332 */;
+import GPlayActionCreators from "GPlayActionCreators" /* 10333 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -44,7 +44,7 @@ let obj = function _describeStorefrontSkuFailure() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c7;
@@ -235,7 +235,7 @@ export default function SlayerStorefrontDevTools() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -296,7 +296,7 @@ export default function SlayerStorefrontDevTools() {
           closure_1(value);
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp29) {
         c5 = 3;
         throw tmp29;

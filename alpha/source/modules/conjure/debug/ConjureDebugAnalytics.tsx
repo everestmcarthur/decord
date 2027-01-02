@@ -1,15 +1,15 @@
-// Module ID: 19976
-// Function ID: 19977
+// Module ID: 19988
+// Function ID: 19989
 // Name: ConjureDebugAnalytics
-// Dependencies: [19, 21, 19975, 1114, 4499, 19970, 19971, 2]
+// Dependencies: [19, 21, 19987, 1114, 4499, 19982, 19983, 2]
 // Exports: ConjureDebugAgentAnalyticsRows, ConjureDebugWorkerAnalyticsSection
 
-// Module 19976 (ConjureDebugAnalytics)
+// Module 19988 (ConjureDebugAnalytics)
 import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19970 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19971 */;
-import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19975 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19982 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19983 */;
+import debug_ConjureDebugPrimitives from "debug/ConjureDebugPrimitives" /* 19987 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -64,7 +64,7 @@ export function ConjureDebugAgentAnalyticsRows(analytics) {
       const tmp18 = importDefault;
       if (null != analyticsMemoryValueResult) {
         const obj = { label: intl.string(tmp18(4499).lmFmMO), value: analyticsMemoryValueResult };
-        const DebugStatRow = tmp12(19975).DebugStatRow;
+        const DebugStatRow = tmp12(19987).DebugStatRow;
         intl = tmp12(1114).intl;
         tmp17Result = tmp17(DebugStatRow, obj);
       }

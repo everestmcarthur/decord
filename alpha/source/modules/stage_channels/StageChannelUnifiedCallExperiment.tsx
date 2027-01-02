@@ -1,10 +1,10 @@
-// Module ID: 12221
-// Function ID: 12222
+// Module ID: 12232
+// Function ID: 12233
 // Name: StageChannelUnifiedCallExperiment
 // Dependencies: [1071, 1456, 2]
 // Exports: isStageUnifiedCall, useIsStageUnifiedCall
 
-// Module 12221 (StageChannelUnifiedCallExperiment)
+// Module 12232 (StageChannelUnifiedCallExperiment)
 import Constants from "Constants" /* 1071 */;
 import ApexExperiment_mod from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 13635
-// Function ID: 13636
+// Module ID: 13644
+// Function ID: 13645
 // Name: createAppMessageEmbed
-// Dependencies: [32, 1392, 7974, 2174, 1508, 13636, 7836, 13637, 8619, 1114, 13638, 11227, 7973, 11226, 13639, 13641, 1419, 1384, 13642, 11220, 7862, 8486, 5992, 1635, 13101, 7869, 6116, 1258, 2]
+// Dependencies: [32, 1392, 7974, 2174, 1508, 13645, 7836, 13646, 8619, 1114, 13647, 11227, 7973, 11226, 13648, 13650, 1419, 1384, 13651, 11220, 7862, 8486, 5992, 1635, 13112, 7869, 6116, 1258, 2]
 // Exports: createAppMessageEmbed, getAppLinkGateResult, handleTapAppMessageEmbed
 
-// Module 13635 (createAppMessageEmbed)
+// Module 13644 (createAppMessageEmbed)
 import intl7 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
@@ -23,13 +23,13 @@ import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8619 */;
 import GamesActionCreatorsDefault from "GamesActionCreators" /* 11220 */;
 import getFrameSurfaces from "getFrameSurfaces" /* 11226 */;
 import AppLauncherUtils from "AppLauncherUtils" /* 11227 */;
-import ApplicationUtils from "ApplicationUtils" /* 13101 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13636 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13637 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 13638 */;
-import getPlayInContext from "getPlayInContext" /* 13639 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13641 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13642 */;
+import ApplicationUtils from "ApplicationUtils" /* 13112 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13645 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13646 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13647 */;
+import getPlayInContext from "getPlayInContext" /* 13648 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13650 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13651 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserStore from "UserStore" /* 1392 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;

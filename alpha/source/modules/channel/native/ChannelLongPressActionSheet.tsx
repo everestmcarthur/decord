@@ -1,19 +1,19 @@
-// Module ID: 10882
-// Function ID: 10883
+// Module ID: 10883
+// Function ID: 10884
 // Name: ChannelLongPressActionSheet
-// Dependencies: [5, 19, 10883, 6098, 5254, 6331, 5253, 7785, 5250, 9993, 5311, 5305, 5262, 5330, 5577, 5340, 5302, 6266, 1392, 1071, 10884, 21, 8178, 2128, 9326, 1114, 10885, 5978, 6129, 8192, 6023, 10179, 10250, 10887, 6131, 5974, 10909, 4077, 10999, 1100, 10273, 6965, 11001, 11019, 4499, 11020, 5835, 11022, 11047, 11172, 11561, 10927, 11563, 7781, 5544, 7107, 11565, 8272, 11566, 11567, 11569, 11571, 11572, 11574, 7152, 7778, 11576, 9466, 7787, 7782, 11578, 8445, 6964, 11580, 11581, 6988, 6962, 11582, 14463, 5970, 8179, 11822, 8493, 14464, 12332, 14465, 5547, 7150, 6801, 10949, 6135, 9405, 12103, 7869, 6116, 7835, 7862, 11003, 504, 5257, 9294, 9316, 5226, 6921, 9459, 14469, 1189, 14470, 12173, 14471, 14489, 7906, 14494, 14241, 14495, 1456, 14497, 14498, 9927, 14504, 7877, 1634, 12174, 7879, 2]
+// Dependencies: [5, 19, 10884, 6098, 5254, 6331, 5253, 7785, 5250, 9994, 5311, 5305, 5262, 5330, 5577, 5340, 5302, 6266, 1392, 1071, 10885, 21, 8178, 2128, 9327, 1114, 10886, 5978, 6129, 8192, 6023, 10180, 10251, 10888, 6131, 5974, 10910, 4077, 11000, 1100, 10274, 6965, 11002, 11020, 4499, 11021, 5835, 11023, 11048, 11172, 11572, 10928, 11574, 7781, 5544, 7107, 11576, 8272, 11577, 11578, 11580, 11582, 11583, 11585, 7152, 7778, 11587, 9467, 7787, 7782, 11589, 8445, 6964, 11591, 11592, 6988, 6962, 11593, 14467, 5970, 8179, 11833, 8493, 14468, 12337, 14469, 5547, 7150, 6801, 10950, 6135, 9406, 12114, 7869, 6116, 7835, 7862, 11004, 504, 5257, 9294, 9317, 5226, 6921, 9460, 14473, 1189, 14474, 12184, 14475, 14493, 7906, 14498, 14248, 14499, 1456, 14501, 14502, 9928, 14508, 7877, 1634, 12185, 7879, 2]
 // Exports: default
 
-// Module 10882 (ChannelLongPressActionSheet)
+// Module 10883 (ChannelLongPressActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6921 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7879 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
-import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10883 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10884 */;
-import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14497 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9460 */;
+import ChannelSafetyWarningsStore from "ChannelSafetyWarningsStore" /* 10884 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10885 */;
+import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14501 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelSpoilerAgreeStore from "ChannelSpoilerAgreeStore" /* 6098 */;
@@ -22,7 +22,7 @@ import ActiveThreadsStore from "ActiveThreadsStore" /* 6331 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7785 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9994 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -69,7 +69,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ let obj = function _handleVoiceOrStageChannelConnectPress() {
               value.connectAndOpen(guildStageVoice);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp11) {
           c3 = 3;
@@ -1046,7 +1046,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     const obj2 = { value, done: true };
                     return obj2;
                   } else {
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } else {
                   try {
@@ -1075,7 +1075,7 @@ function ChannelLongPressActionSheetConnected(channel) {
                     } else {
                       value.openEndStageModal(closure_128_0);
                       paths = 3;
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   } catch (tmp9) {
                     paths = 3;

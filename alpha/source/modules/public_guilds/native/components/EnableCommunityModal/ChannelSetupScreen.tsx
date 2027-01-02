@@ -1,10 +1,10 @@
-// Module ID: 21274
-// Function ID: 21275
+// Module ID: 21287
+// Function ID: 21288
 // Name: ChannelSetupScreen
-// Dependencies: [19, 17, 9449, 5250, 5329, 5340, 1392, 8733, 1071, 21, 5917, 575, 21263, 504, 6023, 1114, 21264, 5835, 9375, 2128, 9448, 21261, 5926, 6122, 5925, 7114, 7023, 2]
+// Dependencies: [19, 17, 9450, 5250, 5329, 5340, 1392, 8733, 1071, 21, 5917, 575, 21276, 504, 6023, 1114, 21277, 5835, 9376, 2128, 9449, 21274, 5926, 6122, 5925, 7114, 7023, 2]
 // Exports: default
 
-// Module 21274 (ChannelSetupScreen)
+// Module 21287 (ChannelSetupScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl13 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import GuildChannelStore2 from "GuildChannelStore" /* 5329 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import PublicGuildsConstants from "PublicGuildsConstants" /* 8733 */;
 import react from "react" /* 19 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -58,7 +58,7 @@ export default function ChannelSetupScreen() {
   const ref = react.useRef(null);
   let obj = guild(5917);
   const token = obj.useToken(callback(575).modules.mobile.TABLE_ROW_PADDING);
-  let obj2 = guild(21263);
+  let obj2 = guild(21276);
   const enableCommunitySharedStyles = obj2.useEnableCommunitySharedStyles();
   let obj3 = guild(504);
   let items = [GuildSettingsStore];
@@ -116,7 +116,7 @@ export default function ChannelSetupScreen() {
     tmp12 = stringResult1;
   }
   let id;
-  const tmp16 = callback(21264)();
+  const tmp16 = callback(21277)();
   const useCallback = tmp.useCallback;
   if (guild != null) {
     id = guild.id;
@@ -177,7 +177,7 @@ export default function ChannelSetupScreen() {
       hasIcons: false
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(9375, dependencyMap.paths);
+    const tmp2 = asyncRequire(9376, dependencyMap.paths);
     intl = intl13.intl;
     let obj2 = { value: null, label: intl2.string(intl13.t.PoWNfe) };
     intl2 = intl13.intl;
@@ -216,7 +216,7 @@ export default function ChannelSetupScreen() {
       hasIcons: false
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(9375, dependencyMap.paths);
+    const tmp2 = asyncRequire(9376, dependencyMap.paths);
     intl = intl13.intl;
     let obj2 = { value: null, label: intl2.string(intl13.t.PoWNfe) };
     intl2 = intl13.intl;
@@ -230,8 +230,8 @@ export default function ChannelSetupScreen() {
     }
     openLazy(tmp2, "SelectUpdatesChannel", obj);
   }, items4);
-  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(21261).EnableCommunityModalSteps.STEP_2, children: items6 };
-  const EnableCommunityModalScreen = tmp3(21261).EnableCommunityModalScreen;
+  const obj5 = { headerRef: ref, disableNextStep: false, currentStep: guild(21274).EnableCommunityModalSteps.STEP_2, children: items6 };
+  const EnableCommunityModalScreen = tmp3(21274).EnableCommunityModalScreen;
   const obj6 = { style: enableCommunitySharedStyles.content, children: items5 };
   const obj7 = { ref, accessibilityRole: "header", variant: "body-md/semibold", color: "text-subtle", children: intl4.formatToPlainString(guild(1114).t.tInpJj, { number: 2, total: 3 }) };
   const Text = tmp3(5926).Text;

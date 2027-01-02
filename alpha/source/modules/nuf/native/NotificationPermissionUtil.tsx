@@ -1,30 +1,30 @@
-// Module ID: 14030
-// Function ID: 14031
+// Module ID: 14037
+// Function ID: 14038
 // Name: NotificationPermissionUtil
-// Dependencies: [32, 5, 19, 17, 502, 14024, 14029, 1071, 6748, 6762, 1259, 1245, 14028, 14031, 14037, 14038, 504, 2]
+// Dependencies: [32, 5, 19, 17, 502, 14031, 14036, 1071, 6748, 6762, 1259, 1245, 14035, 14038, 14044, 14045, 504, 2]
 // Exports: enableProvisionalPushNotification, requestAndroidNotificationPermission, requestPushNotificationPermission, useCanSeePushNotificationNudge, useShouldShowPushNotificationNudgeByPromptType, useShowReactivationPrompt
 
-// Module 14030 (NotificationPermissionUtil)
+// Module 14037 (NotificationPermissionUtil)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import react_nativeDefault from "react-native" /* 6762 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 14029 */;
-import PushNotificationActionCreators from "PushNotificationActionCreators" /* 14031 */;
-import RegionalTeenUtils from "RegionalTeenUtils" /* 14038 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 14036 */;
+import PushNotificationActionCreators from "PushNotificationActionCreators" /* 14038 */;
+import RegionalTeenUtils from "RegionalTeenUtils" /* 14045 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 14024 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 14031 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c4, closure_3, closure_4;
 
 let metroImportDefault;
 let metroRequire;
-const f109745 = () => state.authorizationStatus;
+const f109835 = () => state.authorizationStatus;
 let obj = function _requestAndroidNotificationPermission() {
   let Version;
   let token;
@@ -39,7 +39,7 @@ let obj = function _requestAndroidNotificationPermission() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -90,7 +90,7 @@ let obj = function _requestAndroidNotificationPermission() {
           if (_Number !== token2) {
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             _Number = closure_1;
             if (closure_1 !== closure_129_12.AUTHORIZED) {
@@ -108,7 +108,7 @@ let obj = function _requestAndroidNotificationPermission() {
           return obj8;
         } else {
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp25) {
         closure_2 = tmp25;
@@ -142,7 +142,7 @@ obj = function _requestPushNotificationPermission() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ obj = function _requestPushNotificationPermission() {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp35) {
           c6 = 3;
@@ -234,7 +234,7 @@ obj = function _enableProvisionalPushNotification() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -289,7 +289,7 @@ obj = function _enableProvisionalPushNotification() {
             });
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp12) {
         c3 = 3;
@@ -334,7 +334,7 @@ export function useShowReactivationPrompt() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -366,7 +366,7 @@ export function useShowReactivationPrompt() {
                 tmp3(true);
               }
               c2 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp11) {
             c2 = 3;
@@ -390,7 +390,7 @@ export function useCanSeePushNotificationNudge() {
   const isTeenInStrictCountry = obj.useIsTeenInStrictCountry();
   const items = [PushNotificationPermissionStore];
   const obj2 = get_initialized;
-  const stateFromStores = obj2.useStateFromStores(items, f109745);
+  const stateFromStores = obj2.useStateFromStores(items, f109835);
   [tmp4, require] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const effect = react.useEffect(() => {
@@ -425,7 +425,7 @@ export function useShouldShowPushNotificationNudgeByPromptType(CHANNEL_BANNER) {
   const isTeenInStrictCountry = obj.useIsTeenInStrictCountry();
   const items = [PushNotificationPermissionStore];
   const obj2 = get_initialized;
-  const stateFromStores = obj2.useStateFromStores(items, f109745);
+  const stateFromStores = obj2.useStateFromStores(items, f109835);
   [tmp7, require] = react.useState(false);
   _slicedToArray(react.useState(false), 2);
   const effect = react.useEffect(() => {

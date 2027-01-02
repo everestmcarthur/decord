@@ -41,13 +41,20 @@ function getPreviewTargetLabel(memo2) {
     const intl2 = intl5.intl;
     return intl2.string(_modDef4499["2940LX"]);
   } else if ("bot" === mode) {
+    let tjpaGN;
     const intl = intl5.intl;
-    return intl.string(_modDef4499.tjpaGN);
+    const string = intl.string;
+    if (true === memo2.commandsOnly) {
+      tjpaGN = _modDef4499["77MiS4"];
+    } else {
+      tjpaGN = _modDef4499.tjpaGN;
+    }
+    return string(tjpaGN);
   }
 }
 let result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewTargets.tsx");
 
-export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, items) {
+export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, items, arg4) {
   items = previewAppChannels;
   if (previewAppChannels === undefined) {
     items = [];
@@ -56,6 +63,7 @@ export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, i
   if (items === undefined) {
     items1 = [];
   }
+  let commandsOnlyBot = arg4;
   return modes.flatMap((mode) => {
     let length;
     let mapped;
@@ -85,6 +93,17 @@ export function previewTargets(modes, frameSurfaceOptions, previewAppChannels, i
         const obj = { mode, surface };
       });
     } else {
+      if ("bot" === mode) {
+        commandsOnlyBot = undefined;
+        if (commandsOnlyBot != null) {
+          commandsOnlyBot = commandsOnlyBot.commandsOnlyBot;
+        }
+        if (true === commandsOnlyBot) {
+          items = [{ mode, commandsOnly: true }];
+          mapped = items;
+          const obj2 = { mode, commandsOnly: true };
+        }
+      }
       let obj = { mode };
       mapped = [obj];
     }
@@ -323,8 +342,15 @@ export function activePreviewTarget(activeMode, frameSurface, appChannel, view) 
 export { getPreviewTargetLabel };
 export function getPreviewTabLabel(mode, previewTargetKeyResult) {
   if ("bot" === mode.mode) {
+    let gThNz6;
     const intl = intl5.intl;
-    return intl.string(_modDef4499.gThNz6);
+    const string = intl.string;
+    if (true === mode.commandsOnly) {
+      gThNz6 = _modDef4499["77MiS4"];
+    } else {
+      gThNz6 = _modDef4499.gThNz6;
+    }
+    return string(gThNz6);
   } else {
     if ("frame" === mode.mode) {
       if (null != mode.view) {

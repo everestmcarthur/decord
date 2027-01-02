@@ -1,18 +1,18 @@
-// Module ID: 17716
-// Function ID: 17717
+// Module ID: 17721
+// Function ID: 17722
 // Name: useBountiesModalVideoAnalytics
-// Dependencies: [5, 32, 19, 5740, 1071, 10073, 1273, 9950, 9949, 6277, 17717, 9938, 6279, 9955, 1383, 9907, 10103, 17706, 17718, 6162, 6167, 2]
+// Dependencies: [5, 32, 19, 5740, 1071, 10074, 1273, 9951, 9950, 6277, 17722, 9939, 6279, 9956, 1383, 9908, 10104, 17711, 17723, 6162, 6167, 2]
 // Exports: useBountiesModalVideoAnalytics
 
-// Module 17716 (useBountiesModalVideoAnalytics)
+// Module 17721 (useBountiesModalVideoAnalytics)
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
 import MetricEvents from "MetricEvents" /* 6167 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10103 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17706 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17718 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10104 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17711 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17723 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -137,7 +137,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c4;
@@ -215,7 +215,7 @@ export function useBountiesModalVideoAnalytics(bountyId) {
               trackAdContentEvent(obj8);
               c4 = 0;
               c6 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
         } catch (tmp30) {

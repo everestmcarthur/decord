@@ -1,9 +1,9 @@
-// Module ID: 19033
-// Function ID: 19034
+// Module ID: 19038
+// Function ID: 19039
 // Name: ChannelsUnreadBars
-// Dependencies: [32, 19, 17, 5399, 5332, 5250, 9288, 5577, 6266, 5963, 6267, 21, 5398, 9994, 5947, 7609, 12337, 551, 558, 504, 1662, 1715, 18986, 7492, 5837, 5838, 19034, 2]
+// Dependencies: [32, 19, 17, 5399, 5332, 5250, 9288, 5577, 6266, 5963, 6267, 21, 5398, 9995, 5947, 7609, 12348, 551, 558, 504, 1662, 1715, 18991, 7492, 5837, 5838, 19039, 2]
 
-// Module 19033 (ChannelsUnreadBars)
+// Module 19038 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5837 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5838 */;
@@ -11,7 +11,7 @@ import useFontScale from "useFontScale" /* 5947 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5963 */;
 import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import FastList from "FastList" /* 7609 */;
-import ChannelListState from "ChannelListState" /* 9994 */;
+import ChannelListState from "ChannelListState" /* 9995 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

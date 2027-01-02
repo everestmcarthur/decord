@@ -1,9 +1,9 @@
-// Module ID: 21118
-// Function ID: 21119
+// Module ID: 21131
+// Function ID: 21132
 // Name: IntegrationPermissionStore
 // Dependencies: [8484, 8485, 504, 572, 2]
 
-// Module 21118 (IntegrationPermissionStore)
+// Module 21131 (IntegrationPermissionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;

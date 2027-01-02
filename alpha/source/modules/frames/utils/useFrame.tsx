@@ -1,10 +1,10 @@
-// Module ID: 19995
-// Function ID: 19996
+// Module ID: 20007
+// Function ID: 20008
 // Name: useFrame
 // Dependencies: [5579, 504, 2]
 // Exports: default
 
-// Module 19995 (useFrame)
+// Module 20007 (useFrame)
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 

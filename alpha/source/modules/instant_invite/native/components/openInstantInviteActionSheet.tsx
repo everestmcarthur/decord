@@ -1,10 +1,10 @@
-// Module ID: 10934
-// Function ID: 10935
+// Module ID: 10935
+// Function ID: 10936
 // Name: openInstantInviteActionSheet
-// Dependencies: [5835, 10935, 2128, 1267, 2]
+// Dependencies: [5835, 10936, 2128, 1267, 2]
 // Exports: default
 
-// Module 10934 (openInstantInviteActionSheet)
+// Module 10935 (openInstantInviteActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ export default function openInstantInviteActionSheet(invite_channel_id) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   let id = invite_channel_id.vanityURLCode;
-  const tmp4 = asyncRequire(10935, dependencyMap.paths);
+  const tmp4 = asyncRequire(10936, dependencyMap.paths);
   if (id == null) {
     id = invite_channel_id.channel.id;
   }

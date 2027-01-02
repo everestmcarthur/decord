@@ -1,10 +1,10 @@
-// Module ID: 13550
-// Function ID: 13551
+// Module ID: 13559
+// Function ID: 13560
 // Name: CheckpointIntroScreen
-// Dependencies: [32, 19, 17, 5399, 6339, 21, 575, 5398, 1637, 13551, 504, 1662, 5952, 13552, 1503, 13553, 13555, 13554, 1114, 3715, 2]
+// Dependencies: [32, 19, 17, 5399, 6339, 21, 575, 5398, 1637, 13560, 504, 1662, 5952, 13561, 1503, 13562, 13564, 13563, 1114, 3715, 2]
 // Exports: default
 
-// Module 13550 (CheckpointIntroScreen)
+// Module 13559 (CheckpointIntroScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
@@ -62,7 +62,7 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   let tmp18;
   let tmp19;
   let useReducedMotion;
-  const f108546 = () => useReducedMotion.useReducedMotion;
+  const f108648 = () => useReducedMotion.useReducedMotion;
   const _require = onCharacterBottomInsetChange.onCharacterBottomInsetChange;
   let landscapeContainer;
   let ref;
@@ -78,8 +78,8 @@ export default function CheckpointIntroScreen(onCharacterBottomInsetChange) {
   const tmp8 = landscapeContainer(ref[9])();
   let obj = require("get initialized");
   let items = [AccessibilityStore];
-  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f108546));
-  _slicedToArray(react.useState(obj.useStateFromStores(items, f108546)), 2);
+  [tmp11, c3] = react.useState(obj.useStateFromStores(items, f108648));
+  _slicedToArray(react.useState(obj.useStateFromStores(items, f108648)), 2);
   const effect = react.useEffect(() => {
     const timeout = setTimeout(() => closure_1_3(true), closure_1_9);
     return () => clearTimeout(closure_0);

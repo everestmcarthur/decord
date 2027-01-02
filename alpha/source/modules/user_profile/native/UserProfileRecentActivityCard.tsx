@@ -1,10 +1,10 @@
-// Module ID: 16548
-// Function ID: 16549
+// Module ID: 16553
+// Function ID: 16554
 // Name: UserProfileRecentActivityCard
-// Dependencies: [19, 17, 21, 16435, 8885, 16440, 5398, 575, 9004, 5431, 8391, 5405, 6122, 1419, 2162, 5926, 8888, 16424, 7835, 7862, 16447, 16448, 9601, 9610, 7032, 1114, 2]
+// Dependencies: [19, 17, 21, 16439, 8885, 16444, 5398, 575, 9004, 5431, 8391, 5405, 6122, 1419, 2162, 5926, 8888, 16428, 7835, 7862, 16451, 16452, 9602, 9611, 7032, 1114, 2]
 // Exports: default
 
-// Module 16548 (UserProfileRecentActivityCard)
+// Module 16553 (UserProfileRecentActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -16,12 +16,12 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import utils from "utils" /* 8885 */;
 import ContentInventoryTypes from "ContentInventoryTypes" /* 9004 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9610 */;
-import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16424 */;
-import BadgesAll from "Badges" /* 16435 */;
-import TrendingType from "TrendingType" /* 16440 */;
-import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16447 */;
-import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16448 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9611 */;
+import ContentInventoryActivityImageUtils from "ContentInventoryActivityImageUtils" /* 16428 */;
+import BadgesAll from "Badges" /* 16439 */;
+import TrendingType from "TrendingType" /* 16444 */;
+import useTrackUserProfileActivityActionDefault from "useTrackUserProfileActivityAction" /* 16451 */;
+import useTrackUserProfileActivityViewDefault from "useTrackUserProfileActivityView" /* 16452 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -35,7 +35,7 @@ let obj9;
 let rect;
 let size;
 let tmp4;
-const useOpenGameProfileModalDefault = tmp4(9601);
+const useOpenGameProfileModalDefault = tmp4(9602);
 function GamingEntryBadges(entry) {
   let mapped;
   let obj4;
@@ -319,7 +319,7 @@ export default function UserProfileRecentActivityCard(style) {
           obj8 = { title: entry.extra.activity_name };
           const obj7 = { title: entry.extra.activity_name };
         } else {
-          obj8 = { title: "diversity" };
+          obj8 = { title: "DARK" };
         }
       }
     }

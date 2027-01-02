@@ -1,12 +1,12 @@
-// Module ID: 16052
-// Function ID: 16053
+// Module ID: 16056
+// Function ID: 16057
 // Name: GuildBadgeCrown
-// Dependencies: [19, 21, 16024, 8277, 2]
+// Dependencies: [19, 21, 16028, 8277, 2]
 // Exports: GuildBadgeCrown
 
-// Module 16052 (GuildBadgeCrown)
+// Module 16056 (GuildBadgeCrown)
 import inlineStyles from "inlineStyles" /* 8277 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 16024 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16028 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

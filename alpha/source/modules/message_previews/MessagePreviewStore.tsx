@@ -1,14 +1,14 @@
-// Module ID: 16318
-// Function ID: 16319
+// Module ID: 16322
+// Function ID: 16323
 // Name: message_previews/MessagePreviewStore
-// Dependencies: [32, 5250, 6334, 3, 504, 572, 16319, 6726, 2]
+// Dependencies: [32, 5250, 6334, 3, 504, 572, 16323, 6726, 2]
 
-// Module 16318 (message_previews/MessagePreviewStore)
+// Module 16322 (message_previews/MessagePreviewStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import requireSortedDescending from "requireSortedDescending" /* 6726 */;
-import PreviewData from "PreviewData" /* 16319 */;
+import PreviewData from "PreviewData" /* 16323 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6334 */;

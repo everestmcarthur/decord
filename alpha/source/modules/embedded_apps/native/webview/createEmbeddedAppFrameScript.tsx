@@ -1,10 +1,10 @@
-// Module ID: 14957
-// Function ID: 14958
+// Module ID: 14961
+// Function ID: 14962
 // Name: createEmbeddedAppFrameScript
 // Dependencies: [8071, 2]
 // Exports: createEmbeddedAppFrameScript
 
-// Module 14957 (createEmbeddedAppFrameScript)
+// Module 14961 (createEmbeddedAppFrameScript)
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8071 */;
 import size from "module_2" /* 2 */;
 

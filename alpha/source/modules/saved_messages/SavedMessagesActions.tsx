@@ -1,14 +1,14 @@
-// Module ID: 12188
-// Function ID: 12189
+// Module ID: 12199
+// Function ID: 12200
 // Name: SavedMessagesActions
-// Dependencies: [5, 12185, 1071, 1289, 12181, 572, 2]
+// Dependencies: [5, 12196, 1071, 1289, 12192, 572, 2]
 // Exports: deleteSavedMessage, fetchAndUpdateSavedMessages, fetchBookmarks, upsertSavedMessage
 
-// Module 12188 (SavedMessagesActions)
+// Module 12199 (SavedMessagesActions)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12185 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12196 */;
 import size from "module_2" /* 2 */;
 
 let bookmarksFetchState, c3, c4, c8, results;
@@ -28,7 +28,7 @@ let obj = function _upsertSavedMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -110,7 +110,7 @@ obj = function _fetchSavedMessages() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c2;
@@ -169,7 +169,7 @@ obj = function _fetchSavedMessages() {
             return obj10;
           } else {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (arg0 === 1) {
           c4 = 3;
@@ -302,13 +302,13 @@ obj = function _fetchBookmarks() {
       obj = closure_132_0(closure_132_2[4]);
       dispatch(obj17);
     }
-    await "JSON";
+    await "Icon";
     let obj5 = closure_0;
     if (closure_0 === undefined) {
       obj5 = {};
     }
     flag = obj5.loadMore ?? false;
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

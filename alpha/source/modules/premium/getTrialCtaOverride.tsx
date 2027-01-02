@@ -1,10 +1,10 @@
-// Module ID: 10296
-// Function ID: 10297
+// Module ID: 10297
+// Function ID: 10298
 // Name: getTrialCtaOverride
 // Dependencies: [2183, 2]
 // Exports: getTrialCtaOverride
 
-// Module 10296 (getTrialCtaOverride)
+// Module 10297 (getTrialCtaOverride)
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import size from "module_2" /* 2 */;
 

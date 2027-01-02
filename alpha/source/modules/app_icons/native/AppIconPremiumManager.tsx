@@ -1,18 +1,18 @@
-// Module ID: 20752
-// Function ID: 20753
+// Module ID: 20765
+// Function ID: 20766
 // Name: AppIconPremiumManager
-// Dependencies: [5, 16979, 1392, 10299, 1071, 5423, 3, 5424, 7786, 1383, 14676, 5426, 5427, 7934, 5234, 2183, 1259, 2]
+// Dependencies: [5, 16984, 1392, 10300, 1071, 5423, 3, 5424, 7786, 1383, 14680, 5426, 5427, 7934, 5234, 2183, 1259, 2]
 
-// Module 20752 (AppIconPremiumManager)
+// Module 20765 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import AppIconTypes from "AppIconTypes" /* 5424 */;
-import AppIconConstants from "AppIconConstants" /* 10299 */;
+import AppIconConstants from "AppIconConstants" /* 10300 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16979 */;
+import HexagonCampaignPersistedStore from "HexagonCampaignPersistedStore" /* 16984 */;
 import UserStore from "UserStore" /* 1392 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
@@ -69,7 +69,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -147,7 +147,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
                     id = _undefined2.id;
                   } else {
                     c7 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 }
               }
@@ -191,7 +191,7 @@ class AppIconPremiumManager extends AutomaticLifecycleManager {
               }
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp88) {
           c7 = 3;

@@ -1,9 +1,9 @@
-// Module ID: 9435
-// Function ID: 9436
+// Module ID: 9436
+// Function ID: 9437
 // Name: TagListInput
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 1662, 5937, 5943, 7091, 5953, 7145, 5947, 7157, 7159, 5535, 7161, 6885, 7162, 9436, 9437, 1114, 9438, 5407, 7156, 7588, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5926, 1662, 5937, 5943, 7091, 5953, 7145, 5947, 7157, 7159, 5535, 7161, 6885, 7162, 9437, 9438, 1114, 9439, 5407, 7156, 7588, 2]
 
-// Module 9435 (TagListInput)
+// Module 9436 (TagListInput)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
@@ -317,9 +317,9 @@ const memoResult = react.memo(function TagListInput(accessibilityHint) {
     BottomSheetScrollView = onChangeText;
   }
   if (inActionSheet) {
-    BottomSheetTextInput = tmp2(9436).BottomSheetTextInput;
+    BottomSheetTextInput = tmp2(9437).BottomSheetTextInput;
   } else {
-    BottomSheetTextInput = tmp18(9437);
+    BottomSheetTextInput = tmp18(9438);
   }
   const result1 = 33 * bound;
   [tmp30, c17] = tmp9(obj2.useState(0), 2);

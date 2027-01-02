@@ -1,10 +1,10 @@
-// Module ID: 9445
-// Function ID: 9446
+// Module ID: 9446
+// Function ID: 9447
 // Name: AddMembersBody
-// Dependencies: [109, 32, 19, 17, 5311, 5305, 1392, 8187, 1082, 21, 5398, 575, 5335, 7519, 504, 5973, 9402, 1189, 1114, 9431, 5407, 7162, 9435, 6800, 5926, 8271, 9440, 2]
+// Dependencies: [109, 32, 19, 17, 5311, 5305, 1392, 8187, 1082, 21, 5398, 575, 5335, 7519, 504, 5973, 9403, 1189, 1114, 9432, 5407, 7162, 9436, 6800, 5926, 8271, 9441, 2]
 // Exports: default
 
-// Module 9445 (AddMembersBody)
+// Module 9446 (AddMembersBody)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1114 */;
@@ -42,7 +42,7 @@ let obj5;
 let size;
 let size1;
 let tmp10;
-const ChannelPermissionsUtilsAll = tmp10(9402);
+const ChannelPermissionsUtilsAll = tmp10(9403);
 function _toPropertyKey(obj) {
   let StringResult = obj;
   if (typeof obj === "object") {
@@ -238,7 +238,7 @@ export default function AddMembersBody(pendingAdditions) {
     },
     autoFocus: true
   };
-  tmp4Result = tmp4(9435);
+  tmp4Result = tmp4(9436);
   intl3 = tmp6(1114).intl;
   const items5 = [closure_16(closure_7, obj9), , , ];
   let tmp27Result = null;
@@ -263,7 +263,7 @@ export default function AddMembersBody(pendingAdditions) {
       let tmp27Result2;
       if (0 === membersRows.length) {
         const obj15 = { children: closure_16(EmptyState, obj16) };
-        obj16 = { Illustration: guild(9440).NoResultsAlt, style: null, bodyStyle: null, body: intl5.format(guild(1114).t.ErpIY3, obj17) };
+        obj16 = { Illustration: guild(9441).NoResultsAlt, style: null, bodyStyle: null, body: intl5.format(guild(1114).t.ErpIY3, obj17) };
         EmptyState = tmp6(1189).EmptyState;
         ({ emptyState: obj21.style, emptyStateText: obj21.bodyStyle } = tmp3);
         intl5 = tmp6(1114).intl;

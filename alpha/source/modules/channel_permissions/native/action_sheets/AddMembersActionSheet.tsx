@@ -1,10 +1,10 @@
-// Module ID: 9430
-// Function ID: 9431
+// Module ID: 9431
+// Function ID: 9432
 // Name: AddMembersActionSheet
-// Dependencies: [5, 109, 32, 19, 17, 5311, 5305, 5262, 1392, 8187, 1082, 21, 5398, 575, 5335, 7519, 5973, 504, 9402, 5407, 1114, 1189, 5926, 9431, 7162, 7793, 9435, 6800, 8271, 9440, 6023, 6014, 9403, 6116, 5835, 7819, 7818, 5940, 2]
+// Dependencies: [5, 109, 32, 19, 17, 5311, 5305, 5262, 1392, 8187, 1082, 21, 5398, 575, 5335, 7519, 5973, 504, 9403, 5407, 1114, 1189, 5926, 9432, 7162, 7793, 9436, 6800, 8271, 9441, 6023, 6014, 9404, 6116, 5835, 7819, 7818, 5940, 2]
 // Exports: default
 
-// Module 9430 (AddMembersActionSheet)
+// Module 9431 (AddMembersActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl9 from "intl" /* 1114 */;
@@ -41,7 +41,7 @@ let obj4;
 let obj5;
 let size;
 let tmp10;
-const ChannelPermissionsUtilsAll = tmp10(9402);
+const ChannelPermissionsUtilsAll = tmp10(9403);
 function _toPropertyKey(obj) {
   let StringResult = obj;
   if (typeof obj === "object") {
@@ -249,7 +249,7 @@ class AddMembersBody {
       }
     };
     const tmp31 = emptyStateInActionSheet ? tmp12Result.BottomSheetFlashList : tmp12Result.FlashList;
-    tmp8Result = tmp8(9435);
+    tmp8Result = tmp8(9436);
     intl5 = tmp12(1114).intl;
     intl6 = tmp12(1114).intl;
     const items10 = [closure_17(c8, obj9), , ];
@@ -270,7 +270,7 @@ class AddMembersBody {
         if (0 === membersRows.length) {
           const obj13 = { children: closure_17(EmptyState, obj14) };
           const merged1 = Object.assign(merged);
-          obj14 = { Illustration: tmp12(9440).NoResultsAlt, style: items11, bodyStyle: tmp4.emptyStateText, body: intl8.format(tmp12(1114).t.ErpIY3, obj15) };
+          obj14 = { Illustration: tmp12(9441).NoResultsAlt, style: items11, bodyStyle: tmp4.emptyStateText, body: intl8.format(tmp12(1114).t.ErpIY3, obj15) };
           EmptyState = tmp12(1189).EmptyState;
           items11 = [tmp4.emptyState, ];
           if (emptyStateInActionSheet) {
@@ -417,7 +417,7 @@ export default function AddMembersActionSheet(channel) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -484,7 +484,7 @@ export default function AddMembersActionSheet(channel) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp16) {
           let closure_2 = tmp16;

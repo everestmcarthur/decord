@@ -1,12 +1,12 @@
-// Module ID: 17353
-// Function ID: 17354
+// Module ID: 17358
+// Function ID: 17359
 // Name: SettingTreeManager
-// Dependencies: [12540, 17161, 17159, 2]
+// Dependencies: [12551, 17166, 17164, 2]
 
-// Module 17353 (SettingTreeManager)
-import SettingRendererConstants from "SettingRendererConstants" /* 12540 */;
-import SettingHookHarness from "SettingHookHarness" /* 17159 */;
-import SettingsRendererConfig from "SettingsRendererConfig" /* 17161 */;
+// Module 17358 (SettingTreeManager)
+import SettingRendererConstants from "SettingRendererConstants" /* 12551 */;
+import SettingHookHarness from "SettingHookHarness" /* 17164 */;
+import SettingsRendererConfig from "SettingsRendererConfig" /* 17166 */;
 import size from "module_2" /* 2 */;
 
 let set;

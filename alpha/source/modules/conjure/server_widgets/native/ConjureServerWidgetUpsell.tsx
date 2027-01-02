@@ -1,10 +1,10 @@
-// Module ID: 16513
-// Function ID: 16514
+// Module ID: 16517
+// Function ID: 16518
 // Name: ConjureServerWidgetUpsell
-// Dependencies: [19, 17, 7888, 21, 5398, 575, 8274, 10852, 1114, 4499, 16514, 15631, 5926, 16524, 16525, 7841, 5940, 2]
+// Dependencies: [19, 17, 7888, 21, 5398, 575, 8274, 10853, 1114, 4499, 16518, 15635, 5926, 16528, 16529, 7841, 5940, 2]
 // Exports: ConjureCopyWidgetUpsell, default
 
-// Module 16513 (ConjureServerWidgetUpsell)
+// Module 16517 (ConjureServerWidgetUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,11 +13,11 @@ import Text_Text from "Text/Text" /* 5926 */;
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7841 */;
 import Constants from "Constants" /* 7888 */;
 import IconButton2 from "IconButton" /* 8274 */;
-import XLargeIcon2 from "XLargeIcon" /* 10852 */;
-import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15631 */;
-import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16514 */;
-import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16524 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16525 */;
+import XLargeIcon2 from "XLargeIcon" /* 10853 */;
+import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15635 */;
+import useConjureServerWidgetUpsell from "useConjureServerWidgetUpsell" /* 16518 */;
+import AvailableWidgetFooterDefault from "AvailableWidgetFooter" /* 16528 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16529 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -123,7 +123,7 @@ function ServerWidgetUpsellCard(arg0) {
   ({ userId, widget } = arg0);
   let onDismiss;
   ({ guildId, cardStyle } = arg0);
-  let obj = widget(16514);
+  let obj = widget(16518);
   const conjureServerWidgetUpsellDetails = obj.useConjureServerWidgetUpsellDetails(userId, widget, guildId);
   if (null == conjureServerWidgetUpsellDetails) {
     return null;
@@ -134,9 +134,9 @@ function ServerWidgetUpsellCard(arg0) {
     };
     ({ guild, application, creator, rendererProps } = conjureServerWidgetUpsellDetails);
     const obj2 = { userId, widget, cardStyle, rendererProps, previewHeader: closure_4(PreviewHeader, obj3), footer: closure_4(tmp8, obj5) };
-    obj3 = { applicationName: application.name, onDismiss, children: closure_4(widget(16524).ServerWidgetAttribution, obj4) };
+    obj3 = { applicationName: application.name, onDismiss, children: closure_4(widget(16528).ServerWidgetAttribution, obj4) };
     obj4 = { guild, creator };
-    const tmp6 = onDismiss(15631);
+    const tmp6 = onDismiss(15635);
     obj5 = {
       variant: "server",
       onAdd() {
@@ -145,7 +145,7 @@ function ServerWidgetUpsellCard(arg0) {
       children: closure_4(Text, obj6)
     };
     obj6 = { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, children: intl.string(onDismiss(4499)["7RQEoP"]) };
-    tmp8 = onDismiss(16524);
+    tmp8 = onDismiss(16528);
     Text = tmp(5926).Text;
     intl = tmp(1114).intl;
     return closure_4(tmp6, obj2);

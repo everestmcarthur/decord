@@ -1,10 +1,10 @@
-// Module ID: 18096
-// Function ID: 18097
+// Module ID: 18101
+// Function ID: 18102
 // Name: useCustomSwatchA11y
 // Dependencies: [19, 1089, 1114, 2]
 // Exports: default
 
-// Module 18096 (useCustomSwatchA11y)
+// Module 18101 (useCustomSwatchA11y)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;

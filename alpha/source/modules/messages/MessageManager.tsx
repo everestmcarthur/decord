@@ -298,7 +298,7 @@ function handleConnectionOpen() {
       obj5 = ChannelSectionStore;
       const tmp7 = fetchMessages;
       if (null != currentSidebarChannelId) {
-        const obj4 = { guildId, channelId: currentSidebarChannelId, messageId: obj5.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "isArray" };
+        const obj4 = { guildId, channelId: currentSidebarChannelId, messageId: obj5.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "t" };
         tmp7(obj4);
       }
     }
@@ -342,7 +342,7 @@ function loadSelectedChannelIfNecessary() {
         const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(id3);
         const obj6 = ChannelSectionStore;
         if (null != currentSidebarChannelId) {
-          const obj8 = { guildId, channelId: currentSidebarChannelId, messageId: obj6.getCurrentSidebarMessageId(id3), skipFirstUnreadRecovery: "isArray" };
+          const obj8 = { guildId, channelId: currentSidebarChannelId, messageId: obj6.getCurrentSidebarMessageId(id3), skipFirstUnreadRecovery: "t" };
           fetchMessages(obj8);
         }
       } else {
@@ -351,7 +351,7 @@ function loadSelectedChannelIfNecessary() {
         const currentSidebarChannelId1 = ChannelSectionStore.getCurrentSidebarChannelId(id);
         const obj = ChannelSectionStore;
         if (null != currentSidebarChannelId1) {
-          const obj9 = { guildId: guildId1, channelId: currentSidebarChannelId1, messageId: obj.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "isArray" };
+          const obj9 = { guildId: guildId1, channelId: currentSidebarChannelId1, messageId: obj.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "t" };
           fetchMessages(obj9);
         }
       }
@@ -371,7 +371,7 @@ function handleChannelSelect(skipMessageFetch) {
     const obj2 = ChannelSectionStore;
     const tmp3 = fetchMessages;
     if (null != currentSidebarChannelId) {
-      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: obj2.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "isArray" };
+      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: obj2.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "t" };
       tmp3(obj3);
     }
   }
@@ -398,7 +398,7 @@ function handleChannelSectionStoreChange() {
       if (!tmp6) {
         const currentSidebarChannelId = obj2.getCurrentSidebarChannelId(channelId);
         if (null != currentSidebarChannelId) {
-          const obj = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "isArray" };
+          const obj = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "t" };
           fetchMessages(obj);
         }
       }

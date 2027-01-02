@@ -1,24 +1,24 @@
-// Module ID: 9975
-// Function ID: 9976
+// Module ID: 9976
+// Function ID: 9977
 // Name: AllCacheStores
-// Dependencies: [9959, 5303, 5422, 1241, 7995, 5824, 9976, 9992, 10003, 5575, 5576, 6335, 8517, 9998, 8612, 8042, 2199, 1194, 1234, 5250, 7779, 5329, 5311, 5252, 9288, 5305, 5262, 6334, 5330, 5577, 6263, 6266, 1392, 10004, 5574, 2]
+// Dependencies: [9960, 5303, 5422, 1241, 7995, 5824, 9977, 9993, 10004, 5575, 5576, 6335, 8517, 9999, 8612, 8042, 2199, 1194, 1234, 5250, 7779, 5329, 5311, 5252, 9288, 5305, 5262, 6334, 5330, 5577, 6263, 6266, 1392, 10005, 5574, 2]
 // Exports: default
 
-// Module 9975 (AllCacheStores)
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9959 */;
+// Module 9976 (AllCacheStores)
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9960 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import ConjurePinnedAppsStore from "ConjurePinnedAppsStore" /* 7995 */;
 import ExperimentStore from "ExperimentStore" /* 5824 */;
-import MemberSafetyStore from "MemberSafetyStore" /* 9976 */;
-import ChannelListStore from "ChannelListStore" /* 9992 */;
-import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 10003 */;
+import MemberSafetyStore from "MemberSafetyStore" /* 9977 */;
+import ChannelListStore from "ChannelListStore" /* 9993 */;
+import GuildThemeRuntimeStore from "GuildThemeRuntimeStore" /* 10004 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5576 */;
 import EphemeralMessageStore from "EphemeralMessageStore" /* 6335 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8517 */;
-import NewChannelsStore from "NewChannelsStore" /* 9998 */;
+import NewChannelsStore from "NewChannelsStore" /* 9999 */;
 import ReferencedMessageStore from "ReferencedMessageStore" /* 8612 */;
 import UserProfileStore from "UserProfileStore" /* 8042 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -38,7 +38,7 @@ import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SortedGuildStore from "SortedGuildStore" /* 6263 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import UserStore from "UserStore" /* 1392 */;
-import NUFStore from "NUFStore" /* 10004 */;
+import NUFStore from "NUFStore" /* 10005 */;
 import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5574 */;
 import size from "module_2" /* 2 */;
 

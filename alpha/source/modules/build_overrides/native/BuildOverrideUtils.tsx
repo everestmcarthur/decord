@@ -1,16 +1,16 @@
-// Module ID: 12988
-// Function ID: 12989
+// Module ID: 12999
+// Function ID: 13000
 // Name: build_overrides/BuildOverrideUtils
-// Dependencies: [5, 12495, 1383, 8200, 5834, 12989, 12990, 11684, 1380, 2]
+// Dependencies: [5, 12506, 1383, 8200, 5834, 13000, 13001, 11695, 1380, 2]
 // Exports: refreshBuildOverride, setBuildOverrideFromLink, toggleOverride
 
-// Module 12988 (build_overrides/BuildOverrideUtils)
+// Module 12999 (build_overrides/BuildOverrideUtils)
 import BuildOverrideUtils from "BuildOverrideUtils" /* 1380 */;
 import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8200 */;
-import BundleUpdaterDefault from "BundleUpdater" /* 11684 */;
-import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 12989 */;
+import BundleUpdaterDefault from "BundleUpdater" /* 11695 */;
+import ApplyBuildOverrideUtils from "ApplyBuildOverrideUtils" /* 13000 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12495 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12506 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +51,7 @@ let obj = function _setBuildOverride() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -100,7 +100,7 @@ let obj = function _setBuildOverride() {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp33) {
         c4 = 3;
@@ -126,7 +126,7 @@ obj = function _clearBuildOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -177,7 +177,7 @@ obj = function _clearBuildOverride() {
             obj.show(obj8);
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp24) {
         closure_2 = tmp24;
@@ -207,7 +207,7 @@ obj = function _toggleOverride() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -252,7 +252,7 @@ obj = function _toggleOverride() {
                 if (null != id1) {
                   setBuildOverrideForBranch(id1);
                   c4 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               }
               c3 = 1;
@@ -273,7 +273,7 @@ obj = function _toggleOverride() {
           closure_0 = value;
           if (closure_130_6("Override Error", closure_0)) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (400 !== closure_0.status) {
             const obj3 = closure_130_1(closure_130_2[7]);
             const result = obj3.checkForUpdateAndReload();
@@ -284,7 +284,7 @@ obj = function _toggleOverride() {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp29) {
         c4 = 3;
         throw tmp29;
@@ -308,7 +308,7 @@ obj = function _setBuildOverrideFromLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -366,7 +366,7 @@ obj = function _setBuildOverrideFromLink() {
           closure_0 = value;
           if (closure_130_6("Override Error", closure_0)) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else if (400 !== closure_0.status) {
             const obj3 = closure_130_1(closure_130_2[7]);
             const result = obj3.checkForUpdateAndReload();
@@ -377,7 +377,7 @@ obj = function _setBuildOverrideFromLink() {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp28) {
         c4 = 3;
         throw tmp28;

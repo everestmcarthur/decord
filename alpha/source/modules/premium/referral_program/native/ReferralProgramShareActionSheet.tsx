@@ -1,18 +1,18 @@
-// Module ID: 14659
-// Function ID: 14660
+// Module ID: 14663
+// Function ID: 14664
 // Name: ReferralProgramShareActionSheet
-// Dependencies: [5, 32, 19, 17, 1392, 6224, 1071, 21, 5398, 575, 504, 14660, 38, 1258, 10814, 14661, 1114, 5407, 14662, 7835, 7862, 1259, 6225, 5835, 14663, 2128, 6116, 7818, 5926, 6122, 14668, 14669, 10815, 6868, 5940, 7819, 9435, 10817, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 6224, 1071, 21, 5398, 575, 504, 14664, 38, 1258, 10815, 14665, 1114, 5407, 14666, 7835, 7862, 1259, 6225, 5835, 14667, 2128, 6116, 7818, 5926, 6122, 14672, 14673, 10816, 6868, 5940, 7819, 9436, 10818, 2]
 // Exports: default
 
-// Module 14659 (ReferralProgramShareActionSheet)
+// Module 14663 (ReferralProgramShareActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl8 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import makeUserListPillDataDefault from "makeUserListPillData" /* 10814 */;
-import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 14662 */;
+import makeUserListPillDataDefault from "makeUserListPillData" /* 10815 */;
+import ReferralProgramShareActionSheetUtils from "ReferralProgramShareActionSheetUtils" /* 14666 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -202,7 +202,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -252,7 +252,7 @@ export default function ReferralProgramShareActionSheet(actionSheetKey) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp16) {
           if (0 === c3) {

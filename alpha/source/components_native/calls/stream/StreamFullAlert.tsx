@@ -1,10 +1,10 @@
-// Module ID: 21497
-// Function ID: 21498
+// Module ID: 21510
+// Function ID: 21511
 // Name: StreamFullAlert
 // Dependencies: [19, 21, 5812, 1114, 5958, 5926, 2]
 // Exports: default
 
-// Module 21497 (StreamFullAlert)
+// Module 21510 (StreamFullAlert)
 import intl4 from "intl" /* 1114 */;
 import AVError from "AVError" /* 5812 */;
 import Text_Text from "Text/Text" /* 5926 */;

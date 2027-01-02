@@ -1,21 +1,21 @@
-// Module ID: 15205
-// Function ID: 15206
+// Module ID: 15209
+// Function ID: 15210
 // Name: ConjureYouScreenButton
-// Dependencies: [19, 17, 21, 5398, 575, 15206, 1510, 15209, 15210, 11172, 15213, 15211, 1114, 4499, 15215, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15210, 1510, 15213, 15214, 11172, 15217, 15215, 1114, 4499, 15219, 2]
 
-// Module 15205 (ConjureYouScreenButton)
+// Module 15209 (ConjureYouScreenButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import MagicWandIcon from "MagicWandIcon" /* 11172 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 15206 */;
-import useConjureCopyTooltipDefault from "useConjureCopyTooltip" /* 15209 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 15210 */;
-import getIconSize from "getIconSize" /* 15211 */;
-import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15213 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15215 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15210 */;
+import useConjureCopyTooltipDefault from "useConjureCopyTooltip" /* 15213 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 15214 */;
+import getIconSize from "getIconSize" /* 15215 */;
+import ConjureWorkingWandDefault from "ConjureWorkingWand" /* 15217 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15219 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

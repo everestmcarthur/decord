@@ -1,15 +1,15 @@
-// Module ID: 15992
-// Function ID: 15993
+// Module ID: 15996
+// Function ID: 15997
 // Name: ShareScreenModal
-// Dependencies: [5, 32, 19, 5250, 15855, 21, 3, 5974, 9209, 504, 8192, 1092, 7575, 15993, 2]
+// Dependencies: [5, 32, 19, 5250, 15859, 21, 3, 5974, 9209, 504, 8192, 1092, 7575, 15997, 2]
 // Exports: default
 
-// Module 15992 (ShareScreenModal)
+// Module 15996 (ShareScreenModal)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15855 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15859 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -63,7 +63,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -111,7 +111,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp23) {
             closure_2 = tmp23;
             if (0 === c3) {
@@ -153,7 +153,7 @@ export default function ShareScreenModal(text) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -201,7 +201,7 @@ export default function ShareScreenModal(text) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp21) {
             closure_2 = tmp21;
             if (0 === c3) {

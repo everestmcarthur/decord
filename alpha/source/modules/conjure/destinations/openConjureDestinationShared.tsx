@@ -1,18 +1,18 @@
-// Module ID: 11033
-// Function ID: 11034
+// Module ID: 11034
+// Function ID: 11035
 // Name: openConjureDestinationShared
-// Dependencies: [11034, 1071, 11035, 8046, 11040, 11042, 5490, 8030, 1100, 9205, 8192, 11043, 9448, 2]
+// Dependencies: [11035, 1071, 11036, 8046, 11041, 11043, 5490, 8030, 1100, 9205, 8192, 11044, 9449, 2]
 // Exports: openSharedConjureDestination
 
-// Module 11033 (openConjureDestinationShared)
+// Module 11034 (openConjureDestinationShared)
 import router_utils from "router_utils" /* 1100 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8046 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import openFrameDefault from "openFrame" /* 11043 */;
-import WidgetStore from "WidgetStore" /* 11034 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9449 */;
+import openFrameDefault from "openFrame" /* 11044 */;
+import WidgetStore from "WidgetStore" /* 11035 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

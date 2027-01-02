@@ -1,14 +1,14 @@
-// Module ID: 19213
-// Function ID: 19214
+// Module ID: 19238
+// Function ID: 19239
 // Name: useGuildsBarProps
-// Dependencies: [19, 2174, 5552, 7995, 5981, 5331, 5575, 5576, 5250, 16349, 6265, 5311, 5262, 16357, 5768, 6263, 19206, 19203, 21, 19214, 19228, 19229, 19232, 19235, 19237, 19261, 19264, 19266, 19267, 19268, 19270, 19271, 19272, 19273, 19274, 19276, 19277, 5917, 575, 1637, 12343, 12337, 9186, 18071, 5791, 504, 9927, 7990, 13328, 16616, 11048, 19279, 19280, 5909, 1503, 19282, 7609, 2]
+// Dependencies: [19, 2174, 5552, 7995, 5981, 5331, 5575, 5576, 5250, 16353, 6265, 5311, 5262, 16361, 5768, 6263, 19231, 19228, 21, 19239, 19253, 19254, 19257, 19260, 19262, 19286, 19289, 19291, 19292, 19293, 19295, 19296, 19297, 19298, 19299, 19301, 19302, 5917, 575, 1637, 12354, 12348, 9186, 18076, 5791, 504, 9928, 7990, 13339, 16621, 11049, 19304, 19305, 5909, 1503, 19307, 7609, 2]
 // Exports: default
 
-// Module 19213 (useGuildsBarProps)
+// Module 19238 (useGuildsBarProps)
 import SortedGuildStore2 from "SortedGuildStore" /* 6263 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16616 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 19270 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16621 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 19295 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -18,14 +18,14 @@ import LurkingStore from "LurkingStore" /* 5331 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5576 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 16349 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 16353 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6265 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16357 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16361 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19206 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19203 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19231 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19228 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let closure_23;
 let closure_24;
 let closure_25;
 let tmp2;
-const conjurePinnedAppUnread = tmp2(11048);
+const conjurePinnedAppUnread = tmp2(11049);
 function findGuildSectionIndex(arg0) {
   const fastListGuildFolders = SortedGuildStore.getFastListGuildFolders();
   let num = -1;

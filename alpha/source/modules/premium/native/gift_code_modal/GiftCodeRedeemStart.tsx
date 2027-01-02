@@ -1,10 +1,10 @@
-// Module ID: 12509
-// Function ID: 12510
+// Module ID: 12520
+// Function ID: 12521
 // Name: GiftCodeRedeemStart
-// Dependencies: [5, 32, 19, 17, 12504, 1392, 6795, 1071, 21, 1114, 2999, 6154, 7922, 6179, 2121, 5398, 575, 1509, 504, 6180, 12510, 5599, 12511, 12512, 7841, 12516, 8535, 8907, 7838, 12517, 7835, 7862, 1259, 10627, 12518, 7791, 5926, 12520, 6122, 12521, 12522, 12523, 7845, 9017, 1189, 9071, 10667, 10668, 12525, 5940, 12508, 5974, 9711, 12507, 6081, 2]
+// Dependencies: [5, 32, 19, 17, 12515, 1392, 6795, 1071, 21, 1114, 2999, 6154, 7922, 6179, 2121, 5398, 575, 1509, 504, 6180, 12521, 5599, 12522, 12523, 7841, 12527, 8535, 8907, 7838, 12528, 7835, 7862, 1259, 10628, 12529, 7791, 5926, 12531, 6122, 12532, 12533, 12534, 7845, 9017, 1189, 9071, 10668, 10669, 12536, 5940, 12519, 5974, 9712, 12518, 6081, 2]
 // Exports: default
 
-// Module 12509 (GiftCodeRedeemStart)
+// Module 12520 (GiftCodeRedeemStart)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,16 +12,16 @@ import UserUtilsDefault from "UserUtils" /* 5599 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
 import ProfileEffectUserPreviewDefault from "ProfileEffectUserPreview" /* 9071 */;
-import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10667 */;
-import NameplatePreview from "NameplatePreview" /* 10668 */;
-import GiftCodeRedeemModal from "GiftCodeRedeemModal" /* 12508 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12518 */;
-import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12525 */;
+import ProfileFrameUserPreviewDefault from "ProfileFrameUserPreview" /* 10668 */;
+import NameplatePreview from "NameplatePreview" /* 10669 */;
+import GiftCodeRedeemModal from "GiftCodeRedeemModal" /* 12519 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12529 */;
+import GiftBoxAnimationDefault from "GiftBoxAnimation" /* 12536 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GiftCodeStore from "GiftCodeStore" /* 12504 */;
+import GiftCodeStore from "GiftCodeStore" /* 12515 */;
 import UserStore from "UserStore" /* 1392 */;
 import SKUStore from "SKUStore" /* 6795 */;
 import Constants from "Constants" /* 1071 */;
@@ -44,7 +44,7 @@ let obj3;
 let obj4;
 let tmp;
 let unpackModuleId;
-const SocialLayerStorefrontActionCreators = tmp(10627);
+const SocialLayerStorefrontActionCreators = tmp(10628);
 let react = react_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault, StyleSheet } = react_native);
 ({ AnalyticEvents: unpackModuleId, GiftCodeModalStates: closure_12, NOOP: map1 } = Constants);
@@ -93,44 +93,44 @@ export default function GiftCodeRedeemStart(giftCode) {
   let tmp35Result4;
   let type;
   let withResult3;
-  const f106428 = () => {
+  const f106530 = () => {
     const intl = giftCode(soundId[9]).intl;
     const obj = { sender: str };
     return intl.formatToPlainString(giftCode(soundId[9]).t.JUV1tL, obj);
   };
-  const f106429 = () => {
+  const f106531 = () => {
     const intl = giftCode(soundId[9]).intl;
     return intl.string(giftCode(soundId[9]).t.iJ8823);
   };
-  const f106430 = () => {
+  const f106532 = () => {
     const intl = giftCode(soundId[9]).intl;
     const obj = { sender: str };
     return intl.formatToPlainString(giftCode(soundId[9]).t.SKduyh, obj);
   };
-  const f106431 = () => {
+  const f106533 = () => {
     const intl = giftCode(soundId[9]).intl;
     const obj = { sender: str };
     return intl.formatToPlainString(giftCode(soundId[9]).t["1w42T2"], obj);
   };
-  const f106432 = () => {
+  const f106534 = () => {
     const intl = giftCode(soundId[9]).intl;
     const obj = { sender: str };
     return intl.formatToPlainString(giftCode(soundId[9]).t.vFiQlU, obj);
   };
-  const f106433 = () => {
+  const f106535 = () => {
     const intl = giftCode(soundId[9]).intl;
     const obj = { sender: str };
     return intl.formatToPlainString(giftCode(soundId[9]).t["UH/EQL"], obj);
   };
-  const f106434 = () => {
+  const f106536 = () => {
     const intl = giftCode(soundId[9]).intl;
     return intl.string(giftCode(soundId[9]).t["2ZO6CC"]);
   };
-  const f106435 = () => {
+  const f106537 = () => {
     const intl = giftCode(soundId[9]).intl;
     return intl.string(giftCode(soundId[9]).t["2NxdjX"]);
   };
-  const f106436 = () => {
+  const f106538 = () => {
     const intl = giftCode(soundId[9]).intl;
     return intl.string(giftCode(soundId[9]).t.v7F232);
   };
@@ -329,36 +329,36 @@ export default function GiftCodeRedeemStart(giftCode) {
       const _with = match.with;
       P = tmp2(tmp3[13]).P;
       const obj12 = { isBundle: true, sender: tmp2(tmp3[13]).P.nullish };
-      const _with2 = _with(obj11, f106428).with;
-      _with(obj11, f106428);
+      const _with2 = _with(obj11, f106530).with;
+      _with(obj11, f106530);
       const obj13 = { type: tmp2(tmp3[14]).CollectiblesItemType.AVATAR_DECORATION, sender: P2.not(tmp2(tmp3[13]).P.nullish) };
-      const _with3 = _with2(obj12, f106429).with;
-      _with2(obj12, f106429);
+      const _with3 = _with2(obj12, f106531).with;
+      _with2(obj12, f106531);
       P2 = tmp2(tmp3[13]).P;
       const obj14 = { type: tmp2(tmp3[14]).CollectiblesItemType.PROFILE_EFFECT, sender: P3.not(tmp2(tmp3[13]).P.nullish) };
-      const _with4 = _with3(obj13, f106430).with;
-      _with3(obj13, f106430);
+      const _with4 = _with3(obj13, f106532).with;
+      _with3(obj13, f106532);
       P3 = tmp2(tmp3[13]).P;
       const obj15 = { type: tmp2(tmp3[14]).CollectiblesItemType.NAMEPLATE, sender: P4.not(tmp2(tmp3[13]).P.nullish) };
-      const _with5 = _with4(obj14, f106431).with;
-      _with4(obj14, f106431);
+      const _with5 = _with4(obj14, f106533).with;
+      _with4(obj14, f106533);
       P4 = tmp2(tmp3[13]).P;
       const obj16 = { type: tmp2(tmp3[14]).CollectiblesItemType.PROFILE_FRAME, sender: P5.not(tmp2(tmp3[13]).P.nullish) };
-      const _with6 = _with5(obj15, f106432).with;
-      _with5(obj15, f106432);
+      const _with6 = _with5(obj15, f106534).with;
+      _with5(obj15, f106534);
       P5 = tmp2(tmp3[13]).P;
       const obj17 = { type: tmp2(tmp3[14]).CollectiblesItemType.AVATAR_DECORATION, sender: tmp2(tmp3[13]).P.nullish };
-      const _with7 = _with6(obj16, f106433).with;
-      _with6(obj16, f106433);
+      const _with7 = _with6(obj16, f106535).with;
+      _with6(obj16, f106535);
       const obj18 = { type: tmp2(tmp3[14]).CollectiblesItemType.PROFILE_EFFECT, sender: tmp2(tmp3[13]).P.nullish };
-      const _with8 = _with7(obj17, f106434).with;
-      _with7(obj17, f106434);
+      const _with8 = _with7(obj17, f106536).with;
+      _with7(obj17, f106536);
       const obj19 = { type: tmp2(tmp3[14]).CollectiblesItemType.NAMEPLATE, sender: tmp2(tmp3[13]).P.nullish };
-      const _with9 = _with8(obj18, f106435).with;
-      _with8(obj18, f106435);
+      const _with9 = _with8(obj18, f106537).with;
+      _with8(obj18, f106537);
       const obj20 = { type: tmp2(tmp3[14]).CollectiblesItemType.PROFILE_FRAME, sender: tmp2(tmp3[13]).P.nullish };
-      const _with10 = _with9(obj19, f106436).with;
-      _with9(obj19, f106436);
+      const _with10 = _with9(obj19, f106538).with;
+      _with9(obj19, f106538);
       const _with10Result = _with10(obj20, () => {
         const intl = giftCode(soundId[9]).intl;
         return intl.string(giftCode(soundId[9]).t["1+tgC0"]);
@@ -515,7 +515,7 @@ export default function GiftCodeRedeemStart(giftCode) {
                       let obj3 = { value, done: true };
                       return obj3;
                     } else {
-                      return { value: "JSON", done: null };
+                      return { value: "Icon", done: null };
                     }
                   } else {
                     let c3;
@@ -576,7 +576,7 @@ export default function GiftCodeRedeemStart(giftCode) {
                           c3 = 0;
                         }
                         c5 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "Icon", done: null };
                       }
                     } catch (tmp32) {
                       soundId = tmp32;

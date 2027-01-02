@@ -1,10 +1,10 @@
-// Module ID: 20154
-// Function ID: 20155
+// Module ID: 20167
+// Function ID: 20168
 // Name: getChannelOpenedRouteTrackingProps
 // Dependencies: [5250, 8465, 1100, 2]
 // Exports: getChannelOpenedRouteTrackingProps
 
-// Module 20154 (getChannelOpenedRouteTrackingProps)
+// Module 20167 (getChannelOpenedRouteTrackingProps)
 import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8465 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

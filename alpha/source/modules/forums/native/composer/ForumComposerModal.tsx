@@ -1,10 +1,10 @@
-// Module ID: 11698
-// Function ID: 11699
+// Module ID: 11709
+// Function ID: 11710
 // Name: ForumComposerModal
-// Dependencies: [19, 17, 11621, 5250, 8450, 8457, 8452, 21, 5398, 575, 8475, 10185, 7835, 504, 11699, 11697, 1507, 1635, 11, 11700, 8449, 7057, 11701, 2]
+// Dependencies: [19, 17, 11632, 5250, 8450, 8457, 8452, 21, 5398, 575, 8475, 10186, 7835, 504, 11710, 11708, 1507, 1635, 11, 11711, 8449, 7057, 11712, 2]
 // Exports: default
 
-// Module 11698 (ForumComposerModal)
+// Module 11709 (ForumComposerModal)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -13,11 +13,11 @@ import KeyboardUIStore from "KeyboardUIStore" /* 1507 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import DraftStore2 from "DraftStore" /* 8450 */;
 import DraftActionCreatorsDefault from "DraftActionCreators" /* 8475 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11697 */;
-import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11700 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10186 */;
+import ForumComposerModalActionCreators from "ForumComposerModalActionCreators" /* 11708 */;
+import showForumComposerCloseAlertDefault from "showForumComposerCloseAlert" /* 11711 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11621 */;
+import NativeMenuStore from "NativeMenuStore" /* 11632 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8452 */;
@@ -128,7 +128,7 @@ export default function ForumComposerModal(parentChannelId) {
   const items2 = [handleClose];
   const items3 = [threadId];
   const stateFromStores1 = obj3.useStateFromStores(items2, () => ChannelStore.getChannel(threadId), items3);
-  const tmp6 = threadId(11699)(parentChannelId);
+  const tmp6 = threadId(11710)(parentChannelId);
   let obj4 = parentChannelId(504);
   const items4 = [ForumPostMessagesStore];
   const stateFromStores2 = obj4.useStateFromStores(items4, () => {
@@ -158,7 +158,7 @@ export default function ForumComposerModal(parentChannelId) {
       if (isEdit) {
         if (!isEdit) {
           let obj2 = { value: analyticsLocations2, children: tmp11(tmp12, obj7) };
-          obj7 = { style: tmp.container, importantForAccessibility: str, children: tmp11(tmp2(11701), obj8) };
+          obj7 = { style: tmp.container, importantForAccessibility: str, children: tmp11(tmp2(11712), obj8) };
           str = undefined;
           const AnalyticsLocationProvider = tmp4(7835).AnalyticsLocationProvider;
           tmp12 = isEdit;

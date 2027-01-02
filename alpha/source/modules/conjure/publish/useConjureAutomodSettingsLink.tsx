@@ -1,14 +1,14 @@
-// Module ID: 19807
-// Function ID: 19808
+// Module ID: 19819
+// Function ID: 19820
 // Name: useConjureAutomodSettingsLink
-// Dependencies: [19, 5262, 5330, 5552, 8006, 1071, 21, 504, 5553, 1114, 4499, 11032, 2]
+// Dependencies: [19, 5262, 5330, 5552, 8006, 1071, 21, 504, 5553, 1114, 4499, 11033, 2]
 // Exports: ConjureAutomodSettingsLink, default
 
-// Module 19807 (useConjureAutomodSettingsLink)
+// Module 19819 (useConjureAutomodSettingsLink)
 import Constants from "Constants" /* 1071 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import openConjureDestination from "openConjureDestination" /* 11032 */;
+import openConjureDestination from "openConjureDestination" /* 11033 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

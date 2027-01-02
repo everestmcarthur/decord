@@ -1,10 +1,10 @@
-// Module ID: 14519
-// Function ID: 14520
+// Module ID: 14523
+// Function ID: 14524
 // Name: CollectiblesShopCheckoutDetails
-// Dependencies: [19, 17, 1073, 9018, 21, 5398, 575, 9028, 6122, 14520, 9077, 9041, 8907, 9017, 2118, 9037, 2121, 1074, 9739, 9738, 9029, 1114, 5926, 8534, 9749, 14521, 8925, 2183, 9764, 2]
+// Dependencies: [19, 17, 1073, 9018, 21, 5398, 575, 9028, 6122, 14524, 9077, 9041, 8907, 9017, 2118, 9037, 2121, 1074, 9740, 9739, 9029, 1114, 5926, 8534, 9750, 14525, 8925, 2183, 9765, 2]
 // Exports: default
 
-// Module 14519 (CollectiblesShopCheckoutDetails)
+// Module 14523 (CollectiblesShopCheckoutDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
@@ -22,11 +22,11 @@ import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9029 *
 import NameplateDefault from "Nameplate" /* 9037 */;
 import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9041 */;
 import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 9077 */;
-import _modDef9738 from "module_9738" /* 9738 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9739 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9749 */;
-import getProductName from "getProductName" /* 9764 */;
-import _modDef14520 from "module_14520" /* 14520 */;
+import _modDef9739 from "module_9739" /* 9739 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9740 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9750 */;
+import getProductName from "getProductName" /* 9765 */;
+import _modDef14524 from "module_14524" /* 14524 */;
 import react_mod from "react" /* 19 */;
 import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9018 */;
 import Fragment from "Fragment" /* 21 */;
@@ -55,7 +55,7 @@ function ProfileEffectAssetPreview(item) {
   if (null != tmp4) {
     const obj = { style: tmp.profileEffectContainer, children: items };
     const obj2 = { source: obj3, accessibilityLabel: tmp4.accessibilityLabel, style: tmp.profileEffect, resizeMode: "cover" };
-    obj3 = { uri: _modDef14520 };
+    obj3 = { uri: _modDef14524 };
     const tmp2Result = FastImageDefault;
     items = [metroImportDefault(tmp2Result, obj2), ];
     const obj4 = { style: tmp.profileEffect, source: obj5, accessibilityLabel: tmp4.title, resizeMode: "cover" };
@@ -164,11 +164,11 @@ function CollectibleProductPreviewContent(userAvatarSource) {
   const ALL = FractionalPremiumSKUs.FractionalPremiumSKUsSets.ALL;
   if (ALL.has(product.skuId)) {
     size = { skuId: product.skuId, width: FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CHECKOUT, height: FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CHECKOUT };
-    const FractionalNitroCoinIllustration = tmp2(9739).FractionalNitroCoinIllustration;
+    const FractionalNitroCoinIllustration = tmp2(9740).FractionalNitroCoinIllustration;
     return metroImportDefault(FractionalNitroCoinIllustration, size);
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
     const obj = { source: obj2, style: tmp.externalProductImage };
-    obj2 = { uri: _modDef9738 };
+    obj2 = { uri: _modDef9739 };
     const tmp18 = FastImageDefault;
     return metroImportDefault(tmp18, obj);
   } else {
@@ -320,8 +320,8 @@ let closure_10 = createStyles.createStyles((arg0) => {
     BORDER_FEEDBACK_CRITICAL = colors.BORDER_FEEDBACK_CRITICAL;
     tmp5 = tmp;
   }
-  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "JSON" } };
-  ({ borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "JSON" });
+  const obj = { giftProductContainer: { borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "Icon" } };
+  ({ borderWidth: 2, borderColor: BORDER_FEEDBACK_CRITICAL, marginHorizontal: tmp5(575).space.PX_16, backgroundColor: "Icon" });
   return obj;
 });
 createStyles = createStyles_mod;

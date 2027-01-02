@@ -1,28 +1,28 @@
-// Module ID: 17816
-// Function ID: 17817
+// Module ID: 17821
+// Function ID: 17822
 // Name: OrbsArcadeRewardShelf
-// Dependencies: [19, 17, 2199, 17781, 21, 575, 5398, 5945, 504, 11537, 9032, 5926, 1114, 17782, 17796, 17799, 17783, 9740, 6216, 17817, 17805, 17798, 671, 17790, 17791, 5953, 12653, 2]
+// Dependencies: [19, 17, 2199, 17786, 21, 575, 5398, 5945, 504, 11543, 9032, 5926, 1114, 17787, 17801, 17804, 17788, 9741, 6216, 17822, 17810, 17803, 671, 17795, 17796, 5953, 12664, 2]
 // Exports: default
 
-// Module 17816 (OrbsArcadeRewardShelf)
+// Module 17821 (OrbsArcadeRewardShelf)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl4 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import ButtonConstants from "ButtonConstants" /* 5945 */;
 import useCountdownDefault from "useCountdown" /* 6216 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17782 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17783 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17790 */;
-import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17791 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17796 */;
-import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17799 */;
-import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17805 */;
-import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17817 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17787 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17788 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17795 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17796 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17801 */;
+import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17804 */;
+import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17810 */;
+import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17822 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17781 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17786 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -40,7 +40,7 @@ let obj4;
 let size;
 let tmp2;
 let unpackModuleId;
-const NitroCoinSpotIllustration = tmp2(9740);
+const NitroCoinSpotIllustration = tmp2(9741);
 function OrbsArcadeClaimableRewardsShelfContent(rewards) {
   let intl;
   let items2;
@@ -68,7 +68,7 @@ function OrbsArcadeClaimableRewardsShelfContent(rewards) {
       return closure_1_9(OrbsArcadePileReward, obj, reward.id);
     })
   };
-  const Pile = rewards(11537).Pile;
+  const Pile = rewards(11543).Pile;
   items2 = [closure_9(Pile, obj3), ];
   const obj4 = { style: tmp.rewardShelfCopy, children: items3 };
   const obj5 = { variant: "heading-xs/semibold", color: "text-default", children: intl.string(rewards(1114).t.DCCcdz) };

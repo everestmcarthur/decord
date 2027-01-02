@@ -1,10 +1,10 @@
-// Module ID: 19804
-// Function ID: 19805
+// Module ID: 19816
+// Function ID: 19817
 // Name: conjureSecretsRequests
 // Dependencies: [5, 1114, 4499, 8035, 2]
 // Exports: conjureSecretsSaveErrorMessage, submitProjectSecrets
 
-// Module 19804 (conjureSecretsRequests)
+// Module 19816 (conjureSecretsRequests)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureWorkerFetch from "conjureWorkerFetch" /* 8035 */;
@@ -30,7 +30,7 @@ let obj = function _submitProjectSecrets() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -69,7 +69,7 @@ let obj = function _submitProjectSecrets() {
                   throw new closure_131_5("secret request expired");
                 } else if (closure_0.ok) {
                   c6 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else {
                   json = null;
                   c4 = 1;

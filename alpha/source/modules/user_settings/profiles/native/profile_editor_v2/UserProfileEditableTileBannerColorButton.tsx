@@ -1,12 +1,12 @@
-// Module ID: 17225
-// Function ID: 17226
+// Module ID: 17230
+// Function ID: 17231
 // Name: UserProfileEditableTileBannerColorButton
-// Dependencies: [19, 17, 21, 5398, 8999, 17223, 8882, 9083, 575, 13188, 8903, 17213, 1114, 1089, 2]
+// Dependencies: [19, 17, 21, 5398, 8999, 17228, 8882, 9083, 575, 13199, 8903, 17218, 1114, 1089, 2]
 // Exports: default
 
-// Module 17225 (UserProfileEditableTileBannerColorButton)
+// Module 17230 (UserProfileEditableTileBannerColorButton)
 import Fragment from "Fragment" /* 21 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13188 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 13199 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import createStyles_mod from "createStyles" /* 5398 */;

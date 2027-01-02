@@ -1,10 +1,10 @@
-// Module ID: 10669
-// Function ID: 10670
+// Module ID: 10670
+// Function ID: 10671
 // Name: usePendingAvatarSettings
-// Dependencies: [19, 8900, 8905, 563, 8903, 8908, 10641, 2]
+// Dependencies: [19, 8900, 8905, 563, 8903, 8908, 10642, 2]
 // Exports: default
 
-// Module 10669 (usePendingAvatarSettings)
+// Module 10670 (usePendingAvatarSettings)
 import react from "react" /* 19 */;
 import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8903 */;
 import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8908 */;
@@ -71,10 +71,10 @@ export default function usePendingAvatarSettings(isTryItOut) {
   }, items2);
   let obj2 = { pendingAvatar, pendingAvatarDecoration, pendingErrors, setPendingAvatar: setTryItOutAvatar, setPendingAvatarDecoration: setTryItOutAvatarDecoration };
   if (isTryItOut) {
-    setTryItOutAvatar = tmp3(10641).setTryItOutAvatar;
+    setTryItOutAvatar = tmp3(10642).setTryItOutAvatar;
   }
   if (isTryItOut) {
-    setTryItOutAvatarDecoration = tmp3(10641).setTryItOutAvatarDecoration;
+    setTryItOutAvatarDecoration = tmp3(10642).setTryItOutAvatarDecoration;
   }
   return obj2;
 };

@@ -1,10 +1,10 @@
-// Module ID: 15484
-// Function ID: 15485
+// Module ID: 15488
+// Function ID: 15489
 // Name: AvatarGrid
 // Dependencies: [19, 17, 5399, 5787, 21, 5398, 575, 504, 1189, 9083, 2]
 // Exports: default
 
-// Module 15484 (AvatarGrid)
+// Module 15488 (AvatarGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

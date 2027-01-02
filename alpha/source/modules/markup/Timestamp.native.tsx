@@ -1,14 +1,14 @@
-// Module ID: 11641
-// Function ID: 11642
+// Module ID: 11652
+// Function ID: 11653
 // Name: Timestamp
-// Dependencies: [19, 21, 5398, 575, 11642, 6117, 5926, 1189, 2]
+// Dependencies: [19, 21, 5398, 575, 11653, 6117, 5926, 1189, 2]
 // Exports: default
 
-// Module 11641 (Timestamp)
+// Module 11652 (Timestamp)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
-import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11642 */;
+import useFormattedTimestampDefault from "useFormattedTimestamp" /* 11653 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

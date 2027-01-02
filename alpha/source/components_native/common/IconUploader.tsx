@@ -1,10 +1,10 @@
-// Module ID: 10906
-// Function ID: 10907
+// Module ID: 10907
+// Function ID: 10908
 // Name: IconUploader
-// Dependencies: [5, 19, 17, 1071, 21, 5398, 6747, 6874, 1419, 6122, 10907, 7032, 1114, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5398, 6747, 6874, 1419, 6122, 10908, 7032, 1114, 2]
 // Exports: default
 
-// Module 10906 (IconUploader)
+// Module 10907 (IconUploader)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import AvatarUtils from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import GuildIcon from "GuildIcon" /* 6874 */;
 import Pressables from "Pressables" /* 7032 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10907 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10908 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -71,7 +71,7 @@ export default function IconUploader(disabled) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ export default function IconUploader(disabled) {
             closure_129_2.current = false;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp21) {
           c3 = 3;
           throw tmp21;

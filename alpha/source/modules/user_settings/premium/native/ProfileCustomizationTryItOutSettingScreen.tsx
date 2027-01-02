@@ -1,10 +1,10 @@
-// Module ID: 18612
-// Function ID: 18613
+// Module ID: 18617
+// Function ID: 18618
 // Name: ProfileCustomizationTryItOutSettingScreen
-// Dependencies: [19, 17, 1392, 1071, 1401, 1394, 21, 5398, 575, 7835, 7862, 504, 8912, 10669, 8996, 8535, 18082, 10641, 1400, 1259, 17296, 2]
+// Dependencies: [19, 17, 1392, 1071, 1401, 1394, 21, 5398, 575, 7835, 7862, 504, 8912, 10670, 8996, 8535, 18087, 10642, 1400, 1259, 17301, 2]
 // Exports: default
 
-// Module 18612 (ProfileCustomizationTryItOutSettingScreen)
+// Module 18617 (ProfileCustomizationTryItOutSettingScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,7 +13,7 @@ import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8535 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 10641 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10642 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;

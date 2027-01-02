@@ -1,9 +1,9 @@
-// Module ID: 12691
-// Function ID: 12692
+// Module ID: 12702
+// Function ID: 12703
 // Name: GuildRoleConnectionsModal
-// Dependencies: [19, 21, 1114, 8094, 8095, 12692, 7535, 2]
+// Dependencies: [19, 21, 1114, 8094, 8095, 12703, 7535, 2]
 
-// Module 12691 (GuildRoleConnectionsModal)
+// Module 12702 (GuildRoleConnectionsModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;

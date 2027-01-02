@@ -1,15 +1,15 @@
-// Module ID: 12897
-// Function ID: 12898
+// Module ID: 12908
+// Function ID: 12909
 // Name: GameOrganizationIcon
-// Dependencies: [32, 19, 17, 21, 12898, 12902, 5398, 575, 6122, 2166, 2]
+// Dependencies: [32, 19, 17, 21, 12909, 12913, 5398, 575, 6122, 2166, 2]
 // Exports: default
 
-// Module 12897 (GameOrganizationIcon)
+// Module 12908 (GameOrganizationIcon)
 import nativeDefault from "native" /* 575 */;
 import ImageProxyUtils from "ImageProxyUtils" /* 2166 */;
 import FastImageDefault from "FastImage" /* 6122 */;
-import GuildFallbackAbstractUI from "GuildFallbackAbstractUI" /* 12898 */;
-import CharacterFallbackAbstractUI from "CharacterFallbackAbstractUI" /* 12902 */;
+import GuildFallbackAbstractUI from "GuildFallbackAbstractUI" /* 12909 */;
+import CharacterFallbackAbstractUI from "CharacterFallbackAbstractUI" /* 12913 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

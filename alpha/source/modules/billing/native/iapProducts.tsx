@@ -1,9 +1,9 @@
-// Module ID: 10487
-// Function ID: 10488
+// Module ID: 10488
+// Function ID: 10489
 // Name: billing/iapProducts
 // Dependencies: [2]
 
-// Module 10487 (billing/iapProducts)
+// Module 10488 (billing/iapProducts)
 import size from "module_2" /* 2 */;
 
 let items1;

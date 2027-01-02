@@ -1,7 +1,7 @@
 // Module ID: 11273
 // Function ID: 11274
 // Name: handleUsePrimaryEntryPointAppCommand
-// Dependencies: [5, 5250, 1392, 11247, 11246, 11274, 10167, 2]
+// Dependencies: [5, 5250, 1392, 11247, 11246, 11274, 10168, 2]
 // Exports: default
 
 // Module 11273 (handleUsePrimaryEntryPointAppCommand)
@@ -31,7 +31,7 @@ let obj = function _handleUsePrimaryEntryPointAppCommand() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -131,7 +131,7 @@ obj = function _handleUsePrimaryEntryPointAppCommandInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -161,7 +161,7 @@ obj = function _handleUsePrimaryEntryPointAppCommandInternal() {
               currentUser = undefined;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else {
             let tmp5;

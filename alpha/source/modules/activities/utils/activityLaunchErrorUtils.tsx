@@ -1,10 +1,10 @@
-// Module ID: 10115
-// Function ID: 10116
+// Module ID: 10116
+// Function ID: 10117
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 10116, 5586, 1071, 21, 1114, 6849, 5107, 8027, 5226, 10117, 6342, 8866, 6075, 2198, 10118, 2]
+// Dependencies: [5, 19, 10117, 5586, 1071, 21, 1114, 6849, 5107, 8027, 5226, 10118, 6342, 8866, 6075, 2198, 10119, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 10115 (activityLaunchErrorUtils)
+// Module 10116 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1114 */;
@@ -15,10 +15,10 @@ import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6342 *
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6849 */;
 import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 8027 */;
 import InteractionUtils from "InteractionUtils" /* 8866 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10117 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10118 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10116 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 10117 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -46,7 +46,7 @@ let obj = function _getActivityLaunchErrorInfo() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {

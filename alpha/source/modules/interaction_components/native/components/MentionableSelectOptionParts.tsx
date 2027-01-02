@@ -1,7 +1,7 @@
 // Module ID: 11283
 // Function ID: 11284
 // Name: MentionableSelectOptionParts
-// Dependencies: [19, 17, 5305, 5787, 1392, 1071, 21, 5398, 575, 6347, 1189, 7868, 7886, 9432, 9497, 5926, 11284, 1114, 2]
+// Dependencies: [19, 17, 5305, 5787, 1392, 1071, 21, 5398, 575, 6347, 1189, 7868, 7886, 9433, 9498, 5926, 11284, 1114, 2]
 // Exports: mentionableOptionAccessibilityLabel, renderMentionableOptionDescription, renderMentionableOptionIcon, renderMentionableOptionSuffix
 
 // Module 11283 (MentionableSelectOptionParts)
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5926 */;
 import InteractionComponentTypes from "InteractionComponentTypes" /* 6347 */;
 import RoleIconUtils from "RoleIconUtils" /* 7868 */;
 import RoleIconDefault from "RoleIcon" /* 7886 */;
-import DiscordTagDefault from "DiscordTag" /* 9497 */;
+import DiscordTagDefault from "DiscordTag" /* 9498 */;
 import UserIcon from "UserIcon" /* 11284 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -89,7 +89,7 @@ export function renderMentionableOptionIcon(type, guild, guildId) {
           }
         }
         let colorString;
-        const ShieldUserIcon = tmp(9432).ShieldUserIcon;
+        const ShieldUserIcon = tmp(9433).ShieldUserIcon;
         const tmp8 = metroImportAll;
         if (role != null) {
           colorString = role.colorString;

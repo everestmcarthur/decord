@@ -1,10 +1,10 @@
-// Module ID: 11424
-// Function ID: 11425
+// Module ID: 11421
+// Function ID: 11422
 // Name: showUploadPreviewActionSheet
-// Dependencies: [109, 5835, 11425, 2128, 11428, 2]
+// Dependencies: [109, 5835, 11422, 2128, 11425, 2]
 // Exports: default
 
-// Module 11424 (showUploadPreviewActionSheet)
+// Module 11421 (showUploadPreviewActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -19,11 +19,11 @@ export default function showUploadPreviewActionSheet(type) {
     const type2 = type.type;
     const tmp10 = _objectWithoutProperties(type, closure_3);
     const obj2 = ActionSheetActionCreatorsDefault;
-    obj2.openLazy(asyncRequire(11425, dependencyMap.paths), "UploadPreviewActionSheet", tmp10);
+    obj2.openLazy(asyncRequire(11422, dependencyMap.paths), "UploadPreviewActionSheet", tmp10);
   } else {
     type = type.type;
     const tmp3 = _objectWithoutProperties(type, closure_4);
     const obj = ActionSheetActionCreatorsDefault;
-    obj.openLazy(asyncRequire(11428, dependencyMap.paths), "UploadPreviewActionSheet", tmp3);
+    obj.openLazy(asyncRequire(11425, dependencyMap.paths), "UploadPreviewActionSheet", tmp3);
   }
 };

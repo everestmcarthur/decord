@@ -1,15 +1,15 @@
-// Module ID: 9953
-// Function ID: 9954
+// Module ID: 9954
+// Function ID: 9955
 // Name: AdUserActionCreators
-// Dependencies: [5, 9951, 1071, 1259, 572, 9954, 2]
+// Dependencies: [5, 9952, 1071, 1259, 572, 9955, 2]
 // Exports: fetchAdUser
 
-// Module 9953 (AdUserActionCreators)
+// Module 9954 (AdUserActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import react_nativeDefault from "react-native" /* 9954 */;
+import react_nativeDefault from "react-native" /* 9955 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdUserStore from "AdUserStore" /* 9951 */;
+import AdUserStore from "AdUserStore" /* 9952 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ let obj = function _fetchAdUser() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c4;
@@ -127,7 +127,7 @@ let obj = function _fetchAdUser() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp54) {
           duration_ms = tmp54;
           if (0 === c4) {

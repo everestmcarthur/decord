@@ -1,10 +1,10 @@
-// Module ID: 21431
-// Function ID: 21432
+// Module ID: 21444
+// Function ID: 21445
 // Name: GuildSettingsModalOfficialMessages
-// Dependencies: [32, 19, 17, 7021, 5399, 5262, 9449, 5403, 1082, 21, 5398, 575, 1114, 18009, 12215, 18011, 1509, 504, 9448, 7051, 8094, 5835, 19212, 2128, 9067, 9483, 1662, 1715, 7023, 13190, 1089, 5926, 9484, 5223, 7947, 671, 1189, 18029, 2]
+// Dependencies: [32, 19, 17, 7021, 5399, 5262, 9450, 5403, 1082, 21, 5398, 575, 1114, 18014, 12226, 18016, 1509, 504, 9449, 7051, 8094, 5835, 19237, 2128, 9067, 9484, 1662, 1715, 7023, 13201, 1089, 5926, 9485, 5223, 7947, 671, 1189, 18034, 2]
 // Exports: default
 
-// Module 21431 (GuildSettingsModalOfficialMessages)
+// Module 21444 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
@@ -16,13 +16,13 @@ import Text_Text from "Text/Text" /* 5926 */;
 import TableRowConstants from "TableRowConstants" /* 7021 */;
 import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7947 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18029 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18034 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9449 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9450 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -235,7 +235,7 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
       }
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(19212, dependencyMap.paths);
+    const tmp2 = asyncRequire(19237, dependencyMap.paths);
     intl = intl4.intl;
     openLazy(tmp2, "RoleColorPicker", obj);
   }, items5);

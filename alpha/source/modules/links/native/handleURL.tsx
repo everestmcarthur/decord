@@ -162,7 +162,7 @@ let obj = function _handleURL() {
             }
             openInBrowser();
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             tryHandleUniversalLink = closure_132_1(closure_132_2[15])(tryHandleUniversalLink);
             const obj6 = /^https?:/i;
@@ -216,7 +216,7 @@ let obj = function _handleURL() {
       } else if (2 === tmp4) {
         c6 = 0;
         c8 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } else if (3 === tmp4) {
         if (arg0 === 1) {
           c8 = 3;
@@ -269,7 +269,7 @@ let obj = function _handleURL() {
           let tmp7 = openInBrowser();
         }
       }
-      await "JSON";
+      await "Icon";
       tryHandleUniversalLink = closure_0;
       let obj4 = closure_2;
       if (closure_2 === undefined) {
@@ -332,7 +332,7 @@ let obj = function _handleURL() {
           presentFailedToast(intl.string(closure_2_0(tmp2[11]).t.XiqzAp));
         }
       };
-      return "formatToPlainString";
+      return "Set";
     })();
     let nextResult = iter.next();
     return iter;

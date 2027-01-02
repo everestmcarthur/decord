@@ -1,15 +1,15 @@
-// Module ID: 12860
-// Function ID: 12861
+// Module ID: 12871
+// Function ID: 12872
 // Name: GameOrganizationInviteActionCreators
-// Dependencies: [5, 12861, 12159, 12160, 1071, 12497, 5261, 12169, 572, 1289, 6080, 5773, 1267, 2]
+// Dependencies: [5, 12872, 12170, 12171, 1071, 12508, 5261, 12180, 572, 1289, 6080, 5773, 1267, 2]
 
-// Module 12860 (GameOrganizationInviteActionCreators)
+// Module 12871 (GameOrganizationInviteActionCreators)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12861 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12159 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12160 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12497 */;
+import GameOrganizationCharacterEligibilityStore from "GameOrganizationCharacterEligibilityStore" /* 12872 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12170 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12171 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12508 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, c5, characters, closure_2, invite;
@@ -36,7 +36,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -115,7 +115,7 @@ let obj = {
             obj.dispatch(obj15);
             c3 = 0;
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp40) {
           closure_2 = tmp40;
@@ -144,7 +144,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -182,7 +182,7 @@ let obj = {
             obj = tmp(c2[8]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp12) {
           c3 = 3;
@@ -205,7 +205,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -242,7 +242,7 @@ let obj = {
             obj = tmp(c2[8]);
             obj.dispatch(obj7);
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp16) {
           c3 = 3;
@@ -268,7 +268,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;

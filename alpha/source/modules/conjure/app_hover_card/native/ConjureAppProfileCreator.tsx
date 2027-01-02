@@ -1,7 +1,7 @@
 // Module ID: 11359
 // Function ID: 11360
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 504, 6713, 9568, 8646, 5599, 1189, 5926, 1114, 4499, 5978, 11360, 9927, 11361, 11559, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 504, 6713, 9569, 8646, 5599, 1189, 5926, 1114, 4499, 5978, 11360, 9928, 11361, 11570, 2]
 // Exports: ConjureAppOriginalCreator, default
 
 // Module 11359 (ConjureAppProfileCreator)
@@ -10,7 +10,7 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import useDisplayNameStylesDefault from "useDisplayNameStyles" /* 6713 */;
 import openConjureContextualComposerDefault from "openConjureContextualComposer" /* 11361 */;
-import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11559 */;
+import conjureContextualComposerSurface from "conjureContextualComposerSurface" /* 11570 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -260,7 +260,7 @@ export default function ConjureAppProfileCreator(surface) {
     tmp6 = flag2;
   }
   tmp4(introGuildId, tmp5, tmp6);
-  introGuildId(9927);
+  introGuildId(9928);
   if (null == creator) {
     if (flag2) {
       const intl = tmp8(1114).intl;

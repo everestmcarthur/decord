@@ -1,20 +1,20 @@
-// Module ID: 17524
-// Function ID: 17525
+// Module ID: 17529
+// Function ID: 17530
 // Name: UseDataToImproveDiscordSetting
-// Dependencies: [6077, 8659, 1071, 17487, 5833, 1114, 5958, 17525, 17526, 504, 12539, 2]
+// Dependencies: [6077, 8659, 1071, 17492, 5833, 1114, 5958, 17530, 17531, 504, 12550, 2]
 
-// Module 17524 (UseDataToImproveDiscordSetting)
+// Module 17529 (UseDataToImproveDiscordSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import AlertDefault from "Alert" /* 5958 */;
 import SettingsConstants from "SettingsConstants" /* 8659 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17487 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 17525 */;
-import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17526 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17492 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 17530 */;
+import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17531 */;
 import ConsentStore from "ConsentStore" /* 6077 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

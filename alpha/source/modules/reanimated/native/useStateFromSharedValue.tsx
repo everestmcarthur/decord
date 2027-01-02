@@ -28,8 +28,8 @@ export default function useStateFromSharedValue(arg0) {
     let tmp10;
     let tmp9;
     let obj = map;
-    let tmp = selectedIndex;
-    let value = map.get(selectedIndex);
+    let tmp = derivedValue;
+    let value = map.get(derivedValue);
     if (value == null) {
       const tmp3 = globalThis;
       const _Set = Set;
@@ -54,15 +54,15 @@ export default function useStateFromSharedValue(arg0) {
       sum = sum + 1;
       value = obj2;
     }
-    selectedIndex = value;
+    derivedValue = value;
     let listeners = value.listeners;
     listeners.add(callback);
     if (1 === value.listeners.size) {
       const result = obj.set(tmp, value);
-      const tmp18 = selectedIndex(callback[3]);
+      const tmp18 = derivedValue(callback[3]);
       let items = [closure_1_6, ];
       const scheduleOnUI = tmp18.scheduleOnUI;
-      items[1] = selectedIndex(callback[3]).scheduleOnRN;
+      items[1] = derivedValue(callback[3]).scheduleOnRN;
       let c0;
       [tmp9, tmp10] = items;
       function useStateFromSharedValueTsx1(arg0, arg1, addListener) {
@@ -89,14 +89,14 @@ export default function useStateFromSharedValue(arg0) {
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
         const obj = _mod1715;
-        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, selectedIndex);
-        map.delete(selectedIndex);
+        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, derivedValue);
+        map.delete(derivedValue);
       }
     };
   }, items);
   return first;
 };
-export function useDerivedStateFromSharedValue(selectedIndex, set) {
+export function useDerivedStateFromSharedValue(derivedValue, set) {
   let closure_129_2;
   let tmp2;
   let closure_1 = set;
@@ -111,13 +111,13 @@ export function useDerivedStateFromSharedValue(selectedIndex, set) {
     closure_0 = arg0;
     return closure_2((items1) => ref.current(closure_0, items1));
   }, []);
-  let items = [selectedIndex, callback];
+  let items = [derivedValue, callback];
   const layoutEffect1 = react.useLayoutEffect(function() {
     let tmp10;
     let tmp9;
     let obj = map;
-    let tmp = selectedIndex;
-    let value = map.get(selectedIndex);
+    let tmp = derivedValue;
+    let value = map.get(derivedValue);
     if (value == null) {
       const tmp3 = globalThis;
       const _Set = Set;
@@ -142,15 +142,15 @@ export function useDerivedStateFromSharedValue(selectedIndex, set) {
       sum = sum + 1;
       value = obj2;
     }
-    selectedIndex = value;
+    derivedValue = value;
     let listeners = value.listeners;
     listeners.add(callback);
     if (1 === value.listeners.size) {
       const result = obj.set(tmp, value);
-      const tmp18 = selectedIndex(callback[3]);
+      const tmp18 = derivedValue(callback[3]);
       let items = [closure_1_6, ];
       const scheduleOnUI = tmp18.scheduleOnUI;
-      items[1] = selectedIndex(callback[3]).scheduleOnRN;
+      items[1] = derivedValue(callback[3]).scheduleOnRN;
       let c0;
       [tmp9, tmp10] = items;
       function useStateFromSharedValueTsx1(arg0, arg1, addListener) {
@@ -177,8 +177,8 @@ export function useDerivedStateFromSharedValue(selectedIndex, set) {
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
         const obj = _mod1715;
-        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, selectedIndex);
-        map.delete(selectedIndex);
+        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, derivedValue);
+        map.delete(derivedValue);
       }
     };
   }, items);

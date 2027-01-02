@@ -1,13 +1,13 @@
-// Module ID: 21419
-// Function ID: 21420
+// Module ID: 21432
+// Function ID: 21433
 // Name: GuildSettingsRoleSubscriptionsPayments
-// Dependencies: [19, 21, 19569, 1114, 2]
+// Dependencies: [19, 21, 19594, 1114, 2]
 // Exports: default
 
-// Module 21419 (GuildSettingsRoleSubscriptionsPayments)
+// Module 21432 (GuildSettingsRoleSubscriptionsPayments)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import UnavailableNoticeDefault from "UnavailableNotice" /* 19569 */;
+import UnavailableNoticeDefault from "UnavailableNotice" /* 19594 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

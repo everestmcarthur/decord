@@ -1,17 +1,17 @@
-// Module ID: 18075
-// Function ID: 18076
+// Module ID: 18080
+// Function ID: 18081
 // Name: SettingsAccessibilityScreen
-// Dependencies: [19, 5399, 5227, 8659, 1071, 21, 1114, 2198, 3491, 8442, 7574, 18076, 1509, 563, 12539, 17348, 2]
+// Dependencies: [19, 5399, 5227, 8659, 1071, 21, 1114, 2198, 3491, 8442, 7574, 18081, 1509, 563, 12550, 17353, 2]
 // Exports: default
 
-// Module 18075 (SettingsAccessibilityScreen)
+// Module 18080 (SettingsAccessibilityScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl15 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import _modDef3491 from "module_3491" /* 3491 */;
 import SettingsConstants from "SettingsConstants" /* 8659 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
-import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 18076 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
+import getSettingsOverrideReasonDefault from "getSettingsOverrideReason" /* 18081 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserSettingsOverridesStore from "UserSettingsOverridesStore" /* 5227 */;

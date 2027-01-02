@@ -1,7 +1,7 @@
 // Module ID: 11170
 // Function ID: 11171
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6737, 6749, 11171, 1114, 4499, 1500, 11082, 10340, 11172, 6978, 6142, 10251, 11174, 7025, 11175, 6122, 6868, 5926, 7136, 5553, 7621, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 6737, 6749, 11171, 1114, 4499, 1500, 11082, 10341, 11172, 6978, 6142, 10252, 11174, 7025, 11175, 6122, 6868, 5926, 7136, 5553, 7621, 2]
 // Exports: ConjureAppIdentitySection
 
 // Module 11170 (ConjureAppIdentity)
@@ -17,7 +17,7 @@ import ImagePickerDefault from "ImagePicker" /* 6749 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6868 */;
 import ImageIcon from "ImageIcon" /* 6978 */;
 import Card_Card from "Card/Card" /* 7025 */;
-import UploadIcon from "UploadIcon" /* 10340 */;
+import UploadIcon from "UploadIcon" /* 10341 */;
 import MagicWandIcon from "MagicWandIcon" /* 11172 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -82,7 +82,7 @@ let value = function _pickConjureAppImage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -212,7 +212,7 @@ function useConjureAppImagePicker(onChange) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c2;
@@ -238,7 +238,7 @@ function useConjureAppImagePicker(onChange) {
         } else if (1 === c3) {
           c2 = 0;
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } else if (arg0 === 1) {
           c4 = 3;
           throw value;
@@ -259,7 +259,7 @@ function useConjureAppImagePicker(onChange) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp18) {
         if (0 === c2) {

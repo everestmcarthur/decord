@@ -1,11 +1,11 @@
-// Module ID: 21218
-// Function ID: 21219
+// Module ID: 21231
+// Function ID: 21232
 // Name: ReviewStep
-// Dependencies: [5, 32, 19, 21201, 21, 1509, 13002, 7841, 21219, 7051, 16071, 21220, 21222, 8216, 8218, 5925, 575, 21203, 1114, 2771, 21225, 21226, 21227, 10995, 21228, 13012, 5940, 2]
+// Dependencies: [5, 32, 19, 21214, 21, 1509, 13013, 7841, 21232, 7051, 16075, 21233, 21235, 8216, 8218, 5925, 575, 21216, 1114, 2771, 21238, 21239, 21240, 10996, 21241, 13023, 5940, 2]
 // Exports: ReviewStep
 
-// Module 21218 (ReviewStep)
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21201 */;
+// Module 21231 (ReviewStep)
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21214 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -63,7 +63,7 @@ export function ReviewStep(game) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -111,7 +111,7 @@ export function ReviewStep(game) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp25) {
           closure_2 = tmp25;

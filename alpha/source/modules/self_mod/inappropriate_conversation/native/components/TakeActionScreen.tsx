@@ -1,21 +1,21 @@
-// Module ID: 18494
-// Function ID: 18495
+// Module ID: 18499
+// Function ID: 18500
 // Name: TakeActionScreen
-// Dependencies: [5, 32, 19, 17, 5340, 1392, 12390, 21, 5398, 575, 504, 12431, 12434, 1509, 8195, 8190, 12403, 8493, 6116, 1114, 5940, 12442, 11823, 6941, 13186, 6114, 5926, 2]
+// Dependencies: [5, 32, 19, 17, 5340, 1392, 12401, 21, 5398, 575, 504, 12442, 12445, 1509, 8195, 8190, 12414, 8493, 6116, 1114, 5940, 12453, 11834, 6941, 13197, 6114, 5926, 2]
 // Exports: default
 
-// Module 18494 (TakeActionScreen)
+// Module 18499 (TakeActionScreen)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import LinkingDefault from "Linking" /* 6114 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8195 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 12403 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12414 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants from "Constants" /* 12390 */;
+import Constants from "Constants" /* 12401 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -122,7 +122,7 @@ export default function TakeActionButtons(senderId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -167,7 +167,7 @@ export default function TakeActionButtons(senderId) {
           closure_128_3(tmp3(setReported[16]).CtaEventTypes.USER_TAKEOVER_MODAL_REPORT);
         }
         setReported = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp16) {
         setReported = 3;
         throw tmp16;

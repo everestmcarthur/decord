@@ -96,14 +96,14 @@ let obj = function _showReportModal() {
           return { value, done: true };
         }
       }
-      await "JSON";
+      await "Icon";
       ({ onSubmit: c2, isEligibleForFeedback } = closure_2);
       const tmp60 = closure_2;
       if (isEligibleForFeedback === undefined) {
         isEligibleForFeedback = true;
       }
       location = tmp60.location;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

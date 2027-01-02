@@ -1,13 +1,13 @@
-// Module ID: 20650
-// Function ID: 20651
+// Module ID: 20663
+// Function ID: 20664
 // Name: useControlsHiddenPresentation
-// Dependencies: [12262, 5431, 1662, 5937, 1715, 2]
+// Dependencies: [12273, 5431, 1662, 5937, 1715, 2]
 // Exports: default
 
-// Module 20650 (useControlsHiddenPresentation)
+// Module 20663 (useControlsHiddenPresentation)
 import _mod1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

@@ -1,7 +1,7 @@
 // Module ID: 6236
 // Function ID: 6237
 // Name: NetStats
-// Dependencies: [5, 17, 5981, 6237, 5262, 1071, 3, 1487, 1486, 5813, 1088, 510, 572, 10029, 6238, 9956, 9, 2]
+// Dependencies: [5, 17, 5981, 6237, 5262, 1071, 3, 1487, 1486, 5813, 1088, 510, 572, 10030, 6238, 9957, 9, 2]
 // Exports: getSignalStrength, isSlowNetwork
 
 // Module 6236 (NetStats)
@@ -10,7 +10,7 @@ import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import configure from "configure" /* 1487 */;
 import RTCBandwidthMonitor from "RTCBandwidthMonitor" /* 5813 */;
-import react_nativeDefault from "react-native" /* 10029 */;
+import react_nativeDefault from "react-native" /* 10030 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -27,7 +27,7 @@ let closure_4;
 function initializeNetworkInformation() {
   return obj(...arguments);
 }
-const f93721 = (arg0) => {
+const f93773 = (arg0) => {
   let obj2;
   nativeStats = arg0;
   if (null == closure_1_11) {
@@ -51,7 +51,7 @@ let obj = function _initializeNetworkInformation() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -83,7 +83,7 @@ let obj = function _initializeNetworkInformation() {
         } else {
           closure_0(value);
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp9) {
         c2 = 3;
@@ -100,7 +100,7 @@ function receiveNetworkInfoformation(arg0) {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f93721);
+    const networkUsage = getNetworkUsage(f93773);
   }
 }
 function updateNetworkUsage() {
@@ -108,7 +108,7 @@ function updateNetworkUsage() {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f93721);
+    const networkUsage = getNetworkUsage(f93773);
   }
 }
 ({ NativeModules: closure_4, AppState } = react_native);
@@ -163,7 +163,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -236,7 +236,7 @@ class EventTracker {
             closure_129_0.isTrackingExistingEvents = false;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp45) {
           closure_2 = tmp45;
           if (0 === c3) {
@@ -288,7 +288,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -337,7 +337,7 @@ class EventTracker {
             const result = Storage.set("previousNetStatsEvents", length);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp23) {
           c3 = 3;
           throw tmp23;
@@ -358,7 +358,7 @@ class EventTracker {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -430,7 +430,7 @@ class EventTracker {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp39) {
           closure_2 = tmp39;
           if (0 === c3) {
@@ -467,7 +467,7 @@ class EventTracker {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

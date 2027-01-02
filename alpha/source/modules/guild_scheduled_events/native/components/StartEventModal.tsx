@@ -1,10 +1,10 @@
-// Module ID: 15262
-// Function ID: 15263
+// Module ID: 15266
+// Function ID: 15267
 // Name: StartEventModal
-// Dependencies: [5, 32, 19, 17, 5250, 5262, 5255, 9351, 21, 5398, 575, 5974, 7032, 1114, 1189, 7625, 5926, 15261, 504, 9348, 15263, 7791, 8207, 15266, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 5262, 5255, 9352, 21, 5398, 575, 5974, 7032, 1114, 1189, 7625, 5926, 15265, 504, 9349, 15267, 7791, 8207, 15270, 5940, 2]
 // Exports: default
 
-// Module 15262 (StartEventModal)
+// Module 15266 (StartEventModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import Pressables from "Pressables" /* 7032 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7625 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9351 */;
-import GuildEventCardDefault from "GuildEventCard" /* 15261 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9352 */;
+import GuildEventCardDefault from "GuildEventCard" /* 15265 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -137,7 +137,7 @@ export default function StartEventModal(event) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -180,7 +180,7 @@ export default function StartEventModal(event) {
             return obj;
           }
           c0 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp10) {
           c0 = 3;
           throw tmp10;

@@ -1,9 +1,9 @@
-// Module ID: 15393
-// Function ID: 15394
+// Module ID: 15397
+// Function ID: 15398
 // Name: MediaViewer
-// Dependencies: [32, 19, 17, 21, 1383, 9107, 7835, 7862, 9138, 15394, 1662, 15378, 9173, 15396, 5920, 5952, 1715, 10137, 15397, 10139, 2]
+// Dependencies: [32, 19, 17, 21, 1383, 9107, 7835, 7862, 9138, 15398, 1662, 15382, 9173, 15400, 5920, 5952, 1715, 10138, 15401, 10140, 2]
 
-// Module 15393 (MediaViewer)
+// Module 15397 (MediaViewer)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import useBackPressHandlerDefault from "useBackPressHandler" /* 5920 */;
@@ -13,9 +13,9 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import useVideoControls from "useVideoControls" /* 9107 */;
 import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9138 */;
 import DeviceOrientation from "DeviceOrientation" /* 9173 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15378 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15394 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15396 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15382 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15398 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15400 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -33,9 +33,9 @@ let obj2;
 let obj3;
 let tmp;
 const _modDef1662 = tmp(1662);
-const StatusBarDefault = tmp(10137);
-const HomeIndicatorDefault = tmp(10139);
-const MediaViewerPagerDefault = tmp(15397);
+const StatusBarDefault = tmp(10138);
+const HomeIndicatorDefault = tmp(10140);
+const MediaViewerPagerDefault = tmp(15401);
 function handleOrientationChange() {
   const tmp = closure_9;
   if (tmp) {

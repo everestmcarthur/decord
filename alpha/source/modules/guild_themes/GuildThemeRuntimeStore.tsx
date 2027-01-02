@@ -1,9 +1,9 @@
-// Module ID: 10003
-// Function ID: 10004
+// Module ID: 10004
+// Function ID: 10005
 // Name: GuildThemeRuntimeStore
 // Dependencies: [8698, 5262, 5768, 1071, 8618, 5273, 12, 504, 572, 2]
 
-// Module 10003 (GuildThemeRuntimeStore)
+// Module 10004 (GuildThemeRuntimeStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

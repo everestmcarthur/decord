@@ -1,9 +1,9 @@
-// Module ID: 12377
-// Function ID: 12378
+// Module ID: 12388
+// Function ID: 12389
 // Name: AdRefreshImmediateOnFocusExperiment
 // Dependencies: [1456, 2]
 
-// Module 12377 (AdRefreshImmediateOnFocusExperiment)
+// Module 12388 (AdRefreshImmediateOnFocusExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

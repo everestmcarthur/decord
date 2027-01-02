@@ -1,13 +1,13 @@
-// Module ID: 10547
-// Function ID: 10548
+// Module ID: 10548
+// Function ID: 10549
 // Name: ApplePurchasesActionCreators
-// Dependencies: [572, 10465, 5214, 2]
+// Dependencies: [572, 10466, 5214, 2]
 // Exports: fetchApplePurchases
 
-// Module 10547 (ApplePurchasesActionCreators)
+// Module 10548 (ApplePurchasesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BillingUtils from "BillingUtils" /* 5214 */;
-import _mod10465 from "module_10465" /* 10465 */;
+import _mod10466 from "module_10466" /* 10466 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -19,7 +19,7 @@ export function fetchApplePurchases() {
   if (null == cleanupPromise) {
     let obj = DispatcherDefault;
     obj.dispatch({ type: "APPLE_PURCHASES_FETCH_START" });
-    let obj2 = _mod10465;
+    let obj2 = _mod10466;
     const availablePurchases = obj2.getAvailablePurchases({ onlyIncludeActiveItems: false });
     const nextPromise = availablePurchases.then((purchases) => {
       const obj = DispatcherDefault;

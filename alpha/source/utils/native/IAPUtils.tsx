@@ -1,10 +1,10 @@
-// Module ID: 10463
-// Function ID: 10464
+// Module ID: 10464
+// Function ID: 10465
 // Name: IAPUtils
-// Dependencies: [5, 17, 5929, 6055, 1392, 6205, 1071, 1394, 1383, 10464, 10465, 3, 38, 10484, 8794, 12, 1273, 5214, 504, 10485, 1382, 5355, 10486, 2]
+// Dependencies: [5, 17, 5929, 6055, 1392, 6205, 1071, 1394, 1383, 10465, 10466, 3, 38, 10485, 8794, 12, 1273, 5214, 504, 10486, 1382, 5355, 10487, 2]
 // Exports: makeIAPRequest, manageSubscription, shouldMockIAPForceEnable, useCanPurchaseIAP
 
-// Module 10463 (IAPUtils)
+// Module 10464 (IAPUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -14,11 +14,11 @@ import react_nativeAll from "react-native" /* 1382 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
 import CountryCodeUtils from "CountryCodeUtils" /* 6055 */;
-import react_native2 from "react-native" /* 10464 */;
-import _mod10465 from "module_10465" /* 10465 */;
-import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10484 */;
-import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10485 */;
-import iapProducts from "iapProducts" /* 10486 */;
+import react_native2 from "react-native" /* 10465 */;
+import _mod10466 from "module_10466" /* 10466 */;
+import StorekitIAPQueueDefault from "StorekitIAPQueue" /* 10485 */;
+import GeneratedPaymentCurrencies from "GeneratedPaymentCurrencies" /* 10486 */;
+import iapProducts from "iapProducts" /* 10487 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DevSettingsStore from "DevSettingsStore" /* 5929 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -69,7 +69,7 @@ let obj = function _makeIAPRequest() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -98,8 +98,8 @@ let obj = function _makeIAPRequest() {
               } else {
                 c6 = 1;
                 const obj5 = { requestJSONString: tmp45, sku: tmp46, appAccountToken: convertToUUID(currentUser.id), andDangerouslyFinishTransactionAutomaticallyIOS: false, useACOM: tmp47 };
-                const requestPurchase = require("module_10465").requestPurchase;
-                require("module_10465");
+                const requestPurchase = require("module_10466").requestPurchase;
+                require("module_10466");
                 c7 = 2;
                 c8 = 1;
                 const obj6 = { value: requestPurchase(obj5), done: false };
@@ -174,7 +174,7 @@ obj = function _purchaseProduct() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -199,7 +199,7 @@ obj = function _purchaseProduct() {
                 c5 = 1;
                 c6 = 1;
                 const obj5 = { value: obj7.clearTransactionIOS(), done: false };
-                obj7 = require("module_10465");
+                obj7 = require("module_10466");
                 return obj5;
               }
             }
@@ -267,7 +267,7 @@ obj = function _restorePurchases() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -290,7 +290,7 @@ obj = function _restorePurchases() {
               closure_3 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -464,7 +464,7 @@ obj = function _fetchStoreFront() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -488,7 +488,7 @@ obj = function _fetchStoreFront() {
               c4 = 2;
               c5 = 1;
               const obj6 = { value: obj4.getStorefront(), done: false };
-              obj4 = require("module_10465");
+              obj4 = require("module_10466");
               return obj6;
             } else {
               c5 = 3;
@@ -547,7 +547,7 @@ let _default = null;
 if (PlatformUtils.isIOS()) {
   _default = react_native2.default;
 }
-let items = [_mod10465.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10465.ErrorCode.E_UNKNOWN];
+let items = [_mod10466.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED, _mod10466.ErrorCode.E_UNKNOWN];
 let set = new Set(items);
 new LoggerDefault("IAPUtils.tsx");
 obj = {

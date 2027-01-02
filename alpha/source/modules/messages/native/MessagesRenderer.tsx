@@ -1,9 +1,9 @@
-// Module ID: 12592
-// Function ID: 12593
+// Module ID: 12603
+// Function ID: 12604
 // Name: MessagesRenderer
-// Dependencies: [5, 32, 19, 10141, 5311, 5330, 5577, 8590, 1071, 21, 9, 12593, 12111, 12573, 12596, 12599, 8589, 12154, 12544, 6116, 572, 12, 11, 12601, 9935, 12158, 12153, 12603, 6229, 12604, 12605, 12606, 13647, 6725, 1245, 12156, 12916, 13653, 12569, 558, 6028, 6036, 12577, 13654, 12913, 12665, 1383, 1635, 6275, 13655, 2]
+// Dependencies: [5, 32, 19, 10142, 5311, 5330, 5577, 8590, 1071, 21, 9, 12604, 12122, 12584, 12607, 12610, 8589, 12165, 12555, 6116, 572, 12, 11, 12612, 9936, 12169, 12164, 12614, 6229, 12615, 12616, 12617, 13656, 6725, 1245, 12167, 12927, 13662, 12580, 558, 6028, 6036, 12588, 13663, 12924, 12676, 1383, 1635, 6275, 13664, 2]
 
-// Module 12592 (MessagesRenderer)
+// Module 12603 (MessagesRenderer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
@@ -17,20 +17,20 @@ import MessageActionCreatorsDefault from "MessageActionCreators" /* 6229 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import flow_Client from "flow/Client" /* 6725 */;
 import RowGeneratorConstants from "RowGeneratorConstants" /* 8590 */;
-import QuestActionCreators from "QuestActionCreators" /* 9935 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10141 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 12111 */;
-import computeScrollData from "computeScrollData" /* 12153 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12154 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12156 */;
-import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12158 */;
-import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12577 */;
-import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12593 */;
-import MessagesHandlers from "MessagesHandlers" /* 12606 */;
-import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12665 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12916 */;
-import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13653 */;
-import MessagesUtilsDefault from "MessagesUtils" /* 13654 */;
+import QuestActionCreators from "QuestActionCreators" /* 9936 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10142 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 12122 */;
+import computeScrollData from "computeScrollData" /* 12164 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12165 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12167 */;
+import MessageImpressionAnalyticsHelpers from "MessageImpressionAnalyticsHelpers" /* 12169 */;
+import useSocialLayerStorefrontEmbedData from "useSocialLayerStorefrontEmbedData" /* 12588 */;
+import openMediaModalOverlayAltTextSheetDefault from "openMediaModalOverlayAltTextSheet" /* 12604 */;
+import MessagesHandlers from "MessagesHandlers" /* 12617 */;
+import MessageDataSnowflakeUtils from "MessageDataSnowflakeUtils" /* 12676 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12927 */;
+import NavigationTTIDefinition from "NavigationTTIDefinition" /* 13662 */;
+import MessagesUtilsDefault from "MessagesUtils" /* 13663 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -111,7 +111,7 @@ class MessagesRenderer {
     let loadMoreBefore;
     let scrollToTopMessage;
     let updateNativeRows;
-    const f106664 = (id) => id.id;
+    const f106766 = (id) => id.id;
     ref = ref.ref;
     const merged = Object.assign(ref, Object.assign({ ref: 0 }));
     let chatManager;
@@ -185,7 +185,7 @@ class MessagesRenderer {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -218,7 +218,7 @@ class MessagesRenderer {
                       const tmp24 = findMessageIndex(tmp10Result3.castChannelIdAsMessageId(channel.id));
                       if (null == tmp24) {
                         c2 = 3;
-                        return { value: "JSON", done: null };
+                        return { value: "Icon", done: null };
                       } else {
                         const obj8 = { animated: !useReducedMotion };
                         const tmp10Result4 = c1(c2[17]);
@@ -242,7 +242,7 @@ class MessagesRenderer {
               const timerId1 = setTimeout(() => closure_2_26(!closure_1_0), 50);
             }
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp18) {
             c2 = 3;
             throw tmp18;
@@ -561,7 +561,7 @@ class MessagesRenderer {
       ({ channelId, messages: messages2 } = messages);
       const recordMessageRender = isVoiceMessagePlaybackSpeedEnabled(first[10]).recordMessageRender;
       isVoiceMessagePlaybackSpeedEnabled(first[10]);
-      const mapped = messages2.map(f106664);
+      const mapped = messages2.map(f106766);
       let hasFetched = messages2.hasFetched;
       if (!hasFetched) {
         hasFetched = messages2.ready && !messages2.cached;
@@ -570,7 +570,7 @@ class MessagesRenderer {
       ({ channelId: channelId2, messages: messages3 } = messages);
       const recordMessageRender2 = tmp15(first[10]).recordMessageRender;
       isVoiceMessagePlaybackSpeedEnabled(first[10]);
-      const mapped1 = messages3.map(f106664);
+      const mapped1 = messages3.map(f106766);
       let hasFetched2 = messages3.hasFetched;
       if (!hasFetched2) {
         hasFetched2 = messages3.ready && !messages3.cached;
@@ -824,7 +824,7 @@ class MessagesRenderer {
                                                                                                                                                           ({ channelId: channelId2, messages } = tmp4);
                                                                                                                                                           const tmp72 = isVoiceMessagePlaybackSpeedEnabled(first[10]);
                                                                                                                                                           const recordMessageRender = tmp72.recordMessageRender;
-                                                                                                                                                          const mapped = messages.map(f106664);
+                                                                                                                                                          const mapped = messages.map(f106766);
                                                                                                                                                           let hasFetched = messages.hasFetched;
                                                                                                                                                           if (!hasFetched) {
                                                                                                                                                             const tmp74 = messages.ready && !messages.cached;
@@ -1231,7 +1231,7 @@ class MessagesRenderer {
             ({ channelId: channelId3, messages: messages3 } = tmp4);
             const tmp104 = isVoiceMessagePlaybackSpeedEnabled(first[10]);
             const recordMessageRender2 = tmp104.recordMessageRender;
-            const mapped1 = messages3.map(f106664);
+            const mapped1 = messages3.map(f106766);
             let hasFetched2 = messages3.hasFetched;
             if (!hasFetched2) {
               let tmp106 = messages3.ready && !messages3.cached;

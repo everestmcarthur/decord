@@ -1,15 +1,15 @@
-// Module ID: 17446
-// Function ID: 17447
+// Module ID: 17451
+// Function ID: 17452
 // Name: AuthSessionsUtils
-// Dependencies: [19, 502, 17447, 504, 1114, 2178, 2]
+// Dependencies: [19, 502, 17452, 504, 1114, 2178, 2]
 // Exports: formatDate, useAuthSessions
 
-// Module 17446 (AuthSessionsUtils)
+// Module 17451 (AuthSessionsUtils)
 import intl2 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AuthSessionsStore from "AuthSessionsStore" /* 17447 */;
+import AuthSessionsStore from "AuthSessionsStore" /* 17452 */;
 import size from "module_2" /* 2 */;
 
 let approx_last_used_time;

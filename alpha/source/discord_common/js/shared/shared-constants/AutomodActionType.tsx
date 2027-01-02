@@ -1,9 +1,9 @@
-// Module ID: 13240
-// Function ID: 13241
+// Module ID: 13251
+// Function ID: 13252
 // Name: AutomodActionType
 // Dependencies: [2]
 
-// Module 13240 (AutomodActionType)
+// Module 13251 (AutomodActionType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodActionType.tsx");

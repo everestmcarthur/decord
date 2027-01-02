@@ -1,10 +1,10 @@
-// Module ID: 19702
-// Function ID: 19703
+// Module ID: 19714
+// Function ID: 19715
 // Name: conjurePublishChanges
-// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 11159, 8006, 1071, 5553, 13071, 1114, 4499, 11160, 11161, 7993, 11061, 7990, 8041, 6023, 504, 12, 8008, 2]
+// Dependencies: [5, 19, 2174, 5250, 5305, 5262, 5330, 5340, 1392, 5552, 11159, 8006, 1071, 5553, 13082, 1114, 4499, 11160, 11161, 7993, 11061, 7990, 8041, 6023, 504, 12, 8008, 2]
 // Exports: conjurePublishChangesListed, conjurePublishIdentityKnown, readConjureRemovedAppChannels, useConjurePublishChanges
 
-// Module 19702 (conjurePublishChanges)
+// Module 19714 (conjurePublishChanges)
 import Constants from "Constants" /* 1071 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import conjureAppInServer from "conjureAppInServer" /* 8041 */;
@@ -570,7 +570,7 @@ let obj = function _loadApplication() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -616,7 +616,7 @@ let obj = function _loadApplication() {
           c4 = 0;
           closure_130_21.delete(closure_0);
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp25) {
         closure_3 = tmp25;
@@ -668,7 +668,7 @@ obj = function _hydrateConjurePublishApplications() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -705,7 +705,7 @@ obj = function _hydrateConjurePublishApplications() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp9) {
         c1 = 3;
         throw tmp9;
@@ -947,7 +947,7 @@ export function useConjurePublishChanges(projectId) {
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     obj = readConjurePublishChangesInput(projectId);
     if (obj == null) {
-      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "unicodeVersion", removedBotPermissions: true };
+      obj = { project: null, status: null, liveApplication: null, previewApplication: null, pendingBotPermissions: null, liveCoverImage: "t", previewCoverImage: "application", removedBotPermissions: "UNRESOLVED_GUILD_TEMPLATE" };
     }
     return obj;
   }, items1);

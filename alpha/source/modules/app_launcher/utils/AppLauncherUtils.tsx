@@ -1,7 +1,7 @@
 // Module ID: 11227
 // Function ID: 11228
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 10168, 2151, 11228, 1071, 6896, 5403, 1114, 2160, 5581, 7909, 11230, 1383, 2126, 8486, 11231, 8829, 6229, 5833, 1419, 11229, 11243, 8484, 11244, 2]
+// Dependencies: [109, 5, 10169, 2151, 11228, 1071, 6896, 5403, 1114, 2160, 5581, 7909, 11230, 1383, 2126, 8486, 11231, 8829, 6229, 5833, 1419, 11229, 11243, 8484, 11244, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
 // Module 11227 (AppLauncherUtils)
@@ -22,7 +22,7 @@ import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollecti
 import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11244 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10168 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10169 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import AppLauncherStore from "AppLauncherStore" /* 11228 */;
 import size from "module_2" /* 2 */;
@@ -201,7 +201,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -277,7 +277,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp37) {
         commandTargetId = tmp37;

@@ -1,15 +1,15 @@
-// Module ID: 12801
-// Function ID: 12802
+// Module ID: 12812
+// Function ID: 12813
 // Name: EditAttachmentActionSheet
-// Dependencies: [5, 32, 19, 6334, 5403, 1071, 11468, 21, 8910, 9111, 1410, 1114, 5407, 6229, 7877, 7818, 5925, 575, 5926, 7621, 7022, 5940, 2]
+// Dependencies: [5, 32, 19, 6334, 5403, 1071, 11465, 21, 8910, 9111, 1410, 1114, 5407, 6229, 7877, 7818, 5925, 575, 5926, 7621, 7022, 5940, 2]
 // Exports: default
 
-// Module 12801 (EditAttachmentActionSheet)
+// Module 12812 (EditAttachmentActionSheet)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import react2 from "react" /* 8910 */;
-import AttachmentConstants from "AttachmentConstants" /* 11468 */;
+import AttachmentConstants from "AttachmentConstants" /* 11465 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -81,7 +81,7 @@ export default function EditAttachmentActionSheet(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -144,7 +144,7 @@ export default function EditAttachmentActionSheet(arg0) {
             c2 = 0;
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp25) {
           if (0 === c2) {
             c3 = 3;

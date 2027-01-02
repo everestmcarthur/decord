@@ -336,7 +336,7 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
   let formatToPlainStringResult;
   const tmpResult = tmp(504);
   if (tmpResult.useStateFromStores(items3, () => {
-    const f134596 = (item) => {
+    const f134722 = (item) => {
       channel = channel.getChannel(item);
       let tmp2 = null != channel;
       if (tmp2) {
@@ -368,8 +368,8 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
     if (tmp) {
       const guild = GuildStore.getGuild(guildId);
       const sortedRoles = GuildRoleStore.getSortedRoles(guildId);
-      tmp = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134596);
-      const someResult = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134596);
+      tmp = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134722);
+      const someResult = GuildMemberStore.isMember(guildId, stateFromStores) && memo.some(f134722);
     }
     return tmp;
   }, items4)) {

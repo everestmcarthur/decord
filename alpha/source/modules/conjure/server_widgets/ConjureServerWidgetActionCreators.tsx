@@ -1,17 +1,17 @@
-// Module ID: 11040
-// Function ID: 11041
+// Module ID: 11041
+// Function ID: 11042
 // Name: ConjureServerWidgetActionCreators
-// Dependencies: [5, 502, 11041, 1071, 572, 1289, 5553, 2]
+// Dependencies: [5, 502, 11042, 1071, 572, 1289, 5553, 2]
 // Exports: fetchConjureServerProfileWidgets
 
-// Module 11040 (ConjureServerWidgetActionCreators)
+// Module 11041 (ConjureServerWidgetActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11041 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11042 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -33,7 +33,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c2;
@@ -72,7 +72,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           c2 = 0;
           if (closure_129_4.getId() !== id2) {
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             const obj4 = closure_129_1(closure_129_2[4]);
             obj4.dispatch({ type: "CONJURE_SERVER_PROFILE_WIDGETS_FETCH_FAIL" });
@@ -90,7 +90,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           if (closure_129_4.getId() !== id2) {
             c2 = 0;
             c4 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } else {
             const obj9 = { type: "CONJURE_SERVER_PROFILE_WIDGETS_FETCH_SUCCESS", projects: body };
             obj = closure_129_1(closure_129_2[4]);
@@ -99,7 +99,7 @@ let obj = function _fetchConjureServerProfileWidgets() {
           }
         }
         c4 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp27) {
         if (0 === c2) {
           c4 = 3;

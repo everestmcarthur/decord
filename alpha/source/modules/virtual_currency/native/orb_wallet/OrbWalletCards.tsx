@@ -1,10 +1,10 @@
-// Module ID: 17680
-// Function ID: 17681
+// Module ID: 17685
+// Function ID: 17686
 // Name: OrbWalletCards
-// Dependencies: [32, 19, 17, 16341, 5245, 1394, 21, 5234, 7862, 5398, 575, 15920, 17681, 17682, 7025, 5926, 5940, 8274, 7107, 1114, 5917, 7091, 5953, 17675, 15421, 504, 17683, 9917, 7835, 17673, 2503, 17686, 13800, 8791, 2]
+// Dependencies: [32, 19, 17, 16345, 5245, 1394, 21, 5234, 7862, 5398, 575, 15924, 17686, 17687, 7025, 5926, 5940, 8274, 7107, 1114, 5917, 7091, 5953, 17680, 15425, 504, 17688, 9918, 7835, 17678, 2503, 17691, 13807, 8791, 2]
 // Exports: OrbWalletPrimaryCard, useOrbWalletPrimaryCard
 
-// Module 17680 (OrbWalletCards)
+// Module 17685 (OrbWalletCards)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
@@ -20,20 +20,20 @@ import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import IconButton2 from "IconButton" /* 8274 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8791 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13800 */;
-import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17673 */;
-import OrbWalletUtils from "OrbWalletUtils" /* 17675 */;
-import AssetRegistry from "AssetRegistry" /* 17681 */;
-import AssetRegistry2 from "AssetRegistry" /* 17682 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13807 */;
+import VirtualCurrencyAnalyticsUtil from "VirtualCurrencyAnalyticsUtil" /* 17678 */;
+import OrbWalletUtils from "OrbWalletUtils" /* 17680 */;
+import AssetRegistry from "AssetRegistry" /* 17686 */;
+import AssetRegistry2 from "AssetRegistry" /* 17687 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 16341 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 16345 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import "LocalSvg";
-import LocalSvg from "LocalSvg" /* 15920 */;
+import LocalSvg from "LocalSvg" /* 15924 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -188,17 +188,17 @@ export function useOrbWalletPrimaryCard(balance) {
   let obj5;
   let orbWalletAnalyticsPage;
   let tmp9;
-  const f116940 = (dismissibleContent) => dismissibleContent.dismissibleContent;
+  const f117017 = (dismissibleContent) => dismissibleContent.dismissibleContent;
   const tmp = orbWalletAnalyticsPage;
-  let obj = orbWalletAnalyticsPage(17675);
+  let obj = orbWalletAnalyticsPage(17680);
   orbWalletAnalyticsPage = obj.useOrbWalletAnalyticsPage();
-  obj2 = orbWalletAnalyticsPage(15421);
+  obj2 = orbWalletAnalyticsPage(15425);
   const isPremiumSubscriber = obj2.useIsPremiumSubscriber(PremiumTypes.TIER_2);
   const items = [OrbChallengesStore];
   const obj3 = orbWalletAnalyticsPage(504);
   const stateFromStores = obj3.useStateFromStores(items, () => OrbChallengesStore.nitroGatedOrbMultiplier);
   const obj4 = { userHasPremium: isPremiumSubscriber, orbBalance: balance, isOrbsArcadeEnabled: obj5.useCanShowOrbsArcadeCard(), hasNitroGatedOrbMultiplier: null != stateFromStores };
-  obj5 = orbWalletAnalyticsPage(17683);
+  obj5 = orbWalletAnalyticsPage(17688);
   const arr2 = getPrimaryCardCandidates(obj4);
   const first = arr2[0];
   let cardType;
@@ -209,10 +209,10 @@ export function useOrbWalletPrimaryCard(balance) {
     cardType = null;
   }
   const obj6 = { groupName: constants2.ORB_WALLET, bypassAutoDismiss: true };
-  const tmpResult = tmp(9917);
-  [importDefault, tmp9] = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f116940), obj6), 2);
+  const tmpResult = tmp(9918);
+  [importDefault, tmp9] = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f117017), obj6), 2);
   dependencyMap = tmp9;
-  const tmp8 = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f116940), obj6), 2);
+  const tmp8 = cardType1(tmpResult.useSelectedDismissibleContent(arr2.map(f117017), obj6), 2);
   const found = arr2.find((dismissibleContent) => dismissibleContent.dismissibleContent === importDefault);
   cardType1 = undefined;
   if (found != null) {
@@ -223,7 +223,7 @@ export function useOrbWalletPrimaryCard(balance) {
   }
   const tmp12 = useAnalyticsLocationsDefault;
   const analyticsLocations = tmp12(AnalyticsLocationDefault.ORB_WALLET_PRIMARY_CARD).analyticsLocations;
-  const tmpResult2 = tmp(17675);
+  const tmpResult2 = tmp(17680);
   const openNitroCheckoutFromOrbWallet = tmpResult2.useOpenNitroCheckoutFromOrbWallet(AnalyticsLocationDefault.ORB_WALLET_PRIMARY_CARD_NITRO_UPSELL_CTA);
   let ctaObject;
   if (found != null) {

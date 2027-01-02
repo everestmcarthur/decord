@@ -1,9 +1,9 @@
-// Module ID: 20425
-// Function ID: 20426
+// Module ID: 20438
+// Function ID: 20439
 // Name: PremiumTrialOfferActionSheetKillSwitchExperiment
 // Dependencies: [1456, 2]
 
-// Module 20425 (PremiumTrialOfferActionSheetKillSwitchExperiment)
+// Module 20438 (PremiumTrialOfferActionSheetKillSwitchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

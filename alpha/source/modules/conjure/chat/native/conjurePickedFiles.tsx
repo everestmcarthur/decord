@@ -1,15 +1,15 @@
-// Module ID: 11399
-// Function ID: 11400
+// Module ID: 11396
+// Function ID: 11397
 // Name: conjurePickedFiles
-// Dependencies: [5, 6749, 6735, 6736, 11400, 6747, 6737, 2]
+// Dependencies: [5, 6749, 6735, 6736, 11397, 6747, 6737, 2]
 // Exports: pickConjurePhotos, pickedName, uploadConjurePickedFile
 
-// Module 11399 (conjurePickedFiles)
+// Module 11396 (conjurePickedFiles)
 import UploadDefault from "Upload" /* 6735 */;
 import UploadPlatform from "UploadPlatform" /* 6736 */;
 import utils_UploadUtils from "utils/UploadUtils" /* 6747 */;
 import ImagePickerDefault from "ImagePicker" /* 6749 */;
-import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 11400 */;
+import conjureAttachmentDrafts from "conjureAttachmentDrafts" /* 11397 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let obj = function _pickConjurePhotos() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -142,7 +142,7 @@ obj = function _uploadConjurePickedFile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

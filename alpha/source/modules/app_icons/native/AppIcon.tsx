@@ -1,16 +1,16 @@
-// Module ID: 18103
-// Function ID: 18104
+// Module ID: 18108
+// Function ID: 18109
 // Name: AppIcon
-// Dependencies: [19, 17, 10299, 21, 5398, 575, 6215, 5405, 6122, 2]
+// Dependencies: [19, 17, 10300, 21, 5398, 575, 6215, 5405, 6122, 2]
 // Exports: default
 
-// Module 18103 (AppIcon)
+// Module 18108 (AppIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import shared from "shared" /* 5405 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import AppIconConstants from "AppIconConstants" /* 10299 */;
+import AppIconConstants from "AppIconConstants" /* 10300 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

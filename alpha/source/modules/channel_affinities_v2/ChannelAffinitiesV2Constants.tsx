@@ -1,9 +1,9 @@
-// Module ID: 19198
-// Function ID: 19199
+// Module ID: 19223
+// Function ID: 19224
 // Name: ChannelAffinitiesV2Constants
 // Dependencies: [1088, 2]
 
-// Module 19198 (ChannelAffinitiesV2Constants)
+// Module 19223 (ChannelAffinitiesV2Constants)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 15944
-// Function ID: 15945
+// Module ID: 15948
+// Function ID: 15949
 // Name: useInterestGameSearch
-// Dependencies: [5, 32, 19, 6999, 9235, 7000, 9234, 9816, 9233, 2]
+// Dependencies: [5, 32, 19, 6999, 9235, 7000, 9234, 9817, 9233, 2]
 // Exports: default
 
-// Module 15944 (useInterestGameSearch)
+// Module 15948 (useInterestGameSearch)
 import GameAutocompleteUtils from "GameAutocompleteUtils" /* 7000 */;
 import GameSearchSession from "GameSearchSession" /* 9234 */;
 import GameSearchFilterGroup from "GameSearchFilterGroup" /* 9235 */;
-import GameSearchSurfaces from "GameSearchSurfaces" /* 9816 */;
+import GameSearchSurfaces from "GameSearchSurfaces" /* 9817 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -75,7 +75,7 @@ export default function useInterestGameSearch(arr3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c4;
@@ -105,7 +105,7 @@ export default function useInterestGameSearch(arr3) {
                 } else if (query.signal.aborted) {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else {
                   results = GameAutocompleteStore.getResults(query, DEFAULT);
                   query = results;
@@ -135,7 +135,7 @@ export default function useInterestGameSearch(arr3) {
               return obj;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp39) {
             closure_3 = tmp39;
             if (0 === c4) {

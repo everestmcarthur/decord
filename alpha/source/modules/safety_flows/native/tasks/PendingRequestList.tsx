@@ -1,17 +1,17 @@
-// Module ID: 21522
-// Function ID: 21523
+// Module ID: 21535
+// Function ID: 21536
 // Name: PendingRequestList
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 1189, 504, 21520, 21523, 1419, 5926, 1114, 3363, 7032, 2935, 9013, 17602, 15966, 6117, 5925, 21524, 13091, 17558, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 1189, 504, 21533, 21536, 1419, 5926, 1114, 3363, 7032, 2935, 9013, 17607, 15970, 6117, 5925, 21537, 13102, 17563, 2]
 // Exports: default
 
-// Module 21522 (PendingRequestList)
+// Module 21535 (PendingRequestList)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import _modDef3363 from "module_3363" /* 3363 */;
-import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 15966 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17602 */;
+import useRefreshLinkCodeOnExpiryDefault from "useRefreshLinkCodeOnExpiry" /* 15970 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17607 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -99,11 +99,11 @@ class PendingRequestRow {
     if (avatar == null) {
       avatar = request.parent_avatar;
     }
-    const tmp2Result = request(21520);
+    const tmp2Result = request(21533);
     const pendingRequestResolution = tmp2Result.usePendingRequestResolution(request.parent_id);
     ({ isConnected, isResolved } = pendingRequestResolution);
     const obj2 = { style: tmp.row, children: items1 };
-    const tmp2Result2 = request(21523);
+    const tmp2Result2 = request(21536);
     const result = tmp2Result2.formatPendingRequestSentText(request.created_at);
     const obj3 = { avatarStyle: tmp.avatar, source: obj6.getUserAvatarSource(obj4), disablePlaceholder: true };
     const Avatar = tmp2(1189).Avatar;

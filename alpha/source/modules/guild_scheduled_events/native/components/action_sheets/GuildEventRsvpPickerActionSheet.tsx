@@ -1,15 +1,15 @@
-// Module ID: 15271
-// Function ID: 15272
+// Module ID: 15275
+// Function ID: 15276
 // Name: GuildEventRsvpPickerActionSheet
-// Dependencies: [32, 19, 17, 5255, 21, 5398, 575, 9360, 1114, 7819, 7818, 7791, 7112, 7115, 5940, 9350, 5835, 2]
+// Dependencies: [32, 19, 17, 5255, 21, 5398, 575, 9361, 1114, 7819, 7818, 7791, 7112, 7115, 5940, 9351, 5835, 2]
 // Exports: default
 
-// Module 15271 (GuildEventRsvpPickerActionSheet)
+// Module 15275 (GuildEventRsvpPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
-import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9360 */;
+import GuildEventRsvpUtils from "GuildEventRsvpUtils" /* 9361 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -21,7 +21,7 @@ let metroImportDefault;
 let obj2;
 let obj3;
 let tmp;
-const GuildScheduledEventModalActionCreators = tmp(9350);
+const GuildScheduledEventModalActionCreators = tmp(9351);
 const View = react_native.View;
 const constants = GuildScheduledEventsConstants.GuildScheduledEventUserResponses;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -50,8 +50,8 @@ export default function GuildEventRsvpPickerActionSheet(event) {
   let closure_5;
   let tmp = closure_9();
   let tmp3 = dependencyMap;
-  [defaultValue, tmp6] = defaultValue.useState(event(9360).ResponseOptions.SERIES);
-  let obj = event(9360);
+  [defaultValue, tmp6] = defaultValue.useState(event(9361).ResponseOptions.SERIES);
+  let obj = event(9361);
   const existingRsvp = obj.getExistingRsvp(event.id, null);
   let response;
   if (existingRsvp != null) {
@@ -80,7 +80,7 @@ export default function GuildEventRsvpPickerActionSheet(event) {
     })
   };
   const TableRadioGroup = tmp2(7112).TableRadioGroup;
-  const tmp2Result = event(9360);
+  const tmp2Result = event(9361);
   responseOptions = tmp2Result.getResponseOptions();
   items = [closure_7(TableRadioGroup, obj4), ];
   const obj5 = { style: tmp.buttonWrapper, children: closure_7(Button, obj6) };

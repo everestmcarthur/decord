@@ -1,16 +1,16 @@
-// Module ID: 15333
-// Function ID: 15334
+// Module ID: 15337
+// Function ID: 15338
 // Name: useConjureProjectInteractiveTargets
-// Dependencies: [32, 19, 8053, 8009, 8065, 8006, 11052, 5581, 8012, 504, 11061, 11154, 1114, 4499, 5405, 2]
+// Dependencies: [32, 19, 8053, 8009, 8065, 8006, 9312, 5581, 8012, 504, 11061, 11154, 1114, 4499, 5405, 2]
 // Exports: getConjureInteractiveTargetLabel, resolveActiveFrameTarget, useConjureSurfaceOrderDraft
 
-// Module 15333 (useConjureProjectInteractiveTargets)
+// Module 15337 (useConjureProjectInteractiveTargets)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import conjurePreviewTargets from "conjurePreviewTargets" /* 8012 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8053 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 11052 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 9312 */;
 import conjurePreviewConnection from "conjurePreviewConnection" /* 11154 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

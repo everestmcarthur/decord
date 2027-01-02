@@ -1,19 +1,19 @@
-// Module ID: 13605
-// Function ID: 13606
+// Module ID: 13614
+// Function ID: 13615
 // Name: CheckpointFriendsStatsScreen
-// Dependencies: [32, 19, 17, 5399, 13319, 6339, 13330, 21, 575, 5398, 13562, 504, 13606, 13607, 13552, 5599, 6709, 13608, 1662, 1503, 13610, 13554, 1114, 3715, 13371, 13611, 3683, 13612, 2]
+// Dependencies: [32, 19, 17, 5399, 13330, 6339, 13341, 21, 575, 5398, 13571, 504, 13615, 13616, 13561, 5599, 6709, 13617, 1662, 1503, 13619, 13563, 1114, 3715, 13380, 13620, 3683, 13621, 2]
 // Exports: default
 
-// Module 13605 (CheckpointFriendsStatsScreen)
+// Module 13614 (CheckpointFriendsStatsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CheckpointConstants from "CheckpointConstants" /* 6339 */;
-import useIsCheckpointWide from "useIsCheckpointWide" /* 13562 */;
+import useIsCheckpointWide from "useIsCheckpointWide" /* 13571 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CheckpointStore from "CheckpointStore" /* 13319 */;
-import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13330 */;
+import CheckpointStore from "CheckpointStore" /* 13330 */;
+import CheckpointTransitionConstants from "CheckpointTransitionConstants" /* 13341 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -326,7 +326,7 @@ export default function CheckpointFriendsStatsScreen(arg0) {
       }
       tmp36Result7 = tmp36Result6;
     } else {
-      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "exports" };
+      const obj25 = { animationState, sidekickUser: user3, firstUser: tmp12, secondUser: tmp13, twoFriends: stateFromStores.length < 2, isReducedMotion: stateFromStores2, artboardFrame: "error" };
       user3 = undefined;
       const tmp23Result16 = width(height[20]);
       if (stateFromStores1 != null) {

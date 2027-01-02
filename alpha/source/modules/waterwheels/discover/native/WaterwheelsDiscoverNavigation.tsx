@@ -1,12 +1,12 @@
-// Module ID: 15893
-// Function ID: 15894
+// Module ID: 15897
+// Function ID: 15898
 // Name: WaterwheelsDiscoverNavigation
-// Dependencies: [5768, 1071, 9186, 15894, 9205, 2]
+// Dependencies: [5768, 1071, 9186, 15898, 9205, 2]
 // Exports: leaveWaterwheelsDiscover, selectWaterwheelsDiscover, selectWaterwheelsDiscoverFromGuildsBar
 
-// Module 15893 (WaterwheelsDiscoverNavigation)
+// Module 15897 (WaterwheelsDiscoverNavigation)
 import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9186 */;
-import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 15894 */;
+import transitionGuildsBarToGuildOrOpenSelectedChannelDefault from "transitionGuildsBarToGuildOrOpenSelectedChannel" /* 15898 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

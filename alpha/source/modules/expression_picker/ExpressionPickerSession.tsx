@@ -1,10 +1,10 @@
-// Module ID: 11743
-// Function ID: 11744
+// Module ID: 11754
+// Function ID: 11755
 // Name: ExpressionPickerSession
 // Dependencies: [19, 1230, 1071, 1273, 5786, 2]
 // Exports: beginExpressionPickerSession, getExpressionPickerSessionId, getSearchResultSelectedPayload, getSearchSessionPayload, recordExpressionPickerSearch, recordExpressionPickerSelection, recordExpressionPickerTab, setExpressionPickerCloseReason, useExpressionPickerSession
 
-// Module 11743 (ExpressionPickerSession)
+// Module 11754 (ExpressionPickerSession)
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import v1 from "v1" /* 1273 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5786 */;

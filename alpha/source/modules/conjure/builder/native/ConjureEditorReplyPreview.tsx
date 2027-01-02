@@ -1,19 +1,18 @@
-// Module ID: 19689
-// Function ID: 19690
+// Module ID: 19699
+// Function ID: 19700
 // Name: ConjureEditorReplyPreview
-// Dependencies: [32, 19, 17, 7981, 21, 5398, 575, 11204, 7982, 11488, 1662, 1114, 4499, 5926, 504, 7998, 5405, 2]
+// Dependencies: [32, 19, 17, 7981, 21, 5398, 575, 11204, 7982, 11485, 1662, 1114, 4499, 5926, 504, 7998, 5405, 2]
 // Exports: default
 
-// Module 19689 (ConjureEditorReplyPreview)
+// Module 19699 (ConjureEditorReplyPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import conjureFileMentions from "conjureFileMentions" /* 11204 */;
-import conjureMentions from "conjureMentions" /* 11488 */;
+import conjureMentions from "conjureMentions" /* 11485 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -53,45 +52,53 @@ function isSettledReadableAssistantMessage(role) {
   }
   return turnSettledResult;
 }
-function ReplyToast(bottomOffset) {
+function ReplyBubble(depthFromNewest) {
   let intl;
   let item;
   let onOpenChat;
-  ({ item, onOpenChat } = bottomOffset);
-  const tmp = closure_9(bottomOffset.bottomOffset);
+  depthFromNewest = depthFromNewest.depthFromNewest;
+  let newest;
+  ({ item, onOpenChat } = depthFromNewest);
+  const tmp = closure_10(depthFromNewest.bottomOffset);
   let closure_0 = tmp;
   const obj = conjureMentions;
   const conjureMentionNames = obj.useConjureMentionNames(item.text);
+  if (0 === depthFromNewest) {
+    newest = tmp.newest;
+  } else {
+    newest = 1 === depthFromNewest ? tmp.olderOne : tmp.olderTwo;
+  }
   const View = _modDef1662.View;
-  const FadeInDown = _mod1662.FadeInDown;
-  const FadeOutDown = _mod1662.FadeOutDown;
+  const FadeInDown = tmp2(1662).FadeInDown;
+  const FadeOutDown = tmp2(1662).FadeOutDown;
   ({
     onPress: onOpenChat,
     accessibilityRole: "button",
     accessibilityLabel: conjureMentionNames,
     accessibilityHint: intl.string(_modDef4499.Xgqbtc),
     style(pressed) {
-      let toastPressed = pressed.pressed;
-      const items = [closure_0.toast, ];
-      if (toastPressed) {
-        toastPressed = closure_0.toastPressed;
+      let bubblePressed = pressed.pressed;
+      const items = [closure_0.bubble, newest, ];
+      if (bubblePressed) {
+        bubblePressed = closure_0.bubblePressed;
       }
-      items[1] = toastPressed;
+      items[2] = bubblePressed;
       return items;
     },
     children: null
   });
-  intl = intl2.intl;
-  return <View entering={FadeInDown.duration(180)} exiting={FadeOutDown.duration(140)} layout={_mod1662.LinearTransition} style={tmp.toastWrap}>{null}</View>;
+  intl = tmp2(1114).intl;
+  return <View entering={FadeInDown.duration(180)} exiting={FadeOutDown.duration(140)} layout={_mod1662.LinearTransition} style={tmp.bubbleWrap}>{null}</View>;
 }
 ({ Pressable: hasOwnProperty, View: metroRequire } = react_native);
 const jsx = Fragment.jsx;
-let closure_9 = createStyles.createStyles((bottom) => {
+let closure_9 = [1, 0.78, 0.56];
+let closure_10 = createStyles.createStyles((bottom) => {
   let obj2;
   let rect;
-  const obj = { stack: rect, toastWrap: { width: "100%" }, toastPressed: { opacity: 0.85 }, toast: obj2 };
-  rect = { position: "absolute", left: nativeDefault.space.PX_32, right: nativeDefault.space.PX_32, bottom, alignItems: "center" };
-  obj2 = { width: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGH, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE, borderRadius: nativeDefault.radii.lg, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_10 };
+  const obj = { stack: rect, bubbleWrap: { maxWidth: "100%", alignItems: "center" }, bubblePressed: { opacity: 0.85 }, bubble: obj2, newest: obj3, olderOne: { opacity: closure_9[1] }, olderTwo: { opacity: closure_9[2] } };
+  rect = { position: "absolute", left: nativeDefault.space.PX_32, right: nativeDefault.space.PX_32, bottom, alignItems: "center", gap: nativeDefault.space.PX_6 };
+  obj2 = { maxWidth: "100%", backgroundColor: nativeDefault.colors.BACKGROUND_BRAND, borderRadius: nativeDefault.radii.lg, paddingHorizontal: nativeDefault.space.PX_12, paddingVertical: nativeDefault.space.PX_10 };
   const merged = Object.assign(nativeDefault.shadows.SHADOW_MEDIUM);
   return obj;
 });
@@ -107,9 +114,10 @@ export default function ConjureEditorReplyPreview(projectId) {
   let id;
   let num;
   let first;
+  let memo;
   let ref;
-  let closure_11;
-  let tmp = first(bottomOffset);
+  let closure_12;
+  let tmp = memo(bottomOffset);
   let obj = projectId(hidden[14]);
   let items = [id];
   let items1 = [projectId];
@@ -120,7 +128,7 @@ export default function ConjureEditorReplyPreview(projectId) {
   const stateFromStores1 = obj3.useStateFromStores(items2, () => ConjureChatStore.getTurnSummary(projectId), items3);
   const obj4 = projectId(hidden[15]);
   const isConjureProjectUnread = obj4.useIsConjureProjectUnread(projectId);
-  let findLastResult = stateFromStores.findLast(closure_11);
+  let findLastResult = stateFromStores.findLast(closure_12);
   id = undefined;
   if (findLastResult != null) {
     id = findLastResult.id;
@@ -164,10 +172,10 @@ export default function ConjureEditorReplyPreview(projectId) {
       let items4 = [hidden, isConjureProjectUnread, stateFromStores, , , ];
       ({ seenId: arr5[3], summaryNonce: arr5[4] } = first);
       items4[5] = stateFromStores1;
-      const memo = obj5.useMemo(() => {
+      memo = obj5.useMemo(() => {
         let items;
         let str10;
-        const f122123 = (role) => "user" === role.role;
+        const f122247 = (role) => "user" === role.role;
         const tmp = hidden;
         if (tmp) {
           items = [];
@@ -184,7 +192,7 @@ export default function ConjureEditorReplyPreview(projectId) {
             } else {
               found = items1;
               if (isConjureProjectUnread) {
-                const substr1 = arr.slice(arr.findLastIndex(f122123) + 1);
+                const substr1 = arr.slice(arr.findLastIndex(f122247) + 1);
                 let found1 = substr1.filter(isReadableAssistantMessage);
                 const tmp9 = isReadableAssistantMessage;
                 if (found1.length <= 0) {
@@ -204,7 +212,7 @@ export default function ConjureEditorReplyPreview(projectId) {
           } else {
             found = items1;
             if (isConjureProjectUnread) {
-              const substr2 = arr.slice(arr.findLastIndex(f122123) + 1);
+              const substr2 = arr.slice(arr.findLastIndex(f122247) + 1);
               let found2 = substr2.filter(isReadableAssistantMessage);
               const tmp6 = isReadableAssistantMessage;
               if (found2.length <= 0) {
@@ -222,7 +230,7 @@ export default function ConjureEditorReplyPreview(projectId) {
             }
           }
           if (found.length > 0) {
-            const substr3 = found.slice(-1);
+            const substr3 = found.slice(-3);
             items = substr3.map((id) => {
               let str5;
               const obj = { id: id.id, text: str5.trim() };
@@ -260,21 +268,21 @@ export default function ConjureEditorReplyPreview(projectId) {
       if (memo.length > 0) {
         tmp14 = memo[memo.length - 1];
       }
-      closure_11 = tmp14;
+      closure_12 = tmp14;
       let items5 = [tmp14];
       const effect = obj5.useEffect(() => {
-        const tmp2 = null != closure_11 && tmp.id !== ref.current;
+        const tmp2 = null != closure_12 && tmp.id !== ref.current;
         if (tmp2) {
-          ref.current = closure_11.id;
+          ref.current = closure_12.id;
           const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
           const announce = AccessibilityAnnouncer.announce;
           const obj = conjureMentions;
-          announce(obj.withConjureMentionNames(closure_11.text), "polite");
+          announce(obj.withConjureMentionNames(closure_12.text), "polite");
         }
       }, items5);
       let tmp16 = null;
       if (0 !== memo.length) {
-        const obj2 = { style: tmp.stack, pointerEvents: "box-none", children: memo.map((item) => <ReplyToast key={arg0.id} item={arg0} bottomOffset={bottomOffset} onOpenChat={onOpenChat} />) };
+        const obj2 = { style: tmp.stack, pointerEvents: "box-none", children: memo.map((item, index) => <ReplyBubble key={arg0.id} item={arg0} depthFromNewest={memo.length - 1 - arg1} bottomOffset={bottomOffset} onOpenChat={onOpenChat} />) };
         tmp16 = num(isConjureProjectUnread, obj2);
       }
       return tmp16;

@@ -1,10 +1,10 @@
-// Module ID: 15552
-// Function ID: 15553
+// Module ID: 15556
+// Function ID: 15557
 // Name: getCoverImageFromActivity
 // Dependencies: [2153, 7973, 2]
 // Exports: default
 
-// Module 15552 (getCoverImageFromActivity)
+// Module 15556 (getCoverImageFromActivity)
 import Constants from "Constants" /* 2153 */;
 import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7973 */;
 import size from "module_2" /* 2 */;

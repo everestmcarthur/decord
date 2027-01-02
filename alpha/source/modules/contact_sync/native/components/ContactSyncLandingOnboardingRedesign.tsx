@@ -1,18 +1,18 @@
-// Module ID: 14327
-// Function ID: 14328
+// Module ID: 14331
+// Function ID: 14332
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6748, 21, 5398, 575, 7109, 6755, 6122, 14328, 5926, 1114, 5940, 14329, 14320, 2]
+// Dependencies: [5, 19, 17, 6748, 21, 5398, 575, 7109, 6755, 6122, 14332, 5926, 1114, 5940, 14333, 14324, 2]
 // Exports: default
 
-// Module 14327 (ContactSyncLandingOnboardingRedesign)
+// Module 14331 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6748 */;
 import NavigatorConstants from "NavigatorConstants" /* 7109 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 14320 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14328 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 14329 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 14324 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14332 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 14333 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -78,7 +78,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp10) {
         c2 = 3;

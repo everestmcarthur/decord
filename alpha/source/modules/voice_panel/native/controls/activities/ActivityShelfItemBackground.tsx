@@ -1,9 +1,9 @@
-// Module ID: 20599
-// Function ID: 20600
+// Module ID: 20612
+// Function ID: 20613
 // Name: ActivityShelfItemBackground
-// Dependencies: [32, 19, 21, 5398, 6877, 13744, 6122, 2]
+// Dependencies: [32, 19, 21, 5398, 6877, 13751, 6122, 2]
 
-// Module 20599 (ActivityShelfItemBackground)
+// Module 20612 (ActivityShelfItemBackground)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import NativeViewDefault from "NativeView" /* 6877 */;

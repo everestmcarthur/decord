@@ -1,10 +1,10 @@
-// Module ID: 12097
-// Function ID: 12098
+// Module ID: 12108
+// Function ID: 12109
 // Name: verifyGuildMembers
 // Dependencies: [32, 5981, 502, 5311, 1392, 5317, 1410, 572, 11241, 559, 6801, 5246, 2]
 // Exports: verifyGuildMembers
 
-// Module 12097 (verifyGuildMembers)
+// Module 12108 (verifyGuildMembers)
 import BackoffDefault from "Backoff" /* 559 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import Timers from "Timers" /* 5246 */;

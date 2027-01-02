@@ -1,19 +1,19 @@
-// Module ID: 17579
-// Function ID: 17580
+// Module ID: 17584
+// Function ID: 17585
 // Name: FamilyCenterActivityGiftRow
-// Dependencies: [19, 17, 21, 5398, 575, 8920, 17567, 17576, 17578, 5599, 17577, 5926, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8920, 17572, 17581, 17583, 5599, 17582, 5926, 2]
 // Exports: default
 
-// Module 17579 (FamilyCenterActivityGiftRow)
+// Module 17584 (FamilyCenterActivityGiftRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import useCollectiblesDataDefault from "useCollectiblesData" /* 8920 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17567 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17576 */;
-import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 17577 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17578 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17572 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17581 */;
+import FamilyCenterActivityItemPreviewDefault from "FamilyCenterActivityItemPreview" /* 17582 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17583 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

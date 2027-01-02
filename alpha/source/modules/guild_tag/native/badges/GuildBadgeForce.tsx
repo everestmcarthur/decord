@@ -1,13 +1,13 @@
-// Module ID: 16037
-// Function ID: 16038
+// Module ID: 16041
+// Function ID: 16042
 // Name: GuildBadgeForce
-// Dependencies: [19, 21, 1273, 16024, 8277, 2]
+// Dependencies: [19, 21, 1273, 16028, 8277, 2]
 // Exports: GuildBadgeForce
 
-// Module 16037 (GuildBadgeForce)
+// Module 16041 (GuildBadgeForce)
 import v1 from "v1" /* 1273 */;
 import inlineStyles from "inlineStyles" /* 8277 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 16024 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 16028 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

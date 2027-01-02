@@ -1,10 +1,10 @@
-// Module ID: 12259
-// Function ID: 12260
+// Module ID: 12270
+// Function ID: 12271
 // Name: ChannelSpoiler
-// Dependencies: [32, 19, 17, 5578, 5250, 5262, 12260, 21, 5398, 575, 504, 6023, 12261, 5970, 6801, 5544, 6921, 5926, 1114, 5925, 6890, 7032, 12258, 6063, 2]
+// Dependencies: [32, 19, 17, 5578, 5250, 5262, 12271, 21, 5398, 575, 504, 6023, 12272, 5970, 6801, 5544, 6921, 5926, 1114, 5925, 6890, 7032, 12269, 6063, 2]
 // Exports: default
 
-// Module 12259 (ChannelSpoiler)
+// Module 12270 (ChannelSpoiler)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
@@ -12,8 +12,8 @@ import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 *
 import useChannelNameDefault from "useChannelName" /* 6023 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6801 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6890 */;
-import GatedContentDefault from "GatedContent" /* 12258 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12260 */;
+import GatedContentDefault from "GatedContent" /* 12269 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12271 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -75,7 +75,7 @@ export default function ChannelSpoiler(channelId) {
     isVocalResult = stateFromStores1.isVocal();
   }
   dependencyMap = isVocalResult;
-  setControlsMode = obj4.useContext(tmp7(12261)).setControlsMode;
+  setControlsMode = obj4.useContext(tmp7(12272)).setControlsMode;
   const items2 = [, , , ];
   ({ guildId: arr3[0], channelId: arr3[1] } = channelId);
   items2[2] = setControlsMode;

@@ -1,11 +1,11 @@
-// Module ID: 20434
-// Function ID: 20435
+// Module ID: 20447
+// Function ID: 20448
 // Name: react-native
-// Dependencies: [16991, 2]
+// Dependencies: [16996, 2]
 // Exports: updateTheme
 
-// Module 20434 (react-native)
-import react_nativeDefault from "react-native" /* 16991 */;
+// Module 20447 (react-native)
+import react_nativeDefault from "react-native" /* 16996 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/native/updateTheme.tsx");

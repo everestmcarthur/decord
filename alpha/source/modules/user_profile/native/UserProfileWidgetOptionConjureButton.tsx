@@ -1,10 +1,10 @@
-// Module ID: 16537
-// Function ID: 16538
+// Module ID: 16542
+// Function ID: 16543
 // Name: UserProfileWidgetOptionConjureButton
 // Dependencies: [19, 17, 21, 5398, 575, 11361, 11172, 5926, 1114, 4499, 2]
 // Exports: default
 
-// Module 16537 (UserProfileWidgetOptionConjureButton)
+// Module 16542 (UserProfileWidgetOptionConjureButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

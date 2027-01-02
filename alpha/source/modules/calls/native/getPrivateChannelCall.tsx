@@ -1,12 +1,12 @@
-// Module ID: 10824
-// Function ID: 10825
+// Module ID: 10825
+// Function ID: 10826
 // Name: getPrivateChannelCall
-// Dependencies: [5591, 1071, 9326, 8667, 1114, 9502, 2]
+// Dependencies: [5591, 1071, 9327, 8667, 1114, 9503, 2]
 // Exports: default
 
-// Module 10824 (getPrivateChannelCall)
+// Module 10825 (getPrivateChannelCall)
 import Constants from "Constants" /* 1071 */;
-import CallsUtils from "CallsUtils" /* 9502 */;
+import CallsUtils from "CallsUtils" /* 9503 */;
 import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 11030
-// Function ID: 11031
+// Module ID: 11031
+// Function ID: 11032
 // Name: useConjureRemixPermissions
-// Dependencies: [5, 32, 19, 2174, 5552, 504, 11031, 7836, 7990, 7993, 2]
+// Dependencies: [5, 32, 19, 2174, 5552, 504, 11032, 7836, 7990, 7993, 2]
 // Exports: default
 
-// Module 11030 (useConjureRemixPermissions)
+// Module 11031 (useConjureRemixPermissions)
 import conjureBotPermissions from "conjureBotPermissions" /* 7993 */;
-import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 11031 */;
+import conjureRemixApprovablePermissions from "conjureRemixApprovablePermissions" /* 11032 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -58,7 +58,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -102,7 +102,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c3 = 0;
               }
               c5 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp14) {
             if (0 === c3) {
@@ -160,7 +160,7 @@ export default function useConjureRemixPermissions(arg0) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c2;
@@ -202,7 +202,7 @@ export default function useConjureRemixPermissions(arg0) {
                 c2 = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp13) {
             if (0 === c2) {

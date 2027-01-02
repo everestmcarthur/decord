@@ -1,10 +1,10 @@
-// Module ID: 15266
-// Function ID: 15267
+// Module ID: 15270
+// Function ID: 15271
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 5254, 6243, 1071, 5255, 21, 5398, 575, 5974, 7032, 1114, 1189, 7625, 9493, 6874, 504, 7893, 8421, 5926, 13253, 15267, 15268, 5935, 1259, 2027, 8184, 7896, 6079, 13881, 15269, 8207, 5940, 7791, 6869, 2]
+// Dependencies: [5, 32, 19, 17, 5254, 6243, 1071, 5255, 21, 5398, 575, 5974, 7032, 1114, 1189, 7625, 9494, 6874, 504, 7893, 8421, 5926, 13264, 15271, 15272, 5935, 1259, 2027, 8184, 7896, 6079, 13888, 15273, 8207, 5940, 7791, 6869, 2]
 // Exports: default
 
-// Module 15266 (StartStageChannelModal)
+// Module 15270 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,7 +19,7 @@ import Pressables from "Pressables" /* 7032 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7625 */;
 import HotspotStore2 from "HotspotStore" /* 7893 */;
 import _mod8421 from "module_8421" /* 8421 */;
-import StageSparkleDefault from "StageSparkle" /* 9493 */;
+import StageSparkleDefault from "StageSparkle" /* 9494 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -201,7 +201,7 @@ export default function StartStageChannelModal(arg0) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -291,7 +291,7 @@ export default function StartStageChannelModal(arg0) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp61) {
           if (0 === c3) {
             c5 = 3;

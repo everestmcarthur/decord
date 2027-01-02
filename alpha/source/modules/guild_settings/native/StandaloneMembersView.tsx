@@ -1,18 +1,18 @@
-// Module ID: 19604
-// Function ID: 19605
+// Module ID: 19629
+// Function ID: 19630
 // Name: StandaloneMembersView
-// Dependencies: [19, 17, 21, 5398, 575, 9303, 10820, 1509, 1637, 9448, 7051, 1114, 19605, 13205, 13218, 13224, 7535, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9303, 10821, 1509, 1637, 9449, 7051, 1114, 19630, 13216, 13229, 13235, 7535, 2]
 // Exports: default
 
-// Module 19604 (StandaloneMembersView)
+// Module 19629 (StandaloneMembersView)
 import nativeDefault from "native" /* 575 */;
 import useActiveTheme from "useActiveTheme" /* 9303 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9448 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
-import GuildSettingsModalMemberEdit from "GuildSettingsModalMemberEdit" /* 13205 */;
-import KickConfirmDefault from "KickConfirm" /* 13218 */;
-import BanConfirmDefault from "BanConfirm" /* 13224 */;
-import GuildSettingsModalMembersWithTabsDefault from "GuildSettingsModalMembersWithTabs" /* 19605 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9449 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10821 */;
+import GuildSettingsModalMemberEdit from "GuildSettingsModalMemberEdit" /* 13216 */;
+import KickConfirmDefault from "KickConfirm" /* 13229 */;
+import BanConfirmDefault from "BanConfirm" /* 13235 */;
+import GuildSettingsModalMembersWithTabsDefault from "GuildSettingsModalMembersWithTabs" /* 19630 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

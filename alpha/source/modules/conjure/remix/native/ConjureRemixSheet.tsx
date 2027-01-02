@@ -1,10 +1,10 @@
-// Module ID: 11022
-// Function ID: 11023
+// Module ID: 11023
+// Function ID: 11024
 // Name: ConjureRemixSheet
-// Dependencies: [5, 32, 19, 17, 5552, 21, 5398, 575, 8217, 11023, 11027, 7990, 504, 11029, 1114, 4499, 5407, 11030, 1662, 9067, 11024, 5835, 11032, 11343, 11356, 11346, 11357, 5952, 11345, 7877, 11358, 7791, 5940, 11325, 5926, 11359, 11559, 11549, 7621, 11560, 2]
+// Dependencies: [5, 32, 19, 17, 5552, 21, 5398, 575, 8217, 11024, 11028, 7990, 504, 11030, 1114, 4499, 5407, 11031, 1662, 9067, 11025, 5835, 11033, 11343, 11356, 11346, 11357, 5952, 11345, 7877, 11358, 7791, 5940, 11325, 5926, 11359, 11570, 11560, 7621, 11571, 2]
 // Exports: default
 
-// Module 11022 (ConjureRemixSheet)
+// Module 11023 (ConjureRemixSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -12,9 +12,9 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import timing_timing from "timing/timing" /* 5952 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import ExpressiveGradient2 from "ExpressiveGradient" /* 8217 */;
-import ConjureRemix from "ConjureRemix" /* 11024 */;
-import conjureCopyDefaultName from "conjureCopyDefaultName" /* 11029 */;
-import openConjureDestination from "openConjureDestination" /* 11032 */;
+import ConjureRemix from "ConjureRemix" /* 11025 */;
+import conjureCopyDefaultName from "conjureCopyDefaultName" /* 11030 */;
+import openConjureDestination from "openConjureDestination" /* 11033 */;
 import conjureCopyPlan from "conjureCopyPlan" /* 11346 */;
 import conjureTarget from "conjureTarget" /* 11357 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -32,7 +32,7 @@ let c10;
 let c9;
 let metroImportAll;
 let tmp2;
-const useConjureRemixDestination = tmp2(11023);
+const useConjureRemixDestination = tmp2(11024);
 function SheetGradientBackground(arg0) {
   let ExpressiveGradient;
   let obj2;
@@ -433,7 +433,7 @@ export default function ConjureRemixSheet(project) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -496,7 +496,7 @@ export default function ConjureRemixSheet(project) {
             }
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp28) {
           c4 = 3;
           throw tmp28;

@@ -1,8 +1,8 @@
-// Module ID: 17748
-// Function ID: 17749
+// Module ID: 17753
+// Function ID: 17754
 // Dependencies: [2]
 
-// Module 17748
+// Module 17753
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/_3d_orbs.mov.js");

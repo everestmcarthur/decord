@@ -1,9 +1,9 @@
-// Module ID: 16992
-// Function ID: 16993
+// Module ID: 16997
+// Function ID: 16998
 // Name: SystemTelecomManager
-// Dependencies: [5, 32, 17, 5981, 5253, 502, 5250, 2140, 5595, 5340, 5302, 1392, 5591, 5596, 1071, 5603, 3, 16993, 572, 16994, 1259, 5786, 7862, 6240, 11, 8194, 5753, 11712, 1273, 16995, 6023, 8192, 1383, 2130, 2]
+// Dependencies: [5, 32, 17, 5981, 5253, 502, 5250, 2140, 5595, 5340, 5302, 1392, 5591, 5596, 1071, 5603, 3, 16998, 572, 16999, 1259, 5786, 7862, 6240, 11, 8194, 5753, 11723, 1273, 17000, 6023, 8192, 1383, 2130, 2]
 
-// Module 16992 (SystemTelecomManager)
+// Module 16997 (SystemTelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
@@ -19,9 +19,9 @@ import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators"
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8192 */;
 import CallActionCreatorsDefault from "CallActionCreators" /* 8194 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11712 */;
-import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16994 */;
-import SystemTelecomUtils from "SystemTelecomUtils" /* 16995 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11723 */;
+import SystemTelecomPlatform from "SystemTelecomPlatform" /* 16999 */;
+import SystemTelecomUtils from "SystemTelecomUtils" /* 17000 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
@@ -36,7 +36,7 @@ import VoiceStateStore from "VoiceStateStore" /* 5591 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5596 */;
 import Constants_mod from "Constants" /* 1071 */;
 import Constants_mod2 from "Constants" /* 5603 */;
-import react_native2 from "react-native" /* 16993 */;
+import react_native2 from "react-native" /* 16998 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 
@@ -269,7 +269,7 @@ class SystemTelecomManager {
         obj.call(channelId, c2, true);
         selectChannel();
       }
-      await "JSON";
+      await "Icon";
       v0 = 0;
       ({ handle: c0, video: c1 } = closure_0);
       selectChannel = function selectChannel() {
@@ -279,7 +279,7 @@ class SystemTelecomManager {
           const privateChannel = obj.selectPrivateChannel(channel.id);
         }
       };
-      return "formatToPlainString";
+      return "Set";
     });
     obj.handleSystemStartCall = function() {
       return closure_0(...arguments);
@@ -579,7 +579,7 @@ class SystemTelecomManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -642,7 +642,7 @@ class SystemTelecomManager {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp26) {
           if (0 === c3) {
             c5 = 3;

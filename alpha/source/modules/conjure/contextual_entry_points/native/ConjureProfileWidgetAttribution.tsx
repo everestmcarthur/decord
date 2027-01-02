@@ -1,16 +1,16 @@
-// Module ID: 15655
-// Function ID: 15656
+// Module ID: 15659
+// Function ID: 15660
 // Name: ConjureProfileWidgetAttribution
-// Dependencies: [19, 17, 5836, 5552, 7888, 21, 5398, 575, 5947, 7822, 11360, 9927, 14499, 5835, 5940, 11172, 1114, 11351, 4499, 13092, 11359, 2]
+// Dependencies: [19, 17, 5836, 5552, 7888, 21, 5398, 575, 5947, 7822, 11360, 9928, 14503, 5835, 5940, 11172, 1114, 11351, 4499, 13103, 11359, 2]
 // Exports: default
 
-// Module 15655 (ConjureProfileWidgetAttribution)
+// Module 15659 (ConjureProfileWidgetAttribution)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Constants from "Constants" /* 7888 */;
 import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11351 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13092 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13103 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import Fragment from "Fragment" /* 21 */;

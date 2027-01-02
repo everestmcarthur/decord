@@ -1,10 +1,10 @@
-// Module ID: 16524
-// Function ID: 16525
+// Module ID: 16528
+// Function ID: 16529
 // Name: AvailableWidgetFooter
-// Dependencies: [5, 19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8646, 11360, 9927, 5490, 11361, 2128, 5926, 1114, 4499, 5978, 5599, 6122, 1419, 9205, 5835, 5940, 9768, 2]
+// Dependencies: [5, 19, 17, 5399, 5329, 5311, 7888, 21, 5398, 575, 504, 8646, 11360, 9928, 5490, 11361, 2128, 5926, 1114, 4499, 5978, 5599, 6122, 1419, 9205, 5835, 5940, 9769, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16524 (AvailableWidgetFooter)
+// Module 16528 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -16,7 +16,7 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import Constants from "Constants" /* 7888 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9768 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9769 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -60,7 +60,7 @@ function CreatorLine(creator) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -89,7 +89,7 @@ function CreatorLine(creator) {
           } else {
             value.default({ surface: "profile_widget", guildId: null });
             c0 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp7) {
           c0 = 3;
@@ -126,7 +126,7 @@ function CreatorLine(creator) {
   const tmpResult4 = tmp(8646);
   const isRoleStyleAndRoleColorsEligibleForERC = tmpResult4.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const tmp12 = guildId(11360)(null, "AvailableWidgetFooter");
-  const tmpResult5 = tmp(9927);
+  const tmpResult5 = tmp(9928);
   dependencyMap = tmpResult5.useIsConjureMobileEnabled(tmp12, "AvailableWidgetFooter");
   const Text = tmp(5926).Text;
   const intl = tmp(1114).intl;

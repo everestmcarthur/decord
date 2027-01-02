@@ -1,15 +1,15 @@
-// Module ID: 11425
-// Function ID: 11426
+// Module ID: 11422
+// Function ID: 11423
 // Name: ChannelUploadPreviewActionSheet
-// Dependencies: [19, 8450, 8457, 21, 11426, 11427, 38, 6736, 11428, 7862, 10185, 11466, 2]
+// Dependencies: [19, 8450, 8457, 21, 11423, 11424, 38, 6736, 11425, 7862, 10186, 11463, 2]
 // Exports: default
 
-// Module 11425 (ChannelUploadPreviewActionSheet)
+// Module 11422 (ChannelUploadPreviewActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
 import DraftStore from "DraftStore" /* 8450 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11466 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10186 */;
+import AddImageDescriptionModalActionCreators from "AddImageDescriptionModalActionCreators" /* 11463 */;
 import react from "react" /* 19 */;
 import UploadAttachmentStore from "UploadAttachmentStore" /* 8457 */;
 import size from "module_2" /* 2 */;

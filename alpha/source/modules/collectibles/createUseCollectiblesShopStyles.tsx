@@ -1,10 +1,10 @@
-// Module ID: 10633
-// Function ID: 10634
+// Module ID: 10634
+// Function ID: 10635
 // Name: createUseCollectiblesShopStyles
 // Dependencies: [32, 5399, 8985, 8533, 563, 2]
 // Exports: default
 
-// Module 10633 (createUseCollectiblesShopStyles)
+// Module 10634 (createUseCollectiblesShopStyles)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import _modDef8533 from "module_8533" /* 8533 */;
 import UserProfileGradientUtils from "UserProfileGradientUtils" /* 8985 */;

@@ -1,14 +1,14 @@
-// Module ID: 13257
-// Function ID: 13258
+// Module ID: 13268
+// Function ID: 13269
 // Name: AutomatedUnderageAppealModalActionCreators
-// Dependencies: [5, 8214, 6062, 21, 13255, 572, 8238, 6063, 8208, 5974, 8250, 2128, 2]
+// Dependencies: [5, 8214, 6062, 21, 13266, 572, 8238, 6063, 8208, 5974, 8250, 2128, 2]
 
-// Module 13257 (AutomatedUnderageAppealModalActionCreators)
+// Module 13268 (AutomatedUnderageAppealModalActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeVerificationConstants from "AgeVerificationConstants" /* 6062 */;
 import SafetyHubConstants from "SafetyHubConstants" /* 8214 */;
-import SafetyHubActionCreators from "SafetyHubActionCreators" /* 13255 */;
+import SafetyHubActionCreators from "SafetyHubActionCreators" /* 13266 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -106,7 +106,7 @@ let obj = {
               }), obj8, closure_1_5);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp23) {
           c3 = 3;

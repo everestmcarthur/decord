@@ -1,12 +1,12 @@
-// Module ID: 21089
-// Function ID: 21090
+// Module ID: 21102
+// Function ID: 21103
 // Name: SoundboardSoundEditModalRootScreen
-// Dependencies: [5, 32, 19, 17, 6911, 1395, 21, 5398, 575, 21090, 21091, 9085, 5935, 1150, 9046, 1509, 7511, 21084, 12518, 6080, 6116, 7051, 8094, 1114, 21092, 7136, 5926, 7032, 12124, 7799, 1419, 9725, 15054, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 6911, 1395, 21, 5398, 575, 21103, 21104, 9085, 5935, 1150, 9046, 1509, 7511, 21097, 12529, 6080, 6116, 7051, 8094, 1114, 21105, 7136, 5926, 7032, 12135, 7799, 1419, 9726, 15058, 5940, 2]
 // Exports: default
 
-// Module 21089 (SoundboardSoundEditModalRootScreen)
+// Module 21102 (SoundboardSoundEditModalRootScreen)
 import nativeDefault from "native" /* 575 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12124 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 12135 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -164,7 +164,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           while (true) {
@@ -240,7 +240,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 c6 = 0;
                 closure_1.return();
                 c8 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
               let _decodeURI = decodeURI;
               decodeURI(closure_0.replace(/^file:\/\//, ""));
@@ -273,7 +273,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
                 }
               }
               c8 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
         }
@@ -302,7 +302,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;
@@ -423,7 +423,7 @@ export default function SoundboardSoundEditModalRootScreen(localSource) {
           }
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp83) {
         closure_4 = tmp83;
         if (0 === c5) {

@@ -1,16 +1,16 @@
-// Module ID: 20519
-// Function ID: 20520
+// Module ID: 20532
+// Function ID: 20533
 // Name: FramePanelController
-// Dependencies: [19, 2174, 5579, 5580, 5582, 21, 504, 12321, 10110, 20493, 20520, 2]
+// Dependencies: [19, 2174, 5579, 5580, 5582, 21, 504, 12332, 10111, 20506, 20533, 2]
 // Exports: default
 
-// Module 20519 (FramePanelController)
+// Module 20532 (FramePanelController)
 import Fragment from "Fragment" /* 21 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12321 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20520 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10111 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 12332 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20533 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import FramesStore from "FramesStore" /* 5579 */;
@@ -77,6 +77,6 @@ export default function FramePanelController(children) {
       }
     }
   }, items1);
-  const BaseActivityPanelController = mainFrameId(20493).BaseActivityPanelController;
+  const BaseActivityPanelController = mainFrameId(20506).BaseActivityPanelController;
   return <BaseActivityPanelController context={FramePanelStateContextDefault} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={null != mainFrameId} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={callback}>{children}</BaseActivityPanelController>;
 };

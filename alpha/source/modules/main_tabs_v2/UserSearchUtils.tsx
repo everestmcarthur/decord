@@ -1,14 +1,14 @@
-// Module ID: 10020
-// Function ID: 10021
+// Module ID: 10021
+// Function ID: 10022
 // Name: UserSearchUtils
-// Dependencies: [10021, 5311, 5340, 1071, 2162, 5599, 2]
+// Dependencies: [10022, 5311, 5340, 1071, 2162, 5599, 2]
 // Exports: cleanString, getNames, getRelationshipType
 
-// Module 10020 (UserSearchUtils)
+// Module 10021 (UserSearchUtils)
 import Constants from "Constants" /* 1071 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
-import FriendSuggestionStore from "FriendSuggestionStore" /* 10021 */;
+import FriendSuggestionStore from "FriendSuggestionStore" /* 10022 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import size from "module_2" /* 2 */;

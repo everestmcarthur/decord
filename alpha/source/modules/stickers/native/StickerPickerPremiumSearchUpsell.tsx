@@ -1,10 +1,10 @@
-// Module ID: 11886
-// Function ID: 11887
+// Module ID: 11897
+// Function ID: 11898
 // Name: StickerPickerPremiumSearchUpsell
-// Dependencies: [19, 1071, 1394, 21, 5398, 575, 7835, 10194, 10294, 10233, 10275, 1259, 2183, 11775, 1114, 8917, 2]
+// Dependencies: [19, 1071, 1394, 21, 5398, 575, 7835, 10195, 10295, 10234, 10276, 1259, 2183, 11786, 1114, 8917, 2]
 // Exports: default
 
-// Module 11886 (StickerPickerPremiumSearchUpsell)
+// Module 11897 (StickerPickerPremiumSearchUpsell)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

@@ -1,13 +1,13 @@
-// Module ID: 16077
-// Function ID: 16078
+// Module ID: 16081
+// Function ID: 16082
 // Name: GameOrganizationInviteList
-// Dependencies: [19, 21, 5398, 575, 7519, 16078, 7793, 1189, 1114, 2]
+// Dependencies: [19, 21, 5398, 575, 7519, 16082, 7793, 1189, 1114, 2]
 // Exports: default
 
-// Module 16077 (GameOrganizationInviteList)
+// Module 16081 (GameOrganizationInviteList)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationInviteRowDefault from "GameOrganizationInviteRow" /* 16078 */;
+import GameOrganizationInviteRowDefault from "GameOrganizationInviteRow" /* 16082 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

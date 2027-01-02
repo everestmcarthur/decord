@@ -1,10 +1,10 @@
-// Module ID: 14811
-// Function ID: 14812
+// Module ID: 14815
+// Function ID: 14816
 // Name: UserSettingsPremiumGifting
-// Dependencies: [32, 19, 17, 9096, 2188, 8571, 1071, 1394, 21, 5398, 575, 7114, 10456, 1509, 1637, 504, 14812, 12, 6154, 10459, 9830, 8981, 14814, 14815, 10564, 8574, 10461, 9101, 7527, 7531, 10328, 6122, 14816, 5926, 1114, 14817, 14823, 2999, 14827, 14839, 14842, 14844, 10490, 7533, 3031, 14845, 6868, 2]
+// Dependencies: [32, 19, 17, 9096, 2188, 8571, 1071, 1394, 21, 5398, 575, 7114, 10457, 1509, 1637, 504, 14816, 12, 6154, 10460, 9831, 8981, 14818, 14819, 10565, 8574, 10462, 9101, 7527, 7531, 10329, 6122, 14820, 5926, 1114, 14821, 14827, 2999, 14831, 14843, 14846, 14848, 10491, 7533, 3031, 14849, 6868, 2]
 // Exports: default
 
-// Module 14811 (UserSettingsPremiumGifting)
+// Module 14815 (UserSettingsPremiumGifting)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import GiftCodeUtils from "GiftCodeUtils" /* 6154 */;
@@ -12,11 +12,11 @@ import TableRowGroup from "TableRowGroup" /* 7114 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7531 */;
 import EntitlementActionCreators from "EntitlementActionCreators" /* 8574 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10328 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10461 */;
-import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14812 */;
-import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14817 */;
-import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14827 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10329 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10462 */;
+import GiftedSubscriptionUtils from "GiftedSubscriptionUtils" /* 14816 */;
+import OutboundPromotionCardDefault from "OutboundPromotionCard" /* 14821 */;
+import EntitlementGiftGroupCardDefault from "EntitlementGiftGroupCard" /* 14831 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

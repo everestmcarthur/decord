@@ -1,16 +1,16 @@
-// Module ID: 16374
-// Function ID: 16375
+// Module ID: 16378
+// Function ID: 16379
 // Name: ConjureBotProfileFooter
-// Dependencies: [32, 19, 17, 5836, 21, 5398, 575, 1383, 5964, 5835, 1637, 7822, 5431, 8984, 15404, 5947, 16375, 5940, 11172, 1114, 11351, 4499, 13092, 11359, 2]
+// Dependencies: [32, 19, 17, 5836, 21, 5398, 575, 1383, 5964, 5835, 1637, 7822, 5431, 8984, 15408, 5947, 16379, 5940, 11172, 1114, 11351, 4499, 13103, 11359, 2]
 // Exports: default
 
-// Module 16374 (ConjureBotProfileFooter)
+// Module 16378 (ConjureBotProfileFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11351 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13092 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 13103 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;

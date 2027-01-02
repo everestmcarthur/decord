@@ -1,13 +1,13 @@
-// Module ID: 11555
-// Function ID: 11556
+// Module ID: 11566
+// Function ID: 11567
 // Name: conjureRailActivity
-// Dependencies: [32, 19, 1234, 5577, 7981, 5552, 8006, 8066, 11552, 7999, 7998, 504, 2]
+// Dependencies: [32, 19, 1234, 5577, 7981, 5552, 8006, 8066, 11563, 7999, 7998, 504, 2]
 // Exports: isConjureProjectWorking, readConjureProjectPriority, useConjureRailTabActivity
 
-// Module 11555 (conjureRailActivity)
+// Module 11566 (conjureRailActivity)
 import conjureUnread from "conjureUnread" /* 7998 */;
 import conjureProjectMute from "conjureProjectMute" /* 7999 */;
-import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11552 */;
+import conjureHomeProjectOrder from "conjureHomeProjectOrder" /* 11563 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -102,9 +102,9 @@ export function readConjureProjectPriority(id) {
         let UNREAD;
         const tmpResult2 = conjureUnread;
         if (tmpResult2.getConjureProjectMentionCount(id) > 0) {
-          UNREAD = tmp(11552).ConjureProjectPriority.NEEDS_INPUT;
+          UNREAD = tmp(11563).ConjureProjectPriority.NEEDS_INPUT;
         } else {
-          UNREAD = tmp(11552).ConjureProjectPriority.UNREAD;
+          UNREAD = tmp(11563).ConjureProjectPriority.UNREAD;
         }
         IDLE = UNREAD;
       } else {
@@ -127,10 +127,10 @@ export function readConjureProjectPriority(id) {
             publishing = publishStatus.publishing;
           }
           if (true !== publishing) {
-            IDLE = tmp(11552).ConjureProjectPriority.IDLE;
+            IDLE = tmp(11563).ConjureProjectPriority.IDLE;
           }
         }
-        IDLE = tmp(11552).ConjureProjectPriority.WORKING;
+        IDLE = tmp(11563).ConjureProjectPriority.WORKING;
       }
     }
     return IDLE;
@@ -138,15 +138,14 @@ export function readConjureProjectPriority(id) {
   IDLE = conjureHomeProjectOrder.ConjureProjectPriority.IDLE;
 }
 export { readConjureRailActivity };
-export function useConjureRailTabActivity(arg0) {
-  let closure_0;
+export function useConjureRailTabActivity(id) {
   let first;
   let tmp3;
-  _require = arg0;
+  _require = id;
   [first, tmp3] = react.useState(false);
-  items = [arg0, first];
+  items = [id, first];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, () => readConjureRailActivity(closure_0, first), items);
+  const stateFromStores = obj.useStateFromStores(items, () => readConjureRailActivity(id, first), items);
   if (first !== "working" === stateFromStores) {
     tmp3("working" === stateFromStores);
   }

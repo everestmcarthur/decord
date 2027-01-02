@@ -1,10 +1,10 @@
-// Module ID: 14040
-// Function ID: 14041
+// Module ID: 14047
+// Function ID: 14048
 // Name: BotSuggestedActionsBar
-// Dependencies: [19, 17, 5399, 21, 5398, 575, 5917, 1662, 5952, 8277, 8863, 14041, 5940, 504, 1114, 4499, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 5917, 1662, 5952, 8277, 8863, 14048, 5940, 504, 1114, 4499, 2]
 // Exports: default
 
-// Module 14040 (BotSuggestedActionsBar)
+// Module 14047 (BotSuggestedActionsBar)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -417,7 +417,7 @@ export default function BotSuggestedActionsBar(suppressed) {
   }
   let latestBotSuggestedActions;
   const tmp = closure_9();
-  let obj = latestBotSuggestedActions(14041);
+  let obj = latestBotSuggestedActions(14048);
   latestBotSuggestedActions = obj.useLatestBotSuggestedActions(channel, { suppressed: flag });
   const items = [AccessibilityStore];
   const obj2 = latestBotSuggestedActions(504);

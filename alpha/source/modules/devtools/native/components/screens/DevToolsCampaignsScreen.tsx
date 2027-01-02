@@ -1,19 +1,19 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 18482
+// Function ID: 18483
 // Name: DevToolsCampaignsScreen
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 18478, 9882, 7877, 7136, 6868, 5926, 5925, 5940, 5835, 7114, 7023, 18480, 18481, 18482, 2128, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 18483, 9883, 7877, 7136, 6868, 5926, 5925, 5940, 5835, 7114, 7023, 18485, 18486, 18487, 2128, 2]
 // Exports: default
 
-// Module 18477 (DevToolsCampaignsScreen)
+// Module 18482 (DevToolsCampaignsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
 import TableRowGroup3 from "TableRowGroup" /* 7114 */;
 import TextInput_TextInput from "TextInput/TextInput" /* 7136 */;
 import ActionSheet2 from "ActionSheet" /* 7877 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9882 */;
-import useCampaignDevTools from "useCampaignDevTools" /* 18478 */;
-import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 18481 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9883 */;
+import useCampaignDevTools from "useCampaignDevTools" /* 18483 */;
+import MobileBottomSheetCopy from "MobileBottomSheetCopy" /* 18486 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -44,7 +44,7 @@ function CampaignPicker() {
   let require;
   let selectedId;
   let tmp5;
-  const tmp2 = loading(18478)();
+  const tmp2 = loading(18483)();
   ({ select: require, error, loading } = tmp2);
   ({ campaignsLoading, componentsLoading } = tmp2);
   ({ campaigns, selectedId, reload } = tmp2);
@@ -113,7 +113,7 @@ function CampaignPicker() {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } else {
               try {
@@ -145,7 +145,7 @@ function CampaignPicker() {
                     obj.hideActionSheet();
                   }
                   c2 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } catch (tmp10) {
                 c2 = 3;

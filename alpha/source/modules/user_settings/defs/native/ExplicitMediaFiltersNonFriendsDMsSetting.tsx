@@ -1,18 +1,18 @@
-// Module ID: 17500
-// Function ID: 17501
+// Module ID: 17505
+// Function ID: 17506
 // Name: ExplicitMediaFiltersNonFriendsDMsSetting
-// Dependencies: [8659, 17496, 8852, 8510, 1114, 17497, 12539, 17499, 2]
+// Dependencies: [8659, 17501, 8852, 8510, 1114, 17502, 12550, 17504, 2]
 // Exports: onObscuredContentNonFriendsDmOnPress, useObscuredContentNonFriendsDmSettingValue
 
-// Module 17500 (ExplicitMediaFiltersNonFriendsDMsSetting)
+// Module 17505 (ExplicitMediaFiltersNonFriendsDMsSetting)
 import intl4 from "intl" /* 1114 */;
 import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8510 */;
 import SettingsConstants from "SettingsConstants" /* 8659 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8852 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17496 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17497 */;
-import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17499 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17501 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17502 */;
+import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17504 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
 import size from "module_2" /* 2 */;
 
 function useObscuredContentNonFriendsDmSettingValue() {

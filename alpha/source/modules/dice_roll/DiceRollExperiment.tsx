@@ -1,9 +1,9 @@
-// Module ID: 14849
-// Function ID: 14850
+// Module ID: 14853
+// Function ID: 14854
 // Name: DiceRollExperiment
 // Dependencies: [1456, 2]
 
-// Module 14849 (DiceRollExperiment)
+// Module 14853 (DiceRollExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

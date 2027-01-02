@@ -1,9 +1,9 @@
-// Module ID: 18314
-// Function ID: 18315
+// Module ID: 18319
+// Function ID: 18320
 // Name: LogoutSetting
-// Dependencies: [21, 510, 1091, 6240, 14025, 7527, 6075, 5848, 5852, 1114, 12539, 15002, 2]
+// Dependencies: [21, 510, 1091, 6240, 14032, 7527, 6075, 5848, 5852, 1114, 12550, 15006, 2]
 
-// Module 18314 (LogoutSetting)
+// Module 18319 (LogoutSetting)
 import Storage2 from "Storage" /* 510 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,10 +12,10 @@ import AlertModal2 from "AlertModal" /* 5852 */;
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6075 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6240 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7527 */;
-import PushNotificationDefault from "PushNotification" /* 14025 */;
-import DoorExitIcon from "DoorExitIcon" /* 15002 */;
+import PushNotificationDefault from "PushNotification" /* 14032 */;
+import DoorExitIcon from "DoorExitIcon" /* 15006 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 12539 */;
+import SettingBuilders from "SettingBuilders" /* 12550 */;
 import size from "module_2" /* 2 */;
 
 let set;

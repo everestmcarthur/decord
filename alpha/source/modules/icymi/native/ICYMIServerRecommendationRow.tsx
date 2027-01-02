@@ -1,10 +1,10 @@
-// Module ID: 19542
-// Function ID: 19543
+// Module ID: 19567
+// Function ID: 19568
 // Name: ICYMIServerRecommendationRow
-// Dependencies: [32, 5, 19, 17, 5399, 5262, 9176, 1071, 21, 19479, 575, 504, 1419, 5271, 9032, 6122, 6874, 9188, 6117, 1114, 6801, 5926, 5940, 19518, 7592, 2]
+// Dependencies: [32, 5, 19, 17, 5399, 5262, 9176, 1071, 21, 19504, 575, 504, 1419, 5271, 9032, 6122, 6874, 9188, 6117, 1114, 6801, 5926, 5940, 19543, 7592, 2]
 // Exports: ICYMIServerRecommendationRow
 
-// Module 19542 (ICYMIServerRecommendationRow)
+// Module 19567 (ICYMIServerRecommendationRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
 import FastestListDefault from "FastestList" /* 7592 */;
 import ClipViewDefault from "ClipView" /* 9032 */;
-import ICYMIShared from "ICYMIShared" /* 19518 */;
+import ICYMIShared from "ICYMIShared" /* 19543 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -23,7 +23,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import ICYMIStore from "ICYMIStore" /* 9176 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19479 */;
+import createICYMIStyles from "createICYMIStyles" /* 19504 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2, c3, closure_0;
@@ -115,7 +115,7 @@ function FeaturedServer(guild) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -174,7 +174,7 @@ function FeaturedServer(guild) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 try {
@@ -221,7 +221,7 @@ function FeaturedServer(guild) {
                     const obj = c1(c2[17]);
                     const recommendedGuilds = obj.getRecommendedGuilds();
                     c2 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                 } catch (tmp13) {
                   c2 = 3;
@@ -260,7 +260,7 @@ function FeaturedServer(guild) {
         } else {
           closure_129_1(false);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp37) {
         c3 = 3;

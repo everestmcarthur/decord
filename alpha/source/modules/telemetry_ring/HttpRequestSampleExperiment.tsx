@@ -1,10 +1,10 @@
-// Module ID: 20717
-// Function ID: 20718
+// Module ID: 20730
+// Function ID: 20731
 // Name: HttpRequestSampleExperiment
 // Dependencies: [1456, 2]
 // Exports: getHttpRequestSampleRate
 
-// Module 20717 (HttpRequestSampleExperiment)
+// Module 20730 (HttpRequestSampleExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

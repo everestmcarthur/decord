@@ -1,29 +1,29 @@
-// Module ID: 12235
-// Function ID: 12236
+// Module ID: 12246
+// Function ID: 12247
 // Name: ChannelFollowSuccessAlert
-// Dependencies: [19, 21, 12236, 12237, 12238, 12239, 12240, 12241, 12242, 12243, 12244, 12245, 12246, 12247, 1114, 5398, 6215, 5405, 10689, 12, 5958, 6122, 7123, 5926, 2]
+// Dependencies: [19, 21, 12247, 12248, 12249, 12250, 12251, 12252, 12253, 12254, 12255, 12256, 12257, 12258, 1114, 5398, 6215, 5405, 10690, 12, 5958, 6122, 7123, 5926, 2]
 // Exports: default
 
-// Module 12235 (ChannelFollowSuccessAlert)
+// Module 12246 (ChannelFollowSuccessAlert)
 import _modDef12 from "module_12" /* 12 */;
 import intl3 from "intl" /* 1114 */;
 import AlertDefault from "Alert" /* 5958 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import useThemeDefault from "useTheme" /* 6215 */;
-import _modDef12237 from "module_12237" /* 12237 */;
-import _modDef12239 from "module_12239" /* 12239 */;
-import _modDef12241 from "module_12241" /* 12241 */;
-import _modDef12243 from "module_12243" /* 12243 */;
-import _modDef12245 from "module_12245" /* 12245 */;
-import _modDef12247 from "module_12247" /* 12247 */;
+import _modDef12248 from "module_12248" /* 12248 */;
+import _modDef12250 from "module_12250" /* 12250 */;
+import _modDef12252 from "module_12252" /* 12252 */;
+import _modDef12254 from "module_12254" /* 12254 */;
+import _modDef12256 from "module_12256" /* 12256 */;
+import _modDef12258 from "module_12258" /* 12258 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import metadata_mod from "module_12236" /* 12236 */;
-import metadata_mod2 from "module_12238" /* 12238 */;
-import metadata_mod3 from "module_12240" /* 12240 */;
-import metadata_mod4 from "module_12242" /* 12242 */;
-import metadata_mod5 from "module_12244" /* 12244 */;
-import metadata_mod6 from "module_12246" /* 12246 */;
+import metadata_mod from "module_12247" /* 12247 */;
+import metadata_mod2 from "module_12249" /* 12249 */;
+import metadata_mod3 from "module_12251" /* 12251 */;
+import metadata_mod4 from "module_12253" /* 12253 */;
+import metadata_mod5 from "module_12255" /* 12255 */;
+import metadata_mod6 from "module_12257" /* 12257 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -35,32 +35,32 @@ let closure_4;
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let metadata = metadata_mod2;
 let obj = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj2 = { uri: _modDef12237 };
+let obj2 = { uri: _modDef12248 };
 obj[3] = obj2;
 let items = [obj, , ];
 metadata = metadata_mod2;
 let obj3 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-let obj4 = { uri: _modDef12239 };
+let obj4 = { uri: _modDef12250 };
 obj3[3] = obj4;
 items[1] = obj3;
 metadata = metadata_mod2;
 let obj5 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj5[3] = { uri: _modDef12241 };
+obj5[3] = { uri: _modDef12252 };
 items[2] = obj5;
-({ uri: _modDef12241 });
+({ uri: _modDef12252 });
 metadata = metadata_mod2;
 const obj7 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj7[3] = { uri: _modDef12243 };
+obj7[3] = { uri: _modDef12254 };
 let items1 = [obj7, , ];
-({ uri: _modDef12243 });
+({ uri: _modDef12254 });
 metadata = metadata_mod2;
 const obj9 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj9[3] = { uri: _modDef12245 };
+obj9[3] = { uri: _modDef12256 };
 items1[1] = obj9;
-({ uri: _modDef12245 });
+({ uri: _modDef12256 });
 metadata = metadata_mod2;
 const obj11 = { 1: null, 2: { uri: metadata }, 3: { uri: metadata } };
-obj11[3] = { uri: _modDef12247 };
+obj11[3] = { uri: _modDef12258 };
 items1[2] = obj11;
 const items2 = [
   () => {
@@ -104,7 +104,7 @@ const items2 = [
     return intl.string(intl3.t.jgC65t);
   }
 ];
-({ uri: _modDef12247 });
+({ uri: _modDef12258 });
 let closure_8 = createStyles.createStyles({ text: { marginTop: 16, lineHeight: 20, textAlign: "center" }, header: { textAlign: "center" }, image: { alignSelf: "center", marginTop: -72, marginBottom: 16, width: "100%", height: 120, resizeMode: "contain" } });
 const result = size.fileFinishedImporting("modules/channel_following/native/components/ChannelFollowSuccessAlert.tsx");
 
@@ -119,12 +119,12 @@ export default function ChannelFollowSuccessAlert(arg0) {
   const tmp6 = obj.isThemeDark(tmp4) ? items1 : items;
   _require = tmp6;
   items = [tmp6];
-  const tmp5Result = require("module_10689");
+  const tmp5Result = require("module_10690");
   const stableMemo = tmp5Result.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(closure_0);
   }, items);
-  const tmp5Result3 = require("module_10689");
+  const tmp5Result3 = require("module_10690");
   const stableMemo1 = tmp5Result3.useStableMemo(() => {
     const obj = _modDef12;
     return obj.sample(items2);

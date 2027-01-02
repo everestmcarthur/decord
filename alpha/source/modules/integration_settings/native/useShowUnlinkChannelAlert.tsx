@@ -1,10 +1,10 @@
-// Module ID: 10912
-// Function ID: 10913
+// Module ID: 10913
+// Function ID: 10914
 // Name: useShowUnlinkChannelAlert
 // Dependencies: [5, 19, 8445, 5834, 1114, 5958, 2]
 // Exports: default
 
-// Module 10912 (useShowUnlinkChannelAlert)
+// Module 10913 (useShowUnlinkChannelAlert)
 import intl5 from "intl" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5834 */;
 import AlertDefault from "Alert" /* 5958 */;
@@ -35,7 +35,7 @@ export default function useShowUnlinkChannelAlert(arg0, applicationName, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -81,7 +81,7 @@ export default function useShowUnlinkChannelAlert(arg0, applicationName, arg2) {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp21) {
         closure_2 = tmp21;

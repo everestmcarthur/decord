@@ -1,10 +1,10 @@
-// Module ID: 10079
-// Function ID: 10080
+// Module ID: 10080
+// Function ID: 10081
 // Name: AppStoreMetadataActionCreators
 // Dependencies: [5, 2199, 1071, 1088, 572, 1289, 559, 2]
 // Exports: fetchAppStoreMetadata, getAppStoreMetadataCacheKey
 
-// Module 10079 (AppStoreMetadataActionCreators)
+// Module 10080 (AppStoreMetadataActionCreators)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -80,7 +80,7 @@ export function fetchAppStoreMetadata(os) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;

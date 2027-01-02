@@ -1,10 +1,10 @@
-// Module ID: 15661
-// Function ID: 15662
+// Module ID: 15665
+// Function ID: 15666
 // Name: InAppReportsGuildScheduledEventPreview
 // Dependencies: [19, 17, 5262, 21, 5398, 575, 504, 5395, 5926, 1114, 6874, 2]
 // Exports: default
 
-// Module 15661 (InAppReportsGuildScheduledEventPreview)
+// Module 15665 (InAppReportsGuildScheduledEventPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;

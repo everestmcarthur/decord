@@ -1,12 +1,12 @@
-// Module ID: 11368
-// Function ID: 11369
+// Module ID: 11487
+// Function ID: 11488
 // Name: conjureLinkEmbeds
-// Dependencies: [5, 32, 19, 1384, 11369, 2]
+// Dependencies: [5, 32, 19, 1384, 11488, 2]
 // Exports: readyConjureLinkEmbeds, resetConjureLinkEmbedsForTests, useConjureLinkPrefetch
 
-// Module 11368 (conjureLinkEmbeds)
+// Module 11487 (conjureLinkEmbeds)
 import URLUtilsDefault from "URLUtils" /* 1384 */;
-import MediaChannelActionCreators from "MediaChannelActionCreators" /* 11369 */;
+import MediaChannelActionCreators from "MediaChannelActionCreators" /* 11488 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let c0, c1, c11, c12, set2;
 
-const f103669 = (item) => {
+const f103986 = (item) => {
   obj = /^https?:\/\//i;
   return obj.test(item);
 };
@@ -27,7 +27,7 @@ function conjureLinkUrls(arr) {
     if (match == null) {
       match = [];
     }
-    const found = match.filter(f103669);
+    const found = match.filter(f103986);
     const _Set = Set;
     const self = this;
     const self2 = this;
@@ -101,7 +101,7 @@ let obj = function _prefetchConjureLinkEmbeds() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       while (true) {
@@ -308,7 +308,7 @@ let obj = function _prefetchConjureLinkEmbeds() {
           let deleteResult2 = closure_136_7.delete(joined);
         }
         c12 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     }
   });
@@ -335,7 +335,7 @@ export function readyConjureLinkEmbeds(trimmed) {
     if (match == null) {
       match = [];
     }
-    const found = match.filter(f103669);
+    const found = match.filter(f103986);
     const _Set = Set;
     const self = this;
     const self2 = this;
@@ -371,7 +371,7 @@ export function useConjureLinkPrefetch(arg0) {
       if (match == null) {
         match = [];
       }
-      const found = match.filter(f103669);
+      const found = match.filter(f103986);
       const _Set = Set;
       const self = this;
       const self2 = this;
@@ -395,7 +395,7 @@ export function useConjureLinkPrefetch(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -423,7 +423,7 @@ export function useConjureLinkPrefetch(arg0) {
               return obj;
             } else {
               c0 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp6) {
             c0 = 3;

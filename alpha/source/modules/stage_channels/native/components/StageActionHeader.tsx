@@ -1,10 +1,10 @@
-// Module ID: 15122
-// Function ID: 15123
+// Module ID: 15126
+// Function ID: 15127
 // Name: StageActionHeader
-// Dependencies: [19, 17, 5578, 5250, 9288, 5262, 5254, 14993, 1071, 21, 575, 5398, 5395, 7109, 1259, 5786, 10137, 5974, 9326, 504, 15018, 15123, 1114, 5970, 1189, 6256, 6250, 4629, 8418, 5926, 15124, 1637, 6023, 5953, 8440, 15125, 8179, 9340, 11562, 11561, 10927, 14995, 14996, 14997, 15000, 15126, 15127, 2]
+// Dependencies: [19, 17, 5578, 5250, 9288, 5262, 5254, 14997, 1071, 21, 575, 5398, 5395, 7109, 1259, 5786, 10138, 5974, 9327, 504, 15022, 15127, 1114, 5970, 1189, 6256, 6250, 4629, 8418, 5926, 15128, 1637, 6023, 5953, 8440, 15129, 8179, 9341, 11573, 11572, 10928, 14999, 15000, 15001, 15004, 15130, 15131, 2]
 // Exports: closeStageModal
 
-// Module 15122 (StageActionHeader)
+// Module 15126 (StageActionHeader)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -23,16 +23,16 @@ import NavigatorConstants from "NavigatorConstants" /* 7109 */;
 import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8179 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8418 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 8440 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9326 */;
-import StatusBarDefault from "StatusBar" /* 10137 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10927 */;
-import StageMusicActionCreators from "StageMusicActionCreators" /* 15000 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 15018 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 15123 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 15124 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 15125 */;
-import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 15126 */;
-import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 15127 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9327 */;
+import StatusBarDefault from "StatusBar" /* 10138 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10928 */;
+import StageMusicActionCreators from "StageMusicActionCreators" /* 15004 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 15022 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15127 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15128 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 15129 */;
+import useMyCurrentStageChannelRoleDefault from "useMyCurrentStageChannelRole" /* 15130 */;
+import ChannelCallHeaderButtons from "ChannelCallHeaderButtons" /* 15131 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -40,7 +40,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
-import StageMusicStore from "StageMusicStore" /* 14993 */;
+import StageMusicStore from "StageMusicStore" /* 14997 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -290,7 +290,7 @@ class MusicMuteButton {
     items = [StageMusicStore];
     stateFromStores = obj.useStateFromStores(items, () => muted.isMuted());
     let tmp6Result = null;
-    const obj2 = stateFromStores(14995);
+    const obj2 = stateFromStores(14999);
     if (obj2.useShowStageMusicMuteButton(channelId)) {
       let stringResult;
       const tmp8 = ChannelCallNavigatorIconDefault;
@@ -307,7 +307,7 @@ class MusicMuteButton {
       const obj3 = {
         accessibilityLabel: stringResult,
         containerStyle: tmp.iconBackground,
-        source: tmp7(stateFromStores ? 14996 : 14997),
+        source: tmp7(stateFromStores ? 15000 : 15001),
         onPress() {
             const obj = StageMusicActionCreators;
             return obj.updateStageMusicMuted(!stateFromStores);

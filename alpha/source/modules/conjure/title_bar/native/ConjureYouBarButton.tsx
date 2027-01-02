@@ -1,27 +1,27 @@
-// Module ID: 19320
-// Function ID: 19321
+// Module ID: 19345
+// Function ID: 19346
 // Name: ConjureYouBarButton
-// Dependencies: [19, 17, 12338, 21, 5398, 575, 15206, 1510, 15209, 19230, 7862, 15215, 15217, 19321, 15213, 11172, 2]
+// Dependencies: [19, 17, 12349, 21, 5398, 575, 15210, 1510, 15213, 19255, 7862, 15219, 15221, 19346, 15217, 11172, 2]
 
-// Module 19320 (ConjureYouBarButton)
+// Module 19345 (ConjureYouBarButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import YouBarConstants from "YouBarConstants" /* 12338 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 15206 */;
-import useConjureCopyTooltipDefault from "useConjureCopyTooltip" /* 15209 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15215 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15217 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19230 */;
-import YouBarButtonDefault from "YouBarButton" /* 19321 */;
+import YouBarConstants from "YouBarConstants" /* 12349 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15210 */;
+import useConjureCopyTooltipDefault from "useConjureCopyTooltip" /* 15213 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15219 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15221 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19255 */;
+import YouBarButtonDefault from "YouBarButton" /* 19346 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp2;
-const ConjureWorkingWandDefault = tmp2(15213);
+const ConjureWorkingWandDefault = tmp2(15217);
 const View = react_native.View;
 const YOU_BAR_BUTTON_ICON_SIZE = YouBarConstants.YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = Fragment.jsx;

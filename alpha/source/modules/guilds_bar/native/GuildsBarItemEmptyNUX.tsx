@@ -1,22 +1,22 @@
-// Module ID: 19272
-// Function ID: 19273
+// Module ID: 19297
+// Function ID: 19298
 // Name: GuildsBarItemEmptyNUX
-// Dependencies: [19, 17, 5768, 19203, 1071, 10637, 21, 5398, 575, 9205, 5917, 504, 1662, 5937, 18879, 19216, 1114, 6122, 9649, 19215, 6877, 19227, 5926, 2]
+// Dependencies: [19, 17, 5768, 19228, 1071, 10638, 21, 5398, 575, 9205, 5917, 504, 1662, 5937, 18884, 19241, 1114, 6122, 9650, 19240, 6877, 19252, 5926, 2]
 
-// Module 19272 (GuildsBarItemEmptyNUX)
+// Module 19297 (GuildsBarItemEmptyNUX)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import NativeViewDefault from "NativeView" /* 6877 */;
 import transitionToGuild from "transitionToGuild" /* 9205 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9649 */;
-import MainTabsConstants from "MainTabsConstants" /* 10637 */;
-import usePressabilityDefault from "usePressability" /* 19216 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9650 */;
+import MainTabsConstants from "MainTabsConstants" /* 10638 */;
+import usePressabilityDefault from "usePressability" /* 19241 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5768 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19203 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19228 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -113,7 +113,7 @@ const memoResult = react.memo(function GuildsBarEmptyNUX() {
   GuildsBarItemEmptyNUXTsx1.__workletHash = 11514219811718;
   GuildsBarItemEmptyNUXTsx1.__initData = tmp13;
   const animatedStyle = useAnimatedStyle(GuildsBarItemEmptyNUXTsx1);
-  const enableHome = obj4.useContext(tmp(18879).HomeDrawerStateContext).enableHome;
+  const enableHome = obj4.useContext(tmp(18884).HomeDrawerStateContext).enableHome;
   const obj7 = { onPress: handlePress };
   const tmp20 = usePressabilityDefault(obj7);
   const obj8 = { style: tmp5.container, onPressIn: callback, onPressOut: callback1, onPress: handlePress, accessible: true, accessibilityRole: "button", accessibilityLabel: intl.string(sharedValue(1114).t["3S2xmm"]), accessibilityState: { selected: stateFromStores }, hitSlop, children: items6 };
@@ -124,7 +124,7 @@ const memoResult = react.memo(function GuildsBarEmptyNUX() {
   const obj10 = { style: tmp5.icon, source: AssetRegistryDefault, resizeMode: "contain" };
   const tmp3Result = FastImageDefault;
   items6[1] = closure_11(tmp3Result, obj10);
-  const obj11 = { style: tmp5.guildIndicator, children: closure_11(sharedValue(19215).UnreadIndicator, obj12) };
+  const obj11 = { style: tmp5.guildIndicator, children: closure_11(sharedValue(19240).UnreadIndicator, obj12) };
   obj12 = { selected: true === stateFromStores };
   items6[2] = closure_11(closure_5, obj11);
   const obj13 = { style: tmp5.root, children: items7 };
@@ -138,7 +138,7 @@ const memoResult = react.memo(function GuildsBarEmptyNUX() {
     const tmp3Result4 = NativeViewDefault;
     const merged = Object.assign(tmp20);
     obj15 = { title: closure_11(Text, obj16) };
-    HomeDrawerSharedItem = tmp(19227).HomeDrawerSharedItem;
+    HomeDrawerSharedItem = tmp(19252).HomeDrawerSharedItem;
     obj16 = { variant: "body-md/medium", color: "text-default", lineClamp: 1, children: intl2.string(sharedValue(1114).t["3S2xmm"]) };
     Text = tmp(5926).Text;
     intl2 = tmp(1114).intl;

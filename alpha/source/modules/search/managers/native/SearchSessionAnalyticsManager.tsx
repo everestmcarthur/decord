@@ -1,12 +1,12 @@
-// Module ID: 12637
-// Function ID: 12638
+// Module ID: 12648
+// Function ID: 12649
 // Name: SearchSessionAnalyticsManager
-// Dependencies: [9306, 12638, 12622, 2]
+// Dependencies: [9306, 12649, 12633, 2]
 
-// Module 12637 (SearchSessionAnalyticsManager)
+// Module 12648 (SearchSessionAnalyticsManager)
 import TrackingConstants from "TrackingConstants" /* 9306 */;
-import SearchUtils from "SearchUtils" /* 12622 */;
-import AbstractSearchSessionAnalyticsManager from "AbstractSearchSessionAnalyticsManager" /* 12638 */;
+import SearchUtils from "SearchUtils" /* 12633 */;
+import AbstractSearchSessionAnalyticsManager from "AbstractSearchSessionAnalyticsManager" /* 12649 */;
 import size from "module_2" /* 2 */;
 
 const React2 = TrackingConstants.SEARCH_TAB_TO_ANALYTICS_SEARCH_TAB;

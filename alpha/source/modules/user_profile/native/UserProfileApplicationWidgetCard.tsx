@@ -1,20 +1,20 @@
-// Module ID: 15631
-// Function ID: 15632
+// Module ID: 15635
+// Function ID: 15636
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11110, 15632, 15638, 15639, 15640, 15641, 15642, 15643, 5947, 504, 11104, 7841, 9576, 9601, 9610, 15644, 7838, 7835, 7862, 9094, 14233, 15648, 15340, 11172, 1114, 11822, 15629, 10251, 8088, 11103, 15652, 6043, 7890, 15588, 5926, 7887, 5940, 15653, 7032, 11667, 15655, 2]
+// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11110, 15636, 15642, 15643, 15644, 15645, 15646, 15647, 5947, 504, 11104, 7841, 9577, 9602, 9611, 15648, 7838, 7835, 7862, 9094, 14240, 15652, 15344, 11172, 1114, 11833, 15633, 10252, 8088, 11103, 15656, 6043, 7890, 15592, 5926, 7887, 5940, 15657, 7032, 11678, 15659, 2]
 // Exports: default
 
-// Module 15631 (UserProfileApplicationWidgetCard)
+// Module 15635 (UserProfileApplicationWidgetCard)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import ContextMenu from "ContextMenu" /* 10251 */;
+import ContextMenu from "ContextMenu" /* 10252 */;
 import _mod11104 from "module_11104" /* 11104 */;
 import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11110 */;
 import MagicWandIcon from "MagicWandIcon" /* 11172 */;
-import FlagIcon from "FlagIcon" /* 11822 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15632 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15638 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15639 */;
+import FlagIcon from "FlagIcon" /* 11833 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15636 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15642 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15643 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

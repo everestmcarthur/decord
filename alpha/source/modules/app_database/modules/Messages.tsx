@@ -1,21 +1,21 @@
-// Module ID: 9958
-// Function ID: 9959
+// Module ID: 9959
+// Function ID: 9960
 // Name: modules/Messages
-// Dependencies: [5, 32, 5981, 5250, 9959, 3, 6726, 5277, 9965, 9968, 5278, 11, 2]
+// Dependencies: [5, 32, 5981, 5250, 9960, 3, 6726, 5277, 9966, 9969, 5278, 11, 2]
 // Exports: isLikelyNotDelta
 
-// Module 9958 (modules/Messages)
+// Module 9959 (modules/Messages)
 import LoggerDefault from "Logger" /* 3 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import _mod5278 from "module_5278" /* 5278 */;
 import requireSortedDescending from "requireSortedDescending" /* 6726 */;
-import isReadableChannel from "isReadableChannel" /* 9965 */;
-import KvMessage2 from "KvMessage" /* 9968 */;
+import isReadableChannel from "isReadableChannel" /* 9966 */;
+import KvMessage2 from "KvMessage" /* 9969 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SaveableChannelsStore from "SaveableChannelsStore" /* 9959 */;
+import SaveableChannelsStore from "SaveableChannelsStore" /* 9960 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, dependencyMap, importDefault;
@@ -140,7 +140,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -200,7 +200,7 @@ class Messages {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -416,7 +416,7 @@ class Messages {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -468,7 +468,7 @@ class Messages {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp13) {
           c3 = 3;
           throw tmp13;

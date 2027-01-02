@@ -1,16 +1,16 @@
-// Module ID: 20945
-// Function ID: 20946
+// Module ID: 20958
+// Function ID: 20959
 // Name: FavoriteManager
-// Dependencies: [5, 502, 5597, 19054, 1071, 11002, 5602, 7786, 2]
+// Dependencies: [5, 502, 5597, 19059, 1071, 11003, 5602, 7786, 2]
 
-// Module 20945 (FavoriteManager)
+// Module 20958 (FavoriteManager)
 import Constants from "Constants" /* 1071 */;
 import FavoritesUtils from "FavoritesUtils" /* 5602 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 11002 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11003 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import FavoriteStore from "FavoriteStore" /* 5597 */;
-import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 19054 */;
+import FavoritesGuildSuggestionsStore from "FavoritesGuildSuggestionsStore" /* 19059 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
 import size from "module_2" /* 2 */;
 
@@ -171,9 +171,9 @@ let actions = function _handleThreadUpdate() {
       } else {
         c3 = 0;
       }
-      await "JSON";
+      await "Icon";
       channel = channel.channel;
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

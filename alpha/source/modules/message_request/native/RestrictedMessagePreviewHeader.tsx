@@ -1,10 +1,10 @@
-// Module ID: 20322
-// Function ID: 20323
+// Module ID: 20335
+// Function ID: 20336
 // Name: RestrictedMessagePreviewHeader
-// Dependencies: [19, 17, 14077, 21, 5398, 575, 7835, 5599, 5978, 7869, 6116, 5835, 14243, 2128, 9095, 9205, 5974, 7032, 1114, 1189, 5926, 20302, 6874, 20323, 2]
+// Dependencies: [19, 17, 14084, 21, 5398, 575, 7835, 5599, 5978, 7869, 6116, 5835, 14250, 2128, 9095, 9205, 5974, 7032, 1114, 1189, 5926, 20315, 6874, 20336, 2]
 // Exports: default
 
-// Module 20322 (RestrictedMessagePreviewHeader)
+// Module 20335 (RestrictedMessagePreviewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -12,7 +12,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5978 */;
 import ToastUtils from "ToastUtils" /* 6116 */;
 import ClipboardUtils from "ClipboardUtils" /* 7869 */;
-import MessageRequestConstants from "MessageRequestConstants" /* 14077 */;
+import MessageRequestConstants from "MessageRequestConstants" /* 14084 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -80,7 +80,7 @@ export default function RestrictedMessagePreviewHeader(channel) {
         obj4.popWithKey(closure_1_5);
       }
     };
-    obj.openLazy(asyncRequire(14243, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
+    obj.openLazy(asyncRequire(14250, dependencyMap.paths), "MutualGuildsActionSheet", obj2);
   }, items2);
   let obj4 = { accessibilityRole: "button", accessibilityLabel: intl.string(channel(analyticsLocations[18]).t.iXAna6), onPress: callback, children: closure_6(Avatar, obj5) };
   const PressableOpacity = channel(analyticsLocations[17]).PressableOpacity;

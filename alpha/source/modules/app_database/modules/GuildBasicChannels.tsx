@@ -1,9 +1,9 @@
-// Module ID: 10009
-// Function ID: 10010
+// Module ID: 10010
+// Function ID: 10011
 // Name: GuildBasicChannels
-// Dependencies: [32, 5, 5981, 5253, 502, 5250, 5311, 5305, 5262, 5330, 5251, 3, 5277, 10010, 11, 5318, 5335, 1083, 5339, 2]
+// Dependencies: [32, 5, 5981, 5253, 502, 5250, 5311, 5305, 5262, 5330, 5251, 3, 5277, 10011, 11, 5318, 5335, 1083, 5339, 2]
 
-// Module 10009 (GuildBasicChannels)
+// Module 10010 (GuildBasicChannels)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -521,7 +521,7 @@ class GuildBasicChannels {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c7;
@@ -576,7 +576,7 @@ class GuildBasicChannels {
                           } else if (arg0 === 2) {
                             return { value, done: true };
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } else {
                           try {
@@ -620,7 +620,7 @@ class GuildBasicChannels {
                               closure_1 = closure_3;
                               closure_2_16.warn("couldn't optimstically write basic_channel:", closure_1);
                               c6 = 3;
-                              return { value: { v: "diversity" }, done: true };
+                              return { value: { v: "DARK" }, done: true };
                             } else if (2 === c5) {
                               if (arg0 === 1) {
                                 c6 = 3;
@@ -630,7 +630,7 @@ class GuildBasicChannels {
                                 return { value, done: true };
                               } else {
                                 c6 = 3;
-                                return { value: "JSON", done: null };
+                                return { value: "Icon", done: null };
                               }
                             } else if (3 === c5) {
                               if (arg0 === 1) {
@@ -688,7 +688,7 @@ class GuildBasicChannels {
                 }
               }
               c10 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else if (1 === tmp3) {
             c7 = 0;

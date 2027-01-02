@@ -1,10 +1,10 @@
-// Module ID: 17655
-// Function ID: 17656
+// Module ID: 17660
+// Function ID: 17661
 // Name: PremiumTabBadge
-// Dependencies: [32, 19, 17, 2188, 1394, 6208, 21, 5398, 575, 5405, 6215, 5926, 5933, 1267, 1189, 17656, 6219, 8801, 2183, 7934, 5234, 504, 9917, 8797, 8796, 10620, 9835, 17657, 1114, 5953, 1091, 1383, 2]
+// Dependencies: [32, 19, 17, 2188, 1394, 6208, 21, 5398, 575, 5405, 6215, 5926, 5933, 1267, 1189, 17661, 6219, 8801, 2183, 7934, 5234, 504, 9918, 8797, 8796, 10621, 9836, 17662, 1114, 5953, 1091, 1383, 2]
 // Exports: default
 
-// Module 17655 (PremiumTabBadge)
+// Module 17660 (PremiumTabBadge)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -27,9 +27,9 @@ import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 793
 import ReferralProgramUtils from "ReferralProgramUtils" /* 8796 */;
 import useIsEligibleSenderForReferralProgram from "useIsEligibleSenderForReferralProgram" /* 8797 */;
 import usePremiumDiscountOffer from "usePremiumDiscountOffer" /* 8801 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9917 */;
-import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10620 */;
-import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17657 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9918 */;
+import usePromotionMarketingSurface from "usePromotionMarketingSurface" /* 10621 */;
+import PremiumTabBadgeCopy from "PremiumTabBadgeCopy" /* 17662 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
@@ -48,7 +48,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp2;
-const AssetRegistryDefault = tmp2(17656);
+const AssetRegistryDefault = tmp2(17661);
 function ThemedTabBadge(label) {
   let Text;
   let items1;
@@ -184,7 +184,7 @@ export default function PremiumTabBadge() {
       const tmp2Result14 = ReferralProgramUtils;
       const isReferralProgramEntrypointBadgeAcknowledged = tmp2Result14.useIsReferralProgramEntrypointBadgeAcknowledged();
       const tmp2Result15 = usePromotionMarketingSurface;
-      const promotionMarketingSurface = tmp2Result15.usePromotionMarketingSurface(tmp2(9835).MarketingSurfaceType.PREMIUM_TAB);
+      const promotionMarketingSurface = tmp2Result15.usePromotionMarketingSurface(tmp2(9836).MarketingSurfaceType.PREMIUM_TAB);
       let prop = null;
       const useSelectedSnowflakeBoundDismissibleContent = useSelectedDismissibleContent.useSelectedSnowflakeBoundDismissibleContent;
       const tmp2Result16 = useSelectedDismissibleContent;

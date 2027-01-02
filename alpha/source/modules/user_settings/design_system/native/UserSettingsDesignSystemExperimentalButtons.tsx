@@ -1,10 +1,10 @@
-// Module ID: 18545
-// Function ID: 18546
+// Module ID: 18550
+// Function ID: 18551
 // Name: UserSettingsDesignSystemExperimentalButtons
-// Dependencies: [19, 17, 1071, 21, 5917, 575, 9365, 5925, 7114, 7037, 7589, 6136, 5940, 5926, 5431, 5953, 8423, 10950, 2]
+// Dependencies: [19, 17, 1071, 21, 5917, 575, 9366, 5925, 7114, 7037, 7589, 6136, 5940, 5926, 5431, 5953, 8423, 10951, 2]
 // Exports: default
 
-// Module 18545 (UserSettingsDesignSystemExperimentalButtons)
+// Module 18550 (UserSettingsDesignSystemExperimentalButtons)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 5431 */;
@@ -18,8 +18,8 @@ import AssetRegistryDefault2 from "AssetRegistry" /* 7037 */;
 import TableRowGroup7 from "TableRowGroup" /* 7114 */;
 import AssetRegistryDefault3 from "AssetRegistry" /* 7589 */;
 import RowButton2 from "RowButton" /* 8423 */;
-import native2 from "native" /* 9365 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10950 */;
+import native2 from "native" /* 9366 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10951 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

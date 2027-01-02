@@ -1,10 +1,10 @@
-// Module ID: 20514
-// Function ID: 20515
+// Module ID: 20527
+// Function ID: 20528
 // Name: QuestActivityUnenrolledModal
-// Dependencies: [5, 32, 19, 17, 9899, 20513, 6272, 21, 5398, 575, 1363, 6215, 5420, 504, 7841, 9946, 9932, 15188, 6275, 1419, 9935, 9949, 5974, 5432, 17776, 17824, 5925, 6122, 15184, 5926, 1114, 5940, 7042, 8094, 8095, 15191, 12850, 2]
+// Dependencies: [5, 32, 19, 17, 9900, 20526, 6272, 21, 5398, 575, 1363, 6215, 5420, 504, 7841, 9947, 9933, 15192, 6275, 1419, 9936, 9950, 5974, 5432, 17781, 17829, 5925, 6122, 15188, 5926, 1114, 5940, 7042, 8094, 8095, 15195, 12861, 2]
 // Exports: default
 
-// Module 20514 (QuestActivityUnenrolledModal)
+// Module 20527 (QuestActivityUnenrolledModal)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
@@ -14,16 +14,16 @@ import QuestConstants from "QuestConstants" /* 6272 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import HeaderActionButton2 from "HeaderActionButton" /* 8094 */;
 import AssetRegistryDefault from "AssetRegistry" /* 8095 */;
-import QuestActionCreators from "QuestActionCreators" /* 9935 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15191 */;
-import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17824 */;
+import QuestActionCreators from "QuestActionCreators" /* 9936 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import QuestContentImpressionTracker from "QuestContentImpressionTracker" /* 15195 */;
+import openQuestAccessSuspendedBottomSheetDefault from "openQuestAccessSuspendedBottomSheet" /* 17829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestStore from "QuestStore" /* 9899 */;
-import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20513 */;
+import QuestStore from "QuestStore" /* 9900 */;
+import UnenrolledActivityQuestStore from "UnenrolledActivityQuestStore" /* 20526 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -71,12 +71,12 @@ function QuestActivityUnenrolledModalInner(quest) {
   dependencyMap = tmp5[1];
   const useGetOrFetchApplication = quest(7841).useGetOrFetchApplication;
   quest(7841);
-  let obj4 = quest(9946);
+  let obj4 = quest(9947);
   const getOrFetchApplication = useGetOrFetchApplication(obj4.getActivityApplicationId(quest));
-  let obj5 = quest(9932);
+  let obj5 = quest(9933);
   const questTaskDetails = obj5.useQuestTaskDetails(quest);
   const items1 = [getOrFetchApplication];
-  const obj6 = quest(15188);
+  const obj6 = quest(15192);
   const obj7 = { quest, taskDetails: questTaskDetails, location: QuestsExperimentLocations.QUEST_ACTIVITY_UNENROLLED_MODAL, sourceQuestContent: quest(6275).QuestContent.QUEST_ACTIVITY_UNENROLLED_MODAL };
   const questsInstructionsToWinReward = obj6.useQuestsInstructionsToWinReward(obj7);
   const memo = react.useMemo(() => {
@@ -104,7 +104,7 @@ function QuestActivityUnenrolledModalInner(quest) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -138,7 +138,7 @@ function QuestActivityUnenrolledModalInner(quest) {
           const arr = checked(c2[22]);
           arr.pop();
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp8) {
         c2 = 3;
@@ -149,9 +149,9 @@ function QuestActivityUnenrolledModalInner(quest) {
   const obj8 = quest(5432);
   const checkboxA11yNative = obj8.useCheckboxA11yNative({ checked });
   ({ accessibilityRole, accessibilityState } = checkboxA11yNative);
-  const obj9 = quest(9932);
+  const obj9 = quest(9933);
   const isQuestAccessSuspended = obj9.useIsQuestAccessSuspended();
-  const obj10 = quest(17776);
+  const obj10 = quest(17781);
   trackQuestContentClickedWithImpression = obj10.useTrackQuestContentClickedWithImpression();
   const items3 = [quest.id, trackQuestContentClickedWithImpression];
   const callback1 = react.useCallback(() => {
@@ -171,7 +171,7 @@ function QuestActivityUnenrolledModalInner(quest) {
     tmp19Result = tmp19(tmp18, obj15);
   }
   items4 = [tmp19Result, ];
-  const obj17 = { style: tmp4.rewardTileContainer, children: closure_11(checked(15184), size) };
+  const obj17 = { style: tmp4.rewardTileContainer, children: closure_11(checked(15188), size) };
   size = { quest, height: 87, width: 87, style: tmp4.questRewardTile };
   items4[1] = closure_11(closure_7, obj17);
   items5 = [closure_11(tmp18, obj13), ];
@@ -358,6 +358,6 @@ export default function QuestActivityUnenrolledModal(questId) {
     };
     obj2[constants.MAIN] = obj3;
     const obj4 = { screens: obj2, initialRouteName: constants.MAIN };
-    return closure_11(tmp(12850).Modal, obj4);
+    return closure_11(tmp(12861).Modal, obj4);
   }
 };

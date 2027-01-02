@@ -1,10 +1,10 @@
-// Module ID: 15270
-// Function ID: 15271
+// Module ID: 15274
+// Function ID: 15275
 // Name: DeleteEventAlert
-// Dependencies: [5, 19, 6037, 21, 5398, 504, 9355, 5835, 5852, 1114, 5926, 2]
+// Dependencies: [5, 19, 6037, 21, 5398, 504, 9356, 5835, 5852, 1114, 5926, 2]
 // Exports: default
 
-// Module 15270 (DeleteEventAlert)
+// Module 15274 (DeleteEventAlert)
 import Fragment from "Fragment" /* 21 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -42,7 +42,7 @@ export default function DeleteEventAlert(eventException) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -91,7 +91,7 @@ export default function DeleteEventAlert(eventException) {
             const obj2 = c1(c2[7]);
             obj2.hideActionSheet();
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp15) {
           c2 = 3;

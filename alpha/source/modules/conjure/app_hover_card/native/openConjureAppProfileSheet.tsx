@@ -1,10 +1,10 @@
-// Module ID: 13053
-// Function ID: 13054
+// Module ID: 13064
+// Function ID: 13065
 // Name: openConjureAppProfileSheet
-// Dependencies: [5, 2174, 5302, 5552, 12584, 5835, 13054, 2128, 13050, 5490, 2]
+// Dependencies: [5, 2174, 5302, 5552, 12595, 5835, 13065, 2128, 13061, 5490, 2]
 // Exports: default
 
-// Module 13053 (openConjureAppProfileSheet)
+// Module 13064 (openConjureAppProfileSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;
@@ -12,7 +12,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12584 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12595 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let closure_7, closure_8;
 function openSheet(applicationId, guildId, ticket, channelId) {
   obj = ActionSheetActionCreatorsDefault;
   const obj2 = { applicationId, guildId, channelId, ticket };
-  obj.openLazy(asyncRequire(13054, dependencyMap.paths), ConjureAppProfileSheet, obj2);
+  obj.openLazy(asyncRequire(13065, dependencyMap.paths), ConjureAppProfileSheet, obj2);
 }
 let obj = function _openLiveOrSheet() {
   let paths;
@@ -43,7 +43,7 @@ let obj = function _openLiveOrSheet() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -85,7 +85,7 @@ let obj = function _openLiveOrSheet() {
               closure_136_9(id.id, guildId, closure_3, closure_4);
             }
             c10 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp24) {
           c10 = 3;
@@ -127,6 +127,6 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
   }
   const obj2 = ActionSheetActionCreatorsDefault;
   const obj3 = { applicationId, guildId, channelId, ticket };
-  obj2.openLazy(asyncRequire(13054, dependencyMap.paths), ConjureAppProfileSheet, obj3);
+  obj2.openLazy(asyncRequire(13065, dependencyMap.paths), ConjureAppProfileSheet, obj3);
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

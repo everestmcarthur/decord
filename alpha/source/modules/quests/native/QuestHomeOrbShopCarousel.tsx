@@ -1,23 +1,23 @@
-// Module ID: 17777
-// Function ID: 17778
+// Module ID: 17782
+// Function ID: 17783
 // Name: QuestHomeOrbShopCarousel
-// Dependencies: [32, 19, 17, 9934, 6272, 21, 575, 17765, 9932, 504, 5926, 1114, 9773, 7793, 9732, 9938, 9949, 8941, 17778, 5431, 17307, 2]
+// Dependencies: [32, 19, 17, 9935, 6272, 21, 575, 17770, 9933, 504, 5926, 1114, 9774, 7793, 9733, 9939, 9950, 8941, 17783, 5431, 17312, 2]
 // Exports: default, useQuestHomeOrbShopCarouselData
 
-// Module 17777 (QuestHomeOrbShopCarousel)
+// Module 17782 (QuestHomeOrbShopCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import QuestConstants from "QuestConstants" /* 6272 */;
 import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8941 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9773 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import useRecentOrbShopProducts from "useRecentOrbShopProducts" /* 17765 */;
-import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17778 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9774 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import useRecentOrbShopProducts from "useRecentOrbShopProducts" /* 17770 */;
+import QuestHomeOrbShopRewardCardDefault from "QuestHomeOrbShopRewardCard" /* 17783 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import BountyStore from "BountyStore" /* 9934 */;
+import BountyStore from "BountyStore" /* 9935 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -116,8 +116,8 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   const tmp2 = obtainableOrbRewards;
   const tmp3 = dependencyMap;
   let tmp = closure_10;
-  const COLLECTIBLES_SHOP_CARD_WIDTH = obtainableOrbRewards(9732).COLLECTIBLES_SHOP_CARD_WIDTH;
-  const COLLECTIBLES_SHOP_CARD_HEIGHT = obtainableOrbRewards(9732).COLLECTIBLES_SHOP_CARD_HEIGHT;
+  const COLLECTIBLES_SHOP_CARD_WIDTH = obtainableOrbRewards(9733).COLLECTIBLES_SHOP_CARD_WIDTH;
+  const COLLECTIBLES_SHOP_CARD_HEIGHT = obtainableOrbRewards(9733).COLLECTIBLES_SHOP_CARD_HEIGHT;
   const sum = COLLECTIBLES_SHOP_CARD_WIDTH + PX_12;
   let c5 = sum;
   let obj = COLLECTIBLES_SHOP_CARD_HEIGHT;
@@ -169,9 +169,9 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
       const trackQuestHomeOrbShopCarouselScroll = AnalyticsActions.trackQuestHomeOrbShopCarouselScroll;
       AnalyticsActions;
       if (rounded > tmp2) {
-        LEFT = tmp3(9949).HorizontalScrollingDirection.RIGHT;
+        LEFT = tmp3(9950).HorizontalScrollingDirection.RIGHT;
       } else {
-        LEFT = tmp3(9949).HorizontalScrollingDirection.LEFT;
+        LEFT = tmp3(9950).HorizontalScrollingDirection.LEFT;
       }
       const obj = { scrollingDirection: LEFT, carouselPosition: rounded, carouselSize: length };
       const result = trackQuestHomeOrbShopCarouselScroll(obj);
@@ -190,7 +190,7 @@ export default function QuestHomeOrbShopCarousel(showOrbShopPlaceholderCarousel)
   }, items5);
   let tmp17Result2 = null;
   if (tmp10) {
-    let obj2 = { theme: tmp2(17307).ThemeTypes.ONYX, children: tmp18(c5, obj7) };
+    let obj2 = { theme: tmp2(17312).ThemeTypes.ONYX, children: tmp18(c5, obj7) };
     const ThemeContextProvider = tmp2(5431).ThemeContextProvider;
     const obj3 = { orbRewardAmount: obtainableOrbRewards };
     const items6 = [length(QuestHomeOrbShopCarouselHeading, obj3), ];

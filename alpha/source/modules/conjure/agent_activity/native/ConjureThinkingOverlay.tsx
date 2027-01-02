@@ -1,14 +1,14 @@
-// Module ID: 19914
-// Function ID: 19915
+// Module ID: 19926
+// Function ID: 19927
 // Name: ConjureThinkingOverlay
-// Dependencies: [19, 17, 7981, 21, 5398, 575, 19915, 11309, 504, 11315, 7025, 11812, 5926, 1114, 4499, 2]
+// Dependencies: [19, 17, 7981, 21, 5398, 575, 19927, 11309, 504, 11315, 7025, 11823, 5926, 1114, 4499, 2]
 // Exports: default
 
-// Module 19914 (ConjureThinkingOverlay)
+// Module 19926 (ConjureThinkingOverlay)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11309 */;
-import conjureThinkingTail from "conjureThinkingTail" /* 19915 */;
+import conjureThinkingTail from "conjureThinkingTail" /* 19927 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
@@ -120,7 +120,7 @@ export default function ConjureThinkingOverlay(projectId) {
   const obj5 = { style: tmp.header, children: items2 };
   Card = tmp2(7025).Card;
   const obj6 = { size: "xs", color: nativeDefault.colors.TEXT_BRAND };
-  const LightbulbIcon = tmp2(11812).LightbulbIcon;
+  const LightbulbIcon = tmp2(11823).LightbulbIcon;
   items2 = [closure_7(LightbulbIcon, obj6), ];
   const obj7 = { variant: "body-sm/semibold", color: "text-strong", children: intl.string(_modDef4499.XXYIeI) };
   const Text = tmp2(5926).Text;

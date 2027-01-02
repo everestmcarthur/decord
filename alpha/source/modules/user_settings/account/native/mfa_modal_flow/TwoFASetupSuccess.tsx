@@ -1,10 +1,10 @@
-// Module ID: 17428
-// Function ID: 17429
+// Module ID: 17433
+// Function ID: 17434
 // Name: TwoFASetupSuccess
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 6089, 1114, 17417, 7496, 17418, 6122, 17429, 5926, 1189, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 6089, 1114, 17422, 7496, 17423, 6122, 17434, 5926, 1189, 5940, 2]
 // Exports: default
 
-// Module 17428 (TwoFASetupSuccess)
+// Module 17433 (TwoFASetupSuccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import Text_Text from "Text/Text" /* 5926 */;
 import components_Button_Button from "components/Button/Button" /* 5940 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import NativeCeremoniesDefault from "NativeCeremonies" /* 7496 */;
-import TwoFASetupModal from "TwoFASetupModal" /* 17418 */;
-import AssetRegistry from "AssetRegistry" /* 17429 */;
+import TwoFASetupModal from "TwoFASetupModal" /* 17423 */;
+import AssetRegistry from "AssetRegistry" /* 17434 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -84,9 +84,9 @@ export default function TwoFASetupSuccess() {
           obj.close();
           c4 = 0;
         }
-        await "JSON";
+        await "Icon";
         ({ ticket: c0, credential: c1 } = closure_0);
-        return "formatToPlainString";
+        return "Set";
       });
       return obj(...arguments);
     };

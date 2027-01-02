@@ -1,16 +1,16 @@
-// Module ID: 18543
-// Function ID: 18544
+// Module ID: 18548
+// Function ID: 18549
 // Name: UserSettingsDesignSystemRowButton
-// Dependencies: [19, 17, 21, 8421, 5925, 575, 5926, 8423, 10950, 2]
+// Dependencies: [19, 17, 21, 8421, 5925, 575, 5926, 8423, 10951, 2]
 // Exports: default
 
-// Module 18543 (UserSettingsDesignSystemRowButton)
+// Module 18548 (UserSettingsDesignSystemRowButton)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5925 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import _mod8421 from "module_8421" /* 8421 */;
 import RowButton8 from "RowButton" /* 8423 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10950 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10951 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

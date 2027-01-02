@@ -1,10 +1,10 @@
-// Module ID: 12461
-// Function ID: 12462
+// Module ID: 12472
+// Function ID: 12473
 // Name: useCanMessageInPinotChannel
 // Dependencies: [5330, 1071, 504, 2]
 // Exports: useCanMessageInPinotChannel
 
-// Module 12461 (useCanMessageInPinotChannel)
+// Module 12472 (useCanMessageInPinotChannel)
 import Constants from "Constants" /* 1071 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;

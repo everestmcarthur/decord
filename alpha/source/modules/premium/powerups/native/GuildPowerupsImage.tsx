@@ -1,10 +1,10 @@
-// Module ID: 14157
-// Function ID: 14158
+// Module ID: 14164
+// Function ID: 14165
 // Name: GuildPowerupsImage
 // Dependencies: [5399, 21, 5398, 504, 6122, 2]
 // Exports: default
 
-// Module 14157 (GuildPowerupsImage)
+// Module 14164 (GuildPowerupsImage)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import FastImageDefault from "FastImage" /* 6122 */;

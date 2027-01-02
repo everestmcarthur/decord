@@ -1,17 +1,17 @@
-// Module ID: 20037
-// Function ID: 20038
+// Module ID: 20050
+// Function ID: 20051
 // Name: DMRow
-// Dependencies: [5, 32, 19, 17, 5399, 5787, 5340, 1071, 21, 5398, 575, 5926, 5599, 10830, 504, 9498, 1189, 9433, 14751, 20038, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 5787, 5340, 1071, 21, 5398, 575, 5926, 5599, 10831, 504, 9499, 1189, 9434, 14755, 20051, 2]
 
-// Module 20037 (DMRow)
+// Module 20050 (DMRow)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import UserUtils from "UserUtils" /* 5599 */;
 import Text_Text from "Text/Text" /* 5926 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9433 */;
-import BotTagDefault from "BotTag" /* 9498 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10830 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14751 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9434 */;
+import BotTagDefault from "BotTag" /* 9499 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10831 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14755 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -117,7 +117,7 @@ const memoResult = react.memo(function DMRow(user) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -157,7 +157,7 @@ const memoResult = react.memo(function DMRow(user) {
           c3 = 0;
           closure_128_8(false);
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp20) {
         closure_2 = tmp20;

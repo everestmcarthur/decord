@@ -1,10 +1,10 @@
-// Module ID: 19789
-// Function ID: 19790
+// Module ID: 19801
+// Function ID: 19802
 // Name: ConjureNativeVideoAttachment
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19790, 11215, 9144, 1114, 4499, 8141, 5926, 11171, 11313, 6137, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19802, 11215, 9144, 1114, 4499, 8141, 5926, 11171, 11313, 6137, 2]
 // Exports: default
 
-// Module 19789 (ConjureNativeVideoAttachment)
+// Module 19801 (ConjureNativeVideoAttachment)
 import nativeDefault from "native" /* 575 */;
 import openConjureNativeImages from "openConjureNativeImages" /* 11215 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -107,7 +107,7 @@ export default function ConjureNativeVideoAttachment(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -139,7 +139,7 @@ export default function ConjureNativeVideoAttachment(projectId) {
             closure_128_4(true);
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp9) {
         c2 = 3;

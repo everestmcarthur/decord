@@ -1,19 +1,19 @@
-// Module ID: 19094
-// Function ID: 19095
+// Module ID: 19117
+// Function ID: 19118
 // Name: ChannelInfo
-// Dependencies: [19, 9998, 5262, 5330, 5577, 5591, 1071, 21, 5398, 504, 13716, 9317, 19095, 19096, 6015, 1189, 19098, 19099, 18975, 6245, 13935, 18976, 19100, 16435, 2]
+// Dependencies: [19, 9999, 5262, 5330, 5577, 5591, 1071, 21, 5398, 504, 13723, 9318, 19118, 19119, 6015, 1189, 19121, 19122, 18980, 6245, 13942, 18981, 19123, 16439, 2]
 // Exports: default
 
-// Module 19094 (ChannelInfo)
+// Module 19117 (ChannelInfo)
 import Fragment from "Fragment" /* 21 */;
 import StageMediaHooks from "StageMediaHooks" /* 6245 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13716 */;
-import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13935 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 19095 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 19096 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 19100 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13723 */;
+import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13942 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 19118 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 19119 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 19123 */;
 import react from "react" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9998 */;
+import NewChannelsStore from "NewChannelsStore" /* 9999 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
@@ -26,7 +26,7 @@ let Fonts;
 let c9;
 let metroImportAll;
 let tmp2;
-const Badges = tmp2(16435);
+const Badges = tmp2(16439);
 function LimitAndDurationInfo(channel) {
   let hasMedia;
   let hasVideo;
@@ -58,7 +58,7 @@ function LimitAndDurationInfo(channel) {
   }
   if (tmp4(obj2)) {
     const obj3 = { userCount: voiceStatesCount, video: hasVideo, channel };
-    const ConnectedUserLimit = tmp(18976).ConnectedUserLimit;
+    const ConnectedUserLimit = tmp(18981).ConnectedUserLimit;
     if (!hasVideo) {
       hasVideo = hasMedia;
     }
@@ -113,7 +113,7 @@ export default function ChannelInfo(channel) {
   ({ guild, mentionsCount, isNewChannel } = stateFromStoresObject);
   const isMentionLowImportance = stateFromStoresObject.isMentionLowImportance;
   const tmp5 = useEmbeddedAppsForChannelDefault(channel);
-  const obj2 = channel(9317);
+  const obj2 = channel(9318);
   const postsWithUnreadsCount = obj2.useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   if (showChannelBadgeDefault({ mentionsCount, isNewChannel, postsWithUnreadsCount, muted })) {
     const obj3 = { mentionCount: mentionsCount, isMentionLowImportance, isNewChannel, postsWithUnreadsCount: tmp18, muted };
@@ -142,16 +142,16 @@ export default function ChannelInfo(channel) {
     }
     if (null != enableActivities) {
       if (enableActivities) {
-        const tmpResult2 = channel(19098);
+        const tmpResult2 = channel(19121);
         if (tmpResult2.showChannelItemEmbeddedActivities(tmp5)) {
-          tmp11Result = jsx(tmp4(19099), { embeddedApps: tmp5, muted });
+          tmp11Result = jsx(tmp4(19122), { embeddedApps: tmp5, muted });
         }
       }
     }
     if (null != isSubscriptionGated) {
       if (null != needSubscriptionToAccess) {
         if (isSubscriptionGated) {
-          tmp11Result = jsx(tmp4(18975), { locked: needSubscriptionToAccess });
+          tmp11Result = jsx(tmp4(18980), { locked: needSubscriptionToAccess });
         }
       }
     }

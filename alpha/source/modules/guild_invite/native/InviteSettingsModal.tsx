@@ -1,10 +1,10 @@
-// Module ID: 21435
-// Function ID: 21436
+// Module ID: 21448
+// Function ID: 21449
 // Name: InviteSettingsModal
-// Dependencies: [32, 19, 5250, 10928, 5262, 5330, 1071, 21, 5398, 575, 1509, 504, 38, 12, 21436, 10933, 5833, 1114, 5935, 8094, 8421, 21437, 10929, 1267, 7051, 7535, 2]
+// Dependencies: [32, 19, 5250, 10929, 5262, 5330, 1071, 21, 5398, 575, 1509, 504, 38, 12, 21449, 10934, 5833, 1114, 5935, 8094, 8421, 21450, 10930, 1267, 7051, 7535, 2]
 // Exports: default
 
-// Module 21435 (InviteSettingsModal)
+// Module 21448 (InviteSettingsModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,12 +12,12 @@ import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 126
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5833 */;
 import NavigatorHeader from "NavigatorHeader" /* 7051 */;
 import Navigator from "Navigator" /* 7535 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10933 */;
-import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 21436 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10934 */;
+import CreateInstantInviteUtils from "CreateInstantInviteUtils" /* 21449 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10928 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10929 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
@@ -163,8 +163,8 @@ function AdvancedInstantInviteScreen() {
     obj.updateSettings(obj2);
   }, []);
   const Form = tmp2(8421).Form;
-  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10929).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
-  channel(21437);
+  ({ style: tmp.formContent, channel: first, guild, maxAge: settings.maxAge, maxUses: settings.maxUses, maxUsesOptions: channel(10930).getMaxUsesOptions, temporary: null, flags: null, roleIds: null, onChangeMaxAge: callback2, onChangeMaxUses: callback1, onChangeTemporary: callback3, onChangeFlags: callback4, onChangeRoleIds: callback5 });
+  channel(21450);
   ({ temporary: obj7.temporary, flags: obj7.flags, roleIds: obj7.roleIds } = settings);
   return <Form contentContainerStyle={tmp.formContainer}>{null}</Form>;
 }

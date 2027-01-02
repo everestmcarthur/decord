@@ -1,10 +1,10 @@
-// Module ID: 17236
-// Function ID: 17237
+// Module ID: 17241
+// Function ID: 17242
 // Name: useUserAvailableGuildsWithTags
 // Dependencies: [5311, 5262, 504, 8904, 2]
 // Exports: useUserAvailableGuildsWithTags
 
-// Module 17236 (useUserAvailableGuildsWithTags)
+// Module 17241 (useUserAvailableGuildsWithTags)
 import get_initialized from "get initialized" /* 504 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

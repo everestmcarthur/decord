@@ -1,10 +1,10 @@
-// Module ID: 9751
-// Function ID: 9752
+// Module ID: 9752
+// Function ID: 9753
 // Name: useTargetedOfferPromotion
 // Dependencies: [1071, 8961, 7929, 8970, 8962, 2]
 // Exports: useEligibleCollectiblesTargetedOfferPromotion, useIsFiatExclusiveTargetedOfferPromotion, useTargetedOfferPromotionForCollectiblesProduct
 
-// Module 9751 (useTargetedOfferPromotion)
+// Module 9752 (useTargetedOfferPromotion)
 import Constants from "Constants" /* 1071 */;
 import StorefrontTypes from "StorefrontTypes" /* 7929 */;
 import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8961 */;

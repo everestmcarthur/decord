@@ -1,10 +1,10 @@
-// Module ID: 18447
-// Function ID: 18448
+// Module ID: 18452
+// Function ID: 18453
 // Name: UserSettingsJSError
 // Dependencies: [19, 21, 5926, 2]
 // Exports: default
 
-// Module 18447 (UserSettingsJSError)
+// Module 18452 (UserSettingsJSError)
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5926 */;
 import react from "react" /* 19 */;

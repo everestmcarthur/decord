@@ -1,10 +1,10 @@
-// Module ID: 15740
-// Function ID: 15741
+// Module ID: 15744
+// Function ID: 15745
 // Name: conjurePreviewBotConnection
 // Dependencies: [5, 8002, 7990, 2]
 // Exports: refreshAfterConjurePreviewBotReady, requestConjurePreviewBot
 
-// Module 15740 (conjurePreviewBotConnection)
+// Module 15744 (conjurePreviewBotConnection)
 import ConjureActionCreators from "ConjureActionCreators" /* 7990 */;
 import conjureProjectSockets from "conjureProjectSockets" /* 8002 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -38,7 +38,7 @@ let obj = function _refreshAfterConjurePreviewBotReady() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -78,7 +78,7 @@ let obj = function _refreshAfterConjurePreviewBotReady() {
           }
           closure_130_4(closure_0);
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp13) {
         if (0 === c3) {

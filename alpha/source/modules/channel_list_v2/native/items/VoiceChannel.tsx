@@ -1,19 +1,19 @@
-// Module ID: 19101
-// Function ID: 19102
+// Module ID: 19124
+// Function ID: 19125
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9993, 5330, 5577, 6266, 5596, 5963, 1071, 21, 575, 6950, 6851, 2128, 9326, 9340, 19100, 19102, 10126, 504, 19093, 10834, 19104, 6890, 8626, 9459, 1259, 19094, 18973, 10881, 1114, 6014, 18984, 18978, 13716, 2]
+// Dependencies: [5, 19, 17, 9994, 5330, 5577, 6266, 5596, 5963, 1071, 21, 575, 6950, 6851, 2128, 9327, 9341, 19123, 19125, 10127, 504, 19116, 10835, 19127, 6890, 8626, 9460, 1259, 19117, 18978, 10882, 1114, 6014, 18989, 18983, 13723, 2]
 
-// Module 19101 (VoiceChannel)
+// Module 19124 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5596 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9459 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10881 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13716 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9460 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10882 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13723 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9993 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9994 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
@@ -55,7 +55,7 @@ let obj = function _handleVoiceChannelPress() {
       }
       await require("asyncRequire")(paths[15], paths.paths);
       value.openGuildVoiceModal(guildId, "Channel List");
-      await "JSON";
+      await "Icon";
       return value.openMemberVerificationModal(guildId);
     })();
   });

@@ -1,9 +1,9 @@
-// Module ID: 12602
-// Function ID: 12603
+// Module ID: 12613
+// Function ID: 12614
 // Name: ChannelLatestMessageLoadingStatsManager
 // Dependencies: [1071, 8471, 2]
 
-// Module 12602 (ChannelLatestMessageLoadingStatsManager)
+// Module 12613 (ChannelLatestMessageLoadingStatsManager)
 import Constants from "Constants" /* 1071 */;
 import Clickstream from "Clickstream" /* 8471 */;
 import size from "module_2" /* 2 */;

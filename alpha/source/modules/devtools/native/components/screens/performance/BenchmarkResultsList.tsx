@@ -1,13 +1,13 @@
-// Module ID: 18509
-// Function ID: 18510
+// Module ID: 18514
+// Function ID: 18515
 // Name: BenchmarkResultsList
-// Dependencies: [19, 21, 7114, 7023, 18505, 2]
+// Dependencies: [19, 21, 7114, 7023, 18510, 2]
 // Exports: default
 
-// Module 18509 (BenchmarkResultsList)
+// Module 18514 (BenchmarkResultsList)
 import TableRow3 from "TableRow" /* 7023 */;
 import TableRowGroup2 from "TableRowGroup" /* 7114 */;
-import startFrameMonitor from "startFrameMonitor" /* 18505 */;
+import startFrameMonitor from "startFrameMonitor" /* 18510 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

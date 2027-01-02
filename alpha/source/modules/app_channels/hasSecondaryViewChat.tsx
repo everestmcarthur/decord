@@ -1,10 +1,10 @@
-// Module ID: 11600
-// Function ID: 11601
+// Module ID: 11611
+// Function ID: 11612
 // Name: hasSecondaryViewChat
 // Dependencies: [5253, 5250, 1071, 1383, 7908, 2]
 // Exports: default
 
-// Module 11600 (hasSecondaryViewChat)
+// Module 11611 (hasSecondaryViewChat)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;

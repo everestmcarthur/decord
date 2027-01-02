@@ -1,13 +1,13 @@
-// Module ID: 19791
-// Function ID: 19792
+// Module ID: 19803
+// Function ID: 19804
 // Name: ConjureNativeAudioAttachment
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19792, 19790, 11215, 1114, 4499, 5926, 11171, 6137, 8274, 9120, 8141, 19793, 9144, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 19804, 19802, 11215, 1114, 4499, 5926, 11171, 6137, 8274, 9120, 8141, 19805, 9144, 2]
 // Exports: default
 
-// Module 19791 (ConjureNativeAudioAttachment)
+// Module 19803 (ConjureNativeAudioAttachment)
 import nativeDefault from "native" /* 575 */;
 import openConjureNativeImages from "openConjureNativeImages" /* 11215 */;
-import conjureAudioWaveformUtils from "conjureAudioWaveformUtils" /* 19792 */;
+import conjureAudioWaveformUtils from "conjureAudioWaveformUtils" /* 19804 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -148,7 +148,7 @@ export default function ConjureNativeAudioAttachment(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -194,12 +194,12 @@ export default function ConjureNativeAudioAttachment(projectId) {
           return obj;
         } else {
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
         closure_129_6(true);
         closure_129_5(true);
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp24) {
         c3 = 3;
         throw tmp24;
@@ -234,7 +234,7 @@ export default function ConjureNativeAudioAttachment(projectId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -275,7 +275,7 @@ export default function ConjureNativeAudioAttachment(projectId) {
             closure_129_5(true);
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp24) {
         c3 = 3;

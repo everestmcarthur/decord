@@ -1,11 +1,11 @@
-// Module ID: 20780
-// Function ID: 20781
+// Module ID: 20793
+// Function ID: 20794
 // Name: ConjureBackgroundFramesManager
-// Dependencies: [5, 5579, 1196, 5580, 7786, 12310, 12321, 2128, 5581, 12304, 2]
+// Dependencies: [5, 5579, 1196, 5580, 7786, 12321, 12332, 2128, 5581, 12315, 2]
 
-// Module 20780 (ConjureBackgroundFramesManager)
+// Module 20793 (ConjureBackgroundFramesManager)
 import FramesConstants from "FramesConstants" /* 5580 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12310 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 12321 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -46,7 +46,7 @@ let obj = function _demoteMainSlotFrame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -76,7 +76,7 @@ let obj = function _demoteMainSlotFrame() {
         } else {
           const result = value.demoteStoppedMainSlotConjureFrame(closure_0);
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -123,9 +123,9 @@ obj = function _handleFrameLaunchStart() {
     } else {
       const result = value.closeBackgroundedConjureAppFrames(c0, c1);
     }
-    await "JSON";
+    await "Icon";
     ({ applicationId: c0, frameId: c1, surface: c2 } = closure_0);
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };

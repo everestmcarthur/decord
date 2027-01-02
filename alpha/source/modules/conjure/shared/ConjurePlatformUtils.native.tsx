@@ -1,7 +1,7 @@
 // Module ID: 8070
 // Function ID: 8071
 // Name: ConjurePlatformUtils
-// Dependencies: [5, 5836, 2127, 5552, 1071, 8071, 5580, 6043, 8072, 1083, 5835, 8073, 2128, 13101, 6118, 11593, 11607, 11605, 11613, 8010, 15723, 8224, 14924, 15724, 14958, 1383, 2027, 8039, 15725, 15726, 15729, 15730, 15302, 2]
+// Dependencies: [5, 5836, 2127, 5552, 1071, 8071, 5580, 6043, 8072, 1083, 5835, 8073, 2128, 13112, 6118, 11604, 11618, 11616, 11624, 8010, 15727, 8224, 14928, 15728, 14962, 1383, 2027, 8039, 15729, 15730, 15733, 15734, 15306, 2]
 // Exports: inspectConjurePreviewPoint, registerNativeConjurePreviewHost, setConjurePreviewFrameVisibility
 
 // Module 8070 (ConjurePlatformUtils)
@@ -15,20 +15,20 @@ import toastUtils from "toastUtils" /* 6118 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;
 import EmbeddedAppConstants from "EmbeddedAppConstants" /* 8071 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
-import NotificationTextUtils from "NotificationTextUtils" /* 11593 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11605 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11607 */;
-import SoundUtils from "SoundUtils" /* 11613 */;
-import ApplicationUtils from "ApplicationUtils" /* 13101 */;
-import restartFrames from "restartFrames" /* 15302 */;
-import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15725 */;
-import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15726 */;
+import NotificationTextUtils from "NotificationTextUtils" /* 11604 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11616 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11618 */;
+import SoundUtils from "SoundUtils" /* 11624 */;
+import ApplicationUtils from "ApplicationUtils" /* 13112 */;
+import restartFrames from "restartFrames" /* 15306 */;
+import conjurePreviewControlRequests from "conjurePreviewControlRequests" /* 15729 */;
+import conjurePreviewNativeSurfaces from "conjurePreviewNativeSurfaces" /* 15730 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ActionSheetStore_mod from "ActionSheetStore" /* 5836 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 8039 */;
-import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15730 */;
+import conjurePreviewOperationSurfaces from "conjurePreviewOperationSurfaces" /* 15734 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -269,7 +269,7 @@ function callNativePreviewFrame(iframeId, arg1, arg2, arg3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -337,7 +337,7 @@ function callNativePreviewFrame(iframeId, arg1, arg2, arg3) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -371,7 +371,7 @@ function callNativePreviewFrame(iframeId, arg1, arg2, arg3) {
                 tmp7(closure_0);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp13) {
             c3 = 3;
@@ -459,7 +459,7 @@ let obj = function _relayPreviewCapture() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let tmp45;
@@ -521,7 +521,7 @@ let obj = function _relayPreviewCapture() {
                   c8 = 3;
                   return { value: { status: "unavailable" }, done: true };
                 } else if (null == onAccepted) {
-                  obj10 = { uploadToken: "diversity" };
+                  obj10 = { uploadToken: "DARK" };
                 } else {
                   c7 = 2;
                   c8 = 1;
@@ -623,7 +623,7 @@ obj = function _inspectConjurePreviewPoint() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -711,7 +711,7 @@ obj = function _moveFrameFocus() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -753,7 +753,7 @@ obj = function _moveFrameFocus() {
             c4 = 0;
           }
           c2 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp4) {
         if (0 === c4) {
@@ -782,7 +782,7 @@ obj = function _focusPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -818,7 +818,7 @@ obj = function _focusPreview() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp6) {
           c2 = 3;
@@ -845,7 +845,7 @@ obj = function _unfocusPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -881,7 +881,7 @@ obj = function _unfocusPreview() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp9) {
         c1 = 3;
         throw tmp9;
@@ -918,7 +918,7 @@ obj = function _relayPreviewControl() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -1126,7 +1126,7 @@ obj = function _relayPreviewControl() {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } else {
                           try {
@@ -1194,7 +1194,7 @@ obj = function _relayPreviewControl() {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: null };
+                            return { value: "Icon", done: null };
                           }
                         } else {
                           try {
@@ -1228,7 +1228,7 @@ obj = function _relayPreviewControl() {
                                 tmp7(closure_0);
                               }
                               c3 = 3;
-                              return { value: "JSON", done: null };
+                              return { value: "Icon", done: null };
                             }
                           } catch (tmp13) {
                             c3 = 3;
@@ -1551,7 +1551,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -1619,7 +1619,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } else {
             try {
@@ -1653,7 +1653,7 @@ let result = conjurePreviewControlLease.subscribeConjureControlReleased(function
                   tmp7(closure_0);
                 }
                 c3 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               }
             } catch (tmp13) {
               c3 = 3;
@@ -2069,7 +2069,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -2137,7 +2137,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -2171,7 +2171,7 @@ export function setConjurePreviewFrameVisibility(iframeId, visible) {
                 tmp7(closure_0);
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp13) {
             c3 = 3;

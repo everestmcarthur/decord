@@ -1,10 +1,10 @@
-// Module ID: 14051
-// Function ID: 14052
+// Module ID: 14058
+// Function ID: 14059
 // Name: FormatMenuNuxCoachmark
-// Dependencies: [32, 19, 17, 5245, 21, 5398, 575, 1383, 11516, 7160, 9917, 5234, 14052, 1114, 5926, 12130, 2]
+// Dependencies: [32, 19, 17, 5245, 21, 5398, 575, 1383, 11520, 7160, 9918, 5234, 14059, 1114, 5926, 12141, 2]
 // Exports: default
 
-// Module 14051 (FormatMenuNuxCoachmark)
+// Module 14058 (FormatMenuNuxCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -22,7 +22,7 @@ let _require, dependencyMap, importDefault;
 
 let num;
 let tmp5;
-const useChatInputKeyboardOffsetDefault = tmp5(14052);
+const useChatInputKeyboardOffsetDefault = tmp5(14059);
 let _slicedToArray = _slicedToArray_mod;
 const View = react_native.View;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;

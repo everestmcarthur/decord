@@ -1,7 +1,7 @@
 // Module ID: 6229
 // Function ID: 6230
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 6230, 5981, 6231, 6232, 6235, 15827, 12502, 8612, 6325, 5987, 502, 5250, 12503, 5262, 6025, 6334, 5330, 5787, 5577, 10183, 1392, 1071, 12164, 6233, 5403, 17, 3, 6024, 15508, 6028, 15829, 15830, 5786, 9943, 6277, 9938, 1259, 6026, 6036, 9570, 6154, 572, 15835, 1114, 2198, 6737, 11241, 6179, 11026, 8852, 1289, 6336, 8633, 9, 9969, 6723, 11, 5277, 5297, 9958, 15836, 11710, 10926, 15837, 2183, 8831, 1410, 7947, 8628, 15838, 6731, 12944, 15842, 10190, 10247, 10280, 15843, 6822, 1088, 8596, 2126, 8447, 6338, 5405, 5765, 5778, 10700, 5833, 2]
+// Dependencies: [32, 5, 6230, 5981, 6231, 6232, 6235, 15831, 12513, 8612, 6325, 5987, 502, 5250, 12514, 5262, 6025, 6334, 5330, 5787, 5577, 10184, 1392, 1071, 12175, 6233, 5403, 17, 3, 6024, 15512, 6028, 15833, 15834, 5786, 9944, 6277, 9939, 1259, 6026, 6036, 9571, 6154, 572, 15839, 1114, 2198, 6737, 11241, 6179, 11027, 8852, 1289, 6336, 8633, 9, 9970, 6723, 11, 5277, 5297, 9959, 15840, 11721, 10927, 15841, 2183, 8831, 1410, 7947, 8628, 15842, 6731, 12955, 15846, 10191, 10248, 10281, 15847, 6822, 1088, 8596, 2126, 8447, 6338, 5405, 5765, 5778, 10701, 5833, 2]
 
 // Module 6229 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
@@ -21,29 +21,29 @@ import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6233 */;
 import UploadUtils from "UploadUtils" /* 6737 */;
 import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8612 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8852 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9570 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9969 */;
-import SlowmodeStore from "SlowmodeStore" /* 10183 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10700 */;
-import getInviteURLDefault from "getInviteURL" /* 10926 */;
-import createNonce from "createNonce" /* 11026 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9571 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9970 */;
+import SlowmodeStore from "SlowmodeStore" /* 10184 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10701 */;
+import getInviteURLDefault from "getInviteURL" /* 10927 */;
+import createNonce from "createNonce" /* 11027 */;
 import createMessage from "createMessage" /* 11241 */;
-import MessageEmbedConstants from "MessageEmbedConstants" /* 12164 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15830 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15837 */;
+import MessageEmbedConstants from "MessageEmbedConstants" /* 12175 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15834 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15841 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6231 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6232 */;
 import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6235 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15827 */;
-import PendingReplyStore from "PendingReplyStore" /* 12502 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15831 */;
+import PendingReplyStore from "PendingReplyStore" /* 12513 */;
 import StickersStore from "StickersStore" /* 6325 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import EditMessageStore from "EditMessageStore" /* 12503 */;
+import EditMessageStore from "EditMessageStore" /* 12514 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import InviteStore from "InviteStore" /* 6025 */;
 import MessageStore from "MessageStore" /* 6334 */;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f93692 = () => {
+    const f93744 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f93692));
-      withResult1.otherwise(f93692);
+      ({ message, messageName } = withResult1.otherwise(f93744));
+      withResult1.otherwise(f93744);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -576,7 +576,7 @@ let obj17 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -619,7 +619,7 @@ let obj17 = {
               return obj7;
             } else {
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           }
         } catch (tmp10) {
@@ -834,7 +834,7 @@ let obj17 = {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -919,7 +919,7 @@ let obj17 = {
             }
           }
           after = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp63) {
           after = 3;
           throw tmp63;
@@ -941,7 +941,7 @@ let obj17 = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -1025,7 +1025,7 @@ let obj17 = {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp26) {
           c3 = 3;
           throw tmp26;
@@ -1428,7 +1428,7 @@ let obj17 = {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c7;
@@ -1797,7 +1797,7 @@ let obj17 = {
                 if (null == channel) {
                   c7 = 0;
                   c9 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 } else {
                   let tmp203 = channel;
                   attachments2 = channel.attachments;
@@ -1806,7 +1806,7 @@ let obj17 = {
                   if (tmp205) {
                     c7 = 0;
                     c9 = 3;
-                    return { value: "JSON", done: null };
+                    return { value: "Icon", done: null };
                   }
                   let tmp45 = attachments2;
                   if (null != attachments2) {
@@ -2482,7 +2482,7 @@ let obj17 = {
             let obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -2593,7 +2593,7 @@ let obj17 = {
                 obj6.focusMessage(obj7);
               });
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp37) {
             c3 = 3;
@@ -2622,7 +2622,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -2663,7 +2663,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2692,7 +2692,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -2733,7 +2733,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2774,9 +2774,9 @@ let obj17 = {
         const obj = id(c3[43]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f149330);
+        dispatchResult.then(f149480);
       }
-      const f149330 = () => {
+      const f149480 = () => {
         const AccessibilityAnnouncer = channelId(closure_1_3[85]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[45]).intl;
@@ -2792,7 +2792,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -2837,11 +2837,11 @@ let obj17 = {
               const obj = id(c3[43]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f149330);
+              dispatchResult.then(f149480);
             });
           }
           c3 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp9) {
           c3 = 3;
           throw tmp9;
@@ -2901,7 +2901,7 @@ let obj17 = {
       intl3 = body(c3[45]).intl;
       intl4 = body(c3[45]).intl;
       show(obj7);
-      await "JSON";
+      await "Icon";
       return arg1;
     })();
   },

@@ -1,9 +1,9 @@
-// Module ID: 16294
-// Function ID: 16295
+// Module ID: 16298
+// Function ID: 16299
 // Name: GuildMediaStateStore
-// Dependencies: [5249, 6037, 5254, 5253, 5987, 502, 5250, 5262, 5330, 5340, 5302, 6266, 5591, 1071, 1092, 5320, 16295, 9340, 11, 6013, 11259, 504, 558, 572, 2]
+// Dependencies: [5249, 6037, 5254, 5253, 5987, 502, 5250, 5262, 5330, 5340, 5302, 6266, 5591, 1071, 1092, 5320, 16299, 9341, 11, 6013, 11259, 504, 558, 572, 2]
 
-// Module 16294 (GuildMediaStateStore)
+// Module 16298 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
@@ -11,7 +11,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 16295 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 16299 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6037 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
@@ -270,7 +270,7 @@ function computeGuildMediaState(id) {
           });
         }
         let obj4 = { audio: flag2, video: flag, screenshare: someResult, liveStage: someResult1, activeEvent: null != tmp29Result2.getGuildActiveEvent(id), activity: someResult2, isCurrentUserConnected: false };
-        let tmp29Result2 = tmp29(9340);
+        let tmp29Result2 = tmp29(9341);
         return obj4;
       }
       continue;

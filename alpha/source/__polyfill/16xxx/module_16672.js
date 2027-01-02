@@ -1,14 +1,12 @@
 // Module ID: 16672
 // Function ID: 16673
-// Dependencies: [16655]
+// Dependencies: [16660]
 
 // Module 16672
-import _mod16655 from "module_16655" /* 16655 */;
+import _mod16660 from "module_16660" /* 16660 */;
 
 
-export default (arg0, arg1, arg2) => {
-  const obj = new _mod16655(arg0, arg2);
-  const tmp = new _mod16655(arg1, arg2);
-  const tmp2 = obj.compare(tmp) || obj.compareBuild(tmp);
-  return tmp2;
+export default (arg0, arg1) => {
+  const tmp = new _mod16660(arg0, arg1);
+  return tmp.patch;
 };

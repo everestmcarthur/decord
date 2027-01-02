@@ -1,10 +1,10 @@
-// Module ID: 18266
-// Function ID: 18267
+// Module ID: 18271
+// Function ID: 18272
 // Name: GoLiveNotificationUtils
 // Dependencies: [1071, 5343, 5226, 1259, 2]
 // Exports: onGoLiveNotificationSettingsChanged
 
-// Module 18266 (GoLiveNotificationUtils)
+// Module 18271 (GoLiveNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

@@ -34,7 +34,7 @@ let obj = function _sendMessageOnShortLivedSocket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c6;
@@ -162,7 +162,7 @@ let obj = function _sendMessageOnShortLivedSocket() {
           clearTimeout(c2);
           conjureWebSocket.close();
           c8 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp28) {
         url = tmp28;
@@ -194,7 +194,7 @@ obj = function _publishConjureProjectOnSocket() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c5;

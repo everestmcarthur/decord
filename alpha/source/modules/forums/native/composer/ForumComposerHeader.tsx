@@ -1,10 +1,10 @@
-// Module ID: 11728
-// Function ID: 11729
+// Module ID: 11739
+// Function ID: 11740
 // Name: ForumComposerHeader
 // Dependencies: [19, 17, 21, 5398, 575, 6023, 7032, 1114, 7107, 6979, 5926, 6966, 2]
 // Exports: default
 
-// Module 11728 (ForumComposerHeader)
+// Module 11739 (ForumComposerHeader)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5926 */;

@@ -1,9 +1,9 @@
-// Module ID: 12533
-// Function ID: 12534
+// Module ID: 12544
+// Function ID: 12545
 // Name: ActivityLauncherStore
 // Dependencies: [7977, 7976, 1071, 5246, 572, 504, 2]
 
-// Module 12533 (ActivityLauncherStore)
+// Module 12544 (ActivityLauncherStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LocalActivityStore from "LocalActivityStore" /* 7977 */;
@@ -16,7 +16,7 @@ let metroRequire;
 function handleActivityStateChanged(COMPLETE, JOIN, type) {
   let applicationId;
   let remotePartyId;
-  const f106493 = () => {
+  const f106595 = () => {
     obj = activityType(dependencyMap[4]);
     const obj2 = { type: "ACTIVITY_LAUNCH_FAIL", applicationId, activityType };
     return obj.dispatch(obj2);
@@ -49,7 +49,7 @@ function handleActivityStateChanged(COMPLETE, JOIN, type) {
       const self3 = this;
       const self4 = this;
       const timeout = new applicationId(5246).Timeout();
-      timeout.start(tmp10, f106493);
+      timeout.start(tmp10, f106595);
       closure_8[applicationId] = timeout;
     } else if (COMPLETE === constants.LOADING) {
       let num = 15000;
@@ -64,7 +64,7 @@ function handleActivityStateChanged(COMPLETE, JOIN, type) {
       const self = this;
       const self2 = this;
       const timeout1 = new applicationId(5246).Timeout();
-      timeout1.start(num, f106493);
+      timeout1.start(num, f106595);
       closure_8[applicationId] = timeout1;
     }
   }

@@ -1,10 +1,10 @@
-// Module ID: 9556
-// Function ID: 9557
+// Module ID: 9557
+// Function ID: 9558
 // Name: useIsSecureFramesKeyInconsistent
-// Dependencies: [19, 5595, 5983, 504, 9546, 2]
+// Dependencies: [19, 5595, 5983, 504, 9547, 2]
 // Exports: useAlertIfSecureFramesKeyInconsistent, useIsSecureFramesKeyInconsistent
 
-// Module 9556 (useIsSecureFramesKeyInconsistent)
+// Module 9557 (useIsSecureFramesKeyInconsistent)
 import react from "react" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5983 */;

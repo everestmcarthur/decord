@@ -1,18 +1,18 @@
-// Module ID: 13956
-// Function ID: 13957
+// Module ID: 13963
+// Function ID: 13964
 // Name: GuildDirectoryActionCreators
-// Dependencies: [5, 13943, 13945, 1071, 551, 572, 1289, 5773, 1267, 2]
+// Dependencies: [5, 13950, 13952, 1071, 551, 572, 1289, 5773, 1267, 2]
 // Exports: addDirectoryGuildEntry, clearDirectorySearch, fetchGuildEntriesForIds, removeDirectoryGuildEntry, selectDirectoryCategory, updateDirectoryEntry
 
-// Module 13956 (GuildDirectoryActionCreators)
+// Module 13963 (GuildDirectoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5773 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13945 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13952 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13943 */;
+import GuildDirectorySearchStore from "GuildDirectorySearchStore" /* 13950 */;
 import debounce_mod from "debounce" /* 551 */;
 import size from "module_2" /* 2 */;
 
@@ -43,13 +43,13 @@ let obj = function _addDirectoryGuildEntry() {
       const obj10 = { type: "GUILD_DIRECTORY_ENTRY_CREATE", channelId, entry: body.body };
       obj = closure_133_1(closure_133_2[5]);
       obj.dispatch(obj10);
-      await "JSON";
+      await "Icon";
       body = tmp;
       UNCATEGORIZED = closure_3;
       if (closure_3 === undefined) {
         UNCATEGORIZED = constants.UNCATEGORIZED;
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -77,13 +77,13 @@ obj = function _updateDirectoryEntry() {
       const obj8 = { type: "GUILD_DIRECTORY_ENTRY_UPDATE", channelId, entry: body.body };
       obj = closure_133_1(closure_133_2[5]);
       obj.dispatch(obj8);
-      await "JSON";
+      await "Icon";
       body = tmp;
       UNCATEGORIZED = closure_3;
       if (closure_3 === undefined) {
         UNCATEGORIZED = constants.UNCATEGORIZED;
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;
@@ -106,7 +106,7 @@ obj = function _fetchGuildEntriesForIds() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -150,7 +150,7 @@ obj = function _fetchGuildEntriesForIds() {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp13) {
           closure_4 = tmp13;
@@ -184,7 +184,7 @@ _asyncToGenerator(async (channelId, category_id) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -232,7 +232,7 @@ _asyncToGenerator(async (channelId, category_id) => {
             c5 = 0;
           }
           c7 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp17) {
         closure_4 = tmp17;
@@ -264,7 +264,7 @@ _asyncToGenerator(async (channelId) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -306,7 +306,7 @@ _asyncToGenerator(async (channelId) => {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp17) {
         closure_3 = tmp17;
@@ -340,7 +340,7 @@ let closure_0 = _asyncToGenerator(async (channelId, query) => {
       } else if (arg0 === 2) {
         return { value, done: true };
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -393,7 +393,7 @@ let closure_0 = _asyncToGenerator(async (channelId, query) => {
           c5 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp27) {
         if (0 === c5) {
           c7 = 3;

@@ -1,9 +1,9 @@
-// Module ID: 13210
-// Function ID: 13211
+// Module ID: 13221
+// Function ID: 13222
 // Name: GuildDisableCommunication
-// Dependencies: [5, 32, 19, 17, 5313, 1071, 21, 1114, 5398, 575, 7519, 11469, 5935, 1259, 13211, 6117, 6022, 5926, 7112, 7115, 7621, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 5313, 1071, 21, 1114, 5398, 575, 7519, 11466, 5935, 1259, 13222, 6117, 6022, 5926, 7112, 7115, 7621, 5940, 2]
 
-// Module 13210 (GuildDisableCommunication)
+// Module 13221 (GuildDisableCommunication)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
@@ -15,7 +15,7 @@ import TableRadioGroup2 from "TableRadioGroup" /* 7112 */;
 import TableRadioRow2 from "TableRadioRow" /* 7115 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7519 */;
 import TextArea2 from "TextArea" /* 7621 */;
-import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11469 */;
+import useSafeAreaAvoidingInputsDefault from "useSafeAreaAvoidingInputs" /* 11466 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -137,7 +137,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -200,7 +200,7 @@ const memoResult = react.memo(function GuildDisableCommunication(arg0) {
             closure_129_2();
           }
           c4 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         } catch (tmp31) {
           if (0 === c3) {
             c4 = 3;

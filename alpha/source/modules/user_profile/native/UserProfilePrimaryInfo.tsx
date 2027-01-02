@@ -1,10 +1,10 @@
-// Module ID: 15418
-// Function ID: 15419
+// Module ID: 15422
+// Function ID: 15423
 // Name: UserProfilePrimaryInfo
-// Dependencies: [32, 19, 17, 9096, 1392, 8980, 7888, 1071, 8617, 9098, 21, 575, 5398, 1383, 15419, 10670, 10671, 9498, 7032, 11376, 5926, 15420, 5544, 15423, 1114, 15425, 8981, 6122, 14579, 8442, 6117, 9081, 9937, 10039, 6275, 9032, 504, 14540, 9094, 14600, 14576, 14581, 15426, 9015, 14434, 8904, 9579, 5599, 2]
+// Dependencies: [32, 19, 17, 9096, 1392, 8980, 7888, 1071, 8617, 9098, 21, 575, 5398, 1383, 15423, 10671, 10672, 9499, 7032, 11373, 5926, 15424, 5544, 15427, 1114, 15429, 8981, 6122, 14583, 8442, 6117, 9081, 9938, 10040, 6275, 9032, 504, 14544, 9094, 14604, 14580, 14585, 15430, 9015, 14438, 8904, 9580, 5599, 2]
 // Exports: default
 
-// Module 15418 (UserProfilePrimaryInfo)
+// Module 15422 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5599 */;
@@ -19,15 +19,15 @@ import BadgeId from "BadgeId" /* 8981 */;
 import ClipView from "ClipView" /* 9032 */;
 import useBadges from "useBadges" /* 9081 */;
 import Constants4 from "Constants" /* 9098 */;
-import BotTagDefault from "BotTag" /* 9498 */;
-import GuildTagDefault from "GuildTag" /* 9579 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9937 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10039 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10670 */;
-import types from "types" /* 10671 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14576 */;
-import BadgeUtils from "BadgeUtils" /* 14581 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14600 */;
+import BotTagDefault from "BotTag" /* 9499 */;
+import GuildTagDefault from "GuildTag" /* 9580 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9938 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10040 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10671 */;
+import types from "types" /* 10672 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14580 */;
+import BadgeUtils from "BadgeUtils" /* 14585 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14604 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

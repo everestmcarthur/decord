@@ -1,10 +1,10 @@
-// Module ID: 19920
-// Function ID: 19921
+// Module ID: 19932
+// Function ID: 19933
 // Name: ConjurePublishEvalCard
-// Dependencies: [19, 17, 21, 5398, 575, 5432, 10088, 10086, 11093, 5926, 19921, 1662, 5952, 1114, 4499, 7621, 11096, 5940, 8274, 7107, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5432, 10089, 10087, 11093, 5926, 19933, 1662, 5952, 1114, 4499, 7621, 11096, 5940, 8274, 7107, 2]
 // Exports: default
 
-// Module 19920 (ConjurePublishEvalCard)
+// Module 19932 (ConjurePublishEvalCard)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import react_native from "react-native" /* 5432 */;
@@ -43,9 +43,9 @@ function ScoreStar(score) {
   const obj2 = { selected: value === score, disabled };
   const radioA11yNative = obj.useRadioA11yNative(obj2);
   if (null != value && score <= value) {
-    StarOutlineIcon = tmp2(10088).StarIcon;
+    StarOutlineIcon = tmp2(10089).StarIcon;
   } else {
-    StarOutlineIcon = tmp2(10086).StarOutlineIcon;
+    StarOutlineIcon = tmp2(10087).StarOutlineIcon;
   }
   const obj3 = {
     style: tmp.star,
@@ -85,7 +85,7 @@ function ScoreRow(dimension) {
       return metroRequire(ScoreStar, obj, score);
     })
   };
-  prop = dimension(19921).CONJURE_PUBLISH_RATINGS;
+  prop = dimension(19933).CONJURE_PUBLISH_RATINGS;
   items[1] = closure_6(closure_5, obj3);
   return closure_7(closure_5, obj2);
 }

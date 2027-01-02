@@ -1,18 +1,18 @@
-// Module ID: 11393
-// Function ID: 11394
+// Module ID: 11390
+// Function ID: 11391
 // Name: ConjureHomePromptComposer
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11357, 11371, 5534, 11341, 5835, 11337, 11342, 11394, 11404, 11421, 11397, 11549, 11502, 11518, 1114, 4499, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 11357, 11368, 5534, 11341, 5835, 11337, 11342, 11391, 11401, 11418, 11394, 11560, 11506, 11524, 1114, 4499, 2]
 // Exports: default, useConjureHomeTarget
 
-// Module 11393 (ConjureHomePromptComposer)
+// Module 11390 (ConjureHomePromptComposer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import mergeProps from "mergeProps" /* 5534 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5835 */;
 import ConjureEffortPicker from "ConjureEffortPicker" /* 11337 */;
 import conjureTarget from "conjureTarget" /* 11357 */;
-import useConjureProjects from "useConjureProjects" /* 11371 */;
-import pickAndImportConjureProject from "pickAndImportConjureProject" /* 11404 */;
+import useConjureProjects from "useConjureProjects" /* 11368 */;
+import pickAndImportConjureProject from "pickAndImportConjureProject" /* 11401 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -40,8 +40,8 @@ size = size_mod;
 const result = size.fileFinishedImporting("modules/conjure/home/native/ConjureHomePromptComposer.tsx");
 
 export default function ConjureHomePromptComposer(target) {
-  let composePrompt;
   let guilds;
+  let initialPrompt;
   let intl;
   let items7;
   let modelSettings;
@@ -60,14 +60,18 @@ export default function ConjureHomePromptComposer(target) {
   target = target.target;
   ({ guilds, onTargetRequired } = target);
   ({ modelSettings, onChangeModelSettings, onCreated } = target);
-  let flag = target.disabled;
-  ({ onChangeTarget, targetPlaceholder, composePrompt, placeholder } = target);
+  let flag = target.clearable;
+  ({ onChangeTarget, targetPlaceholder, placeholder, initialPrompt } = target);
   if (flag === undefined) {
     flag = false;
   }
-  let flag2 = target.composerReady;
+  let flag2 = target.disabled;
   if (flag2 === undefined) {
-    flag2 = true;
+    flag2 = false;
+  }
+  let flag3 = target.composerReady;
+  if (flag3 === undefined) {
+    flag3 = true;
   }
   let focusRequest = target.focusRequest;
   if (focusRequest === undefined) {
@@ -134,7 +138,7 @@ export default function ConjureHomePromptComposer(target) {
     return clearResult;
   }, []);
   const callback2 = obj.useCallback((arg0, arg1, arg2) => {
-    flag = null != ref.current;
+    let flag = null != ref.current;
     if (flag) {
       const current = tmp.current;
       current.restore(arg0, arg1, arg2);
@@ -166,7 +170,7 @@ export default function ConjureHomePromptComposer(target) {
     }
   }
   target = tmp18;
-  const tmp20 = onTargetRequired(onCreated[14])({ guildId: tmp18, modelSettings: tmp6, composePrompt, onCreated, onResetComposer: callback1, onRestoreComposer: callback2, composerReady: flag2 });
+  const tmp20 = onTargetRequired(onCreated[14])({ guildId: tmp18, modelSettings: tmp6, onCreated, onResetComposer: callback1, onRestoreComposer: callback2, composerReady: flag3 });
   sending = tmp20.sending;
   handleSend = tmp20.handleSend;
   const items2 = [handleSend, onTargetRequired, target];
@@ -183,7 +187,7 @@ export default function ConjureHomePromptComposer(target) {
     return resolved;
   }, items2);
   const useCallback = obj.useCallback;
-  let closure_0 = flag(function*(arg0, value) {
+  let closure_0 = flag2(function*(arg0, value) {
     let closure_2;
     closure_0 = arg0;
     if (c6 === 2) {
@@ -196,11 +200,12 @@ export default function ConjureHomePromptComposer(target) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
       try {
+        let flag;
         c6 = 2;
         if (0 === c5) {
           if (arg0 === 1) {
@@ -288,7 +293,7 @@ export default function ConjureHomePromptComposer(target) {
       }
     }
   });
-  const items3 = [flag, onCreated, onTargetRequired, sending, target];
+  const items3 = [flag2, onCreated, onTargetRequired, sending, target];
   callback5 = useCallback(function() {
     return closure_0(...arguments);
   }, items3);
@@ -312,7 +317,7 @@ export default function ConjureHomePromptComposer(target) {
     tmp25 = first;
   }
   if (!tmp25) {
-    tmp25 = flag;
+    tmp25 = flag2;
   }
   const items6 = [first, onSendingChange, sending];
   const effect1 = obj.useEffect(() => {
@@ -329,7 +334,7 @@ export default function ConjureHomePromptComposer(target) {
   if (!someResult) {
     someResult = guilds.some((id) => id.id === target);
   }
-  let obj2 = { projectId: target(tmp9[17]).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onImport: callback6, onImportHeldFile: callback7, onSendFiles: callback4, sending: tmp25, focusRequest, onFocusChange, ref: memo, placeholder, stackedAccessory: tmp32(tmp33, obj3) };
+  let obj2 = { projectId: target(tmp9[17]).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onImport: callback6, onImportHeldFile: callback7, onSendFiles: callback4, sending: tmp25, focusRequest, onFocusChange, ref: memo, placeholder, initialPrompt, clearable: flag, stackedAccessory: tmp32(tmp33, obj3) };
   tmp33 = ref;
   obj3 = { style: tmp2.composerAccessory, children: items7 };
   tmp32 = onChangeModelSettings;

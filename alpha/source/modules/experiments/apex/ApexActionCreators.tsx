@@ -1,10 +1,10 @@
-// Module ID: 12568
-// Function ID: 12569
+// Module ID: 12579
+// Function ID: 12580
 // Name: ApexActionCreators
 // Dependencies: [109, 5, 502, 1249, 1071, 1289, 572, 1459, 6033, 504, 2]
 // Exports: fetchApexExperimentsMetadata, fetchInstallationExperiments, fetchUserExperimentAssignments
 
-// Module 12568 (ApexActionCreators)
+// Module 12579 (ApexActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -32,7 +32,7 @@ let obj = function _fetchApexExperimentsMetadata() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -87,7 +87,7 @@ let obj = function _fetchApexExperimentsMetadata() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp16) {
         closure_3 = tmp16;
@@ -116,7 +116,7 @@ obj = function _fetchUserExperimentAssignments() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ obj = function _fetchUserExperimentAssignments() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp7) {
         c1 = 3;
         throw tmp7;
@@ -199,13 +199,13 @@ obj = function _fetchInstallationExperiments() {
       obj = { value, done: true };
       return obj;
     }
-    await "JSON";
+    await "Icon";
     let obj4 = closure_1;
     if (closure_1 === undefined) {
       obj4 = {};
     }
     flag = obj4.refresh ?? false;
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -233,7 +233,7 @@ obj = function _fetchAppExperimentAssignments() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let tmp39;
@@ -333,7 +333,7 @@ obj = function _fetchAppExperimentAssignments() {
                 } else {
                   c4 = 0;
                   c6 = 3;
-                  return { value: "JSON", done: null };
+                  return { value: "Icon", done: null };
                 }
               } else {
                 const tmp6 = request;
@@ -344,7 +344,7 @@ obj = function _fetchAppExperimentAssignments() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp39) {
           if (0 === c4) {

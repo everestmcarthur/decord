@@ -1,10 +1,10 @@
-// Module ID: 12233
-// Function ID: 12234
+// Module ID: 12244
+// Function ID: 12245
 // Name: openChannelPicker
 // Dependencies: [5329, 5262, 5835, 11072, 2128, 1114, 2]
 // Exports: default
 
-// Module 12233 (openChannelPicker)
+// Module 12244 (openChannelPicker)
 import intl2 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5835 */;

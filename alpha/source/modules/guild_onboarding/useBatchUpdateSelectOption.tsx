@@ -1,16 +1,16 @@
-// Module ID: 12674
-// Function ID: 12675
+// Module ID: 12685
+// Function ID: 12686
 // Name: useBatchUpdateSelectOption
-// Dependencies: [19, 6266, 7635, 1081, 572, 12, 1258, 12675, 504, 7640, 1410, 2]
+// Dependencies: [19, 6266, 7635, 1081, 572, 12, 1258, 12686, 504, 7640, 1410, 2]
 // Exports: default
 
-// Module 12674 (useBatchUpdateSelectOption)
+// Module 12685 (useBatchUpdateSelectOption)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7640 */;
-import OptInOnboardingUtils from "OptInOnboardingUtils" /* 12675 */;
+import OptInOnboardingUtils from "OptInOnboardingUtils" /* 12686 */;
 import react from "react" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6266 */;
 import GuildOnboardingPromptsStore from "GuildOnboardingPromptsStore" /* 7635 */;

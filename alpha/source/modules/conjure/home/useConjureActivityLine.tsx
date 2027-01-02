@@ -1,13 +1,13 @@
-// Module ID: 15222
-// Function ID: 15223
+// Module ID: 15226
+// Function ID: 15227
 // Name: useConjureActivityLine
-// Dependencies: [7981, 504, 15223, 7982, 7985, 11548, 2]
+// Dependencies: [7981, 504, 15227, 7982, 7985, 11554, 2]
 // Exports: default
 
-// Module 15222 (useConjureActivityLine)
+// Module 15226 (useConjureActivityLine)
 import conjureChatTurns from "conjureChatTurns" /* 7982 */;
 import ConjureTimelineTree from "ConjureTimelineTree" /* 7985 */;
-import ConjureStatusLabels from "ConjureStatusLabels" /* 11548 */;
+import ConjureStatusLabels from "ConjureStatusLabels" /* 11554 */;
 import ConjureChatStore from "ConjureChatStore" /* 7981 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ export default function useConjureActivityLine(arg0) {
   const items = [ConjureChatStore];
   const items1 = [arg0];
   const stateFromStores = obj.useStateFromStores(items, () => ConjureChatStore.getModelRetry(closure_0), items1);
-  const tmp2 = stateFromStores(15223)(stateFromStores);
+  const tmp2 = stateFromStores(15227)(stateFromStores);
   dependencyMap = tmp2;
   const items2 = [ConjureChatStore];
   const items3 = [arg0, stateFromStores, tmp2];

@@ -1,22 +1,22 @@
-// Module ID: 21454
-// Function ID: 21455
+// Module ID: 21467
+// Function ID: 21468
 // Name: ContentInventoryManager
-// Dependencies: [5, 5981, 7642, 6239, 6846, 13314, 9177, 9184, 1071, 1088, 12, 16546, 572, 16277, 21455, 7786, 2]
+// Dependencies: [5, 5981, 7642, 6239, 6846, 13325, 9177, 9184, 1071, 1088, 12, 16551, 572, 16281, 21468, 7786, 2]
 
-// Module 21454 (ContentInventoryManager)
+// Module 21467 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ContentInventoryConstants from "ContentInventoryConstants" /* 9184 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16277 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16546 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 21455 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16281 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16551 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 21468 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5981 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7642 */;
 import IdleStore from "IdleStore" /* 6239 */;
 import WindowStore from "WindowStore" /* 6846 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13314 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13325 */;
 import ContentInventoryStore from "ContentInventoryStore" /* 9177 */;
 import module_12 from "module_12" /* 12 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7786 */;
@@ -258,14 +258,14 @@ let actions = function _fetchInventory() {
         }
         c5 = 0;
       }
-      await "JSON";
+      await "Icon";
       refresh_token = tmp;
       force = tmp4;
       ({ feedId: c0, feature: c1, force } = feedId);
       if (force === undefined) {
         force = false;
       }
-      return "formatToPlainString";
+      return "Set";
     })();
     iter.next();
     return iter;

@@ -1,10 +1,10 @@
-// Module ID: 19994
-// Function ID: 19995
+// Module ID: 20006
+// Function ID: 20007
 // Name: useFrameLifecycle
-// Dependencies: [32, 5, 19, 5580, 10110, 19995, 19996, 7836, 2160, 5584, 2]
+// Dependencies: [32, 5, 19, 5580, 10111, 20007, 20008, 7836, 2160, 5584, 2]
 // Exports: default
 
-// Module 19994 (useFrameLifecycle)
+// Module 20006 (useFrameLifecycle)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -110,7 +110,7 @@ export default function useFrameLifecycle(applicationId) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -149,7 +149,7 @@ export default function useFrameLifecycle(applicationId) {
                 surface = 0;
               }
               c3 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp13) {
             if (0 === surface) {

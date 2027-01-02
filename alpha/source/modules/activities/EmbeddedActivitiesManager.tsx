@@ -1,9 +1,9 @@
-// Module ID: 17115
-// Function ID: 17116
+// Module ID: 17120
+// Function ID: 17121
 // Name: EmbeddedActivitiesManager
-// Dependencies: [5, 2174, 5578, 5253, 502, 5250, 5595, 5302, 1392, 17031, 5249, 1071, 17030, 1289, 5320, 11248, 5819, 1259, 10110, 12378, 11269, 14850, 5970, 1273, 2162, 10173, 2130, 1109, 572, 11257, 5584, 10115, 10120, 7836, 10158, 1114, 12379, 10160, 14915, 11220, 6343, 7862, 2]
+// Dependencies: [5, 2174, 5578, 5253, 502, 5250, 5595, 5302, 1392, 17036, 5249, 1071, 17035, 1289, 5320, 11248, 5819, 1259, 10111, 12389, 11269, 14854, 5970, 1273, 2162, 10174, 2130, 1109, 572, 11257, 5584, 10116, 10121, 7836, 10159, 1114, 12390, 10161, 14919, 11220, 6343, 7862, 2]
 
-// Module 17115 (EmbeddedActivitiesManager)
+// Module 17120 (EmbeddedActivitiesManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -16,13 +16,13 @@ import ThermalUtilsDefault from "ThermalUtils" /* 5819 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5970 */;
 import InteractionTypes from "InteractionTypes" /* 6343 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10110 */;
-import CommandPermissionContext from "CommandPermissionContext" /* 10173 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10111 */;
+import CommandPermissionContext from "CommandPermissionContext" /* 10174 */;
 import getShelfItemDataDefault from "getShelfItemData" /* 11248 */;
 import tryLaunchAsFrame from "tryLaunchAsFrame" /* 11269 */;
-import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12378 */;
-import pendingFrameLaunch from "pendingFrameLaunch" /* 14850 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 17030 */;
+import canLaunchContextlessFrame from "canLaunchContextlessFrame" /* 12389 */;
+import pendingFrameLaunch from "pendingFrameLaunch" /* 14854 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 17035 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -31,7 +31,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5595 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 17031 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 17036 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import Constants from "Constants" /* 1071 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
@@ -159,9 +159,9 @@ let obj = function _handleActivityClose() {
         }
       }
     }
-    await "JSON";
+    await "Icon";
     ({ applicationId: c0, location: c1, instanceId: c2 } = closure_0);
-    return "formatToPlainString";
+    return "Set";
   });
   return obj(...arguments);
 };
@@ -465,7 +465,7 @@ class EmbeddedActivitiesManager extends LifecycleManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -498,7 +498,7 @@ class EmbeddedActivitiesManager extends LifecycleManager {
               raw_thermal_state = undefined;
               application_id = 1;
               is_activity_start = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === application_id) {
             if (arg0 === 1) {
@@ -555,7 +555,7 @@ class EmbeddedActivitiesManager extends LifecycleManager {
             }
             track(ACTIVITY_SESSION_JOIN_FAILED, obj9);
             is_activity_start = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp32) {
           is_activity_start = 3;
@@ -797,10 +797,10 @@ class EmbeddedActivitiesManager extends LifecycleManager {
             return obj24;
           }
         }
-        await "JSON";
+        await "Icon";
         commandOrigin = 0;
         ({ channelId: c0, applicationId: c1, analyticsLocations: c2, commandOrigin: c3, inviterUserId: c4 } = channelId);
-        return "formatToPlainString";
+        return "Set";
       })();
       iter.next();
       return iter;

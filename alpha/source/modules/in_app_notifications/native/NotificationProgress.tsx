@@ -1,10 +1,10 @@
-// Module ID: 11662
-// Function ID: 11663
+// Module ID: 11673
+// Function ID: 11674
 // Name: NotificationProgress
 // Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 2]
 // Exports: default
 
-// Module 11662 (NotificationProgress)
+// Module 11673 (NotificationProgress)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,13 +1,13 @@
-// Module ID: 20545
-// Function ID: 20546
+// Module ID: 20558
+// Function ID: 20559
 // Name: calculatePIPState
-// Dependencies: [5578, 12262, 5593, 20485, 2]
+// Dependencies: [5578, 12273, 5593, 20498, 2]
 // Exports: default
 
-// Module 20545 (calculatePIPState)
+// Module 20558 (calculatePIPState)
 import CallConstants from "CallConstants" /* 5593 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
-import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20485 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
+import VoicePanelPIPUtils from "VoicePanelPIPUtils" /* 20498 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import size from "module_2" /* 2 */;
 
@@ -64,7 +64,7 @@ export default function calculatePIPState(channelId, getTargetDimensions, lastPa
   }
   let SquarePIPReferenceDimensions = getTargetDimensions(id1);
   if (SquarePIPReferenceDimensions == null) {
-    SquarePIPReferenceDimensions = tmp6(20485).SquarePIPReferenceDimensions;
+    SquarePIPReferenceDimensions = tmp6(20498).SquarePIPReferenceDimensions;
   }
   const tmp18 = mode === PANEL && tmp;
   const obj4 = { participant: pIPParticipantToShow, dimensions: computePIPSize(SquarePIPReferenceDimensions, tmp12, tmp18, focusedId.showSecondaryPIP) };

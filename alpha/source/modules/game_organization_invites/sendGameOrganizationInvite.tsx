@@ -1,16 +1,16 @@
-// Module ID: 12908
-// Function ID: 12909
+// Module ID: 12919
+// Function ID: 12920
 // Name: sendGameOrganizationInvite
-// Dependencies: [5, 10991, 1071, 6038, 5405, 1114, 12909, 1259, 12910, 2]
+// Dependencies: [5, 10992, 1071, 6038, 5405, 1114, 12920, 1259, 12921, 2]
 // Exports: default
 
-// Module 12908 (sendGameOrganizationInvite)
+// Module 12919 (sendGameOrganizationInvite)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import Constants2 from "Constants" /* 6038 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10991 */;
-import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12909 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10992 */;
+import GameOrganizationInviteSendActionCreatorsDefault from "GameOrganizationInviteSendActionCreators" /* 12920 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _sendGameOrganizationInvite() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -136,7 +136,7 @@ let obj = function _sendGameOrganizationInvite() {
               c8 = 0;
             }
             c10 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
           obj12 = { invite_code, target_user_id: user.id, source: closure_4.source, application_id: closure_1.applicationId, game_organization_id: closure_1.gameOrganizationId, linked_guild_id: closure_4.linkedGuildId, is_retry };
           c8 = 2;

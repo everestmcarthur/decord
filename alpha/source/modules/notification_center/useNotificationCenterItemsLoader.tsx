@@ -1,19 +1,19 @@
-// Module ID: 19438
-// Function ID: 19439
+// Module ID: 19463
+// Function ID: 19464
 // Name: useNotificationCenterItemsLoader
-// Dependencies: [5, 32, 19, 9289, 9291, 19437, 6267, 504, 19439, 7778, 9085, 2]
+// Dependencies: [5, 32, 19, 9289, 9291, 19462, 6267, 504, 19464, 7778, 9085, 2]
 // Exports: useNotificationCenterItemsLoader
 
-// Module 19438 (useNotificationCenterItemsLoader)
+// Module 19463 (useNotificationCenterItemsLoader)
 import ReadStateConstants from "ReadStateConstants" /* 6267 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7778 */;
-import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19439 */;
+import NotificationCenterItemsActions from "NotificationCenterItemsActions" /* 19464 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import RecentMentionsStore from "RecentMentionsStore" /* 9289 */;
 import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9291 */;
-import NotificationCenterStore from "NotificationCenterStore" /* 19437 */;
+import NotificationCenterStore from "NotificationCenterStore" /* 19462 */;
 import size from "module_2" /* 2 */;
 
 let c2, with_mentions;
@@ -132,7 +132,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -197,7 +197,7 @@ export function useNotificationCenterItemsLoader(isFocused) {
           _undefined(false);
         }
         with_mentions = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp22) {
         with_mentions = 3;
         throw tmp22;

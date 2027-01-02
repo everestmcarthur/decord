@@ -1,10 +1,10 @@
-// Module ID: 18987
-// Function ID: 18988
+// Module ID: 18992
+// Function ID: 18993
 // Name: RedesignGuildHeader
-// Dependencies: [19, 17, 5399, 5836, 5963, 1071, 21, 9302, 6215, 5405, 5947, 18988, 5602, 18961, 5964, 5917, 575, 5945, 13742, 5398, 1662, 10820, 18989, 1503, 504, 1510, 5937, 5943, 16010, 1419, 1114, 6122, 19029, 2]
+// Dependencies: [19, 17, 5399, 5836, 5963, 1071, 21, 9302, 6215, 5405, 5947, 18993, 5602, 18966, 5964, 5917, 575, 5945, 13749, 5398, 1662, 10821, 18994, 1503, 504, 1510, 5937, 5943, 16014, 1419, 1114, 6122, 19034, 2]
 // Exports: useRedesignGuildHeaderHeight
 
-// Module 18987 (RedesignGuildHeader)
+// Module 18992 (RedesignGuildHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -17,12 +17,12 @@ import springPresets from "springPresets" /* 5943 */;
 import useFontScale from "useFontScale" /* 5947 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5964 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13742 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 16010 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18961 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18988 */;
-import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18989 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10821 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13749 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 16014 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18966 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18993 */;
+import ChannelListStickyHeaderDefault from "ChannelListStickyHeader" /* 18994 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;

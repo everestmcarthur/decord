@@ -1,18 +1,18 @@
-// Module ID: 19699
-// Function ID: 19700
+// Module ID: 19711
+// Function ID: 19712
 // Name: ConjurePublishHeaderButton
-// Dependencies: [19, 17, 5836, 21, 5398, 19698, 575, 1383, 19700, 19706, 19701, 19720, 504, 11090, 9067, 5946, 1114, 4499, 13071, 5941, 6868, 2]
+// Dependencies: [19, 17, 5836, 21, 5398, 19708, 575, 1383, 19712, 19718, 19713, 19732, 504, 11090, 9067, 5946, 1114, 4499, 13082, 5941, 6868, 2]
 // Exports: default
 
-// Module 19699 (ConjurePublishHeaderButton)
+// Module 19711 (ConjurePublishHeaderButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9067 */;
-import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19698 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19700 */;
+import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19708 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19712 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5836 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -53,11 +53,11 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const obj = project(19706);
+  const obj = project(19718);
   const publishReviewStatus = obj.usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj2 = project(19701);
+  const obj2 = project(19713);
   const conjurePublishStarting = obj2.useConjurePublishStarting(project.id);
-  const obj3 = project(19720);
+  const obj3 = project(19732);
   const conjurePublishHeaderVariant = obj3.useConjurePublishHeaderVariant(project.id, button);
   const items = [ActionSheetStore];
   const obj4 = project(504);
@@ -106,7 +106,7 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let tmp16 = "guild" === project.install_scope;
     if (tmp16) {
-      const tmp3Result = project(13071);
+      const tmp3Result = project(13082);
       tmp16 = "first_publish" === tmp3Result.conjurePublishReviewReason(project, publish.status, null);
     }
     let tmp17 = tmp16;

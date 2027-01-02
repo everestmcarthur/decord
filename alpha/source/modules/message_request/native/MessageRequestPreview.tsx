@@ -1,9 +1,9 @@
-// Module ID: 20301
-// Function ID: 20302
+// Module ID: 20314
+// Function ID: 20315
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 5340, 1071, 21, 5398, 6011, 575, 14234, 504, 1259, 1114, 8766, 6721, 1189, 2]
+// Dependencies: [19, 17, 5340, 1071, 21, 5398, 6011, 575, 14241, 504, 1259, 1114, 8766, 6721, 1189, 2]
 
-// Module 20301 (MessageRequestPreview)
+// Module 20314 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(14234);
+  let obj = channel(14241);
   const messageRequestPreview = obj.useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);

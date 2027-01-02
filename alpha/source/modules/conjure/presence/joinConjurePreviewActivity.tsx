@@ -1,10 +1,10 @@
-// Module ID: 19077
-// Function ID: 19078
+// Module ID: 19082
+// Function ID: 19083
 // Name: joinConjurePreviewActivity
 // Dependencies: [5580, 11221, 8010, 572, 2]
 // Exports: default
 
-// Module 19077 (joinConjurePreviewActivity)
+// Module 19082 (joinConjurePreviewActivity)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8010 */;

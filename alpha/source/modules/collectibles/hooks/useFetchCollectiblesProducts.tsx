@@ -1,10 +1,10 @@
-// Module ID: 14570
-// Function ID: 14571
+// Module ID: 14574
+// Function ID: 14575
 // Name: useFetchCollectiblesProducts
 // Dependencies: [32, 19, 6795, 8523, 1071, 563, 2121, 8522, 2]
 // Exports: useFetchCollectiblesProducts
 
-// Module 14570 (useFetchCollectiblesProducts)
+// Module 14574 (useFetchCollectiblesProducts)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;

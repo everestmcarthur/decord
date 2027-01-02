@@ -1,14 +1,14 @@
-// Module ID: 14419
-// Function ID: 14420
+// Module ID: 14423
+// Function ID: 14424
 // Name: HubEmailConnectionPinVerify
-// Dependencies: [32, 5, 19, 17, 5262, 21, 5398, 6117, 7617, 14420, 12929, 12, 14410, 1114, 6079, 9205, 14404, 6122, 14421, 5926, 7616, 2]
+// Dependencies: [32, 5, 19, 17, 5262, 21, 5398, 6117, 7617, 14424, 12940, 12, 14414, 1114, 6079, 9205, 14408, 6122, 14425, 5926, 7616, 2]
 // Exports: default
 
-// Module 14419 (HubEmailConnectionPinVerify)
+// Module 14423 (HubEmailConnectionPinVerify)
 import react_native from "react-native" /* 17 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6117 */;
 import EnvelopeIcon from "EnvelopeIcon" /* 7617 */;
-import HubJoinManagerDefault from "HubJoinManager" /* 14420 */;
+import HubJoinManagerDefault from "HubJoinManager" /* 14424 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -58,7 +58,7 @@ export default function HubEmailConnectionPinVerify(email) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c4;
@@ -112,7 +112,7 @@ export default function HubEmailConnectionPinVerify(email) {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp34) {
           closure_3 = tmp34;
@@ -157,7 +157,7 @@ export default function HubEmailConnectionPinVerify(email) {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;
@@ -216,7 +216,7 @@ export default function HubEmailConnectionPinVerify(email) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp34) {
         closure_3 = tmp34;

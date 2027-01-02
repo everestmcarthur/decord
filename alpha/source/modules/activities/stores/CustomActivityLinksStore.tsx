@@ -1,12 +1,12 @@
-// Module ID: 15511
-// Function ID: 15512
+// Module ID: 15515
+// Function ID: 15516
 // Name: CustomActivityLinksStore
-// Dependencies: [15512, 504, 572, 2]
+// Dependencies: [15516, 504, 572, 2]
 
-// Module 15511 (CustomActivityLinksStore)
+// Module 15515 (CustomActivityLinksStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CustomActivityLinkRecord from "CustomActivityLinkRecord" /* 15512 */;
+import CustomActivityLinkRecord from "CustomActivityLinkRecord" /* 15516 */;
 import size from "module_2" /* 2 */;
 
 let closure_1;

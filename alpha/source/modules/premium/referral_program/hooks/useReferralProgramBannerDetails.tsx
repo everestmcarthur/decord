@@ -1,10 +1,10 @@
-// Module ID: 14654
-// Function ID: 14655
+// Module ID: 14658
+// Function ID: 14659
 // Name: useReferralProgramBannerDetails
 // Dependencies: [5, 19, 1392, 6224, 504, 8052, 2]
 // Exports: useReferralProgramBannerDetails
 
-// Module 14654 (useReferralProgramBannerDetails)
+// Module 14658 (useReferralProgramBannerDetails)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -45,7 +45,7 @@ export function useReferralProgramBannerDetails() {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           let c3;
@@ -82,7 +82,7 @@ export function useReferralProgramBannerDetails() {
                 c3 = 0;
               }
               c1 = 3;
-              return { value: "JSON", done: null };
+              return { value: "Icon", done: null };
             }
           } catch (tmp7) {
             if (0 === c3) {

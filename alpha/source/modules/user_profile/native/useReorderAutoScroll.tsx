@@ -1,12 +1,12 @@
-// Module ID: 15612
-// Function ID: 15613
+// Module ID: 15616
+// Function ID: 15617
 // Name: useReorderAutoScroll
-// Dependencies: [19, 1662, 13742, 1715, 2]
+// Dependencies: [19, 1662, 13749, 1715, 2]
 // Exports: default, getAutoScrollSpeed
 
-// Module 15612 (useReorderAutoScroll)
+// Module 15616 (useReorderAutoScroll)
 import _mod1662 from "module_1662" /* 1662 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13742 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13749 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 21119
-// Function ID: 21120
+// Module ID: 21132
+// Function ID: 21133
 // Name: useModifyPermissions
-// Dependencies: [32, 19, 5250, 5305, 5262, 5330, 1392, 21118, 1071, 504, 12, 21120, 8484, 8485, 8486, 38, 1258, 2]
+// Dependencies: [32, 19, 5250, 5305, 5262, 5330, 1392, 21131, 1071, 504, 12, 21133, 8484, 8485, 8486, 38, 1258, 2]
 // Exports: default
 
-// Module 21119 (useModifyPermissions)
+// Module 21132 (useModifyPermissions)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8484 */;
 import IntegrationPermissionUtils from "IntegrationPermissionUtils" /* 8485 */;
 import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8486 */;
-import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 21120 */;
+import IntegrationSettingsActionCreatorsDefault from "IntegrationSettingsActionCreators" /* 21133 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -19,7 +19,7 @@ import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
-import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21118 */;
+import IntegrationPermissionStore from "IntegrationPermissionStore" /* 21131 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

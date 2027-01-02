@@ -1,8 +1,8 @@
-// Module ID: 19114
-// Function ID: 19115
+// Module ID: 19137
+// Function ID: 19138
 // Dependencies: [2]
 
-// Module 19114
+// Module 19137
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_role_subscriptions/premium_role_unavailable-3x.png.js");

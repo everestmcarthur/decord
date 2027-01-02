@@ -1,17 +1,17 @@
-// Module ID: 15216
-// Function ID: 15217
+// Module ID: 15220
+// Function ID: 15221
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 15217, 9302, 10820, 15220, 7162, 7587, 1637, 1383, 5917, 5537, 11363, 1662, 11393, 9925, 11047, 5935, 7990, 1114, 4499, 7877, 5926, 8274, 7589, 11564, 15221, 13912, 5910, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 15221, 9302, 10821, 15224, 7162, 7587, 1637, 1383, 5917, 5537, 11363, 1662, 11390, 9926, 11048, 5935, 7990, 1114, 4499, 7877, 5926, 8274, 7589, 11575, 15225, 13919, 5910, 2]
 // Exports: default
 
-// Module 15216 (ConjureProjectsSheet)
+// Module 15220 (ConjureProjectsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import BottomSheetModal from "BottomSheetModal" /* 7162 */;
 import SearchBar2 from "SearchBar" /* 7587 */;
 import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15217 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15221 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -36,11 +36,11 @@ const _modDef1662 = tmp(1662);
 const _modDef4499 = tmp(4499);
 const useMountEffectDefault = tmp(5935);
 const AssetRegistryDefault = tmp(7589);
-const useConjureEntryPointPlacementDefault = tmp(9925);
+const useConjureEntryPointPlacementDefault = tmp(9926);
 const useAnimatedKeyboardHeightDefault = tmp(11363);
-const ConjureHomePromptComposerDefault = tmp(11393);
-const AssetRegistryDefault2 = tmp(11564);
-const ConjureProjectGroupListDefault = tmp(15221);
+const ConjureHomePromptComposerDefault = tmp(11390);
+const AssetRegistryDefault2 = tmp(11575);
+const ConjureProjectGroupListDefault = tmp(15225);
 function confirmPin() {
   confirmConjureYouBarPinDefault(true);
 }
@@ -53,9 +53,9 @@ function SheetBackground(style) {
   const merged1 = Object.assign(merged);
   const tmp6 = View;
   if (tmp4) {
-    tmp5Result = tmp5(tmp2(10820), { absolute: true, mix: true });
+    tmp5Result = tmp5(tmp2(10821), { absolute: true, mix: true });
   } else {
-    tmp5Result = tmp5(tmp2(15220), {});
+    tmp5Result = tmp5(tmp2(15224), {});
   }
   return metroRequire(tmp6, obj);
 }
@@ -162,7 +162,7 @@ export default function ConjureProjectsSheet() {
   dependencyMap = tmp19;
   const first1 = tmp17[0];
   ref = ref1.useRef(null);
-  const tmp3Result6 = expanded(11393);
+  const tmp3Result6 = expanded(11390);
   const conjureHomeTarget = tmp3Result6.useConjureHomeTarget(ConjureProjectsSheet_str);
   ({ target, setTarget, guilds } = conjureHomeTarget);
   const tmp22 = useConjureEntryPointPlacementDefault(ConjureProjectsSheet_str);
@@ -265,7 +265,7 @@ export default function ConjureProjectsSheet() {
   items7[1] = tmp37Result3;
   items8 = [closure_7(View, obj7), closure_6(ConjureProjectGroupListDefault, { query: first1 })];
   items9 = [closure_7(BottomSheetScrollView, obj6), , , ];
-  const obj14 = { style: items10, pointerEvents: "none", children: closure_6(expanded(13912).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }) };
+  const obj14 = { style: items10, pointerEvents: "none", children: closure_6(expanded(13919).ChatInputScrimGradient, { inline: true, scrimBase: gradientValue }) };
   items10 = [tmp6.scrimLayer, { height: tmp29 }];
   items9[1] = closure_6(View, obj14);
   let tmp37Result4 = null;

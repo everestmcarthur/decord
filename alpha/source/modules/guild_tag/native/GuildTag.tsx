@@ -1,9 +1,9 @@
-// Module ID: 9579
-// Function ID: 9580
+// Module ID: 9580
+// Function ID: 9581
 // Name: GuildTag
-// Dependencies: [19, 17, 1392, 8617, 21, 5398, 575, 1383, 6122, 1114, 5926, 7032, 504, 8904, 5835, 9580, 2128, 2]
+// Dependencies: [19, 17, 1392, 8617, 21, 5398, 575, 1383, 6122, 1114, 5926, 7032, 504, 8904, 5835, 9581, 2128, 2]
 
-// Module 9579 (GuildTag)
+// Module 9580 (GuildTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

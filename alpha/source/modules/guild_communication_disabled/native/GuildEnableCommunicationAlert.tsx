@@ -1,13 +1,13 @@
-// Module ID: 13212
-// Function ID: 13213
+// Module ID: 13223
+// Function ID: 13224
 // Name: GuildEnableCommunicationAlert
-// Dependencies: [5, 32, 19, 17, 1392, 5313, 1071, 21, 5398, 8661, 5935, 1259, 13211, 6117, 1114, 5958, 5926, 6022, 10908, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 5313, 1071, 21, 5398, 8661, 5935, 1259, 13222, 6117, 1114, 5958, 5926, 6022, 10909, 2]
 // Exports: default
 
-// Module 13212 (GuildEnableCommunicationAlert)
+// Module 13223 (GuildEnableCommunicationAlert)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import CountDownDefault from "CountDown" /* 10908 */;
+import CountDownDefault from "CountDown" /* 10909 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -68,7 +68,7 @@ export default function GuildEnableCommunicationAlert(guildId) {
       const tmp26 = c1(c2[13]);
       intl2 = tmp(c2[14]).intl;
       open2("GUILD_ENABLE_COMMUNICATION_SUCCESS", obj8);
-      await "JSON";
+      await "Icon";
       const obj6 = { text: intl.string(tmp(c2[14]).t.fEptJP), variant: "critical" };
       const open = c1(c2[13]).open;
       const tmp8 = c1(c2[13]);

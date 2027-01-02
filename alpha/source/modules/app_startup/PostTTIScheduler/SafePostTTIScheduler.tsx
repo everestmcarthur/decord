@@ -1,11 +1,11 @@
-// Module ID: 10025
-// Function ID: 10026
+// Module ID: 10026
+// Function ID: 10027
 // Name: SafePostTTIScheduler
-// Dependencies: [10026, 2]
+// Dependencies: [10027, 2]
 // Exports: waitSafelyForPostTTI
 
-// Module 10025 (SafePostTTIScheduler)
-import PostTTIScheduler from "PostTTIScheduler" /* 10026 */;
+// Module 10026 (SafePostTTIScheduler)
+import PostTTIScheduler from "PostTTIScheduler" /* 10027 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_startup/PostTTIScheduler/SafePostTTIScheduler.tsx");

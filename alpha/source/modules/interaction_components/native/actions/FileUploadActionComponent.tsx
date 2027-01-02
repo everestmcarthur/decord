@@ -1,10 +1,10 @@
-// Module ID: 13135
-// Function ID: 13136
+// Module ID: 13146
+// Function ID: 13147
 // Name: FileUploadActionComponent
-// Dependencies: [5, 19, 17, 5250, 8450, 1071, 21, 5398, 6085, 7023, 11496, 1114, 6338, 7851, 11472, 8274, 7107, 8863, 38, 504, 13136, 6772, 6743, 13137, 2126, 5833, 6747, 13138, 10185, 11431, 2027, 11430, 6745, 5925, 575, 7114, 2]
+// Dependencies: [5, 19, 17, 5250, 8450, 1071, 21, 5398, 6085, 7023, 11500, 1114, 6338, 7851, 11469, 8274, 7107, 8863, 38, 504, 13147, 6772, 6743, 13148, 2126, 5833, 6747, 13149, 10186, 11428, 2027, 11427, 6745, 5925, 575, 7114, 2]
 // Exports: default
 
-// Module 13135 (FileUploadActionComponent)
+// Module 13146 (FileUploadActionComponent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,10 +14,10 @@ import TableRow2 from "TableRow" /* 7023 */;
 import XSmallIcon from "XSmallIcon" /* 7107 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7851 */;
 import DraftStore from "DraftStore" /* 8450 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10185 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11430 */;
-import AttachmentPreview from "AttachmentPreview" /* 11472 */;
-import FileUpIcon from "FileUpIcon" /* 11496 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10186 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11427 */;
+import AttachmentPreview from "AttachmentPreview" /* 11469 */;
+import FileUpIcon from "FileUpIcon" /* 11500 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -184,7 +184,7 @@ export default function FileUploadActionComponent(maxValues) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       while (true) {
@@ -223,7 +223,7 @@ export default function FileUploadActionComponent(maxValues) {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else if (1 === tmp5) {
           c6 = 0;

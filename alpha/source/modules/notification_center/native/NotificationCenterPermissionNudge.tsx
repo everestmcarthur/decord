@@ -1,19 +1,19 @@
-// Module ID: 19435
-// Function ID: 19436
+// Module ID: 19460
+// Function ID: 19461
 // Name: NotificationCenterPermissionNudge
-// Dependencies: [32, 19, 17, 1071, 5245, 14029, 21, 5398, 575, 1259, 11576, 5926, 1114, 5940, 14030, 7032, 7107, 18233, 9917, 5234, 2]
+// Dependencies: [32, 19, 17, 1071, 5245, 14036, 21, 5398, 575, 1259, 11587, 5926, 1114, 5940, 14037, 7032, 7107, 18238, 9918, 5234, 2]
 // Exports: default
 
-// Module 19435 (NotificationCenterPermissionNudge)
+// Module 19460 (NotificationCenterPermissionNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18233 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18238 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 14029 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 14036 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -58,7 +58,7 @@ function NotificationCenterBannerImpl(onDismiss) {
   let obj = { style: tmp.container, children: items };
   let obj2 = { style: tmp.iconContainer, children: closure_14(BellSlashIcon, obj3) };
   obj3 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-  BellSlashIcon = onDismiss(11576).BellSlashIcon;
+  BellSlashIcon = onDismiss(11587).BellSlashIcon;
   items = [closure_14(View, obj2), , ];
   const obj4 = { style: tmp.contentContainer, children: items1 };
   const obj5 = { variant: "body-md/semibold", color: "text-default", children: intl.string(onDismiss(1114).t.G6YBna) };

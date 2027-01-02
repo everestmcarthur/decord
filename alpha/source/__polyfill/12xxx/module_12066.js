@@ -1,206 +1,142 @@
 // Module ID: 12066
 // Function ID: 12067
-// Dependencies: [41, 42, 93, 95, 98, 11927, 11909, 12059]
+// Dependencies: [12067, 12069, 12071, 12072, 12073, 12074, 12075, 12076, 12077, 12078, 12079, 11910, 11917, 11919, 11943, 12080, 11955, 11950]
+// Exports: createCasualConfiguration, parse, parseDate
 
 // Module 12066
-import assignSimilarDate from "assignSimilarDate" /* 11909 */;
-import now2 from "now" /* 11927 */;
-import _mod12059 from "module_12059" /* 12059 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import _mod11943 from "module_11943" /* 11943 */;
+import includeCommonConfiguration2 from "includeCommonConfiguration" /* 11950 */;
+import _mod11955 from "module_11955" /* 11955 */;
+import _mod12067 from "module_12067" /* 12067 */;
+import _mod12069 from "module_12069" /* 12069 */;
+import _mod12071 from "module_12071" /* 12071 */;
+import _mod12072 from "module_12072" /* 12072 */;
+import _mod12073 from "module_12073" /* 12073 */;
+import _mod12074 from "module_12074" /* 12074 */;
+import _mod12075 from "module_12075" /* 12075 */;
+import _mod12076 from "module_12076" /* 12076 */;
+import _mod12077 from "module_12077" /* 12077 */;
+import _mod12078 from "module_12078" /* 12078 */;
+import _mod12079 from "module_12079" /* 12079 */;
+import _mod12080 from "module_12080" /* 12080 */;
+import { Chrono } from "module_11910" /* 11910 */;
 
-let hasOwnProperty;
+const require = globalThis.__r;
 
-let self = this;
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+function createConfiguration(flag) {
+  let items;
+  let items1;
+  const obj = { parsers: items, refiners: items1 };
+  const includeCommonConfiguration = includeCommonConfiguration2.includeCommonConfiguration;
+  items = [new module_11955.default(), , , , , , ];
+  new module_11955.default();
+  items[1] = new module_11943.default(true);
+  new module_11943.default(true);
+  items[2] = new module_12067.default();
+  new module_12067.default();
+  items[3] = new module_12069.default();
+  new module_12069.default();
+  items[4] = new module_12078.default();
+  new module_12078.default();
+  items[5] = new module_12072.default(flag);
+  new module_12072.default(flag);
+  items[6] = new module_12073.default();
+  new module_12073.default();
+  items1 = [new module_12075.default(), ];
+  new module_12075.default();
+  items1[1] = new module_12074.default();
+  new module_12074.default();
+  return includeCommonConfiguration(obj, flag);
+}
+const fn = this && this.__importDefault || ((__esModule) => {
+  let tmp2;
+  const tmp = __esModule;
+  if (!tmp) {
+    tmp2 = { default: __esModule };
+    const obj = { default: __esModule };
+  } else {
+    tmp2 = __esModule;
+  }
+  return tmp2;
+});
+function createCasualConfiguration() {
+  const tmp = createConfiguration(false);
+  const parsers = tmp.parsers;
+  const unshift = parsers.unshift;
+  const _default = new module_12076.default();
+  unshift(_default);
+  const parsers1 = tmp.parsers;
+  const unshift2 = parsers1.unshift;
+  const _default1 = new module_12077.default();
+  unshift2(_default1);
+  const parsers2 = tmp.parsers;
+  const unshift3 = parsers2.unshift;
+  const _default2 = new module_12071.default();
+  unshift3(_default2);
+  const parsers3 = tmp.parsers;
+  const unshift4 = parsers3.unshift;
+  const _default3 = new module_12079.default();
+  unshift4(_default3);
+  const parsers4 = tmp.parsers;
+  const unshift5 = parsers4.unshift;
+  const _default4 = new module_12080.default();
+  unshift5(_default4);
+  return tmp;
+}
+const module_12067 = fn(_mod12067);
+const module_12069 = fn(_mod12069);
+const module_12071 = fn(_mod12071);
+const module_12072 = fn(_mod12072);
+const module_12073 = fn(_mod12073);
+const module_12074 = fn(_mod12074);
+const module_12075 = fn(_mod12075);
+const module_12076 = fn(_mod12076);
+const module_12077 = fn(_mod12077);
+const module_12078 = fn(_mod12078);
+const module_12079 = fn(_mod12079);
+const module_11943 = fn(_mod11943);
+const module_12080 = fn(_mod12080);
+const module_11955 = fn(_mod11955);
+const configuration = createConfiguration(false);
+let parsers = configuration.parsers;
+let unshift = parsers.unshift;
+let _default = new module_12076.default();
+unshift(_default);
+let parsers1 = configuration.parsers;
+let unshift2 = parsers1.unshift;
+let _default1 = new module_12077.default();
+unshift2(_default1);
+let parsers2 = configuration.parsers;
+let unshift3 = parsers2.unshift;
+let _default2 = new module_12071.default();
+unshift3(_default2);
+let parsers3 = configuration.parsers;
+let unshift4 = parsers3.unshift;
+let _default3 = new module_12079.default();
+unshift4(_default3);
+let parsers4 = configuration.parsers;
+let unshift5 = parsers4.unshift;
+let _default4 = new module_12080.default();
+unshift5(_default4);
+const chrono = new Chrono(configuration);
+const chrono1 = new require("module_11910").Chrono(createConfiguration(true));
+const Chrono_export = require("module_11910").Chrono;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
+export { createCasualConfiguration };
+export { createConfiguration };
+export function parse(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parse(arg0, arg1, arg2);
 }
-let self2 = this;
-if (this) {
-  self2 = self.__createBinding;
+export function parseDate(arg0, arg1, arg2) {
+  const casual = exports.casual;
+  return casual.parseDate(arg0, arg1, arg2);
 }
-if (!self2) {
-  let tmp3 = globalThis;
-  let _Object = Object;
-  self2 = Object.create ? ((arg0, __esModule, arg2, arg3) => {
-    function get() {
-      return __esModule[closure_1];
-    }
-    let closure_0 = __esModule;
-    let closure_1 = arg2;
-    let tmp = arg3;
-    if (undefined === arg3) {
-      tmp = arg2;
-    }
-    let ownPropertyDescriptor = Object.getOwnPropertyDescriptor(__esModule, arg2);
-    let tmp3 = ownPropertyDescriptor;
-    if (tmp3) {
-      let tmp4;
-      if ("get" in ownPropertyDescriptor) {
-        tmp4 = !__esModule.__esModule;
-      } else {
-        tmp4 = ownPropertyDescriptor.writable || ownPropertyDescriptor.configurable;
-      }
-      tmp3 = !tmp4;
-    }
-    if (!tmp3) {
-      ownPropertyDescriptor = { enumerable: true, get };
-      const obj = { enumerable: true, get };
-    }
-    Object.defineProperty(arg0, tmp, ownPropertyDescriptor);
-  }) : ((arg0, arg1, arg2, arg3) => {
-    let tmp = arg3;
-    if (undefined === arg3) {
-      tmp = arg2;
-    }
-    arg0[tmp] = arg1[arg2];
-  });
-}
-let tmp4 = self && self.__setModuleDefault;
-if (!tmp4) {
-  let tmp5 = globalThis;
-  const _Object2 = Object;
-  tmp4 = Object.create ? ((arg0, value) => {
-    const obj = { enumerable: true, value };
-    Object.defineProperty(arg0, "default", obj);
-  }) : ((arg0, arg1) => {
-    arg0.default = arg1;
-  });
-}
-let closure_8 = tmp4;
-let fn = self && self.__importStar;
-if (!fn) {
-  fn = function c(arg0) {
-    fn = Object.getOwnPropertyNames || ((obj) => {
-      const items = [];
-      for (const key10005 in obj) {
-        let _Object = Object;
-        hasOwnProperty = Object.prototype.hasOwnProperty;
-        if (!hasOwnProperty.call(obj, key10005)) {
-          continue;
-        } else {
-          items[items.length] = key10005;
-          continue;
-        }
-        continue;
-      }
-      return items;
-    });
-    return fn(arg0);
-  };
-  fn = (__esModule) => {
-    const tmp = __esModule;
-    if (tmp) {
-      if (__esModule.__esModule) {
-        return __esModule;
-      }
-    }
-    const obj = {};
-    if (null != __esModule) {
-      let num;
-      const arr = fn(__esModule);
-      for (let num = 0; num < arr.length; num = num + 1) {
-        if ("default" !== arr[num]) {
-          let tmp5 = self2(obj, __esModule, arr[num]);
-        }
-      }
-    }
-    closure_8(obj, __esModule);
-    return obj;
-  };
-}
-const now = fn(now2);
-class UKCasualTimeParser {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, UKCasualTimeParser);
-    const obj = _getPrototypeOf(UKCasualTimeParser);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      constructResult = obj(...arguments);
-    }
-    return tmp3(self, constructResult);
-  }
-}
-_inherits(UKCasualTimeParser, _mod12059.AbstractParserWithLeftRightBoundaryChecking);
-const entry = {
-  key: "innerPatternString",
-  value: function innerPatternString(arg0) {
-    return "(\u0437\u0430\u0440\u0430\u0437|\u043C\u0438\u043D\u0443\u043B\u043E\u0433\u043E\\s*\u0432\u0435\u0447\u043E\u0440\u0430|\u043C\u0438\u043D\u0443\u043B\u043E\u0457\\s*\u043D\u043E\u0447\u0456|\u043D\u0430\u0441\u0442\u0443\u043F\u043D\u043E\u0457\\s*\u043D\u043E\u0447\u0456|\u0441\u044C\u043E\u0433\u043E\u0434\u043D\u0456\\s*\u0432\u043D\u043E\u0447\u0456|\u0446\u0456\u0454\u0457\\s*\u043D\u043E\u0447\u0456|\u0446\u044C\u043E\u0433\u043E \u0440\u0430\u043D\u043A\u0443|\u0432\u0440\u0430\u043D\u0446\u0456|\u0440\u0430\u043D\u043A\u0443|\u0437\u0440\u0430\u043D\u043A\u0443|\u043E\u043F\u0456\u0432\u0434\u043D\u0456|\u0432\u0432\u0435\u0447\u0435\u0440\u0456|\u0432\u0435\u0447\u043E\u0440\u0430|\u043E\u043F\u0456\u0432\u043D\u043E\u0447\u0456|\u0432\u043D\u043E\u0447\u0456)";
-  }
-};
-let items = [
-  entry,
-  {
-    key: "innerExtract",
-    value: function innerExtract(refDate, arg1) {
-      refDate = refDate.refDate;
-      const str = arg1[0];
-      const str2 = str.toLowerCase();
-      let parsingComponents = refDate.createParsingComponents();
-      if ("\u0437\u0430\u0440\u0430\u0437" === str2) {
-        return now.now(refDate.reference);
-      } else {
-        if ("\u0432\u0432\u0435\u0447\u0435\u0440\u0456" !== str2) {
-          if ("\u0432\u0435\u0447\u043E\u0440\u0430" !== str2) {
-            if (!str2.endsWith("\u0432\u0440\u0430\u043D\u0446\u0456")) {
-              if (!str2.endsWith("\u0440\u0430\u043D\u043A\u0443")) {
-                if (!str2.endsWith("\u0437\u0440\u0430\u043D\u043A\u0443")) {
-                  if (str2.endsWith("\u043E\u043F\u0456\u0432\u0434\u043D\u0456")) {
-                    return now.noon(refDate.reference);
-                  } else if (str2.match(/минулої\s*ночі/)) {
-                    return now.lastNight(refDate.reference);
-                  } else if (str2.match(/минулого\s*вечора/)) {
-                    return now.yesterdayEvening(refDate.reference);
-                  } else {
-                    if (str2.match(/наступної\s*ночі/)) {
-                      let num2 = 2;
-                      if (refDate.getHours() < 22) {
-                        num2 = 1;
-                      }
-                      const _Date = Date;
-                      const self = this;
-                      self2 = this;
-                      const date = new Date(refDate.getTime());
-                      date.setDate(date.getDate() + num2);
-                      assignSimilarDate.assignSimilarDate(parsingComponents, date);
-                      parsingComponents.imply("hour", 1);
-                    }
-                    if (!str2.match(/цієї\s*ночі/)) {
-                      return parsingComponents;
-                    }
-                    parsingComponents = now.midnight(refDate.reference);
-                  }
-                }
-              }
-            }
-            return now.morning(refDate.reference);
-          }
-        }
-        return now.evening(refDate.reference);
-      }
-    }
-  }
-];
-
-export default _createClass(UKCasualTimeParser, items);
+export { Chrono_export as Chrono };
+export const ParsingResult = require("ReferenceWithTimezone").ParsingResult;
+export const ParsingComponents = require("ReferenceWithTimezone").ParsingComponents;
+export const ReferenceWithTimezone = require("ReferenceWithTimezone").ReferenceWithTimezone;
+export const Meridiem = require("Meridiem").Meridiem;
+export const Weekday = require("Meridiem").Weekday;
+export const casual = chrono;
+export const strict = chrono1;

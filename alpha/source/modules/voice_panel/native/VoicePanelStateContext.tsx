@@ -1,16 +1,16 @@
-// Module ID: 12261
-// Function ID: 12262
+// Module ID: 12272
+// Function ID: 12273
 // Name: VoicePanelStateContext
-// Dependencies: [19, 12262, 12260, 12263, 7610, 12264, 1639, 12269, 2]
+// Dependencies: [19, 12273, 12271, 12274, 7610, 12275, 1639, 12280, 2]
 
-// Module 12261 (VoicePanelStateContext)
+// Module 12272 (VoicePanelStateContext)
 import SafeAreaConstants from "SafeAreaConstants" /* 1639 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12263 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12264 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12269 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12274 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12275 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12280 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12260 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12271 */;
 import "ReanimatedHelperTypes";
 import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7610 */;
 import size from "module_2" /* 2 */;
@@ -51,7 +51,7 @@ const obj = {
   dockPressed: ReanimatedHelperTypes.createFakeSharedValue(false),
   dockPTTPortalHostName: null,
   dockPTTMeasureHostRef: { current: null },
-  dismissToPIPGestureRef: { current: "diversity" },
+  dismissToPIPGestureRef: { current: "DARK" },
   dragScrolling: ReanimatedHelperTypes.createFakeSharedValue(false),
   focused: ReanimatedHelperTypes.createFakeSharedValue(null),
   generateStateLocker() {

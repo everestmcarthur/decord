@@ -1,17 +1,17 @@
-// Module ID: 13750
-// Function ID: 13751
+// Module ID: 13757
+// Function ID: 13758
 // Name: RecommendationsBannerCard
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 11227, 8996, 1419, 13741, 7032, 13751, 2126, 13745, 5926, 1114, 13712, 7036, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 11227, 8996, 1419, 13748, 7032, 13758, 2126, 13752, 5926, 1114, 13719, 7036, 2]
 // Exports: default
 
-// Module 13750 (RecommendationsBannerCard)
+// Module 13757 (RecommendationsBannerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
-import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13745 */;
-import RecommendationsBannerDefault from "RecommendationsBanner" /* 13751 */;
+import ActivityShelfBadgeDefault from "ActivityShelfBadge" /* 13752 */;
+import RecommendationsBannerDefault from "RecommendationsBanner" /* 13758 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -94,7 +94,7 @@ export default function RecommendationsBannerCard(application) {
   const applicationIconSource = obj3.getApplicationIconSource(obj4);
   if (isLandscape) {
     const obj5 = { application, iconSource: applicationIconSource, onPress, isFirstRow: isFirst, isLastRow: isLast };
-    tmp12Result2 = closure_6(tmp4(13741).BaseAppRow, obj5);
+    tmp12Result2 = closure_6(tmp4(13748).BaseAppRow, obj5);
   } else {
     let tmp12Result;
     const items1 = [tmp.container, , ];
@@ -139,7 +139,7 @@ export default function RecommendationsBannerCard(application) {
     const obj15 = { style: tmp.appDetailsContainer, children: items5 };
     if (tmp14Result) {
       const obj16 = { iconSource: applicationIconSource, iconSize: 36, wrapperStyle: tmp.appIconContainer };
-      tmp14Result = tmp14(tmp10(13712), obj16);
+      tmp14Result = tmp14(tmp10(13719), obj16);
     }
     items5 = [tmp14Result, , ];
     const obj17 = { style: tmp.appDetails, children: items6 };

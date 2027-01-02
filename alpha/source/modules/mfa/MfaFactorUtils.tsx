@@ -1,14 +1,14 @@
-// Module ID: 17432
-// Function ID: 17433
+// Module ID: 17437
+// Function ID: 17438
 // Name: MfaFactorUtils
-// Dependencies: [5, 17341, 502, 3, 6089, 2]
+// Dependencies: [5, 17346, 502, 3, 6089, 2]
 // Exports: isLastRemainingMfaFactor
 
-// Module 17432 (MfaFactorUtils)
+// Module 17437 (MfaFactorUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6089 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WebAuthnStore from "WebAuthnStore" /* 17341 */;
+import WebAuthnStore from "WebAuthnStore" /* 17346 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ let obj = function _isLastRemainingMfaFactor() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c4;

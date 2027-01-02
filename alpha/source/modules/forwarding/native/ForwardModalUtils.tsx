@@ -1,7 +1,7 @@
 // Module ID: 9218
 // Function ID: 9219
 // Name: ForwardModalUtils
-// Dependencies: [19, 21, 9219, 9220, 9221, 2128, 5974, 15360, 5848, 2]
+// Dependencies: [19, 21, 9219, 9220, 9221, 2128, 5974, 15364, 5848, 2]
 // Exports: closeForwardModal, openForwardModal, showForwardFailedAlertModal
 
 // Module 9218 (ForwardModalUtils)

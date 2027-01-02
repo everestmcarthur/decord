@@ -1,10 +1,10 @@
-// Module ID: 17190
-// Function ID: 17191
+// Module ID: 17195
+// Function ID: 17196
 // Name: useUserProfileEditForm
-// Dependencies: [109, 5, 32, 19, 8900, 8042, 11034, 1392, 1071, 5423, 504, 7522, 17191, 10639, 5426, 7525, 17192, 6275, 7528, 17193, 6079, 1114, 10641, 572, 17194, 8052, 9101, 16555, 5226, 11038, 8044, 9095, 16020, 2]
+// Dependencies: [109, 5, 32, 19, 8900, 8042, 11035, 1392, 1071, 5423, 504, 7522, 17196, 10640, 5426, 7525, 17197, 6275, 7528, 17198, 6079, 1114, 10642, 572, 17199, 8052, 9101, 16560, 5226, 11039, 8044, 9095, 16024, 2]
 // Exports: default
 
-// Module 17190 (useUserProfileEditForm)
+// Module 17195 (useUserProfileEditForm)
 import Constants from "Constants" /* 1071 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
 import UserProfileStore from "UserProfileStore" /* 8042 */;
-import WidgetStore from "WidgetStore" /* 11034 */;
+import WidgetStore from "WidgetStore" /* 11035 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -65,7 +65,7 @@ export default function useUserProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       c13 = 2;
@@ -86,7 +86,7 @@ export default function useUserProfileEditForm() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       try {
@@ -132,7 +132,7 @@ export default function useUserProfileEditForm() {
           }
         }
         c3 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp15) {
         c3 = 3;
         throw tmp15;

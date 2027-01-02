@@ -1,10 +1,10 @@
-// Module ID: 17842
-// Function ID: 17843
+// Module ID: 17847
+// Function ID: 17848
 // Name: useVideoQuestPlayerAnalytics
-// Dependencies: [5, 19, 17, 5740, 1071, 10073, 9950, 9949, 6277, 17717, 9938, 9955, 1383, 9943, 9907, 10103, 17843, 17706, 9902, 6275, 17718, 6162, 6167, 6279, 2]
+// Dependencies: [5, 19, 17, 5740, 1071, 10074, 9951, 9950, 6277, 17722, 9939, 9956, 1383, 9944, 9908, 10104, 17848, 17711, 9903, 6275, 17723, 6162, 6167, 6279, 2]
 // Exports: default
 
-// Module 17842 (useVideoQuestPlayerAnalytics)
+// Module 17847 (useVideoQuestPlayerAnalytics)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6162 */;
@@ -12,13 +12,13 @@ import MetricEvents from "MetricEvents" /* 6167 */;
 import QuestTypes from "QuestTypes" /* 6275 */;
 import QuestContent from "QuestContent" /* 6277 */;
 import AdCreativeType from "AdCreativeType" /* 6279 */;
-import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9902 */;
-import AnalyticsActions from "AnalyticsActions" /* 9938 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9949 */;
-import AdDataUtils from "AdDataUtils" /* 9950 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10103 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17706 */;
-import AdsVideoUtils from "AdsVideoUtils" /* 17718 */;
+import DiscordVideoPlayerTypes from "DiscordVideoPlayerTypes" /* 9903 */;
+import AnalyticsActions from "AnalyticsActions" /* 9939 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9950 */;
+import AdDataUtils from "AdDataUtils" /* 9951 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10104 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17711 */;
+import AdsVideoUtils from "AdsVideoUtils" /* 17723 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import NetworkStore from "NetworkStore" /* 5740 */;
@@ -85,7 +85,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c6;
@@ -175,7 +175,7 @@ export default function useVideoQuestPlayerAnalytics(duration) {
             trackQuestEvent(obj11);
             c6 = 0;
             c8 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp49) {
           closure_5 = tmp49;

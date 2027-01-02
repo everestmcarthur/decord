@@ -1,7 +1,7 @@
 // Module ID: 11245
 // Function ID: 11246
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2174, 5250, 5302, 1392, 5249, 2153, 11246, 5320, 10121, 11247, 11250, 11257, 11258, 11259, 11260, 10167, 2]
+// Dependencies: [5, 2174, 5250, 5302, 1392, 5249, 2153, 11246, 5320, 10122, 11247, 11250, 11257, 11258, 11259, 11260, 10168, 2]
 // Exports: default
 
 // Module 11245 (handleJoinEmbeddedActivity)
@@ -43,7 +43,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -81,7 +81,7 @@ let obj = function _handleJoinEmbeddedActivityInternal() {
               let closure_17;
               analyticsLocations = 1;
               componentId = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "Set", done: true };
             }
           } else if (1 === analyticsLocations) {
             if (arg0 === 1) {

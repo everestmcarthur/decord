@@ -1,18 +1,18 @@
-// Module ID: 14741
-// Function ID: 14742
+// Module ID: 14745
+// Function ID: 14746
 // Name: PremiumMarketingFloatingSubscribeButton
-// Dependencies: [19, 17, 5399, 1071, 21, 5398, 575, 1637, 504, 14739, 7862, 671, 1662, 5952, 5953, 10278, 2]
+// Dependencies: [19, 17, 5399, 1071, 21, 5398, 575, 1637, 504, 14743, 7862, 671, 1662, 5952, 5953, 10279, 2]
 // Exports: default
 
-// Module 14741 (PremiumMarketingFloatingSubscribeButton)
+// Module 14745 (PremiumMarketingFloatingSubscribeButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7862 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10278 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14739 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10279 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14743 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;

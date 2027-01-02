@@ -1,7 +1,7 @@
 // Module ID: 11348
 // Function ID: 11349
 // Name: startConjureScopeMigration
-// Dependencies: [5, 8006, 4, 4499, 1114, 11347, 11026, 1495, 8003, 11349, 11061, 11344, 11351, 2]
+// Dependencies: [5, 8006, 4, 4499, 1114, 11347, 11027, 1495, 8003, 11349, 11061, 11344, 11351, 2]
 // Exports: conjureScopeMigrationMessage, conjureScopeMigrationRequestMaxLength, default, sendConjureCopyConversion, sendConjureScopeMigrationMessage
 
 // Module 11348 (startConjureScopeMigration)
@@ -9,7 +9,7 @@ import logger_Logger from "logger/Logger" /* 4 */;
 import intl2 from "intl" /* 1114 */;
 import retryAsyncDefault from "retryAsync" /* 1495 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import createNonce from "createNonce" /* 11026 */;
+import createNonce from "createNonce" /* 11027 */;
 import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11347 */;
 import conjureSendToProject from "conjureSendToProject" /* 11349 */;
 import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11351 */;
@@ -39,7 +39,7 @@ let obj = function _sendWithRetry() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {

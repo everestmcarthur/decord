@@ -1,14 +1,14 @@
-// Module ID: 19886
-// Function ID: 19887
+// Module ID: 19898
+// Function ID: 19899
 // Name: ConjureClarificationCard
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1114, 4499, 19887, 19888, 19889, 19728, 7136, 11188, 5926, 8274, 7107, 19890, 7114, 7022, 7025, 19891, 19894, 5940, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1114, 4499, 19899, 19900, 19901, 19740, 7136, 11188, 5926, 8274, 7107, 19902, 7114, 7022, 7025, 19903, 19906, 5940, 2]
 // Exports: default
 
-// Module 19886 (ConjureClarificationCard)
+// Module 19898 (ConjureClarificationCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ConjureClarification from "ConjureClarification" /* 19728 */;
-import ConjureImageOptions from "ConjureImageOptions" /* 19888 */;
+import ConjureClarification from "ConjureClarification" /* 19740 */;
+import ConjureImageOptions from "ConjureImageOptions" /* 19900 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -75,7 +75,7 @@ export default function ConjureClarificationCard(projectId) {
   let tmp68;
   let tmp69;
   let tmp8;
-  const f122774 = () => {
+  const f122898 = () => {
     const questions = clarification.questions;
     return Object.fromEntries(questions.flatMap((default_entities) => {
       let items2;
@@ -115,8 +115,8 @@ export default function ConjureClarificationCard(projectId) {
   [tmp6, c7] = tmp5;
   let tmp7 = _slicedToArray(react.useState({}), 2);
   [tmp8, c8] = tmp7;
-  [tmp10, c9] = _slicedToArray(react.useState(f122774), 2);
-  const tmp9 = _slicedToArray(react.useState(f122774), 2);
+  [tmp10, c9] = _slicedToArray(react.useState(f122898), 2);
+  const tmp9 = _slicedToArray(react.useState(f122898), 2);
   [first1, closure_10] = react.useState({});
   const tmp15 = clarification(onSubmit[8])(projectId, clarification, tmp10);
   const builds = tmp15.builds;
@@ -159,7 +159,7 @@ export default function ConjureClarificationCard(projectId) {
       const result = obj.followingClarificationStep(clarification, arg0, bound);
       const tmp3 = require;
       if (null == result) {
-        const tmp3Result = tmp3(19728);
+        const tmp3Result = tmp3(19740);
         result1 = tmp3Result.submitClarificationAnswers(projectId, tmp5, arg0, builds, tmp);
       } else {
         closure_12(result);

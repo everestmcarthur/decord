@@ -1,12 +1,12 @@
-// Module ID: 19723
-// Function ID: 19724
+// Module ID: 19735
+// Function ID: 19736
 // Name: useConjureWorkChatNotice
-// Dependencies: [32, 19, 5262, 5552, 504, 19071, 1114, 4499, 2]
+// Dependencies: [32, 19, 5262, 5552, 504, 19076, 1114, 4499, 2]
 // Exports: default
 
-// Module 19723 (useConjureWorkChatNotice)
+// Module 19735 (useConjureWorkChatNotice)
 import _modDef4499 from "module_4499" /* 4499 */;
-import useConjureProjectServerChange from "useConjureProjectServerChange" /* 19071 */;
+import useConjureProjectServerChange from "useConjureProjectServerChange" /* 19076 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;

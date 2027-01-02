@@ -1,10 +1,10 @@
-// Module ID: 15025
-// Function ID: 15026
+// Module ID: 15029
+// Function ID: 15030
 // Name: useLocalStorageState
 // Dependencies: [32, 19, 510, 5935, 2]
 // Exports: useLocalStorageState
 
-// Module 15025 (useLocalStorageState)
+// Module 15029 (useLocalStorageState)
 import Storage3 from "Storage" /* 510 */;
 import useMountEffectDefault from "useMountEffect" /* 5935 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

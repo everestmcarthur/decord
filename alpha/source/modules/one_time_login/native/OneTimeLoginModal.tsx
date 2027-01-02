@@ -1,10 +1,10 @@
-// Module ID: 15864
-// Function ID: 15865
+// Module ID: 15868
+// Function ID: 15869
 // Name: OneTimeLoginModal
-// Dependencies: [5, 19, 17, 502, 1392, 1071, 1243, 21, 5398, 575, 1637, 1503, 1363, 1259, 5974, 5543, 1100, 5848, 5852, 7140, 1114, 5852, 6075, 10820, 5537, 6122, 15865, 5926, 7489, 2]
+// Dependencies: [5, 19, 17, 502, 1392, 1071, 1243, 21, 5398, 575, 1637, 1503, 1363, 1259, 5974, 5543, 1100, 5848, 5852, 7140, 1114, 5852, 6075, 10821, 5537, 6122, 15869, 5926, 7489, 2]
 // Exports: default
 
-// Module 15864 (OneTimeLoginModal)
+// Module 15868 (OneTimeLoginModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1243 */;
@@ -16,7 +16,7 @@ import useAlertStore from "useAlertStore" /* 5848 */;
 import AlertModal2 from "AlertModal" /* 5852 */;
 import FastImageDefault from "FastImage" /* 6122 */;
 import CircleErrorIcon from "CircleErrorIcon" /* 7140 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10820 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10821 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -183,7 +183,7 @@ export default function OneTimeLoginModal(token) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -258,7 +258,7 @@ export default function OneTimeLoginModal(token) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } catch (tmp41) {
         bottom = tmp41;
@@ -282,7 +282,7 @@ export default function OneTimeLoginModal(token) {
   items6 = [closure_12(tmp11, obj2), ];
   let obj4 = { style: tmp.container, children: items9 };
   let obj5 = { style: tmp.centerContent, children: items7 };
-  let obj6 = { source: token(15865), style: tmp.logo };
+  let obj6 = { source: token(15869), style: tmp.logo };
   const tmp12 = FastImageDefault;
   items7 = [closure_12(tmp12, obj6), ];
   let obj7 = { style: tmp.loadingContainer, children: items8 };

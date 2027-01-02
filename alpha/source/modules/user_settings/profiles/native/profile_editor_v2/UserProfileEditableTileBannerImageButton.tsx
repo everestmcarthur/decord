@@ -1,10 +1,10 @@
-// Module ID: 17222
-// Function ID: 17223
+// Module ID: 17227
+// Function ID: 17228
 // Name: UserProfileEditableTileBannerImageButton
-// Dependencies: [19, 8900, 8042, 21, 8999, 504, 17223, 17214, 7835, 7862, 17166, 8908, 17224, 2]
+// Dependencies: [19, 8900, 8042, 21, 8999, 504, 17228, 17219, 7835, 7862, 17171, 8908, 17229, 2]
 // Exports: default
 
-// Module 17222 (UserProfileEditableTileBannerImageButton)
+// Module 17227 (UserProfileEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8900 */;
@@ -51,7 +51,7 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     return obj;
   }, items1);
   ({ pendingBanner, currentProfileBanner } = stateFromStoresObject);
-  const bannerColor = id(17223)(user, obj, guildId).bannerColor;
+  const bannerColor = id(17228)(user, obj, guildId).bannerColor;
   if (null != guildId) {
     let flag;
     if (obj != null) {
@@ -62,12 +62,12 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     }
   }
   if (null === pendingBanner) {
-    const tmp4Result = guildId(17214);
+    const tmp4Result = guildId(17219);
     const bannerAccessibleValue = tmp4Result.getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = { user, guildId, analyticsLocations, showRemoveBanner: tmp4Result2.showRemoveBanner(pendingBanner, currentProfileBanner) };
-    const tmpResult = tmp(17166);
+    const tmpResult = tmp(17171);
     tmp4Result2 = guildId(8908);
     tmpResult(obj3);
-    return jsx(tmp(17224), { displayProfile: obj, bannerChange: pendingBanner, bannerColor, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
+    return jsx(tmp(17229), { displayProfile: obj, bannerChange: pendingBanner, bannerColor, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
   }
 };

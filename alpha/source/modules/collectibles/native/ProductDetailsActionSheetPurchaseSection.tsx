@@ -1,10 +1,10 @@
-// Module ID: 15451
-// Function ID: 15452
+// Module ID: 15455
+// Function ID: 15456
 // Name: ProductDetailsActionSheetPurchaseSection
-// Dependencies: [32, 19, 17, 5399, 8539, 1073, 1071, 10637, 1394, 21, 5398, 575, 15452, 504, 5953, 8274, 13296, 5835, 14516, 1114, 6122, 9752, 9770, 9061, 5946, 1509, 7835, 5974, 15453, 2128, 8522, 15460, 1074, 15461, 10630, 8958, 5926, 5941, 2121, 8925, 15421, 2183, 8535, 8534, 9753, 10331, 8921, 15463, 9751, 10636, 15464, 15465, 1637, 5940, 15466, 1245, 1383, 6163, 5834, 2]
+// Dependencies: [32, 19, 17, 5399, 8539, 1073, 1071, 10638, 1394, 21, 5398, 575, 15456, 504, 5953, 8274, 13307, 5835, 14520, 1114, 6122, 9753, 9771, 9061, 5946, 1509, 7835, 5974, 15457, 2128, 8522, 15464, 1074, 15465, 10631, 8958, 5926, 5941, 2121, 8925, 15425, 2183, 8535, 8534, 9754, 10332, 8921, 15467, 9752, 10637, 15468, 15469, 1637, 5940, 15470, 1245, 1383, 6163, 5834, 2]
 // Exports: default
 
-// Module 15451 (ProductDetailsActionSheetPurchaseSection)
+// Module 15455 (ProductDetailsActionSheetPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
@@ -20,9 +20,9 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import ReleaseChannelUtils from "ReleaseChannelUtils" /* 6163 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7835 */;
 import OrbsIcon from "OrbsIcon" /* 8958 */;
-import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10630 */;
-import MainTabsConstants from "MainTabsConstants" /* 10637 */;
-import openGiftModal from "openGiftModal" /* 14516 */;
+import ProductPurchaseSuccessActionCreatorsDefault from "ProductPurchaseSuccessActionCreators" /* 10631 */;
+import MainTabsConstants from "MainTabsConstants" /* 10638 */;
+import openGiftModal from "openGiftModal" /* 14520 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -159,10 +159,10 @@ function VCButton(balance) {
   const tmp = closure_19();
   react = tmp;
   const tmp2 = balance;
-  let obj = balance(9752);
+  let obj = balance(9753);
   const virtualCurrencyData = obj.useVirtualCurrencyData(product, flag);
   ({ price, canAfford } = virtualCurrencyData);
-  let obj2 = balance(9770);
+  let obj2 = balance(9771);
   let isDisabled = obj2.useProductDisableState(product.skuId).isDisabled;
   let obj3 = balance(9061);
   const isPartiallyOwnedBundle = obj3.useProductPurchaseState(product).isPartiallyOwnedBundle;
@@ -246,7 +246,7 @@ function VCButton(balance) {
         }
       }
     };
-    obj2.pushLazy(asyncRequire(15453, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
+    obj2.pushLazy(asyncRequire(15457, dependencyMap.paths), obj3, ORB_CHECKOUT_MODAL);
   }, items);
   if (null == price) {
     return null;
@@ -389,7 +389,7 @@ export default function ProductDetailsActionSheetPurchaseSection(product) {
   const result1 = obj7.isFreeCollectiblesProduct(product);
   const obj8 = require("CollectiblesProductUtils");
   const result2 = obj8.isOrbsExclusiveProduct(product);
-  const obj9 = require("module_9753");
+  const obj9 = require("module_9754");
   const balance = obj9.useFetchVirtualCurrencyBalance().balance;
   const obj10 = require("NativePaymentHooks");
   nativePaymentsConnected = obj10.useNativeIAPPayments().nativePaymentsConnected;

@@ -1,8 +1,8 @@
-// Module ID: 21165
-// Function ID: 21166
+// Module ID: 21178
+// Function ID: 21179
 // Dependencies: [2]
 
-// Module 21165
+// Module 21178
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MemberRolesAbstractUI-2x.png.js");

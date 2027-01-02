@@ -1,10 +1,10 @@
-// Module ID: 18449
-// Function ID: 18450
+// Module ID: 18454
+// Function ID: 18455
 // Name: OpenCaptchaTestModal
-// Dependencies: [5, 19, 21, 5974, 18450, 2128, 2]
+// Dependencies: [5, 19, 21, 5974, 18455, 2128, 2]
 // Exports: showCaptchaTestModal
 
-// Module 18449 (OpenCaptchaTestModal)
+// Module 18454 (OpenCaptchaTestModal)
 import Fragment from "Fragment" /* 21 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5974 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

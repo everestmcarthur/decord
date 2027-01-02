@@ -1,9 +1,9 @@
-// Module ID: 16372
-// Function ID: 16373
+// Module ID: 16376
+// Function ID: 16377
 // Name: UserProfileActionSheet
-// Dependencies: [32, 19, 17, 5250, 5311, 1392, 8900, 7888, 1071, 7820, 21, 5398, 1637, 16373, 16374, 7162, 1662, 504, 8999, 7835, 7862, 8910, 5226, 9094, 10163, 9077, 16376, 16377, 14571, 9043, 9048, 9028, 9073, 16378, 1503, 7109, 9042, 6215, 5917, 575, 16371, 16379, 8052, 5300, 8996, 1259, 5544, 5547, 16380, 5835, 1509, 5978, 7819, 1189, 12140, 1114, 5431, 16381, 16382, 8442, 16383, 16386, 16487, 9021, 7824, 16604, 1198, 2]
+// Dependencies: [32, 19, 17, 5250, 5311, 1392, 8900, 7888, 1071, 7820, 21, 5398, 1637, 16377, 16378, 7162, 1662, 504, 8999, 7835, 7862, 8910, 5226, 9094, 10164, 9077, 16380, 16381, 14575, 9043, 9048, 9028, 9073, 16382, 1503, 7109, 9042, 6215, 5917, 575, 16375, 16383, 8052, 5300, 8996, 1259, 5544, 5547, 16384, 5835, 1509, 5978, 7819, 1189, 12151, 1114, 5431, 16385, 16386, 8442, 16387, 16390, 16491, 9021, 7824, 16609, 1198, 2]
 
-// Module 16372 (UserProfileActionSheet)
+// Module 16376 (UserProfileActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -19,8 +19,8 @@ import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8996 */;
 import scaleProfileFrameDefault from "scaleProfileFrame" /* 9042 */;
 import ProfileFrameDefault from "ProfileFrame" /* 9043 */;
 import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9048 */;
-import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16373 */;
-import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16379 */;
+import useConjureBotApplicationDefault from "useConjureBotApplication" /* 16377 */;
+import ApplicationPresenceUtils from "ApplicationPresenceUtils" /* 16383 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -44,7 +44,7 @@ let hasOwnProperty;
 let map1;
 let metroRequire;
 let tmp;
-const ConjureBotProfileFooterDefault = tmp(16374);
+const ConjureBotProfileFooterDefault = tmp(16378);
 function BotProfileFooter(arg0) {
   let guildId;
   let tmp5Result;

@@ -1,13 +1,13 @@
-// Module ID: 11370
-// Function ID: 11371
+// Module ID: 11367
+// Function ID: 11368
 // Name: useConjureContextualComposerTarget
-// Dependencies: [32, 19, 11371, 11357, 11372, 2]
+// Dependencies: [32, 19, 11368, 11357, 11369, 2]
 // Exports: default
 
-// Module 11370 (useConjureContextualComposerTarget)
+// Module 11367 (useConjureContextualComposerTarget)
 import conjureTarget from "conjureTarget" /* 11357 */;
-import useConjureProjects from "useConjureProjects" /* 11371 */;
-import conjureCreateForm from "conjureCreateForm" /* 11372 */;
+import useConjureProjects from "useConjureProjects" /* 11368 */;
+import conjureCreateForm from "conjureCreateForm" /* 11369 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

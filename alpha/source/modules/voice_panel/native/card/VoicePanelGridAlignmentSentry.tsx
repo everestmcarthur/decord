@@ -1,12 +1,12 @@
-// Module ID: 20587
-// Function ID: 20588
+// Module ID: 20600
+// Function ID: 20601
 // Name: VoicePanelGridAlignmentSentry
-// Dependencies: [717, 5, 32, 19, 5578, 5595, 12262, 5593, 12261, 12264, 1662, 1715, 12266, 1245, 2]
+// Dependencies: [717, 5, 32, 19, 5578, 5595, 12273, 5593, 12272, 12275, 1662, 1715, 12277, 1245, 2]
 // Exports: useVoicePanelGridAlignmentCardRef, useVoicePanelGridAlignmentSentry
 
-// Module 20587 (VoicePanelGridAlignmentSentry)
+// Module 20600 (VoicePanelGridAlignmentSentry)
 import CallConstants from "CallConstants" /* 5593 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12262 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12273 */;
 import _toArray from "_toArray" /* 717 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -157,7 +157,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -347,7 +347,7 @@ export function useVoicePanelGridAlignmentSentry(chunkedParticipants) {
               }
             }
             participants = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp26) {
             participants = 3;
             throw tmp26;

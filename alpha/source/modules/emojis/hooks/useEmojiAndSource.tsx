@@ -1,10 +1,10 @@
-// Module ID: 11800
-// Function ID: 11801
+// Module ID: 11811
+// Function ID: 11812
 // Name: useEmojiAndSource
 // Dependencies: [5, 32, 19, 5262, 6284, 6875, 1071, 5347, 563, 2]
 // Exports: useEmojiAndSource
 
-// Module 11800 (useEmojiAndSource)
+// Module 11811 (useEmojiAndSource)
 import Constants from "Constants" /* 1071 */;
 import EmojiTypes from "EmojiTypes" /* 5347 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -142,7 +142,7 @@ export function useEmojiAndSource(emojiId) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } else {
           try {
@@ -197,7 +197,7 @@ export function useEmojiAndSource(emojiId) {
               current();
             }
             c3 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           } catch (tmp33) {
             c3 = 3;
             throw tmp33;

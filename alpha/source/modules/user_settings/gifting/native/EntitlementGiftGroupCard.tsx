@@ -1,9 +1,9 @@
-// Module ID: 14827
-// Function ID: 14828
+// Module ID: 14831
+// Function ID: 14832
 // Name: EntitlementGiftGroupCard
-// Dependencies: [19, 17, 2174, 502, 12504, 2187, 6795, 1071, 1394, 21, 5398, 575, 5431, 12505, 5926, 1114, 5940, 7922, 9058, 1189, 7845, 11376, 7889, 14828, 14829, 14830, 14831, 14832, 14833, 14834, 14835, 14531, 14836, 14837, 14824, 14825, 504, 12512, 14838, 2]
+// Dependencies: [19, 17, 2174, 502, 12515, 2187, 6795, 1071, 1394, 21, 5398, 575, 5431, 12516, 5926, 1114, 5940, 7922, 9058, 1189, 7845, 11373, 7889, 14832, 14833, 14834, 14835, 14836, 14837, 14838, 14839, 14535, 14840, 14841, 14828, 14829, 504, 12523, 14842, 2]
 
-// Module 14827 (EntitlementGiftGroupCard)
+// Module 14831 (EntitlementGiftGroupCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,27 +14,27 @@ import components_Button_Button from "components/Button/Button" /* 5940 */;
 import GameIconDefault from "GameIcon" /* 7845 */;
 import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7922 */;
 import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9058 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12505 */;
-import SubscriptionUtils from "SubscriptionUtils" /* 12512 */;
-import _modDef14531 from "module_14531" /* 14531 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14824 */;
-import GiftCodeRowDefault from "GiftCodeRow" /* 14825 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14828 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14829 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14830 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14831 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 14832 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 14833 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 14834 */;
-import AssetRegistryDefault9 from "AssetRegistry" /* 14835 */;
-import AssetRegistryDefault10 from "AssetRegistry" /* 14836 */;
-import AssetRegistryDefault11 from "AssetRegistry" /* 14837 */;
-import getOneTimeGiftCodesDefault from "getOneTimeGiftCodes" /* 14838 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12516 */;
+import SubscriptionUtils from "SubscriptionUtils" /* 12523 */;
+import _modDef14535 from "module_14535" /* 14535 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14828 */;
+import GiftCodeRowDefault from "GiftCodeRow" /* 14829 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14832 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14833 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14834 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14835 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 14836 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 14837 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 14838 */;
+import AssetRegistryDefault9 from "AssetRegistry" /* 14839 */;
+import AssetRegistryDefault10 from "AssetRegistry" /* 14840 */;
+import AssetRegistryDefault11 from "AssetRegistry" /* 14841 */;
+import getOneTimeGiftCodesDefault from "getOneTimeGiftCodes" /* 14842 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GiftCodeStore from "GiftCodeStore" /* 12504 */;
+import GiftCodeStore from "GiftCodeStore" /* 12515 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 import SKUStore from "SKUStore" /* 6795 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
@@ -207,7 +207,7 @@ class EntitlementGiftGroupCard extends Component {
     items2[1] = closure_15(React3, obj8);
     items1[1] = closure_15(React3, obj6);
     if (isOpen) {
-      ChevronSmallRightIcon = tmp2(11376).ChevronSmallDownIcon;
+      ChevronSmallRightIcon = tmp2(11373).ChevronSmallDownIcon;
     } else {
       ChevronSmallRightIcon = tmp2(7889).ChevronSmallRightIcon;
     }
@@ -232,7 +232,7 @@ class EntitlementGiftGroupCard extends Component {
     } else if (map1.SEASONAL_COFFEE === giftStyle) {
       return AssetRegistryDefault9;
     } else if (map1.NITROWEEN_STANDARD === giftStyle) {
-      const obj = { uri: _modDef14531 };
+      const obj = { uri: _modDef14535 };
       return obj;
     } else if (TIER_0.TIER_0 === id) {
       return AssetRegistryDefault10;

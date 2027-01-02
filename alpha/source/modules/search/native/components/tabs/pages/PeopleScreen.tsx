@@ -1,17 +1,17 @@
-// Module ID: 20093
-// Function ID: 20094
+// Module ID: 20106
+// Function ID: 20107
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 12649, 12629, 9307, 9306, 21, 12622, 504, 20032, 20026, 8192, 12636, 20094, 20092, 20036, 2]
+// Dependencies: [5, 32, 19, 12660, 12640, 9307, 9306, 21, 12633, 504, 20045, 20039, 8192, 12647, 20107, 20105, 20049, 2]
 
-// Module 20093 (PeopleScreen)
+// Module 20106 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
 import TrackingConstants from "TrackingConstants" /* 9306 */;
-import TrackingDefault from "Tracking" /* 12636 */;
+import TrackingDefault from "Tracking" /* 12647 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12649 */;
-import SearchQueryStore from "SearchQueryStore" /* 12629 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12660 */;
+import SearchQueryStore from "SearchQueryStore" /* 12640 */;
 import SearchConstants from "SearchConstants" /* 9307 */;
 import size from "module_2" /* 2 */;
 
@@ -81,7 +81,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ const memoResult = react.memo(function PeopleScreen(searchContext) {
             const result = obj6.trackSearchResultClicked(obj7);
             closure_1_6(userId, channelId);
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp9) {
           c5 = 3;

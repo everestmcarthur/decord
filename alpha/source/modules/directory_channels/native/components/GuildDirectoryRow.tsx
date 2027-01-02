@@ -1,15 +1,15 @@
-// Module ID: 13975
-// Function ID: 13976
+// Module ID: 13982
+// Function ID: 13983
 // Name: GuildDirectoryRow
-// Dependencies: [5, 32, 19, 17, 5250, 5262, 1071, 21, 5398, 575, 504, 7793, 9205, 6801, 10937, 1198, 6805, 1419, 1114, 7025, 6874, 5271, 5926, 13953, 5940, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 5262, 1071, 21, 5398, 575, 504, 7793, 9205, 6801, 10938, 1198, 6805, 1419, 1114, 7025, 6874, 5271, 5926, 13960, 5940, 2]
 
-// Module 13975 (GuildDirectoryRow)
+// Module 13982 (GuildDirectoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildIconDefault from "GuildIcon" /* 6874 */;
-import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13953 */;
+import GuildDirectoryMoreMenuDefault from "GuildDirectoryMoreMenu" /* 13960 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: null };
+          return { value: "Icon", done: null };
         }
       } else {
         let c3;
@@ -148,7 +148,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
                   closure_129_3(false);
                 }
                 c5 = 3;
-                return { value: "JSON", done: null };
+                return { value: "Icon", done: null };
               } else {
                 let guildId;
                 const setHubProgressActionComplete = closure_0(ref[14]).setHubProgressActionComplete;
@@ -166,7 +166,7 @@ const memoResult = react.memo(function GuildDirectoryRow(entry) {
               closure_129_3(false);
             }
             c5 = 3;
-            return { value: "JSON", done: null };
+            return { value: "Icon", done: null };
           }
         } catch (tmp64) {
           ref = tmp64;

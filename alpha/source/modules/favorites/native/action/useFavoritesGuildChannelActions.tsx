@@ -1,10 +1,10 @@
-// Module ID: 12173
-// Function ID: 12174
+// Module ID: 12184
+// Function ID: 12185
 // Name: useFavoritesGuildChannelActions
-// Dependencies: [5, 19, 502, 5311, 5597, 7822, 5602, 504, 11003, 11002, 2128, 2]
+// Dependencies: [5, 19, 502, 5311, 5597, 7822, 5602, 504, 11004, 11003, 2128, 2]
 // Exports: default
 
-// Module 12173 (useFavoritesGuildChannelActions)
+// Module 12184 (useFavoritesGuildChannelActions)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -56,7 +56,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       }
     } else {
       let c3;
@@ -139,7 +139,7 @@ export default function useFavoritesGuildChannelActions(channelId) {
           closure_129_2.current = false;
         }
         c5 = 3;
-        return { value: "JSON", done: null };
+        return { value: "Icon", done: null };
       } catch (tmp27) {
         if (0 === c3) {
           c5 = 3;
